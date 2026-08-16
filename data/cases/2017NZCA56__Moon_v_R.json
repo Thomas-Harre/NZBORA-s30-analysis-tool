@@ -1,0 +1,301 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Moon v R",
+    "year": 2017,
+    "citation": "[2017] NZCA 56",
+    "court": "NZCA",
+    "court_location": "Auckland",
+    "judge_name": "Wild J, France J, Duffy J",
+    "counsel_prosecution": "B D Tantrum and HDL Steele; Crown Law Office, Wellington",
+    "counsel_defence": "D G Young for Appellant Moon; M F Laracy and A S Bloem for Appellant Lee"
+  },
+  "charges_context": {
+    "nature_of_charges": "Kidnapping, aggravated robbery, threatening to kill, assault with a weapon, and assault",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal against District Court pre-trial ruling admitting evidence from search of cellphone"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Contents of Mr Lee's cellphone",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "no"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "the Crown accepted that the right to be free from unreasonable search and seizure is an important right, and that here Mr Lee's expectation of privacy in respect of the contents of his phone was breached"
+      },
+      {
+        "provision": "s 22",
+        "description": "Right not to be arbitrarily detained",
+        "quote": "As the Crown concedes it had no power to detain Mr Lee without arresting him, the detention must be regarded as arbitrary and in breach of s 22 of the BORA"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The police unlawfully detained Mr Lee in breach of s 22 BORA and unreasonably seized his cellphone in breach of s 21 BORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The result of these conclusions is that the police unlawfully (that is, not under any statutory power) detained Mr Lee and, while so detaining him, unlawfully and unreasonably seized his cellphone.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Importance of the right breached and the seriousness of the intrusion on it: it is, in fact, rights breached. Those protected by s 21 but also those protected by s 22 of the BORA. As to the former, the Crown accepted that the right to be free from unreasonable search and seizure is an important right, and that here Mr Lee's expectation of privacy in respect of the contents of his phone was breached. Mr Steele accepted that the police, after cloning the entire contents of Mr Lee's cellphone, had then searched through all the contents for evidence relevant to their inquiry. Nowadays, the privacy right attaching to the contents of a person's cellphone is an important one, so the intrusion here was a serious one. As to s 22, we have held that Mr Lee was arbitrarily detained for 50 minutes. A consequence of detaining and not arresting Mr Lee was that he was not advised of his rights.",
+      "note": "Court found both s 21 and s 22 rights breached; intrusion serious due to privacy expectations in cellphone contents and arbitrary detention"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "Nature of the impropriety: although she did not suggest bad faith, Ms Laracy submitted the conduct of the police here was at least sloppy. Knowing the contents of Mr Kim's statement, the police had sufficient evidence to arrest Messrs Moon and Lee when they found them in Mr Kim's apartment. Had they done so, the police could have invoked s 88 of the SSA to seize Mr Lee's cellphone and, subsequently, invoked s 125 or obtained a warrant to search the cellphone.",
+      "note": "Court characterized conduct as 'sloppy' and noted lawful alternatives were readily available"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Nature and quality of the improperly obtained evidence: Mr Steele submitted the police obtained 'important evidential material' from Mr Lee's cellphone. Ms Laracy accepted that the evidence was 'of moderate importance to the prosecution's case'. It is common ground that the impugned evidence is not critical to the Crown case. Rather, it corroborates, in several respects, Mr Kim's complaint.",
+      "note": "Evidence described as of moderate importance, corroborative but not critical"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Seriousness of the offences: it is common ground that Messrs Moon and Lee face serious charges.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Other investigatory techniques available: again, it is common ground that other investigatory techniques were available, namely the police obtaining a warrant or invoking s 125 of the SSA to search the contents of Mr Lee's cellphone.",
+      "note": "Lawful alternatives were readily available"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "Remedies alternative to exclusion available: Mr Steele did not gainsay Ms Laracy's submission that none are available.",
+      "note": "No alternative remedies available"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Urgency: once the police had seized Mr Lee's cellphone (as they could have done once they had arrested him), the police concede there was no urgency to search its contents.",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded: 'When these matters are balanced in the terms prescribed by s 30(2)(b) of the Evidence Act, we conclude that exclusion of the improperly obtained evidence is proportionate to the impropriety involved in obtaining it. We accept Ms Laracy's submission that the relevant matters are not finely balanced, but come down firmly in favour of exclusion.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Police v Smith and Herewini [1994] 2 NZLR 306 (CA)",
+        "case_name": "Police v Smith and Herewini",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Everitt v Attorney-General [2002] 1 NZLR 82",
+        "case_name": "Everitt v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v M [1995] 1 NZLR 242 (HC)",
+        "case_name": "R v M",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Koops (2002) 19 CRNZ 309 (CA)",
+        "case_name": "R v Koops",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v P [1996] 3 NZLR 132 (CA)",
+        "case_name": "R v P",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1996
+      },
+      {
+        "verbatim": "Bennett v R [2016] NZCA 170",
+        "case_name": "Bennett v R",
+        "neutral_citation": "[2016] NZCA 170",
+        "court": "NZCA",
+        "year": 2016
+      }
+    ],
+    "precedent_application": "Court applied Richardson J's formulation from Police v Smith and Herewini defining detention as 'a substantial intrusion on (or interference with) personal liberty' and adopted the mixed objective/subjective test from R v M as endorsed in Everitt v Attorney-General and R v Koops",
+    "specific_reasoning": "Court distinguished cases holding that police restrictions on occupiers during warrant searches do not necessarily amount to detention (R v Nielsen, Police v Smith, R v P), noting this was not Mr Lee's property, was not being searched under warrant, and the purpose was to restrict Mr Lee from leaving rather than prevent interference with a search"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Contents of Mr Lee's cellphone",
+        "admissible": false,
+        "reason": "Evidence improperly obtained through unlawful detention and unreasonable seizure; exclusion proportionate to impropriety under s 30 balancing exercise",
+        "quote": "Accordingly, in terms of s 30(4) of the Evidence Act, the improperly obtained evidence must be excluded and we so order."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved detailed analysis of when detention occurs and when seizure of property occurs, particularly in context of cellphone placed on table and person told not to touch it. Court found seizure occurred when police required Mr Lee to place phone on table and told him not to touch it, not when they physically took it 50 minutes later upon arrest. Court also addressed the 'twilight power' concept and rejected any such power to detain without arrest while making inquiries.",
+    "reasoning_summary": "Court of Appeal reversed District Court ruling, finding Mr Lee was arbitrarily detained for 50 minutes before arrest in breach of s 22 BORA, and his cellphone was unreasonably seized in breach of s 21 BORA when he was required to place it on table and told not to touch it. Police had no statutory power to detain or seize in these circumstances. Section 88 SSA only applies to search of arrested or detained person under statutory power, which was not present here. Under s 30 balancing, exclusion was proportionate given: serious intrusion on important rights (privacy in cellphone contents and arbitrary detention), sloppy police conduct when lawful alternatives readily available, evidence only corroborative not critical, and no urgency or alternative remedies. Matters came down firmly in favour of exclusion."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment with detailed s 30 analysis. All factors explicitly addressed by the Court. The Court did not expressly invoke the two limbs of s 30(2)(b) (weight to impropriety and effective/credible justice) separately, but conducted the overall balancing exercise and concluded exclusion was proportionate.",
+    "processed_date": "2026-07-30T15:16:02.709847",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.91,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:16:02.710750",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 5093,
+          "end_position": 5096,
+          "parsed_value": 1.0,
+          "context": "om a search of Mr Lee's\ncellphone. The ruling was >>>one<<< of a number the Judge gave in relation to Messrs "
+        },
+        {
+          "text": "two",
+          "start_position": 7881,
+          "end_position": 7884,
+          "parsed_value": 2.0,
+          "context": "emails and other material on Mr Kim's laptop. The >>>two<<<\nmen then left with Mr Kim's laptop and the other "
+        },
+        {
+          "text": "two",
+          "start_position": 8661,
+          "end_position": 8664,
+          "parsed_value": 2.0,
+          "context": "self to the police.\nThe police then separated the >>>two<<< men. Mr Moon, after he was taken into one room, a"
+        },
+        {
+          "text": "one",
+          "start_position": 8703,
+          "end_position": 8706,
+          "parsed_value": 1.0,
+          "context": "ted the two men. Mr Moon, after he was taken into >>>one<<< room, apparently provided\nthe police with informa"
+        },
+        {
+          "text": "one",
+          "start_position": 9615,
+          "end_position": 9618,
+          "parsed_value": 1.0,
+          "context": "tell Mr Lee he was not free to leave the room. At >>>one<<< point Mr Lee asked if\nhe could ring his wife on h"
+        },
+        {
+          "text": "one",
+          "start_position": 12446,
+          "end_position": 12449,
+          "parsed_value": 1.0,
+          "context": "ppeal the pre-trial evidential ruling is a proper >>>one<<< and we grant it.\nDecision\nDetention?\n[21]\nTwo fin"
+        },
+        {
+          "text": "Two",
+          "start_position": 12492,
+          "end_position": 12495,
+          "parsed_value": 2.0,
+          "context": "per one and we grant it.\nDecision\nDetention?\n[21]\n>>>Two<<< findings underpinned the Judge's conclusion that "
+        },
+        {
+          "text": "one",
+          "start_position": 16509,
+          "end_position": 16512,
+          "parsed_value": 1.0,
+          "context": " “The police had thus created a situation akin to >>>one<<< in which a suspect is\ntold that they are not free"
+        },
+        {
+          "text": "one",
+          "start_position": 18803,
+          "end_position": 18806,
+          "parsed_value": 1.0,
+          "context": " dealt with this consideration in [28] above.\nThe >>>one<<< additional fact is that Mr Lee's request to use h"
+        },
+        {
+          "text": "two",
+          "start_position": 22343,
+          "end_position": 22346,
+          "parsed_value": 2.0,
+          "context": " 24 And as\nthis Court noted last year, “there are >>>two<<< elements to possession at law: physical custody o"
+        },
+        {
+          "text": "one",
+          "start_position": 25443,
+          "end_position": 25446,
+          "parsed_value": 1.0,
+          "context": " contents\nof a person's cellphone is an important >>>one<<<, so the intrusion here was a serious one. As to\ns"
+        },
+        {
+          "text": "one",
+          "start_position": 25484,
+          "end_position": 25487,
+          "parsed_value": 1.0,
+          "context": "mportant one, so the intrusion here was a serious >>>one<<<. As to\ns 22, we have held that Mr Lee was arbitra"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

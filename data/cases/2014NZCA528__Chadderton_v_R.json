@@ -1,0 +1,387 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Chadderton v R",
+    "year": 2014,
+    "citation": "[2014] NZCA 528",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "French J (White J, Miller J concurring)",
+    "counsel_prosecution": "P D Marshall and Y Moinfar for Respondent; Crown Law Office, Wellington for Respondent",
+    "counsel_defence": "A G Speed and D H P Schellenberg for Appellant"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "varied",
+    "note": "Appeal allowed on question of law but conviction confirmed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 22",
+        "description": "Right not to be arbitrarily arrested or detained",
+        "quote": "At a defended hearing in the Auckland District Court, he contended that on two separate occasions during the assessment procedure under the Land Transport Act 1998, the police arbitrarily detained him in breach of s 22 of the New Zealand Bill of Rights Act 1990"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court found no breach of s 22 occurred; the detention was not arbitrary"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "We conclude that it was reasonable for Constable Fahy to wait a short time while the interview was completed before leaving the campus... we agree with the District Court Judge that the police acted reasonably and that the detention was not unlawful or arbitrary.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach occurred, so did not assess importance or seriousness"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "They acted in good faith throughout. He was not exposed to any risk. Nor was he prejudiced.",
+      "note": "Court noted good faith in context of finding no impropriety occurred, but also stated this would be relevant to s 30 analysis if breach had been found"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The District Court Judge found on the evidence that the accident represented a hazard that was a danger to human life and property and that the officers would have been derelict in their duties if they had not stopped and dealt with the situation immediately.",
+      "note": "Court considered this in assessing whether detention was arbitrary, and noted it would be relevant to s 30 if breach had been found"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Absence of prejudice to defendant",
+        "direction": "favours_admission",
+        "quote": "He was not exposed to any risk. Nor was he prejudiced."
+      },
+      {
+        "description": "Reasonableness of police conduct in context",
+        "direction": "favours_admission",
+        "quote": "while in hindsight it might have been preferable for the officers to call for backup (if backup was available and there was no evidence to suggest it was), at the time they had no way of knowing how long it would take to clear the road. It was not a situation of the officers extending Mr Chadderton's detention for their own convenience."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "For completeness we add that had we concluded the detention was unreasonable we would nevertheless have admitted the evidence of the test results under s 30 of the Evidence Act. In our view, in the circumstances of this case exclusion of the evidence would be disproportionate to the impropriety.",
+      "note": "This was obiter, as Court found no impropriety"
+    },
+    "note": "The s 30 analysis was obiter dicta as the Court found no breach occurred"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Birchler v Police [2010] NZSC 109, [2011] 1 NZLR 169",
+        "case_name": "Birchler v Police",
+        "neutral_citation": "[2010] NZSC 109",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Neilsen v Attorney-General [2001] 3 NZLR 433 (CA)",
+        "case_name": "Neilsen v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "Gallichan v Police [2009] NZCA 79",
+        "case_name": "Gallichan v Police",
+        "neutral_citation": "[2009] NZCA 79",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Stott v New Zealand Police [2013] NZHC 2396",
+        "case_name": "Stott v New Zealand Police",
+        "neutral_citation": "[2013] NZHC 2396",
+        "court": "NZHC",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Beck [2008] NZCA 283",
+        "case_name": "R v Beck",
+        "neutral_citation": "[2008] NZCA 283",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Ministry of Transport v Masters [1992] 1 NZLR 645 (CA)",
+        "case_name": "Ministry of Transport v Masters",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "Po v Ministry of Transport [1987] 2 NZLR 756 (CA)",
+        "case_name": "Po v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1987
+      },
+      {
+        "verbatim": "Lawrence v Ministry of Transport [1982] 2 NZLR 756 (CA)",
+        "case_name": "Lawrence v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1982
+      },
+      {
+        "verbatim": "Murphy v Police HC Hamilton AP87/93, 2 November 1993",
+        "case_name": "Murphy v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1993
+      },
+      {
+        "verbatim": "George v Police HC Tauranga CRI-2009-470-8, 16 June 2009",
+        "case_name": "George v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Ministry of Transport v Noort [1992] 3 NZLR 260 (CA)",
+        "case_name": "Ministry of Transport v Noort",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      }
+    ],
+    "precedent_application": "The Court applied Birchler v Police to distinguish between cases involving procedural non-compliance with the Land Transport Act (where s 64(2) applies) and cases involving alleged NZBORA breaches (where s 30 Evidence Act applies). The Court applied Neilsen v Attorney-General for the test of arbitrary detention under s 22 NZBORA.",
+    "specific_reasoning": "The Court held that Keane J erred in applying s 64(2) of the Land Transport Act to a NZBORA breach claim. Following Birchler, s 64(2) only applies to departures from procedural requirements in Part 6 of the Land Transport Act, not to alleged NZBORA breaches. Where a NZBORA breach is alleged, the court must assess police conduct against the NZBORA standard, and if a breach is proven, conduct a s 30 Evidence Act balancing exercise. The Court applied the Neilsen test that detention is arbitrary if it is 'capricious, unreasoned, without reasonable cause' and found the delays were reasonable in the circumstances."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": true,
+        "reason": "No breach of s 22 NZBORA found; detention was not arbitrary. Court also stated obiter that even if breach had been found, evidence would be admitted under s 30 as exclusion would be disproportionate to the impropriety.",
+        "quote": "We conclude that it was reasonable for Constable Fahy to wait a short time while the interview was completed before leaving the campus... we agree with the District Court Judge that the police acted reasonably and that the detention was not unlawful or arbitrary."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a significant legal issue about the interaction between s 64(2) of the Land Transport Act 1998 and NZBORA. The Court of Appeal clarified that s 64(2) (reasonable compliance) cannot be applied to alleged NZBORA breaches, only to procedural non-compliance with the Land Transport Act itself. The case also involved two separate periods of delay during transport to the testing facility.",
+    "reasoning_summary": "The Court answered the question of law in the appellant's favour, holding that s 64(2) of the Land Transport Act cannot apply to NZBORA breaches. However, applying the correct legal test from Neilsen v Attorney-General, the Court found that neither delay rendered the detention arbitrary under s 22 NZBORA. The first delay (5-10 minutes) was brief and reasonable while parallel inquiries were completed. The second delay (up to 30 minutes) was justified by the need to address an immediate road safety hazard, the officers acted in good faith, and the appellant was not prejudiced. The Court added obiter that even if a breach had been found, the evidence would be admitted under s 30 as exclusion would be disproportionate."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_3_factors.b_nature_of_impropriety.engaged"
+    ],
+    "reviewer_notes": "The Court's discussion of good faith and lack of prejudice occurred in the context of finding no breach, but the Court also stated obiter that these factors would support admission under s 30 if a breach had been found. I have coded factor (b) as engaged based on this, though it is somewhat ambiguous. The s 30 analysis is entirely obiter as the Court found no impropriety.",
+    "processed_date": "2026-07-30T13:37:02.286453",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.72,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:37:02.287275",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 2338,
+          "end_position": 2341,
+          "parsed_value": 2.0,
+          "context": "the Auckland District Court, he contended that on >>>two<<< separate occasions\nduring the assessment procedur"
+        },
+        {
+          "text": "Two",
+          "start_position": 3527,
+          "end_position": 3530,
+          "parsed_value": 2.0,
+          "context": "keys from the ignition and called the police.\n[7]\n>>>Two<<< constables arrived at 5.50 am. One of them spoke "
+        },
+        {
+          "text": "One",
+          "start_position": 3562,
+          "end_position": 3565,
+          "parsed_value": 1.0,
+          "context": "he police.\n[7]\nTwo constables arrived at 5.50 am. >>>One<<< of them spoke to the guard while the other, Const"
+        },
+        {
+          "text": "five",
+          "start_position": 3964,
+          "end_position": 3968,
+          "parsed_value": 5.0,
+          "context": "olice vehicle. There was a delay of approximately\n>>>five<<< to 10 minutes while they waited for the other off"
+        },
+        {
+          "text": "two",
+          "start_position": 5369,
+          "end_position": 5372,
+          "parsed_value": 2.0,
+          "context": "onviction to the High Court on the grounds of the >>>two<<< alleged breaches\nof the Bill of Rights Act.\n[13]\n"
+        },
+        {
+          "text": "two",
+          "start_position": 6702,
+          "end_position": 6705,
+          "parsed_value": 2.0,
+          "context": "ble had exceeded his s 69(1) power in each of the >>>two<<< instances Mr Chadderton complained about.\n[16]\nTh"
+        },
+        {
+          "text": "one",
+          "start_position": 9899,
+          "end_position": 9902,
+          "parsed_value": 1.0,
+          "context": "e invoked. Nor\n(following Birchler) was the issue >>>one<<< of admissibility of unlawfully obtained evidence "
+        },
+        {
+          "text": "two",
+          "start_position": 10333,
+          "end_position": 10336,
+          "parsed_value": 2.0,
+          "context": "ised the absence of any\nexplanation as to why the >>>two<<< constables did not call for backup at the on-ramp"
+        },
+        {
+          "text": "two",
+          "start_position": 12384,
+          "end_position": 12387,
+          "parsed_value": 2.0,
+          "context": "ail.\n[30]\nFor convenience, we again set out those >>>two<<< provisions, as well as s 22 of the Bill of Rights"
+        },
+        {
+          "text": "one",
+          "start_position": 14613,
+          "end_position": 14616,
+          "parsed_value": 1.0,
+          "context": "efendant, that is determinative. The issue is not >>>one<<< of admissibility of evidence and s 30 of the\nEvid"
+        },
+        {
+          "text": "one",
+          "start_position": 14737,
+          "end_position": 14740,
+          "parsed_value": 1.0,
+          "context": "ed.\n[34]\nConversely, in cases such as the present >>>one<<< where a defendant alleges a breach of the Bill of"
+        },
+        {
+          "text": "two",
+          "start_position": 15486,
+          "end_position": 15489,
+          "parsed_value": 2.0,
+          "context": " that those framing the case stated have confused >>>two<<<\nthings. The first is proof of compliance with a n"
+        },
+        {
+          "text": "two",
+          "start_position": 17158,
+          "end_position": 17161,
+          "parsed_value": 2.0,
+          "context": "ched that conclusion, we now turn to consider the >>>two<<< delays in light of the s 22 standard.\nWas Mr Chad"
+        },
+        {
+          "text": "one",
+          "start_position": 18978,
+          "end_position": 18981,
+          "parsed_value": 1.0,
+          "context": "se of his own. 21 Again, the issue will likely be >>>one<<<\nof reasonableness.\n(f)\nThe time reasonably requir"
+        },
+        {
+          "text": "five",
+          "start_position": 19583,
+          "end_position": 19587,
+          "parsed_value": 5.0,
+          "context": "014 WL 5656869\n © Thomson Reuters.\n8\nFirst delay: >>>five<<< to 10 minutes while the security guard was interv"
+        },
+        {
+          "text": "five",
+          "start_position": 19845,
+          "end_position": 19849,
+          "parsed_value": 5.0,
+          "context": "delay transporting him to the policing centre for >>>five<<< to 10\nminutes while they conducted further invest"
+        },
+        {
+          "text": "five",
+          "start_position": 20597,
+          "end_position": 20601,
+          "parsed_value": 5.0,
+          "context": " the car.\n[45]\nHowever, in our view, the delay of >>>five<<< to 10 minutes was unobjectionable. In terms of th"
+        },
+        {
+          "text": "two",
+          "start_position": 20772,
+          "end_position": 20775,
+          "parsed_value": 2.0,
+          "context": "able cause. Having arrived at the university,\nthe >>>two<<< officers undertook parallel enquiries and, by cha"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

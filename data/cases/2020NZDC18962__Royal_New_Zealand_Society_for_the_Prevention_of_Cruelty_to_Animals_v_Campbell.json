@@ -1,0 +1,448 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Royal New Zealand Society for the Prevention of Cruelty to Animals v Campbell",
+    "year": 2020,
+    "citation": "[2020] NZDC 18962",
+    "court": "NZDC",
+    "court_location": "Porirua",
+    "judge_name": "Judge W K Hastings",
+    "counsel_prosecution": "E R Pairman",
+    "counsel_defence": "A Jeffares"
+  },
+  "charges_context": {
+    "nature_of_charges": "Breach of disqualification order under Animal Welfare Act 1999 s 169(3) - exercising authority over a companion animal",
+    "offence_categories": [
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "First instance trial in District Court; admissibility determined as preliminary issue"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Visual identification evidence, hearsay evidence from police database (NIA), and statements obtained without caution",
+    "evidence_categories": [
+      "identification",
+      "statement_confession",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23",
+        "description": "Right to be informed of rights upon arrest or detention - caution not given when suspicion formed",
+        "quote": "This evidence was obtained in breach of rule 2 of the Chief Justice's Practice Note on Police Questioning because he was not cautioned, and rule 5 because no record of his statements was made, which meant he had no opportunity to correct any errors, add anything further, or to sign it. This means that this evidence was obtained unfairly. Turning to the balancing exercise in s 30, there is considerable public interest in maintaining compliance with the Practice Note because it safeguards the rights found in ss 23 and 24 of the New Zealand Bill of Rights Act 1990."
+      },
+      {
+        "provision": "s 24",
+        "description": "Right to consult and instruct a lawyer - not afforded when suspicion formed",
+        "quote": "This evidence was obtained in breach of rule 2 of the Chief Justice's Practice Note on Police Questioning because he was not cautioned, and rule 5 because no record of his statements was made, which meant he had no opportunity to correct any errors, add anything further, or to sign it. This means that this evidence was obtained unfairly. Turning to the balancing exercise in s 30, there is considerable public interest in maintaining compliance with the Practice Note because it safeguards the rights found in ss 23 and 24 of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breach of Practice Note on Police Questioning safeguarding rights under ss 23 and 24 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "This evidence was obtained in breach of rule 2 of the Chief Justice's Practice Note on Police Questioning because he was not cautioned, and rule 5 because no record of his statements was made, which meant he had no opportunity to correct any errors, add anything further, or to sign it. This means that this evidence was obtained unfairly.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "there is considerable public interest in maintaining compliance with the Practice Note because it safeguards the rights found in ss 23 and 24 of the New Zealand Bill of Rights Act 1990",
+      "note": "Court emphasized public interest in maintaining compliance with Practice Note safeguarding NZBORA rights"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_admission",
+      "quote": "I have no evidence that this departure from the Practice Note was done in bad faith. It is best characterised as careless.",
+      "note": "Court found impropriety was careless rather than deliberate or in bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The evidence itself is fairly equivocal: not denying something and not being confused are as consistent with having nothing to deny or be confused about as with an attempt to conceal; a person who is subject to a disqualification would likely know that saying it was a neighbour's dog is no defence to charge of breaching a disqualification by 'exercising authority over any companion animal', which means the statement is also consistent with the person having no disqualification; and overhearing something discretely said to another person raises issues of reliability.",
+      "note": "Court found evidence equivocal and raised reliability concerns"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The seriousness of this offence is relatively low.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was an alternative investigatory technique available - questioning in compliance with the Practice Note.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Considerable public interest in maintaining compliance with Practice Note safeguarding NZBORA rights, though impropriety was careless rather than deliberate",
+      "quote": "there is considerable public interest in maintaining compliance with the Practice Note because it safeguards the rights found in ss 23 and 24 of the New Zealand Bill of Rights Act 1990. I have no evidence that this departure from the Practice Note was done in bad faith. It is best characterised as careless."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Taking all of these matters into account, I determine that exclusion of the evidence obtained in breach of the Practice Note is proportionate to the impropriety and takes proper account of the need for an effective and credible system of justice."
+    },
+    "note": "Court conducted full balancing exercise weighing all s 30(3) factors and concluded exclusion was proportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Honk Barges Ltd [2018] NZHC 107",
+        "case_name": "R v Honk Barges Ltd",
+        "neutral_citation": "[2018] NZHC 107",
+        "court": "NZHC",
+        "year": 2018
+      },
+      {
+        "verbatim": "R v Graham, CRI-2010-085-2538, 8 July 2011",
+        "case_name": "R v Graham",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Hastie v Police, CRI-2010-409-000222, 9 September 2011",
+        "case_name": "Hastie v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Police v Haunui [2015] NZHC 2456",
+        "case_name": "Police v Haunui",
+        "neutral_citation": "[2015] NZHC 2456",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Eruera v R [2012] NZCA 288",
+        "case_name": "Eruera v R",
+        "neutral_citation": "[2012] NZCA 288",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Wilson v Attorney-General CIV-2008-090-000958, 15 July 2009",
+        "case_name": "Wilson v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Holmes v Police [2012] NZHC 2227",
+        "case_name": "Holmes v Police",
+        "neutral_citation": "[2012] NZHC 2227",
+        "court": "NZHC",
+        "year": 2012
+      },
+      {
+        "verbatim": "Naidu v Police [2013] NZHC 2453",
+        "case_name": "Naidu v Police",
+        "neutral_citation": "[2013] NZHC 2453",
+        "court": "NZHC",
+        "year": 2013
+      },
+      {
+        "verbatim": "Harney v Police",
+        "case_name": "Harney v Police",
+        "neutral_citation": null,
+        "court": "NZSC",
+        "year": null
+      },
+      {
+        "verbatim": "R v Edmonds [2009] NZCA 303",
+        "case_name": "R v Edmonds",
+        "neutral_citation": "[2009] NZCA 303",
+        "court": "NZCA",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "Court applied hearsay evidence principles from Honk Barges, Graham, and Hastie to exclude NIA database evidence. Applied visual identification principles from Harney, Holmes, Naidu, and Edmonds to exclude identification evidence. Applied s 30 balancing principles to exclude statements obtained without caution.",
+    "specific_reasoning": "Court distinguished this case from Holmes and Naidu on identification reliability grounds, finding the circumstances of initial observation less compelling. Court applied Harney principle that only circumstances of identification itself can be considered under s 45(2), not subsequent recognition evidence. Court applied business records hearsay principles requiring identification of information supplier and evidence of reliability."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Hearsay evidence from NIA database (photograph identification and address association)",
+        "admissible": false,
+        "reason": "Inadmissible hearsay - prosecution failed to meet requirements of s 19(1) for business records and s 18(1) for reliability; no evidence supplier was unavailable or that circumstances provided reasonable assurance of reliability; no s 22 notice given",
+        "quote": "For these reasons, I rule Constable O'Hagan's evidence about what he saw on NIA inadmissible for the purpose of establishing the truth of its content, that is that the photograph was correctly identified as a photograph of the defendant, and that the defendant had an association with 19 Te Puke Street."
+      },
+      {
+        "evidence_category": "Visual identification evidence",
+        "admissible": false,
+        "reason": "Prosecution failed to prove beyond reasonable doubt under s 45(2) that circumstances in which identification was made produced reliable identification; initial observation circumstances insufficient; subsequent recognition after 9 months raised contamination concerns",
+        "quote": "I do not think therefore that the prosecution has proven beyond reasonable doubt that the circumstances in which the identification was made have produced a reliable identification, and for this reason the visual identification evidence is ruled inadmissible."
+      },
+      {
+        "evidence_category": "Statements obtained without caution",
+        "admissible": false,
+        "reason": "Evidence improperly obtained in breach of Practice Note on Police Questioning (no caution, no record); exclusion proportionate to impropriety under s 30 balancing exercise",
+        "quote": "Taking all of these matters into account, I determine that exclusion of the evidence obtained in breach of the Practice Note is proportionate to the impropriety and takes proper account of the need for an effective and credible system of justice. This evidence is therefore excluded."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved multiple admissibility issues: hearsay evidence from police database (NIA), visual identification under s 45(2), and statements obtained without caution under s 30. Court excluded all evidence on different grounds. Case also notable for detailed analysis of business records exception to hearsay rule and requirements for admitting police database information.",
+    "reasoning_summary": "Court excluded all prosecution evidence on three separate grounds: (1) NIA database evidence excluded as inadmissible hearsay because prosecution failed to identify information supplier or establish reliability; (2) visual identification evidence excluded because prosecution failed to prove beyond reasonable doubt that circumstances produced reliable identification under s 45(2); (3) statements excluded under s 30 as improperly obtained without caution, with exclusion proportionate given public interest in compliance with Practice Note safeguarding NZBORA rights, equivocal nature of evidence, low seriousness of offence, and availability of alternative investigatory techniques. With all evidence excluded, prosecution could not prove case beyond reasonable doubt and charge was dismissed."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment addressing multiple admissibility issues. S 30 analysis was brief but covered all relevant factors. Court explicitly engaged with weight of impropriety and need for effective and credible justice system. All rulings clearly stated with supporting reasoning.",
+    "processed_date": "2026-07-30T16:41:09.659500",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.85,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:41:09.660217",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1438,
+          "end_position": 1441,
+          "parsed_value": 2.0,
+          "context": "cation.\nThe evidence\n[2]\nThe prosecution produced >>>two<<< witnesses: Constable O'Hagan who purported to ide"
+        },
+        {
+          "text": "five",
+          "start_position": 1931,
+          "end_position": 1935,
+          "parsed_value": 5.0,
+          "context": "t, he saw a man walking a dog on the right, about >>>five<<< or ten\nmetres from 19 Te Puke Street. He said tha"
+        },
+        {
+          "text": "ten",
+          "start_position": 1939,
+          "end_position": 1942,
+          "parsed_value": 10.0,
+          "context": "w a man walking a dog on the right, about five or >>>ten<<<\nmetres from 19 Te Puke Street. He said that when "
+        },
+        {
+          "text": "ten",
+          "start_position": 2604,
+          "end_position": 2607,
+          "parsed_value": 10.0,
+          "context": "ice\nNational Intelligence Application (NIA) about >>>ten<<< minutes later. He said it came up with “a whole l"
+        },
+        {
+          "text": "one",
+          "start_position": 2713,
+          "end_position": 2716,
+          "parsed_value": 1.0,
+          "context": " people and I clicked on I think it was the first >>>one<<<, it was William Campbell.” He said the photo that"
+        },
+        {
+          "text": "Nine",
+          "start_position": 3161,
+          "end_position": 3165,
+          "parsed_value": 9.0,
+          "context": "r, so he contacted the SPCA to let them know.\n[5]\n>>>Nine<<< months later, at 2.25pm on 10 May 2019, Constable"
+        },
+        {
+          "text": "nine",
+          "start_position": 3384,
+          "end_position": 3388,
+          "parsed_value": 9.0,
+          "context": "aid he believed the man\nto be the same man he saw >>>nine<<< months earlier. He said he was “very confident” a"
+        },
+        {
+          "text": "one",
+          "start_position": 5057,
+          "end_position": 5060,
+          "parsed_value": 1.0,
+          "context": "e had\nbreached his disqualification order, but no >>>one<<< answered the door either time. She said she had n"
+        },
+        {
+          "text": "one",
+          "start_position": 10634,
+          "end_position": 10637,
+          "parsed_value": 1.0,
+          "context": "who put the information in question into NIA, but >>>one<<< could infer\nthat input is likely restricted to po"
+        },
+        {
+          "text": "one",
+          "start_position": 10959,
+          "end_position": 10962,
+          "parsed_value": 1.0,
+          "context": "ctive or mundane” detail. It would appear to be a\n>>>one<<<-off entry regarding very specific details of iden"
+        },
+        {
+          "text": "one",
+          "start_position": 11145,
+          "end_position": 11148,
+          "parsed_value": 1.0,
+          "context": "onstable O'Hagan accessed it. The specificity and >>>one<<<-off nature of\nthe entry tend to indicate that the"
+        },
+        {
+          "text": "ten",
+          "start_position": 17438,
+          "end_position": 17441,
+          "parsed_value": 10.0,
+          "context": "t see him go into the house. He then accessed NIA >>>ten<<< minutes later for information\nI have ruled inadmi"
+        },
+        {
+          "text": "three",
+          "start_position": 17754,
+          "end_position": 17759,
+          "parsed_value": 3.0,
+          "context": "e police officer conversed with the defendant for >>>three<<< or four minutes at close quarters\nand was “very c"
+        },
+        {
+          "text": "four",
+          "start_position": 17763,
+          "end_position": 17767,
+          "parsed_value": 4.0,
+          "context": "officer conversed with the defendant for three or >>>four<<< minutes at close quarters\nand was “very confident"
+        },
+        {
+          "text": "two",
+          "start_position": 18037,
+          "end_position": 18040,
+          "parsed_value": 2.0,
+          "context": "e, the police officer spoke with the defendant on >>>two<<< occasions for four\nminutes in total, had a good v"
+        },
+        {
+          "text": "four",
+          "start_position": 18055,
+          "end_position": 18059,
+          "parsed_value": 4.0,
+          "context": "cer spoke with the defendant on two occasions for >>>four<<<\nminutes in total, had a good view of the defendan"
+        },
+        {
+          "text": "Two",
+          "start_position": 18383,
+          "end_position": 18386,
+          "parsed_value": 2.0,
+          "context": "urrounding the initial observations\nin this case. >>>Two<<< months later, the police officer accessed a photo"
+        },
+        {
+          "text": "two",
+          "start_position": 18661,
+          "end_position": 18664,
+          "parsed_value": 2.0,
+          "context": "dant as the person to whom the officer had spoken >>>two<<< months earlier. There\nwas no discussion of the ad"
+        },
+        {
+          "text": "two",
+          "start_position": 19214,
+          "end_position": 19217,
+          "parsed_value": 2.0,
+          "context": "ircumstance in which NIA information\nwas accessed >>>two<<< months later and on which no issue of inadmissibi"
+        },
+        {
+          "text": "nine",
+          "start_position": 21064,
+          "end_position": 21068,
+          "parsed_value": 9.0,
+          "context": "Hagan's evidence that he recognised\nthe defendant >>>nine<<< months later as a circumstance that contributes t"
+        },
+        {
+          "text": "two",
+          "start_position": 21188,
+          "end_position": 21191,
+          "parsed_value": 2.0,
+          "context": " the identification.\nI am reluctant to do so, for >>>two<<< reasons. The first is the reason given by the Sup"
+        },
+        {
+          "text": "nine",
+          "start_position": 21560,
+          "end_position": 21564,
+          "parsed_value": 9.0,
+          "context": "said that he recognised the man as the man he saw >>>nine<<< months\nearlier, and that he was “very confident” "
+        },
+        {
+          "text": "one",
+          "start_position": 21814,
+          "end_position": 21817,
+          "parsed_value": 1.0,
+          "context": "h confidence\nis a factor that is to be treated as >>>one<<< of the circumstances that must be considered unde"
+        },
+        {
+          "text": "nine",
+          "start_position": 22412,
+          "end_position": 22416,
+          "parsed_value": 9.0,
+          "context": "n he saw 10\nminutes earlier, followed by a gap of >>>nine<<< months, and then by Constable O'Hagan's recogniti"
+        },
+        {
+          "text": "nine",
+          "start_position": 22551,
+          "end_position": 22555,
+          "parsed_value": 9.0,
+          "context": " was the man he saw at the initial identification >>>nine<<< months earlier.\n\nRoyal New Zealand Society for th"
+        },
+        {
+          "text": "nine",
+          "start_position": 22798,
+          "end_position": 22802,
+          "parsed_value": 9.0,
+          "context": "s and Mahoney: 16 the subsequent recognition\ncame >>>nine<<< months later; the subsequent expression of confid"
+        },
+        {
+          "text": "nine",
+          "start_position": 23060,
+          "end_position": 23064,
+          "parsed_value": 9.0,
+          "context": "k of contamination that brings into doubt whether >>>nine<<< months later the constable recognised\nthe man he "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Wang",
+    "year": 2007,
+    "citation": "[2007] NZCA 371",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Chambers J, Randerson J, John Hansen J",
+    "counsel_prosecution": "J C Gordon and J C L Dixon",
+    "counsel_defence": "J Haigh QC and P F Wicks"
+  },
+  "charges_context": {
+    "nature_of_charges": "Kidnapping and murder of Biao Wan",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against High Court ruling by Winkelmann J that statements made to police were admissible"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Two videotaped interviews (18 and 19 April 2006) and written statement taken by police",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23",
+        "description": "Appellant argued statements obtained in breach of s 23 NZBORA, but court found no breach as appellant was not detained when statements made",
+        "quote": "We uphold Winkelmann J's finding that the police did not breach Mr Wang's rights under s 23 of the Bill of Rights. He was not under detention during the making of either video statement or the written statement."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court found s 23 was not triggered because appellant was not detained at the relevant times"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "We uphold Winkelmann J's finding that the police did not breach Mr Wang's rights under s 23 of the Bill of Rights. He was not under detention during the making of either video statement or the written statement... We are satisfied all three statements were fairly obtained. It follows the judge was right to rule these statements admissible.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach of rights occurred, so did not assess importance or seriousness of intrusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety occurred"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court did not reach s 30(2)(b) balancing as it found no impropriety under s 30(2)(a)"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [],
+    "precedent_application": "No precedents cited in the judgment",
+    "specific_reasoning": "Court applied statutory framework of Evidence Act 2006 s 30 and NZBORA s 23, focusing on factual determination of whether appellant was detained"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "First videotaped interview (18 April 2006)",
+        "admissible": true,
+        "reason": "Not improperly obtained - appellant not detained and statements fairly obtained",
+        "quote": "The appellant's videotaped interview undertaken on 18 April 2006 (videotapes and transcript)"
+      },
+      {
+        "evidence_category": "Second videotaped interview (19 April 2006)",
+        "admissible": true,
+        "reason": "Not improperly obtained - appellant not detained and statements fairly obtained",
+        "quote": "The appellant's videotaped interview undertaken on 19 April 2006 (videotapes and transcript)"
+      },
+      {
+        "evidence_category": "Written statement of 18 April 2006 (exhibit 4)",
+        "admissible": true,
+        "reason": "Not improperly obtained - appellant not detained and statements fairly obtained",
+        "quote": "The print-out of the appellant's written statement of 18 April 2006 (exhibit 4), including the appellant's signed acknowledgement of it"
+      },
+      {
+        "evidence_category": "Oral evidence from Detective Bailey re 19 April statement",
+        "admissible": true,
+        "reason": "Not improperly obtained - appellant not detained and statements fairly obtained",
+        "quote": "Evidence from Detective Bailey as to what the appellant told him during the taking of the appellant's statement between 9 am and 1.10 pm on 19 April 2006"
+      },
+      {
+        "evidence_category": "Written statement of 18-19 April 2006 (exhibit 6) as exhibit",
+        "admissible": false,
+        "reason": "Admissibility to be resolved at trial - depends on whether appellant could see screen during typing and whether print-out unchanged",
+        "quote": "The admissibility of the print-out of the appellant's written statement of 18-19 April 2006 (exhibit 6) as an exhibit is to be resolved at trial, if necessary. (The appellant's signed acknowledgement of that print-out is not, however, under any circumstances admissible.)"
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved detailed factual analysis of whether appellant was detained at various points over two days of police questioning. Court examined multiple potential detention start points. Appellant's status changed from suspect to potential Crown witness and back to suspect during the investigation. Court emphasized appellant's voluntary cooperation throughout.",
+    "reasoning_summary": "Court of Appeal dismissed appeal, finding no breach of s 23 NZBORA because appellant was not detained when making statements. Court conducted detailed factual analysis of four potential detention start points proposed by defence counsel, rejecting all. Found appellant voluntarily cooperated throughout, was repeatedly advised of rights (eight times over two days), and statements were fairly obtained. Court distinguished between what constitutes 'best practice' and what constitutes unfair obtaining of evidence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "outcome.admissibility_rulings[4].admissible"
+    ],
+    "reviewer_notes": "The ruling on exhibit 6 (written statement 18-19 April) was left to be determined at trial, so coded as inadmissible pending that determination. The signed acknowledgement of exhibit 6 was definitively ruled inadmissible. Court did not engage with s 30(3) factors as it found no impropriety under s 30(2)(a).",
+    "processed_date": "2026-07-30T10:16:25.100036",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.49,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:16:25.100439",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 3623,
+          "end_position": 3626,
+          "parsed_value": 2.0,
+          "context": "d a search warrant on Mr Wang's apartment. He and >>>two<<< friends, Zheng Li and Lianda Yin, were\npresent. D"
+        },
+        {
+          "text": "one",
+          "start_position": 3699,
+          "end_position": 3702,
+          "parsed_value": 1.0,
+          "context": "Lianda Yin, were\npresent. Detective Wayne Bailey, >>>one<<< of the police officers executing the warrant, had"
+        },
+        {
+          "text": "two",
+          "start_position": 4039,
+          "end_position": 4042,
+          "parsed_value": 2.0,
+          "context": " and the next day. During that time, Mr\nWang gave >>>two<<< videotaped statements, the first on 18 April, the"
+        },
+        {
+          "text": "two",
+          "start_position": 4512,
+          "end_position": 4515,
+          "parsed_value": 2.0,
+          "context": "statement. The written statement came between the >>>two<<< video statements. Following\nthe second videotaped"
+        },
+        {
+          "text": "two",
+          "start_position": 5539,
+          "end_position": 5542,
+          "parsed_value": 2.0,
+          "context": " of the Evidence Act 2006. The argument is put on >>>two<<< bases.\n\nR v Wang, [2007] NZCA 371 (2007)\n2007 WL "
+        },
+        {
+          "text": "four",
+          "start_position": 7313,
+          "end_position": 7317,
+          "parsed_value": 4.0,
+          "context": "erted Mr Wang's detention commenced. He suggested\n>>>four<<< possible start points. Before discussing each of "
+        },
+        {
+          "text": "two",
+          "start_position": 7432,
+          "end_position": 7435,
+          "parsed_value": 2.0,
+          "context": " give a brief timeline of crucial events\nover the >>>two<<< days with which we are concerned. This timeline c"
+        },
+        {
+          "text": "one",
+          "start_position": 9225,
+          "end_position": 9228,
+          "parsed_value": 1.0,
+          "context": "s submission is that Mr Wang's detention began at >>>one<<< of the following times.\n(a)\nAt 3.54 pm on 18 Apri"
+        },
+        {
+          "text": "four",
+          "start_position": 9750,
+          "end_position": 9754,
+          "parsed_value": 4.0,
+          "context": "conclude Mr Wang was not detained at any of these >>>four<<< starting\npoints.\n3.54 pm on 18 April\n[14]\nWe do n"
+        },
+        {
+          "text": "one",
+          "start_position": 16451,
+          "end_position": 16454,
+          "parsed_value": 1.0,
+          "context": "ng pause, Mr Wang answered, “Yes, I know. Jim was >>>one<<<, Li Zheng, and Max.”\nDetective Bailey said, “Why "
+        },
+        {
+          "text": "eight",
+          "start_position": 19687,
+          "end_position": 19692,
+          "parsed_value": 8.0,
+          "context": "r Wang had been given his rights on no fewer than >>>eight<<< occasions over the two days. At\nno stage did he i"
+        },
+        {
+          "text": "two",
+          "start_position": 19712,
+          "end_position": 19715,
+          "parsed_value": 2.0,
+          "context": " rights on no fewer than eight occasions over the >>>two<<< days. At\nno stage did he indicate he was unwillin"
+        },
+        {
+          "text": "twelve",
+          "start_position": 20469,
+          "end_position": 20475,
+          "parsed_value": 12.0,
+          "context": "Mr Haigh, in his written submissions, referred to >>>twelve<<< “facts” said to show “that the video interviews\nw"
+        },
+        {
+          "text": "three",
+          "start_position": 20564,
+          "end_position": 20569,
+          "parsed_value": 3.0,
+          "context": "nterviews\nwere unfairly obtained”. Of those, only >>>three<<< have any relevance, however, to the first video i"
+        },
+        {
+          "text": "four",
+          "start_position": 21260,
+          "end_position": 21264,
+          "parsed_value": 4.0,
+          "context": " Wang had a lunch break of almost an hour.\nOn the >>>four<<< occasions videotapes were changed, Mr Wang had th"
+        },
+        {
+          "text": "one",
+          "start_position": 23197,
+          "end_position": 23200,
+          "parsed_value": 1.0,
+          "context": "taken. A computer was required for taking\nit, and >>>one<<< was free in the typists' area at the time.\n[37]\nM"
+        },
+        {
+          "text": "three",
+          "start_position": 25020,
+          "end_position": 25025,
+          "parsed_value": 3.0,
+          "context": " in force at that time.\n[40]\nWe are satisfied all >>>three<<< statements were fairly obtained. It follows the j"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

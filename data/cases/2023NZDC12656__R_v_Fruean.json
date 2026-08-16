@@ -1,0 +1,351 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Fruean",
+    "year": 2023,
+    "citation": "[2023] NZDC 12656",
+    "court": "NZDC",
+    "court_location": "Whanganui",
+    "judge_name": "Judge J M Marinovich",
+    "counsel_prosecution": "J Harvey",
+    "counsel_defence": "M Jaquiery"
+  },
+  "charges_context": {
+    "nature_of_charges": "18 charges of obtaining by deception and using a document",
+    "offence_categories": [
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility ruling on statements made to police"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Two statements made by defendant to police following arrest",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(4)(a)",
+        "description": "Right to refrain from making any statement and to be informed of that right",
+        "quote": "Ms Jaquiery submitted that the defendant had exercised her right and asked for legal advice and invoked her right to silence, but the police officer breached that right by asking further questions."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The defendant understood her rights when they were given to her on two occasions. Her knowledge and understanding is evidenced by the fact she exercised her right to speak with a lawyer."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "Given the circumstances in which the question was asked; a degree of vulnerability of the defendant at that particular phase of the constable's interaction, the lapse in time since the caution and interview, and the manner of the double-barrelled question, I find on the balance of probabilities the statement was obtained improperly by the constable.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court did not expressly discuss the importance of the right or seriousness of intrusion in the s 30(3)(a) sense"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "I do not believe the constable has done this on purpose or in bad faith. His evidence came across as sincere and honest.",
+      "note": "Court found no bad faith or deliberate breach"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": null,
+      "quote": "I have considered whether there are alternative remedies to exclusion of the evidence that can adequately provide redress to the defendant. However, given the question is double-barrelled which in itself is unfair with respect to the answer it elicits, and the context in which the statement was given by the defendant, I have determined the only appropriate remedy is exclusion.",
+      "note": "Court considered alternative remedies but found none adequate; this factor therefore ultimately favoured exclusion"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Circumstances in which the question was asked - after interview phase completed, while processing bail",
+        "direction": "favours_exclusion",
+        "quote": "my concern with this second statement is the constable has initiated questioning about core allegations, in an environment and at a time, when the interviewing phase of his interaction with the defendant had been completed. She had signed his notebook and he was in the process of bailing the defendant."
+      },
+      {
+        "description": "Degree of vulnerability of defendant at that particular phase",
+        "direction": "favours_exclusion",
+        "quote": "Given the circumstances in which the question was asked; a degree of vulnerability of the defendant at that particular phase of the constable's interaction, the lapse in time since the caution and interview, and the manner of the double-barrelled question, I find on the balance of probabilities the statement was obtained improperly by the constable."
+      },
+      {
+        "description": "Lapse in time since caution and interview",
+        "direction": "favours_exclusion",
+        "quote": "Given the circumstances in which the question was asked; a degree of vulnerability of the defendant at that particular phase of the constable's interaction, the lapse in time since the caution and interview, and the manner of the double-barrelled question, I find on the balance of probabilities the statement was obtained improperly by the constable."
+      },
+      {
+        "description": "Manner of the double-barrelled question and unfairness of answer it elicits",
+        "direction": "favours_exclusion",
+        "quote": "given the question is double-barrelled which in itself is unfair with respect to the answer it elicits, and the context in which the statement was given by the defendant, I have determined the only appropriate remedy is exclusion."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court did not expressly invoke the s 30(2)(b) balancing language but proceeded directly to exclusion based on unfairness and lack of adequate alternative remedies"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Perry [2016] NZSC 102",
+        "case_name": "R v Perry",
+        "neutral_citation": "[2016] NZSC 102",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Guivali v R",
+        "case_name": "Guivali v R",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      },
+      {
+        "verbatim": "R v Kumar [2015] NZSC 124, [2016] 1 NZLR 204",
+        "case_name": "R v Kumar",
+        "neutral_citation": "[2015] NZSC 124",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Waipuka v R [2012] NZCA 526",
+        "case_name": "Waipuka v R",
+        "neutral_citation": "[2012] NZCA 526",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Hughes [2007] NZCA 38, [2007] NZFLR 719",
+        "case_name": "R v Hughes",
+        "neutral_citation": "[2007] NZCA 38",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Lisiate v R [2011] NZCA 170",
+        "case_name": "Lisiate v R",
+        "neutral_citation": "[2011] NZCA 170",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "Te Moananui v R [2010] NZCA 515",
+        "case_name": "Te Moananui v R",
+        "neutral_citation": "[2010] NZCA 515",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Ormsby CA493/04, 8 April 2005",
+        "case_name": "R v Ormsby",
+        "neutral_citation": "CA493/04",
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Falala [2013] NZHC 1737",
+        "case_name": "R v Falala",
+        "neutral_citation": "[2013] NZHC 1737",
+        "court": "NZHC",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Mitchell CA160/05, 31 August 2005",
+        "case_name": "R v Mitchell",
+        "neutral_citation": "CA160/05",
+        "court": "NZCA",
+        "year": 2005
+      }
+    ],
+    "precedent_application": "Court applied principles from Perry, Waipuka, Lisiate, Te Moananui and Ormsby regarding the right to silence and continued questioning after assertion of that right. Court distinguished cases where prolonged questioning crossed the line (Falala, Mitchell) from cases where limited questioning after assertion of right to silence was permissible.",
+    "specific_reasoning": "Court applied the contextual factors from Waipuka and Te Moananui/Ormsby to determine whether continued questioning was improper. For the first statement, the court found the defendant voluntarily waived her right to silence by making a spontaneous unprompted statement. For the second statement, the court found the questioning improper based on the circumstances (post-interview, during bail processing), vulnerability, time lapse, and manner of questioning (double-barrelled question about core allegations)."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "First statement about paying Tutai back",
+        "admissible": true,
+        "reason": "Voluntary waiver of right to silence; spontaneous unprompted statement made with full knowledge of rights; no bad faith or impropriety by police",
+        "quote": "I find there to be no bad faith on the part of the constable. The defendant's rights were not breached, she waived her right to silence and the first statement made by her has been properly obtained and is admissible."
+      },
+      {
+        "evidence_category": "Second statement ('Just me') made during bail processing",
+        "admissible": false,
+        "reason": "Improperly obtained due to circumstances of questioning (post-interview, during bail processing), vulnerability, time lapse, and unfair double-barrelled question; no adequate alternative remedy to exclusion",
+        "quote": "Given the circumstances in which the question was asked; a degree of vulnerability of the defendant at that particular phase of the constable's interaction, the lapse in time since the caution and interview, and the manner of the double-barrelled question, I find on the balance of probabilities the statement was obtained improperly by the constable... I have determined the only appropriate remedy is exclusion. The second statement is inadmissible."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved questioning at two distinct phases: formal interview phase (where first statement was made spontaneously after assertion of right to silence) and bail processing phase (where second statement was elicited by double-barrelled question about core allegations). Court found the shift in context from interview to administrative processing significant to the impropriety finding.",
+    "reasoning_summary": "Court found first statement admissible as a voluntary waiver of the right to silence - defendant understood her rights, exercised them by consulting lawyer, then spontaneously made statement without prompting. Second statement excluded as improperly obtained - questioning occurred after interview phase concluded, during bail processing, involved double-barrelled question about core allegations, and was unfair in the answer it elicited. Court found no bad faith by officer but determined exclusion was the only adequate remedy given the unfairness of the questioning."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The court's treatment of s 30(3)(f) alternative remedies is somewhat unusual - the court considered whether alternative remedies existed but found none adequate, ultimately favouring exclusion. This has been coded as the factor being engaged and initially favouring admission (court considered alternatives) but the note clarifies it ultimately supported exclusion. The court did not expressly invoke the s 30(2)(b) balancing language but proceeded directly to exclusion based on unfairness.",
+    "processed_date": "2026-07-30T19:32:01.515570",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 2,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.64,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:32:01.516424",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1982,
+          "end_position": 1985,
+          "parsed_value": 1.0,
+          "context": " for this account produced. The defendant was the >>>one<<< who set the pin for this account in the bank.\n[4]"
+        },
+        {
+          "text": "Twenty",
+          "start_position": 2202,
+          "end_position": 2208,
+          "parsed_value": 20.0,
+          "context": "r the victim's name, attached to his new account. >>>Twenty<<< thousand dollars was\nadvanced to the victim's acc"
+        },
+        {
+          "text": "thousand",
+          "start_position": 2209,
+          "end_position": 2217,
+          "parsed_value": 1000.0,
+          "context": "ictim's name, attached to his new account. Twenty >>>thousand<<< dollars was\nadvanced to the victim's account that"
+        },
+        {
+          "text": "one",
+          "start_position": 7445,
+          "end_position": 7448,
+          "parsed_value": 1.0,
+          "context": "contacted a lawyer, that a list was provided, and >>>one<<< was selected.\nFollowing this the defendant advise"
+        },
+        {
+          "text": "twenty",
+          "start_position": 7968,
+          "end_position": 7974,
+          "parsed_value": 20.0,
+          "context": "t\ndue to her having lived in New Zealand for over >>>twenty<<< years. Her evidence was that she felt scared\nwhen"
+        },
+        {
+          "text": "two",
+          "start_position": 8575,
+          "end_position": 8578,
+          "parsed_value": 2.0,
+          "context": "nt had the services\nof an interpreter. Apart from >>>two<<< or three occasions, the defendant was able to ans"
+        },
+        {
+          "text": "three",
+          "start_position": 8582,
+          "end_position": 8587,
+          "parsed_value": 3.0,
+          "context": "the services\nof an interpreter. Apart from two or >>>three<<< occasions, the defendant was able to answer every"
+        },
+        {
+          "text": "two",
+          "start_position": 14298,
+          "end_position": 14301,
+          "parsed_value": 2.0,
+          "context": "d not asserted a wish to remain silent and was in >>>two<<< minds about whether or\nnot to say anything furthe"
+        },
+        {
+          "text": "two",
+          "start_position": 14379,
+          "end_position": 14382,
+          "parsed_value": 2.0,
+          "context": "to say anything further.\n[38]\nAlthough there were >>>two<<< dissenting judgments, all Judges agreed it was no"
+        },
+        {
+          "text": "two",
+          "start_position": 14745,
+          "end_position": 14748,
+          "parsed_value": 2.0,
+          "context": "e to Mr Perry making a full statement whereas the >>>two<<< dissenting Judges\nconsidered his advice was a maj"
+        },
+        {
+          "text": "nine",
+          "start_position": 18942,
+          "end_position": 18946,
+          "parsed_value": 9.0,
+          "context": " the interviewing detective persisted on at least >>>nine<<< occasions. 15 The interview was\nruled inadmissibl"
+        },
+        {
+          "text": "two",
+          "start_position": 19879,
+          "end_position": 19882,
+          "parsed_value": 2.0,
+          "context": "erstood her rights when they were given to her on >>>two<<<\noccasions. Her knowledge and understanding is evi"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

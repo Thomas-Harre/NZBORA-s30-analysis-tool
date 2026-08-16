@@ -1,0 +1,670 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Greater Wellington Regional Council v Page",
+    "year": 2021,
+    "citation": "[2021] NZDC 16019",
+    "court": "NZDC",
+    "court_location": "Wellington",
+    "judge_name": "Judge B P Dwyer",
+    "counsel_prosecution": "A Britton and J Garden for the Prosecutor",
+    "counsel_defence": "self-represented"
+  },
+  "charges_context": {
+    "nature_of_charges": "Resource Management Act 1991 offences relating to use of land, discharge of contaminants, deposition on riverbeds, taking of water, and contravention of abatement notices and enforcement orders",
+    "offence_categories": [
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Trial proceeding with s 30 Evidence Act application regarding search warrant execution"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidence obtained during search warrant execution on 1 May 2020, including observations and photographs by Council officers",
+    "evidence_categories": [
+      "documentary",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure of property",
+        "quote": "The Prosecutor acknowledged that the right breached in this instance is the right to be secure against unreasonable search or seizure of property which is a significant right."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The starting point for my consideration must be the principle that any improper intrusion onto private property is ipso facto, a serious matter."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "In paragraph 45 of its closing submissions the Council acknowledged that Mr Luty saw Mr Page on site during the search and therefore should have provided him with an entire copy of the search warrant. It acknowledged that on that basis any evidence obtained in the course of an execution of a search warrant was obtained improperly.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The Prosecutor acknowledged that the right breached in this instance is the right to be secure against unreasonable search or seizure of property which is a significant right. The Prosecutor submitted that the extent of intrusion was not grave as it was not into or near a dwelling house or in a particularly private area and that the search covered open ground much of it visible from a public road.",
+      "note": "Court tempered the seriousness by noting: Mr Luty advised Mr Page of intention to search and Mr Page said 'fine'; search was similar to searches council officers may undertake without warrant; search did not intrude into dwelling house"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "Mr Luty had misunderstood the advice given by the District Court officer issuing the warrant as to what was required to be served. I accept this was an honest misunderstanding... I find that Mr Luty's failure to serve the correct documents regarding the search warrant was not deliberate. Nor was the failure reckless or in bad faith.",
+      "note": "Court found good faith throughout Mr Luty's dealings with defendants"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained during the search of 1 May 2020 (namely that of Messrs Luty and Spearpoint) is reliable and probative. It is vital evidence in respect of the charges pertaining to that period and further to that, vital insofar as Mr Spearpoint's wetland assessment is concerned. Significantly, there was little dispute as to the matters of evidence obtained during the course of the search.",
+      "note": "Court noted Mr Page's own evidence confirmed many of the factual observations"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I concur with the Prosecutor's contention that … 'considering the scale of the offending alleged, its relative severity in terms of environmental effects on the natural wetlands on the Property, and its persistence over time, the Council submits that overall it can be classified as serious offending in its type'.",
+      "note": "Court emphasized s 6(a) RMA recognizes preservation of wetlands as matter of national importance; seepage wetlands are rare and threatened ecosystems"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "limited",
+      "quote": "I conclude that the extent of impropriety was limited and that any such impropriety is considerably outweighed by the nature and quality of the evidence obtained and the seriousness of the alleged offending."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted explicit balancing: limited impropriety vs. reliable/probative evidence and serious offending involving matters of national importance"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Waikato Regional Council v Hillside Limited DC Te Awamutu CRI-2008-019-500880, 20 July 2009",
+        "case_name": "Waikato Regional Council v Hillside Limited",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Greater Wellington Regional Council v CPB HEB Joint Venture [2021] NZDC 12513",
+        "case_name": "Greater Wellington Regional Council v CPB HEB Joint Venture",
+        "neutral_citation": "[2021] NZDC 12513",
+        "court": "NZDC",
+        "year": 2021
+      },
+      {
+        "verbatim": "West Coast Regional Council v CMR Mining [2021] NZDC 11533",
+        "case_name": "West Coast Regional Council v CMR Mining",
+        "neutral_citation": "[2021] NZDC 11533",
+        "court": "NZDC",
+        "year": 2021
+      },
+      {
+        "verbatim": "Gu v Auckland Council",
+        "case_name": "Gu v Auckland Council",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      }
+    ],
+    "precedent_application": "Court applied Hillside definition of 'permits' to establish Ms Crosbie's liability. Court cited sediment cases to support judicial notice of sediment as contaminant. Court distinguished Gu v Auckland Council on facts regarding permitting liability.",
+    "specific_reasoning": "In Hillside, Judge Newhook identified that 'permits' encompasses: providing/affording opportunity; allowing acts/omissions; acquiescence; abstinence from prevention; tolerating. Court found Ms Crosbie's conduct fell within all these concepts."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence obtained during 1 May 2020 search warrant execution",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to the impropriety - limited impropriety (honest misunderstanding, not deliberate/reckless/bad faith) considerably outweighed by reliable and probative nature of evidence and seriousness of offending involving matters of national importance",
+        "quote": "I conclude that the extent of impropriety was limited and that any such impropriety is considerably outweighed by the nature and quality of the evidence obtained and the seriousness of the alleged offending. I conclude that exclusion of the evidence would be disproportionate to the impropriety. The evidence obtained is to be admitted accordingly."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Resource Management Act prosecution involving wetland protection; search warrant served incorrectly under Search and Surveillance Act 2012 s 131(1)(b) - notice of search provided instead of copy of warrant, and served 3 hours after entry rather than before or on initial entry; defendants self-represented and raised multiple defences including wetland definitions, service issues, and Stock Exclusion Regulations 2020",
+    "reasoning_summary": "Court found evidence improperly obtained due to breach of s 131(1)(b) S&SA but admitted it after s 30 balancing. Key factors: (1) impropriety was honest misunderstanding, not deliberate/reckless/bad faith; (2) intrusion tempered by Mr Page's consent ('fine'), similarity to warrantless council inspections, and non-intrusion into dwelling; (3) evidence highly reliable, probative, and vital to case; (4) offending serious given national importance of wetland preservation and rarity of seepage wetlands. Court found limited impropriety considerably outweighed by evidence quality and offence seriousness, making exclusion disproportionate. All 35 charges found proven beyond reasonable doubt."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very detailed judgment with explicit s 30 analysis. Court clearly engaged factors (a), (b), (c), and (d) but did not discuss (e), (f), (g), or (h). The 'effective and credible system of justice' limb of s 30(2)(b) was not expressly invoked, though the court did emphasize the seriousness of the offending and national importance of wetland protection. Confidence high due to explicit findings and reasoning throughout.",
+    "processed_date": "2026-07-30T17:03:02.677935",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.79,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[3].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:03:02.678653",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "Thirty",
+          "start_position": 4709,
+          "end_position": 4715,
+          "parsed_value": 30.0,
+          "context": "n established on the Property for many years.\n[6]\n>>>Thirty<<< four of the offences are alleged to have taken pl"
+        },
+        {
+          "text": "four",
+          "start_position": 4716,
+          "end_position": 4720,
+          "parsed_value": 4.0,
+          "context": "lished on the Property for many years.\n[6]\nThirty >>>four<<< of the offences are alleged to have taken place o"
+        },
+        {
+          "text": "four",
+          "start_position": 5516,
+          "end_position": 5520,
+          "parsed_value": 4.0,
+          "context": "arch 2021.\nThe witnesses\n[8]\nThe Court heard from >>>four<<< witnesses for the Council and two for the Defenda"
+        },
+        {
+          "text": "two",
+          "start_position": 5551,
+          "end_position": 5554,
+          "parsed_value": 2.0,
+          "context": "urt heard from four witnesses for the Council and >>>two<<< for the Defendants.\n[9]\nJames Calvin Luty was the"
+        },
+        {
+          "text": "six",
+          "start_position": 7738,
+          "end_position": 7741,
+          "parsed_value": 6.0,
+          "context": "nce working in terrestrial ecology. Over\nthe past >>>six<<< years his work has focused heavily on wetland eco"
+        },
+        {
+          "text": "three",
+          "start_position": 9341,
+          "end_position": 9346,
+          "parsed_value": 3.0,
+          "context": "9]\nDr Conwell gave evidence as to the analysis of >>>three<<< water samples taken near to or in the WWDF\nby Mr "
+        },
+        {
+          "text": "six",
+          "start_position": 12458,
+          "end_position": 12461,
+          "parsed_value": 6.0,
+          "context": "dual charges.\n[25]\nIt was the Council's case that >>>six<<< wet areas on the Property constituted “natural we"
+        },
+        {
+          "text": "two",
+          "start_position": 16402,
+          "end_position": 16405,
+          "parsed_value": 2.0,
+          "context": "2021)\n2021 WL 4355677\n © Thomson Reuters.\n7\nThese >>>two<<< wetlands are not natural wetlands.\n15)\nWetland 3C"
+        },
+        {
+          "text": "four",
+          "start_position": 19284,
+          "end_position": 19288,
+          "parsed_value": 4.0,
+          "context": "rd.”\n[29]\nMr Spearpoint concluded that there were >>>four<<< significant natural wetlands (as defined in pNRP)"
+        },
+        {
+          "text": "two",
+          "start_position": 19356,
+          "end_position": 19359,
+          "parsed_value": 2.0,
+          "context": "al wetlands (as defined in pNRP) on the\nProperty, >>>two<<< of which were made up of “wetland complexes” cont"
+        },
+        {
+          "text": "one",
+          "start_position": 19426,
+          "end_position": 19429,
+          "parsed_value": 1.0,
+          "context": "de up of “wetland complexes” containing more than >>>one<<< individual\nwetland, making up the six wetlands id"
+        },
+        {
+          "text": "six",
+          "start_position": 19464,
+          "end_position": 19467,
+          "parsed_value": 6.0,
+          "context": "g more than one individual\nwetland, making up the >>>six<<< wetlands identified by him. 3 In addition to the "
+        },
+        {
+          "text": "two",
+          "start_position": 25245,
+          "end_position": 25248,
+          "parsed_value": 2.0,
+          "context": " Wetland A/Wetland 3A in his Report as comprising >>>two<<< parts fed\nby numerous seepage points which were s"
+        },
+        {
+          "text": "two",
+          "start_position": 25340,
+          "end_position": 25343,
+          "parsed_value": 2.0,
+          "context": "h were separated by a historical bund between the >>>two<<<. He calculated\nthe combined area of wetland to be"
+        },
+        {
+          "text": "two",
+          "start_position": 26376,
+          "end_position": 26379,
+          "parsed_value": 2.0,
+          "context": "the wetland has been bulldozed across and exposed >>>two<<< seeps (Appendix 6; Figures\n21 and 22). Both seeps"
+        },
+        {
+          "text": "two",
+          "start_position": 29681,
+          "end_position": 29684,
+          "parsed_value": 2.0,
+          "context": "e Clarkson method.\n[45]\nMr Page accepted that the >>>two<<< upper branches of the wetland identified by Mr Sp"
+        },
+        {
+          "text": "One",
+          "start_position": 33667,
+          "end_position": 33670,
+          "parsed_value": 1.0,
+          "context": "catchment to the other wetlands under discussion. >>>One<<< side\nof the wetland abuts an embankment and culve"
+        },
+        {
+          "text": "two",
+          "start_position": 40222,
+          "end_position": 40225,
+          "parsed_value": 2.0,
+          "context": "avy pugging at times.\nAs at August 5 2020, in the >>>two<<< catchments on the Property, parts of Wetlands 1, "
+        },
+        {
+          "text": "two",
+          "start_position": 41546,
+          "end_position": 41549,
+          "parsed_value": 2.0,
+          "context": "nd area and the area\ninfilled. Wetland 3B has had >>>two<<< stock water takes installed and major infilling o"
+        },
+        {
+          "text": "two",
+          "start_position": 42036,
+          "end_position": 42039,
+          "parsed_value": 2.0,
+          "context": "e Muapoko stream at the start\nof Anlaby road. The >>>two<<< catchments form roughly a third of the Anlaby roa"
+        },
+        {
+          "text": "two",
+          "start_position": 49857,
+          "end_position": 49860,
+          "parsed_value": 2.0,
+          "context": "he saw cattle unattended\non that day and produced >>>two<<< videos.\n81.\nMr Page accepted that a photo taken b"
+        },
+        {
+          "text": "two",
+          "start_position": 50268,
+          "end_position": 50271,
+          "parsed_value": 2.0,
+          "context": "he\nsaw cattle unattended on that day and produced >>>two<<< videos.\n\nGreater Wellington Regional Council v Pa"
+        },
+        {
+          "text": "five",
+          "start_position": 50799,
+          "end_position": 50803,
+          "parsed_value": 5.0,
+          "context": "and. Charge 31 alleges earthworks\noccurred within >>>five<<< metres of a wetland. Charge 32 alleges earthworks"
+        },
+        {
+          "text": "five",
+          "start_position": 55541,
+          "end_position": 55545,
+          "parsed_value": 5.0,
+          "context": " August 2020 Mr Page\nengaged in earthworks within >>>five<<< metres of the Lower Wetland. Mr Luty\ngave evidenc"
+        },
+        {
+          "text": "five",
+          "start_position": 55868,
+          "end_position": 55872,
+          "parsed_value": 5.0,
+          "context": "hworks in question, but\nsuggested they were ‘over >>>five<<< metres above the stormwater/stock pond’.\n98.\nThe "
+        },
+        {
+          "text": "five",
+          "start_position": 56084,
+          "end_position": 56088,
+          "parsed_value": 5.0,
+          "context": "y close to the Lower Wetland\nand certainly within >>>five<<< metres of the wetland. It follows that Charge 31\n"
+        },
+        {
+          "text": "one",
+          "start_position": 60048,
+          "end_position": 60051,
+          "parsed_value": 1.0,
+          "context": " and the\nphotograph on page 13 indicate that only >>>one<<< cut was visible. Considering\nno other tyre marks "
+        },
+        {
+          "text": "one",
+          "start_position": 60639,
+          "end_position": 60642,
+          "parsed_value": 1.0,
+          "context": "Page must have been responsible for\nthe cut as no->>>one<<< else has undertaken works on the Property. It fol"
+        },
+        {
+          "text": "one",
+          "start_position": 65016,
+          "end_position": 65019,
+          "parsed_value": 1.0,
+          "context": "ailed to take preventive steps, the offence being >>>one<<< of strict\nliability.\n124.\n‘Contaminant’ has a sim"
+        },
+        {
+          "text": "two",
+          "start_position": 71709,
+          "end_position": 71712,
+          "parsed_value": 2.0,
+          "context": " of the tree to effect a crossing. Mr Luty played >>>two<<< videos (produced\nas exhibit 8) in which the strea"
+        },
+        {
+          "text": "one",
+          "start_position": 71894,
+          "end_position": 71897,
+          "parsed_value": 1.0,
+          "context": "look for a culvert, it doesn't look\nlike there is >>>one<<<.’ The sound of a significant amount of running wa"
+        },
+        {
+          "text": "five",
+          "start_position": 72300,
+          "end_position": 72304,
+          "parsed_value": 5.0,
+          "context": "y down and I don't know how far down, it could\nbe >>>five<<< metres, 10 metres down, I don't know. It just tra"
+        },
+        {
+          "text": "five",
+          "start_position": 72785,
+          "end_position": 72789,
+          "parsed_value": 5.0,
+          "context": " sound\ncomes from water tracking underneath rocks >>>five<<< or 10 metres below the\nsurface is not credible co"
+        },
+        {
+          "text": "five",
+          "start_position": 73055,
+          "end_position": 73059,
+          "parsed_value": 5.0,
+          "context": "ion of how a culvert was present if\nthe water was >>>five<<< or 10 metres underground.\n141.\nThe Court can also"
+        },
+        {
+          "text": "one",
+          "start_position": 74413,
+          "end_position": 74416,
+          "parsed_value": 1.0,
+          "context": "ed regional\nplan for the same region (if there is >>>one<<<), or a resource\nconsent; or\n(b)\nin the case of fr"
+        },
+        {
+          "text": "one",
+          "start_position": 75907,
+          "end_position": 75910,
+          "parsed_value": 1.0,
+          "context": "arch 2020 and 7 April\n2020 Mr Page took water via >>>one<<< of two water takes in or within 50 metres\nof Gull"
+        },
+        {
+          "text": "two",
+          "start_position": 75914,
+          "end_position": 75917,
+          "parsed_value": 2.0,
+          "context": "20 and 7 April\n2020 Mr Page took water via one of >>>two<<< water takes in or within 50 metres\nof Gully Wetla"
+        },
+        {
+          "text": "one",
+          "start_position": 75975,
+          "end_position": 75978,
+          "parsed_value": 1.0,
+          "context": "akes in or within 50 metres\nof Gully Wetland B to >>>one<<< of two stock troughs in Gully Wetland B. Mr\n\nGrea"
+        },
+        {
+          "text": "two",
+          "start_position": 75982,
+          "end_position": 75985,
+          "parsed_value": 2.0,
+          "context": " or within 50 metres\nof Gully Wetland B to one of >>>two<<< stock troughs in Gully Wetland B. Mr\n\nGreater Wel"
+        },
+        {
+          "text": "two",
+          "start_position": 76219,
+          "end_position": 76222,
+          "parsed_value": 2.0,
+          "context": "ng the Property on 7 April 2020 he\nidentified the >>>two<<< water takes in different gully heads feeding wate"
+        },
+        {
+          "text": "two",
+          "start_position": 76298,
+          "end_position": 76301,
+          "parsed_value": 2.0,
+          "context": "gully heads feeding water via\nblack pipes down to >>>two<<< different water troughs installed in Gully Wetlan"
+        },
+        {
+          "text": "five",
+          "start_position": 76580,
+          "end_position": 76584,
+          "parsed_value": 5.0,
+          "context": "d that the\ntakes were ‘only operational for about >>>five<<< days and then it didn't — it kept\nblocking up so "
+        },
+        {
+          "text": "three",
+          "start_position": 76845,
+          "end_position": 76850,
+          "parsed_value": 3.0,
+          "context": "ouncil in which he said: ‘I have also\ntapped into >>>three<<< separate underground water sources that feed\na st"
+        },
+        {
+          "text": "two",
+          "start_position": 76919,
+          "end_position": 76922,
+          "parsed_value": 2.0,
+          "context": "nd water sources that feed\na stock water tank and >>>two<<< separate water troughs’. When it\nwas put to Mr Pa"
+        },
+        {
+          "text": "two",
+          "start_position": 85535,
+          "end_position": 85538,
+          "parsed_value": 2.0,
+          "context": "on:\n…\n“161.\nMr Luty's evidence was that he served >>>two<<< abatement notices on each of the\ndefendants which"
+        },
+        {
+          "text": "two",
+          "start_position": 86196,
+          "end_position": 86199,
+          "parsed_value": 2.0,
+          "context": "liar with from previous\ncorrespondence and posted >>>two<<< copies to their address of 21 Grand Poppa\nWay, Ot"
+        },
+        {
+          "text": "two",
+          "start_position": 91581,
+          "end_position": 91584,
+          "parsed_value": 2.0,
+          "context": "he saw cattle unattended on that day and produced\n>>>two<<< videos.\n178.\nMr Page accepted that a photo in Mr "
+        },
+        {
+          "text": "two",
+          "start_position": 92095,
+          "end_position": 92098,
+          "parsed_value": 2.0,
+          "context": "he saw cattle unattended on that day and produced\n>>>two<<< videos.\n180.\nMr Page accepted that a photo taken "
+        },
+        {
+          "text": "five",
+          "start_position": 92435,
+          "end_position": 92439,
+          "parsed_value": 5.0,
+          "context": "e 33 alleges Mr Page engaged in earthworks within >>>five<<< metres of the\nLower Wetland in breach of abatemen"
+        },
+        {
+          "text": "five",
+          "start_position": 92917,
+          "end_position": 92921,
+          "parsed_value": 5.0,
+          "context": "hworks in question, but suggested they were ‘over\n>>>five<<< metres above the stormwater/stock pond’. For the "
+        },
+        {
+          "text": "five",
+          "start_position": 93042,
+          "end_position": 93046,
+          "parsed_value": 5.0,
+          "context": "\nthe Court can be sure the earthworks were within >>>five<<< metres of the Lower\nWetland. It follows that Char"
+        },
+        {
+          "text": "one",
+          "start_position": 94001,
+          "end_position": 94004,
+          "parsed_value": 1.0,
+          "context": "es 1—34.\nMs Crosbie's liability requires proof of >>>one<<< further element, namely that she\npermitted Mr Pag"
+        },
+        {
+          "text": "two",
+          "start_position": 107505,
+          "end_position": 107508,
+          "parsed_value": 2.0,
+          "context": "RC abatement notices are invalid and unlawful for >>>two<<< reasons:\n\nGreater Wellington Regional Council v P"
+        },
+        {
+          "text": "two",
+          "start_position": 110869,
+          "end_position": 110872,
+          "parsed_value": 2.0,
+          "context": "he abatement notices are invalid and unlawful for\n>>>two<<< reasons:\n“•\nFirstly that posting to a letterbox w"
+        },
+        {
+          "text": "two",
+          "start_position": 111738,
+          "end_position": 111741,
+          "parsed_value": 2.0,
+          "context": "es is concerned, Mr Luty testified that he served >>>two<<< abatement\nnotices on each of the Defendants on 24"
+        },
+        {
+          "text": "three",
+          "start_position": 127196,
+          "end_position": 127201,
+          "parsed_value": 3.0,
+          "context": "n this case that proposition might be tempered by >>>three<<< riders:\n“•\nMr Luty had met the obligations contai"
+        },
+        {
+          "text": "one",
+          "start_position": 133806,
+          "end_position": 133809,
+          "parsed_value": 1.0,
+          "context": "t time. What is not disputed is that Mr Lowe\nleft >>>one<<< copy each of the interim enforcement order for Ms"
+        },
+        {
+          "text": "two",
+          "start_position": 140664,
+          "end_position": 140667,
+          "parsed_value": 2.0,
+          "context": "\nI agree with the matters identified in the first >>>two<<< bullet points in the paragraph above. I note that"
+        },
+        {
+          "text": "two",
+          "start_position": 141070,
+          "end_position": 141073,
+          "parsed_value": 2.0,
+          "context": "\n[103]\nThere needs to be a caveat as to the final >>>two<<< aspects identified by the Council, namely that th"
+        },
+        {
+          "text": "one",
+          "start_position": 147444,
+          "end_position": 147447,
+          "parsed_value": 1.0,
+          "context": "ed regional plan for the same region (if there is >>>one<<<), or a resource\nconsent.”\n[113]\nIn order to estab"
+        },
+        {
+          "text": "one",
+          "start_position": 151483,
+          "end_position": 151486,
+          "parsed_value": 1.0,
+          "context": "ed regional plan for the same\nregion (if there is >>>one<<<), or a resource consent.”\nThis provision requires"
+        },
+        {
+          "text": "one",
+          "start_position": 155618,
+          "end_position": 155621,
+          "parsed_value": 1.0,
+          "context": "ed regional plan for the same region\n(if there is >>>one<<<), or a resource consent; or\n(b)\nin the case of fr"
+        },
+        {
+          "text": "two",
+          "start_position": 156286,
+          "end_position": 156289,
+          "parsed_value": 2.0,
+          "context": "tually existed.\n[127]\nCharges 24 and 25 relate to >>>two<<< water takes within 50 metres of Gully Wetland B t"
+        },
+        {
+          "text": "two",
+          "start_position": 156397,
+          "end_position": 156400,
+          "parsed_value": 2.0,
+          "context": "troughs. Mr\nLuty testified that he identified the >>>two<<< water takes on 7 April 2020 feeding water to two "
+        },
+        {
+          "text": "two",
+          "start_position": 156446,
+          "end_position": 156449,
+          "parsed_value": 2.0,
+          "context": " two water takes on 7 April 2020 feeding water to >>>two<<< different water\ntroughs installed in Gully Wetlan"
+        },
+        {
+          "text": "one",
+          "start_position": 157430,
+          "end_position": 157433,
+          "parsed_value": 1.0,
+          "context": "]\nMr Page's defence to this charge appeared to be >>>one<<< of confusion and obfuscation. He acknowledged\ntha"
+        },
+        {
+          "text": "two",
+          "start_position": 164968,
+          "end_position": 164971,
+          "parsed_value": 2.0,
+          "context": "as not required\nto comply with it. He is wrong in >>>two<<< respects in that regard:\n“•\nFirstly, the easement"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

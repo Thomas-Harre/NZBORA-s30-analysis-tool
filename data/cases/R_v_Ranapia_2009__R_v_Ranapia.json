@@ -1,0 +1,624 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Ranapia",
+    "year": 2009,
+    "citation": "HC Whangarei CRI-2008-088-4443, 8 July 2009",
+    "court": "NZHC",
+    "court_location": "Whangarei",
+    "judge_name": "Allan J",
+    "counsel_prosecution": "M Smith and B O'Connor for Crown; Crown Solicitor Whangarei",
+    "counsel_defence": "A Fairley and N S Leader for Ranapia; Thomson Wilson, PO Box 1042, Whangarei"
+  },
+  "charges_context": {
+    "nature_of_charges": "One count of murder and two counts of threatening to do grievous bodily harm",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial application pursuant to s 344A of the Crimes Act 1961"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Videotaped police interview with accused",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "At that point, as Mr Smith accepts, the police had an obligation to endeavour to arrange legal advice."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The police were bound to implement Mr Ranapia's request for a lawyer following his confession; however, the subsequent waiver of the right to legal advice was informed and genuine."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "But what occurred next had very little to do with organising legal advice. Rather, DC Kemp while purporting to revise what Mr Ranapia had already disclosed, simply continued the interview for several minutes... The police must not endeavour to elicit any further information from a suspect, once a request for a lawyer has been made, until legal advice has been provided or there has been a subsequent waiver.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The right to counsel is one of the most fundamental rights in the Bill of Rights, perhaps best shown by the fact that the right is manifested in no less than three subsections of the Bill of Rights: ss 23(1)(b), 24(c), and 24(f). Its importance has been emphasised in numerous decisions of this Court",
+      "note": "Court quoted from R v Harder regarding the fundamental importance of the right to counsel"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "DC Kemp explained in evidence (and there was some support for this from other police witnesses) that he understood that there was no objection in law to limited further questioning aimed at tidying up the loose ends of the statement already made, even where there had been a request for legal advice.",
+      "note": "The impropriety was based on mistaken understanding of the law from internal police training advice, not deliberate or reckless conduct"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "It would be artificial to exclude that passage, which for the most part contains routine material save for one or two new details that are replicated later in the statement.",
+      "note": "The improperly obtained portion was brief and largely duplicative of other admissible evidence"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Subsequent valid waiver of right to counsel",
+        "direction": "favours_admission",
+        "quote": "However, in my opinion the subsequent waiver of the right to legal advice was genuine. It was explicit, and repeated a few moments later. Mr Ranapia, who was not unversed in criminal procedures, plainly decided that he wished to make a statement without legal advice, at least in part because he wanted to unburden himself about what had occurred."
+      },
+      {
+        "description": "Accused's coherence and composure during interview",
+        "direction": "favours_admission",
+        "quote": "Throughout the interview, Mr Ranapia was coherent and, while emotional, not distressed. To a number of questions he gave extended answers that tended to suggest that he wished to get things off his chest."
+      },
+      {
+        "description": "Limited scope of improperly obtained evidence",
+        "direction": "favours_admission",
+        "quote": "That leaves the short passage in the interview that fell between the time of the initial request for legal advice and the subsequent waiver. It would be artificial to exclude that passage, which for the most part contains routine material save for one or two new details that are replicated later in the statement."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court applied s 30 to the brief improperly obtained passage, finding exclusion would be disproportionate, but admitted the bulk of the interview on the basis of valid waiver"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Harder (2004) 21 CRNZ 255 at [44]",
+        "case_name": "R v Harder",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528 at 531",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Taylor [1993] 1 NZLR 647",
+        "case_name": "R v Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Wallace [2007] NZCA 265",
+        "case_name": "R v Wallace",
+        "neutral_citation": "[2007] NZCA 265",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Tawhiti [1993] 3 NZLR 594",
+        "case_name": "R v Tawhiti",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Witoko HC ROT CIR 2007-063-5128 3 March 2009",
+        "case_name": "R v Witoko",
+        "neutral_citation": "HC ROT CIR 2007-063-5128",
+        "court": "NZHC",
+        "year": 2009
+      },
+      {
+        "verbatim": "MoT v Noort [1992] 3 NZLR 260; (1992) 8 CRNZ 114 (CA)",
+        "case_name": "MoT v Noort",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Kirifi [1992] 2 NZLR 8; (1991) 7 CRNZ 427 (CA)",
+        "case_name": "R v Kirifi",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Butcher [1992] 2 NZLR 257; (1991) 7 CRNZ 407 (CA)",
+        "case_name": "R v Butcher",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "Rae v Police [2000] 3 NZLR 452; (2000) 18 CRNZ 182 (CA)",
+        "case_name": "Rae v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "Drew v A-G [2002] 1 NZLR 58; (2001) 18 CRNZ 465 (CA)",
+        "case_name": "Drew v A-G",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v W [1995] 1 NZLR 548 at 555",
+        "case_name": "R v W",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Anderson CA144/01 1 August 2001",
+        "case_name": "R v Anderson",
+        "neutral_citation": "CA144/01",
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "R v S CA323/05 3 November 2005",
+        "case_name": "R v S",
+        "neutral_citation": "CA323/05",
+        "court": "NZCA",
+        "year": 2005
+      }
+    ],
+    "precedent_application": "Court applied R v Taylor principles regarding police obligation not to elicit evidence after request for counsel. Applied R v Harder regarding requirement for unequivocal waiver. Applied R v Wallace regarding assessment of fairness where accused makes subsequent statements after asserting right to silence. Applied R v Tawhiti and R v Witoko regarding scrutiny of waivers of right to counsel.",
+    "specific_reasoning": "Court found that while police breached s 23(1)(b) by continuing to question after initial request for lawyer, the subsequent waiver was unequivocal and informed. Distinguished from Harder where mere talking to police could not constitute waiver. Applied Taylor principle that police must not elicit evidence during period between request for counsel and reasonable opportunity to obtain advice, but found waiver broke that unity of protected period. Applied s 30 to brief improperly obtained passage, finding exclusion disproportionate given limited scope and duplication of content."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Videotaped police interview - portion before initial request for lawyer",
+        "admissible": true,
+        "reason": "Not challenged by defence; obtained before any breach of s 23(1)(b)",
+        "quote": "Mr Fairley does not challenge the admissibility of that part of the videotaped statement that preceded the initial request for a lawyer."
+      },
+      {
+        "evidence_category": "Videotaped police interview - portion between initial request for lawyer and waiver",
+        "admissible": true,
+        "reason": "Although improperly obtained, exclusion would be disproportionate under s 30 given limited scope and duplication",
+        "quote": "Even if technically unlawfully obtained, to exclude the passage concerned would constitute a disproportionate response for the purposes of s 30 of the Evidence Act 2006."
+      },
+      {
+        "evidence_category": "Videotaped police interview - portion after waiver of right to counsel",
+        "admissible": true,
+        "reason": "Valid waiver of right to counsel; waiver was unequivocal, informed and genuine",
+        "quote": "In my opinion that portion of the statement that followed the waiver of the right to counsel is also admissible... the waiver of the right to legal advice was truly voluntary, in my opinion."
+      },
+      {
+        "evidence_category": "References to gang associations and Nathan Fenton",
+        "admissible": false,
+        "reason": "Probative value outweighed by prejudicial effect; excised by consent",
+        "quote": "There was a measure of consent about some of the excisions sought, and in particular those which disclose Mr Ranapia's former gang associations, or his friendship with one Nathan Fenton"
+      },
+      {
+        "evidence_category": "References to PRN (Police record number)",
+        "admissible": false,
+        "reason": "Marginal assistance to prosecution but gravely prejudicial as it discloses criminal record",
+        "quote": "In my view it would not be right to introduce this evidence. It is of marginal assistance to the police but is calculated to gravely prejudice Mr Ranapia in the eyes of the jury."
+      },
+      {
+        "evidence_category": "Portions of Nashon Panui-Smith's video interview",
+        "admissible": false,
+        "reason": "Excised by consent",
+        "quote": "By consent the evidence appearing at pp 14-15 ll 475-540 of Ms Panui-Smith's video interview transcript is to be excised and not given in evidence."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved a genuine waiver of right to counsel shortly after initial request, with court carefully scrutinizing whether waiver was informed and voluntary. Accused was coherent, not unversed in criminal procedures, and appeared to want to unburden himself. Court also dealt with severance application and various prejudice-based excisions from interview transcript.",
+    "reasoning_summary": "Court found police breached s 23(1)(b) by continuing to question accused after he requested a lawyer, but held that the accused subsequently made an unequivocal, informed and genuine waiver of his right to counsel. The brief improperly obtained passage was admitted under s 30 as exclusion would be disproportionate given its limited scope and duplication of content obtained after valid waiver. Various portions of the interview were excised on general prejudice grounds. Application for severance of threatening charges from murder charge was refused as offences were close in time and circumstance."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court's s 30 analysis was brief and focused on proportionality for the limited improperly obtained passage. The bulk of the interview was admitted on basis of valid waiver rather than through s 30 balancing. Court did not expressly engage with most s 30(3) factors, focusing instead on waiver doctrine and the limited nature of the improperly obtained evidence.",
+    "processed_date": "2026-07-30T11:45:48.191586",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.7,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Whangarei CRI-2008-088-4443, 8 July 2009'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:45:48.192690",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 354,
+          "end_position": 357,
+          "parsed_value": 1.0,
+          "context": " exclusion of evidence and for severance; R faced >>>one<<< count of murder\n(count one) and two of threatenin"
+        },
+        {
+          "text": "one",
+          "start_position": 381,
+          "end_position": 384,
+          "parsed_value": 1.0,
+          "context": "for severance; R faced one count of murder\n(count >>>one<<<) and two of threatening to do grievous bodily har"
+        },
+        {
+          "text": "two",
+          "start_position": 390,
+          "end_position": 393,
+          "parsed_value": 2.0,
+          "context": "ance; R faced one count of murder\n(count one) and >>>two<<< of threatening to do grievous bodily harm (counts"
+        },
+        {
+          "text": "two",
+          "start_position": 444,
+          "end_position": 447,
+          "parsed_value": 2.0,
+          "context": "of threatening to do grievous bodily harm (counts >>>two<<< and three); R drinking at home in\ncompany of his "
+        },
+        {
+          "text": "three",
+          "start_position": 452,
+          "end_position": 457,
+          "parsed_value": 3.0,
+          "context": "tening to do grievous bodily harm (counts two and >>>three<<<); R drinking at home in\ncompany of his cousin and"
+        },
+        {
+          "text": "one",
+          "start_position": 2375,
+          "end_position": 2378,
+          "parsed_value": 1.0,
+          "context": "eir prejudicial effect, (c) orders severing count >>>one<<< from counts two and three and directing\nseparate "
+        },
+        {
+          "text": "two",
+          "start_position": 2391,
+          "end_position": 2394,
+          "parsed_value": 2.0,
+          "context": "effect, (c) orders severing count one from counts >>>two<<< and three and directing\nseparate trial on latter "
+        },
+        {
+          "text": "three",
+          "start_position": 2399,
+          "end_position": 2404,
+          "parsed_value": 3.0,
+          "context": "(c) orders severing count one from counts two and >>>three<<< and directing\nseparate trial on latter counts, (d"
+        },
+        {
+          "text": "two",
+          "start_position": 2466,
+          "end_position": 2469,
+          "parsed_value": 2.0,
+          "context": "ng\nseparate trial on latter counts, (d) if counts >>>two<<< and three severed from count one, ruling inadmiss"
+        },
+        {
+          "text": "three",
+          "start_position": 2474,
+          "end_position": 2479,
+          "parsed_value": 3.0,
+          "context": "ate trial on latter counts, (d) if counts two and >>>three<<< severed from count one, ruling inadmissible at tr"
+        },
+        {
+          "text": "one",
+          "start_position": 2499,
+          "end_position": 2502,
+          "parsed_value": 1.0,
+          "context": "s, (d) if counts two and three severed from count >>>one<<<, ruling inadmissible at trial on\ncount one the ev"
+        },
+        {
+          "text": "one",
+          "start_position": 2542,
+          "end_position": 2545,
+          "parsed_value": 1.0,
+          "context": " count one, ruling inadmissible at trial on\ncount >>>one<<< the evidence of two police officers regarding thr"
+        },
+        {
+          "text": "two",
+          "start_position": 2562,
+          "end_position": 2565,
+          "parsed_value": 2.0,
+          "context": "nadmissible at trial on\ncount one the evidence of >>>two<<< police officers regarding threats of sexual assau"
+        },
+        {
+          "text": "one",
+          "start_position": 4069,
+          "end_position": 4072,
+          "parsed_value": 1.0,
+          "context": "commence on 12 October 2009, Mr Ranapia will face >>>one<<< count of murder and\ntwo of threatening to do grie"
+        },
+        {
+          "text": "two",
+          "start_position": 4093,
+          "end_position": 4096,
+          "parsed_value": 2.0,
+          "context": "009, Mr Ranapia will face one count of murder and\n>>>two<<< of threatening to do grievous bodily harm. Pursua"
+        },
+        {
+          "text": "two",
+          "start_position": 4854,
+          "end_position": 4857,
+          "parsed_value": 2.0,
+          "context": "dmissible at the trial on count 1 the\nevidence of >>>two<<< police officers regarding threats of sexual assau"
+        },
+        {
+          "text": "three",
+          "start_position": 5366,
+          "end_position": 5371,
+          "parsed_value": 3.0,
+          "context": "rto known to the accused. During the evening,\nall >>>three<<< travelled to the accused's residence at Mangapai,"
+        },
+        {
+          "text": "two",
+          "start_position": 6829,
+          "end_position": 6832,
+          "parsed_value": 2.0,
+          "context": "ats, including threats of sexual assault, against >>>two<<< police officers, one male and one\nfemale. These t"
+        },
+        {
+          "text": "one",
+          "start_position": 6850,
+          "end_position": 6853,
+          "parsed_value": 1.0,
+          "context": "s of sexual assault, against two police officers, >>>one<<< male and one\nfemale. These threats support counts"
+        },
+        {
+          "text": "one",
+          "start_position": 6863,
+          "end_position": 6866,
+          "parsed_value": 1.0,
+          "context": "ssault, against two police officers, one male and >>>one<<<\nfemale. These threats support counts 2 and 3 in t"
+        },
+        {
+          "text": "one",
+          "start_position": 7521,
+          "end_position": 7524,
+          "parsed_value": 1.0,
+          "context": "t of Appeal said:\n“[44]\n… The right to counsel is >>>one<<< of the most fundamental rights in the Bill of Rig"
+        },
+        {
+          "text": "three",
+          "start_position": 7655,
+          "end_position": 7660,
+          "parsed_value": 3.0,
+          "context": "fact that the right is manifested in no less than >>>three<<<\nsubsections of the Bill of Rights: ss 23(1)(b), 2"
+        },
+        {
+          "text": "one",
+          "start_position": 9274,
+          "end_position": 9277,
+          "parsed_value": 1.0,
+          "context": "which nevertheless has the same effect, is a fine >>>one<<<. It does not have different consequences\nin respe"
+        },
+        {
+          "text": "one",
+          "start_position": 14200,
+          "end_position": 14203,
+          "parsed_value": 1.0,
+          "context": "t intend this list of factors\nto be an exhaustive >>>one<<<.”\n[12]\nThere is of course nothing to prevent an a"
+        },
+        {
+          "text": "five",
+          "start_position": 16061,
+          "end_position": 16065,
+          "parsed_value": 5.0,
+          "context": " I've got work in the morning, gotta pull tits at >>>five<<<, so bro, I don't give\na fuck, come home with me a"
+        },
+        {
+          "text": "one",
+          "start_position": 19913,
+          "end_position": 19916,
+          "parsed_value": 1.0,
+          "context": "ust say to you, you can have a lawyer if you want >>>one<<< and\nI'll organise one for you right now … . Fuck "
+        },
+        {
+          "text": "one",
+          "start_position": 19935,
+          "end_position": 19938,
+          "parsed_value": 1.0,
+          "context": "n have a lawyer if you want one and\nI'll organise >>>one<<< for you right now … . Fuck the lawyer bro, I just"
+        },
+        {
+          "text": "one",
+          "start_position": 20431,
+          "end_position": 20434,
+          "parsed_value": 1.0,
+          "context": "Thomson Reuters.\n7\nOkay then … Can I have another >>>one<<< of those teas please? Yep. … Bro can I get someon"
+        },
+        {
+          "text": "five",
+          "start_position": 20563,
+          "end_position": 20567,
+          "parsed_value": 5.0,
+          "context": "t hurts like a mother fucker aye.\nJust, just hang >>>five<<< mate.\nDC Kemp leaves the room\n… Fuck, fuck, fuck,"
+        },
+        {
+          "text": "one",
+          "start_position": 20869,
+          "end_position": 20872,
+          "parsed_value": 1.0,
+          "context": " property aye … Che bro.\nI think there's a paper, >>>one<<< paper in there … Fucken lucky enough to get that."
+        },
+        {
+          "text": "one",
+          "start_position": 22005,
+          "end_position": 22008,
+          "parsed_value": 1.0,
+          "context": "erview room,, and advised that he would “organise >>>one<<< for you right now”. Mr\nRanapia's immediate respon"
+        },
+        {
+          "text": "two",
+          "start_position": 22314,
+          "end_position": 22317,
+          "parsed_value": 2.0,
+          "context": "pted that response at face value, but a moment or >>>two<<< later returned to the\npoint for the obvious purpo"
+        },
+        {
+          "text": "two",
+          "start_position": 23430,
+          "end_position": 23433,
+          "parsed_value": 2.0,
+          "context": "d to get things off his chest. By way of example, >>>two<<< passages read\nas follows:\n“It started in the kitc"
+        },
+        {
+          "text": "six",
+          "start_position": 24774,
+          "end_position": 24777,
+          "parsed_value": 6.0,
+          "context": ". The first time I've ever had company at home\nin >>>six<<< weeks. You know my cousin's gonna get a hiding. I"
+        },
+        {
+          "text": "six",
+          "start_position": 24869,
+          "end_position": 24872,
+          "parsed_value": 6.0,
+          "context": "iding. It's the first time I've seen my cousin\nin >>>six<<< weeks as well. My cousin's brother's gonna give h"
+        },
+        {
+          "text": "one",
+          "start_position": 25784,
+          "end_position": 25787,
+          "parsed_value": 1.0,
+          "context": "t shit happening on the news, you know, it's just >>>one<<< of those things that you bypass, like\nit's never "
+        },
+        {
+          "text": "ten",
+          "start_position": 26084,
+          "end_position": 26087,
+          "parsed_value": 10.0,
+          "context": "nce or twice aye, doesn't matter if you punch him >>>ten<<< times, if he's dead it's your fault.\nThere's no w"
+        },
+        {
+          "text": "one",
+          "start_position": 30006,
+          "end_position": 30009,
+          "parsed_value": 1.0,
+          "context": " the most part\ncontains routine material save for >>>one<<< or two new details that are replicated later in t"
+        },
+        {
+          "text": "two",
+          "start_position": 30013,
+          "end_position": 30016,
+          "parsed_value": 2.0,
+          "context": "st part\ncontains routine material save for one or >>>two<<< new details that are replicated later in the stat"
+        },
+        {
+          "text": "one",
+          "start_position": 30834,
+          "end_position": 30837,
+          "parsed_value": 1.0,
+          "context": " former\ngang associations, or his friendship with >>>one<<< Nathan Fenton, who was convicted of murdering his"
+        },
+        {
+          "text": "one",
+          "start_position": 31452,
+          "end_position": 31455,
+          "parsed_value": 1.0,
+          "context": "r it. Come on brother, too much, that you,\nyou're >>>one<<< of us. But fuck the gangs, they fuck every other "
+        },
+        {
+          "text": "one",
+          "start_position": 33705,
+          "end_position": 33708,
+          "parsed_value": 1.0,
+          "context": "40 of the Crimes Act 1961, to direct severance of >>>one<<< or more\ncounts in an indictment from the remainde"
+        },
+        {
+          "text": "one",
+          "start_position": 34052,
+          "end_position": 34055,
+          "parsed_value": 1.0,
+          "context": "e not to be tried together, unless evidence as to >>>one<<< is relevant to another, to an extent that its\npro"
+        },
+        {
+          "text": "two",
+          "start_position": 35145,
+          "end_position": 35148,
+          "parsed_value": 2.0,
+          "context": "47]\nThe Crown seeks to join count 1 (murder) with >>>two<<< counts of threatening to cause grievous bodily ha"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

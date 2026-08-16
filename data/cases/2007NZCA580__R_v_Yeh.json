@@ -1,0 +1,348 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Yeh",
+    "year": 2007,
+    "citation": "[2007] NZCA 580",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Hammond J, John Hansen J, Miller J",
+    "counsel_prosecution": "B J Horsley for Crown; Crown Law Office, Wellington",
+    "counsel_defence": "P F Wicks for Respondents Yeh and Zhan; S J Bonnar for Respondent Ren; R M Mansfield for Respondent Wang; S J Lance for Respondent Cheng; Swarbrick Beck, Auckland for Respondent Yeh"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of Class A drug (methamphetamine) for supply, possession of Class C drug (pseudoephedrine) for supply, conspiracy to supply pseudoephedrine, permitting premises to be used for supply, supplying Class A drug, laundering proceeds of drug offence",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "varied",
+    "note": "Crown appeal partially allowed: evidence from car search admitted, evidence from apartment building and apartment excluded"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence including drugs (methamphetamine, pseudoephedrine), drug paraphernalia (pipes, scales, snaplock bags, gloves), cash, cellphones, swipe card, and key",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": null
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Unlawful searches constituting unreasonable search and seizure"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "She categorised the breach as neither minor nor technical... She found the locked door was analogous to a locked garden gate, and the presence of an intercom system was a clear sign that the occupants of the building, collectively and individually, had revoked any implied licence... She concluded there was no implied licence to enter... Entry to Shed 19 was unlawful... She readily concluded that the search of the apartment was unlawful.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "the expectation of privacy of the occupiers of the apartment was high... the nature of the breach, involving an unlawful entry into both the building and the apartment was a very serious intrusion of the accused's privacy... The expectations of privacy within the apartment were obviously high. The search involved a significant intrusion into the privacy of those respondents.",
+      "note": "Court distinguished different levels of privacy expectation: moderate in common areas, higher in lift/floor access, highest in apartment itself"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_exclusion",
+      "quote": "She considered that the overall unlawful entry into Shed 19 as more serious than the unlawful search of the car... she considered a more accurate characterisation was that the officers were over-zealous and allowed their perception of urgency to obscure what were obvious flaws in their course of action... We also concur in her finding that Sergeant O'Neill's belief that there was nothing wrong in entering the building in this manner was perplexing... this was properly characterised as an over-zealous officer allowing his perception of urgency to obscure what were flaws in his course of action.",
+      "note": "Court characterized as over-zealous rather than deliberate or bad faith, but still serious"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "It is accepted the evidence is reliable and crucial",
+      "note": "Engaged only in relation to apartment search"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "In this case the level of offending, from what was found in the search, is low and we do not consider it serious in the Williams sense... Clearly there were stronger public interest factors in relation to this search than that of Mr Ren. The presence of snaplock bags, gloves, scales, cellphones and cash was indicative of commercial operation... the offending is serious.",
+      "note": "Court found offending from Ren search low-level, but apartment search revealed more serious commercial operation. However, even the serious offending did not outweigh the serious breach"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "there was no evidence from the sergeant of efforts made by him to enquire whether or not a search warrant could be obtained as a matter of urgency... The proper course was to use the intercom.",
+      "note": "Court found police should have sought warrant or used intercom"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "She noted the Crown submission of perceived urgency, but considered a more accurate characterisation was that the officers were over-zealous and allowed their perception of urgency to obscure what were obvious flaws in their course of action... it is obvious that the situation could not have been as urgent as Sergeant O'Neill alleges in his evidence. If that was the case he would have tasked other officers to carry out the search of Mr Zhan's apartment, or to go to Shed 19.",
+      "note": "Court rejected urgency claim, finding police actions inconsistent with genuine urgency"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Escalating levels of privacy expectation through use of swipe card at different access points",
+        "direction": "favours_exclusion",
+        "quote": "there was an escalating level of expectation from the use of the swipe card. The lowest level would be the accessing of the foyer. A higher level would apply to the use of the lift, as the swipe card gives only occupants the ability to access their own floor."
+      },
+      {
+        "description": "Police officer's stated lack of reasonable grounds under Misuse of Drugs Act when entering building",
+        "direction": "favours_exclusion",
+        "quote": "the sergeant accepted he had no reasonable grounds to believe in terms of the Misuse of Drugs Act... there was no evidence from the sergeant of efforts made by him to enquire whether or not a search warrant could be obtained as a matter of urgency. In any event he would have faced difficulties obtaining such a warrant based on his own evidence that, even with the information obtained from the search of the vehicle, he did not have reasonable grounds in terms of the Misuse of Drugs Act to carry out a search of the apartment."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Moderately serious for building entry, very serious for apartment entry",
+      "quote": "There was a moderately serious breach in entering the apartment building, escalated by using the swipe card to access the relevant level... the circumstances of the search of the apartment are of a type described by this Court in Williams at [145]... On the application of the necessary balancing factors we concur in the conclusion of Courtney J that the exclusion of the evidence seized in the apartment would not be disproportionate to the very serious breach of rights involved."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court applied Williams balancing test and found exclusion proportionate despite serious offending"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350 at 355 and 356 (CA)",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Taueki [2005] 3 NZLR 372 at para [8]",
+        "case_name": "R v Taueki",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Hjelmstrom (2003) 20 CRNZ 208 (CA) at para [20]",
+        "case_name": "R v Hjelmstrom",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2003
+      }
+    ],
+    "precedent_application": "Court applied Williams balancing test extensively, noting at [47] that 'Courtney J's Williams balancing approach remains the correct way to consider the admissibility of this evidence.' Court also applied Williams guidance on seriousness of offending and circumstances warranting exclusion even for serious crimes.",
+    "specific_reasoning": "Court applied Williams [145] which states that where illegality is serious, privacy interest strong, and no mitigating factors, balancing would normally lead to exclusion even for serious crime, 'almost inevitable where the breach was deliberate, reckless or grossly careless.' Court found these circumstances present. Also clarified Williams [135] on seriousness of offending, noting four-year guideline should not be applied as mathematical formula and drug offences are not victimless crimes."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from search of car (Zhan and Cheng)",
+        "admissible": true,
+        "reason": "Court found reasonable grounds to believe drugs in vehicle when considering all factors cumulatively. Search was lawful.",
+        "quote": "We are quite satisfied, looking at those factors in combination, that there were reasonable grounds to believe. Such a combination of factors was sufficient to give the police 'confidence or faith in' the presence of drugs... In relation to the evidence obtained from the search of the car, leave to appeal is granted, the appeal is allowed, and the evidence is admissible."
+      },
+      {
+        "evidence_category": "Evidence from search of Ren in apartment building common area",
+        "admissible": false,
+        "reason": "Unlawful entry to building, moderately serious breach, low level offending, exclusion not disproportionate",
+        "quote": "Given the seriousness of the breach and the low level of offending we agree with Courtney J that the exclusion of the evidence seized would not be a disproportionate response."
+      },
+      {
+        "evidence_category": "Evidence from search of apartment (Yeh and Wang)",
+        "admissible": false,
+        "reason": "Very serious breach involving unlawful entry to apartment, high privacy expectations, over-zealous policing, exclusion not disproportionate even given serious offending",
+        "quote": "On the application of the necessary balancing factors we concur in the conclusion of Courtney J that the exclusion of the evidence seized in the apartment would not be disproportionate to the very serious breach of rights involved."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved escalating levels of privacy expectation through multiple uses of swipe card (foyer, lift, floor access). Police officer acknowledged he had no reasonable grounds under Misuse of Drugs Act when entering building but proceeded anyway. Court distinguished between cumulative factors establishing reasonable belief for car search versus lack of grounds for building/apartment entry.",
+    "reasoning_summary": "Court of Appeal granted leave and partially allowed Crown appeal. Found that combination of factors gave reasonable grounds for car search, reversing lower court. However, affirmed exclusion of evidence from apartment building and apartment itself. Entry to building using swipe card was unlawful (no implied licence past intercom), creating moderately serious breach escalated by accessing specific floor. Apartment entry was very serious breach with high privacy expectations. Despite serious drug offending, exclusion was proportionate to breaches. Court rejected urgency claims and noted alternative investigatory techniques (warrant, intercom) were available. Applied Williams balancing test throughout."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear judgment with detailed analysis of three separate searches. Court applied Williams extensively and provided clear reasoning for mixed outcome. All key factors well documented with supporting quotes.",
+    "processed_date": "2026-07-30T10:22:54.326594",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.92,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:22:54.327092",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 4672,
+          "end_position": 4677,
+          "parsed_value": 3.0,
+          "context": "61, ruling as inadmissible evidence obtained from >>>three<<< searches conducted on 11 February 2006.\nBackgroun"
+        },
+        {
+          "text": "three",
+          "start_position": 5438,
+          "end_position": 5443,
+          "parsed_value": 3.0,
+          "context": "d opened the passenger door, saying “Go,\ngo.” All >>>three<<< police officers approached the car. Mr Cheng was "
+        },
+        {
+          "text": "five",
+          "start_position": 7103,
+          "end_position": 7107,
+          "parsed_value": 5.0,
+          "context": "a cellphone in the driver's door compartment rang >>>five<<< or\nsix times, which the sergeant suspected was a "
+        },
+        {
+          "text": "six",
+          "start_position": 7111,
+          "end_position": 7114,
+          "parsed_value": 6.0,
+          "context": "one in the driver's door compartment rang five or\n>>>six<<< times, which the sergeant suspected was a pre-arr"
+        },
+        {
+          "text": "five",
+          "start_position": 7766,
+          "end_position": 7770,
+          "parsed_value": 5.0,
+          "context": "r methamphetamine or\npseudoephedrine, and because >>>five<<< or six cellphone calls had gone unanswered he was"
+        },
+        {
+          "text": "six",
+          "start_position": 7774,
+          "end_position": 7777,
+          "parsed_value": 6.0,
+          "context": "phetamine or\npseudoephedrine, and because five or >>>six<<< cellphone calls had gone unanswered he was concer"
+        },
+        {
+          "text": "eight",
+          "start_position": 8900,
+          "end_position": 8905,
+          "parsed_value": 8.0,
+          "context": "nd explained his rights. The search then revealed >>>eight<<<\nsnaplock bags containing pseudoephedrine, unused "
+        },
+        {
+          "text": "three",
+          "start_position": 9578,
+          "end_position": 9583,
+          "parsed_value": 3.0,
+          "context": "h of the master bedroom led to the police finding >>>three<<< snaplock bags containing white crystals,\nplastic "
+        },
+        {
+          "text": "two",
+          "start_position": 10225,
+          "end_position": 10228,
+          "parsed_value": 2.0,
+          "context": "ow pseudoephedrine\nparticles. In the kitchen were >>>two<<< mobile phones, with four more in the dining room."
+        },
+        {
+          "text": "four",
+          "start_position": 10249,
+          "end_position": 10253,
+          "parsed_value": 4.0,
+          "context": "cles. In the kitchen were two mobile phones, with >>>four<<< more in the dining room. Messrs Yeh and\nRen ident"
+        },
+        {
+          "text": "one",
+          "start_position": 10317,
+          "end_position": 10320,
+          "parsed_value": 1.0,
+          "context": "ining room. Messrs Yeh and\nRen identified all but >>>one<<< as belonging to them. Mr Yeh said he lived in the"
+        },
+        {
+          "text": "five",
+          "start_position": 11228,
+          "end_position": 11232,
+          "parsed_value": 5.0,
+          "context": " the search of the vehicle, Courtney J identified >>>five<<< factors that the Crown relied on\ncumulatively to "
+        },
+        {
+          "text": "one",
+          "start_position": 14763,
+          "end_position": 14766,
+          "parsed_value": 1.0,
+          "context": "n apartment 8. She therefore put that evidence to >>>one<<< side in considering whether the police had\nreason"
+        },
+        {
+          "text": "one",
+          "start_position": 15525,
+          "end_position": 15528,
+          "parsed_value": 1.0,
+          "context": "ised the breach in terms of Williams as a serious >>>one<<<, but accepted there was a\nslightly stronger publi"
+        },
+        {
+          "text": "two",
+          "start_position": 26113,
+          "end_position": 26116,
+          "parsed_value": 2.0,
+          "context": "er findings that the evidence obtained from those >>>two<<< searches is\ninadmissible.\n[42]\nAlthough the unlaw"
+        },
+        {
+          "text": "four",
+          "start_position": 34665,
+          "end_position": 34669,
+          "parsed_value": 4.0,
+          "context": "levant accused is likely\nto be in the vicinity of >>>four<<< years' imprisonment and over. This would have to "
+        },
+        {
+          "text": "four",
+          "start_position": 35748,
+          "end_position": 35752,
+          "parsed_value": 4.0,
+          "context": "o attract a sentence of imprisonment of less than >>>four<<< years is not serious. That\nis to overstate the ef"
+        },
+        {
+          "text": "four",
+          "start_position": 36431,
+          "end_position": 36435,
+          "parsed_value": 4.0,
+          "context": "hat has frequently been\ncommented upon. While the >>>four<<<-year period mentioned in Williams is a useful gui"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Collis v Police",
+    "year": 2014,
+    "citation": "[2014] NZHC 3259",
+    "court": "NZHC",
+    "court_location": "Palmerston North",
+    "judge_name": "Dobson J",
+    "counsel_prosecution": "E M FitzHerbert; Crown Solicitor, Palmerston North",
+    "counsel_defence": "self-represented"
+  },
+  "charges_context": {
+    "nature_of_charges": "cultivating cannabis",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "na",
+    "note": "This is an application for leave to appeal to the Court of Appeal concerning disposal of seized property. The underlying criminal proceedings were discontinued after evidence was ruled inadmissible. The District Court and High Court both ruled on the civil disposal application, not on admissibility in criminal proceedings."
+  },
+  "evidence_details": {
+    "type_of_evidence": "cannabis plants, growing tent, hydroponic equipment, fertilisers, publications on growing marijuana",
+    "evidence_categories": [
+      "drugs_physical",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Invalid search warrant due to inadequacy in information about informant identity - material departure from R v Williams guidelines",
+        "quote": "The challenge was upheld on the basis of an inadequacy in the information provided in the application as to the identity of an informant whose information the Police relied on to apply for the warrant. This was treated as a material departure from the guidelines in R v Williams."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The judgment does not characterize this as a NZBORA breach, but rather as a defect in the warrant application process under R v Williams guidelines"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Because the prosecution depended entirely on what had been discovered during the warranted search, the ruling of that evidence as inadmissible pursuant to s 30 of the Evidence Act 2006 led to the Police not continuing with the prosecution.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "The judgment does not discuss the importance of rights or seriousness of intrusion in the context of the s 30 analysis"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "The judgment does not characterize the nature of the impropriety (deliberate, reckless, etc.) in the s 30 analysis"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "This judgment does not contain the s 30 balancing analysis. It references that evidence was ruled inadmissible pursuant to s 30 in an earlier District Court decision (30 September 2013), but does not reproduce or discuss that analysis. The present judgment concerns civil disposal proceedings, not the criminal admissibility determination."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Collis [1992] NZLR 287",
+        "case_name": "R v Collis",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Slater [1997] 1 NZLR 211 (CA)",
+        "case_name": "R v Slater",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "Collis v Police [2014] NZHC 1553",
+        "case_name": "Collis v Police",
+        "neutral_citation": "[2014] NZHC 1553",
+        "court": "NZHC",
+        "year": 2014
+      }
+    ],
+    "precedent_application": "R v Williams was applied to establish the guidelines for warrant applications that were breached. R v Collis (1992) was cited for the principle that property need not be returned where items are the product of illegality and ordering their return would be an affront to the public. R v Slater was cited on the test for leave to appeal.",
+    "specific_reasoning": "The judgment focuses on whether evidence ruled inadmissible in criminal proceedings due to an invalid warrant can be used in civil disposal proceedings. The lower courts distinguished between inadmissibility for criminal prosecution purposes and the ability to rely on the same evidence in civil proceedings for property disposal."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "all evidence from invalid search",
+        "admissible": false,
+        "reason": "Invalid search warrant due to inadequacy in informant identification - material departure from R v Williams guidelines",
+        "quote": "Because the prosecution depended entirely on what had been discovered during the warranted search, the ruling of that evidence as inadmissible pursuant to s 30 of the Evidence Act 2006 led to the Police not continuing with the prosecution."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "This case presents the unusual situation where evidence was ruled inadmissible in criminal proceedings due to an invalid warrant, but the Police sought to rely on the same evidence in civil proceedings for disposal of seized property. The judgment grants leave to appeal on the question of whether evidence ruled inadmissible in criminal proceedings can be used in civil disposal proceedings.",
+    "reasoning_summary": "The District Court ruled the search warrant invalid and excluded all evidence pursuant to s 30 of the Evidence Act 2006, leading to discontinuation of the criminal prosecution. However, in subsequent civil proceedings under s 199 Summary Proceedings Act 1957, both the District Court and High Court allowed the Police to rely on evidence from the invalid search to support disposal of seized items. The applicant sought leave to appeal, arguing the Police should be precluded from relying on evidence from an illegal search in any context. Dobson J granted leave to appeal on the question of whether evidence ruled inadmissible due to warrant invalidity can be used in civil disposal proceedings, noting this raises questions of general public importance."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_3_factors",
+      "s30_2b_balance"
+    ],
+    "reviewer_notes": "This judgment does not contain the actual s 30 analysis - it only references that evidence was ruled inadmissible pursuant to s 30 in an earlier District Court decision dated 30 September 2013. The present judgment is about leave to appeal concerning civil disposal proceedings, not the criminal admissibility determination itself. The s 30 factors are all marked as not engaged because this judgment does not discuss them. The actual s 30 balancing would be found in the 30 September 2013 District Court decision (Police v Collis DC Palmerston North CRI-2012-054-002041), which is not reproduced here.",
+    "processed_date": "2026-07-30T13:51:33.088972",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.56,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[1].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:51:33.089476",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1897,
+          "end_position": 1900,
+          "parsed_value": 1.0,
+          "context": "12 (SSA); however the principle at issue remained >>>one<<< of public\nimportance and a determination was like"
+        },
+        {
+          "text": "eight",
+          "start_position": 4933,
+          "end_position": 4938,
+          "parsed_value": 8.0,
+          "context": "droponic cultivation of cannabis. They also found\n>>>eight<<< cannabis plants growing hydroponically inside the"
+        },
+        {
+          "text": "three",
+          "start_position": 10365,
+          "end_position": 10370,
+          "parsed_value": 3.0,
+          "context": "r Wilkinson-Smith on behalf of Mr Collis advanced >>>three<<< grounds\nfor leave to appeal. They were:\n(a)\nthat "
+        },
+        {
+          "text": "one",
+          "start_position": 11973,
+          "end_position": 11976,
+          "parsed_value": 1.0,
+          "context": "be satisfied that the question of law involved is >>>one<<< which, by reason of its general or public\nimporta"
+        },
+        {
+          "text": "one",
+          "start_position": 14880,
+          "end_position": 14883,
+          "parsed_value": 1.0,
+          "context": "e to the view that the principle at issue remains >>>one<<< of public importance, and that a determination\non"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

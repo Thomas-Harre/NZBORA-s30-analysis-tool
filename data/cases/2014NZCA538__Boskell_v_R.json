@@ -1,0 +1,408 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Boskell v R",
+    "year": 2014,
+    "citation": "[2014] NZCA 538",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Harrison J, Asher J, Lang J",
+    "counsel_prosecution": "L C Preston; Crown Law Office, Wellington",
+    "counsel_defence": "T J Shiels QC and J A Westgate"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against High Court decisions refusing to admit (1) hearsay evidence from co-accused's improperly obtained statement and (2) propensity evidence of co-accused's prior convictions"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Co-accused's statement to undercover police officers and propensity evidence of co-accused's prior convictions",
+    "evidence_categories": [
+      "statement_confession",
+      "other"
+    ],
+    "critical_to_prosecution_case": "no"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23",
+        "description": "Right to silence - co-accused Cummings' statement obtained by police breaching his right to silence",
+        "quote": "Panckhurst J had earlier ruled that the police obtained Mr Cummings' statement improperly by breaching his right to silence under s 23 of the New Zealand Bill of Rights Act 1990 (NZBORA) or acting unfairly."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Panckhurst J found that Mr Cummings' statement was obtained in breach of his right to silence under s 23"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Panckhurst J had earlier ruled that the police obtained Mr Cummings' statement improperly by breaching his right to silence under s 23 of the New Zealand Bill of Rights Act 1990 (NZBORA) or acting unfairly. The Judge then determined that the statement had to be excluded in accordance with s 30 of the Evidence Act 2006",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "admission of Mr Cummings' statement would defeat the statutory purpose of providing rules of evidence which recognise the rights affirmed by the NZBORA. Panckhurst J had found that Mr Cummings' statement was obtained in breach of his right to silence under s 23. Admission of the statement at trial would directly undermine the High Court's express recognition of that right.",
+      "note": "Court of Appeal affirming Panckhurst J's earlier finding regarding breach of s 23 right to silence"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Probative value outweighed by unfair prejudice - s 8 Evidence Act analysis",
+        "direction": "favours_exclusion",
+        "quote": "the likely prejudicial effect on Mr Cummings' defence of admitting his improperly obtained statement will be considerable... The statement does little if anything to advance Mr Boskell's defence but significantly undermines Mr Cummings' available line of defence."
+      },
+      {
+        "description": "Evidence cannot legitimately advance defence",
+        "direction": "favours_exclusion",
+        "quote": "It cannot legitimately advance Mr Boskell's defence that Mr Cummings was responsible for killing Mr McFarlane after Mr Boskell's departure."
+      },
+      {
+        "description": "Co-accused should not benefit from improper police conduct",
+        "direction": "favours_exclusion",
+        "quote": "as a co-accused, Mr Boskell should not gain the benefit of improper conduct by the police"
+      },
+      {
+        "description": "Admission would enable Crown to indirectly rely on excluded evidence contrary to s 31",
+        "direction": "favours_exclusion",
+        "quote": "Ultimately the Crown, which as a result of its own improper conduct is unable to rely on Mr Cummings' statement, would be the primary beneficiary of its admission. Contrary to the prohibition found in s 31, Mr Boskell's circuitous proposal would enable the Crown without attribution to rely on evidence excluded under s 30."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "admission of Mr Cummings' statement would defeat the statutory purpose of providing rules of evidence which recognise the rights affirmed by the NZBORA"
+    },
+    "note": "The Court of Appeal was reviewing Panckhurst J's earlier s 30 exclusion ruling in the context of a co-accused seeking to adduce the same evidence. The Court affirmed exclusion on multiple grounds including s 8 unfair prejudice and s 31 prohibition."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Watson [1999] 3 NZLR 257 (CA)",
+        "case_name": "R v Watson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "Moffat v R [2009] NZCA 437, [2010] 1 NZLR 701",
+        "case_name": "Moffat v R",
+        "neutral_citation": "[2009] NZCA 437",
+        "court": "NZCA",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "Moffat v R was distinguished on the basis that the propensity evidence in that case was relevant to dissociating the appellant from responsibility for fatal blows, whereas in Boskell the evidence could not establish the co-accused's actual participation in the fatal attack and the appellant had already admitted being a primary participant.",
+    "specific_reasoning": "The Court emphasized that Moffat v R was a marginal case where the propensity evidence was 'near the borderline' and 'only just admissible because it barely met the relevant standard'. The Court found the propensity evidence in Boskell fell short of that standard because: (1) there was stronger evidence against Boskell than the circumstantial evidence against Moffat; (2) the propensity evidence did not establish a factual foundation for the co-accused's participation in the fatal attack; and (3) the prejudicial effect clearly outweighed any probative value."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Hearsay statement of co-accused Cummings (improperly obtained)",
+        "admissible": false,
+        "reason": "Evidence had no probative value for defence purposes, would cause considerable prejudice to co-accused, would defeat NZBORA purposes, and would enable Crown to indirectly rely on evidence excluded under s 30 contrary to s 31",
+        "quote": "We also reject Mr Shiels' submission that Mr Boskell will be unable to offer an effective defence unless Mr Cummings' statement is admitted... exclusion of the statement could not compromise Mr Boskell's ability to give evidence in his own defence at trial"
+      },
+      {
+        "evidence_category": "Propensity evidence of co-accused's prior convictions",
+        "admissible": false,
+        "reason": "Evidence not relevant to defence as no factual foundation established for co-accused's participation in fatal attack; probative value outweighed by unfairly prejudicial effect under s 8",
+        "quote": "we consider that the propensity evidence in the present case falls short of that standard... such probative value as the propensity evidence may have is clearly outweighed by the unfairly prejudicial effect that it will have on the proceeding"
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Unusual case where co-accused (Boskell) sought to adduce evidence that had been ruled improperly obtained and excluded under s 30 in relation to another co-accused (Cummings). Court addressed interaction between s 30 exclusion, s 31 prohibition on Crown reliance, s 8 unfair prejudice test, and hearsay admissibility requirements under s 18. Also involved propensity evidence application by co-accused against co-accused.",
+    "reasoning_summary": "The Court of Appeal dismissed both applications. For the hearsay evidence, the Court found: (1) the evidence had minimal or no probative value for Boskell's defence theory; (2) it would cause considerable prejudice to Cummings' defence; (3) admission would defeat NZBORA purposes by undermining the s 23 right to silence; (4) it would enable the Crown to indirectly benefit from evidence excluded under s 30, contrary to s 31; and (5) exclusion would not prevent Boskell from offering an effective defence. For the propensity evidence, the Court found it was not relevant as no factual foundation existed for the co-accused's participation in the fatal attack, and in any event its probative value was outweighed by unfair prejudice under s 8."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case involves a Court of Appeal review of High Court decisions refusing to admit evidence in the context of a co-accused seeking to use another co-accused's improperly obtained statement. The s 30 analysis was conducted by Panckhurst J in an earlier ruling (R v Cummings [2014] NZHC 1025) which is referenced but not reproduced in this judgment. The Court of Appeal's analysis focuses primarily on s 8 unfair prejudice, s 31 prohibition, and NZBORA purposes rather than conducting a fresh s 30 analysis.",
+    "processed_date": "2026-07-30T13:37:59.743296",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.67,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:37:59.744057",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 402,
+          "end_position": 405,
+          "parsed_value": 2.0,
+          "context": "evidential rulings; B\ncharged together with C and >>>two<<< others for murder of M; first application to call"
+        },
+        {
+          "text": "two",
+          "start_position": 3281,
+          "end_position": 3284,
+          "parsed_value": 2.0,
+          "context": "h Court at Dunedin along with Robert Cummings\nand >>>two<<< others for the murder of Justin McFarlane on 11 S"
+        },
+        {
+          "text": "two",
+          "start_position": 3837,
+          "end_position": 3840,
+          "parsed_value": 2.0,
+          "context": "arily because on the eve of trial Mr Boskell made >>>two<<< contested applications\nfor evidential rulings. Th"
+        },
+        {
+          "text": "five",
+          "start_position": 5551,
+          "end_position": 5555,
+          "parsed_value": 5.0,
+          "context": "lication for leave to call evidence at trial from >>>five<<< police officers who participated in obtaining a\n\n"
+        },
+        {
+          "text": "one",
+          "start_position": 6212,
+          "end_position": 6215,
+          "parsed_value": 1.0,
+          "context": "tted to the undercover police officers that early >>>one<<< morning he went\nwith Mr Boskell and his other two"
+        },
+        {
+          "text": "two",
+          "start_position": 6262,
+          "end_position": 6265,
+          "parsed_value": 2.0,
+          "context": "one morning he went\nwith Mr Boskell and his other >>>two<<< co-accused to the isolated farm house then occupi"
+        },
+        {
+          "text": "one",
+          "start_position": 8159,
+          "end_position": 8162,
+          "parsed_value": 1.0,
+          "context": "view Mr Boskell admitted that along with at least >>>one<<< other of his co-accused he assaulted Mr\nMcFarlane"
+        },
+        {
+          "text": "five",
+          "start_position": 8288,
+          "end_position": 8292,
+          "parsed_value": 5.0,
+          "context": "ng his head with a beer bottle and his body about >>>five<<< or six times\nwith a fire poker; and that when he "
+        },
+        {
+          "text": "six",
+          "start_position": 8296,
+          "end_position": 8299,
+          "parsed_value": 6.0,
+          "context": "ead with a beer bottle and his body about five or >>>six<<< times\nwith a fire poker; and that when he left th"
+        },
+        {
+          "text": "two",
+          "start_position": 11489,
+          "end_position": 11492,
+          "parsed_value": 2.0,
+          "context": "ntly seeking to adduce Mr Cummings' statement for >>>two<<< separate purposes which were conflated\nin argumen"
+        },
+        {
+          "text": "One",
+          "start_position": 11545,
+          "end_position": 11548,
+          "parsed_value": 1.0,
+          "context": "parate purposes which were conflated\nin argument. >>>One<<< is the limited purpose of obtaining Mr Cummings' "
+        },
+        {
+          "text": "one",
+          "start_position": 12120,
+          "end_position": 12123,
+          "parsed_value": 1.0,
+          "context": "ribed tapes of Mr Cummings' exchange with “Doug”, >>>one<<< of the undercover officers. By way\nof example:\nCU"
+        },
+        {
+          "text": "one",
+          "start_position": 14381,
+          "end_position": 14384,
+          "parsed_value": 1.0,
+          "context": "gs' verification of his account to the police. On >>>one<<< view they\ncan be read as no more than Mr Cummings"
+        },
+        {
+          "text": "one",
+          "start_position": 14621,
+          "end_position": 14624,
+          "parsed_value": 1.0,
+          "context": "he actually said. But,\nequally arguably, at least >>>one<<< passage could be construed as directly incriminat"
+        },
+        {
+          "text": "one",
+          "start_position": 14790,
+          "end_position": 14793,
+          "parsed_value": 1.0,
+          "context": "ll was there throughout the assault. In answer to >>>one<<< of the\nofficer's assertions that Mr Boskell “wasn"
+        },
+        {
+          "text": "two",
+          "start_position": 15167,
+          "end_position": 15170,
+          "parsed_value": 2.0,
+          "context": "onfirmed that\nhe and Mr Boskell were probably the >>>two<<< most involved in the attack on Mr McFarlane. At o"
+        },
+        {
+          "text": "one",
+          "start_position": 15219,
+          "end_position": 15222,
+          "parsed_value": 1.0,
+          "context": "o most involved in the attack on Mr McFarlane. At >>>one<<< stage\nMr Cummings called Mr Boskell “the murderer"
+        },
+        {
+          "text": "one",
+          "start_position": 16429,
+          "end_position": 16432,
+          "parsed_value": 1.0,
+          "context": "giving details, that he was along with Mr Boskell >>>one<<< of the two principal attackers. But in\ncontradict"
+        },
+        {
+          "text": "two",
+          "start_position": 16440,
+          "end_position": 16443,
+          "parsed_value": 2.0,
+          "context": "ils, that he was along with Mr Boskell one of the >>>two<<< principal attackers. But in\ncontradiction to that"
+        },
+        {
+          "text": "three",
+          "start_position": 20493,
+          "end_position": 20498,
+          "parsed_value": 3.0,
+          "context": "etween 2009 and 2011 Mr Cummings was convicted of >>>three<<< separate violence offences, and in 2013\nwas invol"
+        },
+        {
+          "text": "seven",
+          "start_position": 20629,
+          "end_position": 20634,
+          "parsed_value": 7.0,
+          "context": "ison yard assault. The Crown also led evidence of >>>seven<<<\nseparate incidents of his physical intimidation o"
+        },
+        {
+          "text": "one",
+          "start_position": 20719,
+          "end_position": 20722,
+          "parsed_value": 1.0,
+          "context": " intimidation of people in the Oamaru area in the >>>one<<< month prior\nto Mr McFarlane's death. It asserted "
+        },
+        {
+          "text": "three",
+          "start_position": 20781,
+          "end_position": 20786,
+          "parsed_value": 3.0,
+          "context": "ior\nto Mr McFarlane's death. It asserted that all >>>three<<< sets of evidence showed a disposition to initiate"
+        },
+        {
+          "text": "three",
+          "start_position": 21474,
+          "end_position": 21479,
+          "parsed_value": 3.0,
+          "context": " Cummings, Boskell and\ntheir co-defendants in the >>>three<<< week period leading to Mr McFarlane's death was a"
+        },
+        {
+          "text": "one",
+          "start_position": 23007,
+          "end_position": 23010,
+          "parsed_value": 1.0,
+          "context": "y that the trial Judge erred in refusing leave to >>>one<<<\ndefendant to lead evidence about the criminal con"
+        },
+        {
+          "text": "three",
+          "start_position": 23102,
+          "end_position": 23107,
+          "parsed_value": 3.0,
+          "context": "inal convictions of another defendant. 11 But all >>>three<<< members\nof the Court emphasised that the party se"
+        },
+        {
+          "text": "One",
+          "start_position": 24417,
+          "end_position": 24420,
+          "parsed_value": 1.0,
+          "context": "learly a marginal case in terms of admissibility. >>>One<<< member of the\nCourt dissented on the basis that t"
+        },
+        {
+          "text": "one",
+          "start_position": 24590,
+          "end_position": 24593,
+          "parsed_value": 1.0,
+          "context": "\nrequired to determine relating to Mr Moffat, and >>>one<<< member of the majority observed that the evidence"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

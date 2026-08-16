@@ -1,0 +1,325 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Hodgekinson",
+    "year": 2011,
+    "citation": "DC Auckland CRI-2008-090-3991, 25 August 2011",
+    "court": "NZDC",
+    "court_location": "Auckland",
+    "judge_name": "Judge C J Field",
+    "counsel_prosecution": "S Locke",
+    "counsel_defence": "A Haskett"
+  },
+  "charges_context": {
+    "nature_of_charges": "Cultivation of cannabis, possession of cannabis plant with intention of sale, and selling a Class C controlled drug",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "This is a sentencing decision following guilty pleas. The admissibility issue was determined earlier by Judge Wilson and the Court of Appeal."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Cannabis plants and cash found during unlawful search, and surveillance evidence",
+    "evidence_categories": [
+      "drugs_physical",
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "There is a need to vindicate your right, pursuant to s 21 New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The search was acknowledged to be unlawful and breached s 21 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "There were some 748 cannabis plants found as a result of an unlawful search of the premises... This was acknowledged to be an unlawful search.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "The judgment acknowledges the s 21 breach but does not discuss the importance of the right or seriousness of intrusion in the s 30 context"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "The judgment does not characterize whether the impropriety was deliberate, reckless, or otherwise"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "The judgment discusses the seriousness of offending for sentencing purposes but not as a s 30(3) factor"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": "Sentence reduction",
+      "quote": "Mr Haskett submits that there should be a remedy for this wrongful conduct and that remedy should be reflected in a significant discount by this Court... I come to the view that a significant deduction is warranted and that will be one of six months.",
+      "note": "The court provided a sentence reduction as an alternative remedy to exclusion of evidence"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Delay, stress and cost associated with legal proceedings resulting from unlawful conduct",
+        "direction": "favours_exclusion",
+        "quote": "There is a need, he submits, to recognise the delay, stress and cost associated with the legal proceedings as a result of the unlawful conduct. A reduction would recognise the impact or prejudice that the breach of that section had in respect of the challenge to the admissibility of the surveillance evidence."
+      },
+      {
+        "description": "Deterrence of citizens from challenging unlawful police conduct through financial and personal cost",
+        "direction": "favours_exclusion",
+        "quote": "Counsel submits, with merit in my view, that it is important that a citizen should not be deterred through financial and personal cost of challenging conduct by the police, which is admittedly unlawful."
+      },
+      {
+        "description": "Need to ensure officials act in accordance with established law and not rely on evidential rules in areas of doubt",
+        "direction": "favours_exclusion",
+        "quote": "Officials should act in accordance with established, substantive law and should not be encouraged to rely on evidential rules in areas of doubt."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "This is a sentencing decision. The s 30 balancing was conducted earlier by Judge Wilson and the Court of Appeal. The evidence was admitted. The sentencing judge addressed the unlawful search through a sentence reduction rather than revisiting the admissibility determination."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Terewi [1999] 3 NZLR 62",
+        "case_name": "R v Terewi",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      }
+    ],
+    "precedent_application": "R v Terewi was cited for sentencing purposes to identify the appropriate category of offending and starting point",
+    "specific_reasoning": "The court found the offending fell squarely within category 3 of the categories identified in R v Terewi, warranting a starting point of four years and nine months imprisonment"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Cannabis plants and cash from unlawful search, and surveillance evidence",
+        "admissible": true,
+        "reason": "Evidence was admitted following s 30 balancing by Judge Wilson and Court of Appeal in earlier proceedings",
+        "quote": "the police, apparently then, relying on the balancing exercise required by s 30 Evidence Act 2006, to get in to evidence a material unlawfully obtained."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "This is a sentencing decision following guilty pleas. The s 30 admissibility determination had already been made in earlier proceedings by Judge Wilson and the Court of Appeal. The sentencing judge addressed the unlawful search by granting a six-month sentence reduction as an alternative remedy, recognizing the need to vindicate the defendant's s 21 NZBORA rights and to avoid deterring citizens from challenging unlawful police conduct.",
+    "reasoning_summary": "The court acknowledged the search was unlawful and breached s 21 NZBORA. While the evidence had been admitted following earlier s 30 proceedings, the sentencing judge granted a significant six-month sentence reduction as an alternative remedy. The judge emphasized the importance of not deterring citizens from challenging unlawful police conduct through financial and personal cost, and the need to ensure officials act in accordance with established law rather than relying on evidential rules in areas of doubt. The judge rejected the Crown's submission that no significant deduction should be made, characterizing this as an unusual case that would not open floodgates."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_2b_balance.proportionality_determination",
+      "s30_3_factors engagement generally"
+    ],
+    "reviewer_notes": "This is an unusual case structure - it is a sentencing decision that references earlier s 30 proceedings by Judge Wilson and the Court of Appeal. The sentencing judge does not conduct a full s 30 analysis but addresses the unlawful search through sentence reduction. Most s 30(3) factors are not engaged because this is not the admissibility determination itself. The alternative remedies factor (f) is engaged through the sentence reduction discussion. The 'other factors' capture the policy considerations the judge weighed in deciding to grant the sentence reduction.",
+    "processed_date": "2026-07-30T12:22:53.610063",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.62,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'DC Auckland CRI-2008-090-3991, 25 August 2011'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:22:53.610744",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1061,
+          "end_position": 1064,
+          "parsed_value": 1.0,
+          "context": "n in\nwhich it is said that you were involved with >>>one<<< other. There were two addresses, the subject of p"
+        },
+        {
+          "text": "two",
+          "start_position": 1083,
+          "end_position": 1086,
+          "parsed_value": 2.0,
+          "context": "that you were involved with one other. There were >>>two<<< addresses, the subject of police\nattention. There"
+        },
+        {
+          "text": "one",
+          "start_position": 1626,
+          "end_position": 1629,
+          "parsed_value": 1.0,
+          "context": "999] 3 NZLR 62. The appropriate starting point is\n>>>one<<< of imprisonment for four years and nine months.\n\n"
+        },
+        {
+          "text": "four",
+          "start_position": 1650,
+          "end_position": 1654,
+          "parsed_value": 4.0,
+          "context": "opriate starting point is\none of imprisonment for >>>four<<< years and nine months.\n\nR v Hodgekinson, DC Auckl"
+        },
+        {
+          "text": "nine",
+          "start_position": 1665,
+          "end_position": 1669,
+          "parsed_value": 9.0,
+          "context": "g point is\none of imprisonment for four years and >>>nine<<< months.\n\nR v Hodgekinson, DC Auckland CRI-2008-09"
+        },
+        {
+          "text": "one",
+          "start_position": 2214,
+          "end_position": 2217,
+          "parsed_value": 1.0,
+          "context": ".\n[5]\nThe appropriate starting point therefore is >>>one<<< of four years and nine months, having regard to t"
+        },
+        {
+          "text": "four",
+          "start_position": 2221,
+          "end_position": 2225,
+          "parsed_value": 4.0,
+          "context": "he appropriate starting point therefore is one of >>>four<<< years and nine months, having regard to the\ntotal"
+        },
+        {
+          "text": "nine",
+          "start_position": 2236,
+          "end_position": 2240,
+          "parsed_value": 9.0,
+          "context": "starting point therefore is one of four years and >>>nine<<< months, having regard to the\ntotality of the offe"
+        },
+        {
+          "text": "two",
+          "start_position": 3094,
+          "end_position": 3097,
+          "parsed_value": 2.0,
+          "context": "this offending took place over a period of nearly >>>two<<< years and such an\nallowance must be minimal in th"
+        },
+        {
+          "text": "two",
+          "start_position": 3199,
+          "end_position": 3202,
+          "parsed_value": 2.0,
+          "context": "e circumstances. However, I am prepared to deduct >>>two<<< months for\nyour previous good character.\n[8]\nYou "
+        },
+        {
+          "text": "six",
+          "start_position": 3779,
+          "end_position": 3782,
+          "parsed_value": 6.0,
+          "context": "entence report. I will therefore deduct a\nfurther >>>six<<< months, cumulatively, for those personally mitiga"
+        },
+        {
+          "text": "three",
+          "start_position": 4207,
+          "end_position": 4212,
+          "parsed_value": 3.0,
+          "context": "\nhas impacted on your personal life over the past >>>three<<< years or so. This was acknowledged to be an\nunlaw"
+        },
+        {
+          "text": "one",
+          "start_position": 6350,
+          "end_position": 6353,
+          "parsed_value": 1.0,
+          "context": "gnificant deduction is warranted and that will be >>>one<<< of six months.\nCumulatively then the deductions I"
+        },
+        {
+          "text": "six",
+          "start_position": 6357,
+          "end_position": 6360,
+          "parsed_value": 6.0,
+          "context": "nt deduction is warranted and that will be one of >>>six<<< months.\nCumulatively then the deductions I have m"
+        },
+        {
+          "text": "three",
+          "start_position": 6486,
+          "end_position": 6491,
+          "parsed_value": 3.0,
+          "context": "ting point, amount to 12 months,\nleaving a net of >>>three<<< years and nine months. I will deduct 20 percent f"
+        },
+        {
+          "text": "nine",
+          "start_position": 6502,
+          "end_position": 6506,
+          "parsed_value": 9.0,
+          "context": "nt to 12 months,\nleaving a net of three years and >>>nine<<< months. I will deduct 20 percent for your plea le"
+        },
+        {
+          "text": "three",
+          "start_position": 6581,
+          "end_position": 6586,
+          "parsed_value": 3.0,
+          "context": " percent for your plea leaving an end\nsentence of >>>three<<< years.\n[17]\nIn respect of each count in the indic"
+        },
+        {
+          "text": "three",
+          "start_position": 6702,
+          "end_position": 6707,
+          "parsed_value": 3.0,
+          "context": "you are sentenced to imprisonment for a period of\n>>>three<<< years.\nAll Citations\nDC Auckland CRI-2008-090-399"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

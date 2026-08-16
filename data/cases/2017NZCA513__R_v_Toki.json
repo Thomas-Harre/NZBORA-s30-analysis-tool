@@ -1,0 +1,335 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Toki",
+    "year": 2017,
+    "citation": "[2017] NZCA 513",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Harrison J (Kós J, Harrison J, Gilbert J)",
+    "counsel_prosecution": "C A Brook and R K Thomson; Crown Law Office, Wellington",
+    "counsel_defence": "K H Cook"
+  },
+  "charges_context": {
+    "nature_of_charges": "Aggravated robbery, assault with intent to injure, assault with a weapon and common assault",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "dismissed",
+    "note": "Crown appeal against District Court pre-trial ruling excluding databank buccal swab sample"
+  },
+  "evidence_details": {
+    "type_of_evidence": "DNA profile from databank buccal swab sample taken in 2011",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure",
+        "quote": "this case constituted a breach of Mr Toki's right to be secure against unreasonable search or seizure"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The seriousness of the violation to Mr Toki's person does not consist solely in a discrete instance of physical contact. It extends to denying him the opportunity to consent properly to a procedure which enables the state to conduct ongoing surveillance of his behaviour with molecular precision."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The Crown accepts the Judge's finding of a substantial breach of Mr Toki's rights... Mr Toki's consent to giving a voluntary bodily sample was not fully informed... Judge Callaghan was satisfied that the police failure to adequately inform Mr Toki of his right to withdraw the voluntary bodily sample was a substantial statutory breach. The evidence was unlawfully obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The enduring ability for the state's law enforcement agencies to identify Mr Toki's presence at a particular place raises issues about self-incrimination if the initial bodily sample was tainted by lack of consent. Moreover, it is trite that DNA is not a mere fingerprint: it contains a wealth of genetic information about a person with unlimited future utility. The one-off intrusion of the procedure thus permanently erodes Mr Toki's privacy and freedom, which would usually remain beyond the reach of the state apparatus. Without Mr Toki's informed consent, the bodily sample now stored on the DNA profile databank was obtained in serious, permanent and ongoing breach of his rights.",
+      "note": "Court emphasized the serious, permanent and ongoing nature of the breach"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "the only available inference is that the police made a conscious decision not to comply with a statutory obligation to use the prescribed form. They elected without explanation to adopt a defective procedure. They must accept the consequences. Ms Brook was right to acknowledge that the sampling process constituted gross carelessness.",
+      "note": "Court characterized it as both deliberate (conscious decision not to use prescribed form) and grossly careless"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the alleged offending is serious, the evidence is of a high quality, and that the prosecution will likely fail without Mr Toki's 2011 bodily sample",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the alleged offending is serious, the evidence is of a high quality, and that the prosecution will likely fail without Mr Toki's 2011 bodily sample",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Age and language comprehension of defendant at time sample was taken",
+        "direction": "favours_exclusion",
+        "quote": "Mr Toki was only 17 years old when the bodily sample was taken; and that his knowledge and comprehension of English was limited. Parliament has provided expressly that no person under the age of 17 years is capable of consenting to the taking of a bodily sample for the DNA profile databank. Mr Toki's capacity to consent lawfully was very much at the margin even if the police had informed him properly of all his statutory rights. This factor supports a strict adherence to Parliament's express limitation on the power given to the police to take bodily samples 'only if' they comply with the statutory requirements."
+      },
+      {
+        "description": "Police failure to use prescribed statutory form",
+        "direction": "favours_exclusion",
+        "quote": "Parliament has provided a comprehensive and prescriptive regime for obtaining a person's informed consent to giving a bodily sample regardless of its nature, whether blood or buccal. Its mandate of scrupulous compliance recognises the substantial intrusion into an individual's privacy inherent in exercising the power. The express limitation imposed by s 29 on taking a sample 'only if' informed consent is given underscores the clear legislative message."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Substantial breach that cannot be rectified by distorting the balancing exercise",
+      "quote": "the substantial breach of Mr Toki's rights cannot be rectified by distorting the balancing exercise to allow the unlawful means to justify the end of admission"
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "An effective and credible system of justice will not tolerate lightly the reliance of the police on the DNA profile databank if the underlying sample was taken contrary to clear legislative prescriptions and in abrogation of the person's rights."
+    },
+    "note": "Court concluded: 'exclusion of the unlawfully obtained evidence would not be disproportionate to the underlying impropriety'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v T [1999] 2 NZLR 602 (CA)",
+        "case_name": "R v T",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Kuru [2015] NZCA 414",
+        "case_name": "R v Kuru",
+        "neutral_citation": "[2015] NZCA 414",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Hanna [2004] 2 NZLR 301 (CA)",
+        "case_name": "R v Hanna",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Hoare CA310/04, 21 April 2005",
+        "case_name": "R v Hoare",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Taylor [2015] NZDC 3258",
+        "case_name": "R v Taylor",
+        "neutral_citation": "[2015] NZDC 3258",
+        "court": "NZDC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Police v Leith DC Manukau CRI-2014-092-3746, 3 February 2015",
+        "case_name": "Police v Leith",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 2015
+      }
+    ],
+    "precedent_application": "Court distinguished R v Hanna (where breach was procedural and not causative) from the present case where the defect was substantive. Court applied R v Kuru (police must accept consequences of failing to obtain lawful sample when they had opportunities to do so). Court applied R v Shaheed and R v Hoare regarding exclusion being appropriate response to deliberate or grossly careless breaches.",
+    "specific_reasoning": "Court rejected Crown's reliance on Hanna, stating: 'Hanna is factually distinguishable. In that case there was no tenable causative link between the breach and the consequences. The lawyer's presence was inconsequential to whether the databank sample was taken. By contrast, Judge Callaghan was not satisfied that Mr Toki would have consented if he had been fully informed of his rights. To conclude otherwise would have been speculative. The defect here was substantive, not procedural as it was in Hanna.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "DNA databank sample",
+        "admissible": false,
+        "reason": "Unlawfully obtained without informed consent; exclusion not disproportionate to the impropriety",
+        "quote": "exclusion of the unlawfully obtained evidence would not be disproportionate to the underlying impropriety. We are satisfied Judge Callaghan did not err in reaching the same conclusion."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved systemic police failure to use prescribed statutory form (Form 6) for obtaining consent to databank samples, instead using defective template POL 788. Defendant was 17 years old with limited English comprehension. Sample taken in 2011 but not challenged until 2016 when used in different prosecution. Court emphasized permanent and ongoing nature of privacy breach inherent in DNA databank storage.",
+    "reasoning_summary": "Court of Appeal dismissed Crown appeal and upheld District Court exclusion of DNA evidence. Court found serious, permanent and ongoing breach of defendant's s 21 NZBORA rights due to police deliberate decision not to use prescribed consent form. Despite serious charges and high quality evidence, Court held that effective and credible system of justice requires strict compliance with comprehensive statutory regime for obtaining informed consent to bodily samples. Defendant's youth and limited English, combined with police gross carelessness in adopting defective procedure, meant exclusion was proportionate response."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very clear judgment with explicit engagement of s 30 factors. Court expressly addressed s 30(3)(a)-(d) and identified additional factors. The characterization of impropriety as both 'deliberate' (conscious decision not to use prescribed form) and 'grossly careless' is clearly stated. Court's engagement with effective and credible justice limb is explicit.",
+    "processed_date": "2026-07-30T15:12:21.759673",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.84,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:12:21.760499",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "five",
+          "start_position": 1725,
+          "end_position": 1729,
+          "parsed_value": 5.0,
+          "context": "nt as T, if properly advised, would have only had >>>five<<<-month window in which to exercise\nhis right to wi"
+        },
+        {
+          "text": "eight",
+          "start_position": 10846,
+          "end_position": 10851,
+          "parsed_value": 8.0,
+          "context": "ince then Mr Toki has been convicted of a further >>>eight<<< offences — for driving while\ndisqualified and for"
+        },
+        {
+          "text": "five",
+          "start_position": 11115,
+          "end_position": 11119,
+          "parsed_value": 5.0,
+          "context": " for the purposes\nof s 36(2). However, the latter >>>five<<< offences occurred after s 36(2) was amended on 5 "
+        },
+        {
+          "text": "Two",
+          "start_position": 11432,
+          "end_position": 11435,
+          "parsed_value": 2.0,
+          "context": "e from an incident in Christchurch in April 2015. >>>Two<<< men allegedly forced\nentry into a house by using "
+        },
+        {
+          "text": "three",
+          "start_position": 11656,
+          "end_position": 11661,
+          "parsed_value": 3.0,
+          "context": "tole cellphones. The principal offender assaulted >>>three<<<\nof the occupants with varying degrees of severity"
+        },
+        {
+          "text": "one",
+          "start_position": 11749,
+          "end_position": 11752,
+          "parsed_value": 1.0,
+          "context": " of severity. Apart from punching them, he struck >>>one<<< in the head\nwith a frying pan.\n[12]\nWitnesses ide"
+        },
+        {
+          "text": "two",
+          "start_position": 12137,
+          "end_position": 12140,
+          "parsed_value": 2.0,
+          "context": " was later included in a photo montage from which >>>two<<< occupants identified him as one of the\noffenders."
+        },
+        {
+          "text": "one",
+          "start_position": 12169,
+          "end_position": 12172,
+          "parsed_value": 1.0,
+          "context": "ontage from which two occupants identified him as >>>one<<< of the\noffenders. 9 His consent to a suspect comp"
+        },
+        {
+          "text": "one",
+          "start_position": 14695,
+          "end_position": 14698,
+          "parsed_value": 1.0,
+          "context": " breach of the defendant's right is a significant >>>one<<<. It cannot be\nremedied in any effective way if th"
+        },
+        {
+          "text": "five",
+          "start_position": 16589,
+          "end_position": 16593,
+          "parsed_value": 5.0,
+          "context": "bodily sample from the databank. There was only a >>>five<<<-month window within which he\ncould have exercised"
+        },
+        {
+          "text": "five",
+          "start_position": 16793,
+          "end_position": 16797,
+          "parsed_value": 5.0,
+          "context": "lary in February 2012 or when he was convicted of >>>five<<< later offences.\n[17]\nMs Brook's argument assumes "
+        },
+        {
+          "text": "five",
+          "start_position": 16987,
+          "end_position": 16991,
+          "parsed_value": 5.0,
+          "context": "ndments to the principal Act such that the latter >>>five<<< convictions, relating to\nminor offences which non"
+        },
+        {
+          "text": "five",
+          "start_position": 19325,
+          "end_position": 19329,
+          "parsed_value": 5.0,
+          "context": "he loss of a chance to withdraw his sample in the >>>five<<<\nmonths before his burglary conviction. There was,"
+        },
+        {
+          "text": "one",
+          "start_position": 21953,
+          "end_position": 21956,
+          "parsed_value": 1.0,
+          "context": "about\na person with unlimited future utility. The >>>one<<<-off intrusion of the procedure thus permanently e"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

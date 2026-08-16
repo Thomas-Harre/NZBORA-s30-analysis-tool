@@ -1,0 +1,538 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Patel v Police",
+    "year": 2015,
+    "citation": "[2015] NZHC 2361",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Moore J",
+    "counsel_prosecution": "Steven O'Connor, Crown Solicitor, Auckland",
+    "counsel_defence": "Alistair Haskett, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court conviction following defended hearing before Judge Sinclair"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood alcohol test results",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "Mr Haskett's criticism is that not only was Constable Pukeiti required to facilitate Mr Patel's access to a lawyer but once he became aware Mr Patel was dissatisfied with the advice he had received, the constable should have asked Mr Patel if he wanted to consult and instruct another lawyer."
+      },
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure (blood test)",
+        "quote": "Mr Haskett submits that Constable Pukeiti should not have proceeded immediately to a blood test and that as such it is an unreasonable search because it was conducted in contravention of s 70 of the LTA."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court found no breach of s 23(1)(b) and no breach of s 21. Court stated: 'I am satisfied that Mr Patel's right to a lawyer was adequately facilitated by Constable Pukeiti.' and 'For these reasons I am satisfied there has been no breach of s 21 of NZBORA and Judge Sinclair did not err in her finding the officer had acted properly under s 70 of the LTA.'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I am satisfied that Mr Patel's right to a lawyer was adequately facilitated by Constable Pukeiti.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_exclusion",
+      "quote": "In particular, I consider that while the right involved is of significant importance, the degree of any breach was mild in the circumstances.",
+      "note": "This was discussed in the alternative s 30 analysis, assuming arguendo that there had been a breach"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "I further consider that any breach was committed neither recklessly nor in bad faith.",
+      "note": "This was discussed in the alternative s 30 analysis, assuming arguendo that there had been a breach"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Lack of prejudice to defendant from alleged breach",
+        "direction": "favours_admission",
+        "quote": "I also consider that Mr Patel was not, in any way, prejudiced by the advice he received and that had he been properly advised the same result would have been inevitable."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "mild degree of breach",
+      "quote": "In particular, I consider that while the right involved is of significant importance, the degree of any breach was mild in the circumstances."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The s 30 analysis was conducted in the alternative, assuming arguendo that there had been a breach. The court concluded: 'For these reasons I would consider exclusion to be a disproportionate response to the alleged breach.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Ministry of Transport v Noort [1992] 3 NZLR 260 (CA)",
+        "case_name": "Ministry of Transport v Noort",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Schriek [1997] 2 NZLR 139 (CA)",
+        "case_name": "R v Schriek",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "Steel v Police (1994) 11 CRNZ 383, 391 (HC)",
+        "case_name": "Steel v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1994
+      },
+      {
+        "verbatim": "Rae v Police [2000] 3 NZLR 452 (CA)",
+        "case_name": "Rae v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528 (CA)",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Rankin v Police HC Auckland CRI-2005-404-361, 7 August 2006",
+        "case_name": "Rankin v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "Police v Rimene HC Masterton M4/2000, 21 December 2000",
+        "case_name": "Police v Rimene",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2000
+      },
+      {
+        "verbatim": "Lysy v Police HC Rotorua AP28/99, 2 November 1999, (1999) 18 CRNZ 137",
+        "case_name": "Lysy v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1999
+      },
+      {
+        "verbatim": "Ministry of Transport v Masters [1992] 1 NZLR 645, 679 (CA)",
+        "case_name": "Ministry of Transport v Masters",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "Duell v Ministry of Transport [1993] 1 NZLR 13 (CA)",
+        "case_name": "Duell v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Excell v Police AP75/01 HC Tauranga, 29 April 2002",
+        "case_name": "Excell v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Coal and Allied Operations v AIRC 174 ALR 585",
+        "case_name": "Coal and Allied Operations v AIRC",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": null
+      },
+      {
+        "verbatim": "Shrimpson v The Commonwealth (1945) 69 CLR 613 (HCA)",
+        "case_name": "Shrimpson v The Commonwealth",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1945
+      },
+      {
+        "verbatim": "Matenga v R [2009] NZSC 18",
+        "case_name": "Matenga v R",
+        "neutral_citation": "[2009] NZSC 18",
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Sungsuwan [2005] NZSC 57, [2006] 1 NZLR 730",
+        "case_name": "R v Sungsuwan",
+        "neutral_citation": "[2005] NZSC 57",
+        "court": "NZSC",
+        "year": 2005
+      },
+      {
+        "verbatim": "Condon v R [2006] NZSC 62",
+        "case_name": "Condon v R",
+        "neutral_citation": "[2006] NZSC 62",
+        "court": "NZSC",
+        "year": 2006
+      },
+      {
+        "verbatim": "Randall v R [2002] 1 WLR 2237 (PC)",
+        "case_name": "Randall v R",
+        "neutral_citation": null,
+        "court": "UKPC",
+        "year": 2002
+      },
+      {
+        "verbatim": "James v R [2011] NZCA 219",
+        "case_name": "James v R",
+        "neutral_citation": "[2011] NZCA 219",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "Jago v The District Court of New South Wales (1989) 168 CLR 23 (HCA)",
+        "case_name": "Jago v The District Court of New South Wales",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1989
+      },
+      {
+        "verbatim": "R v O (No 2) [1999] 1 NZLR 326 (CA)",
+        "case_name": "R v O (No 2)",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Fonotia [2007] NZCA 188, [2007] 3 NZLR 338",
+        "case_name": "R v Fonotia",
+        "neutral_citation": "[2007] NZCA 188",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "The court relied heavily on Rankin v Police for the proposition that the s 70 discretion is unfettered and not subject to objective reasonableness. The court also applied Ministry of Transport v Noort on the purpose and scope of the right to counsel under s 23(1)(b) NZBORA. The court distinguished Duell v Ministry of Transport, noting that case was decided under different statutory provisions.",
+    "specific_reasoning": "The court followed Rankin in holding that s 70(1) confers a discretion that is unfettered by any incidental obligation to allow a second evidential breath test, and that the discretion is not subject to a test of objective reasonableness. The court stated: 'The breadth of the officer's discretion is confined solely by the subject-matter and object of s 70(1)' and 'he or she must act in good faith and in accordance with the purpose for which the discretion is conferred.' The court also applied the Noort principles on facilitation of the right to counsel, finding that providing a list of lawyers and an opportunity to telephone a lawyer in private was sufficient in drink-driving circumstances where time is of the essence."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood alcohol test results",
+        "admissible": true,
+        "reason": "No breach of s 23(1)(b) NZBORA found; right to counsel adequately facilitated. No breach of s 21 NZBORA; blood test requirement was lawful under s 70 LTA. Even if there had been a breach, exclusion would be disproportionate under s 30 Evidence Act.",
+        "quote": "I am satisfied that Mr Patel's right to a lawyer was adequately facilitated by Constable Pukeiti. ... For these reasons I am satisfied there has been no breach of s 21 of NZBORA and Judge Sinclair did not err in her finding the officer had acted properly under s 70 of the LTA."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved the interpretation of s 70 Land Transport Act 1998, which gives police officers discretion to require either a further evidential breath test or a blood test when an initial breath test fails to produce a result. The court addressed whether this discretion is unfettered or subject to objective reasonableness, and whether the officer must actually turn his mind to the choice between the two options. The case also involved the question of whether a detained person who is dissatisfied with legal advice must be given further opportunities to consult additional lawyers.",
+    "reasoning_summary": "The court found no breach of the right to counsel, holding that the officer adequately facilitated Mr Patel's access to a lawyer by providing a list, making multiple attempts to contact lawyers, and allowing private consultation. The court rejected the argument that the officer was required to facilitate contact with another lawyer when Mr Patel expressed dissatisfaction with the advice received. On the s 70 LTA issue, the court held that the officer's discretion was unfettered and not subject to objective reasonableness, following Rankin v Police. The court found the officer acted reasonably in concluding Mr Patel was prevaricating and in moving to a blood test. In the alternative, the court held that even if there had been a breach, exclusion would be disproportionate given the mild degree of any breach, the lack of bad faith, and the lack of prejudice to the defendant."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "The s 30 analysis was conducted entirely in the alternative (assuming arguendo a breach had occurred), as the court found no impropriety. The s 30(3) factors engaged were only those discussed in this alternative analysis at paragraphs [47]-[48]. The court did not expressly invoke 'effective and credible system of justice' language in the s 30(2)(b) balancing.",
+    "processed_date": "2026-07-30T14:22:31.610486",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.74,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:22:31.611006",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1150,
+          "end_position": 1153,
+          "parsed_value": 1.0,
+          "context": "as convicted in the District Court at Auckland on >>>one<<< charge of driving with\nexcess blood alcohol follo"
+        },
+        {
+          "text": "six",
+          "start_position": 1362,
+          "end_position": 1365,
+          "parsed_value": 6.0,
+          "context": " He was disqualified from driving for a period of >>>six<<< months.\n\nPatel v Police, [2015] NZHC 2361 (2015)\n"
+        },
+        {
+          "text": "four",
+          "start_position": 1494,
+          "end_position": 1498,
+          "parsed_value": 4.0,
+          "context": "uters.\n2\n[2]\nHe appeals against his conviction on >>>four<<< specific grounds, although these can be broadly c"
+        },
+        {
+          "text": "one",
+          "start_position": 3015,
+          "end_position": 3018,
+          "parsed_value": 1.0,
+          "context": "he list of lawyers and invited Mr\nPatel to choose >>>one<<<. From the evidence it seems that the constable ca"
+        },
+        {
+          "text": "five",
+          "start_position": 3694,
+          "end_position": 3698,
+          "parsed_value": 5.0,
+          "context": "tel claimed\nhe spoke to the lawyer for only about >>>five<<< minutes. I shall return to this issue later.\n[7]\n"
+        },
+        {
+          "text": "four",
+          "start_position": 4717,
+          "end_position": 4721,
+          "parsed_value": 4.0,
+          "context": " what would be required of him.\n[9]\nOver the next >>>four<<< minutes Constable Pukeiti attempted three times t"
+        },
+        {
+          "text": "three",
+          "start_position": 4758,
+          "end_position": 4763,
+          "parsed_value": 3.0,
+          "context": "the next four minutes Constable Pukeiti attempted >>>three<<< times to obtain an evidential breath sample\nfrom "
+        },
+        {
+          "text": "Fourteen",
+          "start_position": 6572,
+          "end_position": 6580,
+          "parsed_value": 14.0,
+          "context": "ferent lawyer, a Mr E. This took\nplace at 3:26am. >>>Fourteen<<< minutes later, at 3:40am, the discussions with Mr"
+        },
+        {
+          "text": "two",
+          "start_position": 7707,
+          "end_position": 7710,
+          "parsed_value": 2.0,
+          "context": "btaining a list of lawyers, attempting to contact >>>two<<< from the list and making\ncontact with the third, "
+        },
+        {
+          "text": "two",
+          "start_position": 7785,
+          "end_position": 7788,
+          "parsed_value": 2.0,
+          "context": "\ncontact with the third, Ms S, after the previous >>>two<<< had not answered. The constable allowed Mr Patel\n"
+        },
+        {
+          "text": "five",
+          "start_position": 8227,
+          "end_position": 8231,
+          "parsed_value": 5.0,
+          "context": " span favoured by the defence was adopted, namely\n>>>five<<< minutes, no claim had been made by Mr Patel that "
+        },
+        {
+          "text": "Four",
+          "start_position": 10841,
+          "end_position": 10845,
+          "parsed_value": 4.0,
+          "context": "beyond a reasonable doubt.\nGrounds of appeal\n[21]\n>>>Four<<< specific grounds of appeal are advanced although,"
+        },
+        {
+          "text": "two",
+          "start_position": 10958,
+          "end_position": 10961,
+          "parsed_value": 2.0,
+          "context": "y noted, the issues they engage can\nbe reduced to >>>two<<< broad propositions.\n[22]\nThe specific grounds are"
+        },
+        {
+          "text": "three",
+          "start_position": 15505,
+          "end_position": 15510,
+          "parsed_value": 3.0,
+          "context": "0 of the LTA. This latter argument is advanced on >>>three<<< sub-grounds namely:\n(a)\nthe constable did not exe"
+        },
+        {
+          "text": "four",
+          "start_position": 16103,
+          "end_position": 16107,
+          "parsed_value": 4.0,
+          "context": " charge.\nIssues on appeal\n[32]\nAs noted, although >>>four<<< grounds are advanced on appeal, the issues can be"
+        },
+        {
+          "text": "two",
+          "start_position": 16182,
+          "end_position": 16185,
+          "parsed_value": 2.0,
+          "context": "appeal, the issues can be conveniently reduced to >>>two<<<\nquestions:\n(a)\nWas Mr Patel's right to access a l"
+        },
+        {
+          "text": "one",
+          "start_position": 17384,
+          "end_position": 17387,
+          "parsed_value": 1.0,
+          "context": "the moment\nhe or she is in jeopardy. Knowledge of >>>one<<<'s rights and obligations under the law is crucial"
+        },
+        {
+          "text": "one",
+          "start_position": 20039,
+          "end_position": 20042,
+          "parsed_value": 1.0,
+          "context": "e right. 13 Furthermore, the duty is a continuing >>>one<<<. 14\n\nPatel v Police, [2015] NZHC 2361 (2015)\n2015"
+        },
+        {
+          "text": "two",
+          "start_position": 21466,
+          "end_position": 21469,
+          "parsed_value": 2.0,
+          "context": "viding Mr Patel with a list of lawyers.\nThe first >>>two<<< lawyers the constable telephoned did not answer. "
+        },
+        {
+          "text": "five",
+          "start_position": 21982,
+          "end_position": 21986,
+          "parsed_value": 5.0,
+          "context": "k with Ms S for a period considerably\nlonger than >>>five<<< minutes. The chronology shows that at 2:41am Mr P"
+        },
+        {
+          "text": "Twenty",
+          "start_position": 22067,
+          "end_position": 22073,
+          "parsed_value": 20.0,
+          "context": "that at 2:41am Mr Patel first asked for a lawyer. >>>Twenty<<<\nsix minutes later, at 3:07am, he finished speakin"
+        },
+        {
+          "text": "six",
+          "start_position": 22074,
+          "end_position": 22077,
+          "parsed_value": 6.0,
+          "context": " 2:41am Mr Patel first asked for a lawyer. Twenty\n>>>six<<< minutes later, at 3:07am, he finished speaking wi"
+        },
+        {
+          "text": "five",
+          "start_position": 22180,
+          "end_position": 22184,
+          "parsed_value": 5.0,
+          "context": "Ms S. If the conversation with Ms S occupied\nonly >>>five<<< minutes it leaves unexplained how the preceding 2"
+        },
+        {
+          "text": "two",
+          "start_position": 22515,
+          "end_position": 22518,
+          "parsed_value": 2.0,
+          "context": "choose a\nlawyer. Constable Pukeiti made the first >>>two<<< unsuccessful attempts to contact the lawyers of M"
+        },
+        {
+          "text": "five",
+          "start_position": 22934,
+          "end_position": 22938,
+          "parsed_value": 5.0,
+          "context": " Mr Patel's claim the conversation occupied about >>>five<<< minutes.\n[42]\nIt is also plain from the evidence "
+        },
+        {
+          "text": "three",
+          "start_position": 26978,
+          "end_position": 26983,
+          "parsed_value": 3.0,
+          "context": " require a blood sample?\n[50]\nMr Haskett advances >>>three<<< arguments in support of his submission that Const"
+        },
+        {
+          "text": "two",
+          "start_position": 30065,
+          "end_position": 30068,
+          "parsed_value": 2.0,
+          "context": "e viewed in the context that this was\nfollowed by >>>two<<< unsuccessful attempts to obtain an evidential bre"
+        },
+        {
+          "text": "one",
+          "start_position": 30571,
+          "end_position": 30574,
+          "parsed_value": 1.0,
+          "context": "decision to move to a blood test\nwas a considered >>>one<<< in all the circumstances.\n[57]\nI am supported in "
+        },
+        {
+          "text": "two",
+          "start_position": 35058,
+          "end_position": 35061,
+          "parsed_value": 2.0,
+          "context": "e his or her discretion\nis the choice between the >>>two<<< available alternatives once the factual foundatio"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

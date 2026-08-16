@@ -1,0 +1,482 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Cameron",
+    "year": 2007,
+    "citation": "HC Gisborne CRI-2006-016-3325, 10 August 2007",
+    "court": "NZHC",
+    "court_location": "Gisborne",
+    "judge_name": "Venning J",
+    "counsel_prosecution": "S Manning, Crown Solicitor, Napier",
+    "counsel_defence": "D Sharp, Burnard Bull, Gisborne"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility ruling under s 344A Evidence Act 2006"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Statements and admissions made to undercover police officer and subsequent statements to detectives following arrest",
+    "evidence_categories": [
+      "statement_confession",
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(3)",
+        "description": "Failure to bring accused before a court as soon as possible after arrest on warrant",
+        "quote": "In the circumstances the Court held that s 23(3) was not complied with. In this case I also find s 23(3) was not complied with on the Saturday 28 October 2006."
+      },
+      {
+        "provision": "s 23(1)",
+        "description": "Failure to provide fresh rights advice when questioning changed from breach of community work to murder",
+        "quote": "At the time the accused was told that the police wanted to speak to him about the murder of Babu he was entitled to have his rights under s 23(1) explained to him again, in particular the right to consult and instruct a lawyer without delay and the right to refrain from making any statement."
+      },
+      {
+        "provision": "s 23(1)",
+        "description": "Breach of right to silence when detective continued questioning after lawyer advised accused did not wish to speak",
+        "quote": "If the right to silence provided for under s 23 of the Bill of Rights Act is to have any meaning and purpose, then it must be a breach of the right for a police officer who has been told by a lawyer that the accused does not want to speak further to immediately seek to re-interview the accused."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Multiple breaches of s 23 NZBORA rights"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I find, on the balance of probabilities under s 30(2)(a), that the evidence was improperly obtained as it was obtained in a consequence of a breach of the New Zealand Bill of Rights.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The importance of the right for a person arrested to be brought as soon as possible before a Court lies close to the heart of a free and democratic society operating under the rule of law: R v Iles HC Auckland, T012095, 10 April 2002, Priestley J. The seriousness of the breach in this case is moderate. The accused was held during the course of Saturday and over Saturday night without any attempt being made to bring him before the Court. He was held for a period of over 27 hours before being arrested on the more serious charge of murder. The right to be given a caution is fundamental. Again in this case the breach was moderate.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "I accept that the detectives were not acting in bad faith by acting as they did. They considered it was a valid investigatory technique to hold the accused at the station. It was, however, a deliberate breach of the right. The reference to the earlier caution was not an attempt to defeat the accused's rights, it was simply an ill-considered shortcut. Again, I accept the attempt to continue to re-interview on the Sunday morning was not done in bad faith. Detective Wilkie considered that as he had not made an agreement with Mr Sceats he was entitled to do so.",
+      "note": "Court found deliberate breach but not bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The nature and quality of the improperly obtained evidence. The evidence of the discussions on Sunday are of little probative value. After the accused declined to speak to Detective Wilkie on Sunday the matter degenerated into an unfortunate exchange between the detective and the accused. The evidence on the Saturday is of more value to the prosecution but again consists largely of denials by the accused. There are also some unduly prejudicial responses by the accused, namely his threat to smash his former partner. The evidence obtained by way of question and answer on the Saturday and Sunday morning is generally of limited value to the prosecution.",
+      "note": "Evidence of limited probative value"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The accused is charged with murder, the most serious offence in the Crimes Act.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "This was not a case where other investigatory techniques were available or applicable.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There are no remedies, apart from the exclusion of the evidence, to adequately provide redress to the defendant.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The impropriety was not necessary to avoid any danger to the police or others.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "It can not be said there was any urgency in obtaining the evidence.",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Fundamental rights deliberately breached",
+      "quote": "On balance, having regard to the above factors, particularly the fundamental nature of the right that was deliberately breached in this case in my judgment exclusion is proportionate to the impropriety."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court applied balancing process but did not expressly invoke the 'effective and credible system of justice' limb"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "The King v Todd (1901) 4 CCC 514",
+        "case_name": "The King v Todd",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1901
+      },
+      {
+        "verbatim": "R v Tofilau [2006] VSCA 40",
+        "case_name": "R v Tofilau",
+        "neutral_citation": "[2006] VSCA 40",
+        "court": "other_jurisdiction",
+        "year": 2006
+      },
+      {
+        "verbatim": "Grandinetti v The Queen 247 DLR(4th) 485",
+        "case_name": "Grandinetti v The Queen",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": null
+      },
+      {
+        "verbatim": "R v Osmar 2007 ONCA 50",
+        "case_name": "R v Osmar",
+        "neutral_citation": "2007 ONCA 50",
+        "court": "other_jurisdiction",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Favata [2006] VSCA 44",
+        "case_name": "R v Favata",
+        "neutral_citation": "[2006] VSCA 44",
+        "court": "other_jurisdiction",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Clarke [2006] VSCA 43",
+        "case_name": "R v Clarke",
+        "neutral_citation": "[2006] VSCA 43",
+        "court": "other_jurisdiction",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Hill [2006] VSCA 41",
+        "case_name": "R v Hill",
+        "neutral_citation": "[2006] VSCA 41",
+        "court": "other_jurisdiction",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Marks [2006] VSCA 42",
+        "case_name": "R v Marks",
+        "neutral_citation": "[2006] VSCA 42",
+        "court": "other_jurisdiction",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Meyers (1985) 1 CRNZ 656",
+        "case_name": "R v Meyers",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1985
+      },
+      {
+        "verbatim": "Deokinanan v R [1969] 1 AC 20",
+        "case_name": "Deokinanan v R",
+        "neutral_citation": null,
+        "court": "UKPC",
+        "year": 1969
+      },
+      {
+        "verbatim": "R v Stewart [1970] 1 All ER 689",
+        "case_name": "R v Stewart",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1970
+      },
+      {
+        "verbatim": "R v Loughlin [1982] 1 NZLR 236",
+        "case_name": "R v Loughlin",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1982
+      },
+      {
+        "verbatim": "R v Vaka Anoti CA71/07 27 April 2007",
+        "case_name": "R v Vaka Anoti",
+        "neutral_citation": "CA71/07",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Cooney [1994] 1 NZLR 38 (CA)",
+        "case_name": "R v Cooney",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Te Kaira [1993] 3 NZLR 257 (CA)",
+        "case_name": "R v Te Kaira",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Greenway [1995] 1 NZLR 204",
+        "case_name": "R v Greenway",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Schirek [1997] 2 NZLR 139",
+        "case_name": "R v Schirek",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Iles HC Auckland, T012095, 10 April 2002, Priestley J",
+        "case_name": "R v Iles",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Black (1989) 70 CR(3d) 97",
+        "case_name": "R v Black",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1989
+      },
+      {
+        "verbatim": "R v Tawhiti [1993] 3 NZLR 594",
+        "case_name": "R v Tawhiti",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Ormsby CA493/04 8 April 2005",
+        "case_name": "R v Ormsby",
+        "neutral_citation": "CA493/04",
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Kau CA179/02 22 August 2002",
+        "case_name": "R v Kau",
+        "neutral_citation": "CA179/02",
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Rogers [2006] 2 NZLR 156",
+        "case_name": "R v Rogers",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Taylor [1993] 1 NZLR 647; (1992) 9 CRNZ 481 (CA)",
+        "case_name": "R v Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Korponay v Canada (1982) 26 CR(3d) 343 (SCC)",
+        "case_name": "Korponay v Canada",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1982
+      },
+      {
+        "verbatim": "Clarkson v R (1986) 50 CR(3d) 289 (SCC)",
+        "case_name": "Clarkson v R",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1986
+      },
+      {
+        "verbatim": "R v Bartle [1994] 3 SCR 173; (1994) 33 CR(4th) 1 (SCC)",
+        "case_name": "R v Bartle",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Goodwin (1992) 9 CRNZ 1",
+        "case_name": "R v Goodwin",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      }
+    ],
+    "precedent_application": "Court applied Canadian and Australian authorities on scenario evidence to accept it as valid investigative technique. Applied R v Greenway on s 23(3) breach and causal connection. Distinguished R v Rogers on waiver of right to silence based on absence of agreement with counsel not to speak to accused.",
+    "specific_reasoning": "Court accepted scenario evidence as admissible following Canadian and Australian authorities. Found s 23(3) breach following Greenway but distinguished the causal connection for the video interview. Applied Ormsby on right to silence but found breach where lawyer had expressly communicated accused's wish not to speak. Distinguished Rogers as no agreement existed with counsel in this case."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Admissions to undercover officer Tony on 27 October 2006",
+        "admissible": true,
+        "reason": "No breach of s 28 reliability test; scenario evidence accepted as valid investigative technique; no oppression or impropriety",
+        "quote": "In this case, while there are certain aspects of the accused's statement that might seem farfetched, on the crucial issues however, the statement is consistent with other statements made by the accused to others and also the later video statement he made with Detective Wilkie. The Crown satisfies the Court that on the balance of probabilities the circumstances in which the statement was made were not likely to have adversely affected its reliability."
+      },
+      {
+        "evidence_category": "Question and answer statements on 28 and 29 October prior to arrest for murder",
+        "admissible": false,
+        "reason": "Breaches of s 23(1) and s 23(3) NZBORA; exclusion proportionate to impropriety under s 30 balancing",
+        "quote": "On balance, having regard to the above factors, particularly the fundamental nature of the right that was deliberately breached in this case in my judgment exclusion is proportionate to the impropriety. I rule that the question and answer statements on the Saturday 28th and Sunday morning are not admissible."
+      },
+      {
+        "evidence_category": "Video interview on evening of 29 October 2006 after arrest for murder",
+        "admissible": true,
+        "reason": "No causal connection between earlier breaches and this statement; accused initiated contact; proper waiver of rights; unobjectionable questioning",
+        "quote": "I conclude that it cannot be said there was a real and substantial connection between the violation of the accused's rights to be taken before a Court on Saturday on the arrest warrant or failure to re-caution him when first at the police station on Saturday 28 October and the evidence he made by way of video statement to Detective Wilkie on the Sunday afternoon."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "First New Zealand case to consider admissibility of scenario evidence obtained through undercover operation. Court accepted this investigative technique as valid following Canadian and Australian authorities. Case involved multiple statements at different stages requiring separate admissibility analysis.",
+    "reasoning_summary": "Court admitted scenario evidence as reliable and properly obtained. Excluded question and answer statements obtained in breach of s 23 NZBORA rights as exclusion was proportionate to deliberate breach of fundamental rights. Admitted final video interview as no causal connection to earlier breaches and proper waiver of rights by accused who initiated contact."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment with detailed analysis of multiple categories of evidence. Court applied s 30 balancing test explicitly to question and answer statements but did not expressly invoke 'effective and credible system of justice' limb. Scenario evidence analysis focused on s 28 reliability rather than s 30 impropriety.",
+    "processed_date": "2026-07-30T10:21:34.804998",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.91,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Gisborne CRI-2006-016-3325, 10 August 2007'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:21:34.805572",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1823,
+          "end_position": 1826,
+          "parsed_value": 1.0,
+          "context": "of again when changing from questioning regarding >>>one<<< offence to another;\nright to silence breached wit"
+        },
+        {
+          "text": "one",
+          "start_position": 6734,
+          "end_position": 6737,
+          "parsed_value": 1.0,
+          "context": " and the pastor said that he had made to them. At >>>one<<<\nstage he said just charge me and then I will ring"
+        },
+        {
+          "text": "one",
+          "start_position": 11417,
+          "end_position": 11420,
+          "parsed_value": 1.0,
+          "context": "ng\nof the 29 October 2006.\n[16]\nIn the event that >>>one<<< or more of the statements are ruled admissible, M"
+        },
+        {
+          "text": "one",
+          "start_position": 15427,
+          "end_position": 15430,
+          "parsed_value": 1.0,
+          "context": "985) 1 CRNZ 656,658] and express no opinion on it\n>>>one<<< way or the other.”\n[22]\nGiven the Canadian and Au"
+        },
+        {
+          "text": "two",
+          "start_position": 17639,
+          "end_position": 17642,
+          "parsed_value": 2.0,
+          "context": "n old bobcat from a farmer up the road and buried >>>two<<< cars in the\nforest. Then later the accused said t"
+        },
+        {
+          "text": "one",
+          "start_position": 23700,
+          "end_position": 23703,
+          "parsed_value": 1.0,
+          "context": "tement on the grounds of unreliability was a high >>>one<<< at common law.\nThe issue of reliability was recen"
+        },
+        {
+          "text": "one",
+          "start_position": 24567,
+          "end_position": 24570,
+          "parsed_value": 1.0,
+          "context": "'s argument”\nThe issue will generally properly be >>>one<<< for the jury. I do not consider that the test und"
+        },
+        {
+          "text": "three",
+          "start_position": 25649,
+          "end_position": 25654,
+          "parsed_value": 3.0,
+          "context": "d 29 October prior to\narrest\n[35]\nMr Sharp raised >>>three<<< challenges to the statements taken on 28 and 29 O"
+        },
+        {
+          "text": "two",
+          "start_position": 28788,
+          "end_position": 28791,
+          "parsed_value": 2.0,
+          "context": "touch with a\nJustice of the Peace.\n[41]\nThere are >>>two<<< time periods that are relevant. The first is the "
+        },
+        {
+          "text": "one",
+          "start_position": 36294,
+          "end_position": 36297,
+          "parsed_value": 1.0,
+          "context": "ach of the New\nZealand Bill of Rights. I leave to >>>one<<< side for the moment the issue of whether it could"
+        },
+        {
+          "text": "Two",
+          "start_position": 40992,
+          "end_position": 40995,
+          "parsed_value": 2.0,
+          "context": " is to the video interview on the Sunday evening. >>>Two<<< issues arise in relation to that.\nFirst, whether "
+        },
+        {
+          "text": "four",
+          "start_position": 43581,
+          "end_position": 43585,
+          "parsed_value": 4.0,
+          "context": "gh the watchhouse keeper. In the\nmeantime, in the >>>four<<< hours after 1.07 p.m. on the Sunday afternoon the"
+        },
+        {
+          "text": "two",
+          "start_position": 46421,
+          "end_position": 46424,
+          "parsed_value": 2.0,
+          "context": "1 (SCC).”\n[68]\nSignificantly in Rogers there were >>>two<<< features that led the Court to rule the evidence "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

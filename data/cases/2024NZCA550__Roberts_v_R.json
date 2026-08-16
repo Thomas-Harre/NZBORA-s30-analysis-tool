@@ -1,0 +1,292 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Roberts v R",
+    "year": 2024,
+    "citation": "[2024] NZCA 550",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Brewer J (Collins J, Brewer J, Osborne J)",
+    "counsel_prosecution": "P D Marshall and T Zhang; Te Tari Ture o te Karauna | Crown Law Office, Wellington",
+    "counsel_defence": "N P Chisnall KC and L A Elborough"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of cannabis plant material (over one kilogram)",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from High Court which had dismissed appeal from District Court. District Court found search unlawful but admitted evidence under s 30. High Court found search lawful. Court of Appeal affirmed High Court."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Cannabis plant material found in orange bucket in boot of vehicle, plastic bags with fingerprints",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "Lang J did not accept that the search was carried out unreasonably or for an ulterior motive. Mr Roberts's right under s 21 of the New Zealand Bill of Rights Act 1990 (NZBORA) to be free from unreasonable search was not breached."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "High Court and Court of Appeal found no breach of s 21 NZBORA; District Court found search unlawful but did not explicitly characterize as NZBORA breach in quoted passages"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Lang J disagreed with Judge Saunders' conclusion that the search was unlawful. Having reviewed the authorities, Lang J held that Senior Constable Walker was entitled to carry out an inventory search when she impounded Mr Roberts's vehicle.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court of Appeal found no breach of s 21, so did not engage in s 30 balancing"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court of Appeal found search lawful, so no impropriety to characterize"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court of Appeal found search lawful, so s 30 balancing not required. District Court had conducted s 30 balancing and admitted evidence, but those details not reproduced in Court of Appeal judgment."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Gardner v Police [2022] NZHC 1258",
+        "case_name": "Gardner v Police",
+        "neutral_citation": "[2022] NZHC 1258",
+        "court": "NZHC",
+        "year": 2022
+      },
+      {
+        "verbatim": "Casey v R [2021] NZCA 29",
+        "case_name": "Casey v R",
+        "neutral_citation": "[2021] NZCA 29",
+        "court": "NZCA",
+        "year": 2021
+      },
+      {
+        "verbatim": "R v Ngan [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "R v Ngan",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Tuato v R [2011] NZCA 278",
+        "case_name": "Tuato v R",
+        "neutral_citation": "[2011] NZCA 278",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Holdem [2014] NZCA 546",
+        "case_name": "R v Holdem",
+        "neutral_citation": "[2014] NZCA 546",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Maihi v R [2015] NZCA 438",
+        "case_name": "Maihi v R",
+        "neutral_citation": "[2015] NZCA 438",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Minto v Police [1987] 1 NZLR 374 (CA)",
+        "case_name": "Minto v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1987
+      },
+      {
+        "verbatim": "Thomas v Sawkins [1935] 2 KB 249",
+        "case_name": "Thomas v Sawkins",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1935
+      },
+      {
+        "verbatim": "Glasbrook Brothers Ltd v Glamorgan County Council [1925] AC 270",
+        "case_name": "Glasbrook Brothers Ltd v Glamorgan County Council",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1925
+      },
+      {
+        "verbatim": "Police v Gardner [2021] NZDC 18272",
+        "case_name": "Police v Gardner",
+        "neutral_citation": "[2021] NZDC 18272",
+        "court": "NZDC",
+        "year": 2021
+      }
+    ],
+    "precedent_application": "Court of Appeal applied Casey v R and the line of authority establishing that police as bailees of impounded vehicles under s 96 Land Transport Act have common law duty to inventory contents and protect against dangerous items. Distinguished Gardner v Police where search became investigatory after discovery of knife.",
+    "specific_reasoning": "Court held that s 96 impoundment creates bailment relationship imposing duty to inventory and protect property and persons. This duty derives from common law police duties identified in R v Ngan and survives enactment of Search and Surveillance Act 2012. Police entitled to search for inventory purposes and to protect towing/storage agents from dangerous items, even where owner has removed items he wanted. Search must be in good faith and reasonable, not for investigatory purposes."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Cannabis plant material found in vehicle boot",
+        "admissible": true,
+        "reason": "Search was lawful as inventory search incidental to s 96 Land Transport Act impoundment. Police as bailees entitled to inventory contents and check for dangerous items.",
+        "quote": "Lang J held that Senior Constable Walker was entitled to carry out an inventory search when she impounded Mr Roberts's vehicle."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved inventory search of impounded vehicle under s 96 Land Transport Act rather than investigatory search. Appellant argued for narrower interpretation of inventory search power requiring reasonable grounds to suspect dangerous items present. Court rejected this, holding police entitled to inventory and check for dangerous items as part of bailment duties, subject to good faith and reasonableness requirements.",
+    "reasoning_summary": "Court of Appeal held search lawful, not improperly obtained, so s 30 balancing not required. Police impounding vehicle under s 96 Land Transport Act become bailees with common law duty to inventory contents and protect against dangerous items. This duty exists to protect owner's property, prevent false theft allegations, and protect towing/storage agents. Owner's removal of desired items does not eliminate these duties. Search must be in good faith and reasonable for administrative purposes, not investigatory. If search becomes investigatory (as in Gardner), Search and Surveillance Act requirements apply."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_3_factors",
+      "s30_2b_balance"
+    ],
+    "reviewer_notes": "District Court found search unlawful and conducted s 30 balancing, admitting evidence. High Court and Court of Appeal found search lawful, so no s 30 analysis required at appellate level. District Court's s 30 analysis not reproduced in detail in Court of Appeal judgment. All s 30(3) factors marked as not engaged because Court of Appeal found no impropriety.",
+    "processed_date": "2026-07-30T19:50:01.309378",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.55,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:50:01.309739",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 4721,
+          "end_position": 4724,
+          "parsed_value": 1.0,
+          "context": "ags\ninside. These were found to contain just over >>>one<<< kilogram of cannabis plant material.\n\nRoberts v R"
+        },
+        {
+          "text": "one",
+          "start_position": 4889,
+          "end_position": 4892,
+          "parsed_value": 1.0,
+          "context": " Colvin Roberts' fingerprints were later found on >>>one<<< of the bags taken from the\nbucket.\n[11]\nSenior Co"
+        },
+        {
+          "text": "one",
+          "start_position": 8744,
+          "end_position": 8747,
+          "parsed_value": 1.0,
+          "context": "don't know what's in there so we and just because >>>one<<< day\nit might not be there, the next day it could "
+        },
+        {
+          "text": "one",
+          "start_position": 15403,
+          "end_position": 15406,
+          "parsed_value": 1.0,
+          "context": "otor vehicle and its\ncontents, the context is not >>>one<<< of criminal investigation.\n[13]\nIt is equally app"
+        },
+        {
+          "text": "one",
+          "start_position": 23568,
+          "end_position": 23571,
+          "parsed_value": 1.0,
+          "context": "rmine the\npurpose of the common law duty to allow >>>one<<< party, albeit the owner of the property,\nto exert"
+        },
+        {
+          "text": "one",
+          "start_position": 23910,
+          "end_position": 23913,
+          "parsed_value": 1.0,
+          "context": "ction of Mr Roberts's property interests was only >>>one<<< of the duties imposed on the\npolice as bailee of "
+        },
+        {
+          "text": "six",
+          "start_position": 26105,
+          "end_position": 26108,
+          "parsed_value": 6.0,
+          "context": "stol together\nwith a separate magazine containing >>>six<<< rounds of live ammunition. It is unclear\nwhether "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

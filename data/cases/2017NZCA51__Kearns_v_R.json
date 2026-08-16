@@ -1,0 +1,415 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Kearns v R",
+    "year": 2017,
+    "citation": "[2017] NZCA 51",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Williams J (Winkelmann J, Collins J concurring)",
+    "counsel_prosecution": "K S Grau; Crown Law Office, Wellington",
+    "counsel_defence": "M N Pecotic and G Ghahraman"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of a class A controlled drug (cocaine) for supply",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Matter remitted to District Court for rehearing of admissibility application"
+  },
+  "evidence_details": {
+    "type_of_evidence": "1.5 grams of cocaine found during warrantless vehicle search, plus craft knife",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 19",
+        "description": "Freedom from discrimination - alleged racial profiling in initial police approach",
+        "quote": "R had the right not to be approached and inquired of by police officers because of his race or colour. Further, Constable Lewer's subsequent approach to the appellant in the car would equally have breached s 19 if it was either a direct result of an initial discriminatory inquiry in relation to R or if it was made because the appellant was himself discovered to be a 'dark-skinned male'."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Section 3 of the NZBORA provides that its terms apply to executive action and acts done in the performance of public functions, duties or powers prescribed by law. Police approach and inquiry on the beat meets that description."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "We conclude that impropriety is established in this respect because Constable Lewer could not reasonably have suspected the appellant lacked a reasonable excuse for having this kind of knife with him without first having asked the questions we have outlined here. This is then a breach of an enactment in accordance with the definition of 'improperly obtained' in s 30(5)(a) of the Evidence Act.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "We cannot see how this right could be limited or circumscribed in any way capable of demonstrable justification in terms of s 5 of the NZBORA.",
+      "note": "Court emphasized the fundamental importance of s 19 NZBORA right to freedom from racial discrimination"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "technical",
+      "direction": "favours_admission",
+      "quote": "Ms Grau accepted in her submission that the search was vulnerable in this respect but argued that the breach was technical and minor in nature.",
+      "note": "Crown characterization accepted by Court regarding failure to ask about reasonable excuse for craft knife"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Judge Down in District Court noted the charge was 'far more serious' than the craft knife matter, but Court of Appeal did not engage this factor in its own analysis"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court declined to conduct s 30 balancing exercise: 'We think it premature to venture a view as to the s 30 balancing exercise when the issue is connected with the lawfulness of the first approach to R, which remains unresolved. The s 30 exercise, if it needs to be conducted, is best done once the factual findings in respect of the issue raised on the first ground of appeal have been addressed.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Enever v The King (1906) 3 CLR 969 at 975—976 approved in Fisher v Oldham Corp [1930] 2 KB 364 (KB) at 372",
+        "case_name": "Enever v The King",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1906
+      },
+      {
+        "verbatim": "R v Ngan [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "R v Ngan",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Moulton v Police [1980] 1 NZLR 443 (CA) at 444",
+        "case_name": "Moulton v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1980
+      },
+      {
+        "verbatim": "R v Miles [2012] NZHC 1820",
+        "case_name": "R v Miles",
+        "neutral_citation": "[2012] NZHC 1820",
+        "court": "NZHC",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Hanford HC Auckland CRI-2007-057-1922, 24 July 2008",
+        "case_name": "R v Hanford",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Kuru v Police [2015] NZHC 357",
+        "case_name": "Kuru v Police",
+        "neutral_citation": "[2015] NZHC 357",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Boskell [2014] NZHC 2012",
+        "case_name": "R v Boskell",
+        "neutral_citation": "[2014] NZHC 2012",
+        "court": "NZHC",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Follas HC Rotorua CRI-2009-077-1516, 22 November 2010",
+        "case_name": "R v Follas",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Austin, Nichols & Co Inc v Stichting Lodestar [2007] NZSC 103, [2008] 2 NZLR 141",
+        "case_name": "Austin, Nichols & Co Inc v Stichting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied R v Ngan to establish that NZBORA constraints apply to police common law powers of approach and inquiry. Court distinguished R v Miles regarding onus of proof, finding it concerned ex parte warrant duties rather than establishing a general onus on prosecution.",
+    "specific_reasoning": "Court emphasized that s 30(2)(a) requires judge to make positive finding on balance of probabilities whether evidence improperly obtained, with no onus on either party. Judge must choose which scenario (proper or improper) is most probable on available evidence."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "cocaine and craft knife from vehicle search",
+        "admissible": false,
+        "reason": "Matter remitted for rehearing - impropriety established regarding failure to inquire about reasonable excuse for craft knife; racial profiling issue not properly addressed by District Court",
+        "quote": "The matter is remitted back to the District Court to be reheard on the basis set out in this judgment."
+      }
+    ],
+    "case_level_disposition": "not_determined",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved significant analysis of racial profiling and s 19 NZBORA in context of police stop-and-search powers. Court emphasized need for 'close look' at evidence where racial discrimination alleged, given empirical evidence of unconscious bias in policing. Court also addressed definitional question of whether craft knife qualifies as 'knife' under s 28 Search and Surveillance Act 2012.",
+    "reasoning_summary": "Court of Appeal allowed appeal and remitted matter for rehearing on two grounds: (1) District Court Judge failed to properly address whether initial police approach to appellant's associate was racially motivated in breach of s 19 NZBORA - Judge focused only on manner of inquiry not motive; (2) Even accepting Judge's credibility findings, search was improper because officer failed to ask appellant whether he had reasonable excuse for possessing craft knife before invoking search power. Court declined to conduct s 30(2)(b) balancing exercise pending resolution of racial profiling issue on remittal."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is an interlocutory appeal resulting in remittal rather than final determination of admissibility. The Court made a finding of impropriety regarding the craft knife search but expressly declined to conduct the s 30(2)(b) balancing exercise pending rehearing of the racial profiling issue. The s 30(3) factors were minimally engaged because the Court did not reach the balancing stage.",
+    "processed_date": "2026-07-30T15:13:23.410680",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.69,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:13:23.411488",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 4879,
+          "end_position": 4883,
+          "parsed_value": 4.0,
+          "context": "Saturday night the appellant, Mr Kearns, was with >>>four<<< others in central Auckland. They\nwere in a Mazda "
+        },
+        {
+          "text": "two",
+          "start_position": 6819,
+          "end_position": 6822,
+          "parsed_value": 2.0,
+          "context": "e\nexcluded under s 30 of the Evidence Act 2006 on >>>two<<< grounds:\n(a)\nThere was no proper basis for Consta"
+        },
+        {
+          "text": "three",
+          "start_position": 7669,
+          "end_position": 7674,
+          "parsed_value": 3.0,
+          "context": "uments advanced\nbefore him.\n[7]\nThe appeal raises >>>three<<< broad issues:\n(a)\nWas the Constable's initial inq"
+        },
+        {
+          "text": "Two",
+          "start_position": 8607,
+          "end_position": 8610,
+          "parsed_value": 2.0,
+          "context": "hts. The\nappellant parked his car in the carpark. >>>Two<<< rear passengers in the car left to go to a party "
+        },
+        {
+          "text": "two",
+          "start_position": 8749,
+          "end_position": 8752,
+          "parsed_value": 2.0,
+          "context": "ssenger, also left the vehicle but returned about >>>two<<< minutes later. He was\nmaking his way back to the "
+        },
+        {
+          "text": "four",
+          "start_position": 8839,
+          "end_position": 8843,
+          "parsed_value": 4.0,
+          "context": " back to the vehicle when a police van containing >>>four<<< officers from a downtown policing\nunit came throu"
+        },
+        {
+          "text": "two",
+          "start_position": 9229,
+          "end_position": 9232,
+          "parsed_value": 2.0,
+          "context": " Yee. Constable Lewer saw R who was at that point >>>two<<< to three metres from\nthe Mazda. The Constable des"
+        },
+        {
+          "text": "three",
+          "start_position": 9236,
+          "end_position": 9241,
+          "parsed_value": 3.0,
+          "context": "onstable Lewer saw R who was at that point two to >>>three<<< metres from\nthe Mazda. The Constable described hi"
+        },
+        {
+          "text": "three",
+          "start_position": 9752,
+          "end_position": 9757,
+          "parsed_value": 3.0,
+          "context": "There were no “flags”\nin relation to it.\n[11]\nThe >>>three<<< constables then alighted leaving Senior Sergeant "
+        },
+        {
+          "text": "two",
+          "start_position": 10293,
+          "end_position": 10296,
+          "parsed_value": 2.0,
+          "context": " driver's seat. There was an exchange between the >>>two<<<. The sequence and\ndetails of that exchange are de"
+        },
+        {
+          "text": "two",
+          "start_position": 12215,
+          "end_position": 12218,
+          "parsed_value": 2.0,
+          "context": "aches.\nApproach and inquiry powers\n[16]\nThere are >>>two<<< propositions bound up in Ms Pecotic's argument un"
+        },
+        {
+          "text": "eight",
+          "start_position": 13771,
+          "end_position": 13776,
+          "parsed_value": 8.0,
+          "context": "008 describes “keeping the peace”\nas the first of >>>eight<<< identified police functions in New Zealand.\n[19]\n"
+        },
+        {
+          "text": "two",
+          "start_position": 19094,
+          "end_position": 19097,
+          "parsed_value": 2.0,
+          "context": " vehicle … and a\nmale standing off, approximately >>>two<<< or three metres off to the left of that vehicle”."
+        },
+        {
+          "text": "three",
+          "start_position": 19101,
+          "end_position": 19106,
+          "parsed_value": 3.0,
+          "context": "e … and a\nmale standing off, approximately two or >>>three<<< metres off to the left of that vehicle”. The Cons"
+        },
+        {
+          "text": "five",
+          "start_position": 19247,
+          "end_position": 19251,
+          "parsed_value": 5.0,
+          "context": "peak with the male. He said the male was probably >>>five<<< metres away from\nhim when he (Constable Lewer) sp"
+        },
+        {
+          "text": "one",
+          "start_position": 22249,
+          "end_position": 22252,
+          "parsed_value": 1.0,
+          "context": " refuse to make a finding on the issue. A finding >>>one<<< way\nor the other is required. 13\n[36]\nMs Pecotic "
+        },
+        {
+          "text": "one",
+          "start_position": 23947,
+          "end_position": 23950,
+          "parsed_value": 1.0,
+          "context": "\nwalking towards a car in a carpark. That is what >>>one<<< would expect of a member of the public in such\na "
+        },
+        {
+          "text": "two",
+          "start_position": 28679,
+          "end_position": 28682,
+          "parsed_value": 2.0,
+          "context": " but,\nhe appears to have said, this was only when >>>two<<< hands became necessary at the end of the manoeuvr"
+        },
+        {
+          "text": "two",
+          "start_position": 31495,
+          "end_position": 31498,
+          "parsed_value": 2.0,
+          "context": " than in his own reasoning), the Judge\nalso noted >>>two<<< further issues with the appellant's evidence. Fir"
+        },
+        {
+          "text": "two",
+          "start_position": 32131,
+          "end_position": 32134,
+          "parsed_value": 2.0,
+          "context": "all, it can be inferred that\nthe Judge took these >>>two<<< matters into account in reaching his conclusion.\n"
+        },
+        {
+          "text": "Two",
+          "start_position": 33578,
+          "end_position": 33581,
+          "parsed_value": 2.0,
+          "context": "ly, no charge was brought in\nrelation to it.\n[55]\n>>>Two<<< issues arise: (a) whether the Judge erred in his "
+        },
+        {
+          "text": "two",
+          "start_position": 34305,
+          "end_position": 34308,
+          "parsed_value": 2.0,
+          "context": "he was presented with a very stark choice between >>>two<<< competing narratives:\neither Constable Lewer had "
+        },
+        {
+          "text": "two",
+          "start_position": 34961,
+          "end_position": 34964,
+          "parsed_value": 2.0,
+          "context": "e recorded the Crown's submission that there were >>>two<<<\nflaws in the appellant's narrative. The first was"
+        },
+        {
+          "text": "one",
+          "start_position": 35265,
+          "end_position": 35268,
+          "parsed_value": 1.0,
+          "context": "his jacket pocket and this could not be done with >>>one<<< hand.\nThe second was that, at the scene, the appe"
+        },
+        {
+          "text": "one",
+          "start_position": 36975,
+          "end_position": 36978,
+          "parsed_value": 1.0,
+          "context": "nsive weapons or disabling substances\n…\n(4)\nEvery >>>one<<< is liable to imprisonment for a term not exceedin"
+        },
+        {
+          "text": "one",
+          "start_position": 40048,
+          "end_position": 40051,
+          "parsed_value": 1.0,
+          "context": " to provide an innocent explanation (if\nthere was >>>one<<<) in light of the broad language of this element. "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

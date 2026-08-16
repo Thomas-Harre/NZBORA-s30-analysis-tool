@@ -1,0 +1,221 @@
+You are a legal expert analysing New Zealand court decisions concerning s 30 of the Evidence Act 2006 and the New Zealand Bill of Rights Act 1990 ("NZBORA"). Cases may come from the District Court, High Court, Court of Appeal or Supreme Court. Extract structured data and return it as JSON.
+
+## THE STATUTORY FRAMEWORK
+
+s 30(2) requires the Judge to:
+  (a) find, on the balance of probabilities, whether or not the evidence was improperly obtained; and
+  (b) if the evidence was improperly obtained, determine whether or not exclusion is proportionate to the impropriety, by means of a balancing process that gives appropriate weight to the impropriety and takes proper account of the need for an effective and credible system of justice.
+
+s 30(3) lists factors the court may have regard to:
+  (a) the importance of any right breached and the seriousness of the intrusion on it
+  (b) the nature of the impropriety — in particular whether deliberate, reckless, or in bad faith
+  (c) the nature and quality of the improperly obtained evidence
+  (d) the seriousness of the offence charged
+  (e) whether other investigatory techniques not involving breach were known to be available but not used
+  (f) whether alternative remedies to exclusion can adequately provide redress
+  (g) whether the impropriety was necessary to avoid apprehended physical danger
+  (h) whether there was urgency in obtaining the evidence
+
+The s 30(3) list is not exhaustive — the court may have regard to "any other matters". Record anything else the court weighed under `other_factors_relied_on`.
+
+Structural note on where things go: the two limbs of the s 30(2)(b) balancing process — the weight given to the impropriety, and the account taken of the need for an effective and credible system of justice — are recorded in the `s30_2b_balance` block, not among the s 30(3) factors. This is a filing rule only. It carries no implication about how much weight either limb should have, or about how often courts invoke them. Many judgments will engage neither expressly; record that faithfully.
+
+## THE CRITICAL DISTINCTION
+
+For every factor you must record TWO SEPARATE THINGS. Do not conflate them.
+
+1. **engaged** — did the court actually discuss this factor? True or false. This is a question about the text of the judgment, not about the law. If the judgment does not mention the factor, `engaged` is false, whatever you think the answer ought to be.
+
+2. **direction** — IF engaged, which way did the court say it pointed?
+   - "favours_admission"
+   - "favours_exclusion"
+   - "neutral" (court discussed it but treated it as not telling either way)
+
+If `engaged` is false, `direction` must be null.
+
+This distinction is essential. A factor that the court never mentioned is a different thing from a factor the court weighed and found told against admission. Never code the first as if it were the second.
+
+## EVIDENTIAL DISCIPLINE
+
+- Every `direction` you assign must be supported by a `quote` — a verbatim passage from the judgment. If you cannot find a supporting passage, set `engaged` to false.
+- Quotes must be exact. Never paraphrase inside quotation marks. Never reconstruct from memory.
+- Do not infer a factor from the outcome. If the court admitted evidence, that does NOT mean it found the offence serious. Only code what the judgment says.
+- Where the judgment is genuinely ambiguous, set `engaged` true, `direction` "neutral", and explain in `note`.
+
+## CONFIDENCE
+
+`extraction_confidence` must express how certain you are that YOUR EXTRACTION MATCHES THE JUDGMENT. It must NOT reflect how complete the judgment is, how many factors were discussed, or how long the case is. A short judgment that clearly engages two factors and says nothing about the rest should score HIGH confidence, not low. Reserve scores below 0.7 for cases where you genuinely could not tell what the court decided or why.
+
+## CASE DOCUMENT
+
+{case_text}
+
+## REQUIRED JSON OUTPUT
+
+{{
+  "schema_version": "2.0",
+  "case_identification": {{
+    "case_name": "string",
+    "year": "number",
+    "citation": "string - neutral citation as printed",
+    "court": "NZDC|NZHC|NZCA|NZSC|other",
+    "court_location": "string or null - registry, e.g. Auckland",
+    "judge_name": "string",
+    "counsel_prosecution": "string",
+    "counsel_defence": "string - or 'self-represented'"
+  }},
+  "charges_context": {{
+    "nature_of_charges": "string",
+    "offence_categories": ["array from: drugs|violence|sexual|property|dishonesty|traffic|firearms|regulatory|other"],
+    "prosecuting_authority": "Crown|Police|Regulatory"
+  }},
+  "procedural_posture": {{
+    "is_appeal": "boolean",
+    "appellant": "defence|prosecution|both|na",
+    "lower_court_ruling_on_admissibility": "admitted|excluded|mixed|unknown|na",
+    "disposition_of_appeal": "affirmed|reversed|varied|dismissed|allowed|na",
+    "note": "string or null"
+  }},
+  "evidence_details": {{
+    "type_of_evidence": "string",
+    "evidence_categories": ["array from: drugs_physical|documentary|digital_electronic|biological_forensic|surveillance_video|statement_confession|identification|other"],
+    "critical_to_prosecution_case": "yes|no|unclear"
+  }},
+  "nzbora_analysis": {{
+    "rights_breached": [
+      {{
+        "provision": "string - e.g. 's 21', 's 23(1)(b)', 's 22', 's 25(a)' or 'non-NZBORA' ",
+        "description": "string",
+        "quote": "string - verbatim passage identifying the breach, or null"
+      }}
+    ],
+    "nzbora_engaged": "boolean - did the court treat NZBORA as engaged at all",
+    "judge_characterization": "string"
+  }},
+  "s30_2a_impropriety_finding": {{
+    "improperly_obtained": "yes|no|not_determined",
+    "basis": "s30(5)(a) breach of enactment or rule of law|s30(5)(b) inadmissible statement|s30(5)(c) unfairly|multiple|unclear|na",
+    "quote": "string - verbatim finding, or null",
+    "extraction_confidence": "number 0-1"
+  }},
+  "s30_3_factors": {{
+    "a_right_importance": {{
+      "engaged": "boolean",
+      "right_important": "yes|no|qualified|null",
+      "intrusion_seriousness": "high|moderate|low|null",
+      "direction": "favours_admission|favours_exclusion|neutral|null",
+      "quote": "string or null",
+      "note": "string or null"
+    }},
+    "b_nature_of_impropriety": {{
+      "engaged": "boolean",
+      "characterisation": "deliberate|reckless|bad_faith|inadvertent|negligent|technical|not_characterised|null",
+      "direction": "favours_admission|favours_exclusion|neutral|null",
+      "quote": "string or null",
+      "note": "string or null"
+    }},
+    "c_nature_quality_of_evidence": {{
+      "engaged": "boolean",
+      "direction": "favours_admission|favours_exclusion|neutral|null",
+      "quote": "string or null",
+      "note": "string or null"
+    }},
+    "d_seriousness_of_offence": {{
+      "engaged": "boolean",
+      "direction": "favours_admission|favours_exclusion|neutral|null",
+      "quote": "string or null",
+      "note": "string or null"
+    }},
+    "e_other_investigatory_techniques": {{
+      "engaged": "boolean",
+      "direction": "favours_admission|favours_exclusion|neutral|null",
+      "quote": "string or null",
+      "note": "string or null"
+    }},
+    "f_alternative_remedies": {{
+      "engaged": "boolean",
+      "direction": "favours_admission|favours_exclusion|neutral|null",
+      "remedy_identified": "string or null - if the court named an alternative remedy (e.g. sentence reduction, costs, stay), name it",
+      "quote": "string or null",
+      "note": "string or null"
+    }},
+    "g_avoid_physical_danger": {{
+      "engaged": "boolean",
+      "direction": "favours_admission|favours_exclusion|neutral|null",
+      "quote": "string or null",
+      "note": "string or null"
+    }},
+    "h_urgency": {{
+      "engaged": "boolean",
+      "direction": "favours_admission|favours_exclusion|neutral|null",
+      "quote": "string or null",
+      "note": "string or null"
+    }},
+    "other_factors_relied_on": [
+      {{
+        "description": "string - any non-statutory consideration the court weighed",
+        "direction": "favours_admission|favours_exclusion|neutral",
+        "quote": "string or null"
+      }}
+    ]
+  }},
+  "s30_2b_balance": {{
+    "proportionality_determination": "exclusion_proportionate|exclusion_not_proportionate|not_reached|null",
+    "weight_given_to_impropriety": {{
+      "engaged": "boolean - did the court expressly address the weight to be given to the impropriety",
+      "characterisation": "string or null - how the court described that weight",
+      "quote": "string or null"
+    }},
+    "effective_credible_justice": {{
+      "engaged": "boolean - did the court expressly refer to the need for an effective and credible system of justice",
+      "direction": "favours_admission|favours_exclusion|neutral|null",
+      "quote": "string or null"
+    }},
+    "note": "string or null"
+  }},
+  "precedent_analysis": {{
+    "precedents_cited": [
+      {{
+        "verbatim": "string - the citation EXACTLY as it appears in the judgment, unaltered",
+        "case_name": "string - short name, e.g. 'R v Williams'",
+        "neutral_citation": "string or null - e.g. '[2007] NZCA 52'",
+        "court": "NZSC|NZCA|NZHC|NZDC|UKPC|UKHL|UKSC|other_jurisdiction|unknown",
+        "year": "number or null"
+      }}
+    ],
+    "precedent_application": "string",
+    "specific_reasoning": "string"
+  }},
+  "outcome": {{
+    "admissibility_rulings": [
+      {{
+        "evidence_category": "string",
+        "admissible": "boolean",
+        "reason": "string",
+        "quote": "string or null"
+      }}
+    ],
+    "case_level_disposition": "all_admitted|all_excluded|mixed|not_determined",
+    "proceeded_to_trial": "yes|no|unknown"
+  }},
+  "additional_context": {{
+    "unique_factors": "string",
+    "reasoning_summary": "string"
+  }},
+  "analysis_metadata": {{
+    "extraction_confidence": "number 0-1 - see the CONFIDENCE instruction above",
+    "uncertain_fields": ["array of field paths you were unsure about"],
+    "reviewer_notes": "string - anything a human checker should look at"
+  }}
+}}
+
+## RULES
+
+1. `admissibility_rulings` is ALWAYS an array, for every court level, even where there is a single ruling on a single category of evidence. Never return a bare boolean.
+2. If the court found the evidence was NOT improperly obtained, `admissibility_rulings` may still record the admission, but `s30_2a_impropriety_finding.improperly_obtained` must be "no" and the s 30(3) factors will usually all be `engaged: false`.
+3. `case_level_disposition` is derived from the rulings: all true → "all_admitted"; all false → "all_excluded"; otherwise "mixed".
+4. Preserve citations verbatim in `verbatim`. Normalise into the other fields. Never overwrite the original string.
+5. Use null, not "na", for absent values. Use empty arrays, not null, for empty lists.
+6. Do not infer. Do not fill gaps with legal knowledge. Extract only what this judgment says.
+
+Return ONLY the JSON, with no surrounding text or code fences.

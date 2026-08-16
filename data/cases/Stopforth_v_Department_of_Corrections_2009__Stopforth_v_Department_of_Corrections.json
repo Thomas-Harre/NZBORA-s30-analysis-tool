@@ -1,0 +1,440 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Stopforth v Department of Corrections",
+    "year": 2009,
+    "citation": "HC Palmerston North CRI-2009-454-44, 17 December 2009",
+    "court": "NZHC",
+    "court_location": "Palmerston North",
+    "judge_name": "MacKenzie J",
+    "counsel_prosecution": "ASA Hall; Crown Solicitor",
+    "counsel_defence": "P S Coles"
+  },
+  "charges_context": {
+    "nature_of_charges": "Breach of home detention conditions (consumption of alcohol and cannabis)",
+    "offence_categories": [
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "varied",
+    "note": "Appeal against conviction dismissed; appeal against sentence allowed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Admission of cannabis consumption made to probation officer",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23",
+        "description": "Rights of person under detention - failure to caution before questioning",
+        "quote": "Judge Atkins held that the appellant's rights under s 23 of BORA had been breached"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Judge held that the appellant's rights under s 23 of BORA had been breached, but that on the basis of the balancing exercise in s 30 of the Evidence Act 2006, the evidence was admissible"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Judge Atkins held that the appellant's rights under s 23 of BORA had been breached",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed in the High Court judgment on appeal"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed in the High Court judgment on appeal"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed in the High Court judgment on appeal"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed in the High Court judgment on appeal"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed in the High Court judgment on appeal"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "Not discussed in the High Court judgment on appeal"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed in the High Court judgment on appeal"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed in the High Court judgment on appeal"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The High Court on appeal did not re-conduct the s 30 balancing exercise, but rather deferred to the District Court's careful and thorough review"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v R CA184/92, CA171/92, 3 August 1993",
+        "case_name": "R v R",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Piper HC Auckland CRI-2007-004-00798, 27 February 2008",
+        "case_name": "R v Piper",
+        "neutral_citation": "HC Auckland CRI-2007-004-00798",
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Pahi v Police HC Christchurch CRI-2008-409-102, 10 July 2008",
+        "case_name": "Pahi v Police",
+        "neutral_citation": "HC Christchurch CRI-2008-409-102",
+        "court": "NZHC",
+        "year": 2008
+      }
+    ],
+    "precedent_application": "The High Court declined to follow R v Piper as establishing a general rule for arithmetical calculation in substituting imprisonment for home detention. The Court noted that Judge Atkins had applied R v R in concluding that s 23 NZBORA rights were breached, and the respondent did not challenge that conclusion.",
+    "specific_reasoning": "MacKenzie J stated: 'I do not consider that, in that decision, Keane J is to be taken as establishing a general rule that in all cases there must be an arithmetical calculation of the sort he considered appropriate in that case.' The Court also noted that Judge Atkins 'conducted a very careful and thorough review in carrying out the balancing exercise' under s 30, and 'would not regard this case as a proper one for the intervention of this Court on that balancing exercise.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Admission of cannabis consumption",
+        "admissible": true,
+        "reason": "District Court conducted careful and thorough s 30 balancing exercise; High Court declined to intervene",
+        "quote": "Judge Atkins conducted a very careful and thorough review in carrying out the balancing exercise. I would not regard this case as a proper one for the intervention of this Court on that balancing exercise."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved the application of s 23 NZBORA rights to a person serving home detention, a context that the High Court noted 'may at some stage require close consideration.' The appeal was primarily focused on sentence rather than the admissibility ruling. The High Court noted the practical effect of the conviction assumed much less importance given the sentence appeal outcome.",
+    "reasoning_summary": "The High Court on appeal did not re-examine the s 30 balancing exercise in detail, instead deferring to the District Court's 'very careful and thorough review.' MacKenzie J noted that the way the balancing test applies to probation officers monitoring home detention 'is an important matter, which may require more detailed consideration in the future,' but declined to venture upon that issue in this case. The appeal against conviction was dismissed, while the appeal against sentence was allowed on different grounds relating to the appropriateness of the substituted sentence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_3_factors"
+    ],
+    "reviewer_notes": "This is an appeal judgment that does not re-conduct the s 30 analysis in detail. The District Court (Judge Atkins) conducted the original s 30 balancing exercise in a reserved decision dated 17 August 2009, but that decision is not reproduced in this judgment. The High Court deferred to that analysis without detailing which specific s 30(3) factors were engaged. All s 30(3) factors are marked as not engaged because the High Court judgment does not discuss them, though they may have been discussed in the District Court's original ruling.",
+    "processed_date": "2026-07-30T11:22:30.300385",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.66,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Palmerston North CRI-2009-454-44, 17 December 2009'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:22:30.300752",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 379,
+          "end_position": 382,
+          "parsed_value": 2.0,
+          "context": "s\nUnsuccessful appeal by S against conviction for >>>two<<< breaches of home detention; successful appeal by "
+        },
+        {
+          "text": "one",
+          "start_position": 552,
+          "end_position": 555,
+          "parsed_value": 1.0,
+          "context": "n and other less serious charges to total term\nof >>>one<<< year's home detention with $52,000 reparation and"
+        },
+        {
+          "text": "one",
+          "start_position": 606,
+          "end_position": 609,
+          "parsed_value": 1.0,
+          "context": "year's home detention with $52,000 reparation and >>>one<<< year six months' disqualification from driving;\ns"
+        },
+        {
+          "text": "six",
+          "start_position": 615,
+          "end_position": 618,
+          "parsed_value": 6.0,
+          "context": "me detention with $52,000 reparation and one year >>>six<<< months' disqualification from driving;\nsupervisin"
+        },
+        {
+          "text": "seven",
+          "start_position": 1007,
+          "end_position": 1012,
+          "parsed_value": 7.0,
+          "context": "New Zealand Bill\nof Rights Act 1990; S had served >>>seven<<< months of sentence; on application by DoC to canc"
+        },
+        {
+          "text": "five",
+          "start_position": 1470,
+          "end_position": 1474,
+          "parsed_value": 5.0,
+          "context": "riate substitution of remaining home detention of >>>five<<< months was 10 months' imprisonment; for two\nbreac"
+        },
+        {
+          "text": "two",
+          "start_position": 1515,
+          "end_position": 1518,
+          "parsed_value": 2.0,
+          "context": "n of five months was 10 months' imprisonment; for >>>two<<<\nbreaches, Judge imposed additional cumulative sen"
+        },
+        {
+          "text": "one",
+          "start_position": 1578,
+          "end_position": 1581,
+          "parsed_value": 1.0,
+          "context": " Judge imposed additional cumulative sentences of >>>one<<< month and two months respectively, bringing\ntotal"
+        },
+        {
+          "text": "two",
+          "start_position": 1592,
+          "end_position": 1595,
+          "parsed_value": 2.0,
+          "context": " additional cumulative sentences of one month and >>>two<<< months respectively, bringing\ntotal from 10 month"
+        },
+        {
+          "text": "one",
+          "start_position": 1650,
+          "end_position": 1653,
+          "parsed_value": 1.0,
+          "context": "hs respectively, bringing\ntotal from 10 months to >>>one<<< year one month; basis of appeal against convictio"
+        },
+        {
+          "text": "one",
+          "start_position": 1659,
+          "end_position": 1662,
+          "parsed_value": 1.0,
+          "context": "tively, bringing\ntotal from 10 months to one year >>>one<<< month; basis of appeal against conviction was rul"
+        },
+        {
+          "text": "one",
+          "start_position": 1995,
+          "end_position": 1998,
+          "parsed_value": 1.0,
+          "context": "cing exercise under\ns 30 EA; this case not proper >>>one<<< for intervention of Court on that balancing exerc"
+        },
+        {
+          "text": "four",
+          "start_position": 2719,
+          "end_position": 2723,
+          "parsed_value": 4.0,
+          "context": "ther than completing his sentence, S spent nearly >>>four<<< months of what would have been term of home\ndeten"
+        },
+        {
+          "text": "six",
+          "start_position": 2860,
+          "end_position": 2863,
+          "parsed_value": 6.0,
+          "context": "of home detention would have ended, spent another >>>six<<< months on bail\nterms which were similarly restric"
+        },
+        {
+          "text": "seven",
+          "start_position": 3072,
+          "end_position": 3077,
+          "parsed_value": 7.0,
+          "context": "hs imposed on original charge quashed and term of >>>seven<<< months two weeks\nsubstituted; sentences on other "
+        },
+        {
+          "text": "two",
+          "start_position": 3085,
+          "end_position": 3088,
+          "parsed_value": 2.0,
+          "context": " original charge quashed and term of seven months >>>two<<< weeks\nsubstituted; sentences on other charges to "
+        },
+        {
+          "text": "two",
+          "start_position": 5639,
+          "end_position": 5642,
+          "parsed_value": 2.0,
+          "context": "ectronic monitoring bail followed.\n[4]\nThere were >>>two<<< unsuccessful attempts to hear the defended charge"
+        },
+        {
+          "text": "seven",
+          "start_position": 6875,
+          "end_position": 6880,
+          "parsed_value": 7.0,
+          "context": "detention, he noted that\nthe appellant had served >>>seven<<< months of the sentence and had five months to com"
+        },
+        {
+          "text": "five",
+          "start_position": 6912,
+          "end_position": 6916,
+          "parsed_value": 5.0,
+          "context": "t had served seven months of the sentence and had >>>five<<< months to complete.\nJudge Atkins noted that he fe"
+        },
+        {
+          "text": "five",
+          "start_position": 7507,
+          "end_position": 7511,
+          "parsed_value": 5.0,
+          "context": "n substitution of the remaining home detention of >>>five<<< months would be 10 months\nimprisonment.\n(b)\nFor t"
+        },
+        {
+          "text": "two",
+          "start_position": 7564,
+          "end_position": 7567,
+          "parsed_value": 2.0,
+          "context": "nths would be 10 months\nimprisonment.\n(b)\nFor the >>>two<<< breaches, consumption of alcohol and cannabis res"
+        },
+        {
+          "text": "one",
+          "start_position": 7674,
+          "end_position": 7677,
+          "parsed_value": 1.0,
+          "context": "ly, he imposed\nadditional cumulative sentences of >>>one<<< month and two months respectively, bringing the\nt"
+        },
+        {
+          "text": "two",
+          "start_position": 7688,
+          "end_position": 7691,
+          "parsed_value": 2.0,
+          "context": "\nadditional cumulative sentences of one month and >>>two<<< months respectively, bringing the\ntotal from 10 m"
+        },
+        {
+          "text": "seven",
+          "start_position": 8272,
+          "end_position": 8277,
+          "parsed_value": 7.0,
+          "context": "y 2009, for the original offending. He had served\n>>>seven<<< months of that sentence by December 2008. He then"
+        },
+        {
+          "text": "four",
+          "start_position": 8353,
+          "end_position": 8357,
+          "parsed_value": 4.0,
+          "context": "y December 2008. He then spent a period of nearly >>>four<<< months, from 4\nDecember 2008 to 31 March 2009, in"
+        },
+        {
+          "text": "two",
+          "start_position": 8703,
+          "end_position": 8706,
+          "parsed_value": 2.0,
+          "context": "t must return to prison and serve\na term of about >>>two<<< months (one half of the sentence of 13 months, le"
+        },
+        {
+          "text": "one",
+          "start_position": 8715,
+          "end_position": 8718,
+          "parsed_value": 1.0,
+          "context": "n to prison and serve\na term of about two months (>>>one<<< half of the sentence of 13 months, less the perio"
+        },
+        {
+          "text": "Nine",
+          "start_position": 9167,
+          "end_position": 9171,
+          "parsed_value": 9.0,
+          "context": "therwise have imposed was 18 months imprisonment. >>>Nine<<< months home detention\nwas nevertheless appropriat"
+        },
+        {
+          "text": "nine",
+          "start_position": 9306,
+          "end_position": 9310,
+          "parsed_value": 9.0,
+          "context": "o be released halfway\nthrough the sentence, after >>>nine<<< months. In sentencing you now to imprisonment, in"
+        },
+        {
+          "text": "Six",
+          "start_position": 9522,
+          "end_position": 9525,
+          "parsed_value": 6.0,
+          "context": "which you have served the sentence now cancelled. >>>Six<<< months\nof that sentence remains to be served.”\n[8"
+        },
+        {
+          "text": "four",
+          "start_position": 11125,
+          "end_position": 11129,
+          "parsed_value": 4.0,
+          "context": "ed a term of imprisonment. He has now experienced >>>four<<< months\nin prison. The “clang of the prison gates”"
+        },
+        {
+          "text": "four",
+          "start_position": 12450,
+          "end_position": 12454,
+          "parsed_value": 4.0,
+          "context": "om it in May 2009, the appellant has spent nearly >>>four<<< months of what would have\nbeen a term of home det"
+        },
+        {
+          "text": "six",
+          "start_position": 12593,
+          "end_position": 12596,
+          "parsed_value": 6.0,
+          "context": "of home detention would have ended, spent\nanother >>>six<<< months on bail terms which were similarly restric"
+        },
+        {
+          "text": "one",
+          "start_position": 15536,
+          "end_position": 15539,
+          "parsed_value": 1.0,
+          "context": "xercise. I would not regard this case as a proper >>>one<<< for\nthe intervention of this Court on that balanc"
+        },
+        {
+          "text": "seven",
+          "start_position": 15882,
+          "end_position": 15887,
+          "parsed_value": 7.0,
+          "context": "d on the original\ncharge is quashed and a term of >>>seven<<< and a half months is substituted. The sentences o"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

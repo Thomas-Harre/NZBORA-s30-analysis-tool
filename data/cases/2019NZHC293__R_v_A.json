@@ -1,0 +1,452 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v A",
+    "year": 2019,
+    "citation": "[2019] NZHC 293",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Churchman J, Judge Billington QC, Judge McGregor",
+    "counsel_prosecution": "L M Ferris and N T O'Brien; Office of the Director of Military Prosecutions, Wellington",
+    "counsel_defence": "M Mason and L Tucker; Mason & Mortimer Lawyers, Pukekohe"
+  },
+  "charges_context": {
+    "nature_of_charges": "Seven charges against the Armed Forces Discipline Act 1971 in relation to offering to supply a Class B controlled drug",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from Court Martial pre-trial ruling excluding evidence from cellphone search"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidence obtained from search of G's cellphone, including text messages relating to drug transactions",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure",
+        "quote": "The search was both unlawful and unreasonable, and therefore improperly obtained."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The search of G's cellphone was unlawful under s 95 of the Armed Forces Discipline Act 1971 and breached the right to be secure against unreasonable search or seizure under s 21 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The procedure followed for obtaining the cellphone evidence was both unlawful and unreasonable, and therefore improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "a breach of privacy with respect to a mobile device is also serious. While A's privacy interest in the cellphone that was the subject of the search was arguably limited only to those communications to which he was a party, he undoubtedly had a privacy interest which was breached. Searching G's cellphone when there were no reasonable grounds to suspect there might be evidence on it relating to the commission of an offence (other than what he had already admitted to) was a serious breach of his right to privacy. This is an important right, as is the right to be secure against unreasonable search or seizure.",
+      "note": "Court Martial Judge noted that while service personnel have greater liability to be searched, that does not extend to automatic right to search a cellphone, and they are still entitled to protection against unlawful searches"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_exclusion",
+      "quote": "While the Judge determined that the search was not done in bad faith, he found that LMP Coates should have known that he was obliged to give sufficient information to LTCDR Gibbs to enable him to properly form reasonable grounds to suspect. In turn, LTCDR Gibbs had been careless in granting permission based on the first email without further enquiry.",
+      "note": "Court found LTCDR Gibbs' decision to authorise the search seriously flawed; search characterised as fishing expedition"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the Judge accepted that the quality of the evidence is high",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Offering to supply Class B drugs are serious charges. The seriousness of these charges, particularly given their nature within the military context, weigh in favour of the evidence being admissible under s 30",
+      "note": "Court found Court Martial erred in focusing on G's offences rather than A's; A faced seven charges of offering to supply Class B drugs (MDMA) over four months"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "in terms of s 30(3)(g) there was no apprehended physical danger",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "in terms of s 30(3)(h) there was no particular urgency",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Centrality of evidence to prosecution case",
+        "direction": "favours_admission",
+        "quote": "It is our view that the importance of the evidence to the prosecution case is a factor that can be taken into consideration. The evidence appears to be central to the Crown's case and is therefore a factor which would weigh in favour of its inclusion, albeit to perhaps a lesser extent than the factors explicitly listed in s 30(3)."
+      },
+      {
+        "description": "Military context and need for discipline in armed forces",
+        "direction": "favours_admission",
+        "quote": "drug offending in the military is a matter that may be regarded as more serious than the same offending may be in the civilian context... In the context of the armed forces the rights and freedoms contained in the NZBORA will be subject to the reasonable limits which can be demonstrably justified in relation to the efficient and disciplined operation of the armed forces."
+      },
+      {
+        "description": "Search characterised as fishing expedition",
+        "direction": "favours_exclusion",
+        "quote": "In searching G's cellphone, the Military Police were not seeking evidence to investigate G's potential offence of procurement. The MP was seeking evidence of drug dealing by others. We conclude that the Judge was correct to characterise this search as a fishing investigation."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious breach requiring exclusion",
+      "quote": "The process of obtaining the requisite consent pursuant to s 95 was so flawed that to permit the evidence to remain would essentially condone what was a serious failure."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded: 'Although we have found that the seriousness of the charges and the centrality of the evidence to the prosecution's case weigh in favour of the evidence being admissible, this is not sufficient, albeit by a fine margin, to tip the scales. The exclusion of the evidence is, in our view, proportionate to the impropriety.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "McCartin v R [2016] NZHC 1807",
+        "case_name": "McCartin v R",
+        "neutral_citation": "[2016] NZHC 1807",
+        "court": "NZHC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Police v Anderson [1972] NZLR 233",
+        "case_name": "Police v Anderson",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1972
+      },
+      {
+        "verbatim": "McLean v R [2015] NZCA 101",
+        "case_name": "McLean v R",
+        "neutral_citation": "[2015] NZCA 101",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Dotcom v Attorney General [2014] NZSC 199",
+        "case_name": "Dotcom v Attorney General",
+        "neutral_citation": "[2014] NZSC 199",
+        "court": "NZSC",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Jack [1999] 3 NZLR 331",
+        "case_name": "R v Jack",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "T (CA438/2015) v R [2016] NZCA 148",
+        "case_name": "T v R",
+        "neutral_citation": "[2016] NZCA 148",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "S v R [2014] NZHC 1345",
+        "case_name": "S v R",
+        "neutral_citation": "[2014] NZHC 1345",
+        "court": "NZHC",
+        "year": 2014
+      },
+      {
+        "verbatim": "Bishop & Mapson v R [2016] NZHC 2548",
+        "case_name": "Bishop & Mapson v R",
+        "neutral_citation": "[2016] NZHC 2548",
+        "court": "NZHC",
+        "year": 2016
+      }
+    ],
+    "precedent_application": "Court applied McCartin v R extensively regarding the standard of 'reasonable grounds to suspect' under s 95 AFDA and the standards required of commanding officers. Court distinguished McLean v R on facts but applied its reasoning regarding limited scope of search authority. Court applied Hamed v R regarding centrality of evidence as a factor in s 30 balancing. Court applied Dotcom regarding seriousness of cellphone privacy breaches.",
+    "specific_reasoning": "Court found that unlike McCartin where there was detailed information from an informant capable of independent verification, here the CO relied on false and unsubstantiated claims by the Military Police. Court applied McCartin's guidance that COs must demonstrate they decided on the basis of available evidence that authority should be exercised. Court accepted Crown submission that centrality of evidence is a relevant factor following Hamed, but found it insufficient to outweigh the serious impropriety."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from search of G's cellphone",
+        "admissible": false,
+        "reason": "Search unlawful under s 95 AFDA; exclusion proportionate to impropriety under s 30 Evidence Act",
+        "quote": "The procedure followed for obtaining the cellphone evidence was both unlawful and unreasonable, and therefore improperly obtained. Excluding the evidence in this case would not be disproportionate to the impropriety."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Military context with Armed Forces Discipline Act 1971 s 95 search powers; search of third party's (G's) cellphone containing communications with accused (A); fishing expedition to investigate wider drug use in NZDF; false statements by Military Police to Commanding Officer; different standards potentially applicable to Military Police versus civilian police; consequences of Court Martial conviction more severe than civilian court (approximately 2 years imprisonment with no parole)",
+    "reasoning_summary": "Court found search unlawful because CO lacked reasonable grounds to suspect at time of authorisation. CO relied on false and unsubstantiated claims by Military Police that G had been using phone to contact friends about drugs and that they had evidence he obtained cannabis from colleagues. While possession of bong and synthetic urine might have supported inference of ongoing procurement, CO did not give these as reasons. Court applied s 30 balancing test and found that despite seriousness of charges (offering to supply Class B drugs in military context) and centrality of evidence to prosecution case favouring admission, the serious breach of privacy rights and characterisation of search as fishing expedition meant exclusion was proportionate to impropriety, albeit by fine margin."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a Full Court judgment (three judges) on appeal from Court Martial. The judgment is comprehensive and clearly structured. The s 30 analysis is explicit and detailed. The 'fine margin' language appears both in the Court's assessment of whether reasonable grounds existed and in the final proportionality determination.",
+    "processed_date": "2026-07-30T16:29:59.638534",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.9,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:29:59.639091",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "seven",
+          "start_position": 1053,
+          "end_position": 1058,
+          "parsed_value": 7.0,
+          "context": "a member of the Royal New Zealand Navy, is facing >>>seven<<< charges against the Armed Forces\nDiscipline Act 1"
+        },
+        {
+          "text": "two",
+          "start_position": 1684,
+          "end_position": 1687,
+          "parsed_value": 2.0,
+          "context": " the morning of 17 August 2017, at about 8.37 am, >>>two<<< members of the Military Police, including\nWarrant"
+        },
+        {
+          "text": "two",
+          "start_position": 9574,
+          "end_position": 9577,
+          "parsed_value": 2.0,
+          "context": "e. 5\nIssues\n[15]\nThis appeal raises the following >>>two<<< issues:\n(a)\nWas the search of G's cellphone lawfu"
+        },
+        {
+          "text": "two",
+          "start_position": 10052,
+          "end_position": 10055,
+          "parsed_value": 2.0,
+          "context": " of G's cell phone\ntroubling, in particular these >>>two<<< comments: 6\n“I have good reason to believe [G] ha"
+        },
+        {
+          "text": "two",
+          "start_position": 11653,
+          "end_position": 11656,
+          "parsed_value": 2.0,
+          "context": "was confronted by evidence that [G] had\ncommitted >>>two<<< offences under the Misuse of Drugs Act but there "
+        },
+        {
+          "text": "one",
+          "start_position": 12837,
+          "end_position": 12840,
+          "parsed_value": 1.0,
+          "context": " reasonable person may act. 10\n[21]\nSection 95 is >>>one<<< of a number of sections which appear in the AFDA,"
+        },
+        {
+          "text": "two",
+          "start_position": 17972,
+          "end_position": 17975,
+          "parsed_value": 2.0,
+          "context": "dertaking our analysis of the email of 3:21 pm by >>>two<<< factors: firstly, its brevity;\nand secondly, the "
+        },
+        {
+          "text": "One",
+          "start_position": 24900,
+          "end_position": 24903,
+          "parsed_value": 1.0,
+          "context": "vidence derived from it improperly obtained.\n[43]\n>>>One<<< final point we deal with regards to the authorisa"
+        },
+        {
+          "text": "eight",
+          "start_position": 25097,
+          "end_position": 25102,
+          "parsed_value": 8.0,
+          "context": "ld have been extracted for, with a text from some >>>eight<<<\nmonths prior to the search having been considered"
+        },
+        {
+          "text": "one",
+          "start_position": 32168,
+          "end_position": 32171,
+          "parsed_value": 1.0,
+          "context": "\n“However, the difference between McCartin on the >>>one<<< hand and this case on the other is that\nthe alleg"
+        },
+        {
+          "text": "nine",
+          "start_position": 33196,
+          "end_position": 33200,
+          "parsed_value": 9.0,
+          "context": "nt period\nof offending. McCartin was charged with >>>nine<<< offences occurring over a period of eight months,"
+        },
+        {
+          "text": "eight",
+          "start_position": 33237,
+          "end_position": 33242,
+          "parsed_value": 8.0,
+          "context": "ged with nine offences occurring over a period of >>>eight<<< months, the\nmost serious of which was one charge "
+        },
+        {
+          "text": "one",
+          "start_position": 33281,
+          "end_position": 33284,
+          "parsed_value": 1.0,
+          "context": "od of eight months, the\nmost serious of which was >>>one<<< charge of offering to supply Class B controlled d"
+        },
+        {
+          "text": "two",
+          "start_position": 33346,
+          "end_position": 33349,
+          "parsed_value": 2.0,
+          "context": "ffering to supply Class B controlled drugs, being >>>two<<< pills\nof MDMA. He was also charged with dealing i"
+        },
+        {
+          "text": "seven",
+          "start_position": 33532,
+          "end_position": 33537,
+          "parsed_value": 7.0,
+          "context": "s (10 tabs of NBomE). A, on the other hand, faces >>>seven<<< charges\nof offering to supply Class B controlled "
+        },
+        {
+          "text": "four",
+          "start_position": 33617,
+          "end_position": 33621,
+          "parsed_value": 4.0,
+          "context": " Class B controlled drugs (MDMA) over a period of >>>four<<< months. The alleged\nquantities totalled five inst"
+        },
+        {
+          "text": "five",
+          "start_position": 33662,
+          "end_position": 33666,
+          "parsed_value": 5.0,
+          "context": "d of four months. The alleged\nquantities totalled >>>five<<< instances of “one gram”, one instance of two “cap"
+        },
+        {
+          "text": "one",
+          "start_position": 33681,
+          "end_position": 33684,
+          "parsed_value": 1.0,
+          "context": "he alleged\nquantities totalled five instances of “>>>one<<< gram”, one instance of two “caps” and one instanc"
+        },
+        {
+          "text": "one",
+          "start_position": 33692,
+          "end_position": 33695,
+          "parsed_value": 1.0,
+          "context": "quantities totalled five instances of “one gram”, >>>one<<< instance of two “caps” and one instance of one\n“c"
+        },
+        {
+          "text": "two",
+          "start_position": 33708,
+          "end_position": 33711,
+          "parsed_value": 2.0,
+          "context": "led five instances of “one gram”, one instance of >>>two<<< “caps” and one instance of one\n“cap”. The Crown s"
+        },
+        {
+          "text": "one",
+          "start_position": 33723,
+          "end_position": 33726,
+          "parsed_value": 1.0,
+          "context": "ces of “one gram”, one instance of two “caps” and >>>one<<< instance of one\n“cap”. The Crown submits that the"
+        },
+        {
+          "text": "one",
+          "start_position": 33739,
+          "end_position": 33742,
+          "parsed_value": 1.0,
+          "context": "”, one instance of two “caps” and one instance of >>>one<<<\n“cap”. The Crown submits that the alleged offendi"
+        },
+        {
+          "text": "seven",
+          "start_position": 33915,
+          "end_position": 33920,
+          "parsed_value": 7.0,
+          "context": "McCartin, if not more serious, given that A faces >>>seven<<< charges of offering to\nsupply Class B drugs.\n[55]"
+        },
+        {
+          "text": "one",
+          "start_position": 37485,
+          "end_position": 37488,
+          "parsed_value": 1.0,
+          "context": "t unreasonable search and seizure is an important\n>>>one<<<, particularly when considering mobile devices. Th"
+        },
+        {
+          "text": "one",
+          "start_position": 37718,
+          "end_position": 37721,
+          "parsed_value": 1.0,
+          "context": " was right to consider\nthe breach to be a serious >>>one<<<.\nNature and seriousness of any impropriety\n[62]\nT"
+        },
+        {
+          "text": "two",
+          "start_position": 41336,
+          "end_position": 41339,
+          "parsed_value": 2.0,
+          "context": " is likely to result in a period of approximately >>>two<<< years' imprisonment, with\nno chance of parole as "
+        },
+        {
+          "text": "eight",
+          "start_position": 42115,
+          "end_position": 42120,
+          "parsed_value": 8.0,
+          "context": "[71]\nWhile s 30(3) of the Evidence Act lists some >>>eight<<< matters the Court may have regard to in determini"
+        },
+        {
+          "text": "one",
+          "start_position": 43862,
+          "end_position": 43865,
+          "parsed_value": 1.0,
+          "context": "e proportionate to the impropriety and the impact >>>one<<< way or\nanother on the effectiveness and the credi"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

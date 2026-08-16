@@ -1,0 +1,260 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Croton v Police",
+    "year": 2017,
+    "citation": "[2017] NZHC 422",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Nation J",
+    "counsel_prosecution": "E J Henderson; Raymond Donnelly & Co., Christchurch",
+    "counsel_defence": "P Watts; Brandts-Giesen & McCormick, Rangiora"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of cannabis and possession of a utensil for consuming cannabis",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court ruling that search was unlawful but evidence admissible under s 30(2)"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Cannabis and a pipe found in vehicle search",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - search conducted prior to vehicle being impounded",
+        "quote": "Section 21 NZBORA states that 'everyone has the right to be secure against unreasonable search or seizure, whether of the person, property, or correspondence or otherwise'."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "District Court Judge ruled the search was unlawful; High Court found if unlawful it was on a technical basis and at an exceedingly low level"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The Judge concluded that the search was carried out prior to the point at which such a search was authorised under s 96 LTA... Having found that, in the circumstances, there had been an illegal search, he considered it would be appropriate to admit the evidence under s 30(2) of the Evidence Act 2006.",
+    "extraction_confidence": 0.85
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "qualified",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "the invasion of privacy involved in a search of a motor vehicle is much less than with a private dwelling and, of note, the vehicle was in a public place",
+      "note": "District Court Judge's finding, affirmed on appeal"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "technical",
+      "direction": "favours_admission",
+      "quote": "there was no suggestion of bad faith or recklessness in the impropriety of what happened. It was not deliberate. At worst, it was a failure of the Police to turn their minds to the exact procedure required and the point at which the authority to conduct the search commenced... the nature of the impropriety, which he considered to be technical at best",
+      "note": "High Court also characterized it as 'if the search was unlawful, it was on a technical basis and at an exceedingly low level'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the nature and quality of the improperly obtained evidence was very good",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "as against those matters, on any view of the offending, the evidence did not relate to serious offences",
+      "note": "Appellant argued these charges would attract only a small fine if proved"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "the issue was not whether other investigatory techniques should have been used but whether the point at which the investigatory techniques which were used were allowed to happen at the point at which they were carried out",
+      "note": "Court treated this factor as not applicable in the usual sense"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": null,
+      "quote": "there was no suggestion of any alternative remedy to the exclusion of the evidence which would adequately provide redress to Mr Croton",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Inevitability of discovery - evidence would have been discovered once vehicle was properly impounded",
+        "direction": "favours_admission",
+        "quote": "it would be out of proportion to the nature of the impropriety, which he considered to be technical at best, to exclude evidence that would inevitably have been discovered once the vehicle was impounded"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Technical and low level",
+      "quote": "it would be out of proportion to the nature of the impropriety, which he considered to be technical at best, to exclude evidence that would inevitably have been discovered once the vehicle was impounded"
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "District Court Judge conducted balancing exercise; High Court affirmed the approach and conclusion"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Holdem v R [2014] NZCA 546",
+        "case_name": "Holdem v R",
+        "neutral_citation": "[2014] NZCA 546",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Ngan [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "R v Ngan",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Tuato v R [2011] NZCA 278",
+        "case_name": "Tuato v R",
+        "neutral_citation": "[2011] NZCA 278",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Pratt [1994] 3 NZLR 21 (CA)",
+        "case_name": "R v Pratt",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Arp (1988) 166 DLR (4th) 296",
+        "case_name": "R v Arp",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1988
+      },
+      {
+        "verbatim": "United States v Jacobsen (1984) 466 US 109",
+        "case_name": "United States v Jacobsen",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1984
+      }
+    ],
+    "precedent_application": "Court applied Holdem v R and Tuato v R to establish that Police are entitled to search a vehicle in the course of impounding it to make an inventory of personal property. Applied Ngan on the nature of inventory searches. Applied Hamed on unreasonableness in manner of investigation.",
+    "specific_reasoning": "High Court distinguished the case from the District Court's finding by holding that the Police had manifested an intention to assume control of the vehicle for purposes of s 96, and that the search was lawful as part of the impounding process. Even if unlawful, it was only technical. Court applied Holdem's principle that Police are entitled to search 'in the course of impounding' not just after impoundment is complete."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Cannabis and pipe",
+        "admissible": true,
+        "reason": "Even if search was unlawful, it was technical and low level; exclusion would be disproportionate to the impropriety; evidence would inevitably have been discovered",
+        "quote": "For all these reasons, the appeal is dismissed. The Judge's decision, that the evidence objected to was admissible, is confirmed."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved detailed analysis of when a vehicle is 'seized' versus 'impounded' under s 96 LTA. High Court doubted District Court's finding that search was unlawful, suggesting it was lawful as part of the impounding process. Also addressed whether non-return of cell phone could taint an otherwise lawful search.",
+    "reasoning_summary": "District Court found search unlawful because it occurred before vehicle was impounded, but admitted evidence as exclusion would be disproportionate to technical impropriety. High Court affirmed, expressing doubt about whether search was actually unlawful, but holding that even if unlawful it was only technical and at exceedingly low level. Evidence would inevitably have been discovered. Non-return of cell phone did not make search unreasonable."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "High Court expressed doubt about District Court's finding that search was unlawful, but did not formally overturn that finding as Police did not cross-appeal. High Court's analysis suggests search may have been lawful. For s 30 analysis purposes, coded based on District Court's finding of unlawfulness which was the basis for the s 30 balancing exercise, though High Court characterized any unlawfulness as technical and low level.",
+    "processed_date": "2026-07-30T15:37:15.312700",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.91,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:37:15.313327",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 5758,
+          "end_position": 5761,
+          "parsed_value": 2.0,
+          "context": "ne what amounted to\na seizure. He said, given the >>>two<<< terms had been used in the LTA, there must be dif"
+        },
+        {
+          "text": "One",
+          "start_position": 22033,
+          "end_position": 22036,
+          "parsed_value": 1.0,
+          "context": "ehicle is a\nstolen vehicle or has been converted. >>>One<<< of the reasons for this is that the registered\now"
+        },
+        {
+          "text": "one",
+          "start_position": 23581,
+          "end_position": 23584,
+          "parsed_value": 1.0,
+          "context": "he majority,\nsaid that a true inventory search is >>>one<<< carried out for the benefit of the owner of the p"
+        },
+        {
+          "text": "one",
+          "start_position": 24689,
+          "end_position": 24692,
+          "parsed_value": 1.0,
+          "context": "arly established if there was clear\nevidence that >>>one<<< of the Police had said to the driver that the Pol"
+        },
+        {
+          "text": "seven",
+          "start_position": 30614,
+          "end_position": 30619,
+          "parsed_value": 7.0,
+          "context": "fter the seizure and, in any case, not later than >>>seven<<< days after the seizure, to provide\nto Mr Croton w"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

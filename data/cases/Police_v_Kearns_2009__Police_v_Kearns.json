@@ -1,0 +1,242 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Kearns",
+    "year": 2009,
+    "citation": "DC Christchurch CRI-2009-009-1688, 22 June 2009",
+    "court": "NZDC",
+    "court_location": "Christchurch",
+    "judge_name": "Judge R E Neave",
+    "counsel_prosecution": "Sergeant M Berryman",
+    "counsel_defence": "Ms A L Sumner"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol - 91 milligrams of alcohol per 100 millilitres of blood",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "First instance application to exclude evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test and blood test results",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "There having been a breach of the New Zealand Bill of Rights Act established, the evidence is thus obtained improperly by virtue of s 30 of the Evidence Act 2006."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breach of right to counsel - failure to facilitate meaningful exercise of right by not providing telephone directory"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "There having been a breach of the New Zealand Bill of Rights Act established, the evidence is thus obtained improperly by virtue of s 30 of the Evidence Act 2006.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "To my mind an effective and credible of justice would be one which ensures that those under arrest or detention by the State have the ability to consult counsel. It is one of the most fundamental legal rights in the New Zealand Bill of Rights Act.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "Furthermore, the prosecution were in breach by virtue of their failure to provide assistance in a way which could have been done with exceptional ease.",
+      "note": "Court emphasized the ease with which the breach could have been avoided"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Although the circumstances in this case cannot invoke the most serious legal consequences (although nonetheless significant enough for the defendant) the principle is one which should be upheld if at all possible.",
+      "note": "Court acknowledged offence was not the most serious but still excluded evidence on principle"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant weight given to impropriety due to fundamental nature of right and ease of compliance",
+      "quote": "I am therefore quite satisfied that exclusion is proportionate to the impropriety"
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "To my mind an effective and credible of justice would be one which ensures that those under arrest or detention by the State have the ability to consult counsel."
+    },
+    "note": "Court explicitly engaged with both limbs of s 30(2)(b) balancing exercise"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "MacMillan v New Zealand Police (HC Auckland, CRI-2006-404-425, 14 May 2007, Heath J)",
+        "case_name": "MacMillan v New Zealand Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court relied on MacMillan for the proposition that there is a duty to provide a phonebook if requested to facilitate the right to counsel",
+    "specific_reasoning": "Court found itself in a similar evidential position to MacMillan where there was conflicting evidence about whether a request was made, but accepted the defendant's evidence that he did request to speak to his lawyer and asked for a phonebook"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test and blood test results",
+        "admissible": false,
+        "reason": "Evidence excluded as proportionate response to NZBORA breach - failure to facilitate right to counsel",
+        "quote": "I am therefore quite satisfied that exclusion is proportionate to the impropriety, that the evidence of the subsequent testing of procedure was therefore inadmissible and the information must be dismissed."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved officers brought in from out of town (Nelson to Christchurch) who did not have basic resources like a local telephone directory available. Defendant was a businessman with no previous experience of detention who wanted to contact his own lawyer (Michael O'Regan) rather than use the duty solicitor list. Court made credibility findings favouring defendant's evidence over officer's recollection.",
+    "reasoning_summary": "Court found NZBORA breach established on balance of probabilities based on defendant's evidence that he requested to contact his lawyer and asked for a phonebook which was not provided. Court emphasized the fundamental importance of the right to counsel and the ease with which compliance could have been achieved (simply providing a telephone directory). Despite the relatively minor nature of the traffic offence, the court held that exclusion was proportionate to uphold the principle of access to counsel. The information was dismissed."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with explicit engagement of s 30(2)(b) balancing test. Court made detailed credibility findings and explicitly addressed both the weight of impropriety and the effective and credible justice limb. The only minor uncertainty is whether the characterization of the impropriety as 'negligent' is the most accurate descriptor, as the court described it as a 'failure to provide assistance' that 'could have been done with exceptional ease' rather than using explicit negligence language.",
+    "processed_date": "2026-07-30T11:30:43.429743",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.76,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'DC Christchurch CRI-2009-009-1688, 22 June 2009'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:30:43.430671",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "ten",
+          "start_position": 3672,
+          "end_position": 3675,
+          "parsed_value": 10.0,
+          "context": "d again he declined.\n[6]\nAt the conclusion of the >>>ten<<< minute period the defendant requested a blood spe"
+        },
+        {
+          "text": "one",
+          "start_position": 4466,
+          "end_position": 4469,
+          "parsed_value": 1.0,
+          "context": "of Rights being given to you.\nA.\nYes I do.\nQ.\nAnd >>>one<<< of those parts of the Bill of Rights is the right"
+        },
+        {
+          "text": "one",
+          "start_position": 5050,
+          "end_position": 5053,
+          "parsed_value": 1.0,
+          "context": "d his number as the officer had said I could call >>>one<<< and I found I didn't have\nhis phone number on the"
+        },
+        {
+          "text": "one",
+          "start_position": 5283,
+          "end_position": 5286,
+          "parsed_value": 1.0,
+          "context": "vement like\nthis. He said, ‘I don't think we have >>>one<<< here anywhere.’ At that point we'd kind of\nbeen g"
+        },
+        {
+          "text": "one",
+          "start_position": 11620,
+          "end_position": 11623,
+          "parsed_value": 1.0,
+          "context": "nnot be expected to remember the details of every\n>>>one<<< of them. In point of fact there was no phonebook "
+        },
+        {
+          "text": "one",
+          "start_position": 11814,
+          "end_position": 11817,
+          "parsed_value": 1.0,
+          "context": " Kearns has described. Certainly had he asked for >>>one<<< he would\nhave been told none was available.\n[16]\n"
+        },
+        {
+          "text": "one",
+          "start_position": 14138,
+          "end_position": 14141,
+          "parsed_value": 1.0,
+          "context": "ind an effective and credible of justice would be >>>one<<< which ensures that those under arrest or\ndetentio"
+        },
+        {
+          "text": "one",
+          "start_position": 14249,
+          "end_position": 14252,
+          "parsed_value": 1.0,
+          "context": " State have the ability to consult counsel. It is >>>one<<< of the most fundamental legal rights\nin the New Z"
+        },
+        {
+          "text": "one",
+          "start_position": 14496,
+          "end_position": 14499,
+          "parsed_value": 1.0,
+          "context": "ficant enough for the defendant) the principle is\n>>>one<<< which should be upheld if at all possible. Furthe"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

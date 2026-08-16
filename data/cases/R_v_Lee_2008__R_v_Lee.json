@@ -1,0 +1,382 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Lee",
+    "year": 2008,
+    "citation": "HC Auckland CRI-2007-004-13372, 27 March 2008",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Stevens J",
+    "counsel_prosecution": "K Glubb for the applicant; Crown Solicitor, PO Box 2213, Auckland",
+    "counsel_defence": "C Wilkinson-Smith for the respondent; C Wilkinson-Smith, PO Box 276 167, Manukau; R Mansfield, PO Box 2674, Shortland Street, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Four counts under Misuse of Drugs Act 1975: manufacturing Class A controlled drug methamphetamine, possession of equipment capable of being used for manufacture, possession of materials capable of being used for manufacture, and possession of precursor substance with intention to use for manufacturing methamphetamine",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial application by Crown under s 344A Crimes Act 1961 for admissibility ruling"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Drug-related equipment, materials and precursor substance seized during search: plastic blender jug, magnetic stirrer and hotplate, coffee filters, bodum glass flat bottomed flask, water distiller, metal distiller, water pump, 'Wipe-out' drain cleaner, sodium hydroxide, caustic soda, and pseudoephedrine",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure",
+        "quote": "The issue whether Police search was unlawful and unreasonable under s 21 New Zealand Bill of Rights Act 1990 (NZBORA) therefore rendering information gleaned during search improperly obtained and inadmissible as evidence"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found the search was lawful and therefore the issue of unreasonableness under s 21 NZBORA did not arise. The court stated: 'I have held that the search of the address was not unlawful, therefore, the issue of whether the search was unreasonable, contrary to s 21 of the New Zealand Bill of Rights Act, does not arise.'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I have already found that the search for the respondent on that occasion was not unlawful. It follows that the observations made by Detective Richards, during the brief time that he and other Police Officers were at the address, were able to be used as part of the information to be included in the affidavit in support of the search warrant.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The right breached in the present case would be the right not to be subjected to an unlawful search by Police Officers. Mr Wilkinson-Smith submitted that the entry and search of a private dwelling is at the serious end of the spectrum of possible breaches of the respondent's rights. The search was of the entire address and was intrusive. The importance of the privacy of a residential dwelling was emphasised by the Court of Appeal in Pou. Mr Glubb, for the Crown, did not challenge this submission.",
+      "note": "Court engaged this factor in hypothetical balancing exercise assuming impropriety had been found"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "With respect to the nature of any impropriety, I conclude that the Police, and Detective Richards in particular, were acting on a bona fide basis. They had reliable information from the respondent's father and reasonable cause to believe that the respondent would be at the address... Even if Detective Richards had been acting under a reasonable misapprehension, with regard to his right to search the address in an endeavour to execute the arrest warrant, such impropriety would have been in the less serious category... In conclusion, I am satisfied that Detective Richards and the Police did not proceed in bad faith and that their conduct was not deliberate or reckless, but rather, at worst, the result of a reasonable misapprehension on the part of Detective Richards. Accordingly, any impropriety would fall into the less serious category.",
+      "note": "Court engaged this factor in hypothetical balancing exercise assuming impropriety had been found"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Counsel for the respondent accepted that the evidence obtained by the Police from the search is real evidence and that the challenged evidence of equipment, materials and a precursor substance capable of being used in the manufacture of methamphetamine are integral to the prosecution case. It was accepted that without the challenged evidence it was likely that the respondent would be entitled to a discharge pursuant to s 347 of the Crimes Act. With respect to the quality of such evidence, I find that it is plainly highly relevant, probative and cogent (as the Crown submitted) in relation to the charges against the respondent in the indictment.",
+      "note": "Court engaged this factor in hypothetical balancing exercise assuming impropriety had been found"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Counsel for the respondent accepted that the charge of manufacturing methamphetamine is very serious and carries a maximum penalty of life imprisonment. The other three charges are also serious, but obviously less so. Mr Wilkinson-Smith submitted that the facts relating to the manufacturing charge suggested that it was not methamphetamine offending of the most serious kind, but would fall at the lower end of the serious scale.",
+      "note": "Court engaged this factor in hypothetical balancing exercise assuming impropriety had been found"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Counsel for the respondent suggested that the Police could have attempted to gather further information regarding their suspicions prior to the search. Perhaps the Police could have conducted observations in order to ascertain on a more conclusive basis whether the respondent was present at the address. Mr Glubb countered this submission by reference to safety issues, both to persons and property. Another alternative would have been to seek to obtain a search warrant under the provisions of the Summary Proceedings Act and the Misuse of Drugs Act, relying only on the information from Mr Lee and the Police information about the active charges and the arrest warrants. This was the course that was eventually followed (with the additional information) and a search warrant was obtained. I have ruled at [28] that the information in the affidavit, even without the additional information, would have provided a proper foundation for the search warrant. This conclusion is relevant to the prospect that the challenged evidence would have been discovered in any event.",
+      "note": "Court engaged this factor in hypothetical balancing exercise assuming impropriety had been found. Court found evidence would have been discovered anyway."
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "I consider that there are no appropriate remedies other than exclusion of the evidence in this case: see Williams at [152]. However, for the reasons given below, I conclude that exclusion of the challenged evidence would be a wholly disproportionate remedy in the circumstances.",
+      "note": "Court engaged this factor in hypothetical balancing exercise assuming impropriety had been found"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Reference has already been made at [40] to certain safety factors applicable to persons and property. It is apparent that the methamphetamine laboratory was not in actual operation at the time of the search. Nevertheless, the chemicals present were plainly active in the sense that they caused the odour (observed by Mr Lee and the Police) and the stinging to the eyes of the Police officers present at the house.",
+      "note": "Court engaged this factor in hypothetical balancing exercise assuming impropriety had been found"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "I do not place any particular weight on this argument.",
+      "note": "Court engaged this factor in hypothetical balancing exercise assuming impropriety had been found"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "The factor that indicates most strongly in favour of exclusion was the nature of the right breached, but this was outweighed by other factors",
+      "quote": "The factor that indicates most strongly in favour of exclusion of the evidence is the nature of the right breached. The search was of a private dwelling and the right to privacy at one's home plainly has a high value. However, this is to be balanced against the nature of the impropriety, the lack of bad faith and the fact that any breach would (at worst) have involved a reasonable misapprehension on the part of the Police."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted hypothetical balancing exercise assuming impropriety had been found, but ultimately found no impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Pou [2002] 3 NZLR 637 (CA)",
+        "case_name": "R v Pou",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350 (CA)",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Loh (1997) 14 CRNZ 649 (CA)",
+        "case_name": "R v Loh",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Jefferies [1994] 1 NZLR 290",
+        "case_name": "R v Jefferies",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Grayson & Taylor (unreported, 28 November 1996, CA 255 and 256/96)",
+        "case_name": "R v Grayson & Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1996
+      },
+      {
+        "verbatim": "R v Williams (2007) 23 CRNZ 1",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Boon HC AK CRI 2006-004-21763 13 August 2007",
+        "case_name": "R v Boon",
+        "neutral_citation": "HC AK CRI 2006-004-21763",
+        "court": "NZHC",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "The court applied R v Pou extensively to determine whether police had reasonable cause to believe the defendant was at the premises under s 22(2) Summary Proceedings Act. The court distinguished the present case from Pou, finding that unlike Pou where evidence was 'flimsy', here there was ample evidence the defendant resided at the address. The court also applied R v Williams regarding the s 30 balancing test and the relevance of centrality of evidence.",
+    "specific_reasoning": "The court found the facts distinguishable from Pou because: 'There, the only evidence to indicate that Mr Pou might have been at the address was the close association between him and Mr Carr, who resided at the address. There was no evidence that Mr Pou had ever resided there, or had even visited there. That is in sharp distinction to the present case where the respondent had been living at the address since late March 2006 by arrangement with his father.' The court also applied the Williams framework for s 30 analysis, noting that s 30 'in large measure reproduces the Shaheed test in legislative form'."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Drug-related equipment, materials and precursor substance",
+        "admissible": true,
+        "reason": "Search was lawful as police had reasonable cause to believe defendant was at premises when executing arrest warrant. Search warrant was validly obtained. Even if evidence had been improperly obtained, exclusion would not be proportionate to any impropriety.",
+        "quote": "For the above reasons, the various challenges to the evidence are dismissed. In terms of the Crown application pursuant to s 344A of the Crimes Act, there will be an order that the evidence relating to the equipment, materials and a precursor substance found at 11 Fleet Street, Auckland on 16 June 2006 will be admissible at the trial of the respondent."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved a two-stage search process: first, police entered to execute arrest warrants and observed drug-related materials; second, police obtained a search warrant based partly on those observations. The court found the initial entry lawful under s 22(2) Summary Proceedings Act. The court also found that even without the observations from the first search, the search warrant would have been validly obtained based on information from the defendant's father and police records alone. The court conducted a hypothetical s 30 balancing exercise despite finding no impropriety.",
+    "reasoning_summary": "The court found police had reasonable cause to believe the defendant was at the premises based on: (1) defendant had been renting the property from his father for two months; (2) father had visited that day expecting to find defendant; (3) police had seven outstanding arrest warrants for defendant; (4) police visited at 8.45pm when defendant would likely be home. The court distinguished R v Pou where evidence of suspect's presence was 'flimsy'. Even assuming impropriety, the court found exclusion would be disproportionate given: the less serious nature of any impropriety (reasonable misapprehension, not bad faith); the highly probative nature of the evidence; the seriousness of the charges; and safety concerns regarding the methamphetamine laboratory."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case is unusual in that the court found no impropriety but nevertheless conducted a full hypothetical s 30 balancing exercise. All s 30(3) factors were engaged in this hypothetical analysis. The court's primary finding was that the search was lawful, making the s 30 analysis unnecessary, but the court proceeded with it 'assuming (contrary to my conclusions)' that evidence was improperly obtained.",
+    "processed_date": "2026-07-30T11:06:28.053995",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.96,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Auckland CRI-2007-004-13372, 27 March 2008'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:06:28.054446",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 443,
+          "end_position": 447,
+          "parsed_value": 4.0,
+          "context": "ly, and admissible as evidence against L; L faced >>>four<<< counts of offending against\nMisuse of Drugs Act 1"
+        },
+        {
+          "text": "four",
+          "start_position": 729,
+          "end_position": 733,
+          "parsed_value": 4.0,
+          "context": "rely upon items\nseized during search to prove all >>>four<<< charges; issue whether Police search was unlawful"
+        },
+        {
+          "text": "four",
+          "start_position": 2562,
+          "end_position": 2566,
+          "parsed_value": 4.0,
+          "context": "the Auckland High Court on 14 July 2008.\nHe faces >>>four<<< counts of offending against the Misuse of Drugs A"
+        },
+        {
+          "text": "one",
+          "start_position": 2649,
+          "end_position": 2652,
+          "parsed_value": 1.0,
+          "context": "Misuse of Drugs Act 1975, the indictment alleging >>>one<<<\ncount of manufacturing the Class A controlled dru"
+        },
+        {
+          "text": "one",
+          "start_position": 2721,
+          "end_position": 2724,
+          "parsed_value": 1.0,
+          "context": "ring the Class A controlled drug methamphetamine, >>>one<<< count of possession of\nequipment capable of being"
+        },
+        {
+          "text": "one",
+          "start_position": 2820,
+          "end_position": 2823,
+          "parsed_value": 1.0,
+          "context": "eing used for the manufacture of methamphetamine, >>>one<<< count of possession of\nmaterials capable of being"
+        },
+        {
+          "text": "one",
+          "start_position": 2922,
+          "end_position": 2925,
+          "parsed_value": 1.0,
+          "context": "g used for the manufacture of methamphetamine and >>>one<<< count of possession\nof a precursor substance with"
+        },
+        {
+          "text": "seven",
+          "start_position": 6664,
+          "end_position": 6669,
+          "parsed_value": 7.0,
+          "context": "ce and drug offences. Further, the respondent had >>>seven<<< warrants to\narrest outstanding for failing to app"
+        },
+        {
+          "text": "two",
+          "start_position": 8276,
+          "end_position": 8279,
+          "parsed_value": 2.0,
+          "context": "owed the respondent\nto live at the address over a >>>two<<< month period, and that when Mr Lee went to the ad"
+        },
+        {
+          "text": "seven",
+          "start_position": 8823,
+          "end_position": 8828,
+          "parsed_value": 7.0,
+          "context": "e charges which the respondent was facing\nand the >>>seven<<< warrants for his arrest. Further, upon entering t"
+        },
+        {
+          "text": "four",
+          "start_position": 10960,
+          "end_position": 10964,
+          "parsed_value": 4.0,
+          "context": "ed during that search of the address to prove the\n>>>four<<< charges in the indictment. In summary, the Crown "
+        },
+        {
+          "text": "one",
+          "start_position": 11181,
+          "end_position": 11184,
+          "parsed_value": 1.0,
+          "context": "ceutical preparations were\npresent. Also, all but >>>one<<< of the chemicals for the conversion of pseudoephe"
+        },
+        {
+          "text": "two",
+          "start_position": 16250,
+          "end_position": 16253,
+          "parsed_value": 2.0,
+          "context": "the evidence was\nof close association between the >>>two<<< men, one of whom resided at the address. There wa"
+        },
+        {
+          "text": "one",
+          "start_position": 16259,
+          "end_position": 16262,
+          "parsed_value": 1.0,
+          "context": "nce was\nof close association between the two men, >>>one<<< of whom resided at the address. There was no\nevid"
+        },
+        {
+          "text": "two",
+          "start_position": 16457,
+          "end_position": 16460,
+          "parsed_value": 2.0,
+          "context": "he Mercedes merely established a link between the >>>two<<< men and the possibility that they had\nboth been i"
+        },
+        {
+          "text": "two",
+          "start_position": 19713,
+          "end_position": 19716,
+          "parsed_value": 2.0,
+          "context": "the respondent had been living there for the\npast >>>two<<< months. Counsel referred to the fact that the fat"
+        },
+        {
+          "text": "two",
+          "start_position": 21071,
+          "end_position": 21074,
+          "parsed_value": 2.0,
+          "context": "operty, which he had been\nrenting for a period of >>>two<<< months.\n\nR v Lee, HC Auckland CRI-2007-004-13372,"
+        },
+        {
+          "text": "seven",
+          "start_position": 24344,
+          "end_position": 24349,
+          "parsed_value": 7.0,
+          "context": "active charges as\ndescribed at [7] above and that >>>seven<<< warrants had been issued for his arrest.\n[27]\nThe"
+        },
+        {
+          "text": "two",
+          "start_position": 25053,
+          "end_position": 25056,
+          "parsed_value": 2.0,
+          "context": " find that the information contained in the first >>>two<<< parts, that is; the information from Mr Lee, the\n"
+        },
+        {
+          "text": "seven",
+          "start_position": 34779,
+          "end_position": 34784,
+          "parsed_value": 7.0,
+          "context": "ongly refuted these submissions, referring to the >>>seven<<< warrants, the information received\nfrom the fathe"
+        },
+        {
+          "text": "three",
+          "start_position": 39861,
+          "end_position": 39866,
+          "parsed_value": 3.0,
+          "context": "a maximum penalty of life imprisonment. The other >>>three<<< charges are also serious, but\nobviously less so. "
+        },
+        {
+          "text": "one",
+          "start_position": 42436,
+          "end_position": 42439,
+          "parsed_value": 1.0,
+          "context": "of a private dwelling and\nthe right to privacy at >>>one<<<'s home plainly has a high value. However, this is"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

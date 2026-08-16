@@ -1,0 +1,305 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Wood v R",
+    "year": 2022,
+    "citation": "[2022] NZCA 79",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Cull J (Courtney J, Katz J concurring)",
+    "counsel_prosecution": "E J McCaughan and C E Best for Crown; Crown Solicitor, Manukau for Respondent",
+    "counsel_defence": "M W Ryan for Appellant"
+  },
+  "charges_context": {
+    "nature_of_charges": "Receiving and possession of cannabis (first search); possession of methamphetamine for supply, possession of cannabis for sale and possession of a Class B controlled drug (MDMA) for supply (second search)",
+    "offence_categories": [
+      "drugs",
+      "property"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court pre-trial ruling by Judge Harvey. First search found unlawful but evidence admitted; second search found lawful and evidence admitted. Court of Appeal found both searches unlawful but upheld admission of evidence from both."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence from two searches: stolen vehicle parts, cannabis, methamphetamine, MDMA, text messages",
+    "evidence_categories": [
+      "drugs_physical",
+      "property",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to privacy - unreasonable search and seizure",
+        "quote": "Mr Ryan submits that the Judge was correct to find the first search was unlawful but in applying the s 30 balancing test to the evidence obtained, the Judge failed to recognise the importance of the right to privacy contained in s 21 of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breach of right to privacy through unlawful entry onto property exceeding scope of implied licence"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "There is no dispute therefore that the first search was unlawful and the evidence having been obtained unlawfully, was improperly obtained... We therefore differ with the Judge's finding on the lawfulness of the second search on 23 October and find that it was unlawful. The evidence from the second search, being obtained unlawfully, was therefore improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "The Crown acknowledges the significance of a breach to the right to privacy but there is a dispute as to the extent of the breach and impropriety... In our view, the breach of the implied licence was not serious.",
+      "note": "Court acknowledged importance of privacy right but found the intrusion itself was not serious in the circumstances"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "We agree with the Judge's assessment that in withdrawing from the property and applying for a search warrant, the Police demonstrated that they were acting in good faith... Sergeant Horn was acting in the genuine belief that his actions were lawful... while it was 'surprising' the officer did not turn his mind to the crucial question as to whether there were reasonable grounds to search the vehicle, his failure to do so was a genuine mistake.",
+      "note": "Court found police acted in good faith in both searches, with genuine belief actions were lawful"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offending is moderately serious, resulting in a starting point of approximately three years' imprisonment for the methamphetamine offending alone.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Police officers had the power to invoke a warrantless search for drugs under s 20 of the Search and Surveillance Act. It was not practicable to obtain a warrant, as the reality that faced the Police on smelling cannabis from the doorway was that if there were a delay in obtaining a warrant, the evidence of the drugs could be removed and/or destroyed.",
+      "note": "Court found obtaining a warrant was not practicable in the circumstances of the second search"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "It was not practicable to obtain a warrant, as the reality that faced the Police on smelling cannabis from the doorway was that if there were a delay in obtaining a warrant, the evidence of the drugs could be removed and/or destroyed. In those circumstances it was reasonable for the Police to act immediately, once they had reasonable grounds to suspect there were unlawful drugs on the premises.",
+      "note": "Urgency factor engaged in relation to second search only"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Police withdrew and obtained warrant after discovering stolen vehicle (first search)",
+        "direction": "favours_admission",
+        "quote": "When the stolen vehicle was sighted, they did not photograph or remove it but left the premises and obtained a search warrant. We agree with the Judge's assessment that in withdrawing from the property and applying for a search warrant, the Police demonstrated that they were acting in good faith."
+      },
+      {
+        "description": "Police had implied licence to enter property when gate was open (second search)",
+        "direction": "favours_admission",
+        "quote": "There was an implied licence for the Sergeant to enter the property and knock on the door to speak to Ms Wood as the gate was open."
+      },
+      {
+        "description": "Police could have invoked warrantless search power under s 20 upon smelling cannabis",
+        "direction": "favours_admission",
+        "quote": "While Sergeant Horn was speaking to Ms Wood, he could smell cannabis coming from the inside of the house. He could have invoked a warrantless power of entry and search under s 20 of the Search and Surveillance Act at that time."
+      },
+      {
+        "description": "Nature of police conduct - not forcing entry",
+        "direction": "favours_admission",
+        "quote": "The nature of the impropriety was not that of Police officers forcing their way into the premises."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "minimal and not serious",
+      "quote": "Here, despite the search being unlawful on the basis that the Police had no reasonable grounds to believe Mr N was at Ms Woods' property, we consider the impropriety was not serious and was minimal."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court applied proportionality test for both searches separately, finding exclusion not proportionate in each case"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Pou [2002] 3 NZLR 637 (CA)",
+        "case_name": "R v Pou",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Devich v R [2014] NZCA 386, (2014) 27 CRNZ 154",
+        "case_name": "Devich v R",
+        "neutral_citation": "[2014] NZCA 386",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Hawkes v R [2015] NZCA 49",
+        "case_name": "Hawkes v R",
+        "neutral_citation": "[2015] NZCA 49",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Kueh v R [2013] NZCA 616",
+        "case_name": "Kueh v R",
+        "neutral_citation": "[2013] NZCA 616",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Lethbridge v Police [2018] NZHC 2240",
+        "case_name": "Lethbridge v Police",
+        "neutral_citation": "[2018] NZHC 2240",
+        "court": "NZHC",
+        "year": 2018
+      }
+    ],
+    "precedent_application": "Court distinguished Hawkes v R where evidence was excluded due to deliberate, ongoing breach. In Hawkes, officer knew of stolen vehicle but entered property without warrant and searched shed. Here, police withdrew and obtained warrant upon discovering stolen vehicle (first search) and acted on genuine belief of lawfulness (second search). Court applied Kueh v R where evidence admitted despite unlawful search where officer made genuine mistake.",
+    "specific_reasoning": "The facts in Hawkes involved a deliberate, ongoing breach of the appellant's rights. It was known to the officer that there may be a stolen vehicle on the premises, yet no search warrant was sought and the officer took the opportunity to search the grounds and a shed, looking for evidence of criminality. This differs from the current case. Here, the police were not searching for signs of suspicious activity, but the whereabouts of Mr N. When the stolen vehicle was sighted, they did not photograph or remove it but left the premises and obtained a search warrant."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from first search (stolen vehicle parts, cannabis, text messages)",
+        "admissible": true,
+        "reason": "Exclusion not proportionate to impropriety - police acted in good faith, withdrew and obtained warrant, breach of implied licence not serious",
+        "quote": "We consider the Judge did not err in ruling the evidence was admissible because exclusion of the evidence would not be proportionate to the impropriety."
+      },
+      {
+        "evidence_category": "Evidence from second search (methamphetamine, MDMA, cannabis)",
+        "admissible": true,
+        "reason": "Exclusion not proportionate to impropriety - police acted in genuine belief of lawfulness, impropriety minimal, offending moderately serious, urgency present, police could have invoked warrantless search power",
+        "quote": "We agree with the Judge that exclusion would not be proportionate to the impropriety. We find therefore that the Judge's determination in the balancing exercise under s 30 was appropriate and reasonable. The evidence obtained from the second search is admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved two separate searches, both found unlawful by Court of Appeal (though District Court found second search lawful). First search involved climbing locked gate to look for fugitive, discovering stolen vehicle. Second search involved entry to look for same fugitive, discovering drugs in plain view. Court of Appeal corrected District Court's finding on lawfulness of second search but upheld admission of evidence from both searches.",
+    "reasoning_summary": "Court of Appeal found both searches unlawful but admitted evidence from both. For first search: police acted in good faith by withdrawing and obtaining warrant upon discovering stolen vehicle; breach of implied licence not serious. For second search: police acted in genuine belief of lawfulness; impropriety minimal and not serious; offending moderately serious; urgency present as evidence could be destroyed; police had implied licence to enter when gate open and could have invoked warrantless search power under s 20 upon smelling cannabis. Distinguished from Hawkes where deliberate, ongoing breach led to exclusion. Applied Kueh where genuine mistake led to admission."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed reasoning on both searches. Court explicitly addressed multiple s 30(3) factors and applied proportionality test. Good faith and minimal nature of impropriety were key factors favouring admission despite unlawfulness of both searches.",
+    "processed_date": "2026-07-30T17:29:28.510652",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.86,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:29:28.511696",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1190,
+          "end_position": 1193,
+          "parsed_value": 2.0,
+          "context": "The issue in this appeal is whether evidence from >>>two<<< searches of a rural property occupied by Ms Wood\n"
+        },
+        {
+          "text": "three",
+          "start_position": 3107,
+          "end_position": 3112,
+          "parsed_value": 3.0,
+          "context": "N, in October 2019. On the morning\nof 15 October, >>>three<<< police officers went to Ms Wood's address for the"
+        },
+        {
+          "text": "two",
+          "start_position": 3991,
+          "end_position": 3994,
+          "parsed_value": 2.0,
+          "context": " in her bag.\nThe second search\n[8]\nOn 23 October, >>>two<<< officers returned to Ms Wood's address on the bas"
+        },
+        {
+          "text": "one",
+          "start_position": 4691,
+          "end_position": 4694,
+          "parsed_value": 1.0,
+          "context": "nconcealed glass container containing cannabis in >>>one<<< of the rooms of the dwelling. He subsequently\nexe"
+        },
+        {
+          "text": "one",
+          "start_position": 6673,
+          "end_position": 6676,
+          "parsed_value": 1.0,
+          "context": "re located at the address.\n[13]\nSergeant Horn was >>>one<<< of the officers involved in the second search con"
+        },
+        {
+          "text": "three",
+          "start_position": 6962,
+          "end_position": 6967,
+          "parsed_value": 3.0,
+          "context": "e had seen Mr N's vehicle at Ms Wood's\naddress on >>>three<<< occasions within the previous three months. He de"
+        },
+        {
+          "text": "three",
+          "start_position": 6998,
+          "end_position": 7003,
+          "parsed_value": 3.0,
+          "context": "'s\naddress on three occasions within the previous >>>three<<< months. He deduced from his knowledge about Mr\nN "
+        },
+        {
+          "text": "five",
+          "start_position": 7258,
+          "end_position": 7262,
+          "parsed_value": 5.0,
+          "context": "r cross-examination, Sergeant Horn confirmed that >>>five<<< other addresses had been checked over\nthe couple "
+        },
+        {
+          "text": "Two",
+          "start_position": 13982,
+          "end_position": 13985,
+          "parsed_value": 2.0,
+          "context": "t the appellant's possession of a stolen vehicle. >>>Two<<< days later, the officer\nvisited the property with"
+        },
+        {
+          "text": "three",
+          "start_position": 16626,
+          "end_position": 16631,
+          "parsed_value": 3.0,
+          "context": "s, resulting in a starting point of approximately\n>>>three<<< years' imprisonment for the methamphetamine offen"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

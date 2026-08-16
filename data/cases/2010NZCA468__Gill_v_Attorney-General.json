@@ -1,0 +1,500 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Gill v Attorney-General",
+    "year": 2010,
+    "citation": "[2010] NZCA 468",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Hammond J, Arnold J, Stevens J",
+    "counsel_prosecution": "A M Adams and H H Ifwersen for First Respondent; Meredith Connell, Auckland for First Respondent",
+    "counsel_defence": "R J Hooker and T Homes for Appellants; Vallant Hooker & Partners, Auckland for Appellants"
+  },
+  "charges_context": {
+    "nature_of_charges": "Suspected fraud - dishonestly claiming public health funding through inappropriate enrolment of patients; offences under ss 228(b) and 240(1)(a) Crimes Act 1961",
+    "offence_categories": [
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "This was a judicial review challenge to the validity of a search warrant, not a criminal trial. The High Court dismissed all grounds of challenge and the Court of Appeal affirmed that decision."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Patient consultation records, enrolment forms, computer hard drives and other business records from medical practice",
+    "evidence_categories": [
+      "documentary",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "The nub of plaintiffs' claims is that what occurred on the obtaining and execution of the search warrant amounted to unreasonable search and seizure in breach of s 21 of NZBoRA."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The High Court found no breach of s 21 was established. The Court of Appeal affirmed this, finding the search warrant was properly issued and executed."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "For the reasons given, the conclusion is that no case has been made out for breach of s 21. The warrant affidavit did not mislead the Issuing Officer. It did not need to exhibit the voluminous material suggested by Mr Hooker. The manner of its execution — particularly the wholesale removal of the plaintiff's practice records — was not unreasonable. The way in which the computer hard drive was cloned was unexceptionable.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "The court found no breach of s 21, so did not engage in s 30 analysis of the importance of the right or seriousness of intrusion."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "No impropriety was found, so this factor was not engaged."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not engaged as no impropriety was found."
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not engaged as no impropriety was found. The court did note the seriousness of the offending being investigated in other contexts."
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not engaged as no impropriety was found."
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "Not engaged as no impropriety was found."
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not engaged as no impropriety was found."
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not engaged as no impropriety was found."
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The court did not reach s 30 balancing as it found no impropriety. The court did note that s 30 provides a mechanism for determining in criminal cases whether evidence improperly obtained should be excluded on a proportionality basis, and that even if breaches had been found, this would not necessarily result in exclusion."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "A Firm of Solicitors v District Court at Auckland [2006] 1 NZLR 586 (CA)",
+        "case_name": "A Firm of Solicitors v District Court at Auckland",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Kissling [2008] NZCA 559, [2009] 1 NZLR 641",
+        "case_name": "R v Kissling",
+        "neutral_citation": "[2008] NZCA 559",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v T [2008] NZCA 99",
+        "case_name": "R v T",
+        "neutral_citation": "[2008] NZCA 99",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Television New Zealand v Attorney-General [1995] 2 NZLR 641",
+        "case_name": "Television New Zealand v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "Reynolds v Commissioner of Police of the Metropolis [1985] 1 QB 881 (CA)",
+        "case_name": "Reynolds v Commissioner of Police of the Metropolis",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1985
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Auckland Medical Aid Trust v Taylor [1975] 1 NZLR 728 (CA)",
+        "case_name": "Auckland Medical Aid Trust v Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1975
+      },
+      {
+        "verbatim": "Tranz Rail Ltd v Wellington District Court [2002] 3 NZLR 780 (CA)",
+        "case_name": "Tranz Rail Ltd v Wellington District Court",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Chief Constable of Warwickshire, ex parte Fitzpatrick [1999] 1 WLR 564 (QB)",
+        "case_name": "R v Chief Constable of Warwickshire, ex parte Fitzpatrick",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1999
+      },
+      {
+        "verbatim": "R (Faisaltex Ltd) v Preston Crown Court [2008] EWHC 2832 (Admin), [2009] 1 WLR 1687",
+        "case_name": "R (Faisaltex Ltd) v Preston Crown Court",
+        "neutral_citation": "[2008] EWHC 2832 (Admin)",
+        "court": "other_jurisdiction",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Serendip Physiotherapy Clinic (2004) 245 DLR (4th) 88",
+        "case_name": "R v Serendip Physiotherapy Clinic",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2004
+      },
+      {
+        "verbatim": "Rural Timber Ltd v Hughes [1989] 3 NZLR 178 (CA)",
+        "case_name": "Rural Timber Ltd v Hughes",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1989
+      }
+    ],
+    "precedent_application": "The Court applied R v Williams and R v Kissling for the standard to be applied in evaluating search warrants under s 198 Summary Proceedings Act. The Court applied Reynolds v Commissioner of Police of the Metropolis (as endorsed in A Firm of Solicitors) for the principles governing seizure of documents in bulk and cloning of computer hard drives. The Court distinguished the case from those involving legal professional privilege.",
+    "specific_reasoning": "The Court emphasized that judicial review is rarely appropriate for challenging search warrants during criminal investigations, particularly where alternative remedies exist. The Court applied a reasonableness standard to the execution of the warrant, finding that the removal of patient files and cloning of the hard drive were justified given the volume of material and the need to avoid closing the medical practice. The Court rejected the appellant's attempt to extend solicitor-client privilege protections to doctor-patient confidentiality."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Patient records and computer data seized pursuant to search warrant",
+        "admissible": true,
+        "reason": "The Court found the search warrant was properly issued and executed. No breach of s 21 NZBORA was established. The warrant affidavit was not misleading, the manner of execution was reasonable, and the cloning of the hard drive was unexceptionable.",
+        "quote": "For the reasons given, the conclusion is that no case has been made out for breach of s 21. The warrant affidavit did not mislead the Issuing Officer. It did not need to exhibit the voluminous material suggested by Mr Hooker. The manner of its execution — particularly the wholesale removal of the plaintiff's practice records — was not unreasonable. The way in which the computer hard drive was cloned was unexceptionable."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a pre-emptive judicial review challenge to a search warrant during an ongoing criminal investigation, rather than an admissibility ruling in a criminal trial. The Court emphasized that judicial review was not the appropriate forum and that challenges should normally await any criminal proceedings. The case involved significant issues regarding doctor-patient confidentiality and the protection of medical records, but the Court found that such confidentiality does not give rise to privilege against production in New Zealand law. The Court approved the practice of cloning computer hard drives and removing documents in bulk for off-site sorting where on-site examination is impractical.",
+    "reasoning_summary": "The Court of Appeal dismissed the appeal, finding that the High Court was correct in concluding that the search warrant was properly issued and executed. The Court held that: (1) judicial review was not the appropriate mechanism for this challenge; (2) the warrant application was not misleading and properly summarized the relevant contractual arrangements and audit findings; (3) the Registrar was aware that confidential patient records were sought and the absence of conditions on the warrant was not unreasonable; (4) the warrant was appropriately limited in scope; and (5) the execution of the warrant, including the removal of patient files and cloning of the hard drive, was reasonable and lawful. The Court emphasized that doctor-patient confidentiality does not create a privilege against production in New Zealand law and that the requirements of s 198 Summary Proceedings Act provide an appropriate balance between privacy interests and law enforcement needs."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case is unusual in that it is a judicial review challenge to a search warrant rather than a criminal trial admissibility ruling. The Court did not engage in s 30 Evidence Act analysis because it found no impropriety. The Court's discussion of s 30 was limited to noting it as an alternative mechanism that would be available in any future criminal proceedings. The case is primarily about the validity of search warrants and the appropriateness of judicial review as a remedy, rather than about the exclusion of evidence under s 30.",
+    "processed_date": "2026-07-30T11:56:33.201777",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.62,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:56:33.202428",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 734,
+          "end_position": 739,
+          "parsed_value": 3.0,
+          "context": "rganisation\nRegister (‘PHCOR’) resulting in up to >>>three<<< years of funding per patient; NZ public health sc"
+        },
+        {
+          "text": "one",
+          "start_position": 2636,
+          "end_position": 2639,
+          "parsed_value": 1.0,
+          "context": "s; HC Judge entitled to conclude on evidence that >>>one<<<-off travel vaccination\npatients clearly did not i"
+        },
+        {
+          "text": "two",
+          "start_position": 5706,
+          "end_position": 5709,
+          "parsed_value": 2.0,
+          "context": "ave appealed against that decision.\n[2]\nThere are >>>two<<< key questions raised by the appeal:\n\nGill v Attor"
+        },
+        {
+          "text": "five",
+          "start_position": 6193,
+          "end_position": 6197,
+          "parsed_value": 5.0,
+          "context": "ond question may conveniently be broken down into >>>five<<< main issues as follows:\n(i)\nWhether the warrant w"
+        },
+        {
+          "text": "five",
+          "start_position": 6325,
+          "end_position": 6329,
+          "parsed_value": 5.0,
+          "context": "gistrar. This issue will require\nconsideration of >>>five<<< discrete grounds of challenge to be described in "
+        },
+        {
+          "text": "three",
+          "start_position": 7416,
+          "end_position": 7421,
+          "parsed_value": 3.0,
+          "context": " (PHO Register). The enrolments resulted in up to >>>three<<< years\nof funding per patient, of which the practi"
+        },
+        {
+          "text": "three",
+          "start_position": 10918,
+          "end_position": 10923,
+          "parsed_value": 3.0,
+          "context": "or practice receives funding for that patient for >>>three<<< years, unless the patient dies, transfers to\nanot"
+        },
+        {
+          "text": "two",
+          "start_position": 22166,
+          "end_position": 22169,
+          "parsed_value": 2.0,
+          "context": "arrant was directed to the offices of a law firm, >>>two<<< of whose clients\nwere suspected of committing fra"
+        },
+        {
+          "text": "one",
+          "start_position": 36092,
+          "end_position": 36095,
+          "parsed_value": 1.0,
+          "context": "y, the affidavit was in error\nby asserting that a >>>one<<<-off, publicly funded service payment is available"
+        },
+        {
+          "text": "three",
+          "start_position": 37194,
+          "end_position": 37199,
+          "parsed_value": 3.0,
+          "context": " Register (and the prospect of public funding for >>>three<<< years) of visitors to New Zealand,\nparticularly t"
+        },
+        {
+          "text": "one",
+          "start_position": 37441,
+          "end_position": 37444,
+          "parsed_value": 1.0,
+          "context": "ssue of\neligibility for capitation funding on the >>>one<<< hand or a fee for service on the other for patien"
+        },
+        {
+          "text": "three",
+          "start_position": 39029,
+          "end_position": 39034,
+          "parsed_value": 3.0,
+          "context": " for service, enrolment of the visitors for up to >>>three<<< years' primary health care funding in each\ncase w"
+        },
+        {
+          "text": "three",
+          "start_position": 40018,
+          "end_position": 40023,
+          "parsed_value": 3.0,
+          "context": "for service to enrol them on her PHO Register for >>>three<<< years'\nfunding, was erroneous. The submission ign"
+        },
+        {
+          "text": "one",
+          "start_position": 41878,
+          "end_position": 41881,
+          "parsed_value": 1.0,
+          "context": "evertheless misled about the report being a final >>>one<<<, when\nit was in fact only a draft.\n[47]\nIn the Hi"
+        },
+        {
+          "text": "three",
+          "start_position": 44094,
+          "end_position": 44099,
+          "parsed_value": 3.0,
+          "context": "their regular\ndoctor. Once a patient is enrolled, >>>three<<< years of funding follows unless the patient is di"
+        },
+        {
+          "text": "three",
+          "start_position": 44734,
+          "end_position": 44739,
+          "parsed_value": 3.0,
+          "context": ", when\nenrolment decisions are made there will be >>>three<<< categories of patients: enrolled patients (eligib"
+        },
+        {
+          "text": "one",
+          "start_position": 45616,
+          "end_position": 45619,
+          "parsed_value": 1.0,
+          "context": "eature of the Ministry's case is the\nfact that on >>>one<<< part of the two page enrolment form a patient wil"
+        },
+        {
+          "text": "two",
+          "start_position": 45632,
+          "end_position": 45635,
+          "parsed_value": 2.0,
+          "context": "nistry's case is the\nfact that on one part of the >>>two<<< page enrolment form a patient will sign following"
+        },
+        {
+          "text": "two",
+          "start_position": 47079,
+          "end_position": 47082,
+          "parsed_value": 2.0,
+          "context": " versions of these forms”. We were shown at least >>>two<<< versions in\nthe evidence and Dr Gill's own affida"
+        },
+        {
+          "text": "one",
+          "start_position": 48354,
+          "end_position": 48357,
+          "parsed_value": 1.0,
+          "context": "cination and a visit was only\nintended to be on a >>>one<<<-off basis for that purpose. They did not intend t"
+        },
+        {
+          "text": "seven",
+          "start_position": 50865,
+          "end_position": 50870,
+          "parsed_value": 7.0,
+          "context": "nts attended the claimed consultations.\nThe final >>>seven<<< paragraphs of the affidavit appear under a headin"
+        },
+        {
+          "text": "five",
+          "start_position": 58502,
+          "end_position": 58506,
+          "parsed_value": 5.0,
+          "context": "led code of rules.”\n[67]\nThe Court then discussed >>>five<<< guidelines relevant to determining the issue of r"
+        },
+        {
+          "text": "three",
+          "start_position": 71411,
+          "end_position": 71416,
+          "parsed_value": 3.0,
+          "context": "ho were enrolled on Dr Gill's\nPHO Register over a >>>three<<<-year period, in relation to whom fraudulent claim"
+        },
+        {
+          "text": "three",
+          "start_position": 73027,
+          "end_position": 73032,
+          "parsed_value": 3.0,
+          "context": "of audited patients had been\nwrongly enrolled for >>>three<<< years funding by Dr Gill when in fact they were e"
+        },
+        {
+          "text": "three",
+          "start_position": 74770,
+          "end_position": 74775,
+          "parsed_value": 3.0,
+          "context": "s Act 1990. 49 On appeal, the\nappellants advanced >>>three<<< grounds arising out of the execution of the warra"
+        },
+        {
+          "text": "three",
+          "start_position": 76731,
+          "end_position": 76736,
+          "parsed_value": 3.0,
+          "context": "e judgment.\nRather, we will deal with each of the >>>three<<< grounds raised by the appellants under this chall"
+        },
+        {
+          "text": "two",
+          "start_position": 80380,
+          "end_position": 80383,
+          "parsed_value": 2.0,
+          "context": "ill's practice) was the preferable choice between >>>two<<< difficult options.\nThe course followed meant that"
+        },
+        {
+          "text": "two",
+          "start_position": 82491,
+          "end_position": 82494,
+          "parsed_value": 2.0,
+          "context": "\nwhich are not found to fall within either of the >>>two<<< relevant categories should then be\nreturned reaso"
+        },
+        {
+          "text": "three",
+          "start_position": 83280,
+          "end_position": 83285,
+          "parsed_value": 3.0,
+          "context": "n discussing Reynolds, this Court referred to the >>>three<<< propositions described by Slade LJ and\nobserved t"
+        },
+        {
+          "text": "two",
+          "start_position": 86745,
+          "end_position": 86748,
+          "parsed_value": 2.0,
+          "context": " must be seen as the\npreferable choice out of the >>>two<<< inconvenient options. It did ensure the records w"
+        },
+        {
+          "text": "one",
+          "start_position": 90873,
+          "end_position": 90876,
+          "parsed_value": 1.0,
+          "context": "nce of an affidavit from the officer in charge or >>>one<<< of the police officers\ninvolved.\n[105]\nWe will de"
+        },
+        {
+          "text": "one",
+          "start_position": 93816,
+          "end_position": 93819,
+          "parsed_value": 1.0,
+          "context": "s was as lawful agent of\nthe police. Importantly, >>>one<<< of the reasons why retained custody was retained "
+        },
+        {
+          "text": "three",
+          "start_position": 95021,
+          "end_position": 95026,
+          "parsed_value": 3.0,
+          "context": "e hard drive\n[111]\nThe appellants have challenged >>>three<<< aspects relating to the forensic acquisition (clo"
+        },
+        {
+          "text": "one",
+          "start_position": 100665,
+          "end_position": 100668,
+          "parsed_value": 1.0,
+          "context": "s which would see the Ministry only recover about >>>one<<<-third of its actual\ncosts.\n[121]\nIn response, Mr "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

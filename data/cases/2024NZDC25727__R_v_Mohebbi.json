@@ -1,0 +1,339 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Mohebbi",
+    "year": 2024,
+    "citation": "[2024] NZDC 25727",
+    "court": "NZDC",
+    "court_location": "Auckland",
+    "judge_name": "Judge P J Sinclair",
+    "counsel_prosecution": "D Becker",
+    "counsel_defence": "D Dufty"
+  },
+  "charges_context": {
+    "nature_of_charges": "Threatening to kill; Indecent assault; 2x sexual violation by unlawful sexual connection; Sexual violation by rape",
+    "offence_categories": [
+      "sexual",
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial application to exclude DNA evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "DNA profile from 2003 blood sample and 2017 reference DNA sample",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "NZBORA (general)",
+        "description": "Provided sample without being fully informed and sample unlawfully retained",
+        "quote": "Here, the NZBORA is engaged given Mr Mohebbi provided a sample without being fully informed and that sample was then unlawfully retained."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "NZBORA engaged due to sample being provided without full information and unlawful retention"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Although I am satisfied [Detective 1] verbally advised Mr Mohebbi she was seeking a DNA sample for the databank and obtained his verbal consent for this process, [Detective 1]'s mistaken provision of the wrong form to Mr Mohebbi for him to read and sign resulted in a number of breaches under the CIBS Act. The police did not obtain Mr Mohebbi's fully informed consent and Mr Mohebbi could have been misled by the written information he was given in Form 1. Moreover, the sample was then unlawfully retained. Therefore, I conclude the DNA evidence has been improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The unlawful and coercive obtaining of a bodily sample involves an intrusion on a person's bodily integrity of the highest order... Therefore, the importance of the right breached and the significance of the intrusion on it weigh strongly in favour of exclusion of the DNA evidence.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "I do not consider the degree of [Detective 1]'s impropriety reached the level of deliberate or reckless. I did not gain the impression from [Detective 1] that she deliberately or recklessly intended to mislead Mr Mohebbi... The Detective made what seems to have been a genuine mistake in providing the wrong form... Given all of these factors, I consider the nature of the impropriety in all of these circumstances favours inclusion.",
+      "note": "Court found the mistake was inadvertent but also considered subsequent opportunities police had to obtain lawful sample, which favoured inclusion"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In my view, the expression 'nature and quality' is descriptive of improperly obtained evidence, and is limited to the character of the evidence itself. It is not concerned with the importance of the evidence to the Crown's case. The Crown advises the DNA is the main plank of its case. Without the DNA evidence the Crown case is unlikely to proceed. Whilst acknowledging Tipping J's remarks, I consider this factor, amongst others I am required to consider, favours inclusion.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There is no doubt the alleged offending is very serious, and that the evidence is reliable. In my view, given all of the circumstances, this favours inclusion.",
+      "note": "Court acknowledged the factor can cut both ways but found it favoured inclusion in these circumstances"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "Mr Mohebbi says exclusion is the only appropriate response. The Crown accepts exclusion is the only remedy.",
+      "note": "Both parties agreed exclusion was the only remedy; court did not express a direction on this factor"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Subsequent opportunities for police to obtain lawful DNA sample",
+        "direction": "favours_admission",
+        "quote": "Namely, there were several opportunities for police to have obtained a blood sample from Mr Mohebbi for the databank prior to this alleged offending, if the sample in 2003 had not been placed on the database. Mr Mohebbi has eight previous convictions, including unlawful possession of firearm, two convictions for importation of methamphetamine, and convictions for offering to supply class C drugs, sells class C drugs and sells methamphetamine... The police had subsequent opportunities to obtain a lawful sample but did not do so based on a mistaken belief they already had one."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant but not deliberate or reckless; mistake or oversight",
+      "quote": "As indicated earlier, I accept the DNA was obtained and retained improperly. However, the impropriety was not deliberate or reckless, but rather an unfortunate mistake or oversight made by the Detective. Moreover, Mr Mohebbi provided his consent in response to the discussion he had with the Detective."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded exclusion would be disproportionate after weighing all s 30(3) factors"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Butland v R [2019] NZCA 376",
+        "case_name": "Butland v R",
+        "neutral_citation": "[2019] NZCA 376",
+        "court": "NZCA",
+        "year": 2019
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101; [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Hoare CA310/04, 21 April 2005",
+        "case_name": "R v Hoare",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "Kalekale v R [2016] NZCA 259",
+        "case_name": "Kalekale v R",
+        "neutral_citation": "[2016] NZCA 259",
+        "court": "NZCA",
+        "year": 2016
+      }
+    ],
+    "precedent_application": "Court distinguished Shaheed (where DNA was excluded) on basis that police conduct was significantly worse in that case and there was no evidence of discussion about giving sample. Court found Butland more analogous, where DNA was admitted despite unlawful retention, particularly regarding analysis of nature of impropriety, seriousness of offence and need for effective justice system.",
+    "specific_reasoning": "Court noted Shaheed was decided 24 years ago and s 30 analysis has developed significantly since then. Court applied Butland's approach to balancing factors, particularly noting that where offending is serious and evidence reliable, and impropriety was more oversight than egregious breach, admission is more likely. Court also noted s 30 balancing process is statutory codification of principles from Shaheed."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "DNA profile from 2003 blood sample and 2017 reference DNA sample",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to the impropriety. While the DNA was improperly obtained and retained, the impropriety was inadvertent mistake rather than deliberate or reckless, the offending was very serious, the evidence was reliable and of high quality, and police had subsequent opportunities to obtain lawful sample.",
+        "quote": "After considering the factors in s 30(3) of the EA, I conclude exclusion of the evidence would be disproportionate to the impropriety."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved wrong form being provided (Form 1 for suspect sample instead of Form 4 for databank sample) despite officer's verbal discussions and intention being focused on obtaining databank sample. Court found officer made genuine mistake but this led to multiple breaches of CIBS Act including misleading information about compulsion powers and retention requirements. Court also considered that police had multiple subsequent opportunities to obtain lawful sample from defendant given his eight previous convictions including serious drug offences.",
+    "reasoning_summary": "Court found DNA evidence improperly obtained due to multiple breaches of CIBS Act arising from provision of wrong form, but admitted evidence after s 30 balancing. Key factors: (1) intrusion on bodily integrity weighed strongly for exclusion; (2) nature of impropriety favoured inclusion as it was inadvertent mistake not deliberate/reckless, and police had subsequent opportunities to obtain lawful sample; (3) nature and quality of evidence favoured inclusion; (4) seriousness of offence favoured inclusion. Court distinguished Shaheed where police conduct was worse and applied Butland approach."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and detailed judgment with explicit findings on impropriety and comprehensive s 30 analysis. Court engaged with four of eight statutory factors plus one additional factor (subsequent opportunities). The 'effective and credible system of justice' limb of s 30(2)(b) was not expressly discussed as a separate consideration, though court did reference need for system above reproach in context of discussing Hamed.",
+    "processed_date": "2026-07-30T19:54:30.341524",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.81,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:54:30.342090",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "five",
+          "start_position": 2930,
+          "end_position": 2934,
+          "parsed_value": 5.0,
+          "context": "ing [the complainant] significant pain. For about >>>five<<< minutes, Mr\nMohebbi licked [the complainant]'s va"
+        },
+        {
+          "text": "four hundred thousand\nmillion",
+          "start_position": 3910,
+          "end_position": 3939,
+          "parsed_value": 400000000000.0,
+          "context": "h area of the complainant's underwear is at least >>>four hundred thousand\nmillion<<< times greater to likely have originated from Mr M",
+          "type": "complex_expression"
+        },
+        {
+          "text": "five",
+          "start_position": 4472,
+          "end_position": 4476,
+          "parsed_value": 5.0,
+          "context": "om Mr Mohebbi.”\n[6]\nAs a result, Mr Mohebbi faces >>>five<<< charges:\n“(a)\nThreatening to kill;\n(b)\nIndecent a"
+        },
+        {
+          "text": "two",
+          "start_position": 6150,
+          "end_position": 6153,
+          "parsed_value": 2.0,
+          "context": "into force in 1996, 2 and has\nbeen the subject of >>>two<<< major amendments in 2003 and 2009. The CIBS Act s"
+        },
+        {
+          "text": "one",
+          "start_position": 10344,
+          "end_position": 10347,
+          "parsed_value": 1.0,
+          "context": "ons. She told Mr Mohebbi that his sample would be >>>one<<< amongst\nthe 500,000 samples that the police were "
+        },
+        {
+          "text": "three",
+          "start_position": 11456,
+          "end_position": 11461,
+          "parsed_value": 3.0,
+          "context": "ially said she asked Mr Mohebbi to\nread the first >>>three<<< paragraphs, then later in her evidence said she o"
+        },
+        {
+          "text": "one",
+          "start_position": 12306,
+          "end_position": 12309,
+          "parsed_value": 1.0,
+          "context": " if she had had concerns, she would have arranged >>>one<<<.\n[24]\nMoreover, in the DNA ethnicity questionnair"
+        },
+        {
+          "text": "one",
+          "start_position": 15240,
+          "end_position": 15243,
+          "parsed_value": 1.0,
+          "context": "used to provide a sample, the police could obtain >>>one<<<. This was incorrect.\n\nR v Mohebbi, [2024] NZDC 25"
+        },
+        {
+          "text": "one",
+          "start_position": 15482,
+          "end_position": 15485,
+          "parsed_value": 1.0,
+          "context": "id not qualify as either an indictable offence or >>>one<<< on the schedule.\n(c)\nMr Mohebbi was advised that "
+        },
+        {
+          "text": "one",
+          "start_position": 17120,
+          "end_position": 17123,
+          "parsed_value": 1.0,
+          "context": "hat\nthis would be available to him.\n(f)\nThere was >>>one<<< other ‘non-compliance’ under the CIBS Act in rela"
+        },
+        {
+          "text": "two",
+          "start_position": 18907,
+          "end_position": 18910,
+          "parsed_value": 2.0,
+          "context": "ndertaking the s 30 EA analysis, I am assisted by >>>two<<< cases from the Court of Appeal referred\nto by cou"
+        },
+        {
+          "text": "three",
+          "start_position": 21276,
+          "end_position": 21281,
+          "parsed_value": 3.0,
+          "context": "rity of the Court of Appeal found that there were >>>three<<< important factors which required\nexclusion of the"
+        },
+        {
+          "text": "seven",
+          "start_position": 21835,
+          "end_position": 21840,
+          "parsed_value": 7.0,
+          "context": "odification of the principles set out by the full >>>seven<<<-member bench of the Court of Appeal\nin R v Shahee"
+        },
+        {
+          "text": "eight",
+          "start_position": 30194,
+          "end_position": 30199,
+          "parsed_value": 8.0,
+          "context": "d not been placed on the database.\nMr Mohebbi has >>>eight<<< previous convictions, including unlawful possessi"
+        },
+        {
+          "text": "two",
+          "start_position": 30264,
+          "end_position": 30267,
+          "parsed_value": 2.0,
+          "context": "ctions, including unlawful possession of firearm, >>>two<<< convictions\nfor importation of methamphetamine, a"
+        },
+        {
+          "text": "one",
+          "start_position": 30777,
+          "end_position": 30780,
+          "parsed_value": 1.0,
+          "context": "obtained in 2003 and therefore not sought another >>>one<<<.\n[60]\nMr Mohebbi submits the court should not pla"
+        },
+        {
+          "text": "one",
+          "start_position": 31125,
+          "end_position": 31128,
+          "parsed_value": 1.0,
+          "context": "do so based on a mistaken\nbelief they already had >>>one<<<.\n[61]\nGiven all of these factors, I consider the "
+        },
+        {
+          "text": "one",
+          "start_position": 32554,
+          "end_position": 32557,
+          "parsed_value": 1.0,
+          "context": "t higher courts have observed that this factor is >>>one<<< which can “cut both ways”. For\nexample, in Hamed "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Mouroukis",
+    "year": 2012,
+    "citation": "[2012] DCR 802",
+    "court": "NZDC",
+    "court_location": "Wellington",
+    "judge_name": "M J Behrens QC",
+    "counsel_prosecution": "New Zealand Police",
+    "counsel_defence": "Not specified"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "First instance admissibility ruling in District Court"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result showing 454 micrograms of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 22",
+        "description": "Right not to be arbitrarily arrested or detained",
+        "quote": "Mr Mouroukis' position is essentially that the evidence was obtained by police in breach of s 22 of the NZBORA which provides that he had a right not to be arbitrarily arrested or detained."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court found that Mr Mouroukis' right not to be arbitrarily detained was not breached, and that the evidence against him was not improperly obtained"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "In my view, therefore, the Court must follow George and find that the delay imposed by Constable Jones was reasonable, that Mr Mouroukis' right not to be arbitrarily detained was not breached, and that the evidence against him was not improperly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "The right not to be arbitrarily detained is fundamental but in my view the intrusion upon it was not serious. Constable Jones was entitled to require the defendant to accompany him and the defendant had no right to refuse to do so. The undue delay was 26 minutes at most and it is probable that at least some of this delay was legitimate if not all of it. In my opinion this factor weighs in favour of admissibility.",
+      "note": "Court found right fundamental but intrusion not serious"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "bad_faith",
+      "direction": "favours_admission",
+      "quote": "Again it is significant that Constable Jones was motivated by a sense of fairness to Mr Mouroukis and there was no bad faith involved. In my opinion this factor weighs in favour of admissibility.",
+      "note": "Court found no bad faith, officer motivated by fairness"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence was produced by a device specifically designed for the purpose of determining the percentage of alcohol per litre of breath. Its Certificate of Compliance was current at the time of the testing. The evidence is highly reliable. This factor weighs in favour of admissibility.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In my view the seriousness of the offence weighs in favour of admissibility in this case. Drunk driving sits high in the public consciousness.",
+      "note": "Court acknowledged Tipping J's observation in Hamed that seriousness can cut both ways, but found it favoured admission here"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Evidence crucial to prosecution case",
+        "direction": "favours_admission",
+        "quote": "The evidence in question is crucial to the prosecution case. It is the sole basis on which the police can obtain a conviction."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Not significant imposition on rights",
+      "quote": "The delay in administering a further test to Mr Mouroukis was not a significant imposition upon his rights and realistically probably enhanced his chances of avoiding a result above the legal limit."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In my view in this case the need for an effective and credible system of justice is better served by reinforcing to motorists that drunk driving is unacceptable and holding them account to it rather than by discounting evidence obtained by the police in good faith and motivated by fairness."
+    },
+    "note": "Court conducted proportionality analysis despite finding evidence not improperly obtained"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "George v Police (HC Tauranga, CRI-2009-470-8, 16 June 2009)",
+        "case_name": "George v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Mallinson (1992) 8 CRNZ 707",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1992
+      },
+      {
+        "verbatim": "Hamed at [23]",
+        "case_name": "Hamed",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      }
+    ],
+    "precedent_application": "The Court followed George v Police, finding the present case on all fours with George. Lang J in George held that a 26 minute delay to ensure no residual mouth alcohol was reasonable and done in good faith. The Court distinguished defendant's attempts to differentiate George on the facts.",
+    "specific_reasoning": "The Court found that in both George and the present case, the officer had good reason to believe there was a risk of residual mouth alcohol causing an inaccurately high result. In the present case, the reasonableness of the police officer's concern was stronger, given that the presence of residual mouth alcohol was confirmed by an instrument dedicated to the purpose, rather than merely by circumstantial factors as in George."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": true,
+        "reason": "Evidence not improperly obtained; delay was reasonable and not arbitrary detention; even if improperly obtained, exclusion would not be proportionate to any impropriety",
+        "quote": "Accordingly I find the evidence admissible and on that evidence the defendant is convicted."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved interpretation of 'without delay' in s 70 Land Transport Act 1998 in context of evidential breath testing following a 'MTH ALC' (mouth alcohol) reading. Court distinguished between 'without delay' in NZBORA context (right to consult lawyer) and LTA context (conducting breath test).",
+    "reasoning_summary": "The Court found the 23-26 minute delay between the initial mouth alcohol reading and the subsequent evidential breath test was reasonable and did not constitute arbitrary detention. The officer was motivated by fairness to ensure an accurate result. Following George v Police, the delay was lawful. Even if the evidence had been improperly obtained, the Court conducted a proportionality analysis under s 30 and found all relevant factors favoured admission: the intrusion was not serious, there was no bad faith, the evidence was highly reliable, drunk driving is a serious public concern, and the evidence was crucial to the prosecution case."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court conducted full s 30(3) proportionality analysis despite finding evidence was not improperly obtained. This appears to be an alternative basis for the ruling. The characterisation of nature of impropriety factor references 'no bad faith' which technically means absence of bad faith rather than characterising the conduct positively.",
+    "processed_date": "2026-07-30T13:05:37.590842",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.81,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[1].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[2].court: 'unknown'",
+      "Citation format may be incorrect: '[2012] DCR 802'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:05:37.591470",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 10443,
+          "end_position": 10446,
+          "parsed_value": 2.0,
+          "context": "ubsequent conviction for excess breath alcohol is >>>two<<< years'\nimprisonment: LTA s 56(4). In George the C"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

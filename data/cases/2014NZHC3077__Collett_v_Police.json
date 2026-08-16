@@ -1,0 +1,257 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Collett v Police",
+    "year": 2014,
+    "citation": "[2014] NZHC 3077",
+    "court": "NZHC",
+    "court_location": "Whangarei",
+    "judge_name": "Venning J",
+    "counsel_prosecution": "M A Jarman-Taylor; Crown Solicitor, Whangarei",
+    "counsel_defence": "M N Pecotic"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of Class C drug cannabis, possession of utensils, unlawful possession of a pistol, receiving and unlawful possession of ammunition",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court pre-trial admissibility ruling; leave to appeal granted under s 215(2) Criminal Procedure Act 2011"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Cannabis, utensils, pistol and ammunition found during search of person and bag",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "The right to be free from unlawful search under s 21 NZBORA is an important right."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The search was unlawful as it was not a consent search and could not have been authorised under s 18 Search and Surveillance Act 2012"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "the search was unlawful. It was not a consent search, as the Judge correctly held, and it could not have been authorised under s 18 as there was no evidence that s 18(2)(a) was satisfied.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The right to be free from unlawful search under s 21 NZBORA is an important right. In this case both Mr Collett and his bag were searched.",
+      "note": "Court also noted lesser expectation of privacy on motorbike on public road compared to home"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "technical",
+      "direction": "favours_admission",
+      "quote": "I accept Sergeant Larkin was acting in good faith when he instigated the search. He initially sought to proceed by consent... While there was no evidence before the Judge that Mr Collett did not hold a firearms licence, I infer from the charge under s 50(1)(a) of the Arms Act 1983 that he did not. The breach was, in all the circumstances, a technical one. The search was not reckless or carried out in bad faith.",
+      "note": "Court emphasized good faith and technical nature of breach"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained from the search is real evidence. It is significant. The firearms, cannabis, ammunition and utensils were all found as a consequence of the search. The evidence is important to the prosecution. If the evidence is inadmissible then that would be the end of the police case against Mr Collett.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Judge referred to the firearms offences as serious. In terms of R v Williams and the likely penalty the firearms offences would be regarded as moderately serious. The Judge acknowledged the other offending was of a much less serious nature.",
+      "note": "Firearms offences characterized as moderately serious; drug offences less serious"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There were no other investigative techniques readily available to the officer, other than to search Mr Collett there and then. Ms Pecotic's suggestion that the police could have obtained a search warrant and searched his home later is, with respect, entirely unpractical and unrealistic. Either Mr Collett was searched there and then or he had to be allowed to go on his way. Given that by the time he was searched Mr Collett had volunteered he had a firearm the police could properly be criticised if they had simply let him go at that stage.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "As Ms Jarmon-Taylor has conceded, it cannot be said that Mr Collett posed a direct threat to the officers at the time.",
+      "note": "Court accepted Crown concession that this factor did not support admission; Judge in District Court had overstated this factor"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Lesser expectation of privacy on motorbike on public road",
+        "direction": "favours_admission",
+        "quote": "as the Court of Appeal confirmed in the case of Swain v R the expectation of privacy with respect to a motorbike on a public road may be less than that which applies when a person is inside their own home. Driving a motorbike on a public road with an unlocked seat compartment, or in this case carrying a bag, carries with it a lesser form of privacy."
+      },
+      {
+        "description": "Defendant's admission he had a firearm",
+        "direction": "favours_admission",
+        "quote": "the search was undertaken in good faith and in reliance on the advice from the NIA that Mr Collett was known to carry firearms. The search followed Mr Collett's volunteering the information that he in fact had a firearm in his possession."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Technical breach in good faith context",
+      "quote": "The breach was, in all the circumstances, a technical one. The search was not reckless or carried out in bad faith."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The need for an effective and credible system of justice does not require or support exclusion in this case."
+    },
+    "note": "Court conducted fresh balancing exercise after accepting Crown concessions that District Court Judge had erred in some aspects of analysis"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v King (2008) 23 CRNZ 880 at [36]",
+        "case_name": "R v King",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2008
+      },
+      {
+        "verbatim": "Tapara v Police (1988) 3 CRNZ 616",
+        "case_name": "Tapara v Police",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1988
+      },
+      {
+        "verbatim": "R v Maihi (2002) 19 CRNZ 453",
+        "case_name": "R v Maihi",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2002
+      },
+      {
+        "verbatim": "Swain v R [2014] NZCA 194 at [28]",
+        "case_name": "Swain v R",
+        "neutral_citation": "[2014] NZCA 194",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, at [135]",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "R v King applied to confirm gang affiliation not a prohibited ground of discrimination; Tapara v Police distinguished on basis stop was for valid transport purposes; R v Maihi distinguished on basis officer was acting in good faith; Swain v R applied regarding lesser privacy expectation on motorbike; R v Williams applied to characterize firearms offences as moderately serious",
+    "specific_reasoning": "Court distinguished R v Maihi on the basis that unlike that case, here there was good cause to suspect Mr Collett was carrying a firearm based on his own admission. Court applied Swain v R to support finding of lesser privacy expectation when carrying bag on motorbike on public road compared to being in one's home."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Cannabis, utensils, pistol and ammunition",
+        "admissible": true,
+        "reason": "Balancing exercise under s 30 came down strongly in favour of admission; exclusion would be disproportionate to the technical impropriety",
+        "quote": "Weighing the above factors, like the Judge, I consider the balancing exercise comes down strongly in favour of the evidence being admitted. The search was in good faith, the evidence is real and is essential to the prosecution case. To exclude the evidence would be disproportionate to the impropriety involved in obtaining it."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved challenge to initial stop on discrimination grounds (gang membership); Court found gang affiliation not a prohibited ground under Human Rights Act 1993. Search unlawful due to technical failure to establish s 18(2)(a) Search and Surveillance Act 2012 precondition (no evidence officer knew defendant lacked firearms licence), despite defendant's admission of possessing firearm. High Court conducted fresh s 30 balancing after accepting Crown concessions that District Court had erred in some aspects.",
+    "reasoning_summary": "High Court granted leave to appeal and conducted fresh s 30 analysis. Found search unlawful as it was neither a valid consent search nor properly authorized under s 18 Search and Surveillance Act (no evidence officer knew defendant lacked firearms licence). However, admitted evidence under s 30 balancing: breach was technical and in good faith; evidence was real, significant and essential to prosecution; no practical alternative investigatory techniques; firearms offences moderately serious; lesser privacy expectation on motorbike. Exclusion would be disproportionate to impropriety. Appeal dismissed."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court conducted fresh s 30 balancing exercise after accepting Crown concessions that District Court Judge had erred in some aspects (particularly regarding physical danger factor and approach to balancing importance of right). All key factors clearly engaged and directions well supported by quotes.",
+    "processed_date": "2026-07-30T13:49:37.358648",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.95,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[0].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[1].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[2].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:49:37.359330",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2459,
+          "end_position": 2462,
+          "parsed_value": 1.0,
+          "context": "e\nsearch; breach by Police was merely a technical >>>one<<<; search was not reckless or carried out in bad fa"
+        },
+        {
+          "text": "one",
+          "start_position": 5621,
+          "end_position": 5624,
+          "parsed_value": 1.0,
+          "context": " Court decision\n[5]\nAt the District Court hearing >>>one<<< of the two officers who stopped Mr Collett, Serge"
+        },
+        {
+          "text": "two",
+          "start_position": 5632,
+          "end_position": 5635,
+          "parsed_value": 2.0,
+          "context": "sion\n[5]\nAt the District Court hearing one of the >>>two<<< officers who stopped Mr Collett, Sergeant Larkin,"
+        },
+        {
+          "text": "one",
+          "start_position": 11069,
+          "end_position": 11072,
+          "parsed_value": 1.0,
+          "context": "otic challenged the Judge's finding that at least\n>>>one<<< of s 92 subss (a), (b) and (c) were engaged. It i"
+        },
+        {
+          "text": "one",
+          "start_position": 19753,
+          "end_position": 19756,
+          "parsed_value": 1.0,
+          "context": "breach was, in all the circumstances, a technical\n>>>one<<<. The search was not reckless or carried out in ba"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Boden",
+    "year": 2024,
+    "citation": "[2024] NZHC 1998",
+    "court": "NZHC",
+    "court_location": "Timaru",
+    "judge_name": "Mander J",
+    "counsel_prosecution": "A R McRae and S M H McManus for Crown; Crown Solicitor, Timaru",
+    "counsel_defence": "S A Saunderson-Warner and K Barker for Defendant Boden; Q Duff for Defendant Grace"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder, kidnapping, intentionally injuring, conspiracy to supply methamphetamine, possession of methamphetamine for supply",
+    "offence_categories": [
+      "violence",
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial application under s 101 Criminal Procedure Act 2011 for admissibility ruling on intercepted communications obtained via surveillance device warrants"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Intercepted communications obtained via surveillance device warrants",
+    "evidence_categories": [
+      "surveillance_video",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and surveillance",
+        "quote": "Mr Boden contends... the intercepted communications obtained pursuant to the second tranche of warrants were obtained in breach of s 21 of the New Zealand Bill of Rights Act 1990 (NZBORA) which protects the right to be secure against unreasonable search."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The significance of the right to be secure against unreasonable search and surveillance is indisputable involving, as it does, the invasion of an individual's reasonable expectation of privacy. The surveillance of Mr Boden and his co-defendants could not have been more extensive or intrusive and occurred over a long period of time."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Having reviewed the matters raised in support of the challenge to the validity of the warrants, I am satisfied there was an adequate evidential basis in respect of each to justify their issue in accordance with the statutory criteria. I do not consider the alleged inadequacies or errors identified by Mr Boden give rise to any material concern there was insufficient evidence included in the applications to support the warrants being issued.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The significance of the right to be secure against unreasonable search and surveillance is indisputable involving, as it does, the invasion of an individual's reasonable expectation of privacy. The surveillance of Mr Boden and his co-defendants could not have been more extensive or intrusive and occurred over a long period of time.",
+      "note": "Discussed in context of hypothetical balancing exercise at [76]"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_admission",
+      "quote": "The high point of any impropriety was the erroneous attribution of inculpatory statements to Ms Geary-Hore which implicated Messrs Boden and Burt. I do not consider the error can be construed as evidence of bad faith. However, having regard to the transcribed record of the intercepted conversation and the identification of Ms Geary-Hore as a different participant to that conversation, the attribution of the statement made by the 'unknown female' to her was, at best, negligent.",
+      "note": "Discussed in context of hypothetical balancing exercise at [77]"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "It does not appear to be disputed the conspiracy charge is wholly dependent on the intercepted communications, at least in order to establish the scale of the ongoing drug dealing operation. I also accept the intercepted communications at least provide confirmation of various circumstantial strands of the Crown case... On balance, I consider the intercepted conversations are of substantial probative worth.",
+      "note": "Discussed in context of hypothetical balancing exercise at [79]-[80]"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Clearly, murder, carrying a maximum penalty of life imprisonment, is a most serious offence. Similarly, trafficking Class A drugs is a serious offence.",
+      "note": "Discussed in context of hypothetical balancing exercise at [81]"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The parties are agreed no other investigatory techniques were available other than to obtain a warrant to authorise surveillance.",
+      "note": "Discussed in context of hypothetical balancing exercise at [82]"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": null,
+      "quote": "Similarly, it is accepted there are no alternative remedies available other than exclusion of the evidence.",
+      "note": "Discussed in context of hypothetical balancing exercise at [83]"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "While the Crown submitted there was urgency in obtaining the evidence as time continued to pass since Mr Moana's disappearance, I do not consider urgency was, in the circumstances, a relevant factor that bears on the validity of the way the challenged evidence was obtained.",
+      "note": "Discussed in context of hypothetical balancing exercise at [84]"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Limited weight given to impropriety due to its peripheral nature and lack of determinative effect",
+      "quote": "Overall, the identified error, while not technical or other than obviously misleading, fell well short of having any determinative effect on the validity of SDW 9 when regard is had to the balance of the available material to support its issue"
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I am satisfied, had there been any breach of the defendants' right to be free from unreasonable search that rendered the evidence improperly obtained, the exclusion of that evidence would not have represented a proportionate response when regard is had to the other circumstances that bear on that balancing exercise."
+    },
+    "note": "The court conducted a hypothetical balancing exercise at [74]-[86] despite finding no impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Tranz Rail Ltd v District Court at Wellington [2002] 3 NZLR 780 at [21]-[22]",
+        "case_name": "Tranz Rail Ltd v District Court at Wellington",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Burns [2002] 1 NZLR 204 at 209",
+        "case_name": "R v Burns",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v McColl (1999) 17 CRNZ 136 (CA) at 142-143",
+        "case_name": "R v McColl",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "Andrews v R [2010] NZCA 467 at [28]",
+        "case_name": "Andrews v R",
+        "neutral_citation": "[2010] NZCA 467",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Gill v Attorney-General [2010] NZCA 468, [2011] 1 NZLR 433 at [33]",
+        "case_name": "Gill v Attorney-General",
+        "neutral_citation": "[2010] NZCA 468",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Kissling [2008] NZCA 559, [2009] 1 NZLR 641 at [35]",
+        "case_name": "R v Kissling",
+        "neutral_citation": "[2008] NZCA 559",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305 at [10]",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Geary-Hore [2024] NZHC 1758",
+        "case_name": "R v Geary-Hore",
+        "neutral_citation": "[2024] NZHC 1758",
+        "court": "NZHC",
+        "year": 2024
+      }
+    ],
+    "precedent_application": "The court applied established principles regarding the duty of candour in warrant applications (Tranz Rail, Burns, McColl), the need to assess applications 'in the round' (Andrews), and the avoidance of overly technical approaches (Kissling, Gill). The court cited Hamed for the importance of the right to be secure against unreasonable search.",
+    "specific_reasoning": "The court emphasized that an assessment of warrant applications should not be a 'nit-picking exercise' (citing Kissling at [36]). The court applied the principle that peripheral omissions will not invalidate an otherwise cogent application, and that the issuing officer must be provided with sufficient material to establish reasonable grounds to believe surveillance would obtain evidential material."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Intercepted communications obtained via surveillance device warrants SDWs 4, 5, 6, 9, 10, 11 and 12",
+        "admissible": true,
+        "reason": "Warrants were validly issued with adequate evidential basis; no impropriety found",
+        "quote": "There will be an order, pursuant to s 101 of the Criminal Procedure Act, that the evidence obtained as a result of intercepted electronic communications obtained pursuant to SDWs 4, 5, 6, 9, 10, 11 and 12 is admissible at the trial of Mr Boden and his co-defendants."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved an extensive surveillance operation with 12 warrants issued over 9 months. The court appointed an amicus curiae (Ms Levy KC) to review unredacted warrant applications. The challenge focused on whether prior warrants that yielded no evidential material could support subsequent warrant applications. The court found one error in SDW 9 application (misattribution of statement to Ms Geary-Hore) but held it would not have affected the warrant's issue given other available material.",
+    "reasoning_summary": "The court rejected the challenge to the warrants, finding that the absence of evidential material from earlier warrants did not undermine reasonable grounds to believe further surveillance would obtain such material, particularly where listening devices had not yet been successfully installed. The court found the applications provided adequate information when assessed 'in the round' and that identified errors were not determinative. The court conducted a hypothetical s 30 balancing exercise and concluded that even if impropriety had been found, exclusion would not have been proportionate given the seriousness of the offences and the probative value of the evidence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "The court found no impropriety but conducted a detailed hypothetical s 30 balancing exercise at [74]-[86]. All s 30(3) factors coded from this hypothetical analysis. The court's primary finding was that warrants were validly issued, making the s 30 analysis unnecessary but included for completeness.",
+    "processed_date": "2026-07-30T20:02:45.552976",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.95,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:02:45.553403",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1559,
+          "end_position": 1562,
+          "parsed_value": 2.0,
+          "context": " Geary-Hore. Messrs Boden and Burt, together with >>>two<<< other men,\nLogan Grace and Joseph Cropley, have a"
+        },
+        {
+          "text": "four",
+          "start_position": 2258,
+          "end_position": 2262,
+          "parsed_value": 4.0,
+          "context": "g dealing charges and been sentenced. 1 The other >>>four<<< defendants, including\nMr Boden, have denied the c"
+        },
+        {
+          "text": "eight",
+          "start_position": 2333,
+          "end_position": 2338,
+          "parsed_value": 8.0,
+          "context": "g\nMr Boden, have denied the charges they face, An >>>eight<<<-week trial is scheduled to commence in the\nDunedi"
+        },
+        {
+          "text": "four",
+          "start_position": 2715,
+          "end_position": 2719,
+          "parsed_value": 4.0,
+          "context": "lly, the targets of the surveillance in the first >>>four<<<\nwarrants were Mr Burt and his partner, Ms Geary-H"
+        },
+        {
+          "text": "two",
+          "start_position": 4415,
+          "end_position": 4418,
+          "parsed_value": 2.0,
+          "context": "er in Oamaru. While there, he briefly encountered >>>two<<< local\nmethamphetamine users, Mr Moana and Mr Repi"
+        },
+        {
+          "text": "two",
+          "start_position": 5077,
+          "end_position": 5080,
+          "parsed_value": 2.0,
+          "context": "sons\nassociated with the Tribesman, including the >>>two<<< other co-defendants Messrs Cropley and Grace, to\n"
+        },
+        {
+          "text": "two",
+          "start_position": 5814,
+          "end_position": 5817,
+          "parsed_value": 2.0,
+          "context": "g. Messrs Boden and Burt failed to locate him and >>>two<<< months\npassed. However, around 20 December 2021, "
+        },
+        {
+          "text": "two",
+          "start_position": 6020,
+          "end_position": 6023,
+          "parsed_value": 2.0,
+          "context": "o purchase methamphetamine from associates of the\n>>>two<<< men. It is alleged they travelled to Waimate and "
+        },
+        {
+          "text": "three",
+          "start_position": 7660,
+          "end_position": 7665,
+          "parsed_value": 3.0,
+          "context": "den, dealing in methamphetamine. As a result, the >>>three<<< of them have been charged\nwith conspiring to supp"
+        },
+        {
+          "text": "five",
+          "start_position": 9639,
+          "end_position": 9643,
+          "parsed_value": 5.0,
+          "context": "et, Oamaru)\n(SDW 1). A second warrant was granted >>>five<<< days later to allow for the surveillance of a For"
+        },
+        {
+          "text": "three",
+          "start_position": 9937,
+          "end_position": 9942,
+          "parsed_value": 3.0,
+          "context": "ng (60\nLivingstone Street, Duntroon) (SDW 3). All >>>three<<< warrants were granted for a uniform period of 60 "
+        },
+        {
+          "text": "four",
+          "start_position": 11317,
+          "end_position": 11321,
+          "parsed_value": 4.0,
+          "context": "che\n[21]\nThe second tranche of warrants comprises >>>four<<< warrants issued between May and July 2022 (SDW 4,"
+        },
+        {
+          "text": "two",
+          "start_position": 12845,
+          "end_position": 12848,
+          "parsed_value": 2.0,
+          "context": "tively, (SDW\n7) and (SDW8)) to install devices at >>>two<<< further addresses, including a motel where the de"
+        },
+        {
+          "text": "two",
+          "start_position": 13212,
+          "end_position": 13215,
+          "parsed_value": 2.0,
+          "context": "ons obtained as a result of SDWs 4-8, “there were >>>two<<<\nintercepted communications obtained that specific"
+        },
+        {
+          "text": "two",
+          "start_position": 13311,
+          "end_position": 13314,
+          "parsed_value": 2.0,
+          "context": "ifically reference[d] the murder of Moana”. These >>>two<<<\nintercepted communications occurred on 29 June 20"
+        },
+        {
+          "text": "six",
+          "start_position": 14727,
+          "end_position": 14730,
+          "parsed_value": 6.0,
+          "context": "bed himself as:\n“ … mentally fucked from the last >>>six<<< months … from, from being in there, locked up, no"
+        },
+        {
+          "text": "two",
+          "start_position": 15252,
+          "end_position": 15255,
+          "parsed_value": 2.0,
+          "context": "\n[30]\nIt was submitted on behalf of Mr Boden that >>>two<<< detectives had attempted to speak to Mr Boden abo"
+        },
+        {
+          "text": "two",
+          "start_position": 15328,
+          "end_position": 15331,
+          "parsed_value": 2.0,
+          "context": "ed to speak to Mr Boden about\nMr Moana's death on >>>two<<< previous occasions in January 2022 when Mr Boden "
+        },
+        {
+          "text": "two",
+          "start_position": 16358,
+          "end_position": 16361,
+          "parsed_value": 2.0,
+          "context": "ation on 8 June 2022, described as being between\n“>>>two<<< males who are possibly BODEN and BURT” who were h"
+        },
+        {
+          "text": "two",
+          "start_position": 17008,
+          "end_position": 17011,
+          "parsed_value": 2.0,
+          "context": " described as occurring between Ms\nGeary-Hore and >>>two<<< unknown males on 27 June 2022. The application st"
+        },
+        {
+          "text": "two",
+          "start_position": 17184,
+          "end_position": 17187,
+          "parsed_value": 2.0,
+          "context": "ng with intent to cause\nGBH, GEARY-HORE mentioned >>>two<<< other cases with accidental murders, but one bein"
+        },
+        {
+          "text": "one",
+          "start_position": 17229,
+          "end_position": 17232,
+          "parsed_value": 1.0,
+          "context": "oned two other cases with accidental murders, but >>>one<<< being treated\ndifferently due to them being gang-"
+        },
+        {
+          "text": "two",
+          "start_position": 17803,
+          "end_position": 17806,
+          "parsed_value": 2.0,
+          "context": "nce was placed on the fact that Ms Geary-Hore has >>>two<<< brothers who were convicted of murder\nand have be"
+        },
+        {
+          "text": "Three",
+          "start_position": 18916,
+          "end_position": 18921,
+          "parsed_value": 3.0,
+          "context": " 3493178\n © Thomson Reuters.\n7\nThird tranche\n[36]\n>>>Three<<< further warrants, SDWs 10, 11 and 12, were sought"
+        },
+        {
+          "text": "one",
+          "start_position": 26695,
+          "end_position": 26698,
+          "parsed_value": 1.0,
+          "context": "nd\nMs Geary-Hore and Mr Burt, were referenced. In >>>one<<< of those calls, Ms Geary-Hore told Mr Boden that\n"
+        },
+        {
+          "text": "two",
+          "start_position": 28967,
+          "end_position": 28970,
+          "parsed_value": 2.0,
+          "context": "lications. The new application (SDW 4) identified >>>two<<< new vehicles\nto which Mr Burt and Ms Geary-Hore h"
+        },
+        {
+          "text": "three",
+          "start_position": 30392,
+          "end_position": 30397,
+          "parsed_value": 3.0,
+          "context": "ss in Christchurch, an Airbnb property, where all >>>three<<< defendants were believed to be\nstaying, at least "
+        },
+        {
+          "text": "four",
+          "start_position": 30507,
+          "end_position": 30511,
+          "parsed_value": 4.0,
+          "context": "y 2022. I do not consider the limited approximate >>>four<<<-week period during\nwhich listening devices had be"
+        },
+        {
+          "text": "one",
+          "start_position": 33927,
+          "end_position": 33930,
+          "parsed_value": 1.0,
+          "context": " Boden had with Ms Geary-Hore while in prison. In >>>one<<< of those conversations, Mr\nBoden told Ms Geary-Ho"
+        },
+        {
+          "text": "two",
+          "start_position": 36039,
+          "end_position": 36042,
+          "parsed_value": 2.0,
+          "context": " weeks after SDW 4 on 6 May 2022.\n[60]\nThe latter >>>two<<< warrants were sought specifically to extend the s"
+        },
+        {
+          "text": "two",
+          "start_position": 37102,
+          "end_position": 37105,
+          "parsed_value": 2.0,
+          "context": " validity of SDWs 5 and 6 for the balance of that >>>two<<< month period.\nCritique of SDW 9 application\n[62]\n"
+        },
+        {
+          "text": "two",
+          "start_position": 37290,
+          "end_position": 37293,
+          "parsed_value": 2.0,
+          "context": "tion that resulted\nin SDW 9. The first related to >>>two<<< intercepted communications obtained as a result o"
+        },
+        {
+          "text": "two",
+          "start_position": 37899,
+          "end_position": 37902,
+          "parsed_value": 2.0,
+          "context": "wever, I do not consider the statement that these >>>two<<< intercepted communications\n“specifically referenc"
+        },
+        {
+          "text": "two",
+          "start_position": 42810,
+          "end_position": 42813,
+          "parsed_value": 2.0,
+          "context": " criticism of the reference in the application to >>>two<<< males, “possibly Boden and Burt”,\nbeing heard fai"
+        },
+        {
+          "text": "two",
+          "start_position": 43370,
+          "end_position": 43373,
+          "parsed_value": 2.0,
+          "context": " of criticism is that involving Ms Geary-Hore and >>>two<<< unknown\nmales during which there is reference to "
+        },
+        {
+          "text": "two",
+          "start_position": 43813,
+          "end_position": 43816,
+          "parsed_value": 2.0,
+          "context": "to Ms Geary-Hore's\ninvolvement with other people, >>>two<<< of whom are her brothers, who have been convicted"
+        },
+        {
+          "text": "one",
+          "start_position": 46142,
+          "end_position": 46145,
+          "parsed_value": 1.0,
+          "context": "he subject of Mr Boden's\nidentified criticisms to >>>one<<< side, the balance of the information was more tha"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

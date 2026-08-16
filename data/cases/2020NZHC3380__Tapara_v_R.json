@@ -1,0 +1,543 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Tapara v R",
+    "year": 2020,
+    "citation": "[2020] NZHC 3380",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Churchman J, Doogue J, Judge McGregor",
+    "counsel_prosecution": "Colonel C M Ruane and Flight Lieutenant N D White; Director of Military Prosecutions, Wellington",
+    "counsel_defence": "D W Pawson; Pawson Law Ltd, Te Puke"
+  },
+  "charges_context": {
+    "nature_of_charges": "15 charges under Armed Forces Discipline Act 1971 relating to procurement, use and supply of Class B drug MDMA",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from pre-trial ruling of Chief Judge Riordan in Court Martial of New Zealand"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Cell phone data and Military Police interview admissions",
+    "evidence_categories": [
+      "digital_electronic",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - cell phone search without temporal limits",
+        "quote": "the search and seizure of the appellant's cell phone was improperly obtained because there were no reasonable grounds for her commanding officer to suspect that she (as a person subject to the Act) had in her possession property which was or may be evidence relating to the commission of an offence (the threshold under s 95(1) of the Act) and that the authority to search had already passed its 'temporal limit'"
+      },
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "the Judge also erred in finding that evidence derived in that Military Police interview was admissible when the interviewers breached the appellant's right to consult and instruct a lawyer without delay and without charge (and to be informed of that right) under s 23(1)(b) of the New Zealand Bill of Rights Act 1993 (NZBORA)"
+      },
+      {
+        "provision": "s 25(b)",
+        "description": "Right to be tried without undue delay",
+        "quote": "the Judge held in the affirmative, ruling that the delay in the case was unreasonable, and therefore 'undue'"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court found undue delay breach but no breach of s 21 or s 23(1)(b)"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "we do not consider that the Judge erred in concluding that the appellant's commanding officer had reasonable grounds to suspect that the appellant had in her possession property which was or may be evidence relating to the commission of an offence",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "In terms of s 30(3)(a), the right to privacy is clearly a significant one, as illustrated in the cases above. This is perhaps augmented with personal cell phones, as discussed in Dotcom. In R v A, the Court also stressed that a breach of privacy with respect to a mobile device was serious. The seriousness of the intrusion mainly depends on the extent of the search period; if it was truly 'open-ended' and included a search of texts and evidence from well before the offending, this could be characterised as a serious intrusion.",
+      "note": "Court acknowledged privacy rights are significant but moderated by military context"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "In terms of s 30(3)(b), again, if the search period was truly 'open-ended', this could amount to a 'intentional or deliberate disregard of the rights of affected persons or the duties of the police to the judicial officer' and therefore a search carried out in bad faith as defined by Whata J in Miles. Given that this search authorised prior to this Court's decision in R v A, we do not see that it could be described as an intentional, deliberate or even reckless disregard of rights. It was not done in bad faith.",
+      "note": "Court found no bad faith, deliberate or reckless conduct"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Regarding s 30(3)(c), the nature and quality of the cell phone evidence appears to be significant to the case and is highly relevant to the appellant's alleged offending. A search that looked for material from around Christmas 2017 would clearly have been reasonable.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In R v A, the Court found that charges of offering to supply Class B drugs are serious, and that the seriousness of these charges, particularly given their nature within the military context, weighed in favour of the evidence being admissible under s 30.",
+      "note": "Court also cited McCartin v R on seriousness of drug offending in military context"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In terms of s 30(3)(e), it is unlikely that any other investigatory techniques could have been used, particularly as it has already been reiterated that the cell phone evidence is relatively critical to the prosecution's case.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": "sentence reduction",
+      "quote": "it was indicated that a more appropriate remedy would be, if the prosecution succeeded, a generous reduction to the sentence imposed to 'recognise the fact that to have a matter such as this hanging over the head of an accused is, itself, a form of punishment'",
+      "note": "This relates to the delay issue, not the search issue"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Military context and modified rights expectations",
+        "direction": "favours_admission",
+        "quote": "In the context of the armed forces the rights and freedoms contained in NZBORA will be subject to the reasonable limits which can be demonstrably justified in relation to the efficient and disciplined operation of the armed forces. Accordingly, the circumstances in which a search might be held to be unreasonable in the civilian context may not necessarily be held to be unreasonable in the context of service in the armed forces."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Not serious enough to warrant exclusion given lack of bad faith and military context",
+      "quote": "Overall, we conclude that this is a case where the discretion in s 30 of the Evidence Act should apply to permit the evidence derived from the cell phone to be admitted. Any breach was not deliberate or reckless, the information was significant and there is no evidence relevant to the charges pre-dated the date upon which it would have been reasonable to search back to on the phone."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted s 30 analysis hypothetically, having found no impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Police v Viliamu [2016] NZDC 3434",
+        "case_name": "Police v Viliamu",
+        "neutral_citation": "[2016] NZDC 3434",
+        "court": "NZDC",
+        "year": 2016
+      },
+      {
+        "verbatim": "McCartin v R [2016] NZHC 1807",
+        "case_name": "McCartin v R",
+        "neutral_citation": "[2016] NZHC 1807",
+        "court": "NZHC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Sanders [1994] 3 NZLR 450 (CA)",
+        "case_name": "R v Sanders",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v A [2019] CMAC, 28 February 2019",
+        "case_name": "R v A",
+        "neutral_citation": "[2019] CMAC",
+        "court": "other",
+        "year": 2019
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Alsford [2017] NZSC 40",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2017] NZSC 40",
+        "court": "NZSC",
+        "year": 2017
+      },
+      {
+        "verbatim": "Makaea v R [2018] NZCA 284",
+        "case_name": "Makaea v R",
+        "neutral_citation": "[2018] NZCA 284",
+        "court": "NZCA",
+        "year": 2018
+      },
+      {
+        "verbatim": "W (CA597/2016) v R [2017] NZCA 522",
+        "case_name": "W v R",
+        "neutral_citation": "[2017] NZCA 522",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Miles [2012] NZHC 1820",
+        "case_name": "R v Miles",
+        "neutral_citation": "[2012] NZHC 1820",
+        "court": "NZHC",
+        "year": 2012
+      },
+      {
+        "verbatim": "SPF v R [2016] NZCA 606",
+        "case_name": "SPF v R",
+        "neutral_citation": "[2016] NZCA 606",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "McLean v R [2015] NZCA 101",
+        "case_name": "McLean v R",
+        "neutral_citation": "[2015] NZCA 101",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Dotcom v Attorney-General [2014] NZSC 199",
+        "case_name": "Dotcom v Attorney-General",
+        "neutral_citation": "[2014] NZSC 199",
+        "court": "NZSC",
+        "year": 2014
+      },
+      {
+        "verbatim": "Jack v R [1999] 3 NZLR 331",
+        "case_name": "Jack v R",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "Police v Anderson [1972] NZLR 233",
+        "case_name": "Police v Anderson",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1972
+      },
+      {
+        "verbatim": "R v A [2019] NZHC 293",
+        "case_name": "R v A",
+        "neutral_citation": "[2019] NZHC 293",
+        "court": "NZHC",
+        "year": 2019
+      }
+    ],
+    "precedent_application": "Court distinguished R v Robinson (another Court Martial case) on basis that here suspicion related to specific events rather than vague allegations. Applied McCartin v R on reasonable grounds to suspect threshold. Applied R v A and McLean v R on temporal limits but distinguished on facts. Applied military context cases (Jack v R, McCartin v R) to moderate privacy expectations.",
+    "specific_reasoning": "Court found Robinson distinguishable because that case involved imprecise allegations combined with lack of temporal limits and large volume of messages, whereas here suspicion related to specific events (concerts) in 2018. Court accepted that while no temporal limit was specified, the specificity of the suspected offending prevented the search from being a 'fishing expedition'."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Cell phone data",
+        "admissible": true,
+        "reason": "Search was lawful as commanding officer had reasonable grounds to suspect; lack of temporal limit did not make search unreasonable given specificity of suspected offending; even if improper, s 30 balancing favoured admission",
+        "quote": "we do not consider that the Judge erred in concluding that the appellant's commanding officer had reasonable grounds to suspect that the appellant had in her possession property which was or may be evidence relating to the commission of an offence"
+      },
+      {
+        "evidence_category": "Military Police interview admissions",
+        "admissible": true,
+        "reason": "Appellant properly advised of rights under s 23(1)(b) NZBORA; no evidence of conditioning; no breach of rights",
+        "quote": "The Judge dismissed this argument, noting that it was apparent from the transcript that the statutory requirements of the NZBORA were satisfied, and that the appellant had been adequately advised of her rights"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Military context under Armed Forces Discipline Act 1971; Court Martial Appeal to High Court; Operation Waikato drug investigation; modified privacy expectations in military setting; search conducted before R v A decision establishing temporal limit requirement",
+    "reasoning_summary": "Court found no impropriety in cell phone search despite lack of temporal limits because suspicion was based on specific events rather than vague allegations. Distinguished R v Robinson on this basis. Court conducted hypothetical s 30 analysis and found that even if search was improper, evidence should be admitted given: (1) no bad faith/deliberate breach, (2) high quality and significance of evidence, (3) seriousness of drug offending in military context, (4) no alternative investigatory techniques, (5) modified privacy expectations in military setting. Court also rejected conditioning and s 23(1)(b) breach arguments based on credibility findings and transcript evidence. Undue delay found but stay refused as not egregious; sentence reduction identified as appropriate remedy."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court conducted s 30 analysis hypothetically after finding no impropriety. The s 30(3) factors are therefore discussed in conditional/hypothetical terms ('if the search period was truly open-ended'). All factor directions and quotes reflect this hypothetical analysis. The court's primary finding was that there was no impropriety, making the s 30 analysis obiter.",
+    "processed_date": "2026-07-30T16:50:49.894800",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.92,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:50:49.896309",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2634,
+          "end_position": 2637,
+          "parsed_value": 1.0,
+          "context": "e only seriously arguable ground of appeal is the >>>one<<< alleging that the search of the appellant's phone"
+        },
+        {
+          "text": "two",
+          "start_position": 4748,
+          "end_position": 4751,
+          "parsed_value": 2.0,
+          "context": "edly offered to supply MDMA to service members\non >>>two<<< separate occasions;\n(c)\nin March 2018, the appell"
+        },
+        {
+          "text": "six",
+          "start_position": 5153,
+          "end_position": 5156,
+          "parsed_value": 6.0,
+          "context": "MDMA during that festival, and then used it again >>>six<<< days later; and\n(f)\nin July 2018, the appellant u"
+        },
+        {
+          "text": "four",
+          "start_position": 5231,
+          "end_position": 5235,
+          "parsed_value": 4.0,
+          "context": "uly 2018, the appellant used and supplied MDMA on >>>four<<< separate occasions.\n[7]\nThree months after her ph"
+        },
+        {
+          "text": "Three",
+          "start_position": 5260,
+          "end_position": 5265,
+          "parsed_value": 3.0,
+          "context": "and supplied MDMA on four separate occasions.\n[7]\n>>>Three<<< months after her phone was seized, the appellant "
+        },
+        {
+          "text": "two",
+          "start_position": 5468,
+          "end_position": 5471,
+          "parsed_value": 2.0,
+          "context": "vations about the interview, which is relevant\nto >>>two<<< of the grounds of appeal:\n“There is no doubt that"
+        },
+        {
+          "text": "one",
+          "start_position": 7045,
+          "end_position": 7048,
+          "parsed_value": 1.0,
+          "context": "acceptable “in a system which lists expedition as >>>one<<< of the vital factors\nwhich justifies its existenc"
+        },
+        {
+          "text": "five",
+          "start_position": 8976,
+          "end_position": 8980,
+          "parsed_value": 5.0,
+          "context": "int in denying the allegations. Having heard from >>>five<<<\nwitnesses, the Judge declined to issue a stay of "
+        },
+        {
+          "text": "two",
+          "start_position": 10209,
+          "end_position": 10212,
+          "parsed_value": 2.0,
+          "context": "fy a stay of\nproceedings. 10\n[16]\nThe appellant's >>>two<<< grounds concerning the admissibility of evidence "
+        },
+        {
+          "text": "one",
+          "start_position": 10840,
+          "end_position": 10843,
+          "parsed_value": 1.0,
+          "context": "st of reasonable grounds\nto suspect is not a high >>>one<<<; the evidence only needed to indicate that the pr"
+        },
+        {
+          "text": "two",
+          "start_position": 11535,
+          "end_position": 11538,
+          "parsed_value": 2.0,
+          "context": "e suspicion related to specific events (including >>>two<<< of the concerts in concerts in April and\nJune of "
+        },
+        {
+          "text": "one",
+          "start_position": 11887,
+          "end_position": 11890,
+          "parsed_value": 1.0,
+          "context": "cise of fact and degree and what is reasonable in >>>one<<< context\nmay not be so in another. In my view, the"
+        },
+        {
+          "text": "one",
+          "start_position": 12555,
+          "end_position": 12558,
+          "parsed_value": 1.0,
+          "context": " reasonable search authority into an unreasonable >>>one<<<.”\n[18]\nHaving found that the search authority was"
+        },
+        {
+          "text": "six",
+          "start_position": 14234,
+          "end_position": 14237,
+          "parsed_value": 6.0,
+          "context": "\nMr Pawson, counsel for the appellant, focused on >>>six<<< different issues.\n[23]\nFirst, he argued that Judg"
+        },
+        {
+          "text": "two",
+          "start_position": 15368,
+          "end_position": 15371,
+          "parsed_value": 2.0,
+          "context": "rges was a series of text messages\nextracted from >>>two<<< cell phones belonging to the accused, that were s"
+        },
+        {
+          "text": "one",
+          "start_position": 16346,
+          "end_position": 16349,
+          "parsed_value": 1.0,
+          "context": "ferred that a person who talks of cannabis use in >>>one<<< e-mail is likely to have\nmade similarly incrimina"
+        },
+        {
+          "text": "one",
+          "start_position": 17391,
+          "end_position": 17394,
+          "parsed_value": 1.0,
+          "context": "olice seem to have gone searching for evidence of >>>one<<< offence which, even\non their own analysis, was no"
+        },
+        {
+          "text": "one",
+          "start_position": 18054,
+          "end_position": 18057,
+          "parsed_value": 1.0,
+          "context": "ority related — counsel noted a reference\nmade by >>>one<<< of the Military Police investigators that the app"
+        },
+        {
+          "text": "one",
+          "start_position": 18999,
+          "end_position": 19002,
+          "parsed_value": 1.0,
+          "context": "erational information, and that the appellant was >>>one<<< of the remaining few to\nbe tried.\n[30]\nFifth, tha"
+        },
+        {
+          "text": "five",
+          "start_position": 20739,
+          "end_position": 20743,
+          "parsed_value": 5.0,
+          "context": "itted that due to the errors set out in the above >>>five<<< grounds, the Judge did not then\nproceed to the ba"
+        },
+        {
+          "text": "two",
+          "start_position": 30673,
+          "end_position": 30676,
+          "parsed_value": 2.0,
+          "context": "[48]\nSection 30(2) requires this Court to apply a >>>two<<<-step test in considering the admissibility of s 1"
+        },
+        {
+          "text": "seven",
+          "start_position": 32781,
+          "end_position": 32786,
+          "parsed_value": 7.0,
+          "context": "the\norder was based on. 26 The Court found that a >>>seven<<< day period was appropriate, and that evidence\nobt"
+        },
+        {
+          "text": "seven",
+          "start_position": 32855,
+          "end_position": 32860,
+          "parsed_value": 7.0,
+          "context": "ropriate, and that evidence\nobtained outside that >>>seven<<<-day period was improperly obtained. 27 The Court "
+        },
+        {
+          "text": "seven",
+          "start_position": 33161,
+          "end_position": 33166,
+          "parsed_value": 7.0,
+          "context": "e respondent had obtained the\nevidence within the >>>seven<<< day period, it could be admitted.\n[53]\nIn W (CA59"
+        },
+        {
+          "text": "two",
+          "start_position": 38187,
+          "end_position": 38190,
+          "parsed_value": 2.0,
+          "context": "f.”\n[59]\nNoting that section, there are therefore >>>two<<< issues under this ground that need to be consider"
+        },
+        {
+          "text": "one",
+          "start_position": 39329,
+          "end_position": 39332,
+          "parsed_value": 1.0,
+          "context": "grounds to suspect” under s 95: 40\n“Section 95 is >>>one<<< of a number of sections which appear in the AFDA,"
+        },
+        {
+          "text": "one",
+          "start_position": 44231,
+          "end_position": 44234,
+          "parsed_value": 1.0,
+          "context": "ing this search, a cannabis “tinnie” was found in >>>one<<< of his pockets,\ncausing the police to also search"
+        },
+        {
+          "text": "one",
+          "start_position": 45610,
+          "end_position": 45613,
+          "parsed_value": 1.0,
+          "context": "n acknowledged) an order for a little longer than >>>one<<< day (but not more than four days)\n\nTapara v R, [2"
+        },
+        {
+          "text": "four",
+          "start_position": 45637,
+          "end_position": 45641,
+          "parsed_value": 4.0,
+          "context": "r a little longer than one day (but not more than >>>four<<< days)\n\nTapara v R, [2020] NZHC 3380 (2020)\n2020 W"
+        },
+        {
+          "text": "One",
+          "start_position": 46039,
+          "end_position": 46042,
+          "parsed_value": 1.0,
+          "context": " on the search of the appellant's cell phone: 44\n“>>>One<<< final point we deal with regards to the authorisa"
+        },
+        {
+          "text": "eight",
+          "start_position": 46236,
+          "end_position": 46241,
+          "parsed_value": 8.0,
+          "context": "ld have been extracted for, with a text from\nsome >>>eight<<< months prior to the search having been considered"
+        },
+        {
+          "text": "one",
+          "start_position": 50282,
+          "end_position": 50285,
+          "parsed_value": 1.0,
+          "context": "a), the right to privacy is clearly a significant >>>one<<<, as illustrated in the cases above.\nThis is perha"
+        },
+        {
+          "text": "six",
+          "start_position": 50992,
+          "end_position": 50995,
+          "parsed_value": 6.0,
+          "context": "of\nthe appellant's cabin under s 95, which led to >>>six<<< cannabis-related charges. 48 The Court considered"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

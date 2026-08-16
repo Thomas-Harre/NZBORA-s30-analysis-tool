@@ -1,0 +1,527 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v D (CA287/10)",
+    "year": 2011,
+    "citation": "[2011] NZCA 69",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Chambers J, Rodney Hansen J, Heath J",
+    "counsel_prosecution": "M D Downs; Crown Law Office, Wellington",
+    "counsel_defence": "G J King and A J Haskett; Nigel Cooke, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Nine counts of knowingly having possession of an objectionable publication",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "dismissed",
+    "note": "Crown appealed District Court pre-trial ruling excluding evidence from three search warrants"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Digital images seized from computers and compact disks",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - unlawful search warrants",
+        "quote": "As an unlawful search is an unreasonable search for the purposes of s 21 of the Bill of Rights, evidence gathered from the second and third warrants must also be regarded as having been improperly obtained."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breach of important privacy right through unlawful search warrants"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "evidence from execution of first warrant 'improperly obtained' as issuing officer lacked jurisdiction to grant warrant; neither second nor third warrant could have been obtained without evidence gathered from execution of earlier warrants(s) therefore also improperly obtained evidence",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "It is difficult to imagine a search more intrusive, extensive, or invasive of one's privacy than the search and seizure of a personal computer... Those observations make clear the high level of the privacy interest in a citizen's private computer and the information stored on it. Correspondingly, any breach of that privacy right must be treated as significant.",
+      "note": "Court extensively discussed privacy interests in personal computers, citing Canadian authority Morelli"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "the police officers were 'very careless to ignore the provision in the Summary Proceedings Act forbidding the warrant being issued under that Act'... We would characterise this as 'grossly careless'... When the impropriety is serious and involves breach of an important privacy interest, the balancing exercise will normally result in exclusion of the evidence, even where the crime is serious; particularly if the breach has been occasioned (as in this case) by 'grossly careless' conduct on the part of the Police.",
+      "note": "Court characterized conduct as 'grossly careless' rather than deliberate or reckless"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence is real in character. Therefore, it is likely to be reliable. Improperly obtained real evidence will more readily be admitted than, for example, a confessionary statement.",
+      "note": "Real evidence factor favoured admission but was outweighed by other factors"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The alleged offences are relatively serious but unlikely to attract a starting point of four years imprisonment. That was the level identified by this Court, in providing guidance in defining serious offences in R v Williams. By way of comparison, the maximum penalty for physical indecent assault is one of seven years imprisonment, as compared with five years imprisonment for the s 131A offence. Only rarely will a starting point of four years be used for an offence involving physical indecent assault.",
+      "note": "Court found offences serious but below the Williams threshold of four years starting point"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "it was clear that Parliament had intended that warrants of this type should only be issued by District Court Judges. The police ought to have used the available investigatory technique.",
+      "note": "Proper statutory procedure was available but not used"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There are no alternative remedies available which would adequately redress the breach of D's privacy rights.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "None of the improprieties in obtaining the warrants were necessary to avoid apprehended physical danger to police officers or others.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The conduct of the police officers demonstrates that there was no urgency in obtaining the evidence. Considerable time passed between (a) receipt of the information from the French authorities and obtaining the first warrant) (nearly three months), (b) execution of the first and second warrants (over three months) and (c) the second and third warrants (almost two months).",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Incomplete and misleading information provided to issuing officer",
+        "direction": "favours_exclusion",
+        "quote": "the information provided to the issuing officer was incomplete and, to some extent, misleading. Among other things, the application suggested that the applicant had first-hand knowledge of the nature of the images and the number of occasions on which they had been viewed on computers using the New Zealand based Internet Service Providers."
+      },
+      {
+        "description": "Scant evidence of knowledge element required for offence",
+        "direction": "favours_exclusion",
+        "quote": "there was scant evidence of 'knowledge'. The first application was based on reasonable grounds for believing that the Internet Service Providers would have evidence of the commission of a s 131A offence... Without first hand evidence from the applicant about the nature of the image, those grounds could not be made out."
+      },
+      {
+        "description": "Parliamentary intent for greater scrutiny by District Court Judge",
+        "direction": "favours_exclusion",
+        "quote": "in assessing the breach of the right involved, it is clear that Parliament intended greater scrutiny of search warrant applications of this type. Parliamentary documents make it clear that important privacy interests were intended to be protected through scrutiny by a District Court Judge, as opposed to a Registrar or Justice of the Peace."
+      },
+      {
+        "description": "Evidence essential to prosecution case",
+        "direction": "favours_admission",
+        "quote": "As well as being real evidence, we are told that the Crown case cannot succeed without it."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious impropriety involving breach of important privacy interest through grossly careless conduct",
+      "quote": "When the impropriety is serious and involves breach of an important privacy interest, the balancing exercise will normally result in exclusion of the evidence, even where the crime is serious; particularly if the breach has been occasioned (as in this case) by 'grossly careless' conduct on the part of the Police."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "That conclusion reflects the idea that a system of justice which readily condones serious breaches of rights committed through grossly careless Police conduct 'will not command the respect of the community'. It also reflects the importance that Parliament attributed to the privacy right, when restricting those who may issue a search warrant to a District Court Judge."
+    },
+    "note": "Court found exclusion necessary to maintain credibility of justice system"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v HVT [2008] NZCA 99",
+        "case_name": "R v HVT",
+        "neutral_citation": "[2008] NZCA 99",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Morelli [2010] 1 SCR 253",
+        "case_name": "R v Morelli",
+        "neutral_citation": "[2010] 1 SCR 253",
+        "court": "other_jurisdiction",
+        "year": 2010
+      },
+      {
+        "verbatim": "United States v Gourde 440 F 3d 1065 (9th Cir 2006)",
+        "case_name": "United States v Gourde",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Cox [1990] 2 NZLR 275 (CA)",
+        "case_name": "R v Cox",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1990
+      },
+      {
+        "verbatim": "Goodin v Department of Internal Affairs [2003] NZAR 434 (HC)",
+        "case_name": "Goodin v Department of Internal Affairs",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2003
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Spark [2009] NZCA 345, [2009] 3 NZLR 625",
+        "case_name": "R v Spark",
+        "neutral_citation": "[2009] NZCA 345",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Moonen v Film and Literature Board of Review [2002] 2 NZLR 754 (CA)",
+        "case_name": "Moonen v Film and Literature Board of Review",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Hayes (2006) 23 CRNZ 547 (CA)",
+        "case_name": "R v Hayes",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      }
+    ],
+    "precedent_application": "Court applied R v Williams principles on search warrants and s 30 balancing test. Distinguished between 'reasonable grounds to believe' and 'reasonable grounds to suspect' standards. Applied R v Cox on concept of possession. Cited Morelli extensively on privacy interests in personal computers.",
+    "specific_reasoning": "Court followed Williams guidance that downstream evidence is tainted by original breach unless connection is attenuated or evidence is independent. Applied Williams principle that serious impropriety involving breach of important privacy interest through grossly careless conduct will normally result in exclusion. Used Williams four-year starting point threshold for defining serious offences."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from all three search warrants (subscriber details, images from home computers and business premises)",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety - grossly careless breach of important privacy right, no urgency, proper procedure available but not used, incomplete and misleading information provided",
+        "quote": "factors against admission of evidence outweighed factors in favour of admission; exclusion necessary as justice system cannot condone serious breaches of rights committed through grossly careless Police conduct"
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved international cooperation (French Operation Rainbow), technical issues regarding Internet protocol addresses and computer forensics, and interpretation of Films Act search warrant regime. Court provided detailed guidance on applications for s 109A warrants including need for expert evidence on technical terms and independent verification of objectionable material.",
+    "reasoning_summary": "Court of Appeal dismissed Crown appeal and upheld District Court exclusion of evidence. All three search warrants were improperly obtained - first lacked jurisdiction (wrong statute), second and third were tainted by first. Despite serious nature of child pornography offences and reliability of real evidence, exclusion was proportionate due to: grossly careless police conduct, breach of important privacy interests in personal computers, incomplete/misleading warrant applications, lack of urgency, availability of proper procedure, and Parliamentary intent for District Court Judge scrutiny. Exclusion necessary to maintain credibility of justice system."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very thorough judgment with extensive discussion of all s 30 factors. Court provided clear guidance on search warrant applications under Films Act s 109A. All factors clearly engaged and directions explicitly stated.",
+    "processed_date": "2026-07-30T12:16:21.327744",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:16:21.328036",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 352,
+          "end_position": 357,
+          "parsed_value": 3.0,
+          "context": "trict Court (‘DC’) decision to rule evidence from >>>three<<< search warrants\ninadmissible; D committed for tri"
+        },
+        {
+          "text": "nine",
+          "start_position": 423,
+          "end_position": 427,
+          "parsed_value": 9.0,
+          "context": "\ninadmissible; D committed for trial in the DC on >>>nine<<< counts of knowingly having possession of an objec"
+        },
+        {
+          "text": "nine",
+          "start_position": 3347,
+          "end_position": 3351,
+          "parsed_value": 9.0,
+          "context": "ed for trial in the District Court at Auckland on >>>nine<<< counts of knowingly having\npossession of an objec"
+        },
+        {
+          "text": "three",
+          "start_position": 3676,
+          "end_position": 3681,
+          "parsed_value": 3.0,
+          "context": "ce gathered during the course of the execution of\n>>>three<<< search warrants: one on telecommunication compani"
+        },
+        {
+          "text": "one",
+          "start_position": 3699,
+          "end_position": 3702,
+          "parsed_value": 1.0,
+          "context": "course of the execution of\nthree search warrants: >>>one<<< on telecommunication companies to obtain the name"
+        },
+        {
+          "text": "one",
+          "start_position": 3812,
+          "end_position": 3815,
+          "parsed_value": 1.0,
+          "context": "ribers to\nparticular Internet protocol addresses, >>>one<<< at D's home and one at his business premises. D c"
+        },
+        {
+          "text": "one",
+          "start_position": 3832,
+          "end_position": 3835,
+          "parsed_value": 1.0,
+          "context": " Internet protocol addresses, one at D's home and >>>one<<< at his business premises. D challenged\nthe lawful"
+        },
+        {
+          "text": "seven",
+          "start_position": 8995,
+          "end_position": 9000,
+          "parsed_value": 7.0,
+          "context": "ar of a District Court to obtain information from >>>seven<<< Internet Service Providers to identify the\nsubscr"
+        },
+        {
+          "text": "seven",
+          "start_position": 11516,
+          "end_position": 11521,
+          "parsed_value": 7.0,
+          "context": "ided that information, Detective Atkin listed the >>>seven<<< Internet Service Providers, provided\ndefinitions "
+        },
+        {
+          "text": "one",
+          "start_position": 12489,
+          "end_position": 12492,
+          "parsed_value": 1.0,
+          "context": "icited information from TelstraClear linking D to >>>one<<< of the addresses.\nThe information disclosed that "
+        },
+        {
+          "text": "three",
+          "start_position": 13327,
+          "end_position": 13332,
+          "parsed_value": 3.0,
+          "context": "ch warrant application\n[18]\nOn 21 July 2008, over >>>three<<< months after the first warrant was granted, Detec"
+        },
+        {
+          "text": "two",
+          "start_position": 13963,
+          "end_position": 13966,
+          "parsed_value": 2.0,
+          "context": "xecuted the following day. Images\nwere located in >>>two<<< laptop computers and a number of compact disks se"
+        },
+        {
+          "text": "two",
+          "start_position": 15470,
+          "end_position": 15473,
+          "parsed_value": 2.0,
+          "context": "ess premises on 8 September 2008.\nIt was executed >>>two<<< days later. As a result of the search, more image"
+        },
+        {
+          "text": "three",
+          "start_position": 15698,
+          "end_position": 15703,
+          "parsed_value": 3.0,
+          "context": "which D was committed for trial.\nThe Crown called >>>three<<< witnesses to give evidence: Detective Hilton, Con"
+        },
+        {
+          "text": "one",
+          "start_position": 18381,
+          "end_position": 18384,
+          "parsed_value": 1.0,
+          "context": "admissible. 15 She took a similar approach to the >>>one<<< adopted in that case and held\nthat there was no j"
+        },
+        {
+          "text": "three",
+          "start_position": 20761,
+          "end_position": 20766,
+          "parsed_value": 3.0,
+          "context": "wns\nsubmitted that the evidence gathered from all >>>three<<< searches should be ruled admissible; if necessary"
+        },
+        {
+          "text": "one",
+          "start_position": 24500,
+          "end_position": 24503,
+          "parsed_value": 1.0,
+          "context": "for that offence are\nsignificantly lower than for >>>one<<< under s 131A. While there is no jurisdiction for "
+        },
+        {
+          "text": "two",
+          "start_position": 30188,
+          "end_position": 30191,
+          "parsed_value": 2.0,
+          "context": "y D] to do so.”\n… (emphasis added)\n[46]\nThere are >>>two<<< pathways by which a District Court Judge might co"
+        },
+        {
+          "text": "three",
+          "start_position": 32002,
+          "end_position": 32007,
+          "parsed_value": 3.0,
+          "context": "rected) that require close scrutiny. We highlight >>>three<<< particular issues\nwhich we express (deliberately)"
+        },
+        {
+          "text": "three",
+          "start_position": 36504,
+          "end_position": 36509,
+          "parsed_value": 3.0,
+          "context": "which the evidence obtained from execution of the >>>three<<< warrants\ncan be admissible is if the Court were t"
+        },
+        {
+          "text": "three",
+          "start_position": 40403,
+          "end_position": 40408,
+          "parsed_value": 3.0,
+          "context": "he\nreference to a s 131A offence required, on all >>>three<<< applications, a need to establish reasonable grou"
+        },
+        {
+          "text": "one",
+          "start_position": 40845,
+          "end_position": 40848,
+          "parsed_value": 1.0,
+          "context": "e term “objectionable” includes a visual image of >>>one<<< or more children or young persons\nwho are nude or"
+        },
+        {
+          "text": "one",
+          "start_position": 41518,
+          "end_position": 41521,
+          "parsed_value": 1.0,
+          "context": "uing officer.\n[63]\nThe concept of “possession” is >>>one<<< that must be considered with some care in the ele"
+        },
+        {
+          "text": "two",
+          "start_position": 42743,
+          "end_position": 42746,
+          "parsed_value": 2.0,
+          "context": "e are\nquite distinct matters. Possession involves >>>two<<<, not three, elements. The first, often called the"
+        },
+        {
+          "text": "three",
+          "start_position": 42752,
+          "end_position": 42757,
+          "parsed_value": 3.0,
+          "context": "te distinct matters. Possession involves two, not >>>three<<<, elements. The first, often called the\nphysical e"
+        },
+        {
+          "text": "two",
+          "start_position": 46116,
+          "end_position": 46119,
+          "parsed_value": 2.0,
+          "context": "the relevant privacy right can be demonstrated by >>>two<<< passages from the\nmajority and minority judgments"
+        },
+        {
+          "text": "one",
+          "start_position": 46564,
+          "end_position": 46567,
+          "parsed_value": 1.0,
+          "context": " search more intrusive, extensive, or invasive of >>>one<<<'s privacy\nthan the search and seizure of a person"
+        },
+        {
+          "text": "three",
+          "start_position": 47942,
+          "end_position": 47947,
+          "parsed_value": 3.0,
+          "context": "of anyone else's business. Or a married mother\nof >>>three<<< may be carrying on a steamy email correspondence "
+        },
+        {
+          "text": "two",
+          "start_position": 49633,
+          "end_position": 49636,
+          "parsed_value": 2.0,
+          "context": "nificant. In this case, the warrant to search the >>>two<<< computers could never have been obtained without\n"
+        },
+        {
+          "text": "three",
+          "start_position": 50303,
+          "end_position": 50308,
+          "parsed_value": 3.0,
+          "context": "horities and obtaining the first warrant) (nearly >>>three<<< months), (b) execution of the first and\nsecond wa"
+        },
+        {
+          "text": "three",
+          "start_position": 50371,
+          "end_position": 50376,
+          "parsed_value": 3.0,
+          "context": " execution of the first and\nsecond warrants (over >>>three<<< months) 47 and (c) the second and third warrants "
+        },
+        {
+          "text": "two",
+          "start_position": 50434,
+          "end_position": 50437,
+          "parsed_value": 2.0,
+          "context": " 47 and (c) the second and third warrants (almost >>>two<<< months). 48\n\nR v D (CA287/10), [2011] NZCA 69 (20"
+        },
+        {
+          "text": "four",
+          "start_position": 50986,
+          "end_position": 50990,
+          "parsed_value": 4.0,
+          "context": "rious but unlikely to attract a starting point of >>>four<<< years\nimprisonment. That was the level identified"
+        },
+        {
+          "text": "one",
+          "start_position": 51202,
+          "end_position": 51205,
+          "parsed_value": 1.0,
+          "context": " maximum penalty for physical indecent assault\nis >>>one<<< of seven years imprisonment, as compared with fiv"
+        },
+        {
+          "text": "seven",
+          "start_position": 51209,
+          "end_position": 51214,
+          "parsed_value": 7.0,
+          "context": "m penalty for physical indecent assault\nis one of >>>seven<<< years imprisonment, as compared with five years i"
+        },
+        {
+          "text": "five",
+          "start_position": 51252,
+          "end_position": 51256,
+          "parsed_value": 5.0,
+          "context": "one of seven years imprisonment, as compared with >>>five<<< years imprisonment for the s 131A offence.\nOnly r"
+        },
+        {
+          "text": "four",
+          "start_position": 51337,
+          "end_position": 51341,
+          "parsed_value": 4.0,
+          "context": "31A offence.\nOnly rarely will a starting point of >>>four<<< years be used for an offence involving physical i"
+        },
+        {
+          "text": "One",
+          "start_position": 56048,
+          "end_position": 56051,
+          "parsed_value": 1.0,
+          "context": "from a member of the Police Electronic Crime Lab. >>>One<<< reason for requiring evidence of this type is\ntha"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

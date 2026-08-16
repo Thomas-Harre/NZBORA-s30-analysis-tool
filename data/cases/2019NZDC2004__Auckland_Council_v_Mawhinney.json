@@ -1,0 +1,605 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Auckland Council v Mawhinney",
+    "year": 2019,
+    "citation": "[2019] NZDC 2004",
+    "court": "NZDC",
+    "court_location": "Waitakere",
+    "judge_name": "Judge Kirkpatrick",
+    "counsel_prosecution": "N Batts",
+    "counsel_defence": "M English and M Ip"
+  },
+  "charges_context": {
+    "nature_of_charges": "Fourteen charges under the Resource Management Act 1991: two alleging use of land contravening a regional rule under s 9(2), eight alleging use of land contravening a district rule under s 9(3), and four alleging discharge of a contaminant under s 15(1)(b)",
+    "offence_categories": [
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial ruling on admissibility of evidence obtained via search warrant"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidence obtained during execution of search warrant at 95-115 Anzac Valley Road, Muriwai Valley, Auckland on 4 August 2017, including observations of buildings, photographs, measurements, and interview with defendant",
+    "evidence_categories": [
+      "documentary",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure",
+        "quote": "These controls on applications for an issuing of search warrants are in place to protect the right that everyone in New Zealand has to be secure against unreasonable search and seizure, as affirmed under s 21 of the New Zealand Bill of Rights Act 1990(NZBORA)."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court considered whether the search warrant application and execution breached s 21 NZBORA through five grounds: insufficient information, material omissions, unreasonable use of warrant, unreasonably invasive execution, and reliance on unlawfully obtained information. The court found no breach on any ground."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I have concluded that none of the five grounds advanced by the defendant makes either the issuing of the warrant or the execution of the search unlawful. It follows that the evidence obtained during the search was not improperly obtained and may be led at trial.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach of s 21 NZBORA, so did not need to assess importance of right or seriousness of intrusion under s 30(3)(a)"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "No impropriety found, so nature of impropriety not assessed"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Having regard to the limits under the CAA of the defendant's right to the airspace above the site and the extent of the intrusion by the drone, the fact that the photographs were taken by the neighbour rather than by or at the request of the prosecutor, the nature of the site and the photographs and the seriousness of the offending against the RMA, exclusion of the evidence would give disproportionate weight to the impropriety and would not take proper account of the need for an effective and credible system of justice.",
+      "note": "This was discussed in the alternative analysis at [96] in case the drone operation was found to be a trespass. The court noted all charges were offences under s 338(1)(a) RMA with maximum penalty of two years imprisonment or $300,000 fine."
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "The court considered whether s 332 RMA inspection powers were available as an alternative to a search warrant, but this was in the context of assessing lawfulness of using a warrant, not as a s 30(3)(e) factor"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Safety concerns were mentioned in relation to the execution of the warrant (dog control officers present due to previous encounter with defendant's dogs), but not as a s 30(3)(g) factor"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Would give disproportionate weight to the impropriety",
+      "quote": "Having regard to the limits under the CAA of the defendant's right to the airspace above the site and the extent of the intrusion by the drone, the fact that the photographs were taken by the neighbour rather than by or at the request of the prosecutor, the nature of the site and the photographs and the seriousness of the offending against the RMA, exclusion of the evidence would give disproportionate weight to the impropriety and would not take proper account of the need for an effective and credible system of justice."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "exclusion of the evidence would give disproportionate weight to the impropriety and would not take proper account of the need for an effective and credible system of justice."
+    },
+    "note": "The s 30(2)(b) balancing was conducted hypothetically at [96] in case the drone operation was found to be a trespass. The court found no impropriety, so the balancing exercise was not formally required, but the court provided alternative reasoning."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Waikato Regional Council v Wellington City Council [2003] NZRMA 481 (HC)",
+        "case_name": "Waikato Regional Council v Wellington City Council",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2003
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Tranz Rail Limited v District Court at Wellington [2002] NZCA 259, [2002] 3NZLR 780",
+        "case_name": "Tranz Rail Limited v District Court at Wellington",
+        "neutral_citation": "[2002] NZCA 259",
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Hager v Attorney-General [2015] NZHC 3268",
+        "case_name": "Hager v Attorney-General",
+        "neutral_citation": "[2015] NZHC 3268",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Beckham v R [2015] NZSC 98",
+        "case_name": "Beckham v R",
+        "neutral_citation": "[2015] NZSC 98",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Auckland Council v Zhang & Jia [2015] NZDC 20392",
+        "case_name": "Auckland Council v Zhang & Jia",
+        "neutral_citation": "[2015] NZDC 20392",
+        "court": "NZDC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Zhang & Jia v Auckland Council [2016] NZHC 962",
+        "case_name": "Zhang & Jia v Auckland Council",
+        "neutral_citation": "[2016] NZHC 962",
+        "court": "NZHC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Zhang & Jia v Auckland Council [2016] NZCA 332",
+        "case_name": "Zhang & Jia v Auckland Council",
+        "neutral_citation": "[2016] NZCA 332",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Tararo v R [2010] NZSC 157; [2012] 1 NZLR 145",
+        "case_name": "Tararo v R",
+        "neutral_citation": "[2010] NZSC 157",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "De Richaumont Investment Co Ltd v OTW Advertising Ltd [2001] NZHC 310; [2001] 2 NZLR 831",
+        "case_name": "De Richaumont Investment Co Ltd v OTW Advertising Ltd",
+        "neutral_citation": "[2001] NZHC 310",
+        "court": "NZHC",
+        "year": 2001
+      },
+      {
+        "verbatim": "Commissioner for Railways v Valuer-General [1973] UKPC 3; [1974] 1 AC 328; [1973] 3 All ER 268",
+        "case_name": "Commissioner for Railways v Valuer-General",
+        "neutral_citation": "[1973] UKPC 3",
+        "court": "UKPC",
+        "year": 1973
+      },
+      {
+        "verbatim": "Bernstein of Leigh (Baron) v Skyview and General Ltd [1977] EWHC QB 1; [1978] QB 479; [1977] 2 All ER 902",
+        "case_name": "Bernstein of Leigh (Baron) v Skyview and General Ltd",
+        "neutral_citation": "[1977] EWHC QB 1",
+        "court": "other_jurisdiction",
+        "year": 1977
+      }
+    ],
+    "precedent_application": "The court applied Williams and Tranz Rail for principles on search warrant applications, including the duty of candour and requirements for full disclosure. Waikato Regional Council was applied to determine when s 332 RMA inspection powers cross the threshold requiring a search warrant. Zhang & Jia was distinguished on the issue of numbers of persons executing the warrant. Tararo was applied on the implied licence to enter property and take photographs. Bernstein and Commissioner for Railways were applied on the extent of property rights in airspace and whether drone overflight constituted trespass.",
+    "specific_reasoning": "The court found the application contained sufficient information, noting the photographs showed structures for which consent was required or likely required. The court held that requiring the Council to know (as opposed to suspect) the use of buildings would require knowledge of things a search would reveal before a warrant could be obtained. The court found no material omissions, holding the Environment Court litigation was not relevant as it did not concern the structures searched. On execution, the court distinguished Zhang & Jia based on the remote location and smaller team (9 vs 12 persons). On the drone issue, the court applied s 97 Civil Aviation Act and Bernstein to find no trespass, but provided alternative s 30 analysis favouring admission even if there had been trespass."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence obtained during execution of search warrant on 4 August 2017",
+        "admissible": true,
+        "reason": "Evidence not improperly obtained as warrant application contained sufficient information, no material omissions, use of warrant was reasonable, execution was not unreasonably invasive, and application was not based on unlawfully obtained information (drone overflight not a trespass)",
+        "quote": "I have concluded that none of the five grounds advanced by the defendant makes either the issuing of the warrant or the execution of the search unlawful. It follows that the evidence obtained during the search was not improperly obtained and may be led at trial."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a regulatory prosecution under the Resource Management Act 1991 rather than criminal prosecution. The search warrant was based on drone photographs provided by a third party (neighbour) in the context of separate Environment Court litigation. The defendant challenged the warrant on five distinct grounds. The court provided alternative s 30 analysis in case the drone operation was found to be a trespass, even though it ultimately found no trespass occurred.",
+    "reasoning_summary": "The court systematically addressed each of the five grounds of challenge. On sufficiency of information, the court held the photographs and absence of consent records provided reasonable grounds to suspect unconsented dwellings. On omissions, the court found the Environment Court litigation was not relevant as it did not concern the structures searched. On use of warrant, the court applied Waikato Regional Council to find the threshold for requiring a warrant had been crossed. On execution, the court distinguished Zhang & Jia and found 9 persons not unreasonably invasive in the circumstances. On the drone issue, the court applied civil aviation law and trespass principles to find no unlawful obtaining, but provided alternative s 30 analysis favouring admission based on seriousness of offending and the need for effective justice."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The s 30(2)(b) balancing and factor (d) were engaged only in the alternative analysis at [96] where the court assumed (contrary to its finding) that the drone operation was a trespass. The court's primary finding was that no impropriety occurred, so formal s 30 analysis was not required. The alternative analysis shows what the court would have decided under s 30 if impropriety had been found.",
+    "processed_date": "2026-07-30T19:11:22.242252",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.66,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:11:22.244611",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "fourteen",
+          "start_position": 1661,
+          "end_position": 1669,
+          "parsed_value": 14.0,
+          "context": "867\n © Thomson Reuters.\n2\n[1]\nThe defendant faces >>>fourteen<<< charges under the Resource Management Act 1991(RM"
+        },
+        {
+          "text": "two",
+          "start_position": 1723,
+          "end_position": 1726,
+          "parsed_value": 2.0,
+          "context": "rges under the Resource Management Act 1991(RMA): >>>two<<< alleging\nthe use of land in a manner that contrav"
+        },
+        {
+          "text": "eight",
+          "start_position": 1815,
+          "end_position": 1820,
+          "parsed_value": 8.0,
+          "context": "hat contravenes a regional rule under s 9(2) RMA, >>>eight<<< alleging the use of\nland in a manner that contrav"
+        },
+        {
+          "text": "four",
+          "start_position": 1913,
+          "end_position": 1917,
+          "parsed_value": 4.0,
+          "context": "contravenes a district rule under s 9(3) RMA, and >>>four<<< alleging the discharge of\na contaminant under s 1"
+        },
+        {
+          "text": "two",
+          "start_position": 2145,
+          "end_position": 2148,
+          "parsed_value": 2.0,
+          "context": " person, is imprisonment for a term not exceeding\n>>>two<<< years or a fine not exceeding $300,000 under s 33"
+        },
+        {
+          "text": "five",
+          "start_position": 2848,
+          "end_position": 2852,
+          "parsed_value": 5.0,
+          "context": "\nThe defendant alleges unlawfulness arising under >>>five<<< distinct but inter-related grounds:\n(a)\nthe appli"
+        },
+        {
+          "text": "one",
+          "start_position": 4422,
+          "end_position": 4425,
+          "parsed_value": 1.0,
+          "context": "inn received an email from a solicitor acting for >>>one<<< of the interested parties in\nproceedings before t"
+        },
+        {
+          "text": "one",
+          "start_position": 5582,
+          "end_position": 5585,
+          "parsed_value": 1.0,
+          "context": "unications between Ms Quinn and the solicitor for >>>one<<< of those owners that the email and video had\nbeen"
+        },
+        {
+          "text": "two",
+          "start_position": 5990,
+          "end_position": 5993,
+          "parsed_value": 2.0,
+          "context": "arded the message and its attachments (which were >>>two<<< photographs — there is no video\nin evidence) to M"
+        },
+        {
+          "text": "one",
+          "start_position": 11939,
+          "end_position": 11942,
+          "parsed_value": 1.0,
+          "context": "e standard includes: “There must not be more than >>>one<<< dwelling (not\nincluding a minor dwelling) on a si"
+        },
+        {
+          "text": "three",
+          "start_position": 13200,
+          "end_position": 13205,
+          "parsed_value": 3.0,
+          "context": "l in respect to the property within the preceding >>>three<<< months and verification by\nMs Clark pursuant to s"
+        },
+        {
+          "text": "two",
+          "start_position": 13279,
+          "end_position": 13282,
+          "parsed_value": 2.0,
+          "context": " by\nMs Clark pursuant to s 99 SSA.\n[25]\nThere are >>>two<<< photographs attached to the application showing t"
+        },
+        {
+          "text": "two",
+          "start_position": 13331,
+          "end_position": 13334,
+          "parsed_value": 2.0,
+          "context": "o photographs attached to the application showing >>>two<<< different views of a large structure\nin a wooded "
+        },
+        {
+          "text": "two",
+          "start_position": 13635,
+          "end_position": 13638,
+          "parsed_value": 2.0,
+          "context": "9 hectares more or less and naming as proprietors >>>two<<< persons each\nas to a 1/2 share. Neither person is"
+        },
+        {
+          "text": "two",
+          "start_position": 14563,
+          "end_position": 14566,
+          "parsed_value": 2.0,
+          "context": "other property on\nAnzac Valley Road approximately >>>two<<< years ago in the company of Mr Diprose. Ms Clark "
+        },
+        {
+          "text": "three",
+          "start_position": 14950,
+          "end_position": 14955,
+          "parsed_value": 3.0,
+          "context": "search warrant on 4 August 2017 were Ms Clark and >>>three<<<\nother Council enforcement officers, two dog contr"
+        },
+        {
+          "text": "two",
+          "start_position": 14992,
+          "end_position": 14995,
+          "parsed_value": 2.0,
+          "context": "ark and three\nother Council enforcement officers, >>>two<<< dog control officers, a locksmith and two police "
+        },
+        {
+          "text": "two",
+          "start_position": 15034,
+          "end_position": 15037,
+          "parsed_value": 2.0,
+          "context": "ficers, two dog control officers, a locksmith and >>>two<<< police officers. The\nsearch was conducted around "
+        },
+        {
+          "text": "ten",
+          "start_position": 15099,
+          "end_position": 15102,
+          "parsed_value": 10.0,
+          "context": "cers. The\nsearch was conducted around and in some >>>ten<<< buildings. One of the enforcement officers spoke "
+        },
+        {
+          "text": "One",
+          "start_position": 15114,
+          "end_position": 15117,
+          "parsed_value": 1.0,
+          "context": "h was conducted around and in some ten buildings. >>>One<<< of the enforcement officers spoke with\nthe defend"
+        },
+        {
+          "text": "two",
+          "start_position": 15291,
+          "end_position": 15294,
+          "parsed_value": 2.0,
+          "context": " 10.00am that\nday and was concluded in just under >>>two<<< hours.\n[30]\nOn 21 December 2017, the fourteen cha"
+        },
+        {
+          "text": "fourteen",
+          "start_position": 15332,
+          "end_position": 15340,
+          "parsed_value": 14.0,
+          "context": "st under two hours.\n[30]\nOn 21 December 2017, the >>>fourteen<<< charging documents were filed by the prosecutor a"
+        },
+        {
+          "text": "one",
+          "start_position": 20571,
+          "end_position": 20574,
+          "parsed_value": 1.0,
+          "context": "elevant facts, so that the issuing officer is the >>>one<<< who decides what is relevant at the margins, rath"
+        },
+        {
+          "text": "one",
+          "start_position": 20858,
+          "end_position": 20861,
+          "parsed_value": 1.0,
+          "context": "e made no difference,\nalthough Tranz Rail was not >>>one<<< of those cases. 5\n[38]\nSection 107 SSA provides t"
+        },
+        {
+          "text": "two",
+          "start_position": 24891,
+          "end_position": 24894,
+          "parsed_value": 2.0,
+          "context": "]\nCounsel for the prosecutor notes that there are >>>two<<< elements to be considered for the purposes of s 6"
+        },
+        {
+          "text": "one",
+          "start_position": 25100,
+          "end_position": 25103,
+          "parsed_value": 1.0,
+          "context": "ught onto the\nsite without resource consent where >>>one<<< was required; and\n(b)\nReasonable grounds for beli"
+        },
+        {
+          "text": "five",
+          "start_position": 25528,
+          "end_position": 25532,
+          "parsed_value": 5.0,
+          "context": "oints to the large central building surrounded by >>>five<<< or six smaller buildings, the pond next to the\nla"
+        },
+        {
+          "text": "six",
+          "start_position": 25536,
+          "end_position": 25539,
+          "parsed_value": 6.0,
+          "context": " the large central building surrounded by five or >>>six<<< smaller buildings, the pond next to the\nlarge bui"
+        },
+        {
+          "text": "two",
+          "start_position": 28624,
+          "end_position": 28627,
+          "parsed_value": 2.0,
+          "context": "il, being an\nappeal against a decision to dismiss >>>two<<< objections to the return as incomplete of resourc"
+        },
+        {
+          "text": "two",
+          "start_position": 30936,
+          "end_position": 30939,
+          "parsed_value": 2.0,
+          "context": "dentify the defendant as the proprietor and names >>>two<<< individuals, rather than\nany company, as the prop"
+        },
+        {
+          "text": "one",
+          "start_position": 31557,
+          "end_position": 31560,
+          "parsed_value": 1.0,
+          "context": "y Park Ltd and Waitakere Forest Land Trust on the >>>one<<< hand and Waitakere City\nCouncil, Rodney District "
+        },
+        {
+          "text": "two",
+          "start_position": 36749,
+          "end_position": 36752,
+          "parsed_value": 2.0,
+          "context": "ticipants\nin separate litigation and say that the >>>two<<< sets of proceedings are therefore relevant to eac"
+        },
+        {
+          "text": "one",
+          "start_position": 42704,
+          "end_position": 42707,
+          "parsed_value": 1.0,
+          "context": "o say that the subject site was in fact more than\n>>>one<<< site. In any event, once the Council became aware"
+        },
+        {
+          "text": "three",
+          "start_position": 43830,
+          "end_position": 43835,
+          "parsed_value": 3.0,
+          "context": "cement officer, Ms Clarke.\nShe was accompanied by >>>three<<< other enforcement officers, two dog control offic"
+        },
+        {
+          "text": "two",
+          "start_position": 43864,
+          "end_position": 43867,
+          "parsed_value": 2.0,
+          "context": " accompanied by three other enforcement officers, >>>two<<< dog control officers, a locksmith and\ntwo police "
+        },
+        {
+          "text": "two",
+          "start_position": 43906,
+          "end_position": 43909,
+          "parsed_value": 2.0,
+          "context": "ficers, two dog control officers, a locksmith and\n>>>two<<< police officers, so that there were nine people e"
+        },
+        {
+          "text": "nine",
+          "start_position": 43946,
+          "end_position": 43950,
+          "parsed_value": 9.0,
+          "context": "smith and\ntwo police officers, so that there were >>>nine<<< people engaged in the search. The four enforcemen"
+        },
+        {
+          "text": "four",
+          "start_position": 43985,
+          "end_position": 43989,
+          "parsed_value": 4.0,
+          "context": "there were nine people engaged in the search. The >>>four<<< enforcement officers\nappear to have been the peop"
+        },
+        {
+          "text": "two",
+          "start_position": 44738,
+          "end_position": 44741,
+          "parsed_value": 2.0,
+          "context": " says that the search was\ncompleted in just under >>>two<<< hours.\n[77]\nNo particular authorities were referr"
+        },
+        {
+          "text": "eight",
+          "start_position": 45230,
+          "end_position": 45235,
+          "parsed_value": 8.0,
+          "context": "cution of the search was undertaken by 12 people (>>>eight<<< Council staff, an interpreter,\ntwo police officer"
+        },
+        {
+          "text": "two",
+          "start_position": 45267,
+          "end_position": 45270,
+          "parsed_value": 2.0,
+          "context": "y 12 people (eight Council staff, an interpreter,\n>>>two<<< police officers and a locksmith) in a little over"
+        },
+        {
+          "text": "one",
+          "start_position": 47128,
+          "end_position": 47131,
+          "parsed_value": 1.0,
+          "context": "ishing features between that case and the present >>>one<<<. Most notably, the search in\nZhang & Jia was know"
+        },
+        {
+          "text": "five",
+          "start_position": 48168,
+          "end_position": 48172,
+          "parsed_value": 5.0,
+          "context": "n the number of active searchers in this case was >>>five<<< rather than nine. There was some\nprotest from the"
+        },
+        {
+          "text": "nine",
+          "start_position": 48185,
+          "end_position": 48189,
+          "parsed_value": 9.0,
+          "context": "ctive searchers in this case was five rather than >>>nine<<<. There was some\nprotest from the defendant that t"
+        },
+        {
+          "text": "nine",
+          "start_position": 48403,
+          "end_position": 48407,
+          "parsed_value": 9.0,
+          "context": "]\nI conclude on this issue that the attendance of >>>nine<<< persons, in the circumstances, was not unreasonab"
+        },
+        {
+          "text": "one",
+          "start_position": 48906,
+          "end_position": 48909,
+          "parsed_value": 1.0,
+          "context": "nsure about that: she\nrecalled lots of folders in >>>one<<< building, including old district plan rule books."
+        },
+        {
+          "text": "one",
+          "start_position": 49530,
+          "end_position": 49533,
+          "parsed_value": 1.0,
+          "context": "defendant submitted\nthat the risk to privilege is >>>one<<< of the reasons why the litigation in the Environm"
+        },
+        {
+          "text": "one",
+          "start_position": 50941,
+          "end_position": 50944,
+          "parsed_value": 1.0,
+          "context": " to land consists of any unjustified intrusion by >>>one<<< person upon land in the possession of\nanother. It"
+        },
+        {
+          "text": "one",
+          "start_position": 53079,
+          "end_position": 53082,
+          "parsed_value": 1.0,
+          "context": "onable height for an aircraft capable of carrying >>>one<<< or more persons.\n[92]\nThe position applying under"
+        },
+        {
+          "text": "five",
+          "start_position": 59087,
+          "end_position": 59091,
+          "parsed_value": 5.0,
+          "context": " excluded\n[101]\nI have concluded that none of the >>>five<<< grounds advanced by the defendant makes either th"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

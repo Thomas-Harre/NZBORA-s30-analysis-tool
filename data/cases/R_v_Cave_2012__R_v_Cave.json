@@ -1,0 +1,354 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Cave",
+    "year": 2012,
+    "citation": "DC Auckland CRI-2010-090-6722, 12 July 2012",
+    "court": "NZDC",
+    "court_location": "Auckland",
+    "judge_name": "Judge P A Cunningham",
+    "counsel_prosecution": "Mr Johnston",
+    "counsel_defence": "Mr Bradford and Mr Gotlieb"
+  },
+  "charges_context": {
+    "nature_of_charges": "Manufacturing methamphetamine, supplying precursor substances for methamphetamine manufacture, and possession of cannabis for supply",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Post-verdict s 347(3) application to discharge following guilty verdicts on counts 2, 5, 6, 8 and 13"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Still photographs from video surveillance at front and rear of shop; video and audio recordings from undercover police officers inside shop",
+    "evidence_categories": [
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - alleged breach through video surveillance without warrant",
+        "quote": "Mr Bradford argued that the breach was so serious that when undertaking the balancing act under section 30 of the New Zealand Bill of Rights Act that I should have regard to the importance of the right breached and the nature of the impropriety"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found no search occurred and therefore no breach of s 21"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "For reasons set out above, there was no search, and therefore the evidence is admissible.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no search occurred, so did not assess importance of right or seriousness of intrusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety as no search occurred"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed as court found evidence was not improperly obtained"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed in context of s 30 balancing, though Crown mentioned it in submissions"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court did not reach s 30 balancing as it found no impropriety - no search occurred"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Queen v Tararo [2010] 1 NZLR at 145",
+        "case_name": "Queen v Tararo",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2010
+      },
+      {
+        "verbatim": "Lorigan v The Queen [2012] NZCA at 264",
+        "case_name": "Lorigan v The Queen",
+        "neutral_citation": "[2012] NZCA 264",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Ramsfield CA427/96 12 May 1997 Court of Appeal",
+        "case_name": "R v Ramsfield",
+        "neutral_citation": "CA427/96",
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "Attorney-General v The District Court at Auckland and Fong CIV-2006-404-5460",
+        "case_name": "Attorney-General v The District Court at Auckland and Fong",
+        "neutral_citation": "CIV-2006-404-5460",
+        "court": "NZHC",
+        "year": null
+      },
+      {
+        "verbatim": "R v Wise [1992] 1 NSCR 527",
+        "case_name": "R v Wise",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1992
+      },
+      {
+        "verbatim": "Tararo v R [2010] 1 NZLR 145",
+        "case_name": "Tararo v R",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2010
+      }
+    ],
+    "precedent_application": "Court applied Hamed v R and Lorigan v R to determine whether surveillance constituted a search. Applied Tararo v R to determine scope of implied licence for police officers to enter shop premises with recording equipment.",
+    "specific_reasoning": "Court followed Blanchard J's test in Hamed that video surveillance of a public place should generally not be regarded as a search because people do not expect privacy in open public spaces. Applied Lorigan's test of whether surveillance involved state intrusion into reasonable expectations of privacy. Applied Tararo's principle that police officers may exercise implied licence to enter premises for law enforcement purposes and may use recording equipment while doing so without becoming trespassers."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Video surveillance photographs from front of shop",
+        "admissible": true,
+        "reason": "No search occurred - no expectation of privacy in public car park area; surveillance did not constitute state intrusion into privacy",
+        "quote": "It follows that the use of the surveillance equipment to capture images of people going in and out of the front door of a shop is not a search"
+      },
+      {
+        "evidence_category": "Video surveillance photographs from rear of shop",
+        "admissible": true,
+        "reason": "No search occurred - parking area accessible from road, camera positioned on property across road with permission",
+        "quote": "The same applies to the back area of the shop. There was a parking area at the back of the shop which could be accessed off a road and as in Lorigan the camera was positioned on a property across the road and the police had the occupiers' permission. The does not constitute a search."
+      },
+      {
+        "evidence_category": "Video and audio recordings from undercover officers inside shop",
+        "admissible": true,
+        "reason": "Police officers exercising implied licence available to all customers; recording equipment did not breach terms of implied licence",
+        "quote": "Applying Tararo, it is lawful for a police officer to use recording equipment when exercising an implied licence for law enforcement purposes... Therefore what the police officers did in recording what occurred inside the shop did not breach the terms of the implied licence as was the case in Tararo."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Post-verdict s 347(3) application where defence counsel was aware of Hamed decision during trial but elected not to challenge evidence until after guilty verdicts. Court found this procedurally inappropriate as challenge could have been made during trial.",
+    "reasoning_summary": "Court dismissed s 347(3) application on two grounds: (1) procedurally inappropriate as defence could have challenged evidence during trial after becoming aware of Hamed decision; (2) in any event, evidence was admissible as no search occurred - surveillance of shop entrance/exit and parking areas did not intrude on reasonable expectations of privacy, and undercover officers with recording equipment were exercising same implied licence as any customer entering a shop."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court found no impropriety occurred (no search), so s 30 balancing was not reached. All s 30(3) factors coded as not engaged. The s 347(3) procedural issue was a significant part of the decision but is separate from the s 30 analysis.",
+    "processed_date": "2026-07-30T12:56:27.716609",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.55,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[1].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[6].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Auckland CRI-2010-090-6722, 12 July 2012'"
+    ],
+    "quality_score": 0.95,
+    "validation_date": "2026-07-30T12:56:27.717560",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "twelve",
+          "start_position": 1217,
+          "end_position": 1223,
+          "parsed_value": 12.0,
+          "context": "is home address on 8 December 2009.\n[2]\nThe other >>>twelve<<< counts all arose out of the fact that Mr Cave sol"
+        },
+        {
+          "text": "five",
+          "start_position": 1444,
+          "end_position": 1448,
+          "parsed_value": 5.0,
+          "context": "in\nthe manufacture of methamphetamine. There were >>>five<<< counts of manufacturing methamphetamine\n(together"
+        },
+        {
+          "text": "seven",
+          "start_position": 1523,
+          "end_position": 1528,
+          "parsed_value": 7.0,
+          "context": "methamphetamine\n(together with other persons) and >>>seven<<< counts of supplying a precursor substance for the"
+        },
+        {
+          "text": "two",
+          "start_position": 2418,
+          "end_position": 2421,
+          "parsed_value": 2.0,
+          "context": "e trial. These charges related to toluene sold to >>>two<<<\nundercover police officers. When Mr Johnston took"
+        },
+        {
+          "text": "two",
+          "start_position": 3117,
+          "end_position": 3120,
+          "parsed_value": 2.0,
+          "context": "uilty.\nCount 5\nSupplying a precursor substance to >>>two<<< named individuals between 30 July 2009 and\n3 Octo"
+        },
+        {
+          "text": "two",
+          "start_position": 5042,
+          "end_position": 5045,
+          "parsed_value": 2.0,
+          "context": " v R [2011] NZSC 101.\n[8]\nThe evidence falls into >>>two<<< categories. Firstly, still photographs taken from"
+        },
+        {
+          "text": "one",
+          "start_position": 5449,
+          "end_position": 5452,
+          "parsed_value": 1.0,
+          "context": "number of shops of which Mr Cave's paint shop was >>>one<<<. These pictures\nwere used to identify people goin"
+        },
+        {
+          "text": "two",
+          "start_position": 6376,
+          "end_position": 6379,
+          "parsed_value": 2.0,
+          "context": "elates to video and audio recordings taken by the >>>two<<<\nundercover officers who visited the shop in Augus"
+        },
+        {
+          "text": "two",
+          "start_position": 6632,
+          "end_position": 6635,
+          "parsed_value": 2.0,
+          "context": "wn were the conversations between Mr Cave and the >>>two<<< undercover officers who were posing as\ncustomers."
+        },
+        {
+          "text": "one",
+          "start_position": 6944,
+          "end_position": 6947,
+          "parsed_value": 1.0,
+          "context": "ered 200 litres of toluene from the wholesaler in >>>one<<< order it might look a bit “dodgy”.\nEarlier applic"
+        },
+        {
+          "text": "two",
+          "start_position": 7359,
+          "end_position": 7362,
+          "parsed_value": 2.0,
+          "context": "ings of\nconversations between the accused and the >>>two<<< undercover officers were unlawful because the pol"
+        },
+        {
+          "text": "one",
+          "start_position": 8636,
+          "end_position": 8639,
+          "parsed_value": 1.0,
+          "context": " Hamed decision is 2 September 2011. Mr Hamed was >>>one<<< of a number of people charged\nas a result of offe"
+        },
+        {
+          "text": "four",
+          "start_position": 8905,
+          "end_position": 8909,
+          "parsed_value": 4.0,
+          "context": "oe iwi. Because it\naffected the ongoing trials of >>>four<<< of those persons, a redacted version was released"
+        },
+        {
+          "text": "one",
+          "start_position": 17529,
+          "end_position": 17532,
+          "parsed_value": 1.0,
+          "context": "It was possible for an application similar to the >>>one<<< made post verdict which I am now asked to decide\n"
+        },
+        {
+          "text": "two",
+          "start_position": 18192,
+          "end_position": 18195,
+          "parsed_value": 2.0,
+          "context": "mitment from all counsel. In this case there were >>>two<<< defence counsel and it should\nhave been possible "
+        },
+        {
+          "text": "one",
+          "start_position": 18249,
+          "end_position": 18252,
+          "parsed_value": 1.0,
+          "context": "ence counsel and it should\nhave been possible for >>>one<<< to have devoted immediate attention to the implic"
+        },
+        {
+          "text": "one",
+          "start_position": 20589,
+          "end_position": 20592,
+          "parsed_value": 1.0,
+          "context": "s as a result of the surveillance. Mr Lorigan was >>>one<<< of a number of people identified from the\nfootage"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Roper",
+    "year": 2012,
+    "citation": "[2012] NZHC 1855",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Dobson J",
+    "counsel_prosecution": "P A Currie, Crown Solicitor, Christchurch",
+    "counsel_defence": "T W Fournier, Christchurch"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder, theft of a motor vehicle, theft, and use of a document",
+    "offence_categories": [
+      "violence",
+      "property",
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial ruling on admissibility of evidence; second set of pre-trial applications"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Multiple categories: (1) propensity evidence regarding carotid hold; (2) psychiatric nurse assessment evidence; (3) statements to Corrections officers",
+    "evidence_categories": [
+      "statement_confession",
+      "other"
+    ],
+    "critical_to_prosecution_case": "no"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(4)",
+        "description": "Right to refrain from making any statement and to be informed of that right",
+        "quote": "Mr Fournier objected to this evidence on the basis that its admission would be contrary to s 23 of the New Zealand Bill of Rights Act 1990 (BORA)"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court found s 23(4) BORA did not apply because Mr Roper was not 'detained' for purposes of questioning in the sense used in s 23(4); he had already been detained and questioned by Police with requisite warnings. Issue more appropriately assessed under s 30 of Evidence Act."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "On balance, I am sufficiently uneasy about the circumstances in which the statements were made to treat them as unfairly obtained for the purposes of s 30.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "qualified",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "It would be an overstatement to suggest that, in any absolute terms, Mr Roper had a right not to be asked questions by any person in authority where evidentiary use might be made of the responses, without first being appropriately warned of that potential consequence. However, within the particular circumstances, there was a serious intrusion on a reasonable expectation as to how he would be treated. It cannot claim major significance, but is the source of the perceived unfairness.",
+      "note": "Court found no absolute right but a serious intrusion on reasonable expectations within the particular circumstances"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "As to the nature of the officers' impropriety, there was certainly no bad faith, and rather it was unthinking and unfortunate for Mr Jenner to broach the subject. There was no motive to trap Mr Roper into a statement against interest that he would not have made, if aware of its potential evidentiary significance. The circumstances nonetheless give rise to a readily identifiable sense of unease.",
+      "note": "No bad faith, unthinking and unfortunate conduct, but still gave rise to sense of unease"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "On balance, I accept that this evidence of an additional acknowledgement by Mr Roper of involvement in the death of the victim may have a measure of materiality in providing corroboration for the evidence of others, but it cannot claim importance as being crucial. Certainly, exclusion of the evidence does not pose any threat to the capacity for the Crown to sustain its component of an effective and credible system of justice.",
+      "note": "Evidence had some probative value as corroboration but was not crucial; described as 'a minor strand of one rope'"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As to the seriousness of the offence, the evidence relates to a charge of murder and accordingly exclusion of any material evidence is a matter of significance.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court stated it was 'not helped in this analysis by any of the matters in subparas (e) to (h)'"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "Court stated it was 'not helped in this analysis by any of the matters in subparas (e) to (h)'"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court stated it was 'not helped in this analysis by any of the matters in subparas (e) to (h)'"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court stated it was 'not helped in this analysis by any of the matters in subparas (e) to (h)'"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Weighs lightly; lowest end of scale of relative seriousness",
+      "quote": "Overall, the factors in favour of exclusion and those against it both weigh only relatively lightly on the scales. Any impropriety involved in creating the unfairness to Mr Roper is at the lowest end of the scale of relative seriousness."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Certainly, exclusion of the evidence does not pose any threat to the capacity for the Crown to sustain its component of an effective and credible system of justice."
+    },
+    "note": "Court found both sides of the balance weighed lightly; exclusion appropriate given unfairness and lack of serious consequences for Crown case"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Taaffe DC Christchurch, 27 November 2007. (No citation available.)",
+        "case_name": "R v Taaffe",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Bennett v Superintendent, Rimutaka Prison [2002] 1 NZLR 616 (CA)",
+        "case_name": "Bennett v Superintendent, Rimutaka Prison",
+        "neutral_citation": "[2002] 1 NZLR 616",
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Richard Mahoney and othersThe Evidence Act 2006: Act and Analysis (2nd ed, Brookers, Wellington, 2010) at [EV30.10]",
+        "case_name": "Mahoney - The Evidence Act 2006: Act and Analysis",
+        "neutral_citation": null,
+        "court": "other",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Moresi (No 2) (1996) 14 CRNZ 322 at 332/8, 17",
+        "case_name": "R v Moresi (No 2)",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1996
+      },
+      {
+        "verbatim": "R v Wilding CA104/05, 19 May 2005",
+        "case_name": "R v Wilding",
+        "neutral_citation": "CA104/05",
+        "court": "NZCA",
+        "year": 2005
+      }
+    ],
+    "precedent_application": "Court distinguished R v Taaffe (where statement to Corrections officer was admitted) on basis that Taaffe involved structured enquiry with clear signal Police might be involved, whereas present case was casual conversation where accused could not reasonably expect evidentiary consequences. Court applied Bennett v Superintendent regarding meaning of 'detained' under s 23(4) BORA. Court cited R v Moresi for test of unfairness: 'what a fair-minded member of the New Zealand community aware of the whole of the facts and the ramifications would make of the matter'.",
+    "specific_reasoning": "Court found that while BORA s 23(4) did not apply (following Bennett), the evidence was nonetheless unfairly obtained under s 30(5)(c) because fairness entitled Mr Roper to assume a warning would be given in the relaxed, unstructured context where it was unlikely to occur to him that statements might be used in evidence. Distinguished from Taaffe where accused had reasonable opportunity to appreciate consequences."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Propensity evidence regarding carotid hold from witnesses Kinsella, Thorne, Rickerby and Manson",
+        "admissible": true,
+        "reason": "Defence conceded could not properly oppose admission; concession properly made",
+        "quote": "Having reflected on the scope of the evidence and the purpose for which the Crown seeks to adduce it, Mr Fournier accepted that he could not properly oppose its admission. That concession is properly made, and admissibility of that evidence is therefore confirmed."
+      },
+      {
+        "evidence_category": "Evidence from psychiatric nurse Bryan Geer regarding victim's mental state",
+        "admissible": true,
+        "reason": "Sufficient probative value if defence raises victim was suicidal; no material unfair prejudice; expert qualified; s 25(4) analogy supports admissibility of victim's statements to expert",
+        "quote": "Overall, the proposed evidence has sufficient probative value to be admissible. I do not see it as giving rise to any material prospect of unfair prejudice to Mr Roper, if the foreshadowed defence is raised. Accordingly, the proposed evidence from Bryan Geer is admissible."
+      },
+      {
+        "evidence_category": "Statements to Corrections officers Jenner and White",
+        "admissible": false,
+        "reason": "Evidence unfairly obtained under s 30(5)(c); exclusion proportionate to impropriety under s 30(2)(b) balancing exercise",
+        "quote": "I therefore find that exclusion of the evidence is appropriate in recognising the unfairness attendant on its being obtained, and the lack of serious consequences in terms of the Crown case... The objection under s 30 of the Evidence Act 2006 to the admission of evidence from Messrs Jenner and White is upheld."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved statements to Corrections officers (not Police) in casual prison context. Court noted judgment made on assumption that videoed Police interview remains admissible following pending Court of Appeal decision; if that interview excluded, balancing would be materially different. Evidence from Corrections officers was corroborative of other admissible evidence including Police interview and statements to other inmates.",
+    "reasoning_summary": "Court found statements to Corrections officers unfairly obtained because, in relaxed unstructured prison context, accused entitled to assume warning would be given before statements used in evidence. However, impropriety at lowest end of scale (no bad faith, unthinking conduct). Evidence had limited probative value as corroboration only. Both sides of balance weighed lightly, but exclusion appropriate given unfairness and lack of serious impact on Crown case. Ruling conditional on videoed Police interview remaining admissible."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court's ruling on Corrections officers' evidence is expressly conditional on the videoed Police interview remaining admissible following Court of Appeal decision. Judge states balancing would be materially different if that interview excluded. This conditionality should be noted when considering precedential value.",
+    "processed_date": "2026-07-30T12:44:16.518547",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.85,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:44:16.519177",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 1916,
+          "end_position": 1921,
+          "parsed_value": 3.0,
+          "context": " which the present applications relate falls into >>>three<<< categories. First, evidence\nis proposed from four"
+        },
+        {
+          "text": "four",
+          "start_position": 1967,
+          "end_position": 1971,
+          "parsed_value": 4.0,
+          "context": "hree categories. First, evidence\nis proposed from >>>four<<< witnesses who would describe Mr Roper's familiari"
+        },
+        {
+          "text": "two",
+          "start_position": 4688,
+          "end_position": 4691,
+          "parsed_value": 2.0,
+          "context": "ert assessment of her state of mental health\nsome >>>two<<< weeks earlier may have probative value.\n[9]\nThe p"
+        },
+        {
+          "text": "two",
+          "start_position": 8015,
+          "end_position": 8018,
+          "parsed_value": 2.0,
+          "context": "ion of which is challenged, is that proposed from >>>two<<< Corrections\nofficers, Messrs Luke Jenner and Jeff"
+        },
+        {
+          "text": "one",
+          "start_position": 9205,
+          "end_position": 9208,
+          "parsed_value": 1.0,
+          "context": "er that the conversation was a relatively relaxed >>>one<<<. The Corrections officers were working their\nway "
+        },
+        {
+          "text": "one",
+          "start_position": 11399,
+          "end_position": 11402,
+          "parsed_value": 1.0,
+          "context": "wn the prisoners in the unit and interviewed them >>>one<<< at a time. He spoke to the\naccused in that case l"
+        },
+        {
+          "text": "two",
+          "start_position": 13157,
+          "end_position": 13160,
+          "parsed_value": 2.0,
+          "context": "ct on the risks that any statement\nhe made to the >>>two<<< Corrections officers could have any possible evid"
+        },
+        {
+          "text": "one",
+          "start_position": 13244,
+          "end_position": 13247,
+          "parsed_value": 1.0,
+          "context": "ny possible evidentiary relevance at all.\n[24]\nIn >>>one<<< respect, the circumstances are the same. Mr Roper"
+        },
+        {
+          "text": "One",
+          "start_position": 16957,
+          "end_position": 16960,
+          "parsed_value": 1.0,
+          "context": "sely fact-specific, and potentially open-ended. 3 >>>One<<< pre-Evidence Act\nanalogy is the situation of a di"
+        },
+        {
+          "text": "one",
+          "start_position": 19979,
+          "end_position": 19982,
+          "parsed_value": 1.0,
+          "context": "ropriate to broach the subject with Mr Roper, but >>>one<<< of\nthem nonetheless did so. He then persisted wit"
+        },
+        {
+          "text": "three",
+          "start_position": 23886,
+          "end_position": 23891,
+          "parsed_value": 3.0,
+          "context": "g the death.\n[40]\nThe Crown also proposes to call >>>three<<< other prison inmates, all of whom would say that "
+        },
+        {
+          "text": "one",
+          "start_position": 25488,
+          "end_position": 25491,
+          "parsed_value": 1.0,
+          "context": "ements to them might constitute a minor strand of >>>one<<< rope, but certainly could not\nconstitute a rope o"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

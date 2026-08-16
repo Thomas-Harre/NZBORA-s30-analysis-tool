@@ -1,0 +1,278 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Knights v R",
+    "year": 2024,
+    "citation": "[2024] NZCA 105",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Palmer J (French J, Palmer J, Cooke J)",
+    "counsel_prosecution": "M J R Blaschke (Crown Law Office, Wellington)",
+    "counsel_defence": "M A Keil (Walters Law, Auckland)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Offences under the Resource Management Act 1991 and the Building Act 2004 relating to allegedly illegal modification of an industrial building for use as a boarding house for migrant workers",
+    "offence_categories": [
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for leave to appeal declined by Court of Appeal. District Court had ruled evidence from caretaker's flat excluded, but evidence from rest of premises including workers' cabins admitted."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidence obtained during searches/inspections of industrial building premises on 17 June 2019, 19 June 2019, 3 July 2019, and 19 July 2019 by FENZ, Auckland Council, and MBIE officials",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search of caretaker's flat",
+        "quote": "the Council inspector's search of the caretaker's flat was unreasonable in terms of s 21 of the New Zealand Bill of Rights Act 1990"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The District Court found the Council inspector's search of the caretaker's flat was unreasonable under s 21 NZBORA due to misrepresentation of warrant and lack of informed consent"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "all the evidence in respect of the caretaker's flat, obtained from the 17 June 2019 search and all subsequent searches, was improperly obtained and thus excluded",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court of Appeal did not discuss this factor; District Court finding summarized but not detailed in this judgment"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "The impropriety was serious and the nature and quality of the evidence was not of central importance, but there was no bad faith",
+      "note": "District Court found no bad faith despite serious impropriety. Court of Appeal noted: 'the Judge heard evidence for three days that yielded his conclusion that there was no bad faith'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The impropriety was serious and the nature and quality of the evidence was not of central importance",
+      "note": "Evidence from caretaker's flat was not of central importance"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "serious",
+      "quote": "The impropriety was serious"
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "District Court excluded evidence from caretaker's flat. Court of Appeal noted: 'The Judge took an orthodox approach to applying s 30 of the Evidence Act 2006'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "W (CA624/2022) v R [2023] NZCA 397",
+        "case_name": "W v R",
+        "neutral_citation": "[2023] NZCA 397",
+        "court": "NZCA",
+        "year": 2023
+      },
+      {
+        "verbatim": "R v Knights [2023] NZDC 23906",
+        "case_name": "R v Knights",
+        "neutral_citation": "[2023] NZDC 23906",
+        "court": "NZDC",
+        "year": 2023
+      },
+      {
+        "verbatim": "Commissioner of Police v Farmer [2022] NZHC 965",
+        "case_name": "Commissioner of Police v Farmer",
+        "neutral_citation": "[2022] NZHC 965",
+        "court": "NZHC",
+        "year": 2022
+      }
+    ],
+    "precedent_application": "Court of Appeal applied W v R framework for determining whether to grant leave to appeal before trial under s 217(2)(b) Criminal Procedure Act",
+    "specific_reasoning": "Court identified considerations from W v R as potentially relevant and assessed whether issues were novel, whether there were conflicting authorities, whether trial could be avoided, and whether delay was justified"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from caretaker's flat (all searches)",
+        "admissible": false,
+        "reason": "Council inspector's search was unreasonable under s 21 NZBORA; misrepresented warrant and did not obtain informed consent; evidence improperly obtained; impropriety was serious though no bad faith; evidence not of central importance",
+        "quote": "all the evidence in respect of the caretaker's flat, obtained from the 17 June 2019 search and all subsequent searches, was improperly obtained and thus excluded"
+      },
+      {
+        "evidence_category": "Evidence from rest of premises including workers' cabins",
+        "admissible": true,
+        "reason": "Evidence not improperly obtained; FENZ inspector adhered to requirements or substantially complied; Council and MBIE inspectors' actions in relation to these areas lawful",
+        "quote": "That did not apply to the evidence about the rest of the premises, including the workers' cabins, which was not improperly obtained",
+        "note": null
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This was an application for leave to appeal before trial under s 217(2)(b) Criminal Procedure Act. The Court of Appeal did not conduct a full merits review but assessed whether it was in the interests of justice to grant leave. The case involved joint inspections by three regulatory agencies (FENZ, Auckland Council, MBIE) with different statutory powers. District Court ruling was provisional and did not affect rights to seek to adduce evidence at trial.",
+    "reasoning_summary": "Court of Appeal declined leave to appeal, finding: (1) legal issues not particularly novel; (2) proceedings pending for four years, trial should not be delayed; (3) District Court ruling not obviously wrong; (4) even if evidence unlawfully obtained, District Court found no bad faith after three days of evidence; (5) District Court took orthodox approach to s 30; (6) issues can be argued at trial or on appeal after trial. Trial scheduled for 30 September 2024."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_3_factors.a_right_importance",
+      "s30_2b_balance.effective_credible_justice"
+    ],
+    "reviewer_notes": "This is a Court of Appeal decision on a leave application, not a full appeal on merits. The judgment summarizes the District Court's s 30 analysis but does not provide full detail of all factors considered. The s 30 analysis recorded here reflects what the District Court found as summarized by the Court of Appeal. Most s 30(3) factors were not explicitly discussed in the Court of Appeal judgment, though they may have been addressed in the unreported District Court decision. The Court of Appeal's own analysis focused on whether leave should be granted, not on re-examining the s 30 balancing exercise.",
+    "processed_date": "2026-07-30T19:40:11.922616",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.7,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:40:11.923076",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 524,
+          "end_position": 529,
+          "parsed_value": 3.0,
+          "context": "d shareholder of 4CIL which was the proprietor of >>>three<<< units in an industrial\nbuilding; K and his family"
+        },
+        {
+          "text": "one",
+          "start_position": 615,
+          "end_position": 618,
+          "parsed_value": 1.0,
+          "context": "and his family lived in a caretaker's dwelling in >>>one<<< of the units; around 21 dwellings had been\nconstr"
+        },
+        {
+          "text": "three",
+          "start_position": 4579,
+          "end_position": 4584,
+          "parsed_value": 3.0,
+          "context": "stment Ltd, which is the registered\nproprietor of >>>three<<< units in an industrial building in Manurewa. Mr K"
+        },
+        {
+          "text": "one",
+          "start_position": 4690,
+          "end_position": 4693,
+          "parsed_value": 1.0,
+          "context": " and his family live in a\ncaretaker's dwelling in >>>one<<< of the units (the unit). Around 21 two-bedroom ca"
+        },
+        {
+          "text": "two",
+          "start_position": 4729,
+          "end_position": 4732,
+          "parsed_value": 2.0,
+          "context": "welling in one of the units (the unit). Around 21 >>>two<<<-bedroom cabins, or container type\nstructures, wer"
+        },
+        {
+          "text": "eight",
+          "start_position": 5231,
+          "end_position": 5236,
+          "parsed_value": 8.0,
+          "context": "iling to\ncomply with various notices to fix. 2 An >>>eight<<<-day trial is scheduled to commence in the Distric"
+        },
+        {
+          "text": "three",
+          "start_position": 5659,
+          "end_position": 5664,
+          "parsed_value": 3.0,
+          "context": "loyment\n(MBIE) inspected the building. There were >>>three<<< subsequent inspections, on 19 June 2019, 3 July 2"
+        },
+        {
+          "text": "three",
+          "start_position": 6037,
+          "end_position": 6042,
+          "parsed_value": 3.0,
+          "context": "ct Court at Auckland, after hearing evidence over >>>three<<< days, Judge\nHassan held:\n“(a)\nThe FENZ inspector "
+        },
+        {
+          "text": "three",
+          "start_position": 9922,
+          "end_position": 9927,
+          "parsed_value": 3.0,
+          "context": "ot the\nsubject of conflicting authority. The fact >>>three<<< agencies were involved does not make a difference"
+        },
+        {
+          "text": "four",
+          "start_position": 10206,
+          "end_position": 10210,
+          "parsed_value": 4.0,
+          "context": "al's scope. The proceedings have\nbeen pending for >>>four<<< years. It is in the interests of justice for the "
+        },
+        {
+          "text": "three",
+          "start_position": 10765,
+          "end_position": 10770,
+          "parsed_value": 3.0,
+          "context": "unlawfully obtained, the Judge\nheard evidence for >>>three<<< days that yielded his conclusion that there was n"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

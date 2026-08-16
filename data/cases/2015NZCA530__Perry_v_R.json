@@ -1,0 +1,484 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Perry v R",
+    "year": 2015,
+    "citation": "[2015] NZCA 530",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Miller J, Fogarty J, Mallon J",
+    "counsel_prosecution": "B Tantrum and S McMullan; Crown Solicitor, Auckland",
+    "counsel_defence": "S Bailey and E Huda"
+  },
+  "charges_context": {
+    "nature_of_charges": "Assault with intent to rob and manslaughter",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal from High Court ruling that statements were admissible; Court of Appeal reversed and excluded the evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Statements made by Mr Perry to police in video interview and walk-through of scene",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "every person who is detained has 'the right to consult and instruct a lawyer without delay and to be informed of that right'"
+      },
+      {
+        "provision": "s 23(4)",
+        "description": "Right to refrain from making any statement",
+        "quote": "every person who is detained has ... the 'right to refrain from making any statement and to be informed of that right'"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The police actions inappropriately and unfairly undermined Mr Perry's rights such that his waiver of his rights was not a valid one"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "This conclusion means that the statements made by Mr Perry when the interview continued after the intervention of Detective Inspector Fitzgerald are improperly obtained evidence.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "These rights are fundamental in our criminal justice system. The breach of those rights led Mr Perry to make statements that were against his interests.",
+      "note": "Court emphasized the fundamental nature of the right to silence and right to counsel"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_exclusion",
+      "quote": "The impropriety in this case did not involve bad faith. However the police officer's actions were intended to and did in fact undermine the legal advice that was given to Mr Perry, and his decision to exercise his right to silence in reliance on that advice.",
+      "note": "Court found no bad faith but found the actions were intended to undermine legal advice"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We accept that the evidence is cogent and the charges are very serious.",
+      "note": "Court acknowledged the evidence was cogent"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We accept that the evidence is cogent and the charges are very serious.",
+      "note": "Manslaughter and assault with intent to rob are serious charges"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no urgency or other special reason why Mr Perry needed to be pressed to provide a statement at this time when he had asserted his right to silence in reliance on the legal advice he had received.",
+      "note": "Court noted there was no urgency requiring the police to press for a statement at that time"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no urgency or other special reason why Mr Perry needed to be pressed to provide a statement at this time when he had asserted his right to silence in reliance on the legal advice he had received.",
+      "note": "Court found no urgency"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Vulnerability of the accused in custody facing serious jeopardy",
+        "direction": "favours_exclusion",
+        "quote": "a person who is being questioned by the police and who is facing serious jeopardy is in a vulnerable position vis-à-vis the state and that is why they have the right to speak to a lawyer and the right to remain silent. In the present case Mr Perry was implicated in a very serious matter. He was understandably worried about his position and what he should do. He had no prior experience of police procedure."
+      },
+      {
+        "description": "Police undermining legal advice",
+        "direction": "favours_exclusion",
+        "quote": "the police sought to dissuade Mr Perry from his decision, made in reliance on the advice he had been given, to exercise his right to silence. They did so in circumstances where they knew Mr Perry was in a difficult position."
+      },
+      {
+        "description": "Police manipulation through Ms Curtis",
+        "direction": "favours_exclusion",
+        "quote": "They used Mr Perry's friendship with and concern for Ms Curtis to dissuade him from his decision to exercise his right to silence, a decision made in accordance with the advice of his lawyer."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant breach of fundamental rights that led to statements against interests",
+      "quote": "These rights are fundamental in our criminal justice system. The breach of those rights led Mr Perry to make statements that were against his interests."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "However we consider that it would not serve the interests of an effective and credible system of justice to permit the evidence to be admitted. In the circumstances we consider that exclusion is a proportionate response to the impropriety."
+    },
+    "note": "Court explicitly balanced the cogent nature of evidence and seriousness of charges against the fundamental nature of the rights breached"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Herbert [1990] 2 SCR 151",
+        "case_name": "R v Herbert",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1990
+      },
+      {
+        "verbatim": "R v Barlow (1995) 14 CRNZ 9 (CA)",
+        "case_name": "R v Barlow",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Kumar [2015] NZSC 124",
+        "case_name": "R v Kumar",
+        "neutral_citation": "[2015] NZSC 124",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Ormsby CA493/04, 8 April 2005",
+        "case_name": "R v Ormsby",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Rogers [2006] 2 NZLR 156 (CA)",
+        "case_name": "R v Rogers",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Taylor [1993] 1 NZLR 647 (CA)",
+        "case_name": "R v Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Kau CA179/02, 22 August 2002",
+        "case_name": "R v Kau",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Kokiri (2003) 20 CRNZ 1016 (CA)",
+        "case_name": "R v Kokiri",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "R v Neho CA84/03, 26 March 2003",
+        "case_name": "R v Neho",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "Te Moananui v R [2010] NZCA 515",
+        "case_name": "Te Moananui v R",
+        "neutral_citation": "[2010] NZCA 515",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Lisiate v R [2011] NZCA 170",
+        "case_name": "Lisiate v R",
+        "neutral_citation": "[2011] NZCA 170",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Kingi HC Whangarei CRI-2010-088-2617, 29 July 2011",
+        "case_name": "R v Kingi",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Wallace [2007] NZCA 265",
+        "case_name": "R v Wallace",
+        "neutral_citation": "[2007] NZCA 265",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v D (CA287/10) [2011] NZCA 69",
+        "case_name": "R v D",
+        "neutral_citation": "[2011] NZCA 69",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Pou [2002] 3 NZLR 637 (CA)",
+        "case_name": "R v Pou",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      }
+    ],
+    "precedent_application": "The Court applied R v Kokiri as the closest comparative case, where a suspect was inappropriately manoeuvred into making a statement after asserting right to silence. The Court distinguished cases like R v Neho, R v Ormsby, Te Moananui and Lisiate where further questioning was permissible because there was no cajoling or undermining of legal advice. The Court applied the evaluative approach from R v Ormsby and R v Wallace to determine whether there was an informed and voluntary waiver.",
+    "specific_reasoning": "The Court found R v Kokiri particularly relevant because, like the present case, it involved police approaching a suspect after legal advice to remain silent had been given and accepted, and inappropriately manoeuvring the suspect into making a statement while in a shaken state. The Court emphasized that in none of the cases where further questioning was permissible had the police taken steps to positively dissuade the suspect from accepting legal advice."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Statements made in video interview from 4pm on 4 June 2014",
+        "admissible": false,
+        "reason": "Improperly obtained through inappropriate undermining of right to silence; exclusion proportionate to impropriety",
+        "quote": "The statements made by Mr Perry to Detective Varnam in the video interview from the time the interview recommenced at 4 pm on 4 June 2014 are not admissible against Mr Perry at trial."
+      },
+      {
+        "evidence_category": "Walk-through of scene and further statements on 6 June 2014",
+        "admissible": false,
+        "reason": "Tainted by earlier improperly obtained evidence; real and substantial connection between breach and subsequently obtained evidence",
+        "quote": "The walk-through of the scene and the further statements made by Mr Perry to the police on 6 June 2014 are also not admissible against Mr Perry at trial."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved police intervention through a Detective Inspector who approached the accused during a cigarette break after legal advice to remain silent had been given. The police also spoke to the accused's close friend (Ms Curtis) before allowing them to meet, in an attempt to influence the accused to make a statement. The accused had no prior experience with police procedure and was nervous and scared.",
+    "reasoning_summary": "The Court of Appeal found that Mr Perry had effectively asserted his right to silence after receiving firm legal advice not to say anything further. The Detective Inspector's intervention, combined with the manipulation of Mr Perry's concern for Ms Curtis, inappropriately undermined that legal advice and his decision to exercise his right to silence. The Court emphasized that the rights to silence and counsel are fundamental, and that police cannot take steps to dissuade a suspect from accepting legal advice. Despite the cogent nature of the evidence and seriousness of the charges, exclusion was proportionate to protect the integrity of the justice system. The subsequent evidence obtained on 6 June was also excluded as tainted by the earlier breach."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a comprehensive Court of Appeal judgment with detailed factual findings and legal analysis. The Court clearly engaged with multiple s 30(3) factors and explicitly conducted the s 30(2)(b) balancing exercise. The judgment was subsequently reversed by the Supreme Court according to the KeyCite note, but this extraction reflects only the Court of Appeal decision as presented.",
+    "processed_date": "2026-07-30T14:04:30.773241",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.96,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:04:30.773762",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 2432,
+          "end_position": 2435,
+          "parsed_value": 2.0,
+          "context": "g officer\nclosing interview folder; P was not ‘in >>>two<<< minds’ at that point but became so after DI’s int"
+        },
+        {
+          "text": "three",
+          "start_position": 5172,
+          "end_position": 5177,
+          "parsed_value": 3.0,
+          "context": "alleges that Mr Gairns\ndrowned after fleeing from >>>three<<< men (Mr Perry, Mr Marshall and Mr Te Tomo) after "
+        },
+        {
+          "text": "four",
+          "start_position": 5351,
+          "end_position": 5355,
+          "parsed_value": 4.0,
+          "context": "ed to the area by a fourth person (Ms\nLucas). All >>>four<<< are charged with assault with intent to rob and t"
+        },
+        {
+          "text": "four",
+          "start_position": 8218,
+          "end_position": 8222,
+          "parsed_value": 4.0,
+          "context": "ing. At 12.35 pm, as they were leaving the Court, >>>four<<< police officers approached\nthem. 4 The police ask"
+        },
+        {
+          "text": "two",
+          "start_position": 8446,
+          "end_position": 8449,
+          "parsed_value": 2.0,
+          "context": "he police station. They were then separated, with >>>two<<<\nofficers (Detective Varnam and Detective Reid) ac"
+        },
+        {
+          "text": "two",
+          "start_position": 8548,
+          "end_position": 8551,
+          "parsed_value": 2.0,
+          "context": "ccompanying Mr Perry to the station and the other >>>two<<<\naccompanying Ms Curtis. Mr Perry was told that th"
+        },
+        {
+          "text": "four",
+          "start_position": 9740,
+          "end_position": 9744,
+          "parsed_value": 4.0,
+          "context": "se friend Ms Curtis. She was at her home with her >>>four<<< children. Ms Lucas,\na friend of Ms Curtis, arrive"
+        },
+        {
+          "text": "two",
+          "start_position": 12936,
+          "end_position": 12939,
+          "parsed_value": 2.0,
+          "context": "r to add”. Detective\nVarnam referred to Ms Lucas' >>>two<<< statements and said that he had a text message fr"
+        },
+        {
+          "text": "three",
+          "start_position": 13797,
+          "end_position": 13802,
+          "parsed_value": 3.0,
+          "context": "just — that\nto say nothing” and she told him this >>>three<<< or four times. Ms Clifford asked Mr Perry if he w"
+        },
+        {
+          "text": "four",
+          "start_position": 13806,
+          "end_position": 13810,
+          "parsed_value": 4.0,
+          "context": "at\nto say nothing” and she told him this three or >>>four<<< times. Ms Clifford asked Mr Perry if he wanted he"
+        },
+        {
+          "text": "two",
+          "start_position": 15219,
+          "end_position": 15222,
+          "parsed_value": 2.0,
+          "context": " was put to Mr Perry that at this point he was in >>>two<<< minds about\nwhether to accept the advice from his"
+        },
+        {
+          "text": "two",
+          "start_position": 15524,
+          "end_position": 15527,
+          "parsed_value": 2.0,
+          "context": "or Fitzgerald (discussed\nbelow) that he became in >>>two<<< minds about what to do. At the time of speaking w"
+        },
+        {
+          "text": "two",
+          "start_position": 16967,
+          "end_position": 16970,
+          "parsed_value": 2.0,
+          "context": "at\nwith him. Mr Perry seemed happy to comply. The >>>two<<< of them walked away to the far end of the yard.\nA"
+        },
+        {
+          "text": "two",
+          "start_position": 23888,
+          "end_position": 23891,
+          "parsed_value": 2.0,
+          "context": "noted that Mr Perry\naccepted that he had been in “>>>two<<< minds”. He considered the high point of Mr Perry'"
+        },
+        {
+          "text": "one",
+          "start_position": 27207,
+          "end_position": 27210,
+          "parsed_value": 1.0,
+          "context": " provided the waiver is an informed and voluntary\n>>>one<<<. 12\n(c)\nIn determining whether there has been an "
+        },
+        {
+          "text": "one",
+          "start_position": 31193,
+          "end_position": 31196,
+          "parsed_value": 1.0,
+          "context": ". 26 That kind of situation is different from the >>>one<<< that\narises here. However the issue of unfairly u"
+        },
+        {
+          "text": "two",
+          "start_position": 32221,
+          "end_position": 32224,
+          "parsed_value": 2.0,
+          "context": "e end of it. His evidence was that he was not “in >>>two<<< minds” at this\npoint but became so with the Detec"
+        },
+        {
+          "text": "two",
+          "start_position": 32759,
+          "end_position": 32762,
+          "parsed_value": 2.0,
+          "context": " give evidence that he understood Mr Perry was in >>>two<<< minds after speaking with his lawyer.\nHis evidenc"
+        },
+        {
+          "text": "two",
+          "start_position": 33004,
+          "end_position": 33007,
+          "parsed_value": 2.0,
+          "context": " Curtis.” Detective Varnam did not say that these\n>>>two<<< things were linked. Detective Reid did not give e"
+        },
+        {
+          "text": "two",
+          "start_position": 33086,
+          "end_position": 33089,
+          "parsed_value": 2.0,
+          "context": "e Reid did not give evidence of Mr Perry being in >>>two<<< minds either.\nHis evidence was that he was unawar"
+        },
+        {
+          "text": "two",
+          "start_position": 34431,
+          "end_position": 34434,
+          "parsed_value": 2.0,
+          "context": "with the Detective Inspector that put Mr Perry in >>>two<<< minds\nabout whether he was right to maintain his "
+        },
+        {
+          "text": "one",
+          "start_position": 41365,
+          "end_position": 41368,
+          "parsed_value": 1.0,
+          "context": "uch that his waiver of his rights was not a valid >>>one<<<.\n[48]\nThis conclusion means that the statements m"
+        },
+        {
+          "text": "five",
+          "start_position": 47074,
+          "end_position": 47078,
+          "parsed_value": 5.0,
+          "context": "\nMr Perry's evidence was that there were “[f]our, >>>five<<<, maybe” officers, but the evidence from the polic"
+        },
+        {
+          "text": "four",
+          "start_position": 47212,
+          "end_position": 47216,
+          "parsed_value": 4.0,
+          "context": "o be accurate in this respect, is that there were >>>four<<< officers.\n5\nThis is an approximate time only, as "
+        },
+        {
+          "text": "one",
+          "start_position": 47266,
+          "end_position": 47269,
+          "parsed_value": 1.0,
+          "context": " officers.\n5\nThis is an approximate time only, as >>>one<<< of the officers said that the interview began at "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

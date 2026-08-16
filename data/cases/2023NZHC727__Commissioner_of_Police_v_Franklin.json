@@ -1,0 +1,363 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Commissioner of Police v Franklin",
+    "year": 2023,
+    "citation": "[2023] NZHC 727",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Woolford J",
+    "counsel_prosecution": "S Earl and R Budd for the Applicant; Meredith Connell (Office of the Crown Solicitor), Auckland",
+    "counsel_defence": "P Wicks KC and K Hogan for Respondent; Bruce Dell Law (B Dell), Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Civil forfeiture proceeding following dismissed criminal charges for possession of methamphetamine for supply and unlawful possession of a firearm",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "na",
+    "note": "This is a civil forfeiture proceeding under the Criminal Proceeds (Recovery) Act 2009. The criminal charges were dismissed following a District Court ruling excluding the evidence. This is an interlocutory application in the civil proceeding to determine admissibility of the same evidence."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence seized during search (670 grams of methamphetamine, $12,050 cash, electronic scales, pistol and ammunition) and self-incriminating statements made in compulsory examination",
+    "evidence_categories": [
+      "drugs_physical",
+      "documentary",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "The unlawful search of the dwelling constituted a breach of s 21 (unreasonable search and seizure) of the NZBORA, and the evidence obtained under it was ruled inadmissible at trial against Mr Franklin."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Judge Farish found the search unlawful and in breach of s 21 NZBORA. Woolford J accepted this but found exclusion in the civil proceeding would be disproportionate."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Judge Farish ruled that the evidence was obtained unlawfully in breach of s 7 (entry without warrant to arrest person unlawfully at large) and s 20 (warrantless search of places in relation to some drug offences) of the SSA.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Judge Farish described the seriousness of the breach as 'substantial'... The seriousness of the breach here is substantial. Police were unlawfully on the property and then executed an unlawful search of the property.",
+      "note": "The High Court acknowledged the seriousness but found it did not warrant exclusion in the civil context"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_exclusion",
+      "quote": "Counsel notes that Judge Farish found the nature of the impropriety in this case was reckless... Although Judge Farish did describe the Police approach to the SSA as somewhat 'gung ho'... they acted in good faith and with what they considered at the time to be proper and honest Police procedure. Their behaviour was not grossly negligent.",
+      "note": "Judge Farish found recklessness but also good faith. Woolford J emphasized the good faith aspect in finding exclusion disproportionate"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Judge Farish mentioned 'Although the charges that the defendant faces are serious' but this was in the criminal context and Woolford J did not engage with this factor in the civil proceeding"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The breach was therefore a matter of timing. The Police could have and should have made an application for a search warrant while securing the address at the outset, rather than invoking a warrantless search power and then deciding to make an application for a search warrant.",
+      "note": "The court found a warrant could have been obtained, which was a factor in finding the search unlawful, but did not weigh this in the civil proportionality analysis"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": "Dismissal of criminal charges",
+      "quote": "This is not a case where further vindication is required. Mr Franklin is not at risk of conviction or imprisonment as the criminal prosecution against him has been dismissed. He cannot be re-tried.",
+      "note": "The court treated the dismissal of criminal charges as providing vindication, making further exclusion unnecessary"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Purpose of the Criminal Proceeds (Recovery) Act and need to eliminate profit from criminal activity",
+        "direction": "favours_admission",
+        "quote": "As noted in Marwood, the CPRA provides 'a clear and emphatic signal' as to its legislative purpose which includes the elimination of the chance to profit from significant criminal activity."
+      },
+      {
+        "description": "Different context of civil vs criminal proceedings",
+        "direction": "favours_admission",
+        "quote": "This proceeding simply seeks to remove an unlawful benefit from Mr Franklin... If the evidence was found to be inadmissible in this proceeding, Mr Franklin's rights would be further unnecessarily vindicated through the retention of what may otherwise be established to be the unlawful benefit of significant criminal activity."
+      },
+      {
+        "description": "No collateral attack or abuse of process",
+        "direction": "favours_admission",
+        "quote": "There is no collateral attack on Judge Farish's decision. There is instead a re-evaluation of the search and seizure for the purpose of a civil proceeding, which has an entirely different focus to a criminal prosecution."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Substantial breach but mitigated by good faith and lack of gross negligence",
+      "quote": "I am of the view that relief in the form of exclusion of evidence in the present proceeding would not be proportionate to the breach of rights involved. Although Judge Farish did find that the Police had a 'gung ho' attitude, they acted in good faith and with what they considered at the time to be proper and honest Police procedure. Their behaviour was not grossly negligent."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I am of the view that to grant relief by exclusion of the evidence would be disproportionate to the breach of rights involved... If the evidence was found to be inadmissible in this proceeding, Mr Franklin's rights would be further unnecessarily vindicated through the retention of what may otherwise be established to be the unlawful benefit of significant criminal activity."
+    },
+    "note": "The court conducted an evaluative assessment under Marwood, finding that while the breach was serious, exclusion in the civil forfeiture context would be disproportionate given the dismissal of criminal charges and the purpose of the CPRA"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Marwood v Commissioner of Police [2016] NZSC 139, [2017] 1 NZLR 260",
+        "case_name": "Marwood v Commissioner of Police",
+        "neutral_citation": "[2016] NZSC 139",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Franklin [2021] NZDC 1203",
+        "case_name": "R v Franklin",
+        "neutral_citation": "[2021] NZDC 1203",
+        "court": "NZDC",
+        "year": 2021
+      },
+      {
+        "verbatim": "R v Soma (2004) 21 CRNZ 23 (CA)",
+        "case_name": "R v Soma",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "Commissioner of Police v Marshall [2021] NZHC 1819",
+        "case_name": "Commissioner of Police v Marshall",
+        "neutral_citation": "[2021] NZHC 1819",
+        "court": "NZHC",
+        "year": 2021
+      },
+      {
+        "verbatim": "Commissioner of Police v Burgess [2012] NZCA 436",
+        "case_name": "Commissioner of Police v Burgess",
+        "neutral_citation": "[2012] NZCA 436",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Te Heheu Tukino v Aotea District Maori Land Board [1941] NZLR 590 (PC)",
+        "case_name": "Te Heheu Tukino v Aotea District Maori Land Board",
+        "neutral_citation": null,
+        "court": "UKPC",
+        "year": 1941
+      },
+      {
+        "verbatim": "R v Secretary of State for the Home Department, ex parte Simms [2000] 2 AC 115 (HL)",
+        "case_name": "R v Secretary of State for the Home Department, ex parte Simms",
+        "neutral_citation": null,
+        "court": "UKHL",
+        "year": 2000
+      }
+    ],
+    "precedent_application": "The court applied Marwood v Commissioner of Police as the governing authority on exclusion of evidence in civil proceedings as a remedy for NZBORA breaches. The court distinguished the criminal context in which Judge Farish excluded the evidence from the civil forfeiture context, finding that the Marwood proportionality test required a different outcome in civil proceedings.",
+    "specific_reasoning": "The court emphasized that Marwood established that exclusion in civil proceedings requires an evaluative assessment of proportionality. The court found that while the breach was serious, the dismissal of criminal charges provided vindication, and the purpose of the CPRA to eliminate profit from criminal activity weighed against exclusion. The court distinguished this from the criminal context where the higher standard of proof and risk of imprisonment justified exclusion."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Search evidence (drugs, cash, scales, firearm, ammunition)",
+        "admissible": true,
+        "reason": "Exclusion would not be proportionate to the breach in the civil forfeiture context given the dismissal of criminal charges and the purpose of the CPRA",
+        "quote": "The evidence of events and items seized during the search of the Kumara address on 15 May 2020 is admissible in the present proceeding, being the Commissioner's application for profit and assets forfeiture orders against Mr Franklin."
+      },
+      {
+        "evidence_category": "Self-incriminating statements from compulsory examination",
+        "admissible": true,
+        "reason": "Admissible under amended s 165 of the CPRA which came into force with retrospective effect during the proceeding",
+        "quote": "The self-incriminating statements made by Mr Franklin in the compulsory examination on 15 February 2022 are admissible in the present proceeding in terms of s 165 of the CPRA, as amended."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved the unusual situation of a civil forfeiture proceeding following dismissal of criminal charges based on exclusion of evidence. The court had to determine whether evidence excluded in the criminal context should also be excluded in the civil context. Additionally, the legislation governing admissibility of compulsory examination statements was amended during the proceeding with retrospective effect, changing the outcome on that issue.",
+    "reasoning_summary": "Woolford J found that while the search was unlawful and breached s 21 NZBORA (as determined by Judge Farish in the criminal proceeding), exclusion of the evidence in the civil forfeiture proceeding would be disproportionate. The court emphasized that: (1) the criminal charges had been dismissed, providing vindication; (2) the Police acted in good faith without gross negligence; (3) the CPRA has a clear purpose to eliminate profit from criminal activity; and (4) this was a civil proceeding with a different focus than criminal prosecution. On the self-incriminating statements, the court would have excluded them under the old s 165 but they became admissible under the amended s 165 which applied retrospectively."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a civil forfeiture case, not a criminal prosecution, which affects how the s 30 analysis applies. The court applied the Marwood framework for exclusion in civil proceedings. The self-incriminating statements issue was resolved by legislative amendment during the proceeding. The court's analysis of the old s 165 (paragraphs 59-69) is obiter but provides useful insight into the court's reasoning.",
+    "processed_date": "2026-07-30T19:38:35.295852",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.86,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:38:35.296507",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 5094,
+          "end_position": 5097,
+          "parsed_value": 2.0,
+          "context": "d it possible that\nTD could be located there. The >>>two<<< drove to the Kumara address and met a Police dog "
+        },
+        {
+          "text": "two",
+          "start_position": 7622,
+          "end_position": 7625,
+          "parsed_value": 2.0,
+          "context": "ay 2020, items found included the\nfollowing:\n“(a)\n>>>two<<< bags of methamphetamine weighing 184 grams and 21"
+        },
+        {
+          "text": "one",
+          "start_position": 7734,
+          "end_position": 7737,
+          "parsed_value": 1.0,
+          "context": "espectively, found\nin an ice cream container;\n(b)\n>>>one<<< bag of methamphetamine weighing 208 grams, locate"
+        },
+        {
+          "text": "two",
+          "start_position": 7934,
+          "end_position": 7937,
+          "parsed_value": 2.0,
+          "context": "a large wallet containing:\n1.\n$12,050 in cash;\n2.\n>>>two<<< bank cards and an AA card with Mr Franklin's name"
+        },
+        {
+          "text": "two",
+          "start_position": 8040,
+          "end_position": 8043,
+          "parsed_value": 2.0,
+          "context": "\nthem; and\n3.\nan unnamed 81 supporters card;\n(ii)\n>>>two<<< bags of white powder containing 32 and 44 grams r"
+        },
+        {
+          "text": "three",
+          "start_position": 17175,
+          "end_position": 17180,
+          "parsed_value": 3.0,
+          "context": " TD's potential whereabouts.\n[38]\nThe Judge gives >>>three<<< reasons why there was an investigation, which mea"
+        },
+        {
+          "text": "four",
+          "start_position": 17947,
+          "end_position": 17951,
+          "parsed_value": 4.0,
+          "context": "id not\ntake long because Constable Allen ended up >>>four<<< or five metres behind Sergeant Glue as he approac"
+        },
+        {
+          "text": "five",
+          "start_position": 17955,
+          "end_position": 17959,
+          "parsed_value": 5.0,
+          "context": "ake long because Constable Allen ended up four or >>>five<<< metres behind Sergeant Glue as he approached\nthe "
+        },
+        {
+          "text": "two",
+          "start_position": 19368,
+          "end_position": 19371,
+          "parsed_value": 2.0,
+          "context": "pier about TD's\nwhereabouts.\n[41]\nIn R v Soma, 21 >>>two<<< Police Officers went onto a property to execute a"
+        },
+        {
+          "text": "eight",
+          "start_position": 19537,
+          "end_position": 19542,
+          "parsed_value": 8.0,
+          "context": " another officer had already entered the property >>>eight<<< days earlier\nto execute the same warrant. When th"
+        },
+        {
+          "text": "two",
+          "start_position": 19651,
+          "end_position": 19654,
+          "parsed_value": 2.0,
+          "context": "d at the front door, they received no answer. The >>>two<<<\nofficers then proceeded around the side of the ho"
+        },
+        {
+          "text": "two",
+          "start_position": 19940,
+          "end_position": 19943,
+          "parsed_value": 2.0,
+          "context": "oor and called out. Mr Soma came to the door. The >>>two<<< Police\nOfficers then invoked their powers to make"
+        },
+        {
+          "text": "three",
+          "start_position": 22555,
+          "end_position": 22560,
+          "parsed_value": 3.0,
+          "context": "r damaged. 24 ”\n[45]\nSergeant Glue had identified >>>three<<< factors which he said led him to a reasonable sus"
+        },
+        {
+          "text": "two",
+          "start_position": 23075,
+          "end_position": 23078,
+          "parsed_value": 2.0,
+          "context": " kitchen bench.”\n[46]\nJudge Farish said the first >>>two<<< factors were neutral. 25 She accepted the third f"
+        },
+        {
+          "text": "one",
+          "start_position": 26537,
+          "end_position": 26540,
+          "parsed_value": 1.0,
+          "context": "rgeant Glue\ngave consistent evidence that neither >>>one<<< saw the wooden board and it was late at\nnight whe"
+        },
+        {
+          "text": "One",
+          "start_position": 31547,
+          "end_position": 31550,
+          "parsed_value": 1.0,
+          "context": "built into the\nregime are particularly important. >>>One<<< of those checks and balances was the use-restrict"
+        },
+        {
+          "text": "one",
+          "start_position": 35085,
+          "end_position": 35088,
+          "parsed_value": 1.0,
+          "context": "said: 38\n“It would produce an absurd outcome, and >>>one<<< that is wholly inconsistent with the purpose of\nt"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

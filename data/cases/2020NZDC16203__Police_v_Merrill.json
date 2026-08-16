@@ -1,0 +1,200 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Merrill",
+    "year": 2020,
+    "citation": "[2020] NZDC 16203",
+    "court": "NZDC",
+    "court_location": "Waitakere",
+    "judge_name": "Judge K J Glubb",
+    "counsel_prosecution": "Sergeant G Nugent and Sergeant D McKenzie",
+    "counsel_defence": "W Thornley"
+  },
+  "charges_context": {
+    "nature_of_charges": "Excess breath alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Judge alone trial at first instance"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Breath alcohol test result showing 1056 micrograms of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay and to be informed of that right",
+        "quote": "On the evidence the prosecution has not satisfied the Court on the balance of probabilities that the defendant understood the rights as set out in the procedure sheet and as required pursuant to s 23(1)(b) of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The right infringed is fundamental"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I find that the evidence was improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The right infringed is fundamental",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In this situation it was imperative that [Constable 1] facilitated his understanding of the process and those rights. The only way to have ensured that occurred in these circumstances was through the provision of a sign interpreter. That did not happen.",
+      "note": "Court identified that a sign interpreter was available but not used"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The right infringed is fundamental, and the balancing analysis cannot save it."
+    },
+    "note": "Court concluded that despite the balancing analysis, the fundamental nature of the right meant exclusion was required"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528 at 531 (CA)",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Brown v Police [1995] HRNZ 57",
+        "case_name": "Brown v Police",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1995
+      }
+    ],
+    "precedent_application": "The court applied R v Mallinson for the proposition that comprehension of rights is paramount and that more than a bare statement of rights is required where a person has a disability that would interfere with comprehension. Brown v Police was cited for the proposition that the prosecution must prove understanding on the balance of probabilities where there is evidence to the contrary.",
+    "specific_reasoning": "The court relied on Mallinson to establish that where a person has a physical disability (deafness) that interferes with comprehension, more than a bare acknowledgment of understanding is required. The court found that despite the defendant's outward compliance and cooperation, the prosecution had not satisfied the burden of proving actual understanding."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Breath alcohol test result",
+        "admissible": false,
+        "reason": "Evidence improperly obtained due to breach of s 23(1)(b) NZBORA; defendant did not understand his rights; fundamental right breached and balancing analysis could not save it",
+        "quote": "I find that the evidence was improperly obtained. The right infringed is fundamental, and the balancing analysis cannot save it. I rule the evidence inadmissible pursuant to s 30 of the Evidence Act 2006."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a profoundly deaf defendant whose first language was sign language, not English. The court found that despite written communication and apparent cooperation, the defendant did not understand the complex language and concepts in the procedure sheet. The court emphasized that a sign interpreter should have been provided to ensure genuine understanding of rights.",
+    "reasoning_summary": "The court found that the defendant, being profoundly deaf with sign language as his first language and limited English reading ability, did not genuinely understand his s 23(1)(b) rights despite appearing to comply with the procedure. The prosecution failed to prove understanding on the balance of probabilities. The officer should have provided a sign interpreter to facilitate proper comprehension. The breach of this fundamental right could not be saved by the balancing analysis, resulting in exclusion of the breath alcohol evidence and a not guilty verdict."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "The judgment is clear and well-structured. The court explicitly found the evidence improperly obtained and excluded it. The s 30(2)(b) balancing was addressed briefly but definitively - the court stated the balancing analysis 'cannot save it' given the fundamental nature of the right. Most s 30(3) factors were not explicitly discussed, which is accurately reflected in the extraction.",
+    "processed_date": "2026-07-30T16:39:24.668680",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.66,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[1].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:39:24.669350",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 3822,
+          "end_position": 3825,
+          "parsed_value": 2.0,
+          "context": "s evidence was facilitated with the assistance of >>>two<<< sign interpreters.\nHe said he was deaf and had be"
+        },
+        {
+          "text": "one",
+          "start_position": 10541,
+          "end_position": 10544,
+          "parsed_value": 1.0,
+          "context": "sheet is that a lawyer will made available and if >>>one<<< is requested “ … a telephone\nwill be made availab"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

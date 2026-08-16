@@ -1,0 +1,238 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Pearce",
+    "year": 2008,
+    "citation": "[2008] NZCA 503",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Robertson J, Hugh Williams J, Harrison J",
+    "counsel_prosecution": "T Epati for Crown; Crown Law Office, Wellington",
+    "counsel_defence": "S J Zindel for Applicant; Zindels, Nelson"
+  },
+  "charges_context": {
+    "nature_of_charges": "Eleven charges under the Films, Videos and Publications Classification Act 1993 - ten of being in possession of objectionable material (computer images) and one of making an objectionable publication (a compact disc)",
+    "offence_categories": [
+      "sexual",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for leave to appeal refused"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Computer images and compact disc containing objectionable material seized under search warrant",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - alleged but not established",
+        "quote": "The suggestion that there was a breach of s 21 of the NZBORA is unsustainable. Under s 3, the NZBORA applies only to acts done by an arm of government, or a body carrying out a public function, power or duty. Visual Group was an entirely private commercial organisation, and the acts of its employees are not within the purview of the NZBORA."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "NZBORA not engaged because Visual Group was a private commercial organisation and s 3 NZBORA applies only to acts done by an arm of government or a body carrying out a public function"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "The Judge found that, as a matter of fact, the evidence was obtained neither unfairly nor as a consequence of a breach of any enactment or rule of law. Consequently, s 30 of the Evidence Act 2006 has no application.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "no",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "Even if I were to find that Visual Group or its employees had somehow breached the accused's privacy and/or implied terms of confidentiality by notifying the Department when they noticed file names that appeared to be objectionable, and having viewed the potentially objectionable material, I am quite satisfied that after going through the balancing exercise required by the Act that the evidence obtained as a result of the execution of a search warrant should not be excluded. This was a chance discovery of objectionable material and any incursion upon the rights of the accused was minimal.",
+      "note": "District Court Judge's hypothetical analysis if impropriety had been found"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "Judge Zohrab found that the employees did not set out deliberately to look through the applicant's computer to see whether it contained objectionable material. He accepted that it was pure chance that one of the employees observed file names which led him to believe there was potentially objectionable material on the computer.",
+      "note": "District Court Judge's finding; Court of Appeal endorsed this characterisation as 'chance discovery'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "This type of offending is difficult to detect and at the end of the day there is an overwhelming public interest to ensure that those who are prepared to possess and make objectionable material are brought to account. The young people portrayed in the material possessed by the accused are only being abused because there are people like the accused who are prepared to access this material and make it.",
+      "note": "District Court Judge's reasoning, quoted with approval by Court of Appeal"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Difficulty of detecting this type of offending",
+        "direction": "favours_admission",
+        "quote": "This type of offending is difficult to detect and at the end of the day there is an overwhelming public interest to ensure that those who are prepared to possess and make objectionable material are brought to account."
+      },
+      {
+        "description": "Applicant's own conduct in leaving objectionable material on computer taken for repair",
+        "direction": "favours_admission",
+        "quote": "Here what has happened is that the accused was wanting his computer fixed and he was foolish enough to leave objectionable material on it. It defies common sense to suggest that having identified that there was potentially objectionable material on the computer that Visual Group and its employees could do nothing about it by way of informing the Department."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Minimal incursion on rights",
+      "quote": "This was a chance discovery of objectionable material and any incursion upon the rights of the accused was minimal."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "This type of offending is difficult to detect and at the end of the day there is an overwhelming public interest to ensure that those who are prepared to possess and make objectionable material are brought to account."
+    },
+    "note": "District Court Judge conducted hypothetical s 30 balancing exercise; Court of Appeal found no reviewable error in that analysis"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Cox (2004) 21 CRNZ 1",
+        "case_name": "R v Cox",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v McGaughey [2007] NZCA 411",
+        "case_name": "R v McGaughey",
+        "neutral_citation": "[2007] NZCA 411",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Leonard [2008] 2 NZLR 218",
+        "case_name": "R v Leonard",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2008
+      }
+    ],
+    "precedent_application": "Court applied R v Cox and R v McGaughey to support the proposition that it was appropriate for Visual Group employees to report potentially objectionable material discovered by chance. R v Leonard criteria applied to determine whether leave to appeal should be granted.",
+    "specific_reasoning": "The Court stated: 'That approach is consistent with the view of this Court in R v Cox (2004) 21 CRNZ 1, which was confirmed in R v McGaughey [2007] NZCA 411.' The Court also noted: 'There is nothing in this case to meet the criteria enunciated by this Court in R v Leonard [2008] 2 NZLR 218 which would justify further consideration.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Computer images and compact disc seized under search warrant",
+        "admissible": true,
+        "reason": "Evidence not improperly obtained; no breach of NZBORA as Visual Group was private entity; no reasonable expectation of privacy in objectionable material on computer taken for repair; even if impropriety found, exclusion would not be proportionate",
+        "quote": "The Judge found that, as a matter of fact, the evidence was obtained neither unfairly nor as a consequence of a breach of any enactment or rule of law. Consequently, s 30 of the Evidence Act 2006 has no application."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved private commercial entity (Visual Group) discovering objectionable material during computer repair, raising issues about whether NZBORA applied and whether there was reasonable expectation of privacy. Privacy Commissioner complaint was not upheld under Privacy Act 1993 s 6, Privacy Principle 11(e)(i). Court of Appeal decision was on leave to appeal application, not full appeal.",
+    "reasoning_summary": "Court of Appeal refused leave to appeal, finding no novel point of law, no evidential base for breach of confidentiality or privacy, and NZBORA inapplicable to private entity. District Court Judge's finding that evidence was not improperly obtained was upheld. Even on hypothetical basis that impropriety existed, District Court Judge's s 30 balancing exercise finding exclusion disproportionate showed no reviewable error. Chance discovery of objectionable material by repair technician, minimal intrusion on rights, seriousness of offending, and public interest all supported admission."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a leave to appeal decision, not a full appeal hearing. The s 30 analysis was conducted hypothetically by the District Court Judge (assuming impropriety even though none was found) and the Court of Appeal reviewed that hypothetical analysis for error. The Court of Appeal's primary holding was that s 30 had no application because evidence was not improperly obtained.",
+    "processed_date": "2026-07-30T10:41:38.093482",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.79,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:41:38.094222",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "eleven",
+          "start_position": 907,
+          "end_position": 913,
+          "parsed_value": 11.0,
+          "context": " which was seized under warrant and on\nthat basis >>>eleven<<< charges laid against P; P unsuccessfully challeng"
+        },
+        {
+          "text": "eleven",
+          "start_position": 2957,
+          "end_position": 2963,
+          "parsed_value": 11.0,
+          "context": "nt: CRI 2007-042-9002994.\n[2]\nThe applicant faces >>>eleven<<< charges laid under the Films, Videos and Publicat"
+        },
+        {
+          "text": "ten",
+          "start_position": 3056,
+          "end_position": 3059,
+          "parsed_value": 10.0,
+          "context": "ublications Classification Act\n1993 (“the Act”) - >>>ten<<< of being in possession of objectionable material "
+        },
+        {
+          "text": "one",
+          "start_position": 3131,
+          "end_position": 3134,
+          "parsed_value": 1.0,
+          "context": "n of objectionable material (computer images) and >>>one<<< of\nmaking an objectionable publication (a compact"
+        },
+        {
+          "text": "one",
+          "start_position": 4598,
+          "end_position": 4601,
+          "parsed_value": 1.0,
+          "context": "aterial. He accepted that\nit was pure chance that >>>one<<< of the employees observed file names which led hi"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

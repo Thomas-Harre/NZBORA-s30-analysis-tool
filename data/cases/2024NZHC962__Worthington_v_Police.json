@@ -1,0 +1,385 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Worthington v Police",
+    "year": 2024,
+    "citation": "[2024] NZHC 962",
+    "court": "NZHC",
+    "court_location": "Whanganui",
+    "judge_name": "Churchman J",
+    "counsel_prosecution": "K D Turner Smith; Crown Solicitor, Whanganui",
+    "counsel_defence": "J P Seal"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of ecstasy for supply; possession of methamphetamine; unlawful possession of prescription medicines; selling prescription medicines",
+    "offence_categories": [
+      "drugs",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "High Court granted leave to appeal and reversed District Court's admissibility ruling, excluding the evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence seized from vehicle search: methamphetamine, ecstasy tablets, rolled note, anabolic steroids, needles and syringes",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - search conducted without written warrant in possession",
+        "quote": "The freedom from unreasonable search and seizure is an important right, as has long been recognised."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The search was unlawful and unreasonable, constituting a breach of s 21 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The Judge also found the search to be unlawful as the Constable did not have written confirmation of the warrant in his possession at the time the search was executed. This was conceded by Police at the hearing.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The freedom from unreasonable search and seizure is an important right, as has long been recognised. Although the seriousness of the intrusion into this right is less than it would be if it was into the applicant's house, it is still an intrusion, and an expectation of privacy was still present.",
+      "note": "Court acknowledged privacy expectations in vehicles are lesser than dwellings but still significant"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_exclusion",
+      "quote": "Both counsel acknowledge that the police did not act in bad faith in this case. The Constable mistakenly believed there were grounds for an oral application for a search warrant, despite the fact such applications should only be made where a written application would cause a delay that would compromise the effectiveness of the search. It was not a deliberate attempt to circumvent the law. Nor could it be described as reckless. However, it does reflect a broader pattern of what was described by Judge MacKenzie in Albert as 'systemic carelessness'.",
+      "note": "While not deliberate or bad faith, the court found it reflected systemic carelessness by police"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Although the evidence is highly probative of the offending",
+      "note": "Evidence described as highly probative"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the offending relatively serious... (maximum penalty of 14 years' imprisonment)",
+      "note": "Court acknowledged seriousness but this was outweighed by other factors"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "the clear option of making a written application for a warrant and obtaining a copy of the warrant",
+      "note": "Court noted alternative lawful technique was available"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "the lack of alternative remedies",
+      "note": "Court noted lack of alternative remedies as a factor in the balancing"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no such danger or urgency in this case.",
+      "note": "No physical danger present"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was clearly no urgency in obtaining the evidence when the Constable undertook his search. The applicant was being assessed by staff at the police station and was subsequently detained under the Mental Health (Compulsory Assessment and Treatment) Act 1992. Even if he had been released, he would have been unable to easily have removed the evidence, given the car keys were in the possession of the Constable.",
+      "note": "Court found no urgency existed"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Systemic carelessness by police regarding warrant requirements",
+        "direction": "favours_exclusion",
+        "quote": "Failure by the Police to ensure their officers properly understand the limited circumstances in which they can conduct a search without such a warrant at hand is a concerning trend that, as noted by Edwards J in Razouk v Police, directly undermines the effectiveness and credibility of the justice system."
+      },
+      {
+        "description": "Waiver of privacy argument rejected",
+        "direction": "favours_exclusion",
+        "quote": "I am not convinced that because the applicant decided to have his car in the safe keeping of the local residents this meant that he had to an extent waived his privacy... Even if this meant that his privacy expectations were lessened, this would only have been to a minor extent and directed towards these residents, not the police."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Concerning impropriety that outweighs importance of evidence",
+      "quote": "the execution of a search without a copy of the warrant where there were no grounds to believe such a search was permissible is a concerning impropriety that outweighs the importance of the evidence."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Failure by the Police to ensure their officers properly understand the limited circumstances in which they can conduct a search without such a warrant at hand is a concerning trend that, as noted by Edwards J in Razouk v Police, directly undermines the effectiveness and credibility of the justice system... A finding that police can undertake searches without a copy of a warrant where there is no urgency, simply because the officer was mistaken, will give credence to this improper-practice."
+    },
+    "note": "Court found by a small margin that circumstances favoured exclusion"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Leonard [2007] NZCA 452, [2008] 2 NZLR 218",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73, [2018] 2 NZLR 1",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Traber v Police, CRI-2004-435-20, Masterton High Court, 1 December 2004",
+        "case_name": "Traber v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2004
+      },
+      {
+        "verbatim": "Police v Prosser [2018] NZDC 23542",
+        "case_name": "Police v Prosser",
+        "neutral_citation": "[2018] NZDC 23542",
+        "court": "NZDC",
+        "year": 2018
+      },
+      {
+        "verbatim": "Police v Albert [2020] NZDC 9158",
+        "case_name": "Police v Albert",
+        "neutral_citation": "[2020] NZDC 9158",
+        "court": "NZDC",
+        "year": 2020
+      },
+      {
+        "verbatim": "W (CA624/2022) v R [2023] NZCA 397",
+        "case_name": "W v R",
+        "neutral_citation": "[2023] NZCA 397",
+        "court": "NZCA",
+        "year": 2023
+      },
+      {
+        "verbatim": "Smith v Police [2019] NZHC 2371",
+        "case_name": "Smith v Police",
+        "neutral_citation": "[2019] NZHC 2371",
+        "court": "NZHC",
+        "year": 2019
+      },
+      {
+        "verbatim": "Alamoti v R [2016] NZCA 402",
+        "case_name": "Alamoti v R",
+        "neutral_citation": "[2016] NZCA 402",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Razouk v Police [2022] NZHC 28, [2022] 2 NZLR 578",
+        "case_name": "Razouk v Police",
+        "neutral_citation": "[2022] NZHC 28",
+        "court": "NZHC",
+        "year": 2022
+      },
+      {
+        "verbatim": "R v Satherley [2024] NZCA 75",
+        "case_name": "R v Satherley",
+        "neutral_citation": "[2024] NZCA 75",
+        "court": "NZCA",
+        "year": 2024
+      },
+      {
+        "verbatim": "Lethbridge v Police [2018] NZHC 2240",
+        "case_name": "Lethbridge v Police",
+        "neutral_citation": "[2018] NZHC 2240",
+        "court": "NZHC",
+        "year": 2018
+      }
+    ],
+    "precedent_application": "Court distinguished Alamoti (rapidly developing situation with urgency) and Razouk (defendant about to be released, police resources stretched). Court aligned case with Smith v Police where drug evidence was excluded due to lack of urgency. Court applied systemic carelessness reasoning from Albert and Prosser.",
+    "specific_reasoning": "Court found this case fell on the other side of the line from Razouk because there was no urgency and the defendant had been arrested, unlike in Razouk where the defendant was about to be released. Distinguished from Alamoti's rapidly developing situation. Aligned with Smith v Police regarding drug evidence where no urgency existed."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from vehicle search (methamphetamine, ecstasy, steroids, drug paraphernalia)",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety - search conducted without warrant in possession where no urgency existed and alternative lawful technique available",
+        "quote": "Having regard to the considerations discussed above, as well as other relevant matters such as the seriousness of the offence (maximum penalty of 14 years' imprisonment), the lack of alternative remedies, and the clear option of making a written application for a warrant and obtaining a copy of the warrant, I consider that, by a small margin, the circumstances lean in favour of excluding the improperly obtained evidence."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved mental health detention under Mental Health Act; police retained car keys while defendant was detained; systemic carelessness by police regarding oral warrant applications; District Court had admitted evidence but High Court reversed on appeal",
+    "reasoning_summary": "High Court granted leave to appeal and reversed District Court's admission of evidence. While acknowledging police did not act in bad faith and evidence was highly probative of serious offending, the Court found the impropriety (searching without warrant in possession where no urgency existed) was concerning and reflected systemic carelessness. The Court rejected the argument that defendant had waived privacy by having residents secure his vehicle. By a small margin, the Court found exclusion proportionate, distinguishing cases where urgency or other exigent circumstances existed. The Court emphasized that admitting evidence in these circumstances would undermine the credibility of the justice system and give credence to improper police practices."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment with detailed s 30 analysis. Court explicitly addressed most statutory factors and provided clear reasoning for exclusion. The 'by a small margin' language indicates this was a close case on the proportionality balancing.",
+    "processed_date": "2026-07-30T20:09:44.698190",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:09:44.699092",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1656,
+          "end_position": 1659,
+          "parsed_value": 2.0,
+          "context": "al this ruling.\nBackground\n[4]\nOn 30 August 2022, >>>two<<< Constables were called to an emergency at Scotts "
+        },
+        {
+          "text": "Two",
+          "start_position": 1742,
+          "end_position": 1745,
+          "parsed_value": 2.0,
+          "context": "rgency at Scotts Ferry, near Bulls in\nRangitikei. >>>Two<<< local residents had pulled Mr Worthington from a "
+        },
+        {
+          "text": "One",
+          "start_position": 1967,
+          "end_position": 1970,
+          "parsed_value": 1.0,
+          "context": " found to be erratic\nand behaving abnormally.\n[5]\n>>>One<<< of the Constables decided to detain Mr Worthingto"
+        },
+        {
+          "text": "one",
+          "start_position": 2350,
+          "end_position": 2353,
+          "parsed_value": 1.0,
+          "context": "s locked and parked on the side of the road, with >>>one<<< of the Constables\nretaining possession of the car"
+        },
+        {
+          "text": "one",
+          "start_position": 2921,
+          "end_position": 2924,
+          "parsed_value": 1.0,
+          "context": "f the car keys.\n[8]\nAt around 9.30 pm that night, >>>one<<< of the Constables made the decision to search Mr "
+        },
+        {
+          "text": "two",
+          "start_position": 3852,
+          "end_position": 3855,
+          "parsed_value": 2.0,
+          "context": "c steroids in liquid form; and\n(e)\n23 needles and >>>two<<< syringes, commonly used for intravenous drug use."
+        },
+        {
+          "text": "two",
+          "start_position": 10011,
+          "end_position": 10014,
+          "parsed_value": 2.0,
+          "context": "is\nprivacy, as he had only given authority to the >>>two<<< local residents to move and secure\nhis vehicle, n"
+        },
+        {
+          "text": "three",
+          "start_position": 11110,
+          "end_position": 11115,
+          "parsed_value": 3.0,
+          "context": "f it were not admitted and would\nlikely result in >>>three<<< out of the four charges being dismissed.\n(b)\nExcl"
+        },
+        {
+          "text": "four",
+          "start_position": 11127,
+          "end_position": 11131,
+          "parsed_value": 4.0,
+          "context": "itted and would\nlikely result in three out of the >>>four<<< charges being dismissed.\n(b)\nExclusion of the evi"
+        },
+        {
+          "text": "two",
+          "start_position": 12224,
+          "end_position": 12227,
+          "parsed_value": 2.0,
+          "context": "d waived his privacy to an extent by allowing the >>>two<<< unknown\nmembers of the public access to his vehic"
+        },
+        {
+          "text": "three",
+          "start_position": 12753,
+          "end_position": 12758,
+          "parsed_value": 3.0,
+          "context": "probative and crucial to the police case, forming >>>three<<< out of\nthe four charges the applicant faces.\n(d)\n"
+        },
+        {
+          "text": "four",
+          "start_position": 12770,
+          "end_position": 12774,
+          "parsed_value": 4.0,
+          "context": "cial to the police case, forming three out of\nthe >>>four<<< charges the applicant faces.\n(d)\nThe offence is v"
+        },
+        {
+          "text": "one",
+          "start_position": 14273,
+          "end_position": 14276,
+          "parsed_value": 1.0,
+          "context": "r than the evidence simply being of importance to >>>one<<< of the parties. 15\n[30]\nHowever, in this case tha"
+        },
+        {
+          "text": "three",
+          "start_position": 14481,
+          "end_position": 14486,
+          "parsed_value": 3.0,
+          "context": "osecution case being substantially weakened, with >>>three<<< of the four charges\nagainst the applicant premise"
+        },
+        {
+          "text": "four",
+          "start_position": 14494,
+          "end_position": 14498,
+          "parsed_value": 4.0,
+          "context": "e being substantially weakened, with three of the >>>four<<< charges\nagainst the applicant premised on this ev"
+        },
+        {
+          "text": "one",
+          "start_position": 15598,
+          "end_position": 15601,
+          "parsed_value": 1.0,
+          "context": "acticable, and a bag of\nwhite powder was found on >>>one<<< of the defendants. 16 Mr Satherley's appeal conse"
+        },
+        {
+          "text": "three",
+          "start_position": 15854,
+          "end_position": 15859,
+          "parsed_value": 3.0,
+          "context": "ing the evidence under section 30?\n[33]\nThere are >>>three<<< factors listed under s 30(3) that are principally"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

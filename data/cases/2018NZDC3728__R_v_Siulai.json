@@ -1,0 +1,295 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Siulai",
+    "year": 2018,
+    "citation": "[2018] NZDC 3728",
+    "court": "NZDC",
+    "court_location": "Auckland",
+    "judge_name": "Judge P A Cunningham",
+    "counsel_prosecution": "E Mok",
+    "counsel_defence": "P Stokes"
+  },
+  "charges_context": {
+    "nature_of_charges": "Aggravated robbery and threatening to kill",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility ruling on cellphone evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Text messages from defendant's cellphone",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "no"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "the intrusion on the right to be free from unreasonable search and seizure as set out in s 21 of the New Zealand Bill of Rights Act"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The right to be secure against unreasonable search and seizure is an important right"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The Crown accepts that there was no lawful authority for the police to seize the cellphones under s 88 SSA as they were no longer in the possession or control of Mr [Siulai] when s 88 was invoked. Because s 88 did not apply there was no authority under s 125 of the SSA for the police to search the cellphones for the purpose of obtaining the sim and IMEI information from them. Further the Crown accepts that the production order was obtained in reliance of the information gathered from the improper seizure and search of the phones.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The right to be secure against unreasonable search and seizure is an important right. The authorities referred to earlier support the conclusion that the privacy interest which a person has in his or her cellphone can be particularly high. While the breach of Mr McLean's privacy may not have been at the most serious end of the scale, it was nonetheless serious. Following that decision, I can come to no conclusion other than the importance of Mr [Siulai]'s right to privacy which was breached in this case was serious.",
+      "note": "Judge found the intrusion serious, relying on McLean v R"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "The police officer was mistaken as to her ability to seize the phones at the point after they were in storage at the police station. I accept that the officer was not acting in bad faith. However that does not mean it was not deliberate or reckless. The unlawful search was a breach of the law and there is evidence that the police officer was mistaken about the law. The SSA is an Act that all police officers must be aware of. To not be aware of the search and seizure powers is not satisfactory. While it falls short of reckless, it is negligent. I am unable to accept the impropriety was low level. It was moderately serious.",
+      "note": "Judge rejected Crown submission that impropriety was low-level and neutral, finding it moderately serious"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "This is not a case where the text message evidence is central to the Crown case. The primary evidence is that of the complainant and there is other evidence consistent with what she says happened. As Ms Stokes pointed out there is reference in the text message data to a shed or what was to be in it. While the [complainant's first name] is in the first text message her surname does not appear.",
+      "note": "Evidence not central to Crown case; other evidence available"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Both the Crown and defence agree that aggravated robbery is a serious offence.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The Crown concedes that the police should have applied for a search warrant but the failure to do so was under the mistaken belief that s 88 of the SSA applied.",
+      "note": "Search warrant was available but not used; police could also have obtained complainant's phone records"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "Not applicable",
+      "note": "Court listed this factor but found it not applicable"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Not applicable",
+      "note": "Court listed this factor but found it not applicable"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Clearly there was none and had the officer been aware of the law around search and seizure, a search warrant could have been obtained.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Whether there were reasonable grounds to believe the phone contained evidential material",
+        "direction": "favours_admission",
+        "quote": "Text messaging is a common way of communicating on a cellphone. Mr [Siulai] mentioned that his mate and [the complainant] could have been texting. I am of the view that there were reasonable grounds to believe the phone and its contents may constitute evidential material."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious intrusion on important right, moderately serious impropriety",
+      "quote": "In summary, the intrusion into the right to be free from unreasonable search and seizure was serious and the nature of the impropriety was moderately serious. The nature and quality of the improperly obtained evidence is not crucial to the Crown case. It is not given that a jury will interpret the evidence in the way the Crown contends for. There is other evidence from which the jury will be able to decide whether Mr [Siulai] did rob [the complainant] or have the intention to do so. These three factors together lead me to the conclusion that the evidence must be excluded. To do otherwise would be disproportionate to the impropriety."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Judge focused on three key factors: seriousness of intrusion, moderately serious impropriety, and non-crucial nature of evidence"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "McLean v R [2015] NZCA 101",
+        "case_name": "McLean v R",
+        "neutral_citation": "[2015] NZCA 101",
+        "court": "NZCA",
+        "year": 2015
+      }
+    ],
+    "precedent_application": "Judge applied McLean v R to establish that privacy interest in cellphone data is particularly high and that breach of such privacy is serious",
+    "specific_reasoning": "The Court of Appeal in McLean established that a person has a particularly high privacy interest in their cellphone. Judge Cunningham applied this to find that the intrusion on Mr Siulai's privacy was serious, even though it may not have been at the most serious end of the scale."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Text messages from defendant's cellphone",
+        "admissible": false,
+        "reason": "Exclusion proportionate to the impropriety given serious intrusion on important right, moderately serious impropriety, and non-crucial nature of evidence to Crown case",
+        "quote": "The cellphone message evidence as set out at para [8] herein is inadmissible and is not to be led at trial."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved unlawful seizure of cellphones after they were already in police storage, not at time of arrest. Police officer operated under mistaken belief about scope of s 88 Search and Surveillance Act. Production order was tainted by initial unlawful search. Evidence showed text messages allegedly discussing plan to rob complainant day before incident.",
+    "reasoning_summary": "Judge excluded cellphone evidence despite seriousness of aggravated robbery charge and reasonable grounds to believe phone contained evidential material. Key factors were: (1) serious intrusion on important privacy right in cellphone data; (2) moderately serious impropriety due to police negligence about search and seizure law; (3) evidence not crucial to Crown case as other evidence available; (4) alternative investigatory techniques available (search warrant, complainant's phone records); (5) no urgency. Judge found exclusion proportionate to impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and well-structured judgment with explicit findings on all key s 30 factors. Judge systematically addressed each s 30(3) factor and provided clear reasoning for exclusion. No ambiguity in outcome or reasoning.",
+    "processed_date": "2026-07-30T15:52:03.476436",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.96,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:52:03.477459",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "eight",
+          "start_position": 3272,
+          "end_position": 3277,
+          "parsed_value": 8.0,
+          "context": "At 7.50pm that evening she was shown a montage of >>>eight<<< photographs\nand she identified Mr [Siulai] as the"
+        },
+        {
+          "text": "one",
+          "start_position": 4495,
+          "end_position": 4498,
+          "parsed_value": 1.0,
+          "context": "says is the friend\nshe asked for a lift home. The >>>one<<< who said that she would arrange a ride for her.\n["
+        },
+        {
+          "text": "two",
+          "start_position": 5316,
+          "end_position": 5319,
+          "parsed_value": 2.0,
+          "context": "custody suite.\n[13]\nShe was aware that there were >>>two<<< cellphones in his property and she said that she "
+        },
+        {
+          "text": "two",
+          "start_position": 5391,
+          "end_position": 5394,
+          "parsed_value": 2.0,
+          "context": "perty and she said that she intended to seize\nthe >>>two<<< cellphones under s 88 of the Search and Surveilla"
+        },
+        {
+          "text": "two",
+          "start_position": 6192,
+          "end_position": 6195,
+          "parsed_value": 2.0,
+          "context": "[15]\nAt 11.30pm that night [Officer 1] seized the >>>two<<< phones under s 88 of the Search and Surveillance\n"
+        },
+        {
+          "text": "two",
+          "start_position": 6654,
+          "end_position": 6657,
+          "parsed_value": 2.0,
+          "context": "he then told Mr [Siulai] that she was seizing the >>>two<<< phones\nunder the SSA.\n[16]\nOn 12 April [Officer 1"
+        },
+        {
+          "text": "one",
+          "start_position": 9210,
+          "end_position": 9213,
+          "parsed_value": 1.0,
+          "context": "money and gear and\nthat it is highly probative of >>>one<<< of the key issues at trial, namely whether the de"
+        },
+        {
+          "text": "four",
+          "start_position": 16036,
+          "end_position": 16040,
+          "parsed_value": 4.0,
+          "context": "ble amount of time and going on to say that up to\n>>>four<<< days would have been a reasonable amount of time."
+        },
+        {
+          "text": "Four",
+          "start_position": 16091,
+          "end_position": 16095,
+          "parsed_value": 4.0,
+          "context": "days would have been a reasonable amount of time. >>>Four<<< days was the duration of the production\norder obt"
+        },
+        {
+          "text": "two",
+          "start_position": 16944,
+          "end_position": 16947,
+          "parsed_value": 2.0,
+          "context": "k to the custody suite. At this time I identified >>>two<<<\ncellphones in his property. I intended to seize t"
+        },
+        {
+          "text": "two",
+          "start_position": 17000,
+          "end_position": 17003,
+          "parsed_value": 2.0,
+          "context": "llphones in his property. I intended to seize the >>>two<<< cellphones in his property under\ns 88 of the Sear"
+        },
+        {
+          "text": "two",
+          "start_position": 17108,
+          "end_position": 17111,
+          "parsed_value": 2.0,
+          "context": "d Surveillance Act.\n…\n13.\nAt 11.30pm I seized the >>>two<<< phones under s 88 of the Search and Surveillance "
+        },
+        {
+          "text": "two",
+          "start_position": 17345,
+          "end_position": 17348,
+          "parsed_value": 2.0,
+          "context": "ng.\n16.\nI informed [Siulai] that I am seizing the >>>two<<< phones under Search and Surveillance\nAct 2012 and"
+        },
+        {
+          "text": "eight",
+          "start_position": 18788,
+          "end_position": 18793,
+          "parsed_value": 8.0,
+          "context": "e incident and Mr [Siulai] was not arrested until >>>eight<<< days later. The content of the text message data\n"
+        },
+        {
+          "text": "one",
+          "start_position": 20416,
+          "end_position": 20419,
+          "parsed_value": 1.0,
+          "context": "t know.”\nThe next answer from Mr [Siulai] was the >>>one<<< already referred to where he said he was sent the"
+        },
+        {
+          "text": "three",
+          "start_position": 22368,
+          "end_position": 22373,
+          "parsed_value": 3.0,
+          "context": "omplainant] or have the intention to do so. These >>>three<<< factors together lead\nme to the conclusion that t"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

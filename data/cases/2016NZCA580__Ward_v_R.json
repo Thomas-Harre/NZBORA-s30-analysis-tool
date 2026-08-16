@@ -1,0 +1,498 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Ward v R",
+    "year": 2016,
+    "citation": "[2016] NZCA 580",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Courtney J (Miller J, Woodhouse J)",
+    "counsel_prosecution": "I R Murray; Crown Law Office, Wellington",
+    "counsel_defence": "M W Ryan for Ward; S Tait and J M Hudson for Toa"
+  },
+  "charges_context": {
+    "nature_of_charges": "Supplying methamphetamine, possessing methamphetamine for supply, possessing GBL for supply, unlawfully possessing a firearm and ammunition, selling cannabis",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeals against pre-trial ruling by Judge Ronayne in District Court; leave granted but appeals dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Sawn-off shotgun, shotgun shells, methamphetamine, GBL, and incriminating text messages from cellphone",
+    "evidence_categories": [
+      "drugs_physical",
+      "firearms",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure",
+        "quote": "Of the right breached by the unlawful search (the right to be secure against unreasonable search or seizure)"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The unlawful search breached the right to be secure against unreasonable search or seizure under s 21 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "In his pre-trial ruling Judge Ronayne held that the act of shining the torch into the footwell of the car did not constitute a search but that reaching into the car to get the pouch was an unlawful search so that the evidence was improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "qualified",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "While there is a reasonable expectation of privacy in a motor vehicle, such an expectation is not as high as that applying to the person or a dwelling or such things as cellphones and correspondence and the like. The exigencies of policing at night in circumstances which applied here cannot be ignored. The intrusiveness of the search was minimal. Not only was the physical intrusion minimal, but it followed on from the observation of Constable Wilson of what he considered to be ammunition whether live or spent. The motor vehicle was unoccupied at the time.",
+      "note": "Court found privacy expectation low because Ward and Toa were passengers in vehicle in public place and pouch was in readily visible part of car; intrusion minimal given brief nature of search and fact vehicle was unoccupied"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_admission",
+      "quote": "We accept, contrary to the Judge's finding, that the search for the cartridge was deliberate. We are, however, satisfied that the Judge correctly focused on the facts that Constable Wilson's unlawful search was extremely brief, did not involve recklessness or bad faith and that, in checking whether the ammunition was live before making enquiries regarding the firearms licence, the officer was attempting to minimise the level of intrusion.",
+      "note": "Court of Appeal found search was deliberate (contrary to District Court) but extremely brief, not in bad faith, and officer attempted to minimise intrusion"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not expressly discussed in judgment"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "This factor is self-evident. While this factor may not have primacy and may work for or against exclusion of the evidence depending on the nature of the case, in this case, it works, in my view, in favour of inclusion of the evidence.",
+      "note": "Court of Appeal agreed charges were serious due to commerciality and presence of firearm and ammunition in public place, favouring inclusion whether approached on basis of Williams or Underwood"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Both of these things are, of course, correct and both were undertaken immediately after Constable Wilson identified the shell as live. The fact that these steps were not taken rendered the search unlawful but, as Mr Murray submitted, given that these steps were taken subsequently, and given that taking them at the appropriate time would have led to the same outcome, this factor is, at best, neutral for the defendants.",
+      "note": "Occupants could have been asked about firearms licences or proper checks conducted, but these were done immediately after; factor neutral given same outcome would have resulted"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "The Judge disregarded this factor as relevant in the circumstances of the case.",
+      "note": "Court of Appeal agreed with District Court that this factor was not relevant to the analysis"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "It was clear from the evidence that the two constables were in a risky situation, outnumbered two to one, with the female occupant of the vehicle acting in a way that gave them concern and needing to transport one of the occupants back to the police station for processing and to make the car safe. The situation was not dangerous but nor could it be said that there was no urgency to resolve the suspicion raised by Constable Wilson's observing the shotgun shell.",
+      "note": "Officers were in risky situation, concerned for safety of female passenger; situation not dangerous but required resolution"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "It was clear from the evidence that the two constables were in a risky situation, outnumbered two to one, with the female occupant of the vehicle acting in a way that gave them concern and needing to transport one of the occupants back to the police station for processing and to make the car safe. The situation was not dangerous but nor could it be said that there was no urgency to resolve the suspicion raised by Constable Wilson's observing the shotgun shell.",
+      "note": "Court found there was urgency given the circumstances, though situation was not dangerous"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Causal connection between unlawful search and cellphone evidence",
+        "direction": "favours_admission",
+        "quote": "Once Constable Wilson had noticed the shotgun shell in the front footwell it was inevitable that he would establish the lack a firearms licence and a search would follow. In these circumstances it cannot be said that a search of the cellphone conducted following Mr Ward's arrest and with a production order was causally connected to the original unlawful search."
+      },
+      {
+        "description": "Timing of impropriety and immediate corrective action",
+        "direction": "favours_admission",
+        "quote": "It is therefore my view that the impropriety was nothing more than a matter of poor timing over a very short timeframe and did not amount to deliberate error, recklessness or bad faith."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Low weight given to impropriety due to its brief nature, lack of bad faith, and minimal intrusion",
+      "quote": "the low level of impropriety and intrusiveness"
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted balancing exercise considering low privacy expectation, low level of impropriety and intrusiveness, lack of other reasonable options, reliability of evidence, and seriousness of offences"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Fraser [1997] 2 NZLR 442 (CA)",
+        "case_name": "R v Fraser",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "Ngan v R [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "Ngan v R",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Dodgson (1995) 2 HRNZ 300 (CA)",
+        "case_name": "R v Dodgson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Nunan HC Auckland CRI-2007-092-773, 18 March 2008",
+        "case_name": "R v Nunan",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Kearns HC Auckland CRI-2007-004-17810, 23 April 2008",
+        "case_name": "R v Kearns",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Lorigan v R [2012] NZCA 264, (2012) 25 CRNZ 729",
+        "case_name": "Lorigan v R",
+        "neutral_citation": "[2012] NZCA 264",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Gillies v R [2016] NZCA 289",
+        "case_name": "Gillies v R",
+        "neutral_citation": "[2016] NZCA 289",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Grace [1989] 1 NZLR 197 (CA)",
+        "case_name": "R v Grace",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1989
+      },
+      {
+        "verbatim": "R v Taylor [1993] 10 CRNZ 393 (CA)",
+        "case_name": "R v Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Yeung v R [2010] NZCA 605",
+        "case_name": "Yeung v R",
+        "neutral_citation": "[2010] NZCA 605",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Swain v R [2014] NZCA 194",
+        "case_name": "Swain v R",
+        "neutral_citation": "[2014] NZCA 194",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Boskell v R [2014] NZCA 497",
+        "case_name": "Boskell v R",
+        "neutral_citation": "[2014] NZCA 497",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      }
+    ],
+    "precedent_application": "Court applied established principles on what constitutes a search from Fraser, Dodgson, Nunan and Kearns, distinguishing use of torch as aid to routine policing from covert surveillance equipment in Hamed and Lorigan. Applied Grace, Taylor and Yeung on requirement for searching officer to personally have reasonable grounds. Applied Underwood approach to seriousness of offence rather than Williams starting point approach.",
+    "specific_reasoning": "Court held that use of torch to aid routine policing at night does not constitute a search, as the pouch could have been seen by visual observation in daylight. Distinguished from night-filming equipment in Lorigan which enhanced images beyond naked eye capability. Applied requirement from Grace/Taylor/Yeung that searching officer must personally have reasonable grounds to suspect breach, which was not met here as Constable Wilson had no personal knowledge of firearms licence status."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from vehicle search (drugs, firearm, ammunition)",
+        "admissible": true,
+        "reason": "Balancing exercise under s 30 did not require exclusion given low privacy expectation, low level of impropriety, minimal intrusion, seriousness of charges, and circumstances requiring urgency",
+        "quote": "Given the low privacy expectation in relation to the car, the low level of impropriety and intrusiveness, the lack of any other reasonable options in the circumstances, the reliability of the evidence and seriousness of the alleged offences, we are satisfied that the Judge's decision not to exclude the evidence was correct."
+      },
+      {
+        "evidence_category": "Text messages from cellphone",
+        "admissible": true,
+        "reason": "No causal connection to unlawful search; search of cellphone conducted following arrest with production order; same balancing factors apply",
+        "quote": "Nor do we consider that any different outcome is warranted in relation to the texts on Mr Ward's cell phone. The only difference is the higher privacy expectation but the other factors lead to the same conclusion, even allowing for that difference."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved multiple searches by different officers; question of whether shining torch constituted search; question of whether subsequent searches were causally connected to initial unlawful search; officers in risky situation at night with concern for female passenger's safety",
+    "reasoning_summary": "Court of Appeal held that shining torch into vehicle at night did not constitute search as it was aid to routine policing and pouch could have been seen in daylight. Reaching into vehicle to retrieve pouch was unlawful search as officer lacked personal knowledge of firearms licence status. However, balancing exercise favoured admission given low privacy expectation in vehicle in public place, minimal and brief intrusion, lack of bad faith, seriousness of charges, risky circumstances requiring urgency, and lack of causal connection between unlawful search and cellphone evidence obtained with production order after arrest."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed reasoning on all key issues. Court expressly addressed most s 30(3) factors. Only minor uncertainty is whether 'reliability of evidence' mentioned in overall evaluation should be coded as engaging s 30(3)(c), but court did not expressly discuss nature and quality of evidence as separate factor so coded as not engaged.",
+    "processed_date": "2026-07-30T14:52:33.208209",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.99,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:52:33.208591",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 655,
+          "end_position": 658,
+          "parsed_value": 1.0,
+          "context": "ted warrantless search,\nfinding sawn-off shotgun, >>>one<<< ounce of methamphetamine and some gamma-butyrolac"
+        },
+        {
+          "text": "one",
+          "start_position": 5117,
+          "end_position": 5120,
+          "parsed_value": 1.0,
+          "context": " were passengers. During the\nperiod that followed >>>one<<< of the police officers shone his torch into the f"
+        },
+        {
+          "text": "one",
+          "start_position": 5591,
+          "end_position": 5594,
+          "parsed_value": 1.0,
+          "context": "riminating texts.\n[3]\nMr Ward and Mr Toa now face >>>one<<< charge each of supplying methamphetamine and (alo"
+        },
+        {
+          "text": "one",
+          "start_position": 5652,
+          "end_position": 5655,
+          "parsed_value": 1.0,
+          "context": "each of supplying methamphetamine and (along with >>>one<<<\nother) are jointly charged with possessing metham"
+        },
+        {
+          "text": "two",
+          "start_position": 11052,
+          "end_position": 11055,
+          "parsed_value": 2.0,
+          "context": " and\nConstable Wilson began searching. They found >>>two<<< zip-lock bags containing a total of approximately"
+        },
+        {
+          "text": "five",
+          "start_position": 11233,
+          "end_position": 11237,
+          "parsed_value": 5.0,
+          "context": "roximately 1 litre of\nGBL, a sawn-off shotgun and >>>five<<< shotgun shells.\n[15]\nA subsequent search of Mr Wa"
+        },
+        {
+          "text": "one",
+          "start_position": 18732,
+          "end_position": 18735,
+          "parsed_value": 1.0,
+          "context": "s and knees and using his torch to inspect\nbehind >>>one<<< of the headlights. This Court considered that, al"
+        },
+        {
+          "text": "one",
+          "start_position": 19466,
+          "end_position": 19469,
+          "parsed_value": 1.0,
+          "context": "nal rights,\nindividual freedom and dignity on the >>>one<<< hand, and the community rights, the investigation"
+        },
+        {
+          "text": "one",
+          "start_position": 19968,
+          "end_position": 19971,
+          "parsed_value": 1.0,
+          "context": "equired. That the constable had to crouch down is >>>one<<< aspect to be taken into\naccount. Another, more ge"
+        },
+        {
+          "text": "one",
+          "start_position": 22876,
+          "end_position": 22879,
+          "parsed_value": 1.0,
+          "context": "mount to\nunlawful actions”. 14\n[26]\nThere is only >>>one<<< case decided on similar facts after the enactment"
+        },
+        {
+          "text": "one",
+          "start_position": 29522,
+          "end_position": 29525,
+          "parsed_value": 1.0,
+          "context": "]\nConstable Wilson had said in evidence that:\n“No->>>one<<< indicated they had a firearms licence. We kind of"
+        },
+        {
+          "text": "five",
+          "start_position": 29991,
+          "end_position": 29995,
+          "parsed_value": 5.0,
+          "context": "le Beckham gave evidence he described being shown >>>five<<< shotgun shells that Constable\nWilson had retrieve"
+        },
+        {
+          "text": "one",
+          "start_position": 30545,
+          "end_position": 30548,
+          "parsed_value": 1.0,
+          "context": "ut given the fact that none of the defendants had >>>one<<<, nor when I had\nchecked on the [eQuip app, an app"
+        },
+        {
+          "text": "two",
+          "start_position": 37051,
+          "end_position": 37054,
+          "parsed_value": 2.0,
+          "context": "he spectrum. On our reading of the decision those\n>>>two<<< factors did not form part of the Judge's assessme"
+        },
+        {
+          "text": "two",
+          "start_position": 37803,
+          "end_position": 37806,
+          "parsed_value": 2.0,
+          "context": "se matters were\nobviously relevant. The fact that >>>two<<< police officers, late at night, were standing at "
+        },
+        {
+          "text": "four",
+          "start_position": 37882,
+          "end_position": 37886,
+          "parsed_value": 4.0,
+          "context": "night, were standing at the side of the road\nwith >>>four<<< people, one of whom was destined for the police s"
+        },
+        {
+          "text": "one",
+          "start_position": 37895,
+          "end_position": 37898,
+          "parsed_value": 1.0,
+          "context": "tanding at the side of the road\nwith four people, >>>one<<< of whom was destined for the police station and a"
+        },
+        {
+          "text": "two",
+          "start_position": 39145,
+          "end_position": 39148,
+          "parsed_value": 2.0,
+          "context": "rs.\n13\nwould require a causative link between the >>>two<<<. 30 Once Constable Wilson had noticed the shotgun"
+        },
+        {
+          "text": "three",
+          "start_position": 40709,
+          "end_position": 40714,
+          "parsed_value": 3.0,
+          "context": "assessment the evidence of what he\ncontended were >>>three<<< prior, unlawful searches, namely Constable Beckha"
+        },
+        {
+          "text": "one",
+          "start_position": 41197,
+          "end_position": 41200,
+          "parsed_value": 1.0,
+          "context": "f search undertaken by a different officer to\nthe >>>one<<< who conducted the subsequent unlawful search and "
+        },
+        {
+          "text": "One",
+          "start_position": 42975,
+          "end_position": 42978,
+          "parsed_value": 1.0,
+          "context": "as undertaken\nin accordance with R v Williams. 31 >>>One<<< can reasonably assume that it was, since the outc"
+        },
+        {
+          "text": "four",
+          "start_position": 43807,
+          "end_position": 43811,
+          "parsed_value": 4.0,
+          "context": "offending, the Court\nconsidered that:\n“[49]\n… the >>>four<<<-year starting point adopted in Williams as a stan"
+        },
+        {
+          "text": "three",
+          "start_position": 44932,
+          "end_position": 44937,
+          "parsed_value": 3.0,
+          "context": "most serious that Mr Ward faced) was likely to be >>>three<<< to four years'\nimprisonment; the amounts discusse"
+        },
+        {
+          "text": "four",
+          "start_position": 44941,
+          "end_position": 44945,
+          "parsed_value": 4.0,
+          "context": "ous that Mr Ward faced) was likely to be three to >>>four<<< years'\nimprisonment; the amounts discussed in Mr "
+        },
+        {
+          "text": "two",
+          "start_position": 47458,
+          "end_position": 47461,
+          "parsed_value": 2.0,
+          "context": "ggestion. It was clear from the evidence that the >>>two<<< constables\nwere in a risky situation, outnumbered"
+        },
+        {
+          "text": "two",
+          "start_position": 47512,
+          "end_position": 47515,
+          "parsed_value": 2.0,
+          "context": "constables\nwere in a risky situation, outnumbered >>>two<<< to one, with the female occupant of the vehicle a"
+        },
+        {
+          "text": "one",
+          "start_position": 47519,
+          "end_position": 47522,
+          "parsed_value": 1.0,
+          "context": "les\nwere in a risky situation, outnumbered two to >>>one<<<, with the female occupant of the vehicle acting i"
+        },
+        {
+          "text": "one",
+          "start_position": 47628,
+          "end_position": 47631,
+          "parsed_value": 1.0,
+          "context": "y that gave them concern and needing to transport >>>one<<< of the occupants back to the police station for\np"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

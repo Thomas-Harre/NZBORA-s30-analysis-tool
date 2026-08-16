@@ -1,0 +1,254 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Te Amo v R",
+    "year": 2022,
+    "citation": "[2022] NZCA 122",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Palmer J (Cooper J, Peters J concurring)",
+    "counsel_prosecution": "Z R Johnston and F E S F Girgis; Crown Law Office, Wellington",
+    "counsel_defence": "S Tait and J M Hudson for K Te Amo; W C Pyke for T S R Winter"
+  },
+  "charges_context": {
+    "nature_of_charges": "Kidnapping and murder",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from High Court pre-trial admissibility ruling by Edwards J and conviction/sentence appeals following trial before Brewer J"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Second police interview recording containing admissions",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "Section 23(1)(b) of the New Zealand Bill of Rights Act 1990 requires that everyone who is arrested or detained 'shall have the right to consult and instruct a lawyer without delay and to be informed of that right'."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court of Appeal found no breach occurred; Edwards J in High Court found Detective Inspector's discussion 'trod on dangerous ground' but did not infringe rights"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "We do not consider Mr Te Amo's statements in the second interview were unfairly or improperly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach occurred, so did not assess importance or seriousness"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "neutral",
+      "quote": "I say at once that there is no suggestion that Detective Inspector Va'aelua was trying to induce Mr Te Amo to plead guilty or to pressure him to make further admissions. The Detective was completely genuine and well intentioned in his after-care practice. That practice itself is to be credited. However, the Detective was treading on dangerous ground in giving advice on possible sentences or outcomes.",
+      "note": "Court found conduct unwise but genuine and well-intentioned; ultimately found no impropriety"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety, so did not reach proportionality balancing"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Practice Note — Police Questioning (s 30(6) of the Evidence Act 2006) [2007] 3 NZLR 297",
+        "case_name": "Practice Note — Police Questioning",
+        "neutral_citation": null,
+        "court": "other",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court cited R v Chetty for proposition that failure to record discussion with defendant was significant breach of Practice Note rule 5, and that in appropriate cases material detrimental impact on judge's task caused by non-compliance could justify exclusion even where not causative of admission",
+    "specific_reasoning": "Court distinguished Chetty on basis that here the discussion was recorded (via cross-examination), there was no real dispute about what happened, and the discussion did not undermine Te Amo's rights or cause his admissions"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Second police interview recording",
+        "admissible": true,
+        "reason": "No breach of rights; appellant understood his rights to silence and lawyer; discussion with Detective Inspector did not confuse or undermine effective waiver of right to counsel",
+        "quote": "We do not consider Mr Te Amo's statements in the second interview were unfairly or improperly obtained. We do not consider there was a miscarriage of justice."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved 'after-care' discussion by senior detective with charged defendant about sentencing prospects and lawyer recommendation; detective's notes subsequently lost but discussion reconstructed through cross-examination; appellant had prior criminal history and familiarity with rights warnings",
+    "reasoning_summary": "Court of Appeal upheld High Court finding that while Detective Inspector's discussion about sentencing and lawyer recommendation was 'unwise' and 'trod on dangerous ground', it did not breach appellant's s 23(1)(b) rights or render his waiver of right to counsel ineffective. Appellant was clearly advised of rights before and after discussion, understood them, and was intelligent and astute. Discussion gave additional option of lawyer but did not confuse appellant about his right to speak to any lawyer regardless of intended plea. No bad faith or intention to deter legal advice. Evidence properly admitted."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is primarily a conviction appeal on admissibility grounds. The Court of Appeal found no impropriety occurred, so did not engage in s 30 balancing. The case also addressed other grounds of appeal (jury directions on standard of proof and immunity witness) unrelated to s 30. High Court judge Edwards J conducted the admissibility ruling; trial judge was Brewer J; appeal judgment by Palmer J.",
+    "processed_date": "2026-07-30T17:21:54.424471",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.61,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:21:54.425542",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "seven",
+          "start_position": 1606,
+          "end_position": 1611,
+          "parsed_value": 7.0,
+          "context": "fe\nimprisonment for the murder and, concurrently, >>>seven<<< years' imprisonment for the kidnapping. 1 On the\n"
+        },
+        {
+          "text": "four",
+          "start_position": 1748,
+          "end_position": 1752,
+          "parsed_value": 4.0,
+          "context": " a minimum period of imprisonment of 19 years and >>>four<<< months\nand Mr Te Amo was given 19 years. A third "
+        },
+        {
+          "text": "one",
+          "start_position": 4387,
+          "end_position": 4390,
+          "parsed_value": 1.0,
+          "context": "ought\ncould assist him and wrote down the name of >>>one<<< lawyer on the back of Mr Te\nAmo's DNA form. The D"
+        },
+        {
+          "text": "one",
+          "start_position": 5537,
+          "end_position": 5540,
+          "parsed_value": 1.0,
+          "context": "nd those rights Kerry?\nKT Yeah.\nJM Alright.\nKT Um >>>one<<< of the other Detectives gave me a lawyer.\nJM Righ"
+        },
+        {
+          "text": "one",
+          "start_position": 5877,
+          "end_position": 5880,
+          "parsed_value": 1.0,
+          "context": "d before Edwards J about what he meant in saying “>>>one<<< of the other\nDetectives gave me a lawyer” and “Oh"
+        },
+        {
+          "text": "one",
+          "start_position": 6243,
+          "end_position": 6246,
+          "parsed_value": 1.0,
+          "context": "ceman for a not guilty lawyer instead of a guilty >>>one<<<?\n\nTe Amo v R, [2022] NZCA 122 (2022)\n2022 WL 2167"
+        },
+        {
+          "text": "five",
+          "start_position": 15170,
+          "end_position": 15174,
+          "parsed_value": 5.0,
+          "context": "on. We consider the minimum period, including the >>>five<<< per cent reduction made to reflect\nMr Te Amo's pe"
+        },
+        {
+          "text": "three",
+          "start_position": 15415,
+          "end_position": 15420,
+          "parsed_value": 3.0,
+          "context": " basis that the trial Judge's directions erred in >>>three<<< respects.\nWe deal with them under two headings.\nS"
+        },
+        {
+          "text": "two",
+          "start_position": 15455,
+          "end_position": 15458,
+          "parsed_value": 2.0,
+          "context": " erred in three respects.\nWe deal with them under >>>two<<< headings.\nStandard of proof\n[18]\nEarly in summing"
+        },
+        {
+          "text": "one",
+          "start_position": 15667,
+          "end_position": 15670,
+          "parsed_value": 1.0,
+          "context": " a court of morals. Your task is\nnot an emotional >>>one<<<. You must look at the evidence logically and rati"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

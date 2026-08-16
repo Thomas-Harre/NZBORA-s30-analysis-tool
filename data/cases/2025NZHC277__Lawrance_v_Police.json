@@ -1,0 +1,267 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Lawrance v Police",
+    "year": 2025,
+    "citation": "[2025] NZHC 277",
+    "court": "NZHC",
+    "court_location": "Tauranga",
+    "judge_name": "Blanchard J",
+    "counsel_prosecution": "R Jenson; Pollett Legal Ltd, Tauranga",
+    "counsel_defence": "T J Conder; Holland Beckett, Tauranga"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol (EBA)",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "unknown",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal against conviction following guilty plea; conviction quashed and acquittal substituted"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test (EBT) result showing 868 micrograms per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult a lawyer in private",
+        "quote": "Mr Lawrance submits that this was inconsistent with the right to a lawyer guaranteed by s 23(1)(b) of the New Zealand Bill of Rights Act 1990 (NZBORA)."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Having concluded that there was a breach of the NZBORA, I am satisfied the EBA evidence was improperly obtained."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Having concluded that there was a breach of the NZBORA, I am satisfied the EBA evidence was improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "First, the right in question is important. The right to a lawyer is foundational to a defendant's other rights.",
+      "note": "Court also noted that the EBA procedure sheet shows police are required to ask drivers whether they would like to speak to a lawyer on three occasions, confirming that the right to a lawyer is central to the EBA process working properly"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "neutral",
+      "quote": "While I have found there were other reasonable options available to Constable Redman, I accept that he did not act deliberately, recklessly, or in bad faith. I treat this factor as neutral.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Third, the offence of driving with excess breath alcohol is of course critical to road safety, but the offence is not overly serious when compared to all other possible offences.",
+      "note": "Court acknowledged the offence is critical to road safety but found it not overly serious in comparative terms"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Whether the breach caused prejudice to the defendant",
+        "direction": "neutral",
+        "quote": "The Crown places particular emphasis on the fact that the breach appears not to have caused any prejudice to Mr Lawrance. It submits that Mr Lawrance and Mr Dutch spoke freely despite Constable Redman's presence. This is not one of the matters listed in s 30(3) that the Court may have regard to, but the list is not exhaustive, and I accept it is relevant. However, I cannot be sure that the constable's presence had no impact on the freedom with which Mr Lawrance and Mr Dutch spoke. I cannot rule out the possibility that his presence inhibited the two in some way and thereby materially altered the advice that Mr Lawrance received and his decision-making. Even if I were satisfied that the constable's presence had no impact, I do not regard this factor as being sufficiently significant to change my overall view."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded exclusion was appropriate after weighing factors but did not expressly invoke the language of proportionality or effective and credible justice"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Sungsuwan v R [2005] NZSC 57, [2006] 1 NZLR 730",
+        "case_name": "Sungsuwan v R",
+        "neutral_citation": "[2005] NZSC 57",
+        "court": "NZSC",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Le Page CA297/04, 28 April 2005",
+        "case_name": "R v Le Page",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Merrilees [2009] NZCA 59",
+        "case_name": "R v Merrilees",
+        "neutral_citation": "[2009] NZCA 59",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Police v Kohler [1993] 3 NZLR 129 (CA)",
+        "case_name": "Police v Kohler",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Bevan v Police HC Auckland AP305/93, 7 May 1994",
+        "case_name": "Bevan v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1994
+      }
+    ],
+    "precedent_application": "Court applied Sungsuwan, Le Page and Merrilees to establish the test for miscarriage of justice on appeal following guilty plea. Applied Kohler to establish that the right to consult a lawyer must be exercised in private, with limited exceptions requiring 'a realistic prospect of criminal conduct if the suspect is left unsupervised'.",
+    "specific_reasoning": "Court found that Constable Redman's security concerns about his phone did not meet the Kohler threshold for departing from the right to private consultation. Distinguished from Bevan where defendant was belligerent."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": false,
+        "reason": "Evidence excluded under s 30 following breach of s 23(1)(b) NZBORA right to consult lawyer in private",
+        "quote": "Taking all these matters into account, my conclusion is that the evidence should be excluded."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved appeal against conviction following guilty plea where defendant was not advised of available defence based on NZBORA breach. Police officer remained in vehicle during lawyer consultation due to security concerns about defendant using officer's phone. Court found alternative options were available including defendant using his own phone or officer monitoring from outside vehicle.",
+    "reasoning_summary": "Court found breach of s 23(1)(b) NZBORA right to consult lawyer in private when officer remained in vehicle during phone consultation. Evidence improperly obtained. Under s 30 balancing: right to lawyer is foundational and central to EBA process (favours exclusion); officer did not act deliberately/recklessly (neutral); offence not overly serious compared to other offences (favours exclusion); uncertain whether breach caused prejudice but not sufficiently significant to change outcome (neutral). Evidence excluded. Conviction quashed and acquittal substituted."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with explicit s 30 analysis. Court engaged three s 30(3) factors expressly (a, b, d) and one additional factor (prejudice). Did not expressly invoke proportionality language or effective and credible justice limb but clearly conducted balancing exercise and reached exclusion decision.",
+    "processed_date": "2026-07-30T20:17:22.629810",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.74,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:17:22.630471",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1043,
+          "end_position": 1046,
+          "parsed_value": 2.0,
+          "context": "that defence.\n[2]\nMr Lawrance's defence relies on >>>two<<< arguments that were not explored prior to his ple"
+        },
+        {
+          "text": "two",
+          "start_position": 1392,
+          "end_position": 1395,
+          "parsed_value": 2.0,
+          "context": "nderstood he was\nrequired to travel approximately >>>two<<< hours to Rotorua if he wanted a blood test.”\nFact"
+        },
+        {
+          "text": "two",
+          "start_position": 3004,
+          "end_position": 3007,
+          "parsed_value": 2.0,
+          "context": "a to\nhave a blood test. This is a drive of almost >>>two<<< hours and would have involved him leaving his fat"
+        },
+        {
+          "text": "One",
+          "start_position": 5309,
+          "end_position": 5312,
+          "parsed_value": 1.0,
+          "context": " has been held to imply a number of\nrequirements. >>>One<<< is that the right must be able to be exercised in"
+        },
+        {
+          "text": "three",
+          "start_position": 9341,
+          "end_position": 9346,
+          "parsed_value": 3.0,
+          "context": "s\nwhether they would like to speak to a lawyer on >>>three<<< occasions during the EBA process. This confirms\nt"
+        },
+        {
+          "text": "one",
+          "start_position": 10108,
+          "end_position": 10111,
+          "parsed_value": 1.0,
+          "context": " despite Constable\nRedman's presence. This is not >>>one<<< of the matters listed in s 30(3) that the Court m"
+        },
+        {
+          "text": "two",
+          "start_position": 10440,
+          "end_position": 10443,
+          "parsed_value": 2.0,
+          "context": "t the possibility that his presence inhibited the >>>two<<< in\nsome way and thereby materially altered the ad"
+        },
+        {
+          "text": "three",
+          "start_position": 11618,
+          "end_position": 11623,
+          "parsed_value": 3.0,
+          "context": "Land Transport Act 1998, s 56(1). Maximum penalty >>>three<<< months' imprisonment or a fine not exceeding\n$4,5"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

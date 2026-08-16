@@ -1,0 +1,294 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Dalton v Department of Internal Affairs",
+    "year": 2009,
+    "citation": "HC Christchurch CRI-2009-409-70, 8 July 2009",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Fogarty J",
+    "counsel_prosecution": "C J Boshier; Raymond Donnelly & Co, Christchurch",
+    "counsel_defence": "J R Rapley; White Fox & Jones, Christchurch"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of objectionable material under s 131A Films, Videos, and Publications Classification Act 1993",
+    "offence_categories": [
+      "sexual",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against District Court decision admitting evidence obtained via search warrant"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Objectionable material found on computer hard drive",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - search warrant obtained on deficient affidavit",
+        "quote": "Mr Rapley did not build his case on a breach of s 21 of the New Zealand Bill of Rights Act."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court acknowledged s 21 NZBORA but the defence did not build its case on a breach of that provision; the case was argued on the basis of unfairness under s 30(5)(c)"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "Applying that concept of impropriety as unfairness I find that the affidavit in support of the search warrant was so deficient as to be 'improper' or to put it in another way, it did not meet the standards that a proper affidavit should reach. In my view the sloppiness of the affidavit and the failure to explain the delay render the affidavit unfair and so the consequent warrant was obtained unfairly. On that basis the evidence was improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "Mr Rapley emphasised that this was an offence that was not serious having only a maximum of four years imprisonment and that it involved the invasion of a private property.",
+      "note": "Defence argued invasion of private property; court acknowledged this but did not characterise it as highly serious"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_admission",
+      "quote": "Ms Bouchier for the Crown submitted that the sloppy character of the affidavit and the failure to explain the delay should be regarded as a 'low level' of impropriety inasmuch as it was not deliberate, reckless, or done in bad faith. See s 30(3)(b)... I agree with Ms Boshier's submissions that in context it was a low level of impropriety or of unfairness.",
+      "note": "Court accepted Crown submission that impropriety was low level, not deliberate, reckless or in bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I think this is quite a serious offence. Certainly sufficiently serious to engage the public interest of the need for an effective and credible system of justice to apprehend persons who support an international demand for the sexual exploitation of young people by downloading such material in their private homes. The very offending takes advantage of home privacy to the social disadvantage of such exploited young children who may well suffer lasting effects crippling their ability to grow up as normal adults able to enter long term trusting intimate relationships.",
+      "note": "Court rejected defence argument that offence was not serious despite maximum of 4 years imprisonment"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Likelihood that evidence would still be present despite delay - nature of computer storage and deletion",
+        "direction": "favours_admission",
+        "quote": "I think the issuing officer reading such applications will take into account as judicial notice of the reality that persons with home computers do not change them at short intervals, and that it is well known that simply deleting objectionable material to the waste bin does not erase the material from the hard disk... Against those considerations I think there was every reason to believe that the material would still be on the premises a year later."
+      },
+      {
+        "description": "Nature of the offence - not based on propensity but on possession of material likely to remain on hard drive",
+        "direction": "favours_admission",
+        "quote": "It needs to be kept in mind that it was not a propensity argument that justified the warrant. It was not a case, for example, of suggesting that because X had been found to have grown cannabis on the property a year before one could reasonably believe there could be cannabis growing on the property a year later. Given the nature of the site and the availability of files of the Internet account holder to be accessed by members of the site in January 2006 there was no basis for thinking that that was merely because there was an accidental download."
+      },
+      {
+        "description": "Delay was inconsequential in the particular circumstances",
+        "direction": "favours_admission",
+        "quote": "Certainly, a one year delay raises a question and calls for analysis. But on the particular facts of this case I think it is inconsequential. The unfairness of the application was the absence of an explanation for the delay."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Low level of impropriety or unfairness",
+      "quote": "I agree with Ms Boshier's submissions that in context it was a low level of impropriety or of unfairness."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In my view exclusion of this evidence would have been disproportionate to the unfairness of the lack of notice and explanation for the delay, once account is taken of the need for an effective and credible system of justice."
+    },
+    "note": "Court explicitly engaged in balancing exercise under s 30(2)(b), unlike District Court which found no impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] 3NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Coombs [1985] 1 NZLR 318 (CA)",
+        "case_name": "R v Coombs",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1985
+      },
+      {
+        "verbatim": "R v Smith (Malcolm) [2000] 3 NZLR 656 (CA)",
+        "case_name": "R v Smith (Malcolm)",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      }
+    ],
+    "precedent_application": "Court applied R v Williams guidance on delay and the requirement to explain delay in search warrant applications. Court noted Williams was decided before s 30 Evidence Act came into force but was written in light of it. Court applied Williams direction that 'Applicants must explain any delay in applying for a warrant' and found this had not been followed.",
+    "specific_reasoning": "The court distinguished its approach from the District Court by finding that while Williams principles remain relevant in assessing breach of s 21 NZBORA, the admissibility question must now be determined under s 30 Evidence Act. The court noted Williams guidance on balancing exercise should assist trial judges in determining weight and relevance of statutory factors, and that evidence obtained improperly other than through NZBORA breach may be more likely to be admitted."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Objectionable material found on computer",
+        "admissible": true,
+        "reason": "Although evidence was improperly obtained due to deficient search warrant affidavit, exclusion would be disproportionate to the low-level impropriety when balanced against need for effective and credible system of justice given seriousness of offence",
+        "quote": "In my view exclusion of this evidence would have been disproportionate to the unfairness of the lack of notice and explanation for the delay, once account is taken of the need for an effective and credible system of justice. As a result Judge Kellar's admission of the evidence is correct."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a one-year delay between obtaining information about suspected offending and applying for search warrant. The affidavit contained a typographical error stating 2007 instead of 2006, and failed to explain the delay. The High Court disagreed with the District Court's finding that evidence was not improperly obtained, but reached the same result on admissibility through the s 30(2)(b) balancing exercise. The case involved child exploitation material accessed via KaZaA file-sharing application.",
+    "reasoning_summary": "The High Court found the District Court erred in finding no impropriety, holding that the deficient affidavit and unexplained delay rendered the warrant unfair and the evidence improperly obtained under s 30(5)(c). However, applying the s 30(2)(b) balancing test, the court found exclusion would be disproportionate because: (1) the impropriety was low-level, not deliberate, reckless or in bad faith; (2) the offence was serious despite maximum 4-year sentence, involving exploitation of children; (3) the delay was inconsequential given the nature of computer storage - material was likely to remain on hard drive; (4) the need for an effective and credible system of justice to combat child exploitation material weighed in favour of admission. Appeal dismissed, conviction and sentence upheld."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with explicit s 30 analysis. Court expressly found impropriety (unlike District Court) but admitted evidence through balancing exercise. All key factors clearly identified and quoted. The court's treatment of delay as inconsequential in the particular circumstances is a notable feature of the reasoning.",
+    "processed_date": "2026-07-30T11:24:41.559653",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.84,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Christchurch CRI-2009-409-70, 8 July 2009'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:24:41.560447",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1124,
+          "end_position": 1127,
+          "parsed_value": 1.0,
+          "context": "ce; principal ground of\nappeal was that there was >>>one<<< year delay between obtaining information and appl"
+        },
+        {
+          "text": "nine",
+          "start_position": 4633,
+          "end_position": 4637,
+          "parsed_value": 9.0,
+          "context": "ed\non the same day at 1737.48, a call duration of >>>nine<<< hours, 39 minutes and two seconds using that same"
+        },
+        {
+          "text": "two",
+          "start_position": 4660,
+          "end_position": 4663,
+          "parsed_value": 2.0,
+          "context": "48, a call duration of nine hours, 39 minutes and >>>two<<< seconds using that same\nlandline number. The warr"
+        },
+        {
+          "text": "one",
+          "start_position": 5726,
+          "end_position": 5729,
+          "parsed_value": 1.0,
+          "context": "January 2006 and applying for the warrant exactly >>>one<<< year later in January 2007. The\nCourt of Appeal i"
+        },
+        {
+          "text": "four",
+          "start_position": 7392,
+          "end_position": 7396,
+          "parsed_value": 4.0,
+          "context": "ading of Ms Wilson's\naffidavit as a whole reveals >>>four<<< general matters: First that on 19 January 2006 an"
+        },
+        {
+          "text": "one",
+          "start_position": 8343,
+          "end_position": 8346,
+          "parsed_value": 1.0,
+          "context": "ause to suspect commission of an\noffence inclines >>>one<<< to the view the issuing officer may have adopted "
+        },
+        {
+          "text": "one",
+          "start_position": 20206,
+          "end_position": 20209,
+          "parsed_value": 1.0,
+          "context": "rt. He emphasised that there was evidence of only >>>one<<< period of access to the KaZaA.\n[25]\nIt is an offe"
+        },
+        {
+          "text": "one",
+          "start_position": 20514,
+          "end_position": 20517,
+          "parsed_value": 1.0,
+          "context": "somebody at that date, that somebody likely being >>>one<<< or more of the residents at that\naddress includin"
+        },
+        {
+          "text": "one",
+          "start_position": 21153,
+          "end_position": 21156,
+          "parsed_value": 1.0,
+          "context": "have grown cannabis on the property\na year before >>>one<<< could reasonably believe there could be cannabis "
+        },
+        {
+          "text": "one",
+          "start_position": 22321,
+          "end_position": 22324,
+          "parsed_value": 1.0,
+          "context": "y Mr Rapley's principal argument was based on the >>>one<<< year delay and the\nsloppy presentation of the war"
+        },
+        {
+          "text": "one",
+          "start_position": 22393,
+          "end_position": 22396,
+          "parsed_value": 1.0,
+          "context": "\nsloppy presentation of the warrant. Certainly, a >>>one<<< year delay raises a question and calls for analys"
+        },
+        {
+          "text": "four",
+          "start_position": 22848,
+          "end_position": 22852,
+          "parsed_value": 4.0,
+          "context": "nce that was not serious\nhaving only a maximum of >>>four<<< years imprisonment and that it involved the invas"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

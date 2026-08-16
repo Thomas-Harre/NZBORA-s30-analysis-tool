@@ -1,0 +1,229 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Neho v R",
+    "year": 2017,
+    "citation": "[2017] NZCA 324",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Mander J (Clifford J, Lang J concurring)",
+    "counsel_prosecution": "J C Pike QC; Crown Law Office, Wellington",
+    "counsel_defence": "D A Ewen"
+  },
+  "charges_context": {
+    "nature_of_charges": "Offering to supply methamphetamine and cannabis, and theft of a motor vehicle",
+    "offence_categories": [
+      "drugs",
+      "property"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court decision by Judge Tompkins admitting evidence obtained under s 117 Search and Surveillance Act 2012"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence from garage search and text messages from cellphone",
+    "evidence_categories": [
+      "digital_electronic",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search - unlawful entry to premises",
+        "quote": "The Judge proceeded on the basis the police's entry was unlawful and constituted an unreasonable search in breach of s 21 of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Unlawful entry constituting unreasonable search in breach of s 21 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The evidence obtained from the subsequent execution of the search warrant, including the text information from the phone, was considered to be tainted by that breach and deemed to have been improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court of Appeal did not expressly discuss the importance of the s 21 right or seriousness of intrusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "Judge Tompkins would appear to have accepted the police had acted on credible information; could in the circumstances conceivably have entered the property and conducted a warrantless search pursuant to s 8 of the Act; had not acted in bad faith; and that the reason for their chosen course of action rested partly on safety concerns.",
+      "note": "Court found no bad faith and noted police acted on credible information with safety concerns; also noted 'the police's actions involved limited illegality'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The information on the cellphone was critical to proof of the drug charges which were serious, carrying a maximum sentence of life imprisonment.",
+      "note": "Evidence described as critical to proof of charges"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The information on the cellphone was critical to proof of the drug charges which were serious, carrying a maximum sentence of life imprisonment.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As referenced by Judge Tompkins in his decision, because of the need to act urgently on the basis of the informant information, the police may well have been able to execute a warrantless search under s 8 of the Act.",
+      "note": "Court noted police could have used s 8 warrantless search power"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the reason for their chosen course of action rested partly on safety concerns... We do not consider the way the evidence unfolded about the presence of the dog handler gives rise to any inference of a lack of candour, or of any 'dissembling' on the part of the senior officer in explaining the police's actions. Clearly, Judge Tompkins, who heard and saw the witnesses give evidence, did not draw that conclusion, and, again, we would not demur from that conclusion. The fact that a dog handler was called to the scene, rather than detracting from the validity of the police's safety concerns, is consistent and supportive of the senior officer's evidence about that issue.",
+      "note": "Court accepted police had legitimate safety concerns"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Judge noted the police had been motivated by a sense of urgency, and that in acting in the way they did had sought to balance that need with the desirability of obtaining a warrant in order to enter private property.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Privacy interests of appellant unclear - not an occupier",
+        "direction": "favours_admission",
+        "quote": "It appears Mr Neho himself was not an occupier of the premises. His connection with the property was described in evidence as resting on some 'arrangements' with an actual occupant of the address. Those arrangements were not clarified before the Court. It is therefore unclear what privacy interests he was asserting, if any, in relation to the garage."
+      },
+      {
+        "description": "Short period between improper entry and lawful warrant being obtained",
+        "direction": "favours_admission",
+        "quote": "Further, it was only a short period of time after the purported use of the s 117 power that a warrant was actually granted. As the Crown observed in its submissions, but for the decision to have the tasked constable attend the crime scene for a short period, the entry would have been lawful."
+      },
+      {
+        "description": "No evidence from affected persons",
+        "direction": "favours_admission",
+        "quote": "neither Mr Neho, nor any other person associated with the address gave evidence regarding the exercise of the s 117 powers or the subsequent execution of the search warrant. There was therefore no evidence before the Court from any allegedly affected person."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Limited illegality",
+      "quote": "It follows that the police's actions involved limited illegality."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court affirmed District Court's conclusion that exclusion would be disproportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [],
+    "precedent_application": "No precedents cited in the judgment",
+    "specific_reasoning": "Court applied orthodox s 30 analysis without citing specific precedents"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from search warrant execution including cellphone text messages",
+        "admissible": true,
+        "reason": "Exclusion would not be proportionate response to impropriety - police acted without bad faith, on credible information, with safety concerns, urgency present, evidence critical to serious charges, limited illegality, alternative lawful powers available",
+        "quote": "We agree that excluding the evidence would not be a proportionate response, and that it was rightly admitted."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved misuse of s 117 Search and Surveillance Act 2012 power to secure premises before warrant application made. Court noted potential for misuse of s 117 but found this was not such a case. Appellant challenged police officer's statement 'police, search warrant' upon entry as evidence of bad faith, which was rejected. Court emphasized importance of 'about to be made' requirement in s 117.",
+    "reasoning_summary": "Court of Appeal dismissed appeal from District Court admission ruling. Found no bad faith by police despite incorrect invocation of s 117 power. Police acted on credible information with legitimate safety and urgency concerns. Alternative lawful powers (s 8) were available. Evidence critical to serious charges. Limited illegality - warrant obtained shortly after entry. Appellant's privacy interests unclear as not occupier. Multiple factors favoured admission; exclusion would be disproportionate."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "High confidence extraction. Court clearly engaged multiple s 30(3) factors and provided detailed reasoning. Did not expressly invoke 'effective and credible system of justice' limb of s 30(2)(b). Factor (a) on importance of right and seriousness of intrusion not expressly discussed despite s 21 breach being found.",
+    "processed_date": "2026-07-30T15:10:25.933560",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.83,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:10:25.934487",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 3679,
+          "end_position": 3682,
+          "parsed_value": 2.0,
+          "context": "r determined that he needed the constable and the >>>two<<<\nother officers in his squad to safely secure the "
+        },
+        {
+          "text": "four",
+          "start_position": 3749,
+          "end_position": 3753,
+          "parsed_value": 4.0,
+          "context": "n his squad to safely secure the address.\n[4]\nThe >>>four<<< officers arrived at the premises at around 1.50 p"
+        },
+        {
+          "text": "one",
+          "start_position": 8554,
+          "end_position": 8557,
+          "parsed_value": 1.0,
+          "context": "]\nThe application for leave to appeal is a proper >>>one<<<. The admissibility of the evidence is of critical"
+        },
+        {
+          "text": "two",
+          "start_position": 9805,
+          "end_position": 9808,
+          "parsed_value": 2.0,
+          "context": "e point on his appeal. In any event, we note that >>>two<<< police officers, both of whom\nwere members of the"
+        },
+        {
+          "text": "one",
+          "start_position": 13288,
+          "end_position": 13291,
+          "parsed_value": 1.0,
+          "context": "ess on a voir dire is not an entirely\ncomfortable >>>one<<<.\n[23]\nNevertheless, Mr Ewen submitted the rationa"
+        },
+        {
+          "text": "three",
+          "start_position": 14717,
+          "end_position": 14722,
+          "parsed_value": 3.0,
+          "context": "t to be rejected. As events transpired there were >>>three<<<\noccupants located at the address, and Mr Neho's r"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

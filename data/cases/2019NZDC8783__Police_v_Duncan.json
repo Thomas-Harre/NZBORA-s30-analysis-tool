@@ -1,0 +1,351 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Duncan",
+    "year": 2019,
+    "citation": "[2019] NZDC 8783",
+    "court": "NZDC",
+    "court_location": "Porirua",
+    "judge_name": "Judge W K Hastings",
+    "counsel_prosecution": "Sgt P Macky",
+    "counsel_defence": "V C Nisbet"
+  },
+  "charges_context": {
+    "nature_of_charges": "Failing to remain stopped for enforcement officer; driving with excess blood alcohol (198mg per 100ml blood)",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Application at end of prosecution case - no case to answer submission"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential blood test result showing 198 milligrams of alcohol per 100 millilitres of blood",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay and in private",
+        "quote": "I find that the defendant's right to consult a lawyer in private has been breached."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breach of s 23(1)(b) NZBORA right to consult lawyer in private, supplemented by Chief Justice's Practice Note on Police Questioning"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "I have found that the evidence was improperly obtained because it was obtained unfairly in breach of the right to consult a lawyer in private.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "In terms of s 30(3)(a), the right breached is therefore important. I would assess the seriousness of the intrusion into the right to be moderate. It would have been worse if the police officer had been in the room during the consultation (Kohler), but it would have been much better if the door had been closed and the officers, or anyone else, were not in a position to hear the defendant talking.",
+      "note": "Court found right important based on Court of Appeal statement that right to consult lawyer carries 'traditional and necessary' confidentiality"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "With respect to s 30(3)(b), there is little if any evidence that the impropriety was deliberate or done in bad faith. The officers said that the defendant became less compliant than he was at the beginning of the encounter, and [Constable 2] said he was fed up with being verbally abused. The door was left open, but it was more likely to have been the result of inadvertence or the officers wanting to get some relief from the situation.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "With respect to s 30(3)(c), the improperly obtained evidence is the evidential blood reading, which forms the basis of the charge of driving with excess blood alcohol. The reading resulting from the procedure was 198 milligrams of alcohol per 100 millilitres of blood, well over twice the legal limit.",
+      "note": "High quality evidence showing significant breach of legal limit"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In terms of s 30(3)(d), it is a serious offence.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Turning to s 30(3)(e), there were other techniques available. The most obvious would have been to shut the door. Another technique is the one used in Tamatea, a landline in a soundproof booth with a light on the outside to indicate when the call is finished.",
+      "note": "Court emphasized ease with which breach could have been avoided"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "In terms of s 30(3)(f), there do not seem to me to be alternative remedies to exclusion of the evidence that would provide adequate redress to the defendant.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Turning to s 30(3)(g), both officers made a point about having to check on the defendant because of the duty of care they owed him. I accept that they owed him a duty of care, but there was very little he could do to himself or others while he was handcuffed and while the door was open. Leaving the door open was not necessary to avoid 'apprehended physical danger to the police or others' in these circumstances.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was some urgency in terms of s 30(3)(h) in obtaining a blood reading because it was likely that the reading would decline the further in time from the offending the blood was taken, but this was not a case in which urgency featured; there was no evidence that the officers did anything to hurry the procedure along or that they were motivated by urgency in leaving the door open.",
+      "note": "Court acknowledged inherent urgency in blood alcohol testing but found it did not feature in this case"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Ease with which the intrusion could have been avoided",
+        "direction": "favours_exclusion",
+        "quote": "In this case, while I have assessed the impropriety to be moderate, the right intruded upon is significant, and the ease with which the intrusion could have been avoided is obvious."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Moderate impropriety but significant right breached, easily avoidable",
+      "quote": "In this case, while I have assessed the impropriety to be moderate, the right intruded upon is significant, and the ease with which the intrusion could have been avoided is obvious. I must give appropriate weight to the impropriety and take proper account of the need for an effective system of justice."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "An effective system of justice requires drink drivers to be apprehended, but it also requires that defendants are able to consult their lawyers in private. The Court of Appeal has said that there is considerable public interest in maintaining compliance with the Chief Justice's Practice Note. Having found this 'traditional and necessary' right to have been breached, to my mind exclusion is proportionate to this impropriety. Exclusion also takes proper account of the need for an effective and credible system of justice because the justice system's credibility depends, in significant measure, on compliance with the Practice Note."
+    },
+    "note": "Court balanced need to apprehend drink drivers against need to maintain compliance with Practice Note and protect lawyer-client confidentiality"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Hennessey [2009] NZCA 363 at [30]",
+        "case_name": "R v Hennessey",
+        "neutral_citation": "[2009] NZCA 363",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Police v Kohler [1993] 3 NZLR 129 at 132",
+        "case_name": "Police v Kohler",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Robertson v Police, AP 366/92, High Court Auckland, 22 February 1993",
+        "case_name": "Robertson v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1993
+      },
+      {
+        "verbatim": "Tamatea v Police A 135/00, High Court Auckland, 9 November 2000",
+        "case_name": "Tamatea v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2000
+      },
+      {
+        "verbatim": "R v Mallinson (1992) 8 CRNZ 707 at 709",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1992
+      }
+    ],
+    "precedent_application": "Court applied Robertson test: whether a reasonable person would conclude privacy had been afforded. Distinguished Kohler (officer in same room - breach) and Tamatea (soundproof booth - no breach). Found this case similar to Robertson where officer was in position to overhear conversation.",
+    "specific_reasoning": "Court adopted Robertson's objective reasonable person test rather than subjective test. Applied test to prosecution evidence only as defendant did not give evidence. Found that like Robertson, officers were in position to hear defendant speaking even if they did not intend to listen, and reasonable person could not conclude privacy was afforded with open door and speaker phone."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential blood test result",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety - breach of right to consult lawyer in private",
+        "quote": "Evidence of the result of the evidential blood test is therefore excluded, there is no case for the defence to answer, and the charge of driving with excess blood alcohol is dismissed."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Defendant was handcuffed during consultation with lawyer on speaker phone. Holding cell door left open. Officers could distinguish male from female voice from 2-6 metres away. Court found reasonable person in defendant's position could not have known who might come along corridor during conversation. Charge of failing to remain stopped also dismissed but on different grounds (no actus reus - car bunny hop caused by officer removing keys, not defendant's action).",
+    "reasoning_summary": "Court found breach of s 23(1)(b) NZBORA right to consult lawyer in private where holding cell door left open, defendant handcuffed, and officers able to hear conversation on speaker phone from outside watch house. Applied Robertson reasonable person test. Found impropriety moderate but right important and breach easily avoidable. Exclusion proportionate because justice system's credibility depends on compliance with Practice Note protecting lawyer-client confidentiality. Blood alcohol evidence excluded, charge dismissed."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and detailed judgment with explicit s 30 analysis. All factors engaged and directions clearly stated. Court applied established precedents and provided thorough reasoning for exclusion.",
+    "processed_date": "2026-07-30T19:12:30.640769",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.99,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:12:30.641563",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1689,
+          "end_position": 1692,
+          "parsed_value": 2.0,
+          "context": " his lawyer.\nThe evidence\n[3]\nThe Police produced >>>two<<< witnesses, [Constable 1] and [Constable 2]. Both "
+        },
+        {
+          "text": "one",
+          "start_position": 4423,
+          "end_position": 4426,
+          "parsed_value": 1.0,
+          "context": " him against the side of the vehicle, and applied\n>>>one<<< handcuff to his wrist at a time. He said [Mr Dunc"
+        },
+        {
+          "text": "two",
+          "start_position": 6249,
+          "end_position": 6252,
+          "parsed_value": 2.0,
+          "context": "rom the holding cell to the watch house was about >>>two<<< metres.\n\nPolice v Duncan, [2019] NZDC 8783 (2019)"
+        },
+        {
+          "text": "five",
+          "start_position": 8694,
+          "end_position": 8698,
+          "parsed_value": 5.0,
+          "context": "female from his position “outside the cell, maybe >>>five<<< or six metres\naway.” He said the phone was on spe"
+        },
+        {
+          "text": "six",
+          "start_position": 8702,
+          "end_position": 8705,
+          "parsed_value": 6.0,
+          "context": "rom his position “outside the cell, maybe five or >>>six<<< metres\naway.” He said the phone was on speaker. H"
+        },
+        {
+          "text": "three",
+          "start_position": 8916,
+          "end_position": 8921,
+          "parsed_value": 3.0,
+          "context": "her he felt unsafe with her and [Constable 2], so >>>three<<< other officers\ntook turns “supervising the proced"
+        },
+        {
+          "text": "one",
+          "start_position": 10006,
+          "end_position": 10009,
+          "parsed_value": 1.0,
+          "context": "ence has\nbeen improperly obtained. The breach, if >>>one<<< exists, must be taken into account by the judge, "
+        },
+        {
+          "text": "ten",
+          "start_position": 11525,
+          "end_position": 11528,
+          "parsed_value": 10.0,
+          "context": "e underwent an evidential breath test.\nDuring the >>>ten<<<-minute period relevant to the giving of a blood s"
+        },
+        {
+          "text": "ten",
+          "start_position": 11865,
+          "end_position": 11868,
+          "parsed_value": 10.0,
+          "context": "cer was seated at a desk. The defendant was about >>>ten<<< feet, or three metres, away from the\nseated offic"
+        },
+        {
+          "text": "three",
+          "start_position": 11878,
+          "end_position": 11883,
+          "parsed_value": 3.0,
+          "context": "d at a desk. The defendant was about ten feet, or >>>three<<< metres, away from the\nseated officer. Each had hi"
+        },
+        {
+          "text": "ten",
+          "start_position": 12958,
+          "end_position": 12961,
+          "parsed_value": 10.0,
+          "context": "same room, and that\nthe distance between them was >>>ten<<< feet, “[I]t is significant that the officer was i"
+        },
+        {
+          "text": "one",
+          "start_position": 13374,
+          "end_position": 13377,
+          "parsed_value": 1.0,
+          "context": "d dismissed\nthe charge.\n[20]\nIn Tamatea v Police, >>>one<<< of the grounds of appeal was whether the defendan"
+        },
+        {
+          "text": "two",
+          "start_position": 15400,
+          "end_position": 15403,
+          "parsed_value": 2.0,
+          "context": "Duncan]'s case,\nlike Robertson, is in between the >>>two<<<. It is therefore necessary to apply the test set "
+        },
+        {
+          "text": "two",
+          "start_position": 17305,
+          "end_position": 17308,
+          "parsed_value": 2.0,
+          "context": "ble 1] said the distance to the watch house about >>>two<<< metres. [Constable 2] said he could\nhear that [Mr"
+        },
+        {
+          "text": "five",
+          "start_position": 17453,
+          "end_position": 17457,
+          "parsed_value": 5.0,
+          "context": "ore not his male lawyer, “outside the cell,\nmaybe >>>five<<< or six metres away.” Although [Constable 2] said "
+        },
+        {
+          "text": "six",
+          "start_position": 17461,
+          "end_position": 17464,
+          "parsed_value": 6.0,
+          "context": "his male lawyer, “outside the cell,\nmaybe five or >>>six<<< metres away.” Although [Constable 2] said he did "
+        },
+        {
+          "text": "two",
+          "start_position": 18372,
+          "end_position": 18375,
+          "parsed_value": 2.0,
+          "context": "ar that [Mr Duncan] was speaking to a female from >>>two<<<\nto six metres away, and therefore in a position t"
+        },
+        {
+          "text": "six",
+          "start_position": 18379,
+          "end_position": 18382,
+          "parsed_value": 6.0,
+          "context": " [Mr Duncan] was speaking to a female from two\nto >>>six<<< metres away, and therefore in a position to hear "
+        },
+        {
+          "text": "one",
+          "start_position": 19147,
+          "end_position": 19150,
+          "parsed_value": 1.0,
+          "context": "for anyone to hear the conversation, particularly >>>one<<< on speaker phone, thereby\naffording the conversat"
+        },
+        {
+          "text": "one",
+          "start_position": 22669,
+          "end_position": 22672,
+          "parsed_value": 1.0,
+          "context": "e been to shut the door. Another technique is the >>>one<<<\nused in Tamatea, a landline in a soundproof booth"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

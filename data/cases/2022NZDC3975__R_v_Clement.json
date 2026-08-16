@@ -1,0 +1,346 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Clement",
+    "year": 2022,
+    "citation": "[2022] NZDC 3975",
+    "court": "NZDC",
+    "court_location": "Christchurch",
+    "judge_name": "Judge R E Neave",
+    "counsel_prosecution": "A Harvey",
+    "counsel_defence": "N Pointer"
+  },
+  "charges_context": {
+    "nature_of_charges": "Importation and attempted importation of Class B and C controlled drugs (MDMA and ketamine), possession of Class B and C controlled drugs, and offering to supply Class A, B and C drugs",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Application to exclude evidence under s 30 Evidence Act 2006 and application for discharge under s 147 Criminal Procedure Act"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Drugs and drug paraphernalia found during search of defendant's bedroom, evidence of drug dealing",
+    "evidence_categories": [
+      "drugs_physical",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - search of residential address pursuant to invalid warrant",
+        "quote": "the right breached by the impropriety in this case is an extremely important right. It is one of the most fundamental rights supported by the New Zealand Bill of Rights Act 1990 ('NZBORA') in that it was a search of a residential address where there is the highest level of expectation of privacy."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breach of one of the most fundamental rights under NZBORA involving search of residential address with highest level of expectation of privacy"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "It therefore follows from that conclusion that the warrant should not have been issued, and the warrant executed was invalid. Having made the determination that the warrant is invalid any evidence thus obtained on the search was illegally obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "the right breached by the impropriety in this case is an extremely important right. It is one of the most fundamental rights supported by the New Zealand Bill of Rights Act 1990 ('NZBORA') in that it was a search of a residential address where there is the highest level of expectation of privacy. Furthermore it is an extremely serious intrusion on that right",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "I do not believe there is any suggestion, and nor does Ms Pointer argue to the contrary, that there is any element of bad faith. Whilst there was material that could have been placed before the issuing officer and the fact that the evidence was insufficient I do not think there can be any doubt that the belief held was genuine albeit unjustified. Furthermore it persuaded the issuing officer so it may be said that it was a view on which reasonable minds might differ. Furthermore the officer attempted to do the correct thing by the obtaining of a warrant. In those circumstances it seems to me there can be no suggestion of bad faith or even recklessness",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "as for the evidence obtained it was high quality. It directly implicated the defendant in the importations as well as identifying other offending",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the charges on any view of it are serious. The defendant is facing charges of importation of Class B drugs for which the maximum penalty is fourteen years in addition there are charges of offering to supply a Class A drug which carries with it a maximum of life imprisonment. Even if one looks at the likely penalty imposed rather than simply the maximum penalty it is clear that a term of imprisonment numbered in years could easily be expected in the event of a plea or guilty finding",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "there were no other investigatory search tools available",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": "sentencing discount, civil suit for damages",
+      "quote": "there are no alternative remedies to exclusion. If the evidence were admitted and the defendant convicted it would seem to me to be open to the sentencing judge to record the unlawfulness as a discount on sentencing but other than that there is no realistic remedy. It could be argued that there is the prospect of a civil suit but one is bound to pose the rhetorical question when was the last time one ever saw a person in the position of the defendant receiving an award of damages in such a case? In any event that is an expensive exercise likely to be out of the reach of most people. In my view if the evidence is admitted there is no realistic recompense for the breach of the defendant's rights",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "furthermore there was no specific urgency in this case and indeed the search occurred some months after the alleged offending",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Officers acted in good faith believing they were acting lawfully",
+      "quote": "While the evidence to obtain the warrant was inadequate it was clearly presented in good faith and indeed persuaded an issuing officer at first instance. At all times the officers therefore thought they were acting in a lawful fashion once they carried out the search of Mr Clement's premises."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded that admission would be a proportionate response to the impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA) at [208] — [225]",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v T [2008] NZCA 99, at para [9]",
+        "case_name": "R v T",
+        "neutral_citation": "[2008] NZCA 99",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Williams [2007] 23 CRNZ 1, at para [213]",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "R v T applied for the principle that courts must not engage in nit-picking exercises and that where application provides evidence with reasonable specificity and is not misleading, there will be little scope for successful challenge. R v Williams cited for the standard of reasonable grounds for belief requiring objective and credible basis.",
+    "specific_reasoning": "Court noted guidance from R v Williams on best practice for search warrant applications and applied R v T's principle that fundamental requirement is evidence affording reasonable grounds to believe evidence is at stated location"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All evidence obtained from search of defendant's premises",
+        "admissible": true,
+        "reason": "Although warrant was invalid and evidence improperly obtained, balancing exercise under s 30 favoured admission as proportionate response to impropriety given good faith of officers, high quality of evidence, seriousness of charges, and lack of alternative investigatory techniques",
+        "quote": "Taking all of those factors into account I am satisfied that it is appropriate to admit the evidence. It would be a proportionate response to the impropriety."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved search warrant obtained under Customs and Excise Act 2018 s 225 requiring higher standard of 'reasonable grounds to believe' rather than 'reasonable grounds to suspect'. Court found evidence insufficient to meet this higher threshold but admitted evidence nonetheless after s 30 balancing. Also involved application for discharge under s 147 Criminal Procedure Act on one charge which was dismissed.",
+    "reasoning_summary": "Judge found warrant should not have been issued as evidence only established suspicion, not reasonable grounds to believe. However, conducted s 30 balancing and found admission proportionate given: (1) officers acted in good faith and persuaded issuing officer; (2) high quality evidence directly implicating defendant; (3) serious charges with potential imprisonment of years; (4) no alternative investigatory techniques; (5) no realistic alternative remedies. These factors outweighed the serious breach of fundamental privacy rights in residential search and lack of urgency."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed s 30 analysis. Judge explicitly worked through factors and reached clear conclusion to admit despite finding warrant invalid. All key factors engaged and directions clearly stated.",
+    "processed_date": "2026-07-30T17:31:29.723641",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.85,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:31:29.724082",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1979,
+          "end_position": 1982,
+          "parsed_value": 2.0,
+          "context": " have now been withdrawn.\n[7]\nThe defendant faces >>>two<<< charges of importing or attempting to import drug"
+        },
+        {
+          "text": "twelve",
+          "start_position": 4477,
+          "end_position": 4483,
+          "parsed_value": 12.0,
+          "context": " B controlled drug\nMDMA\n[9]\nIn addition there are >>>twelve<<< charges of offering to supply Class A, B and C dr"
+        },
+        {
+          "text": "two",
+          "start_position": 9685,
+          "end_position": 9688,
+          "parsed_value": 2.0,
+          "context": " to collect card was left at the address;\n(iv)\non >>>two<<< occasions it is alleged the defendant and his co-"
+        },
+        {
+          "text": "one",
+          "start_position": 9901,
+          "end_position": 9904,
+          "parsed_value": 1.0,
+          "context": "he\nparcel. [Person A] was transported on at least >>>one<<< occasion by the defendant's car and\nit seems that"
+        },
+        {
+          "text": "one",
+          "start_position": 10746,
+          "end_position": 10749,
+          "parsed_value": 1.0,
+          "context": "llphone tower in Greers Road to Fendalton Road at\n>>>one<<< end and Maidstone Road at the other. This area in"
+        },
+        {
+          "text": "two",
+          "start_position": 12475,
+          "end_position": 12478,
+          "parsed_value": 2.0,
+          "context": "[person A] to the\ndepot to collect the package on >>>two<<< occasions.\nb.\n[Person A] told NZ Post that the pa"
+        },
+        {
+          "text": "two",
+          "start_position": 12943,
+          "end_position": 12946,
+          "parsed_value": 2.0,
+          "context": "together in 2015 as having\nbeen flatmates.\ne.\nThe >>>two<<< cell phone numbers that were used as the consigne"
+        },
+        {
+          "text": "two",
+          "start_position": 14024,
+          "end_position": 14027,
+          "parsed_value": 2.0,
+          "context": "[person A] to\nthe depot to collect the package on >>>two<<< occasions — It can only be\nestablished that his v"
+        },
+        {
+          "text": "one",
+          "start_position": 15032,
+          "end_position": 15035,
+          "parsed_value": 1.0,
+          "context": "ing other occupants in the\nvehicle. At that time, >>>one<<< of [person A]'s flatmates, [person B], was being\n"
+        },
+        {
+          "text": "three",
+          "start_position": 15238,
+          "end_position": 15243,
+          "parsed_value": 3.0,
+          "context": "eft at the property in relation to the package\non >>>three<<< occasions. [Person B] has prior history of drug o"
+        },
+        {
+          "text": "five",
+          "start_position": 15971,
+          "end_position": 15975,
+          "parsed_value": 5.0,
+          "context": " flatmates — Information that they were flatmates >>>five<<< years prior\ncannot be relied on to support the in"
+        },
+        {
+          "text": "two",
+          "start_position": 16175,
+          "end_position": 16178,
+          "parsed_value": 2.0,
+          "context": "g the\npackage for his flatmate in the car.\ne.\nThe >>>two<<< cell phone numbers that were used as the consigne"
+        },
+        {
+          "text": "one",
+          "start_position": 18540,
+          "end_position": 18543,
+          "parsed_value": 1.0,
+          "context": " reached the officer. It seems there was at least >>>one<<< intermediary between the\nperson who noted the com"
+        },
+        {
+          "text": "one",
+          "start_position": 20013,
+          "end_position": 20016,
+          "parsed_value": 1.0,
+          "context": " this case is an extremely important right. It\nis >>>one<<< of the most fundamental rights supported by the N"
+        },
+        {
+          "text": "fourteen",
+          "start_position": 21264,
+          "end_position": 21272,
+          "parsed_value": 14.0,
+          "context": "of Class B drugs for which the maximum penalty is >>>fourteen<<< years in\naddition there are charges of offering t"
+        },
+        {
+          "text": "one",
+          "start_position": 21408,
+          "end_position": 21411,
+          "parsed_value": 1.0,
+          "context": "s with it a\nmaximum of life imprisonment. Even if >>>one<<< looks at the likely penalty imposed rather\nthan s"
+        },
+        {
+          "text": "one",
+          "start_position": 22027,
+          "end_position": 22030,
+          "parsed_value": 1.0,
+          "context": "ed that there is the prospect of a civil suit but\n>>>one<<< is bound to pose the rhetorical question when was"
+        },
+        {
+          "text": "one",
+          "start_position": 22095,
+          "end_position": 22098,
+          "parsed_value": 1.0,
+          "context": "se the rhetorical question when was the last time >>>one<<< ever saw a\nperson in the position of the defendan"
+        },
+        {
+          "text": "one",
+          "start_position": 24795,
+          "end_position": 24798,
+          "parsed_value": 1.0,
+          "context": "ed to call NZ Post;\nv.\nboth SIM cards for imports >>>one<<< and two were purchased\nfrom New World in Fendalto"
+        },
+        {
+          "text": "two",
+          "start_position": 24803,
+          "end_position": 24806,
+          "parsed_value": 2.0,
+          "context": "ll NZ Post;\nv.\nboth SIM cards for imports one and >>>two<<< were purchased\nfrom New World in Fendalton; and\nv"
+        },
+        {
+          "text": "two",
+          "start_position": 25742,
+          "end_position": 25745,
+          "parsed_value": 2.0,
+          "context": " such a striking degree of similarity between the >>>two<<<\n\nR v Clement, [2022] NZDC 3975 (2022)\n[2022] DCR "
+        },
+        {
+          "text": "two",
+          "start_position": 26696,
+          "end_position": 26699,
+          "parsed_value": 2.0,
+          "context": " is a sufficient degree\nof similarity between the >>>two<<< sets of importations to mean that same person mus"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

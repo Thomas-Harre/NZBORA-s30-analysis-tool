@@ -1,0 +1,312 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Solicitor-General v Delbridge",
+    "year": 2009,
+    "citation": "[2009] NZCA 301",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Baragwanath J, Randerson J, Miller J",
+    "counsel_prosecution": "P K Feltham and J M Webber for Solicitor-General; Luke, Cunningham and Clere, Lower Hutt, for Solicitor-General",
+    "counsel_defence": "R J Stevens for Respondent; Fanselows, Wellington for Respondent"
+  },
+  "charges_context": {
+    "nature_of_charges": "Six counts alleging cultivation and supply of cannabis, possession of methamphetamine, and possession of an offensive weapon (stun gun)",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "allowed",
+    "note": "Solicitor-General appealed District Court ruling that evidence was inadmissible; Court of Appeal allowed appeal and ruled evidence admissible"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence found during search pursuant to warrant: cannabis plants, methamphetamine, cash, drug paraphernalia, and stun gun",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "The Judge accordingly concluded that the search was unreasonable for purposes of s 21 of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "District Court Judge concluded search was unreasonable under s 21 NZBORA; Court of Appeal found warrant lawfully issued and did not need to reach s 30 analysis"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "We consider that the application did provide the issuing officer with reasonable grounds to believe that evidence of the offences would be found. Accordingly, it is not necessary to have recourse to s 30.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court of Appeal found warrant lawfully issued and did not engage in s 30 analysis. District Court Judge had found the right important but Court of Appeal reversed on the threshold question of lawfulness."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court of Appeal did not reach s 30 analysis. District Court Judge had accepted there was no deliberate or reckless impropriety or lack of good faith."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "District Court Judge mentioned offences were 'moderately serious' but Court of Appeal did not reach s 30 analysis"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "District Court Judge noted there was 'no alternative remedy or other investigative techniques' but Court of Appeal did not reach s 30 analysis"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "District Court Judge noted there was 'no alternative remedy or other investigative techniques' but Court of Appeal did not reach s 30 analysis"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court of Appeal found warrant lawfully issued and did not need to conduct s 30 balancing exercise. District Court Judge had concluded exclusion was proportionate to the impropriety."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Kissling [2008] NZCA 559",
+        "case_name": "R v Kissling",
+        "neutral_citation": "[2008] NZCA 559",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v HVT [2008] NZCA 99",
+        "case_name": "R v HVT",
+        "neutral_citation": "[2008] NZCA 99",
+        "court": "NZCA",
+        "year": 2008
+      }
+    ],
+    "precedent_application": "Court applied Williams guidance on best practice for search warrant applications, emphasizing that Williams provides guidance as to best practice but the fundamental principle is whether the application provides reasonable grounds to believe evidence will be found. Court cited HVT for the proposition that greater departure from best practice increases risk of warrant being set aside, but where application provides evidence with reasonable specificity, is not misleading, and power sought is not unduly wide, there will be little scope for successful challenge.",
+    "specific_reasoning": "Court distinguished this case from the deficiencies identified by the District Court Judge. While Judge found material deficiencies under Williams guidelines (lack of information about informants' reliability, insufficient specification of location, conclusory statements), Court of Appeal found the informant information was quite specific (paragraphs 18-21 specified cultivation details, number of plants, informant had seen plants), and the balance of affidavit tended to show information was reliable (corroboration through vehicle checks, previous convictions). Court emphasized these were statements of fact, not conclusory."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence obtained pursuant to search warrants (cannabis plants, methamphetamine, cash, drug paraphernalia, stun gun)",
+        "admissible": true,
+        "reason": "Warrant lawfully issued - application provided issuing officer with reasonable grounds to believe evidence would be found",
+        "quote": "Evidence obtained pursuant to the search warrants issued on 19 and 22 February 2008 is admissible at Ms Delbridge's trial."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case turned on interpretation of warrant application sufficiency rather than s 30 balancing. Court of Appeal reversed District Court's finding that warrant was unlawfully issued, finding informant information sufficiently specific and reliable when considered with corroborating evidence (vehicle checks, previous convictions). Court emphasized that Williams provides best practice guidance but fundamental test is whether reasonable grounds existed.",
+    "reasoning_summary": "Court of Appeal allowed prosecution appeal, finding warrant was lawfully issued. Informant information was quite specific (12 cannabis plants in hydroponics, informant had seen them), and reliability was established through corroboration (vehicle registered to defendant seen at address, defendant's previous drug convictions). Court rejected defence arguments about insufficient evidence of defendant's association with address and reliance on old convictions. Because warrant was lawful, no need to engage s 30 Evidence Act analysis."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a straightforward case where the Court of Appeal reversed the District Court's exclusion ruling by finding the warrant was lawfully issued, thus avoiding any s 30 analysis. The District Court Judge had engaged in s 30 analysis and made findings on several factors, but these are not the operative findings since the Court of Appeal reversed on the threshold question. I have noted the District Court's s 30 findings in the 'note' fields where relevant but marked all s 30 factors as not engaged by the Court of Appeal.",
+    "processed_date": "2026-07-30T11:14:38.025297",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.59,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:14:38.026857",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "six",
+          "start_position": 470,
+          "end_position": 473,
+          "parsed_value": 6.0,
+          "context": "peal (‘CA’) against DC decision; D faced trial on >>>six<<<\ncounts alleging cultivation and supply of cannabi"
+        },
+        {
+          "text": "two",
+          "start_position": 612,
+          "end_position": 615,
+          "parsed_value": 2.0,
+          "context": "ossession of offensive\nweapon; police issued with >>>two<<< warrants authorising search of property occupied "
+        },
+        {
+          "text": "six",
+          "start_position": 3855,
+          "end_position": 3858,
+          "parsed_value": 6.0,
+          "context": "r JJ\nIntroduction\n[1]\nMs Delbridge faces trial on >>>six<<< counts alleging cultivation and supply of cannabi"
+        },
+        {
+          "text": "Two",
+          "start_position": 4594,
+          "end_position": 4597,
+          "parsed_value": 2.0,
+          "context": " of the Evidence Act 2006.\nThe search warrant\n[3]\n>>>Two<<< warrants were issued, but it is common ground tha"
+        },
+        {
+          "text": "two",
+          "start_position": 5347,
+          "end_position": 5350,
+          "parsed_value": 2.0,
+          "context": "s follows:\n“1.\nInformation has been received from >>>two<<< different registered sources ‘Spike’ and\n‘Beverly"
+        },
+        {
+          "text": "two",
+          "start_position": 7588,
+          "end_position": 7591,
+          "parsed_value": 2.0,
+          "context": "epson Grove, Upper Hutt.\n19.\nThe premises contain >>>two<<< workshops and two apartments. FOSTER is renting o"
+        },
+        {
+          "text": "two",
+          "start_position": 7606,
+          "end_position": 7609,
+          "parsed_value": 2.0,
+          "context": " Hutt.\n19.\nThe premises contain two workshops and >>>two<<< apartments. FOSTER is renting one of\nthe apartmen"
+        },
+        {
+          "text": "one",
+          "start_position": 7640,
+          "end_position": 7643,
+          "parsed_value": 1.0,
+          "context": "o workshops and two apartments. FOSTER is renting >>>one<<< of\nthe apartments.\n20.\nFOSTER has about 12 cannab"
+        },
+        {
+          "text": "nine",
+          "start_position": 10853,
+          "end_position": 10857,
+          "parsed_value": 9.0,
+          "context": "Foster.\n[6]\nDuring the searches, the police found >>>nine<<< cannabis plants and three seedlings in two growin"
+        },
+        {
+          "text": "three",
+          "start_position": 10878,
+          "end_position": 10883,
+          "parsed_value": 3.0,
+          "context": "arches, the police found nine cannabis plants and >>>three<<< seedlings in two growing set-ups,\none of which wa"
+        },
+        {
+          "text": "two",
+          "start_position": 10897,
+          "end_position": 10900,
+          "parsed_value": 2.0,
+          "context": "found nine cannabis plants and three seedlings in >>>two<<< growing set-ups,\none of which was hydroponic, a C"
+        },
+        {
+          "text": "one",
+          "start_position": 10918,
+          "end_position": 10921,
+          "parsed_value": 1.0,
+          "context": "lants and three seedlings in two growing set-ups,\n>>>one<<< of which was hydroponic, a CCTV camera monitoring"
+        },
+        {
+          "text": "one",
+          "start_position": 12672,
+          "end_position": 12675,
+          "parsed_value": 1.0,
+          "context": "ere likely to be found at the\naddress. Given that >>>one<<< of the informants stated that she had seen the pl"
+        },
+        {
+          "text": "one",
+          "start_position": 13290,
+          "end_position": 13293,
+          "parsed_value": 1.0,
+          "context": "t another detective\nreceived the information from >>>one<<< of the informants and passed it to him. The infor"
+        },
+        {
+          "text": "one",
+          "start_position": 13966,
+          "end_position": 13969,
+          "parsed_value": 1.0,
+          "context": "m unreasonable search and seizure is an important >>>one<<<. He accepted that there was no deliberate\nor reck"
+        },
+        {
+          "text": "one",
+          "start_position": 16512,
+          "end_position": 16515,
+          "parsed_value": 1.0,
+          "context": " was cultivating cannabis at the address, renting >>>one<<< of the apartments there, and had\nabout 12 cannabi"
+        },
+        {
+          "text": "seven",
+          "start_position": 17199,
+          "end_position": 17204,
+          "parsed_value": 7.0,
+          "context": "Lastly,\nMs Delbridge had 20 criminal convictions, >>>seven<<< of which were relevant in that they involved drug"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

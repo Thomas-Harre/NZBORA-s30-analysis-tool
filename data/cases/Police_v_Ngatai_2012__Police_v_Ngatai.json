@@ -1,0 +1,281 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Ngatai",
+    "year": 2012,
+    "citation": "DC Lower Hutt CRI-2011-032-1143, 18 September 2012",
+    "court": "NZDC",
+    "court_location": "Lower Hutt",
+    "judge_name": "Judge I G Mill",
+    "counsel_prosecution": "Sergeant J Miller",
+    "counsel_defence": "Ms L Sziranyi"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol (597 micrograms per litre of breath)",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "First instance admissibility hearing in District Court"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Defendant's admission that she was the driver of the vehicle",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(4)",
+        "description": "Right to silence - privilege against self-incrimination",
+        "quote": "the privilege against self-incrimination is a major component of the overall right of silence — a fundamental right under New Zealand law: see New Zealand Bill of Rights Act 1990, ss 23(4) and 25(d)"
+      },
+      {
+        "provision": "s 25(d)",
+        "description": "Right to silence - privilege against self-incrimination",
+        "quote": "the privilege against self-incrimination is a major component of the overall right of silence — a fundamental right under New Zealand law: see New Zealand Bill of Rights Act 1990, ss 23(4) and 25(d)"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found that while Ms Ngatai had not been arrested or charged at the time, the privilege against self-incrimination under s 60 Evidence Act may have been breached, which relates to fundamental rights of silence under ss 23(4) and 25(d) NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "multiple",
+    "quote": "My view is that Ms Ngatai's statement was improperly obtained for the purposes of s 30 Evidence Act 2006. It was unfairly obtained on the authority of Bocock v Ministry of Transport (1992) 8 CRNZ 401, and also possibly obtained in breach of Ms Ngatai's privilege against self-incrimination under s 60 Evidence Act 2006.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "Whilst the right to silence was not engaged when Constable Wootton questioned Ms Ngatai, in my view requiring her to disclose information where he was not legally entitled to do so at least amounts to something less than Ms Ngatai was entitled to expect from a police officer investigating a possible criminal offence. My view is that these considerations favour exclusion of the evidence.",
+      "note": "Court found no NZBORA rights breached at the time of questioning (as she had not been arrested or charged), but considered the privilege against self-incrimination and right to silence as relevant considerations favouring exclusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "neutral",
+      "quote": "On the evidence there is nothing to suggest bad faith on the part of Constable Wootton — the more likely scenario is that he was mistaken about his ability to require Ms Ngatai to provide information on the identity of the driver immediately. While in my view this imputes a degree of recklessness on Constable Wootton's part, I do not consider this factor points strongly either way.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The Court of Appeal in Hawea stated at [50] that 'While any issue of unreliability falls to be determined under s 28, the fact that a confessional statement is reliable is a relevant factor for the s 30(3) balancing process.' Given my view on the applicability of s 28, my conclusion under this heading is that considerations of the nature and quality of the evidence favour exclusion.",
+      "note": "Court linked this to its finding that the statement was unreliable under s 28"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "My view in the present case is that it is more important, in terms of providing an effective and credible system of justice, that police are discouraged from misstating their powers in order to obtain confessional statements.",
+      "note": "Court acknowledged the offence was not particularly serious in the full range of offences, and concluded this favoured exclusion to discourage police misconduct"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Constable Wootton did attempt to question Ms Ngatai without improperly invoking s 118 LTA, but was ignored.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "In my view there are no such remedies.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Arguably allowing Ms Ngatai to continue driving risked danger to other members of the public. However there was no immediate danger. To the extent this factor may favour admissibility it should not be given significant weight.",
+      "note": "Court acknowledged this factor favoured admission but gave it minimal weight"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was urgency in the sense that if Ms Ngatai had been allowed the full 14 days to provide the required information there would no longer be any way of establishing what her breath alcohol level was at the time she was stopped. However I do not think this consideration warrants significant weight.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Breach of Police Practice Note on Police Questioning - clause 1 requiring police not to suggest it is compulsory to answer questions",
+        "direction": "favours_exclusion",
+        "quote": "Additionally, it is likely that Constable Wootton has breached clause 1 of the Practice Note on Police Questioning: 'A member of the police investigating an offence may ask questions of any person from whom it is thought that useful information may be obtained, whether or not that person is a suspect, but must not suggest that it is compulsory for the person questioned to answer.'"
+      },
+      {
+        "description": "Without the statement the prosecution will fail",
+        "direction": "favours_admission",
+        "quote": "It is relevant that without the information provided by Ms Ngatai as to the identity of the driver the prosecution will fail. This consideration favours admissibility, although for the same reasons noted in relation to (d) above it should not be given significant weight.",
+        "note": "Court gave this minimal weight"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant departure from proper police procedure",
+      "quote": "The way Ms Ngatai was questioned amounted to a significant departure from proper police procedure, likely occurring as a result of a mistaken approach as regards an investigating officer's entitlements. Ms Ngatai was deceived as to the true nature of her rights. This was unnecessary in the circumstances."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "My view is that in this case the need for an effective and credible system of justice is better served by reinforcing that police officers must conduct themselves properly in pursuit of evidence, rather than by requiring citizens to answer for behaviour revealed as a result of improper questioning."
+    },
+    "note": "The balancing process under ss 30(2)(b) and (3) clearly favours exclusion"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Bocock v Ministry of Transport (1992) 8 CRNZ 401",
+        "case_name": "Bocock v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Hawea [2009] NZCA 127",
+        "case_name": "R v Hawea",
+        "neutral_citation": "[2009] NZCA 127",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Field v R [2010] NZCA 556",
+        "case_name": "Field v R",
+        "neutral_citation": "[2010] NZCA 556",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Cameron [2007] NZCA 564",
+        "case_name": "R v Cameron",
+        "neutral_citation": "[2007] NZCA 564",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Muggeridge v Police HC Tauranga CRI-2008-463-57, 2 December 2008",
+        "case_name": "Muggeridge v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Director of Serious Fraud Office [1992] 3 WLR 66 (HL)",
+        "case_name": "R v Director of Serious Fraud Office",
+        "neutral_citation": null,
+        "court": "UKHL",
+        "year": 1992
+      },
+      {
+        "verbatim": "Taylor v NZ Poultry Board [1984] 1 NZLR 394 (CA)",
+        "case_name": "Taylor v NZ Poultry Board",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1984
+      },
+      {
+        "verbatim": "R v Hennessey [2009] NZCA 363",
+        "case_name": "R v Hennessey",
+        "neutral_citation": "[2009] NZCA 363",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Rice v Connolly [1966] 2 QB 414",
+        "case_name": "Rice v Connolly",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1966
+      },
+      {
+        "verbatim": "Elder v Evans [1951] NZLR 801",
+        "case_name": "Elder v Evans",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1951
+      }
+    ],
+    "precedent_application": "The court relied heavily on Bocock v Ministry of Transport, a factually similar case involving misrepresentation of powers under s 67 Transport Act 1962. The court applied Eichelbaum CJ's reasoning that misrepresenting the legal obligation to provide information immediately rendered the admission unfairly obtained and unreliable. The court also applied Hawea's tiered approach to exclusion (oppression, unreliability, then improper obtainment) and its guidance that reliability of confessional statements is relevant to the s 30(3) balancing. Hennessey was cited for the proposition that breach of the Police Practice Note can be taken into account in the balancing exercise.",
+    "specific_reasoning": "The court found the case directly analogous to Bocock, where a traffic officer misrepresented the owner's obligation to immediately identify the driver. Following Bocock, the court held the misrepresentation caused the defendant to make an admission under a mistaken impression of legal obligation, rendering it unfairly obtained. The court applied Hawea's framework, finding no oppression (s 29) but unreliability (s 28) and improper obtainment (s 30). The court also applied Taylor v NZ Poultry Board's principle that citizens have a general right to refuse to answer questions unless an Act of Parliament imposes a duty to the contrary."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Defendant's admission that she was the driver",
+        "admissible": false,
+        "reason": "Statement was improperly obtained (unfairly obtained and possibly in breach of privilege against self-incrimination), unreliable under s 28, and the s 30 balancing process favoured exclusion",
+        "quote": "The balancing process under ss 30(2)(b) and (3) clearly favours exclusion of Ms Ngatai's statement... The evidence is excluded."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved misrepresentation of powers under s 118 Land Transport Act 1998, which permits a 14-day response period for identifying a driver. The officer incorrectly conveyed that the defendant was required to provide the information immediately. The case also involved potential breach of privilege against self-incrimination under s 60 Evidence Act 2006 and breach of the Police Practice Note on Police Questioning. The court also considered s 28 (unreliability) and s 29 (oppression) before reaching s 30.",
+    "reasoning_summary": "The court found the defendant's admission was improperly obtained because the police officer misrepresented her legal obligation to immediately identify the driver, when s 118 LTA permitted a 14-day response period. The court found this rendered the statement both unreliable (s 28) and unfairly obtained (s 30(5)(c)), and possibly obtained in breach of privilege against self-incrimination (s 30(5)(a)). In the s 30 balancing, the court found the impropriety was a significant departure from proper procedure, the offence was not particularly serious, and the need for an effective and credible system of justice was better served by excluding the evidence to discourage police from misstating their powers. The charge was dismissed."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "The court's analysis was thorough and explicit. The court clearly engaged with both s 28 (unreliability) and s 30 (improper obtainment), finding the statement should be excluded under both provisions. The s 30(3) factors were systematically addressed. The only minor uncertainty is whether the court definitively found a breach of s 60 Evidence Act (privilege against self-incrimination) or merely raised it as a possibility - the language was 'possibly obtained in breach' - but this does not affect the overall extraction confidence as the unfairness finding was definitive.",
+    "processed_date": "2026-07-30T12:52:38.877048",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.99,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[10].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Lower Hutt CRI-2011-032-1143, 18 September 2012'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:52:38.879584",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 2298,
+          "end_position": 2301,
+          "parsed_value": 2.0,
+          "context": "e vehicle and noted it had stopped and there were >>>two<<< people\nwhom he assumed had disembarked. He did no"
+        },
+        {
+          "text": "one",
+          "start_position": 20906,
+          "end_position": 20909,
+          "parsed_value": 1.0,
+          "context": " Reuters.\n8\na prima facie right to refuse to give >>>one<<<'s name and address to a police officer, such as R"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

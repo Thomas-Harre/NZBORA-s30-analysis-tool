@@ -1,0 +1,306 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Ashby v Police",
+    "year": 2011,
+    "citation": "HC Auckland CRI-2011-404-369, 23 November 2011",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Brewer J",
+    "counsel_prosecution": "R Savage (Meredith Connell, Auckland)",
+    "counsel_defence": "S Magnussen (Sacha Magnussen, Auckland)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of methamphetamine and possessing digital scales for the purpose of the commission of an offence against the Misuse of Drugs Act 1975",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against District Court conviction; DC found no impropriety in search and evidence admissible; HC affirmed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Methamphetamine found in appellant's underwear during search, digital scales, and admission statement made in police car",
+    "evidence_categories": [
+      "drugs_physical",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "the right to be free from unreasonable search and seizure under s 21 of the New Zealand Bill of Rights Act is a fundamental right"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court characterized s 21 as a fundamental right but ultimately found the search was lawful (or if unlawful, the evidence admissible)"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Putting those factors together as a whole, I conclude that the police officer objectively had reasonable grounds for forming a belief that drugs would likely be found in the car.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "the right to be free from unreasonable search and seizure under s 21 of the New Zealand Bill of Rights Act is a fundamental right",
+      "note": "This was discussed in the hypothetical s 30 analysis at [23](a), where the court considered what would apply if the search had been improper"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "if I am wrong in holding that the constable objectively had reasonable grounds for the formation of his belief, at the least the circumstances confronting the constable were so suspicious it is not surprising that he formed the belief that he did. There was no bad faith and I would not hold that the constable acted recklessly.",
+      "note": "This was discussed in the hypothetical s 30 analysis at [23](b)"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the evidence obtained is conclusive of offending and is exactly the sort of evidence which the constable believed he would find",
+      "note": "Discussed at [23](c) in the hypothetical s 30 analysis"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "the charge is only moderately serious",
+      "note": "Discussed at [23](d) in the hypothetical s 30 analysis"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The court conducted a hypothetical s 30 analysis at [21]-[25], concluding at [25] that 'In these circumstances, I would find the evidence to be admissible.' However, this was obiter as the court found no impropriety at [20]"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350 (CA)",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Anderson HC Hamilton CRI-2007-019-9703, 20 October 2008, Keane J",
+        "case_name": "R v Anderson",
+        "neutral_citation": "HC Hamilton CRI-2007-019-9703",
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Yeh [2007] NZCA 580",
+        "case_name": "R v Yeh",
+        "neutral_citation": "[2007] NZCA 580",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "The court applied R v Yeh's approach of considering all factors in combination to determine whether there were objective grounds for believing drugs were present. The court distinguished R v Anderson and R v Yeh on their facts but applied the cumulative assessment methodology from Yeh.",
+    "specific_reasoning": "The court noted at [17] that the present case differed from Anderson and Yeh in that there was no observed suspicious activity and the digital scales were not unambiguously present in a drug context. However, following Yeh at [20], the court held: 'this is a situation where, as with Yeh, I must step back and consider all of the factors in combination.' The court applied the Yeh principle that 'Such a combination of factors was sufficient to give the police \"confidence or faith in\" the presence of drugs.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Methamphetamine and digital scales found during search",
+        "admissible": true,
+        "reason": "Search was lawful under s 18(2) Misuse of Drugs Act 1975 as police officer had reasonable grounds for belief that drugs were in vehicle; alternatively, even if improperly obtained, evidence would be admissible under s 30",
+        "quote": "I conclude that the police officer objectively had reasonable grounds for forming a belief that drugs would likely be found in the car... If I were wrong on that I would hold that the evidence, although 'improperly obtained', would nevertheless be admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved a warrantless search under s 18(2) Misuse of Drugs Act 1975 based on observation of digital scales in a parked vehicle at night. The court conducted both a primary analysis (finding the search lawful) and a hypothetical s 30 analysis (finding evidence admissible even if search unlawful). The appellant's admission in the police car ('some meth bro') was also part of the evidence but not challenged on appeal.",
+    "reasoning_summary": "The court held that while individual factors (late night parking, dimly lit street, presence of scales) might only arouse suspicion, when considered cumulatively and coupled with the officer's extensive drug enforcement experience, they provided reasonable grounds for belief that drugs were present. The court emphasized the need to 'step back and consider all of the factors in combination' following R v Yeh. In the alternative s 30 analysis, the court found the impropriety (if any) was minor, not in bad faith, and the evidence was conclusive and exactly what police expected to find, making admission appropriate despite the fundamental nature of the s 21 right."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The s 30 analysis at [21]-[25] is hypothetical/obiter as the court found no impropriety. The s 30(3) factors are all discussed in this hypothetical context. The court's primary holding is that the search was lawful, making the s 30 analysis unnecessary but included as an alternative basis for the decision.",
+    "processed_date": "2026-07-30T12:17:10.602351",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.79,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Auckland CRI-2011-404-369, 23 November 2011'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:17:10.602913",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 428,
+          "end_position": 431,
+          "parsed_value": 2.0,
+          "context": "icer noticed\nparked car on dark street with A and >>>two<<< other occupants and decided to investigate; offic"
+        },
+        {
+          "text": "one",
+          "start_position": 703,
+          "end_position": 706,
+          "parsed_value": 1.0,
+          "context": "mphetamine in A’s underwear; DC found A guilty on >>>one<<< charge possession\nmethamphetamine and one charge "
+        },
+        {
+          "text": "one",
+          "start_position": 745,
+          "end_position": 748,
+          "parsed_value": 1.0,
+          "context": "ilty on one charge possession\nmethamphetamine and >>>one<<< charge possessing digital scales for purpose of c"
+        },
+        {
+          "text": "three",
+          "start_position": 1548,
+          "end_position": 1553,
+          "parsed_value": 3.0,
+          "context": " parked in dark location, in middle of night\nwith >>>three<<< adults and scales inside, objectively aroused no "
+        },
+        {
+          "text": "one",
+          "start_position": 2970,
+          "end_position": 2973,
+          "parsed_value": 1.0,
+          "context": "e\nDistrict Court Judge convicted the appellant on >>>one<<< charge of possession of methamphetamine and one\nc"
+        },
+        {
+          "text": "one",
+          "start_position": 3018,
+          "end_position": 3021,
+          "parsed_value": 1.0,
+          "context": "n one charge of possession of methamphetamine and >>>one<<<\ncharge of possessing digital scales for the purpo"
+        },
+        {
+          "text": "three",
+          "start_position": 3730,
+          "end_position": 3735,
+          "parsed_value": 3.0,
+          "context": "white Mazda motor vehicle parked on the side with >>>three<<<\noccupants in it. They decided to investigate.\n[4]"
+        },
+        {
+          "text": "two",
+          "start_position": 4020,
+          "end_position": 4023,
+          "parsed_value": 2.0,
+          "context": " not in dispute, was seated in the rear. It was a >>>two<<< door hatchback vehicle\nand on the hatch shelf at "
+        },
+        {
+          "text": "one",
+          "start_position": 7857,
+          "end_position": 7860,
+          "parsed_value": 1.0,
+          "context": "ht to\nbe free of unlawful search is a fundamental >>>one<<<, but in the circumstances of this case it would t"
+        },
+        {
+          "text": "one",
+          "start_position": 9827,
+          "end_position": 9830,
+          "parsed_value": 1.0,
+          "context": "ind any case which is directly comparable to this\n>>>one<<<. The Crown referred me to R v Anderson. 3 That ca"
+        },
+        {
+          "text": "one",
+          "start_position": 10104,
+          "end_position": 10107,
+          "parsed_value": 1.0,
+          "context": "ing to conceal items. On approaching the vehicle, >>>one<<< of the officers saw a red\nstraw with one end fash"
+        },
+        {
+          "text": "one",
+          "start_position": 10145,
+          "end_position": 10148,
+          "parsed_value": 1.0,
+          "context": "vehicle, one of the officers saw a red\nstraw with >>>one<<< end fashioned into a spoon. In the officer's expe"
+        },
+        {
+          "text": "One",
+          "start_position": 10980,
+          "end_position": 10983,
+          "parsed_value": 1.0,
+          "context": "s associated with the vehicle acted suspiciously. >>>One<<< of them was recognised by a police\nofficer as the"
+        },
+        {
+          "text": "two",
+          "start_position": 11161,
+          "end_position": 11164,
+          "parsed_value": 2.0,
+          "context": "amphetamine\ndealing. The officers considered that >>>two<<< of the people present were exhibiting behaviour a"
+        },
+        {
+          "text": "three",
+          "start_position": 13147,
+          "end_position": 13152,
+          "parsed_value": 3.0,
+          "context": " vehicle was parked was dimly lit;\n(d)\nThere were >>>three<<< occupants sitting in the vehicle;\n(e)\nThe scales "
+        },
+        {
+          "text": "three",
+          "start_position": 13999,
+          "end_position": 14004,
+          "parsed_value": 3.0,
+          "context": " lit street. Its\nheadlights are off and there are >>>three<<< adults in it. When the Police look inside, there "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

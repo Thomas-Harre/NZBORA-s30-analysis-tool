@@ -1,0 +1,261 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Ashby v R",
+    "year": 2017,
+    "citation": "[2017] NZCA 555",
+    "court": "NZCA",
+    "court_location": "Auckland",
+    "judge_name": "Toogood J (Harrison J, Courtney J, Toogood J)",
+    "counsel_prosecution": "E J Hoskin; Crown Law Office, Auckland",
+    "counsel_defence": "A G Speed"
+  },
+  "charges_context": {
+    "nature_of_charges": "Manufacturing methamphetamine, possession of methamphetamine for supply, possession of pre-cursor substances and possession of materials and equipment",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against pre-trial ruling admitting propensity evidence from two earlier searches in 2012"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Propensity evidence from two earlier searches: seizure of cash, drugs and other material from searches on 30 April 2012 and 24 November 2012",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search or seizure - warrantless search of home on 30 April 2012",
+        "quote": "The seizure of evidence during an unlawful search of private premises by police breaches an important right of citizens to be secure from unreasonable search or seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The impropriety was founded on the seizure of the drugs following what was held to be an unjustified warrantless search"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "It is common ground that a finding under s 30(2)(a) of the Evidence Act that the evidence was improperly obtained in April 2012 is appropriate and we accept that. The impropriety of that search was founded on the seizure of the drugs following what was held to be an unjustified warrantless search.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The seizure of evidence during an unlawful search of private premises by police breaches an important right of citizens to be secure from unreasonable search or seizure.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "Significantly, however, the District Court Judge found that the impropriety was not deliberate or reckless or in bad faith.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The result of the search was that the police obtained evidence from which it might reasonably be inferred that Mr Ashby was in possession of nearly $20,000 in cash, small zip-lock plastic bags of a kind conventionally used in drug dealing and a quantity of methamphetamine (6.7 grams), more than 12 times the quantity sufficient to raise the presumption that he was in possession for the purposes of supply.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The present charges of manufacturing methamphetamine and possessing methamphetamine for supply are serious, attracting a maximum penalty of life imprisonment if Mr Ashby is convicted.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": "Exclusion of evidence in the earlier prosecution",
+      "quote": "In the case founded on the April 2012 seizure, Mr Ashby avoided prosecution because the District Court Judge ruled the evidence to be inadmissible at his trial. That was both a significant sanction against the unlawful search and seizure by the police as well as a substantial remedy and benefit for Mr Ashby. We do not consider there is any reasonable basis upon which Mr Ashby should be further compensated by having the evidence excluded in the present proceeding.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted the s 30(2)(b) balancing exercise that the lower court had not performed, but did not expressly invoke the language of 'weight given to impropriety' or 'effective and credible system of justice'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73 at [24]—[31]",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Clark v R [2013] NZCA 143, (2013) 26 CRNZ 214 at [20] and [22]",
+        "case_name": "Clark v R",
+        "neutral_citation": "[2013] NZCA 143",
+        "court": "NZCA",
+        "year": 2013
+      }
+    ],
+    "precedent_application": "Hohipa cited for the test for granting leave to appeal pre-trial determinations under s 217(2)(b) Criminal Procedure Act 2011. Clark cited for the proposition that a finding of inadmissibility in an earlier prosecution does not preclude the evidence from being admitted as propensity evidence in a later case.",
+    "specific_reasoning": "The Court applied Clark v R to hold that the District Court's earlier exclusion of the April 2012 search evidence did not prevent it being admitted as propensity evidence in the present trial, provided the s 30 test was satisfied afresh."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Propensity evidence from April 2012 and November 2012 searches",
+        "admissible": true,
+        "reason": "Evidence satisfied s 30 balancing test and propensity evidence test under s 43 - probative value outweighed unfair prejudicial effect",
+        "quote": "In the circumstances, we are satisfied that the evidence is properly admissible under s 30 of the Evidence Act and now consider whether it ought to be admitted under the propensity rules... In the circumstances, we agree with Judge Sharp that the probative value of the evidence of the earlier searches outweighs any unfair prejudicial effect, and that it is admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved propensity evidence that had been ruled inadmissible in an earlier prosecution of the defendant. The Court had to determine whether evidence improperly obtained and excluded in one trial could be admitted as propensity evidence in a later trial for different offences. The Court found that the earlier exclusion itself constituted an adequate alternative remedy, weighing in favour of admission in the present case.",
+    "reasoning_summary": "The Court of Appeal granted leave to appeal but dismissed the appeal. While accepting the April 2012 search was unlawful and the evidence improperly obtained, the Court conducted the s 30(2)(b) balancing exercise that the District Court had omitted. The Court found: (1) the right breached was important; (2) the impropriety was not deliberate, reckless or in bad faith; (3) the evidence was of significant quality; (4) the offences charged were serious; and (5) the defendant had already received an adequate remedy through exclusion of the evidence in the earlier prosecution. The Court then found the propensity evidence had significant probative value in showing the defendant's propensity to possess methamphetamine with indicia of commercial dealing, and that this outweighed any unfair prejudicial effect."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "The judgment is clear and comprehensive. The Court explicitly conducted the s 30 balancing exercise at paragraphs 19-23, though it did not use the exact statutory language of 'appropriate weight to the impropriety' or 'need for an effective and credible system of justice'. The alternative remedy factor (s 30(3)(f)) was particularly significant in this case.",
+    "processed_date": "2026-07-30T15:14:56.690555",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.79,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:14:56.692781",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 343,
+          "end_position": 346,
+          "parsed_value": 2.0,
+          "context": "ut the seizure of cash and drugs from A's\nhome on >>>two<<< occasions in 2012 was admissible; A faced charges"
+        },
+        {
+          "text": "two",
+          "start_position": 869,
+          "end_position": 872,
+          "parsed_value": 2.0,
+          "context": "t A's house; the Crown sought to lead evidence\nof >>>two<<< searches of A's home which led to the discovery o"
+        },
+        {
+          "text": "one",
+          "start_position": 1015,
+          "end_position": 1018,
+          "parsed_value": 1.0,
+          "context": "that he had\nnothing to do with the manufacturing; >>>one<<< of the 2012 searches was later found to be unlawf"
+        },
+        {
+          "text": "two",
+          "start_position": 3564,
+          "end_position": 3567,
+          "parsed_value": 2.0,
+          "context": " the seizure of cash, drugs and\nother material in >>>two<<< searches of Mr Ashby's home in Three Kings, Auckl"
+        },
+        {
+          "text": "Three",
+          "start_position": 3599,
+          "end_position": 3604,
+          "parsed_value": 3.0,
+          "context": "er material in two searches of Mr Ashby's home in >>>Three<<< Kings, Auckland, on 30 April 2012 and\n24 November"
+        },
+        {
+          "text": "two",
+          "start_position": 7820,
+          "end_position": 7823,
+          "parsed_value": 2.0,
+          "context": " evidence of the possession of methamphetamine on >>>two<<< occasions said to\nbe suggestive of drug dealing.\n"
+        },
+        {
+          "text": "Three",
+          "start_position": 7946,
+          "end_position": 7951,
+          "parsed_value": 3.0,
+          "context": "n 30 April 2012, a search by police of Mr Ashby's >>>Three<<< Kings home resulted in the seizure of:\n(a)\na plas"
+        },
+        {
+          "text": "two",
+          "start_position": 8054,
+          "end_position": 8057,
+          "parsed_value": 2.0,
+          "context": " jar containing 6.7 grams of methamphetamine;\n(b)\n>>>two<<< glass pipes and a modified straw;\n(c)\n14 grams of"
+        },
+        {
+          "text": "one",
+          "start_position": 8877,
+          "end_position": 8880,
+          "parsed_value": 1.0,
+          "context": "ized:\n(a)\na small container holding approximately >>>one<<< gram of methamphetamine;\n(b)\na glass pipe commonl"
+        },
+        {
+          "text": "three",
+          "start_position": 9015,
+          "end_position": 9020,
+          "parsed_value": 3.0,
+          "context": "mphetamine;\n(c)\na plastic zip-lock bag containing >>>three<<< grams of methamphetamine;\n(d)\n$3,600 in cash; and"
+        },
+        {
+          "text": "three",
+          "start_position": 15949,
+          "end_position": 15954,
+          "parsed_value": 3.0,
+          "context": "d\nby evidence that on prior occasions — less than >>>three<<< years earlier — Mr Ashby was also in possession o"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Hsu",
+    "year": 2008,
+    "citation": "[2008] NZCA 468",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Arnold J, Randerson J, Hugh Williams J",
+    "counsel_prosecution": "M D Downs and S M Earl for Crown; Crown Law Office, Wellington",
+    "counsel_defence": "R M Mansfield for Respondents"
+  },
+  "charges_context": {
+    "nature_of_charges": "Selling Class A controlled drug (methamphetamine), selling Class C controlled drug (pseudoephedrine), money laundering and possession of property with intent to engage in money laundering",
+    "offence_categories": [
+      "drugs",
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "allowed",
+    "note": "Solicitor-General appealed against High Court ruling that excluded text message evidence while admitting evidence from warranted searches"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Text messages from cellphone, evidence from warranted searches including cash, car registration papers, letter, and bank account records",
+    "evidence_categories": [
+      "digital_electronic",
+      "documentary",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Unlawful search of apartment eight - breach of third parties' rights (occupants of apartment), not the respondents' rights",
+        "quote": "the evidence at issue was 'improperly obtained' in terms of s 30 of the Evidence Act 2006"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court accepted that the cellphone evidence was improperly obtained but found that the respondents' NZBORA rights had not been breached; rather, it was the rights of third parties (the apartment occupants) that were breached"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Before Heath J the Crown conceded that the evidence at issue was 'improperly obtained' in terms of s 30 of the Evidence Act 2006.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "qualified",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "Neither Mr Hsu nor Ms Sun had any expectation of privacy in Apartment 8. Nor, despite Mr Mansfield's argument to the contrary, do I accept that Mr Hsu and Ms Sun had any expectation of privacy in text messages sent to Mr Yeh. As with any text message, further dissemination depended on decisions of Mr Yeh or anyone whom he allowed to use his telephone.",
+      "note": "Court of Appeal agreed with High Court that respondents had no legitimate expectation of privacy in text messages or apartment. Court stated: 'Given that the respondents had no legitimate expectation of privacy, we agree with Mr Downs that further vindication was not necessary as that had already been addressed in Yeh.'"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_admission",
+      "quote": "In relation to the nature of the impropriety, the Judge accepted that there was no issue of bad faith on the part of the police. Rather, he characterised the case as involving 'recklessness'",
+      "note": "Court of Appeal noted: 'In any event, there is no question of bad faith on the part of the police in this case, nor is there anything that might be characterised as an abuse of process.'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence gathered from the searches of the bank account, 19 Jacanas Place and the Mason Road address is reliable, cogent and central to the Crown case against both Mr Hsu and Ms Sun. For those reasons, significant weight must be given, in the balancing process, to the nature and quality of the evidence obtained.",
+      "note": "Court of Appeal noted counsel agreed that excluded text messages are critical to Crown case: 'they provide the only tangible link between the drug operation unveiled by the Police at [Shed 19] and the respondents'"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Judge accepted that the offending was serious",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Vindication already achieved in relation to third parties whose rights were breached",
+        "direction": "favours_admission",
+        "quote": "Vindication of the breach, in favour of those with higher privacy expectations, has already been achieved through ruling the evidence inadmissible as against Mr Yeh and his co-appellants. Further vindication can be gained by ruling the evidence gathered at Apartment 8 inadmissible against Mr Hsu and Ms Sun."
+      },
+      {
+        "description": "Absence of unfairness or abuse of process",
+        "direction": "favours_admission",
+        "quote": "In any event, there is no question of bad faith on the part of the police in this case, nor is there anything that might be characterised as an abuse of process. Equally, we see no unfairness sufficient to justify exclusion of the evidence."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Limited weight given to impropriety where respondents had no legitimate expectation of privacy and vindication already achieved for third parties",
+      "quote": "Given that the respondents had no legitimate expectation of privacy, we agree with Mr Downs that further vindication was not necessary as that had already been addressed in Yeh."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Absent those two aspects, there is in our view no basis on which the text message evidence could properly be excluded, as the Judge's analysis shows."
+    },
+    "note": "Court of Appeal reversed High Court's exclusion of text messages, finding that without the need for vindication and given the critical nature of the evidence, exclusion was not proportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Yeh [2007] NZCA 580",
+        "case_name": "R v Yeh",
+        "neutral_citation": "[2007] NZCA 580",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Martin v Tauranga District Court [1995] 2 NZLR 419 (CA)",
+        "case_name": "Martin v Tauranga District Court",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Lethborg [2008] NZCA 236",
+        "case_name": "R v Lethborg",
+        "neutral_citation": "[2008] NZCA 236",
+        "court": "NZCA",
+        "year": 2008
+      }
+    ],
+    "precedent_application": "Court applied Williams and Lethborg to confirm that defendants may challenge admissibility based on breach of third parties' rights, but distinguished the case from Yeh on the basis that vindication had already been achieved for the third parties and the respondents had no legitimate expectation of privacy",
+    "specific_reasoning": "Court relied on Martin v Tauranga District Court for the principle that the focus of granting a remedy for NZBORA breach is to vindicate the breach, not to punish or discipline those responsible. Court distinguished from Yeh where evidence was excluded against the apartment occupants, finding that further vindication was not necessary for respondents who had no privacy interest in the apartment or text messages"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Text messages from cellphone",
+        "admissible": true,
+        "reason": "No legitimate expectation of privacy for respondents, vindication already achieved for third parties whose rights were breached, evidence critical to Crown case, no unfairness or abuse of process",
+        "quote": "Absent those two aspects, there is in our view no basis on which the text message evidence could properly be excluded, as the Judge's analysis shows."
+      },
+      {
+        "evidence_category": "Evidence from warranted searches (cash, car, letter, bank records)",
+        "admissible": true,
+        "reason": "High Court admitted this evidence and ruling was not challenged on appeal",
+        "quote": "Heath J ruled that certain evidence obtained by the police as a result of an unlawful search was inadmissible at their trial... The evidence gathered from the searches of the bank account, 19 Jacanas Place and the Mason Road address is reliable, cogent and central to the Crown case"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved the question of whether defendants could benefit from exclusion of evidence obtained in breach of third parties' rights where vindication had already been achieved for those third parties in a companion case (R v Yeh). The Court distinguished between the need for vindication where the defendant's own rights were breached versus where only third parties' rights were breached.",
+    "reasoning_summary": "The Court of Appeal allowed the Crown's appeal and admitted the text message evidence. The Court found that while the evidence was improperly obtained through an unlawful search of apartment eight, the respondents had no legitimate expectation of privacy in either the apartment or the text messages sent to a third party. Vindication for the breach of the third parties' rights had already been achieved in the companion case R v Yeh. The Court rejected the High Court's conclusion that further vindication was required and that the text messages were not critical to the Crown case. Given the serious nature of the offending, the reliable and critical nature of the evidence, the absence of bad faith or abuse of process, and the lack of need for vindication of the respondents' rights, the Court found no basis for exclusion."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a clear Court of Appeal decision reversing a High Court exclusion ruling. The Court's reasoning focuses heavily on the distinction between breach of the defendants' own rights versus third parties' rights, and the role of vindication in the s 30 balancing exercise. The judgment provides detailed analysis of the s 30 factors and clearly explains why exclusion was not proportionate in this case.",
+    "processed_date": "2026-07-30T10:40:41.954307",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.85,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:40:41.954905",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "eight",
+          "start_position": 1211,
+          "end_position": 1216,
+          "parsed_value": 8.0,
+          "context": "foyer of apartment carrying box and was searched; >>>eight<<< snaplock bags containing\npseudoephedrine, some un"
+        },
+        {
+          "text": "eight",
+          "start_position": 1398,
+          "end_position": 1403,
+          "parsed_value": 8.0,
+          "context": "ted\nin box; police subsequently entered apartment >>>eight<<< occupied by Wang (‘W’) and Yeh (‘Y’) and carried "
+        },
+        {
+          "text": "eight",
+          "start_position": 1750,
+          "end_position": 1755,
+          "parsed_value": 8.0,
+          "context": " searches of car, box carried by R, and apartment >>>eight<<<; on appeal by Solicitor-General Court of Appeal\nr"
+        },
+        {
+          "text": "one",
+          "start_position": 2114,
+          "end_position": 2117,
+          "parsed_value": 1.0,
+          "context": " under s 347 Crimes Act 1961; Z pleaded guilty to >>>one<<< count of\npossession of pseudoephedrine for which "
+        },
+        {
+          "text": "one",
+          "start_position": 2290,
+          "end_position": 2293,
+          "parsed_value": 1.0,
+          "context": "dge alone; meanwhile, analysis of call history of >>>one<<< of Y’s cellphones found during search of apartmen"
+        },
+        {
+          "text": "eight",
+          "start_position": 2345,
+          "end_position": 2350,
+          "parsed_value": 8.0,
+          "context": "f Y’s cellphones found during search of apartment >>>eight<<< led\nto identification of bank account linked to S"
+        },
+        {
+          "text": "two",
+          "start_position": 3056,
+          "end_position": 3059,
+          "parsed_value": 2.0,
+          "context": "confirmed H\nwas near apex of Taiwanese drug ring; >>>two<<< further warrants obtained which led to discovery "
+        },
+        {
+          "text": "eight",
+          "start_position": 3563,
+          "end_position": 3568,
+          "parsed_value": 8.0,
+          "context": " seized in course of unlawful search of apartment >>>eight<<<; High Court\n(‘HC’) Judge held evidence from warra"
+        },
+        {
+          "text": "three",
+          "start_position": 6561,
+          "end_position": 6566,
+          "parsed_value": 3.0,
+          "context": "eh.\n[3]\nIn the early morning of 11 February 2006, >>>three<<< police officers were conducting licence checks in"
+        },
+        {
+          "text": "One",
+          "start_position": 6941,
+          "end_position": 6944,
+          "parsed_value": 1.0,
+          "context": "d asked Mr Cheng\nto produce his driver's licence. >>>One<<< of the officers was apparently aware of intellige"
+        },
+        {
+          "text": "One",
+          "start_position": 7231,
+          "end_position": 7234,
+          "parsed_value": 1.0,
+          "context": "stent with their being\nmethamphetamine users.\n[4]\n>>>One<<< of the officers, a sergeant with extensive experi"
+        },
+        {
+          "text": "eight",
+          "start_position": 8606,
+          "end_position": 8611,
+          "parsed_value": 8.0,
+          "context": "the elevator to the fourth floor, where apartment >>>eight<<< is situated. The sergeant said that, at this\npoin"
+        },
+        {
+          "text": "eight",
+          "start_position": 9197,
+          "end_position": 9202,
+          "parsed_value": 8.0,
+          "context": "o Mr Ren, the sergeant searched the box. He found >>>eight<<< snaplock bags containing\npseudoephedrine, some un"
+        },
+        {
+          "text": "eight",
+          "start_position": 9406,
+          "end_position": 9411,
+          "parsed_value": 8.0,
+          "context": "rgeant decided that there were drugs in apartment >>>eight<<<. Using the key found in the\ncar, the sergeant and"
+        },
+        {
+          "text": "three",
+          "start_position": 9517,
+          "end_position": 9522,
+          "parsed_value": 3.0,
+          "context": "onstable entered the apartment. Inside they found >>>three<<< people, including a\nMs Wang and Mr Yeh. Having gi"
+        },
+        {
+          "text": "Six",
+          "start_position": 9681,
+          "end_position": 9684,
+          "parsed_value": 6.0,
+          "context": "apartment.\nThey found various drug-related items. >>>Six<<< mobile phones were also found, five of which Mess"
+        },
+        {
+          "text": "five",
+          "start_position": 9716,
+          "end_position": 9720,
+          "parsed_value": 5.0,
+          "context": "related items. Six mobile phones were also found, >>>five<<< of which Messrs Yeh\nand Ren identified as belongi"
+        },
+        {
+          "text": "eight",
+          "start_position": 10333,
+          "end_position": 10338,
+          "parsed_value": 8.0,
+          "context": " the car,\nthe box carried by Mr Ren and apartment >>>eight<<<. Courtney J ruled that all three searches were un"
+        },
+        {
+          "text": "three",
+          "start_position": 10366,
+          "end_position": 10371,
+          "parsed_value": 3.0,
+          "context": "en and apartment eight. Courtney J ruled that all >>>three<<< searches were unlawful\nand that the evidence obta"
+        },
+        {
+          "text": "one",
+          "start_position": 10936,
+          "end_position": 10939,
+          "parsed_value": 1.0,
+          "context": "of the\nCrimes Act 1961. Mr Zhan pleaded guilty to >>>one<<< count of possession of pseudoephedrine for which "
+        },
+        {
+          "text": "one",
+          "start_position": 11263,
+          "end_position": 11266,
+          "parsed_value": 1.0,
+          "context": "stered to Mr Hsu. Analysis of the call history of >>>one<<< of Mr Yeh's cellphones found during the\nsearch of"
+        },
+        {
+          "text": "Two",
+          "start_position": 12255,
+          "end_position": 12258,
+          "parsed_value": 2.0,
+          "context": "as near\nthe apex of the Taiwanese drug ring.\n[14]\n>>>Two<<< further warrants were obtained. These led to the "
+        },
+        {
+          "text": "eight",
+          "start_position": 12939,
+          "end_position": 12944,
+          "parsed_value": 8.0,
+          "context": "in the course of\nthe unlawful search of apartment >>>eight<<<.\nHigh Court\n[16]\nBefore Heath J the Crown concede"
+        },
+        {
+          "text": "six",
+          "start_position": 13368,
+          "end_position": 13371,
+          "parsed_value": 6.0,
+          "context": "illiams [2007] 3 NZLR 207 (CA). He then addressed\n>>>six<<< matters:\n(a)\nthe seriousness of the breach;\n(b)\nt"
+        },
+        {
+          "text": "eight",
+          "start_position": 13874,
+          "end_position": 13879,
+          "parsed_value": 8.0,
+          "context": "s resulting from the unlawful search of apartment >>>eight<<< as “serious” and that, although\nthe evidence in t"
+        },
+        {
+          "text": "eight",
+          "start_position": 14158,
+          "end_position": 14163,
+          "parsed_value": 8.0,
+          "context": "Mr Hsu and Ms Sun were not connected\nto apartment >>>eight<<< in the sense that they were not its occupants and"
+        },
+        {
+          "text": "Three",
+          "start_position": 15149,
+          "end_position": 15154,
+          "parsed_value": 3.0,
+          "context": "hts Act 1990 (NZBORA).\n[20]\nThe Judge said:\n“[39]\n>>>Three<<< significant points emerge from that analysis:\na)\n"
+        },
+        {
+          "text": "three",
+          "start_position": 17468,
+          "end_position": 17473,
+          "parsed_value": 3.0,
+          "context": "ture and quality of the evidence\nobtained and the >>>three<<< points of distinction between the positions of Mr"
+        },
+        {
+          "text": "two",
+          "start_position": 19519,
+          "end_position": 19522,
+          "parsed_value": 2.0,
+          "context": "en excluded. He submitted\nthat the Judge had made >>>two<<< critical errors:\n(a)\nHe transposed the seriousnes"
+        },
+        {
+          "text": "two",
+          "start_position": 19842,
+          "end_position": 19845,
+          "parsed_value": 2.0,
+          "context": "s.\nDiscussion\n[26]\nWe begin with the first of the >>>two<<< points raised by Mr Downs. He said that this Cour"
+        },
+        {
+          "text": "one",
+          "start_position": 20768,
+          "end_position": 20771,
+          "parsed_value": 1.0,
+          "context": "effectively conceded that point,\nand we put it to >>>one<<< side. Apart from that, Mr Mansfield argued that t"
+        },
+        {
+          "text": "one",
+          "start_position": 21866,
+          "end_position": 21869,
+          "parsed_value": 1.0,
+          "context": "plies with even greater force where the charge is >>>one<<< of\nconspiracy.”\n[28]\nMr Mansfield also submitted "
+        },
+        {
+          "text": "two",
+          "start_position": 25994,
+          "end_position": 25997,
+          "parsed_value": 2.0,
+          "context": "we must consider the matter afresh. Clearly those >>>two<<< factors were influential in causing\nthe Judge to "
+        },
+        {
+          "text": "two",
+          "start_position": 26201,
+          "end_position": 26204,
+          "parsed_value": 2.0,
+          "context": " Reuters.\n9\n[36]\nBroadly speaking, apart from the >>>two<<< aspects just discussed, we agree with the Judge's"
+        },
+        {
+          "text": "two",
+          "start_position": 26283,
+          "end_position": 26286,
+          "parsed_value": 2.0,
+          "context": "gree with the Judge's s 30 analysis.\nAbsent those >>>two<<< aspects, there is in our view no basis on which t"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

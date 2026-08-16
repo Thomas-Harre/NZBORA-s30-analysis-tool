@@ -1,0 +1,339 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Roberts v Police",
+    "year": 2024,
+    "citation": "[2024] NZHC 1160",
+    "court": "NZHC",
+    "court_location": "Hamilton",
+    "judge_name": "Lang J",
+    "counsel_prosecution": "A Alcock",
+    "counsel_defence": "L A Elborough"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of cannabis for supply",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against District Court pre-trial ruling admitting evidence. High Court affirmed admission but on different reasoning - found search was lawful, whereas District Court had found it unlawful but admitted evidence after s 30 balancing."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Cannabis plant material found in plastic bucket in boot of vehicle, and fingerprints on plastic bag",
+    "evidence_categories": [
+      "drugs_physical",
+      "forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "Mr Colvin Roberts challenged the admissibility of the evidence on the basis that the search of his vehicle was unlawful and unreasonable. He contended the search constituted a breach of his right under s 21 of the New Zealand Bill of Rights Act 1990 (NZBORA) to be free from unreasonable search and seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "High Court found no breach of s 21 - search was both lawful and reasonable. District Court had found breach but admitted evidence after balancing."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I therefore do not accept that the search was carried out in an unreasonable manner or for an ulterior motive. It did not breach Mr Colvin Roberts' right under s 21 of NZBORA to be free from unreasonable search.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "High Court found no breach occurred, so did not engage in s 30 balancing. District Court had engaged this factor."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "High Court found no impropriety. District Court had found good faith."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "High Court did not engage s 30 balancing as no impropriety found."
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "High Court did not engage s 30 balancing as no impropriety found."
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "High Court did not engage s 30 balancing as no impropriety found."
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "High Court did not engage s 30 balancing as no impropriety found."
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "High Court did not engage s 30 balancing as no impropriety found. However, danger to third parties was a justification for the search itself."
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "High Court did not engage s 30 balancing as no impropriety found."
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "High Court found no impropriety so did not reach s 30(2)(b) balancing. District Court had conducted balancing and found factors favoured admission."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Austin, Nichols & Co Inc v Stichting Lodestar [2007] NZSC 103, [2008] 2 NZLR 141 at [4]-[5]",
+        "case_name": "Austin, Nichols & Co Inc v Stichting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Taui CA225/06, 29 November 2006",
+        "case_name": "R v Taui",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "Ngan v R [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "Ngan v R",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Tuato v R [2011] NZCA 278",
+        "case_name": "Tuato v R",
+        "neutral_citation": "[2011] NZCA 278",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "Holdem v R [2014] NZCA 546",
+        "case_name": "Holdem v R",
+        "neutral_citation": "[2014] NZCA 546",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Casey v R [2021] NZCA 29",
+        "case_name": "Casey v R",
+        "neutral_citation": "[2021] NZCA 29",
+        "court": "NZCA",
+        "year": 2021
+      },
+      {
+        "verbatim": "Gardner v New Zealand Police [2022] NZHC 1258",
+        "case_name": "Gardner v Police",
+        "neutral_citation": "[2022] NZHC 1258",
+        "court": "NZHC",
+        "year": 2022
+      },
+      {
+        "verbatim": "Thomas v Sawkins [1935] 2 KB 249 at 254 (HC)",
+        "case_name": "Thomas v Sawkins",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1935
+      },
+      {
+        "verbatim": "R v Maihi (2002) 7 HRNZ 126 (CA)",
+        "case_name": "R v Maihi",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Police v Colvin Roberts [2024] NZDC 3131",
+        "case_name": "Police v Colvin Roberts",
+        "neutral_citation": "[2024] NZDC 3131",
+        "court": "NZDC",
+        "year": 2024
+      }
+    ],
+    "precedent_application": "High Court extensively reviewed Court of Appeal authorities on inventory searches of impounded vehicles, particularly Ngan, Tuato, Holdem and Casey. Found itself bound by Court of Appeal authority establishing lawfulness of inventory searches. Distinguished District Court reliance on Gardner, noting that Gardner J had acknowledged he was bound by appellate authority despite his reservations.",
+    "specific_reasoning": "Court held that based on Court of Appeal authority, particularly Casey v R, police have two bases for searching impounded vehicles: (1) to conduct inventory to protect against claims of missing property, and (2) to ensure nothing dangerous present that might harm third parties (tow truck operators). Court found no requirement for reasonable grounds to believe dangerous items present - the power exists as part of bailment obligations. Search was therefore lawful. Court also found search reasonable under s 21 NZBORA as conducted in good faith, not for ulterior motive, and bucket was precisely type of container that could hold dangerous object."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Cannabis plant material and fingerprints",
+        "admissible": true,
+        "reason": "Search was lawful as inventory search and to check for dangerous items. Search was also reasonable under s 21 NZBORA - conducted in good faith, not for ulterior purpose.",
+        "quote": "Although I have followed a different route, I come to the same conclusion as the Judge. The evidence of the search is therefore admissible at Mr Colvin Roberts' trial."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved High Court on appeal finding search was lawful, whereas District Court had found it unlawful but admitted evidence after s 30 balancing. High Court expressed concern about breadth of power to search for dangerous items established in Casey, noting officers may be routinely searching all impounded vehicles regardless of circumstances, and suggesting Court of Appeal may need to impose restrictions in appropriate case.",
+    "reasoning_summary": "High Court granted leave to appeal and reviewed District Court's finding that inventory search was unlawful. High Court held that based on binding Court of Appeal authority (particularly Casey v R), police were entitled to search impounded vehicle both to conduct inventory and to check for dangerous items that might harm tow truck operators. No requirement for reasonable grounds to believe dangerous items present. Search was also reasonable under s 21 NZBORA as conducted in good faith, not excessive, and bucket was type of container that could hold dangerous object. Evidence therefore admissible. Appeal dismissed but on different reasoning than District Court."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case is unusual in that the High Court found no impropriety occurred (search was lawful and reasonable), whereas the District Court had found impropriety but admitted evidence after s 30 balancing. The District Court's s 30 analysis is quoted in the judgment but the High Court's own ruling did not engage s 30 factors because it found no breach. I have coded the High Court's position (no impropriety, factors not engaged) rather than the District Court's position. The High Court's obiter comments about potential need for restrictions on the Casey power are noted in additional context.",
+    "processed_date": "2026-07-30T19:56:57.410296",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.64,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:56:57.410723",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 5195,
+          "end_position": 5198,
+          "parsed_value": 1.0,
+          "context": "ags inside. These were found to contain just over >>>one<<< kilogram of cannabis\nplant material. Mr Colvin Ro"
+        },
+        {
+          "text": "one",
+          "start_position": 5288,
+          "end_position": 5291,
+          "parsed_value": 1.0,
+          "context": " Colvin Roberts' fingerprints were later found on >>>one<<< of the bags taken from the bucket.\n[11]\nSenior Co"
+        },
+        {
+          "text": "one",
+          "start_position": 9230,
+          "end_position": 9233,
+          "parsed_value": 1.0,
+          "context": "don't know what's in there so we and just because >>>one<<< day it might not be\nthere, the next day it could "
+        },
+        {
+          "text": "one",
+          "start_position": 11583,
+          "end_position": 11586,
+          "parsed_value": 1.0,
+          "context": "[Ngan v R 4 ] the search\nwould have been a lawful >>>one<<<.”\n[16]\nThe Judge then undertook the balancing exe"
+        },
+        {
+          "text": "One",
+          "start_position": 17516,
+          "end_position": 17519,
+          "parsed_value": 1.0,
+          "context": "d 225 of the Crimes Act 1961 in any event. 7\n[24]\n>>>One<<< of the leading authorities in this area of the la"
+        },
+        {
+          "text": "one",
+          "start_position": 20752,
+          "end_position": 20755,
+          "parsed_value": 1.0,
+          "context": " it. In\na situation — and this appeared not to be >>>one<<< — where the police were concerned\nabout the secur"
+        },
+        {
+          "text": "one",
+          "start_position": 21820,
+          "end_position": 21823,
+          "parsed_value": 1.0,
+          "context": " not be done unreasonably.\nAn excessive search or >>>one<<< conducted for an ulterior purpose, in order, for "
+        },
+        {
+          "text": "two",
+          "start_position": 22672,
+          "end_position": 22675,
+          "parsed_value": 2.0,
+          "context": "ip. Measured against that\ntouchstone, and for the >>>two<<< reasons we have given, we regard Constable Campbe"
+        },
+        {
+          "text": "one",
+          "start_position": 23128,
+          "end_position": 23131,
+          "parsed_value": 1.0,
+          "context": "d not ask\nhis partner to retrieve a backpack that >>>one<<< of the attending police officers had seen sitting"
+        },
+        {
+          "text": "one",
+          "start_position": 24928,
+          "end_position": 24931,
+          "parsed_value": 1.0,
+          "context": "methamphetamine in the vehicle. Constable Larsen, >>>one<<< of\nthe officers who conducted the inventory searc"
+        },
+        {
+          "text": "one",
+          "start_position": 27677,
+          "end_position": 27680,
+          "parsed_value": 1.0,
+          "context": "rmine the\npurpose of the common law duty to allow >>>one<<< party, albeit the owner of the property,\nto exert"
+        },
+        {
+          "text": "two",
+          "start_position": 28231,
+          "end_position": 28234,
+          "parsed_value": 2.0,
+          "context": "stify the\nsearch of Mr Colvin Roberts' vehicle on >>>two<<< grounds. First, that it was necessary to conduct "
+        },
+        {
+          "text": "one",
+          "start_position": 35530,
+          "end_position": 35533,
+          "parsed_value": 1.0,
+          "context": "ey. Senior Constable Walker\nsaid in evidence that >>>one<<< of the reasons she searched the vehicle was to en"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

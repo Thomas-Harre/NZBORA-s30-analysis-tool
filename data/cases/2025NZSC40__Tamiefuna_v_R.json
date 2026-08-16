@@ -1,0 +1,935 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Tamiefuna v R",
+    "year": 2025,
+    "citation": "[2025] NZSC 40",
+    "court": "NZSC",
+    "court_location": null,
+    "judge_name": "Ellen France J (majority reasons); Glazebrook J (dissenting); Kós J (dissenting in part)",
+    "counsel_prosecution": "P D Marshall and A J Ewing",
+    "counsel_defence": "S J Gray, E P Priest and S C Shao"
+  },
+  "charges_context": {
+    "nature_of_charges": "Aggravated robbery",
+    "offence_categories": [
+      "violence",
+      "property"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Conviction quashed, retrial ordered. Court of Appeal had dismissed appeal despite finding unreasonable search. High Court (both Moore J pre-trial and Paul Davison J at trial) had admitted the evidence."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Photographs of Mr Tamiefuna taken by police and retained on National Intelligence Application (NIA)",
+    "evidence_categories": [
+      "identification",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure",
+        "quote": "The collection and retention of Mr Tamiefuna's information in the circumstances in which it occurred was therefore an unlawful and unreasonable search in breach of s 21 of the Bill of Rights."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Majority (Ellen France J): unlawful and unreasonable search. Glazebrook J (dissenting): not a search. Kós J (dissenting in part): not a search but subsequent entry into database unlawful."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "On that basis, the photographs were improperly obtained under s 30(5)(a) of the Evidence Act.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "This was a breach of an important right involving a mix of forms of intrusion into the right. Retention of the photograph uploaded to the NIA meant that the breach was an ongoing one. The breach was therefore more serious than the Court of Appeal considered.",
+      "note": "Majority found breach more serious than Court of Appeal. Court of Appeal had found intrusion 'not very serious'."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "As to the nature of the impropriety, we accept that DS Bunting acted in good faith. But there plainly was a lack of clarity as to the scope of his powers indicating the need for some caution particularly given the slim purpose of the exercise.",
+      "note": "Majority accepted good faith but noted lack of clarity about powers. Court of Appeal had found breach 'inadvertent'."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Obviously, the evidence was real and important and was relevant to a serious offence.",
+      "note": "Court of Appeal described evidence as 'real and important'. High Court noted evidence was 'crucial' and 'accuracy could not be challenged'."
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Obviously, the evidence was real and important and was relevant to a serious offence.",
+      "note": "Aggravated robbery is a serious offence. Court of Appeal noted 'offending serious'."
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant weight given to ongoing nature of breach and lack of clarity about police powers",
+      "quote": "Against this background, we consider exclusion would not be disproportionate to the impropriety. It seems to us that given the nature of the impropriety, albeit evidence which was both real and important was obtained, an effective and credible system of justice in this case requires the exclusion of the evidence."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Otherwise, on a longer-term basis, the justice system is brought into disrepute... An effective and credible system of justice requires not only that offenders be brought to justice but also that impropriety on the part of the police should not readily be condoned by allowing evidence thereby obtained to be admitted as proof of the offending... society's longer-term interests will be better served by ruling out evidence whose admission would bring the system of justice into disrepute."
+    },
+    "note": "Majority emphasized longer-term interests of justice system and rule of law requiring remedy for breach. Court of Appeal had found exclusion disproportionate."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Alsford [2017] NZSC 42, [2017] 1 NZLR 710",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2017] NZSC 42",
+        "court": "NZSC",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Jefferies [1994] 1 NZLR 290 (CA)",
+        "case_name": "R v Jefferies",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Ngan [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "R v Ngan",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Tararo v R [2010] NZSC 157, [2012] 1 NZLR 145",
+        "case_name": "Tararo v R",
+        "neutral_citation": "[2010] NZSC 157",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Lorigan v R [2012] NZCA 264, (2012) 25 CRNZ 729",
+        "case_name": "Lorigan v R",
+        "neutral_citation": "[2012] NZCA 264",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Marwood v Commissioner of Police [2016] NZSC 139, [2017] 1 NZLR 260",
+        "case_name": "Marwood v Commissioner of Police",
+        "neutral_citation": "[2016] NZSC 139",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R (Wood) v Commissioner of Police of the Metropolis [2009] EWCA Civ 414, [2010] 1 WLR 123",
+        "case_name": "R (Wood) v Commissioner of Police of the Metropolis",
+        "neutral_citation": "[2009] EWCA Civ 414",
+        "court": "other_jurisdiction",
+        "year": 2009
+      },
+      {
+        "verbatim": "R (Catt) v Association of Chief Police Officers of England, Wales and Northern Ireland [2015] UKSC 9, [2015] AC 1065",
+        "case_name": "R (Catt) v Association of Chief Police Officers",
+        "neutral_citation": "[2015] UKSC 9",
+        "court": "UKSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Hosking v Runting [2005] 1 NZLR 1 (CA)",
+        "case_name": "Hosking v Runting",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Waterfield [1964] 1 QB 164 (Crim App)",
+        "case_name": "R v Waterfield",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1964
+      }
+    ],
+    "precedent_application": "Majority applied Hamed framework for determining what constitutes a search (reasonable expectation of privacy test from Blanchard J) and for s 30 balancing. Applied Alsford framework for assessing reasonable expectations of privacy. Distinguished Lorigan and Tararo on basis those involved surveillance operations for specific investigative purposes, not general intelligence gathering. Relied on Waterfield test for lawfulness of police conduct.",
+    "specific_reasoning": "Court found combination of factors (forced stop, targeted photography, retention on database, biometric nature of photograph, lack of controls on use/retention) created reasonable expectation of privacy that was breached. Distinguished from cases involving CCTV or mobile phone photography in public which are not targeted at named individuals. Found no statutory or common law authority for warrantless search for general intelligence gathering purposes unconnected to specific investigation. Emphasized longer-term interests of justice system in excluding evidence to maintain rule of law and provide effective remedy for rights breaches."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Photographs of Mr Tamiefuna",
+        "admissible": false,
+        "reason": "Exclusion not disproportionate to impropriety; effective and credible system of justice requires exclusion given ongoing breach of important right and lack of clarity about police powers",
+        "quote": "When the relevant factors are taken into account, this is a case where exclusion of the evidence would not be disproportionate to the breach. In our view, the Court of Appeal was wrong to conclude otherwise."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved split decision with three separate sets of reasons. Majority (Ellen France J joined by Winkelmann CJ and Williams J) found unreasonable search and excluded evidence. Glazebrook J dissented, finding no search occurred. Kós J dissented in part, finding no search but unlawful database retention, yet would still admit evidence under s 30. Case raised novel issues about police powers to photograph for intelligence purposes and retention of biometric information. Joint Report by Privacy Commissioner and Independent Police Conduct Authority issued after Court of Appeal decision but before Supreme Court hearing was influential. Privacy Act principles found relevant but not determinative.",
+    "reasoning_summary": "Majority held that combination of removing Mr Tamiefuna from vehicle, placing him on public thoroughfare, taking targeted photograph and retaining it on NIA with his name comprised unreasonable search. No statutory authority existed and common law powers did not extend to warrantless search for general intelligence gathering unconnected to specific investigation. Policing Act provisions for taking photographs of detained persons and Search and Surveillance Act restrictions indicated Parliament's intention to regulate such activities. Breach was ongoing due to retention on database. Despite evidence being real, important and relating to serious offence, and officer acting in good faith, exclusion was proportionate given importance of right breached and need for effective and credible justice system that provides remedy for rights breaches and maintains rule of law. Court emphasized longer-term interests of justice system over short-term interest in conviction."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Complex case with three separate judgments. Majority reasons by Ellen France J are primary basis for extraction. Glazebrook J's dissenting reasons found no search occurred, so would not have engaged s 30 analysis but did address it hypothetically. Kós J found no search but unlawful retention, yet would admit under s 30. Court of Appeal had found unreasonable search but admitted evidence under s 30. All courts below had admitted evidence. Extraction focuses on majority reasoning which represents the binding precedent.",
+    "processed_date": "2026-07-30T20:18:36.183550",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.86,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:18:36.184073",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 1342,
+          "end_position": 1346,
+          "parsed_value": 4.0,
+          "context": "nd T guilty of aggravated robbery; T sentenced to >>>four<<< years 11 months without\nparole for ‘stage 2’ offe"
+        },
+        {
+          "text": "one",
+          "start_position": 1824,
+          "end_position": 1827,
+          "parsed_value": 1.0,
+          "context": "(‘CA’) concluded taking\nphotographs and retaining >>>one<<< on NIA was unreasonable search breaching s 21 NZB"
+        },
+        {
+          "text": "one",
+          "start_position": 7449,
+          "end_position": 7452,
+          "parsed_value": 1.0,
+          "context": "\nThe appellant, Mahia Tamiefuna, was convicted of >>>one<<< charge of aggravated robbery after a judge-alone\n"
+        },
+        {
+          "text": "one",
+          "start_position": 8564,
+          "end_position": 8567,
+          "parsed_value": 1.0,
+          "context": "taking of these photographs, nor the retention of >>>one<<< of\nthose photographs on the NIA. Mr Tamiefuna cha"
+        },
+        {
+          "text": "one",
+          "start_position": 9407,
+          "end_position": 9410,
+          "parsed_value": 1.0,
+          "context": "he taking of the photographs and the retention of >>>one<<< of the photographs in the NIA was\nan unreasonable"
+        },
+        {
+          "text": "one",
+          "start_position": 11054,
+          "end_position": 11057,
+          "parsed_value": 1.0,
+          "context": "er the taking of the photographs and retention of >>>one<<< of these was a search, and, if so, whether it was"
+        },
+        {
+          "text": "two",
+          "start_position": 11275,
+          "end_position": 11278,
+          "parsed_value": 2.0,
+          "context": "of Glazebrook J, and then deal with each of these >>>two<<< issues in turn before addressing s 30.\nBackground"
+        },
+        {
+          "text": "one",
+          "start_position": 11529,
+          "end_position": 11532,
+          "parsed_value": 1.0,
+          "context": "hey saw a Ford Falcon car which, apart from being >>>one<<< of the few on the road,\nwas not doing anything th"
+        },
+        {
+          "text": "three",
+          "start_position": 11934,
+          "end_position": 11939,
+          "parsed_value": 3.0,
+          "context": "e, and conduct breath alcohol testing. There were >>>three<<< men in the car: the driver and two\npassengers, on"
+        },
+        {
+          "text": "two",
+          "start_position": 11971,
+          "end_position": 11974,
+          "parsed_value": 2.0,
+          "context": ". There were three men in the car: the driver and >>>two<<<\npassengers, one of whom was Mr Tamiefuna.\n[9]\nThe"
+        },
+        {
+          "text": "one",
+          "start_position": 11987,
+          "end_position": 11990,
+          "parsed_value": 1.0,
+          "context": "ee men in the car: the driver and two\npassengers, >>>one<<< of whom was Mr Tamiefuna.\n[9]\nThe driver's detail"
+        },
+        {
+          "text": "two",
+          "start_position": 12167,
+          "end_position": 12170,
+          "parsed_value": 2.0,
+          "context": "ng\nimpounded the vehicle. He went to speak to the >>>two<<< passengers in the car. Mr Tamiefuna was in the\nfr"
+        },
+        {
+          "text": "two",
+          "start_position": 12262,
+          "end_position": 12265,
+          "parsed_value": 2.0,
+          "context": "n the\nfront passenger seat. The officer asked the >>>two<<< passengers what they were doing and where they we"
+        },
+        {
+          "text": "three",
+          "start_position": 12830,
+          "end_position": 12835,
+          "parsed_value": 3.0,
+          "context": "IA check for information held by police\nabout the >>>three<<< men. As Davison J said in his reasons for verdict"
+        },
+        {
+          "text": "three",
+          "start_position": 13021,
+          "end_position": 13026,
+          "parsed_value": 3.0,
+          "context": " the NIA checks [DS Bunting] ascertained that all >>>three<<< men had recent convictions for\ncriminal offending"
+        },
+        {
+          "text": "two",
+          "start_position": 13316,
+          "end_position": 13319,
+          "parsed_value": 2.0,
+          "context": "g for the tow truck to arrive, the driver and the >>>two<<< passengers\ngot out of the vehicle. The driver and"
+        },
+        {
+          "text": "four",
+          "start_position": 13684,
+          "end_position": 13688,
+          "parsed_value": 4.0,
+          "context": "er. On further examination he saw that there were >>>four<<< car batteries along with a quantity of other\nprop"
+        },
+        {
+          "text": "three",
+          "start_position": 14996,
+          "end_position": 15001,
+          "parsed_value": 3.0,
+          "context": "said that in light of that, and the fact\nthat the >>>three<<< men had serious criminal histories, he had decide"
+        },
+        {
+          "text": "three",
+          "start_position": 15295,
+          "end_position": 15300,
+          "parsed_value": 3.0,
+          "context": "ords the details of the vehicle, the names of the >>>three<<< men and, among other things, Mr Tamiefuna's\ndate "
+        },
+        {
+          "text": "Two",
+          "start_position": 15670,
+          "end_position": 15673,
+          "parsed_value": 2.0,
+          "context": "Mr Tamiefuna taken at 4.33\nam on 5 November 2019. >>>Two<<< of the three photographs admitted in evidence at "
+        },
+        {
+          "text": "three",
+          "start_position": 15681,
+          "end_position": 15686,
+          "parsed_value": 3.0,
+          "context": "a taken at 4.33\nam on 5 November 2019. Two of the >>>three<<< photographs admitted in evidence at trial match t"
+        },
+        {
+          "text": "two",
+          "start_position": 17086,
+          "end_position": 17089,
+          "parsed_value": 2.0,
+          "context": "eak down whether the search\nwas unreasonable into >>>two<<< questions, the first being whether this was a sea"
+        },
+        {
+          "text": "one",
+          "start_position": 17534,
+          "end_position": 17537,
+          "parsed_value": 1.0,
+          "context": "ughfare, taking photographs of him, and retaining >>>one<<< of these photographs on\nthe NIA. It is not immedi"
+        },
+        {
+          "text": "two",
+          "start_position": 19040,
+          "end_position": 19043,
+          "parsed_value": 2.0,
+          "context": "ined that a reasonable expectation of privacy has >>>two<<< components. The\nfirst is that the individual subj"
+        },
+        {
+          "text": "one",
+          "start_position": 19201,
+          "end_position": 19204,
+          "parsed_value": 1.0,
+          "context": "police activity;\nand, second, the expectation was >>>one<<< that society is prepared to recognise as reasonab"
+        },
+        {
+          "text": "one",
+          "start_position": 19616,
+          "end_position": 19619,
+          "parsed_value": 1.0,
+          "context": "ation of\nprivacy was reasonable was “a contextual >>>one<<<, requiring a consideration of the particular circ"
+        },
+        {
+          "text": "one",
+          "start_position": 26325,
+          "end_position": 26328,
+          "parsed_value": 1.0,
+          "context": "hat DS\nBunting took the photographs, and retained >>>one<<< on the NIA, because he thought that this informat"
+        },
+        {
+          "text": "two",
+          "start_position": 29077,
+          "end_position": 29080,
+          "parsed_value": 2.0,
+          "context": ". But, as we have said, the evidence\nwas that the >>>two<<< actions were linked. Accordingly, the taking of t"
+        },
+        {
+          "text": "one",
+          "start_position": 29202,
+          "end_position": 29205,
+          "parsed_value": 1.0,
+          "context": "be separated\nfrom the fact that contemporaneously >>>one<<< of the photographs was placed and retained on the"
+        },
+        {
+          "text": "one",
+          "start_position": 33282,
+          "end_position": 33285,
+          "parsed_value": 1.0,
+          "context": "aid he decided to take the photographs and retain >>>one<<<\nof them on the NIA. It suffices to set out three "
+        },
+        {
+          "text": "three",
+          "start_position": 33329,
+          "end_position": 33334,
+          "parsed_value": 3.0,
+          "context": "in one\nof them on the NIA. It suffices to set out >>>three<<< passages from DS Bunting's evidence.\n[42]\nIn the "
+        },
+        {
+          "text": "three",
+          "start_position": 34258,
+          "end_position": 34263,
+          "parsed_value": 3.0,
+          "context": "g and so it was intelligence in\nterms of that the >>>three<<< people were associates associated to each other, "
+        },
+        {
+          "text": "One",
+          "start_position": 35847,
+          "end_position": 35850,
+          "parsed_value": 1.0,
+          "context": "cause they look suspicious or different”. 44\n[46]\n>>>One<<< of the complexities in this area is the effect of"
+        },
+        {
+          "text": "two",
+          "start_position": 38184,
+          "end_position": 38187,
+          "parsed_value": 2.0,
+          "context": " cases are distinguished from the present case by\n>>>two<<< factors. First, there is a difference between the"
+        },
+        {
+          "text": "one",
+          "start_position": 38857,
+          "end_position": 38860,
+          "parsed_value": 1.0,
+          "context": "ong to characterise the case for the appellant as >>>one<<< in which he essentially\nargues for a right to be "
+        },
+        {
+          "text": "Two",
+          "start_position": 40008,
+          "end_position": 40011,
+          "parsed_value": 2.0,
+          "context": "re was personal, namely, Mr Tamiefuna's image. 54 >>>Two<<< of the photographs,\nincluding the one on the NIA,"
+        },
+        {
+          "text": "one",
+          "start_position": 40046,
+          "end_position": 40049,
+          "parsed_value": 1.0,
+          "context": "s image. 54 Two of the photographs,\nincluding the >>>one<<< on the NIA, show his face. The personal and sensi"
+        },
+        {
+          "text": "three",
+          "start_position": 43604,
+          "end_position": 43609,
+          "parsed_value": 3.0,
+          "context": "ghts. In reaching that conclusion we have applied >>>three<<< of the four of the factors\ndiscussed in Alsford t"
+        },
+        {
+          "text": "four",
+          "start_position": 43617,
+          "end_position": 43621,
+          "parsed_value": 4.0,
+          "context": "hing that conclusion we have applied three of the >>>four<<< of the factors\ndiscussed in Alsford to determine "
+        },
+        {
+          "text": "two",
+          "start_position": 49081,
+          "end_position": 49084,
+          "parsed_value": 2.0,
+          "context": "s not extend to authorise what occurred here. The >>>two<<<-stage test from R v\nWaterfield, relied on by the "
+        },
+        {
+          "text": "one",
+          "start_position": 50669,
+          "end_position": 50672,
+          "parsed_value": 1.0,
+          "context": "h, at the time he took the photographs\nand stored >>>one<<< of them, he was not actually investigating an off"
+        },
+        {
+          "text": "one",
+          "start_position": 51028,
+          "end_position": 51031,
+          "parsed_value": 1.0,
+          "context": "h the photographs of Mr Tamiefuna were taken, and >>>one<<<\nretained, made this a search. That there is no fr"
+        },
+        {
+          "text": "three",
+          "start_position": 56409,
+          "end_position": 56414,
+          "parsed_value": 3.0,
+          "context": "say a little more about the detail of each of the >>>three<<< relevant statutes in turn.\nThe Policing Act 2008\n"
+        },
+        {
+          "text": "one",
+          "start_position": 66094,
+          "end_position": 66097,
+          "parsed_value": 1.0,
+          "context": "o take the photographs of Mr\nTamiefuna and retain >>>one<<< of these photographs on the NIA. That would be to"
+        },
+        {
+          "text": "one",
+          "start_position": 67573,
+          "end_position": 67576,
+          "parsed_value": 1.0,
+          "context": "evaporated relatively quickly and the goal\nbecame >>>one<<< of general intelligence gathering just in case so"
+        },
+        {
+          "text": "one",
+          "start_position": 67702,
+          "end_position": 67705,
+          "parsed_value": 1.0,
+          "context": " which also\nmeant the search here was an unlawful >>>one<<<.\n[100]\nIn combination, these factors meant the se"
+        },
+        {
+          "text": "one",
+          "start_position": 67780,
+          "end_position": 67783,
+          "parsed_value": 1.0,
+          "context": "hese factors meant the search was an unreasonable >>>one<<<.\n[101]\nThe collection and retention of Mr Tamiefu"
+        },
+        {
+          "text": "one",
+          "start_position": 71900,
+          "end_position": 71903,
+          "parsed_value": 1.0,
+          "context": "at the Court of Appeal's approach was an orthodox >>>one<<< and\nthere is no need to revisit what is now a wel"
+        },
+        {
+          "text": "one",
+          "start_position": 74749,
+          "end_position": 74752,
+          "parsed_value": 1.0,
+          "context": "d to the NIA meant that the breach was an ongoing >>>one<<<. The breach was therefore\nmore serious than the C"
+        },
+        {
+          "text": "one",
+          "start_position": 75945,
+          "end_position": 75948,
+          "parsed_value": 1.0,
+          "context": "not just a matter of balancing the impropriety on >>>one<<< side against the\nneed to bring offenders to justi"
+        },
+        {
+          "text": "one",
+          "start_position": 78909,
+          "end_position": 78912,
+          "parsed_value": 1.0,
+          "context": "9]\nOn 30 July 2021, Mr Tamiefuna was convicted of >>>one<<< charge of aggravated robbery, after a judge alone"
+        },
+        {
+          "text": "one",
+          "start_position": 79552,
+          "end_position": 79555,
+          "parsed_value": 1.0,
+          "context": " a vital link in Mr Tamiefuna's\nidentification as >>>one<<< of those involved in the robbery which had taken "
+        },
+        {
+          "text": "three",
+          "start_position": 79832,
+          "end_position": 79837,
+          "parsed_value": 3.0,
+          "context": "L 1111536\n © Thomson Reuters.\n24\n[121]\nThere were >>>three<<< main strands of evidence linking Mr Tamiefuna to "
+        },
+        {
+          "text": "four",
+          "start_position": 83402,
+          "end_position": 83406,
+          "parsed_value": 4.0,
+          "context": "(despite there being no women in the car) 137 and >>>four<<< car batteries (items commonly stolen\nfor use as s"
+        },
+        {
+          "text": "three",
+          "start_position": 83487,
+          "end_position": 83492,
+          "parsed_value": 3.0,
+          "context": "stolen\nfor use as scrap). The NIA showed that all >>>three<<< men in the car had recent convictions for propert"
+        },
+        {
+          "text": "one",
+          "start_position": 83939,
+          "end_position": 83942,
+          "parsed_value": 1.0,
+          "context": "g took photographs on his mobile phone, including >>>one<<< of Mr Tamiefuna standing on the\nfootpath next to "
+        },
+        {
+          "text": "three",
+          "start_position": 85510,
+          "end_position": 85515,
+          "parsed_value": 3.0,
+          "context": " was aware of their criminal convictions that all >>>three<<< of them had some serious criminal\nconvictions rec"
+        },
+        {
+          "text": "four",
+          "start_position": 85855,
+          "end_position": 85859,
+          "parsed_value": 4.0,
+          "context": "\nno woman in the car. The nature of the property, >>>four<<< car batteries, it's a commonly stolen item\n\nTamie"
+        },
+        {
+          "text": "four",
+          "start_position": 86019,
+          "end_position": 86023,
+          "parsed_value": 4.0,
+          "context": "euters.\n26\nfor use for scrap. And that, you know, >>>four<<< of them in a car. Usually a car, you know, it's n"
+        },
+        {
+          "text": "three",
+          "start_position": 87188,
+          "end_position": 87193,
+          "parsed_value": 3.0,
+          "context": " travelling from LUANDA DRIVE onto Glen Road\nwith >>>three<<< male occupants. Stopped on Glen Road.\nDriver was "
+        },
+        {
+          "text": "three",
+          "start_position": 93152,
+          "end_position": 93157,
+          "parsed_value": 3.0,
+          "context": " that the conduct in this case appeared to breach >>>three<<< information privacy principles\nunder s 6 of the P"
+        },
+        {
+          "text": "three",
+          "start_position": 94889,
+          "end_position": 94894,
+          "parsed_value": 3.0,
+          "context": "photograph on the NIA constituted a breach of the >>>three<<< privacy principles it identified.\n[153]\nIt is sub"
+        },
+        {
+          "text": "three",
+          "start_position": 96987,
+          "end_position": 96992,
+          "parsed_value": 3.0,
+          "context": " if it did, the short period of retention (around >>>three<<< weeks) before Mr Tamiefuna was\nimplicated in seri"
+        },
+        {
+          "text": "two",
+          "start_position": 99828,
+          "end_position": 99831,
+          "parsed_value": 2.0,
+          "context": "ercise of powers\nis unlawful requires considering >>>two<<< questions (the Waterfield requirements): first, w"
+        },
+        {
+          "text": "one",
+          "start_position": 103416,
+          "end_position": 103419,
+          "parsed_value": 1.0,
+          "context": "e-gathering function\n[170]\nThe Crown submits that >>>one<<< of the powers of the police at common law is to g"
+        },
+        {
+          "text": "One",
+          "start_position": 103645,
+          "end_position": 103648,
+          "parsed_value": 1.0,
+          "context": " as\nconfirmed by this Court in R v Alsford.\n[171]\n>>>One<<< of the issues in Alsford was whether search warra"
+        },
+        {
+          "text": "One",
+          "start_position": 104023,
+          "end_position": 104026,
+          "parsed_value": 1.0,
+          "context": " such evidence for a number of reasons. 185\n[172]\n>>>One<<< of the reasons given was that a blanket rule woul"
+        },
+        {
+          "text": "two",
+          "start_position": 105465,
+          "end_position": 105468,
+          "parsed_value": 2.0,
+          "context": "ffices for the purposes of this appeal to discuss >>>two<<< New Zealand cases: the decision of a full court\no"
+        },
+        {
+          "text": "one",
+          "start_position": 107052,
+          "end_position": 107055,
+          "parsed_value": 1.0,
+          "context": "onable: 193\n“[52]\nOn the merits there can be only >>>one<<< answer. The appellant was a willing participant\ni"
+        },
+        {
+          "text": "two",
+          "start_position": 108489,
+          "end_position": 108492,
+          "parsed_value": 2.0,
+          "context": " the suspect's driveway. 194\n[180]\nMr Lorigan and >>>two<<< other people were among the persons who visited t"
+        },
+        {
+          "text": "one",
+          "start_position": 113744,
+          "end_position": 113747,
+          "parsed_value": 1.0,
+          "context": "mments\nin the leave judgment of this Court. I add >>>one<<< caveat. While it is important that there is no st"
+        },
+        {
+          "text": "one",
+          "start_position": 119331,
+          "end_position": 119334,
+          "parsed_value": 1.0,
+          "context": "ast at the time of the surveillance, there was no\n>>>one<<< in lawful custody having been detained for the co"
+        },
+        {
+          "text": "five",
+          "start_position": 119736,
+          "end_position": 119740,
+          "parsed_value": 5.0,
+          "context": "en the length of the surveillance operation (some >>>five<<<\nmonths), it is probable that there were many peop"
+        },
+        {
+          "text": "One",
+          "start_position": 121447,
+          "end_position": 121450,
+          "parsed_value": 1.0,
+          "context": "illance is a search. 224\nPrivacy principles\n[204]\n>>>One<<< of the issues in Alsford concerned the use by the"
+        },
+        {
+          "text": "one",
+          "start_position": 126572,
+          "end_position": 126575,
+          "parsed_value": 1.0,
+          "context": "lice activity and, secondly, that expectation was >>>one<<< that society is prepared to\nrecognise as reasonab"
+        },
+        {
+          "text": "one",
+          "start_position": 133737,
+          "end_position": 133740,
+          "parsed_value": 1.0,
+          "context": " in the New Zealand context in\na case such as the >>>one<<< before it: 260\n“[63]\nTo summarise, the question w"
+        },
+        {
+          "text": "one",
+          "start_position": 134159,
+          "end_position": 134162,
+          "parsed_value": 1.0,
+          "context": "he determination of that question is a contextual >>>one<<<, requiring a\nconsideration of the particular circ"
+        },
+        {
+          "text": "one",
+          "start_position": 136612,
+          "end_position": 136615,
+          "parsed_value": 1.0,
+          "context": "cluding the police). 268 It is a subtle point but\n>>>one<<< that could affect the analysis in some cases.\nWas"
+        },
+        {
+          "text": "five",
+          "start_position": 141606,
+          "end_position": 141610,
+          "parsed_value": 5.0,
+          "context": "oad. The footage was held\nto be admissible by all >>>five<<< judges of this Court. 283 Elias CJ would have fou"
+        },
+        {
+          "text": "one",
+          "start_position": 144403,
+          "end_position": 144406,
+          "parsed_value": 1.0,
+          "context": "an unlawful search is necessarily an unreasonable >>>one<<< on the basis that\nit cannot be reasonable for law"
+        },
+        {
+          "text": "four",
+          "start_position": 147543,
+          "end_position": 147547,
+          "parsed_value": 4.0,
+          "context": "there was no woman in the car and the presence of >>>four<<< batteries\nin the boot when it would not be usual "
+        },
+        {
+          "text": "three",
+          "start_position": 154023,
+          "end_position": 154028,
+          "parsed_value": 3.0,
+          "context": "eld that the police actions in this case breached >>>three<<< of the privacy principles:\nprinciple 1, principle"
+        },
+        {
+          "text": "one",
+          "start_position": 156616,
+          "end_position": 156619,
+          "parsed_value": 1.0,
+          "context": "lawful and reasonable search into\nan unreasonable >>>one<<<.\nPrinciple 9\n[265]\nPrinciple 9 provides that pers"
+        },
+        {
+          "text": "one",
+          "start_position": 166286,
+          "end_position": 166289,
+          "parsed_value": 1.0,
+          "context": "ife. 348 This extends to\nelements of control over >>>one<<<'s image. 349 The mere storing of an individual's "
+        },
+        {
+          "text": "three",
+          "start_position": 168530,
+          "end_position": 168535,
+          "parsed_value": 3.0,
+          "context": "ng other information, a photograph of Mr Catt\nfor >>>three<<< years. 357 The European Court later emphasised th"
+        },
+        {
+          "text": "six",
+          "start_position": 168752,
+          "end_position": 168755,
+          "parsed_value": 6.0,
+          "context": "quirement to retain such records for a\nminimum of >>>six<<< years. 359 The European Court's art 8 concerns we"
+        },
+        {
+          "text": "three",
+          "start_position": 171330,
+          "end_position": 171335,
+          "parsed_value": 3.0,
+          "context": "of Mr Tamiefuna for the short period of (at most) >>>three<<< weeks before it\nimplicated him in serious crimina"
+        },
+        {
+          "text": "one",
+          "start_position": 173295,
+          "end_position": 173298,
+          "parsed_value": 1.0,
+          "context": "mission of the evidence. Any breach, if\nthere was >>>one<<<, was very much at the lower end of the scale and "
+        },
+        {
+          "text": "three",
+          "start_position": 175339,
+          "end_position": 175344,
+          "parsed_value": 3.0,
+          "context": "[300]\nMr Tamiefuna submits that there should be a >>>three<<<-step evaluative test for applying s 30(2):\n“(a)\nI"
+        },
+        {
+          "text": "one",
+          "start_position": 177925,
+          "end_position": 177928,
+          "parsed_value": 1.0,
+          "context": "y. An effective and credible system of justice is >>>one<<< that gives substantive\neffect to human rights and"
+        },
+        {
+          "text": "three",
+          "start_position": 187556,
+          "end_position": 187561,
+          "parsed_value": 3.0,
+          "context": "hose expectations are influenced by\nthe fact that >>>three<<< official acts by Detective Sergeant Bunting are i"
+        },
+        {
+          "text": "three",
+          "start_position": 194052,
+          "end_position": 194057,
+          "parsed_value": 3.0,
+          "context": " general intelligence purposes, was issued almost >>>three<<< years after the nominated photograph was\nuploaded"
+        },
+        {
+          "text": "two",
+          "start_position": 224977,
+          "end_position": 224980,
+          "parsed_value": 2.0,
+          "context": "point was not addressed specifically by the other >>>two<<<\njudges, although McGrath J did consider the polic"
+        },
+        {
+          "text": "two",
+          "start_position": 235446,
+          "end_position": 235449,
+          "parsed_value": 2.0,
+          "context": " See McGrath J's comment in Ngan referring to the >>>two<<< possible\nmeanings of search: Ngan, above n 165, a"
+        },
+        {
+          "text": "two",
+          "start_position": 236838,
+          "end_position": 236841,
+          "parsed_value": 2.0,
+          "context": "nd Rowe, above n 208. See the discussion of these >>>two<<< cases at [190]\nabove.\n277\nNew Zealand Police | Ng"
+        },
+        {
+          "text": "one",
+          "start_position": 244100,
+          "end_position": 244103,
+          "parsed_value": 1.0,
+          "context": "t non-compliance is necessary—is a relatively low >>>one<<<”: Alsford, above n 185, at\n[34].\n327\nCA judgment,"
+        },
+        {
+          "text": "six",
+          "start_position": 249083,
+          "end_position": 249086,
+          "parsed_value": 6.0,
+          "context": "etention of the data, given it was not clear that >>>six<<<-\nyearly reviews “were conducted in any meaningful"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Alexander v Police",
+    "year": 2012,
+    "citation": "[2012] NZHC 1686",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Whata J",
+    "counsel_prosecution": "K B Bell and C D Newman; Raymond Donnelly & Co, Christchurch",
+    "counsel_defence": "R Maze; R Maze, Christchurch"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving while suspended",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against conviction for driving while suspended; appellant argued evidence of suspension inadmissible due to NZBORA breaches"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Notice of suspension of driver's licence",
+    "evidence_categories": [
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 22",
+        "description": "Arbitrary detention - unlawful detention when instructed to accompany officer to Oxford Police Station",
+        "quote": "I am prepared to find that the detention was arbitrary and the impropriety of that detention sufficiently substantial to require a careful examination of whether or not, in the circumstances, the evidence about the suspension ought to come in."
+      },
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - alleged that suspension amounted to seizure carried out in unreasonable manner",
+        "quote": "I do not accept the next proposition, namely that there was a seizure because Mr Alexander's right to drive was taken from him."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Section 22 breach established (arbitrary detention); section 21 breach not established (suspension does not constitute seizure)"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I am prepared to find that the detention was arbitrary and the impropriety of that detention sufficiently substantial to require a careful examination of whether or not, in the circumstances, the evidence about the suspension ought to come in.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "Either way, that is a substantial interference with the liberty of Mr Alexander, and his family, and one that is not contemplated by s 95 or warranted by it.",
+      "note": "Court found detention arbitrary but only by a fine margin given the context"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court did not expressly characterise the impropriety as deliberate, reckless, or bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "A key feature in my reasoning is that the impropriety has nothing to do with the evidence of the actual offending, namely the act of driving while under suspension.",
+      "note": "Evidence was reliable and unconnected to the impropriety"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "While it might be said that the offending is at the lower end of the scale and not serious, and that is a factor supporting exclusion, driving with excess speed (and/or excess alcohol) are matters of significant public concern. The Supreme Court in Aylwin v New Zealand Police expressed limited tolerance for offending of this nature, given the dangers presented by it. I therefore consider that there are significant policy reasons for taking a firm line in relation to such offending",
+      "note": "Court acknowledged offending at lower end but emphasized public safety concerns"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": "Appeal against suspension under ss 101 and 109 of the Land Transport Act",
+      "quote": "I consider that to the extent that there is a remedy, it should have been pursued via an appeal against the suspension pursuant to ss 101 and 109 of the Land Transport Act.",
+      "note": "Court noted appellant did not pursue statutory appeal remedy"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Causal connection between impropriety and evidence of offending",
+        "direction": "favours_admission",
+        "quote": "A key feature in my reasoning is that the impropriety has nothing to do with the evidence of the actual offending, namely the act of driving while under suspension."
+      },
+      {
+        "description": "Credibility of justice system if evidence excluded",
+        "direction": "favours_admission",
+        "quote": "I think very serious doubts about the credibility of our justice system would arise if a person such as Mr Alexander, knowing that he or she is subject to a notice of suspension, can raise a breach of the NZBORA which has nothing to do with proving the act of speeding or the act of driving while under a suspension."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Sufficiently substantial to require careful examination but not sufficient to warrant exclusion",
+      "quote": "I am prepared to find that the detention was arbitrary and the impropriety of that detention sufficiently substantial to require a careful examination of whether or not, in the circumstances, the evidence about the suspension ought to come in. Ultimately I have resolved that exclusion of the evidence of suspension would be disproportionate to the impropriety in this case."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I think very serious doubts about the credibility of our justice system would arise if a person such as Mr Alexander, knowing that he or she is subject to a notice of suspension, can raise a breach of the NZBORA which has nothing to do with proving the act of speeding or the act of driving while under a suspension."
+    },
+    "note": "Court conducted careful balancing but concluded exclusion disproportionate given lack of causal connection between impropriety and evidence of offending"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Goodwin (No 2) [1993] 2 NZLR 390",
+        "case_name": "R v Goodwin (No 2)",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Secretary of State of the Home Department, ex p Pierson [1998] AC 539",
+        "case_name": "R v Secretary of State of the Home Department, ex p Pierson",
+        "neutral_citation": null,
+        "court": "UKHL",
+        "year": 1998
+      },
+      {
+        "verbatim": "R v Wicks [1998] AC 92",
+        "case_name": "R v Wicks",
+        "neutral_citation": null,
+        "court": "UKHL",
+        "year": 1998
+      },
+      {
+        "verbatim": "Moffat v New Zealand Transport Agency HC Dunedin CIV 2010-409-002397, 24 June 2011",
+        "case_name": "Moffat v New Zealand Transport Agency",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Aylwin v New Zealand Police [2008] NZSC 113",
+        "case_name": "Aylwin v New Zealand Police",
+        "neutral_citation": "[2008] NZSC 113",
+        "court": "NZSC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Birchler v New Zealand Police [2010] NZSC 109",
+        "case_name": "Birchler v New Zealand Police",
+        "neutral_citation": "[2010] NZSC 109",
+        "court": "NZSC",
+        "year": 2010
+      }
+    ],
+    "precedent_application": "R v Goodwin (No 2) applied to establish that unlawful detention is arbitrary; Aylwin v New Zealand Police cited for proposition that courts should take firm line on speeding offences given public safety concerns",
+    "specific_reasoning": "Court relied on Goodwin to find that in absence of special circumstances, unlawful detention will be arbitrary. Court distinguished Birchler (where statutory non-compliance provided defence) on basis that immediate effect of suspension is legislatively mandated and not amenable to retrospective invalidity for purpose of defending charge of driving while suspended."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Notice of suspension",
+        "admissible": true,
+        "reason": "Exclusion disproportionate to impropriety; impropriety unconnected to evidence of actual offending; alternative remedies available; public safety concerns",
+        "quote": "Ultimately I have resolved that exclusion of the evidence of suspension would be disproportionate to the impropriety in this case."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved novel question of whether suspension of driver's licence constitutes 'seizure' under s 21 NZBORA. Court held it does not. Court also addressed whether NZBORA breach vitiates suspension itself, holding that immediate effect of suspension is legislatively mandated and not amenable to retrospective invalidity.",
+    "reasoning_summary": "Court found arbitrary detention established but exclusion disproportionate because: (1) impropriety had no causal connection to evidence of actual offending (driving while suspended); (2) alternative statutory remedies (appeal against suspension) were available but not pursued; (3) public safety concerns regarding speeding offences warrant firm approach; (4) excluding evidence would undermine credibility of justice system. Court rejected argument that suspension constitutes seizure under s 21."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court's analysis is thorough and clear. The finding of impropriety (arbitrary detention) is explicit, as is the proportionality determination (exclusion not proportionate). The court engaged with multiple s 30(3) factors though not all were expressly labeled as such. The case also contains significant obiter on whether suspension constitutes seizure and whether NZBORA breach vitiates suspension itself.",
+    "processed_date": "2026-07-30T12:42:02.149508",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.89,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:42:02.150548",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2005,
+          "end_position": 2008,
+          "parsed_value": 1.0,
+          "context": "ial interference with liberty of A and family\nand >>>one<<< that was not contemplated by s 95 LTA or warrante"
+        },
+        {
+          "text": "two",
+          "start_position": 4027,
+          "end_position": 4030,
+          "parsed_value": 2.0,
+          "context": " After a\nwait of somewhere between 30 minutes and >>>two<<< to three hours, Mr Alexander was given the formal"
+        },
+        {
+          "text": "three",
+          "start_position": 4034,
+          "end_position": 4039,
+          "parsed_value": 3.0,
+          "context": "a\nwait of somewhere between 30 minutes and two to >>>three<<< hours, Mr Alexander was given the formal\nnotice o"
+        },
+        {
+          "text": "one",
+          "start_position": 7612,
+          "end_position": 7615,
+          "parsed_value": 1.0,
+          "context": "t in the country.\nTo me it does not really matter >>>one<<< way or the other. The fact is that they went to\nO"
+        },
+        {
+          "text": "five",
+          "start_position": 15149,
+          "end_position": 15153,
+          "parsed_value": 5.0,
+          "context": "ged, the Agency must remove the suspension within >>>five<<< working days or dismiss the appeal. A\nsecond righ"
+        },
+        {
+          "text": "two",
+          "start_position": 15806,
+          "end_position": 15809,
+          "parsed_value": 2.0,
+          "context": "n procedures, with immediate effect on notice and >>>two<<<\nrights of appeal, it seems to me that the suspens"
+        },
+        {
+          "text": "two",
+          "start_position": 18739,
+          "end_position": 18742,
+          "parsed_value": 2.0,
+          "context": "he evidence they were kept waiting\nfor as long as >>>two<<< to three hours. Either way, that is a substantial"
+        },
+        {
+          "text": "three",
+          "start_position": 18746,
+          "end_position": 18751,
+          "parsed_value": 3.0,
+          "context": "ence they were kept waiting\nfor as long as two to >>>three<<< hours. Either way, that is a substantial interfer"
+        },
+        {
+          "text": "one",
+          "start_position": 18860,
+          "end_position": 18863,
+          "parsed_value": 1.0,
+          "context": " the liberty of Mr\nAlexander, and his family, and >>>one<<< that is not contemplated by s 95 or warranted by "
+        },
+        {
+          "text": "one",
+          "start_position": 21661,
+          "end_position": 21664,
+          "parsed_value": 1.0,
+          "context": "izure as including a right to be free from having >>>one<<<'s licence suspended.\nI readily accept that intang"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

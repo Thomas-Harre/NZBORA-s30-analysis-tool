@@ -1,0 +1,253 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Norling",
+    "year": 2018,
+    "citation": "[2018] NZDC 3979",
+    "court": "NZDC",
+    "court_location": "Christchurch",
+    "judge_name": "Judge A D Garland",
+    "counsel_prosecution": "S Burdes",
+    "counsel_defence": "P Johnson"
+  },
+  "charges_context": {
+    "nature_of_charges": "Unlawful possession of airgun, ammunition, and knife; driving while suspended",
+    "offence_categories": [
+      "firearms",
+      "traffic",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility hearing"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical items: knives, glass pipes, ammunition, air rifle",
+    "evidence_categories": [
+      "firearms",
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Right to privacy - breach of s 131 Search and Surveillance Act 2012",
+        "quote": "The right breached was the defendant's right to privacy."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "Breach of statutory requirement under Search and Surveillance Act 2012, s 131 - failure to provide identification and notice to person in charge of vehicle"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The Police therefore accept that all of the evidence in relation to all charges (except driving while suspended — third or subsequent) was improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "qualified",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_admission",
+      "quote": "The right breached was the defendant's right to privacy. That is a significant right, however, the right to privacy of a vehicle is less than that attached to a house or a human body.",
+      "note": "Court acknowledged privacy as significant but qualified it as less important than privacy of house or body"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "I conclude that the nature of the impropriety in this case can be categorised as a honest and genuine error by [Constable 1] at the lower end of the scale. In my view, Mr Norling was not prejudiced by [Constable 1]'s error.",
+      "note": "Court found it was not in bad faith, was an honest and genuine error at the lower end of the scale"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The items discovered are real evidence and are central to the Police case.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I agree with counsel, that although the individual charges are not at the most serious end of the spectrum, the combination of drugs paraphernalia and weapons makes it appropriate to categorise the offences charged as moderate to serious.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The only other investigatory technique available to the Police was to obtain a search warrant and/or secure the vehicle under s 117 of the Act while a warrant was sought. In my view, that option was not practicable in the circumstances faced by [Constable 1].",
+      "note": "Court found obtaining a warrant was not practicable in the circumstances"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "There is no real or meaningful remedy other than exclusion of the evidence from trial in the circumstances of this case.",
+      "note": "Court found no alternative remedy available, but this did not favour either direction"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Neither of these considerations are applicable in the context of this case.",
+      "note": "Court explicitly stated this factor was not applicable"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Neither of these considerations are applicable in the context of this case.",
+      "note": "Court explicitly stated this factor was not applicable"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "breach at the lowest end of the scale",
+      "quote": "In the present case, the breach of the privacy was a breach of an important right. The breach was not in bad faith. It was a breach at the lowest end of the scale."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I reach the view that exclusion of the evidence would not be proportionate to the impropriety after giving appropriate weight to the impropriety and taking proper account of the need for an effective and credible system of justice."
+    },
+    "note": null
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "McGarrett v R [2017] NZCA 204",
+        "case_name": "McGarrett v R",
+        "neutral_citation": "[2017] NZCA 204",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Williams [2017] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2017
+      }
+    ],
+    "precedent_application": "Court applied McGarrett v R and R v Williams to establish that police officers are not bound to obtain a warrant every time they have sufficient information to justify one, and that regard must be had to the practicalities of policing",
+    "specific_reasoning": "The court cited R v Williams for the proposition that 'Regard must be had to the practicalities of policing, including whether a property can be kept under surveillance, and the resources available to officers at the time in assessing whether the situation faced by a police officer made it reasonable to invoke a warrantless power'. This supported the finding that it was reasonable for the officer to conclude a warrant was not practicable in the circumstances."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All physical evidence (knives, ammunition, air rifle, drug paraphernalia)",
+        "admissible": true,
+        "reason": "Exclusion not proportionate to impropriety - breach at lowest end of scale, evidence central to case, offending moderate to serious, no practicable alternative investigatory technique",
+        "quote": "I therefore rule that the evidence obtained as a result of the search is admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The officer complied with s 20 SSA requirements for warrantless search and gave notice to the passenger, but failed to give notice to the defendant who was the person in charge of the vehicle. The officer did tell the defendant he would be searching the vehicle, but did not name the enactment or reason. Backup officers who arrived later did comply with s 131 before conducting their search.",
+    "reasoning_summary": "The court found the search was unlawful due to failure to comply with s 131 SSA, but admitted the evidence because: (1) the breach was an honest and genuine error at the lower end of the scale; (2) the defendant was not prejudiced; (3) the officer had reasonable grounds for warrantless search under s 20; (4) obtaining a warrant was not practicable; (5) the evidence was central to a moderately serious case; and (6) exclusion would not be proportionate to the impropriety when considering the need for an effective and credible system of justice."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with explicit findings on all major s 30(3) factors. Court provided detailed analysis of the s 20 SSA requirements and why the warrantless search would have been lawful if s 131 had been complied with. The judgment is well-structured and reasoning is transparent.",
+    "processed_date": "2026-07-30T15:52:53.139132",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.96,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[1].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:52:53.139905",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 2678,
+          "end_position": 2681,
+          "parsed_value": 2.0,
+          "context": "ckpack belonging to the defendant Mr Norling were >>>two<<< knives in sheaths. The Constable\nthen called for "
+        },
+        {
+          "text": "two",
+          "start_position": 2839,
+          "end_position": 2842,
+          "parsed_value": 2.0,
+          "context": "he search. Located in a purple\nsunglass case were >>>two<<< glass pipes with black and grey residue inside, c"
+        },
+        {
+          "text": "three",
+          "start_position": 11434,
+          "end_position": 11439,
+          "parsed_value": 3.0,
+          "context": "n application for a search warrant may have taken\n>>>three<<< to four hours, counsel submits that there was the"
+        },
+        {
+          "text": "four",
+          "start_position": 11443,
+          "end_position": 11447,
+          "parsed_value": 4.0,
+          "context": "tion for a search warrant may have taken\nthree to >>>four<<< hours, counsel submits that there was the alterna"
+        },
+        {
+          "text": "one",
+          "start_position": 12688,
+          "end_position": 12691,
+          "parsed_value": 1.0,
+          "context": " the evidence.\nThe right breached is an important >>>one<<< which was not at the lower end of the scale. Whil"
+        },
+        {
+          "text": "two",
+          "start_position": 17702,
+          "end_position": 17705,
+          "parsed_value": 2.0,
+          "context": "It was approximately 8pm. He said there\nwere only >>>two<<< officers present. The female passenger had a youn"
+        },
+        {
+          "text": "one",
+          "start_position": 17882,
+          "end_position": 17885,
+          "parsed_value": 1.0,
+          "context": " concerned that obtaining a warrant would require >>>one<<< officer to\nremain with the vehicle while the othe"
+        },
+        {
+          "text": "three",
+          "start_position": 18030,
+          "end_position": 18035,
+          "parsed_value": 3.0,
+          "context": " at that time of the\nevening, it could have taken >>>three<<< to four hours to obtain a warrant.\n[50]\n[Constabl"
+        },
+        {
+          "text": "four",
+          "start_position": 18039,
+          "end_position": 18043,
+          "parsed_value": 4.0,
+          "context": "time of the\nevening, it could have taken three to >>>four<<< hours to obtain a warrant.\n[50]\n[Constable 1] als"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

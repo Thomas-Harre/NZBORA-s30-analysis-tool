@@ -1,0 +1,231 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "JB v R",
+    "year": 2025,
+    "citation": "[2025] NZCA 242",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Eaton J (Campbell J, Venning J, Eaton J)",
+    "counsel_prosecution": "K B Bell; Te Tari Ture o te Karauna | Crown Law Office, Wellington",
+    "counsel_defence": "P J Shamy KC"
+  },
+  "charges_context": {
+    "nature_of_charges": "Refusing to permit a blood sample to be taken (third or subsequent)",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for leave to appeal declined; District Court decision upheld"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Refusal to provide blood sample",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 22",
+        "description": "Right not to be arbitrarily arrested or detained - unlawful restraint and use of handcuffs",
+        "quote": "the unlawful restraint and use of handcuffs gave rise to a 'very temporary' breach of Mr B's right not to be arbitrarily arrested or detained under s 22 of NZBORA"
+      },
+      {
+        "provision": "non-NZBORA",
+        "description": "Assault - taking drink bottle",
+        "quote": "The Judge found that Sergeant McLennan's actions in taking the drink bottle from Mr B technically constituted an assault, described as a 'very minor and somewhat inconsequential' assault."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Judge found a very temporary breach of s 22 NZBORA through unlawful restraint and handcuffing, and a very minor and somewhat inconsequential assault. The Judge rejected alleged breaches of s 23(5) (treatment with humanity and dignity) and s 23(1)(b) (right to consult lawyer)."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The Judge found there was no causative link between either the assault or the restraint and handcuffing and the later refusal to provide a blood sample, and consequently found the refusal evidence was not improperly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "the very minor nature and low consequence of the proven improprieties",
+      "note": "Court of Appeal accepted merit in argument about importance of rights but upheld District Court finding that breaches were minor"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "the police did not act in bad faith or deliberately attempt to undermine Mr B's rights",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the disputed evidence turns on a decision made by Mr B in contradistinction to evidence found in an unlawful search",
+      "note": "Judge distinguished refusal evidence (a decision by the defendant) from evidence obtained through unlawful search"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the offending is serious",
+      "note": "Third or subsequent offence of refusing blood sample"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "there was some urgency associated with the undertaking of the breath/blood alcohol procedures",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "very minor nature and low consequence",
+      "quote": "the very minor nature and low consequence of the proven improprieties"
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "District Court Judge concluded that exclusion would not be a proportionate response to the impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "W (CA624/2022) v R [2023] NZCA 397, [2024] 2 NZLR 61",
+        "case_name": "W v R",
+        "neutral_citation": "[2023] NZCA 397",
+        "court": "NZCA",
+        "year": 2023
+      }
+    ],
+    "precedent_application": "Court of Appeal applied the reformulated criteria from W v R for determining whether to grant leave to appeal pre-trial decisions",
+    "specific_reasoning": "The Court applied W v R criteria and found that while the appeal would eliminate need for trial if successful, the merits were not strong, factual findings were not challenged, and the issues could be dealt with in post-conviction appeal if necessary"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Refusal to provide blood sample",
+        "admissible": true,
+        "reason": "No causative link between proven improprieties and refusal evidence; even if improperly obtained, exclusion would not be proportionate",
+        "quote": "The Judge found there was no causative link between either the assault or the restraint and handcuffing and the later refusal to provide a blood sample, and consequently found the refusal evidence was not improperly obtained. The Judge confirmed that even if she had found the evidence was improperly obtained, she would not have excluded the evidence under s 30 of the Act"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This was a leave to appeal application in the Court of Appeal reviewing a District Court pre-trial admissibility ruling. The Court of Appeal did not conduct a fresh s 30 analysis but reviewed whether the District Court Judge's decision was appealable. The applicant challenged factual findings about causation and responsibility for injuries, but the Court of Appeal found these factual findings were reasonable and not challenged on appeal. The refusal occurred several hours after the improprieties and after multiple consultations with counsel.",
+    "reasoning_summary": "The District Court found NZBORA breaches (s 22 arbitrary detention through unlawful handcuffing, and common law assault) but determined these were not causatively connected to the later refusal to provide a blood sample which occurred hours later after multiple lawyer consultations. Even if the evidence had been improperly obtained, the Judge would not have excluded it given the minor nature of improprieties, lack of bad faith, nature of the evidence as defendant's decision, seriousness of offence, and urgency of breath/blood procedures. The Court of Appeal declined leave to appeal, finding the District Court's factual findings were reasonable and not challenged, and the proposed appeal lacked sufficient merit to warrant pre-trial determination."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a Court of Appeal decision reviewing a District Court s 30 ruling. The s 30 analysis was conducted by the District Court (Judge Elkin), and the Court of Appeal's role was limited to assessing whether leave to appeal should be granted. The s 30 factors extracted are those applied by the District Court Judge as reported in the Court of Appeal judgment. The Court of Appeal did not conduct its own s 30 analysis but reviewed the reasonableness of the District Court's approach.",
+    "processed_date": "2026-07-30T20:11:08.975423",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.84,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:11:08.975761",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "five",
+          "start_position": 6092,
+          "end_position": 6096,
+          "parsed_value": 5.0,
+          "context": "andcuffed for a very short period of\ntime, around >>>five<<< minutes. The handcuffs were removed on arrival ba"
+        },
+        {
+          "text": "three",
+          "start_position": 6994,
+          "end_position": 6999,
+          "parsed_value": 3.0,
+          "context": "udge found that Mr B had spoken\nto his lawyer for >>>three<<< or four minutes shortly after arriving back at th"
+        },
+        {
+          "text": "four",
+          "start_position": 7003,
+          "end_position": 7007,
+          "parsed_value": 4.0,
+          "context": "d that Mr B had spoken\nto his lawyer for three or >>>four<<< minutes shortly after arriving back at the alcoho"
+        },
+        {
+          "text": "four",
+          "start_position": 7552,
+          "end_position": 7556,
+          "parsed_value": 4.0,
+          "context": "\nand instruct a lawyer and did so on no less than >>>four<<< occasions, including three in-person meetings. Th"
+        },
+        {
+          "text": "three",
+          "start_position": 7578,
+          "end_position": 7583,
+          "parsed_value": 3.0,
+          "context": " did so on no less than four occasions, including >>>three<<< in-person meetings. The\nJudge was easily satisfie"
+        },
+        {
+          "text": "two",
+          "start_position": 12350,
+          "end_position": 12353,
+          "parsed_value": 2.0,
+          "context": "— out of time\n[17]\nMr B filed for leave to appeal >>>two<<< days out of time due to a miscalculation of the 2"
+        },
+        {
+          "text": "two",
+          "start_position": 15820,
+          "end_position": 15823,
+          "parsed_value": 2.0,
+          "context": "rt Act 1998, s 60(1)(b) and (3). Maximum penalty: >>>two<<< years' imprisonment or a $6,000 fine.\n2\nR v B [20"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

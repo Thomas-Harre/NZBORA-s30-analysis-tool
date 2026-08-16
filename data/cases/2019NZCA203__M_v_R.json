@@ -1,0 +1,313 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "M v R",
+    "year": 2019,
+    "citation": "[2019] NZCA 203",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Kós P, Peters J, Mander J",
+    "counsel_prosecution": "E J Hoskin; Crown Law Office, Wellington",
+    "counsel_defence": "M Zintl"
+  },
+  "charges_context": {
+    "nature_of_charges": "Sexual violation by unlawful sexual connection",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal against District Court ruling admitting DNA evidence; Court of Appeal ruled evidence inadmissible"
+  },
+  "evidence_details": {
+    "type_of_evidence": "DNA evidence from fingernail clippings and finger swabs",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "Bearing in mind both s 21 of the Bill of Rights Act 1990, and the specific regime laid down in the Criminal Investigations (Bodily Samples) Act, we consider explicit language necessary to authorise seizure of samples or parts from the human body itself."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Serious intrusion on right to be free from unreasonable search and seizure; absolute right to refuse consent to taking of fingernail clippings"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "In the absence of s 88 [of the Search Act], the Crown accepts that [the constable] was not authorised to require the applicant's fingers to be swabbed or his fingernails clipped. It is consequently accepted the swabs, clippings, and subsequent DNA analysis derived from the fingernail clippings, were improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "We have concluded that the appellant was at liberty to refuse to provide samples of his fingernail clippings. Unlike blood or buccal samples, its production could not be compelled by a different statutory process... the right to protection of bodily integrity here was an absolute one... These considerations tend strongly against admission of the contested evidence.",
+      "note": "Court emphasized this was an absolute right to refuse, more protective than rights relating to blood or buccal samples"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "In context, we consider the constable was careless as to the existence of a legal right to compel production of the fingernail clippings... That carelessness as to the appellant's rights tends against admission of the evidence.",
+      "note": "Court found constable acted without bad faith but was careless about legal entitlement; rejected District Court's finding that this favoured admissibility"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence here is real evidence. It is of a scientific nature, and inherently reliable. As Blanchard J observed in Hamed v R, the fact the evidence is real evidence, with inherent reliability and probative value, favours admissibility.",
+      "note": "Court also noted exclusion would weaken Crown case though not necessarily fatally"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The alleged offending is one charge of sexual violation by unlawful sexual connection. It involves a 15-year-old complainant. The maximum penalty provided by statute is 20 years' imprisonment. It is a serious offence. This consideration tends towards admission of the evidence.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The Crown acknowledges that the constable could have sought the appellant's consent, but did not do so. The Crown has been unable to point to any other alternative mechanism for the compulsory taking of these body parts... This consideration we regard as of fundamental importance... The practical effect of granting a s 30-based permission to admit the unlawfully obtained evidence is to create a non-statutory exception to a statutory scheme which requires consent. This we are not prepared to do... This consideration tends strongly against admitting the evidence.",
+      "note": "Court treated this as the most important factor - no lawful compulsory mechanism existed"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "It is acknowledged that these considerations are not engaged.",
+      "remedy_identified": null,
+      "note": "Court acknowledged this factor did not apply"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "It is acknowledged that these considerations are not engaged.",
+      "note": "Court acknowledged this factor did not apply"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The Judge regarded urgency as weighing in favour of admissibility, because of the prospect of evidential material otherwise being lost or destroyed... However, the consideration of urgency here must be measured against the reality that production and seizure of the fingernail clippings could not be compelled, and consent had to be sought... Overall, we view this consideration as neutral to admission.",
+      "note": "Court disagreed with District Court's assessment that urgency favoured admission"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Absence of any lawful statutory mechanism to compel production; admission would create non-statutory exception to statutory scheme requiring consent",
+        "direction": "favours_exclusion",
+        "quote": "The law has provided no statutory mechanism for the compulsory taking of human parts or samples other than pursuant to the Criminal Investigations (Bodily Samples) Act. It follows that the appellant had an absolute right to refuse consent to the taking of fingernail clippings. The practical effect of granting a s 30-based permission to admit the unlawfully obtained evidence is to create a non-statutory exception to a statutory scheme which requires consent. This we are not prepared to do."
+      },
+      {
+        "description": "Consistency with right to consent under Human Tissue Act 2008",
+        "direction": "favours_exclusion",
+        "quote": "Rather, we consider that such a course is inconsistent with the inherent right of the appellant to consent to procedures for the taking of a bodily sample of this kind, buttressed by s 21 of the Bill of Rights Act."
+      },
+      {
+        "description": "Evidence should not have been in existence at all",
+        "direction": "favours_exclusion",
+        "quote": "The evidence could not lawfully have been obtained without consent. Consent not having been sought, the evidence in question should not have been in existence at all."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious intrusion against rights; evidence could not lawfully have been obtained without consent",
+      "quote": "Weighed in the round, our assessment is that this was a serious intrusion against the rights of the accused. The evidence could not lawfully have been obtained without consent. Consent not having been sought, the evidence in question should not have been in existence at all."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "A non-statutory exception, in effect permitting compulsory seizure of bodily parts outside the statutory regime, should not be countenanced.",
+      "note": "Court framed this in terms of not creating exceptions to statutory scheme"
+    },
+    "note": "Court's balancing emphasized that admitting evidence would undermine statutory scheme requiring consent for bodily samples"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Moon v R [2017] NZCA 56",
+        "case_name": "Moon v R",
+        "neutral_citation": "[2017] NZCA 56",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Hamed [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "R v Hamed",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Toki [2017] NZCA 513, [2018] 2 NZLR 362",
+        "case_name": "R v Toki",
+        "neutral_citation": "[2017] NZCA 513",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Pettus v R [2013] NZCA 157",
+        "case_name": "Pettus v R",
+        "neutral_citation": "[2013] NZCA 157",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Roskam v R [2019] NZCA 53",
+        "case_name": "Roskam v R",
+        "neutral_citation": "[2019] NZCA 53",
+        "court": "NZCA",
+        "year": 2019
+      },
+      {
+        "verbatim": "T v R [2015] NZHC 1588",
+        "case_name": "T v R",
+        "neutral_citation": "[2015] NZHC 1588",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "T (CA438/2015) v R [2016] NZCA 148",
+        "case_name": "T v R",
+        "neutral_citation": "[2016] NZCA 148",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Stillman [1997] 1 SCR 607 (SCC)",
+        "case_name": "R v Stillman",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Saeed 2016 SCC 24, [2016] 1 SCR 518",
+        "case_name": "R v Saeed",
+        "neutral_citation": "2016 SCC 24",
+        "court": "other_jurisdiction",
+        "year": 2016
+      },
+      {
+        "verbatim": "Maryland v King 133 S Ct 1958 (2013)",
+        "case_name": "Maryland v King",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2013
+      }
+    ],
+    "precedent_application": "Court distinguished Moon v R, finding District Court had misstated its effect. Court applied Hamed v R principle that real evidence with inherent reliability favours admissibility. Court distinguished Toki (DNA database case) and Pettus (arguable legal entitlement, third party samples). Court referenced Roskam regarding plain view provisions. Court also engaged in comparative analysis of UK, US and Canadian approaches to bodily samples.",
+    "specific_reasoning": "Court found Moon was authority for opposite conclusion to that reached by District Court - when party unlawfully detained (not under statutory power), s 88 power not available and s 125 has no application. Court emphasized that unlike Pettus, here there was no arguable legal entitlement and samples were from accused not third parties."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "DNA evidence from fingernail clippings and finger swabs",
+        "admissible": false,
+        "reason": "Serious intrusion on absolute right to refuse consent; no lawful mechanism to compel production; admission would create non-statutory exception to statutory scheme requiring consent",
+        "quote": "Accordingly, we rule that the contested DNA evidence is inadmissible at trial."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved fingernail clippings, a type of bodily sample not covered by Criminal Investigations (Bodily Samples) Act 1995 which only covers blood and buccal samples. Court found no statutory power existed to compel production of fingernail clippings, creating an absolute right to refuse consent. Court engaged in detailed comparative analysis of UK, US and Canadian approaches to bodily samples. Court emphasized that admitting evidence would effectively create a non-statutory exception to a carefully constructed statutory scheme.",
+    "reasoning_summary": "Court of Appeal reversed District Court's admission of DNA evidence from fingernail clippings. Crown conceded evidence was improperly obtained as appellant was not lawfully detained under statutory power. Court found this was a serious intrusion on an absolute right to refuse consent, as no statutory mechanism existed to compel production of fingernail clippings (unlike blood or buccal samples under Criminal Investigations (Bodily Samples) Act). Court treated availability of other investigatory techniques as fundamental - consent could have been sought but was not, and no lawful compulsory mechanism existed. Court refused to create a non-statutory exception to the statutory scheme requiring consent, finding this inconsistent with s 21 NZBORA and the Human Tissue Act 2008. While evidence was reliable and offence serious, these factors were outweighed by the fundamental importance of the absolute right to refuse consent and the absence of any lawful means to compel production."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very clear judgment with detailed analysis of each s 30 factor. Court explicitly addressed District Court's findings and explained where it disagreed. The Court's treatment of urgency as neutral (disagreeing with District Court) is clearly stated. The emphasis on factor (e) - other investigatory techniques - as 'of fundamental importance' is explicit and well-supported by quotes.",
+    "processed_date": "2026-07-30T16:08:29.693010",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:08:29.693596",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 6203,
+          "end_position": 6206,
+          "parsed_value": 2.0,
+          "context": "his hand up her shorts\nand underwear and inserted >>>two<<< fingers into her private parts. The complainant s"
+        },
+        {
+          "text": "two",
+          "start_position": 6536,
+          "end_position": 6539,
+          "parsed_value": 2.0,
+          "context": "at there had been no physical contact between the >>>two<<< at all.\n[8]\nThat same evening a police constable "
+        },
+        {
+          "text": "ten",
+          "start_position": 6947,
+          "end_position": 6950,
+          "parsed_value": 10.0,
+          "context": "rview room, leaving the appellant alone there for >>>ten<<< minutes.\n[9]\nDuring the ten minute interval the c"
+        },
+        {
+          "text": "ten",
+          "start_position": 6975,
+          "end_position": 6978,
+          "parsed_value": 10.0,
+          "context": "llant alone there for ten minutes.\n[9]\nDuring the >>>ten<<< minute interval the constable spoke to a detectiv"
+        },
+        {
+          "text": "one",
+          "start_position": 21914,
+          "end_position": 21917,
+          "parsed_value": 1.0,
+          "context": "considered the penile swab to be more damaging to >>>one<<<'s dignity and privacy\nthan a buccal or hair sampl"
+        },
+        {
+          "text": "one",
+          "start_position": 23314,
+          "end_position": 23317,
+          "parsed_value": 1.0,
+          "context": "ysically invasive as a blood or buccal sample. In >>>one<<< sense that is so, but in another it is more\ninvas"
+        },
+        {
+          "text": "one",
+          "start_position": 23449,
+          "end_position": 23452,
+          "parsed_value": 1.0,
+          "context": "otection of bodily integrity here was an absolute >>>one<<<. The Crown\nalso submitted that it was significant"
+        },
+        {
+          "text": "one",
+          "start_position": 26586,
+          "end_position": 26589,
+          "parsed_value": 1.0,
+          "context": "e alleged offending\n[48]\nThe alleged offending is >>>one<<< charge of sexual violation by unlawful sexual con"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

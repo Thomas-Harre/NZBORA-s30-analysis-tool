@@ -1,0 +1,380 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Snow v Police",
+    "year": 2019,
+    "citation": "[2019] NZHC 2782",
+    "court": "NZHC",
+    "court_location": "Dunedin",
+    "judge_name": "Nation J",
+    "counsel_prosecution": "R P Bates (RPB Law, Dunedin)",
+    "counsel_defence": "C M Andersen (Barrister, Dunedin)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of cannabis, possession of ammunition and possession of a firearm",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court (Judge Crosbie) who found evidence improperly obtained but admissible under s 30. High Court found warrant was valid and evidence not improperly obtained, but also found that even if improperly obtained, exclusion would not be proportionate."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence obtained from search warrant execution: three grams of cannabis, a sawn-off double barrel shotgun and 39 rounds of 12-gauge ammunition",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "He set out the importance of the rights breached and focused on the breach of the right to be free of unreasonable search and seizure. He cited Hamed v R where the Court set out the right as protecting the values of property, personal freedom, privacy and dignity."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The High Court found that if the warrant was invalid, the search would have involved the breach of an important right, namely, the appellant's right to privacy and protection of his home against an unlawful entry and search of the property."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Contrary to the District Court Judge, I would have found that the information in the application was sufficient to satisfy the issuing officer that there were reasonable grounds to suspect the offences of selling or supplying cannabis had been or were being committed and that cannabis, and evidence of the commission of any offence of supply/possession for supply of cannabis, as detailed in the application, would be found at 10 Panmure Ave.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "I accept that, if the warrant to search 10 Panmure Ave was in fact invalid, the search of 10 Panmure Ave would have involved the breach of an important right, namely, the appellant's right to privacy and protection of his home against an unlawful entry and search of the property.",
+      "note": "This was discussed hypothetically as the High Court found the warrant was valid"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "To the extent it might be said there were deficiencies in the information the Police put in the application, I do not consider those deficiencies could be categorised as deliberate, reckless or grossly careless. I do not accept there was either a careless, reckless or deliberate lack of candour in the application.",
+      "note": "High Court found no impropriety; District Court had found breach was not deliberate or reaching the point of being reckless"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained from the execution of the search warrant was of high probative value, relevant to the case and reliable. The evidence obtained included the location of three grams of cannabis, a sawn-off double barrel shotgun and 39 rounds of 12-gauge ammunition. The evidence obtained is crucial to the Crown case. Without that evidence there will be no evidence to support the conviction of the charges the defendant faces.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There is a public interest in allowing the evidence to be admitted in such a case is stronger the more serious the offending it relates to. Here, there are particularly serious charges as to the possession of the sawn-off shotgun and cartridges... Ms Andersen, for Mr Snow, acknowledged that the starting point sentence for possession of the sawn-off shotgun and ammunition would be imprisonment and that offending can properly be categorised as serious. In the recent decision of Natua v R, Downs J summarised a number of cases in relation to firearms offending. Those decisions indicated that a starting point for the sort of offending that occurred here would be two and a half years' imprisonment.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Public interest in conviction where there is evidence of offending",
+        "direction": "favours_admission",
+        "quote": "There is a public interest in conviction where there is evidence of offending."
+      },
+      {
+        "description": "Lack of legitimate purpose for possession of sawn-off shotgun",
+        "direction": "favours_admission",
+        "quote": "In the present case, the appellant was in possession of a sawn-off shotgun and ammunition. As identified by the District Court Judge, the sawn-off shotgun had no legitimate purpose. The possession of such an item is invariably linked with criminal activity."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Not serious - deficiencies not deliberate, reckless or grossly careless",
+      "quote": "To the extent it might be said there were deficiencies in the information the Police put in the application, I do not consider those deficiencies could be categorised as deliberate, reckless or grossly careless."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There is a public interest that the justice system does not condone serious breaches of rights by the Police committed deliberately or in reckless disregard of a defendant's rights or where Police conduct has been grossly careless. On the other hand, the administration of justice would also be brought into disrepute if any breach leads inevitably to the exclusion of crucial evidence which is reliable and probative of serious crime.",
+      "note": null
+    },
+    "note": "High Court concluded that even if warrant was invalid and evidence improperly obtained, exclusion would not be proportionate response"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, [2010] 3 NZCR 734",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Hodgkinson v R [2010] NZCA 547 at [47]",
+        "case_name": "Hodgkinson v R",
+        "neutral_citation": "[2010] NZCA 547",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101 at [174] and [263]",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "W v R [2017] NZCA 522 (CA597/16)",
+        "case_name": "W v R",
+        "neutral_citation": "[2017] NZCA 522",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Natua v R [2018] NZHC 3278",
+        "case_name": "Natua v R",
+        "neutral_citation": "[2018] NZHC 3278",
+        "court": "NZHC",
+        "year": 2018
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA); (2002) 19 CRNZ 165 at [148]",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Corner CA291/87, 17 March 1988",
+        "case_name": "R v Corner",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1988
+      },
+      {
+        "verbatim": "Police v Snow [2019] NZDC 6039",
+        "case_name": "Police v Snow",
+        "neutral_citation": "[2019] NZDC 6039",
+        "court": "NZDC",
+        "year": 2019
+      }
+    ],
+    "precedent_application": "The High Court applied Hamed v R for the proposition that s 21 NZBORA protects values of property, personal freedom, privacy and dignity. Underwood v R was cited for factors to be considered in the balancing exercise. W v R was cited for the proposition that assessment of a violation of a person's right is not dependent on the type of conduct undertaken by the accused. Natua v R was cited for sentencing starting points for firearms offending. R v Shaheed was cited for the principle that administration of justice would be brought into disrepute if any breach leads inevitably to exclusion of crucial evidence. R v Corner was cited for the seriousness of possession of sawn-off shotguns.",
+    "specific_reasoning": "The High Court disagreed with the District Court's finding that the warrant was invalid. The High Court conducted a detailed analysis of the information in the warrant application and found it was sufficient to establish reasonable grounds. The Court found the informant's reliability was adequately established, the reference to security cameras was not misleading, and the information about Mr Skerten was not a lack of candour. Even assuming the warrant was invalid, the Court found exclusion would not be proportionate given the serious nature of firearms offending and the high probative value of the evidence."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from search (cannabis, sawn-off shotgun, ammunition)",
+        "admissible": true,
+        "reason": "High Court found warrant was valid and evidence not improperly obtained. Alternatively, even if improperly obtained, exclusion would not be proportionate to any impropriety given seriousness of firearms offending and high probative value of evidence.",
+        "quote": "I agree with the Judge that, if the warrants were invalid because they should not have been issued, so that the evidence obtained from the search of 10 Panmure Ave was improperly obtained, on the balancing exercise required by s 30, exclusion of the evidence would not be the proportionate response."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved an appeal from a District Court decision that had found the warrant invalid but evidence admissible. The High Court disagreed with the invalidity finding but also conducted a full s 30 analysis on the assumption the warrant was invalid. The case involved detailed scrutiny of the warrant application process, including the role of an amicus curiae (Mr MacKenzie) who adopted an advocacy role for the defence in reviewing the unredacted warrant application. The High Court was critical of some of Mr MacKenzie's submissions and found them to be unreasonable assessments of the warrant application.",
+    "reasoning_summary": "The High Court found the District Court erred in concluding the search warrant was invalid. The High Court conducted a detailed review of the warrant application and found the information provided was sufficient to establish reasonable grounds for the warrant. The informant's reliability was adequately established, the reference to security cameras was appropriate, and the information about Mr Skerten did not demonstrate a lack of candour. Even if the warrant had been invalid, the High Court found that exclusion would not be proportionate given: (1) any deficiencies were not deliberate, reckless or grossly careless; (2) the evidence was of high probative value and crucial to the prosecution case; (3) the firearms offending was serious with a likely starting point of two and a half years imprisonment; and (4) the administration of justice would be brought into disrepute if crucial, reliable evidence of serious crime was excluded for non-serious breaches."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a complex case where the High Court disagreed with the District Court's finding of invalidity but also conducted a full s 30 analysis hypothetically. The s 30 factors are discussed in the context of 'if the warrant was invalid' but the High Court's primary finding was that the warrant was valid. The extraction reflects both the High Court's primary finding (no impropriety) and its alternative analysis (even if improperly obtained, exclusion not proportionate).",
+    "processed_date": "2026-07-30T16:28:46.946877",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.83,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:28:46.947575",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 3127,
+          "end_position": 3132,
+          "parsed_value": 3.0,
+          "context": "on.”\n[8]\nAn application was made for the issue of >>>three<<< search warrants on 9 April 2018. The application "
+        },
+        {
+          "text": "one",
+          "start_position": 4072,
+          "end_position": 4075,
+          "parsed_value": 1.0,
+          "context": "e Police found they had been\nmistaken in thinking >>>one<<< of the people of interest had been residing at 14"
+        },
+        {
+          "text": "three",
+          "start_position": 4325,
+          "end_position": 4330,
+          "parsed_value": 3.0,
+          "context": "18. As a result of the search, the Police located >>>three<<< grams of cannabis, a sawn-off\ndouble barrel shotg"
+        },
+        {
+          "text": "two",
+          "start_position": 6693,
+          "end_position": 6696,
+          "parsed_value": 2.0,
+          "context": "ormation provided by the Police as to there being >>>two<<< security cameras\non the outside of the home at 10"
+        },
+        {
+          "text": "two",
+          "start_position": 7519,
+          "end_position": 7522,
+          "parsed_value": 2.0,
+          "context": "Mr MacKenzie sought to attack this\ninformation on >>>two<<< grounds. First that Mr Skerten had only historica"
+        },
+        {
+          "text": "three",
+          "start_position": 9500,
+          "end_position": 9505,
+          "parsed_value": 3.0,
+          "context": "lid. He said the warrant\nwas essentially based on >>>three<<< factors: 3\n“(a)\nThe informant's comments about be"
+        },
+        {
+          "text": "four",
+          "start_position": 10267,
+          "end_position": 10271,
+          "parsed_value": 4.0,
+          "context": "120 information reports and these leading to only >>>four<<<\nsearches that had recovered evidence of offending"
+        },
+        {
+          "text": "two",
+          "start_position": 18053,
+          "end_position": 18056,
+          "parsed_value": 2.0,
+          "context": "for the offending would likely\nbe in the range of >>>two<<< to two and a half years' imprisonment. 9 The Crow"
+        },
+        {
+          "text": "two",
+          "start_position": 18060,
+          "end_position": 18063,
+          "parsed_value": 2.0,
+          "context": " offending would likely\nbe in the range of two to >>>two<<< and a half years' imprisonment. 9 The Crown submi"
+        },
+        {
+          "text": "five",
+          "start_position": 19107,
+          "end_position": 19111,
+          "parsed_value": 5.0,
+          "context": "t,\nan informant might communicate with the Police >>>five<<< different times about a drug dealing operation.\nT"
+        },
+        {
+          "text": "one",
+          "start_position": 19198,
+          "end_position": 19201,
+          "parsed_value": 1.0,
+          "context": " operation.\nThe communications might lead to just >>>one<<< prosecution or several prosecutions. It would not"
+        },
+        {
+          "text": "one",
+          "start_position": 19288,
+          "end_position": 19291,
+          "parsed_value": 1.0,
+          "context": " It would not be fair to\nconclude that, with only >>>one<<< outcome as to how the information had been succes"
+        },
+        {
+          "text": "two",
+          "start_position": 21189,
+          "end_position": 21192,
+          "parsed_value": 2.0,
+          "context": "n provided by\nthe informant.\n[49]\nThe presence of >>>two<<< surveillance cameras could have been consistent w"
+        },
+        {
+          "text": "one",
+          "start_position": 21462,
+          "end_position": 21465,
+          "parsed_value": 1.0,
+          "context": "ed, the presence of cameras could be relevant “as >>>one<<<\ncomponent of many other stronger strands of evide"
+        },
+        {
+          "text": "one",
+          "start_position": 23195,
+          "end_position": 23198,
+          "parsed_value": 1.0,
+          "context": "the occupants at 10 Panmure Ave. They referred\nto >>>one<<< of those occupants as being Mr Snow and referred "
+        },
+        {
+          "text": "three",
+          "start_position": 23272,
+          "end_position": 23277,
+          "parsed_value": 3.0,
+          "context": "eing Mr Snow and referred to the fact he had only >>>three<<< convictions\nfor driving-related matters. Although"
+        },
+        {
+          "text": "one",
+          "start_position": 26848,
+          "end_position": 26851,
+          "parsed_value": 1.0,
+          "context": "btained from North Taieri, close\nto Mosgiel where >>>one<<< of the people of interest, Garth Tairi, was said "
+        },
+        {
+          "text": "three",
+          "start_position": 30901,
+          "end_position": 30906,
+          "parsed_value": 3.0,
+          "context": "e. The evidence obtained included the location of >>>three<<< grams of cannabis, a sawn-\noff double barrel shot"
+        },
+        {
+          "text": "two",
+          "start_position": 32121,
+          "end_position": 32124,
+          "parsed_value": 2.0,
+          "context": "the sort of offending that\noccurred here would be >>>two<<< and a half years' imprisonment.\n[71]\nIn R v Corne"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

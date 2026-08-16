@@ -1,0 +1,365 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v R",
+    "year": 2018,
+    "citation": "[2018] NZCA 341",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Thomas J (Asher J, Brewer J, Thomas J)",
+    "counsel_prosecution": "J E L Carruthers; Crown Law Office, Wellington",
+    "counsel_defence": "S J Gray"
+  },
+  "charges_context": {
+    "nature_of_charges": "Indecent assault and sexual violation of daughter aged 12",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against conviction following jury trial"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Digital evidence from cell phone searches showing internet history, including access to pornographic websites",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Alleged breach of Search and Surveillance Act 2012 warrant authority",
+        "quote": null
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The case focused on whether searches exceeded warrant authority and whether evidence was unreliable, not on NZBORA rights"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "For these reasons, we reject the submission that the searches of the Phone were unlawful or that the evidence obtained as a result of the searches was improperly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so s 30(3) factors not engaged"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court addressed reliability separately but not under s 30(3)"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety, so did not reach s 30(2)(b) balancing"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Ferens v R [2015] NZCA 564",
+        "case_name": "Ferens v R",
+        "neutral_citation": "[2015] NZCA 564",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Lucas [2015] NZHC 1944",
+        "case_name": "R v Lucas",
+        "neutral_citation": "[2015] NZHC 1944",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Song v R [2016] NZCA 641",
+        "case_name": "Song v R",
+        "neutral_citation": "[2016] NZCA 641",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Lundy v R [2013] UKPC 28, [2014] 2 NZLR 273",
+        "case_name": "Lundy v R",
+        "neutral_citation": "[2013] UKPC 28",
+        "court": "UKPC",
+        "year": 2013
+      },
+      {
+        "verbatim": "Lundy v R [2014] NZCA 576",
+        "case_name": "Lundy v R",
+        "neutral_citation": "[2014] NZCA 576",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v P [1996] 3 NZLR 132 (CA)",
+        "case_name": "R v P",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1996
+      },
+      {
+        "verbatim": "R v Collins [2009] NZCA 519",
+        "case_name": "R v Collins",
+        "neutral_citation": "[2009] NZCA 519",
+        "court": "NZCA",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "Court distinguished Ferens v R and R v Lucas on basis that those cases involved searches for different purposes than authorised by warrant, whereas here all searches were for the same purpose (extracting internet history). Court applied Song v R regarding lawful retention and examination of seized items. Court cited Lundy regarding proper procedure for challenging reliability of evidence obtained through new forensic techniques.",
+    "specific_reasoning": "The Court held that the warrant authorised seizure of the phone for the purpose of examining its internet history, and that purpose remained constant across all searches. Unlike Ferens where investigators searched for evidence of different offending, here all searches sought the same evidence contemplated by the warrant. The Court also held that synchronisation data already on the phone at time of seizure was within scope of warrant to search the phone."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Digital evidence from phone searches showing internet history",
+        "admissible": true,
+        "reason": "Court found searches did not exceed warrant authority and evidence was not unreliable. Multiple searches of phone were lawful as warrant authorised seizure for purpose of examining internet history. Synchronised data on phone at time of seizure was within scope of warrant.",
+        "quote": "For these reasons, we reject the submission that the searches of the Phone were unlawful or that the evidence obtained as a result of the searches was improperly obtained."
+      },
+      {
+        "evidence_category": "Evidence of pornography viewing in January-February 2016",
+        "admissible": true,
+        "reason": "Evidence was highly probative and outweighed any risk of unfair prejudice, which was properly addressed in summing-up",
+        "quote": "This evidence was highly probative and outweighed any risk of unfair prejudice, and any such risk was properly addressed in the summing-up."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved novel issues regarding: (1) whether warrant authorising seizure of phone permitted multiple searches over 18 months; (2) whether searching phone's Google Chrome synchronisation database exceeded warrant authority by indirectly accessing data from other synchronised devices; (3) reliability of evidence where police actions created cookies and triggered synchronisation event; (4) tactical decision by defence not to challenge admissibility pre-trial, instead using evidence to support defence theory",
+    "reasoning_summary": "Court of Appeal dismissed appeal, holding: (1) warrant authorising seizure of phone for purpose of examining internet history permitted multiple searches over time for that same purpose, distinguishing cases where searches sought evidence of different offending; (2) searching synchronisation data already on phone at time of seizure was within warrant scope; synchronisation after seizure was inadvertent and did not render evidence inadmissible; (3) no expert evidence established police actions made data unreliable, and both experts agreed on key findings; (4) defence tactical decision not to challenge admissibility meant appellant could not raise issue on appeal absent showing counsel error; (5) evidence of later pornography viewing was highly probative and any prejudice addressed in summing-up"
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a case where the Court found no impropriety, so s 30(3) factors were not engaged. The Court addressed reliability and prejudice issues separately from the s 30 framework. The case is notable for the Court's analysis of tactical decisions not to challenge admissibility and the procedural point that such challenges should be made pre-trial.",
+    "processed_date": "2026-07-30T15:47:49.917456",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.56,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:47:49.918533",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 2078,
+          "end_position": 2081,
+          "parsed_value": 2.0,
+          "context": "t therefore appeals against his conviction on the >>>two<<< charges.\nBackground\n[3]\nThe complainant's evidenc"
+        },
+        {
+          "text": "five",
+          "start_position": 3612,
+          "end_position": 3616,
+          "parsed_value": 5.0,
+          "context": "2015. The police\nheld the Phone for approximately >>>five<<< hours on that day. During that time, Detective Te"
+        },
+        {
+          "text": "three",
+          "start_position": 5787,
+          "end_position": 5792,
+          "parsed_value": 3.0,
+          "context": " day between the date range.\n(c)\nOn 8 March 2017, >>>three<<< cookie files were generated when Detective Sara a"
+        },
+        {
+          "text": "one",
+          "start_position": 7525,
+          "end_position": 7528,
+          "parsed_value": 1.0,
+          "context": "me web browser. That means, if the user logs into >>>one<<< device using their Google Chrome\naccount and acce"
+        },
+        {
+          "text": "two",
+          "start_position": 9013,
+          "end_position": 9016,
+          "parsed_value": 2.0,
+          "context": "]\nMr Spence said the data was changed on at least >>>two<<< occasions while the Phone was held by the police,"
+        },
+        {
+          "text": "two",
+          "start_position": 10624,
+          "end_position": 10627,
+          "parsed_value": 2.0,
+          "context": " exceeded the authority of the warrant? There are >>>two<<< issues that fall to be\nconsidered under this ques"
+        },
+        {
+          "text": "four",
+          "start_position": 11396,
+          "end_position": 11400,
+          "parsed_value": 4.0,
+          "context": " her submission, the police accessed the Phone on >>>four<<< occasions\nand searched it on at least two, wherea"
+        },
+        {
+          "text": "two",
+          "start_position": 11439,
+          "end_position": 11442,
+          "parsed_value": 2.0,
+          "context": "one on four occasions\nand searched it on at least >>>two<<<, whereas the search warrant authorised one search"
+        },
+        {
+          "text": "one",
+          "start_position": 11482,
+          "end_position": 11485,
+          "parsed_value": 1.0,
+          "context": " least two, whereas the search warrant authorised >>>one<<< search only.\n[22]\nWhat Ms Gray termed the “second"
+        },
+        {
+          "text": "one",
+          "start_position": 12257,
+          "end_position": 12260,
+          "parsed_value": 1.0,
+          "context": "rch 2017. The appellant was acquitted on at least >>>one<<< charge and the jury were unable\nto reach a verdic"
+        },
+        {
+          "text": "three",
+          "start_position": 13199,
+          "end_position": 13204,
+          "parsed_value": 3.0,
+          "context": "lating to offences committed in the management of >>>three<<<\ncompanies. 6 Investigators took a clone of digita"
+        },
+        {
+          "text": "three",
+          "start_position": 18770,
+          "end_position": 18775,
+          "parsed_value": 3.0,
+          "context": "ained was therefore unreliable. Ms Gray relied on >>>three<<< documents as to what\nconstitutes best practice on"
+        },
+        {
+          "text": "two",
+          "start_position": 20875,
+          "end_position": 20878,
+          "parsed_value": 2.0,
+          "context": "nd (i))”\n[36]\nIn Ms Gray's submission, there were >>>two<<< breaches of best practice. First, a clone of the "
+        },
+        {
+          "text": "two",
+          "start_position": 23245,
+          "end_position": 23248,
+          "parsed_value": 2.0,
+          "context": "\nwith some confidence that it had.\n[40]\nThere are >>>two<<< difficulties with this aspect of the appeal:\n(a)\n"
+        },
+        {
+          "text": "three",
+          "start_position": 25075,
+          "end_position": 25080,
+          "parsed_value": 3.0,
+          "context": "etective Sara accessed the Phone on 8 March 2017, >>>three<<< cookie\nfiles were generated and, when Mr Son acce"
+        },
+        {
+          "text": "two",
+          "start_position": 27047,
+          "end_position": 27050,
+          "parsed_value": 2.0,
+          "context": "there being little difference in fact between the >>>two<<< experts on the two matters of real import. The\nde"
+        },
+        {
+          "text": "two",
+          "start_position": 27066,
+          "end_position": 27069,
+          "parsed_value": 2.0,
+          "context": "difference in fact between the two experts on the >>>two<<< matters of real import. The\ndefence expert was fu"
+        },
+        {
+          "text": "one",
+          "start_position": 34320,
+          "end_position": 34323,
+          "parsed_value": 1.0,
+          "context": "r Carruthers that the position was different from >>>one<<< where a defendant has to react\nand make the best "
+        },
+        {
+          "text": "one",
+          "start_position": 36140,
+          "end_position": 36143,
+          "parsed_value": 1.0,
+          "context": "t example of prejudice, but perhaps a more subtle >>>one<<< might be the\nway you view the defendant's admitte"
+        },
+        {
+          "text": "one",
+          "start_position": 39818,
+          "end_position": 39821,
+          "parsed_value": 1.0,
+          "context": " at the appeal hearing\nand we therefore put it to >>>one<<< side.\n9\nEvidence Act 2006, s 30.\n10\nLaw Commissio"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Li v R",
+    "year": 2016,
+    "citation": "[2016] NZCA 237",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Gilbert J (Wild J, Courtney J, Gilbert J)",
+    "counsel_prosecution": "P K Feltham; Crown Solicitor, Wellington",
+    "counsel_defence": "F C Deliu; Amicus Law, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Obtaining by deception possession of a benefit, namely a New Zealand Diploma in Business",
+    "offence_categories": [
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against conviction following judge-alone trial in District Court. Pre-trial ruling by Judge Field admitted evidence; Judge Bergseng convicted at trial."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Video and audio recordings of meetings and telephone conversations between Mr Li and Messrs Chen and Wall",
+    "evidence_categories": [
+      "surveillance_video",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure",
+        "quote": "Counsel then acting for Mr Li submitted that this evidence was improperly obtained in breach of Mr Li's right under s 21 of the New Zealand Bill of Rights Act 1990 to be secure against unreasonable search and seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Judge Field rejected the argument that there was a breach of s 21 NZBORA and ruled that the evidence was admissible"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Judge Field rejected these arguments and ruled that the evidence was admissible.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "The Court of Appeal did not engage with this factor; Judge Field's pre-trial ruling is not reproduced in detail"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The Court of Appeal did not reach the s 30(2)(b) balancing exercise because it found no impropriety. The appeal focused on entrapment and sufficiency of evidence rather than detailed s 30 analysis."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Wilson v R [2015] NZSC 189",
+        "case_name": "Wilson v R",
+        "neutral_citation": "[2015] NZSC 189",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Stephenson v R",
+        "case_name": "Stephenson v R",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      },
+      {
+        "verbatim": "R v Looseley: Attorney-General's Reference (No 3 of 2000) [2001] UKHL 53, [2001] 1 WLR 2060",
+        "case_name": "R v Looseley",
+        "neutral_citation": "[2001] UKHL 53",
+        "court": "UKHL",
+        "year": 2001
+      },
+      {
+        "verbatim": "R v Liu [2009] NZCA 409",
+        "case_name": "R v Liu",
+        "neutral_citation": "[2009] NZCA 409",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Stevenson v R [2012] NZCA 189, (2012) 25 CRNZ 755",
+        "case_name": "Stevenson v R",
+        "neutral_citation": "[2012] NZCA 189",
+        "court": "NZCA",
+        "year": 2012
+      }
+    ],
+    "precedent_application": "The Court applied the test for entrapment from R v Looseley as approved in Stephenson v R, considering whether the conduct did no more than present an unexceptional opportunity to commit a crime. The Court noted that entrapment can be a ground for stay (Wilson v R) and that evidence obtained by police through entrapment can be excluded as unfairly obtained (R v Liu, Stevenson v R).",
+    "specific_reasoning": "The Court found that Messrs Chen and Wall 'did no more than present an unexceptional opportunity for Mr Li to commit the crime that he did' and that 'Mr Li was a willing participant in the arrangements that he made to enable Mr Chen to achieve this.' The Court distinguished the case from entrapment scenarios, noting there was no pressure and the service appeared to be within Mr Li's normal business."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Video and audio recordings of meetings and telephone conversations",
+        "admissible": true,
+        "reason": "Judge Field ruled evidence was not improperly obtained; no breach of s 21 NZBORA and not obtained unfairly by entrapment",
+        "quote": "Judge Field rejected these arguments and ruled that the evidence was admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved evidence obtained by civilians (television production company employees) rather than police or enforcement officers. The Court noted but did not need to determine whether the principle of entrapment could apply where the party obtaining evidence was not an enforcement officer seeking to rely on it for prosecution purposes.",
+    "reasoning_summary": "The Court of Appeal dismissed the appeal against conviction. On the s 30/entrapment issue, the Court found that even if entrapment principles could apply to civilian conduct, there was no entrapment because Messrs Chen and Wall merely presented an unexceptional opportunity to commit the crime and Mr Li was a willing participant. The Court also rejected all grounds challenging the sufficiency of evidence to support the conviction."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_3_factors",
+      "s30_2b_balance"
+    ],
+    "reviewer_notes": "The judgment does not contain detailed analysis of the s 30 factors because the pre-trial ruling by Judge Field is not reproduced in full, and the Court of Appeal found no impropriety. The appeal focused primarily on entrapment and sufficiency of evidence. The s 30 analysis is therefore limited to the Court's confirmation that Judge Field rejected the impropriety arguments. All s 30(3) factors are marked as not engaged because the Court of Appeal judgment does not discuss them.",
+    "processed_date": "2026-07-30T14:46:05.907420",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.55,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[1].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:46:05.908619",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 2251,
+          "end_position": 2255,
+          "parsed_value": 4.0,
+          "context": "n 15 July 2015, Judge Bergseng sentenced Mr Li to >>>four<<< months' home detention. 2\n[3]\nMr Li seeks an exte"
+        },
+        {
+          "text": "One",
+          "start_position": 2868,
+          "end_position": 2871,
+          "parsed_value": 1.0,
+          "context": "es it was\nproducing entitled Illegal New Zealand. >>>One<<< of the episodes, televised on 20 August 2009, con"
+        },
+        {
+          "text": "two",
+          "start_position": 5277,
+          "end_position": 5280,
+          "parsed_value": 2.0,
+          "context": "n Business (level 6). This diploma normally takes >>>two<<< years to complete.\nMr Li also gave Mr Chen an aca"
+        },
+        {
+          "text": "eight",
+          "start_position": 5559,
+          "end_position": 5564,
+          "parsed_value": 8.0,
+          "context": "that Mr\nChen had successfully completed the first >>>eight<<< papers by 1 April 2009. NZAS later notified NZQA\n"
+        },
+        {
+          "text": "one",
+          "start_position": 10046,
+          "end_position": 10049,
+          "parsed_value": 1.0,
+          "context": ". Section 246(2) as then enacted provided:\n“Every >>>one<<< who, with intent to defraud by any false pretence"
+        },
+        {
+          "text": "two",
+          "start_position": 12886,
+          "end_position": 12889,
+          "parsed_value": 2.0,
+          "context": " certificate was a benefit to Mr Chen in at least >>>two<<< ways. First, he\ncould have used it to gain employ"
+        },
+        {
+          "text": "one",
+          "start_position": 14777,
+          "end_position": 14780,
+          "parsed_value": 1.0,
+          "context": "e offence of causing loss by deception,\nwhich was >>>one<<< of the new offences inserted as a result of the 2"
+        },
+        {
+          "text": "one",
+          "start_position": 17133,
+          "end_position": 17136,
+          "parsed_value": 1.0,
+          "context": "the basis that Mr Li could be found guilty on\nany >>>one<<< of three bases: as the principal, namely the pers"
+        },
+        {
+          "text": "three",
+          "start_position": 17140,
+          "end_position": 17145,
+          "parsed_value": 3.0,
+          "context": "is that Mr Li could be found guilty on\nany one of >>>three<<< bases: as the principal, namely the person who de"
+        },
+        {
+          "text": "one",
+          "start_position": 18702,
+          "end_position": 18705,
+          "parsed_value": 1.0,
+          "context": " and to produce that result. So there's more than >>>one<<<\nway to look at it but by virtue of being a princi"
+        },
+        {
+          "text": "two",
+          "start_position": 19657,
+          "end_position": 19660,
+          "parsed_value": 2.0,
+          "context": "ly who did it isn't necessarily known but there's >>>two<<< available options for that. It had\nto have been, "
+        },
+        {
+          "text": "two",
+          "start_position": 24031,
+          "end_position": 24034,
+          "parsed_value": 2.0,
+          "context": " knew that this qualification would normally take >>>two<<<\nyears to achieve. Mr Li also knew that NZQA would"
+        },
+        {
+          "text": "one",
+          "start_position": 27163,
+          "end_position": 27166,
+          "parsed_value": 1.0,
+          "context": "he diploma could not be obtained lawfully in\njust >>>one<<< or two months without completing any course requi"
+        },
+        {
+          "text": "two",
+          "start_position": 27170,
+          "end_position": 27173,
+          "parsed_value": 2.0,
+          "context": "oma could not be obtained lawfully in\njust one or >>>two<<< months without completing any course requirements"
+        },
+        {
+          "text": "two",
+          "start_position": 27484,
+          "end_position": 27487,
+          "parsed_value": 2.0,
+          "context": "online. Mr Li told Mr\nChen that it normally takes >>>two<<< years of study to obtain this diploma but he said"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

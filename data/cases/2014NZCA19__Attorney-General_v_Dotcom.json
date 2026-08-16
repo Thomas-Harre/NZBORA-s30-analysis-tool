@@ -1,0 +1,598 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Attorney-General v Dotcom",
+    "year": 2014,
+    "citation": "[2014] NZCA 19",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "White J (delivering judgment of the Court with Ellen France J and Randerson J)",
+    "counsel_prosecution": "D J Boldt, F Sinclair and M J Cooke for Appellant; Crown Law Office, Wellington for Appellant",
+    "counsel_defence": "P J Davison QC, W Akel and H D L Steele for First Respondent; Simpson Grierson, Auckland for First Respondent; G J Foley and L Stringer for Second, Third and Fourth Respondents; Minter Ellison Rudd Watts, Auckland for Second, Third and Fourth Respondents"
+  },
+  "charges_context": {
+    "nature_of_charges": "Extradition sought by US Government for criminal copyright offending and money laundering involving substantial sums of money",
+    "offence_categories": [
+      "property",
+      "dishonesty",
+      "other"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "varied",
+    "note": "Appeal allowed in part: search warrants held valid (reversed); removal of clones held unlawful (affirmed)"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Electronic items including laptops, computers, portable hard drives, flash storage devices and servers, containing an estimated 150 terabytes of data",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "Everyone has the right to be secure against unreasonable search or seizure, whether of the person, property, or correspondence or otherwise."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The starting point is to recognise that issues relating to the validity of search warrants arise in the context of the exercise of statutory powers designed to achieve a balance between well-established rights of privacy, personal integrity, private property, the rule of law and law enforcement values."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "not_determined",
+    "basis": "unclear",
+    "quote": null,
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "The Court discussed s 21 NZBORA and privacy rights in the context of search warrants generally, but did not engage in a s 30(3)(a) analysis as this was not an admissibility ruling under s 30 Evidence Act"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": null,
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "This case concerned the validity of search warrants in judicial review proceedings, not an admissibility determination under s 30 of the Evidence Act. The Court did not engage in s 30 balancing."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "A Firm of Solicitors v District Court at Auckland [2006] 1 NZLR 586 (CA)",
+        "case_name": "A Firm of Solicitors v District Court at Auckland",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "Rural Timber Ltd v Hughes [1989] 3 NZLR 178 (CA)",
+        "case_name": "Rural Timber Ltd v Hughes",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1989
+      },
+      {
+        "verbatim": "Auckland Medical Aid Trust v Taylor [1975] 1 NZLR 728 (CA)",
+        "case_name": "Auckland Medical Aid Trust v Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1975
+      },
+      {
+        "verbatim": "R v Sanders [1994] 3 NZLR 450 (CA)",
+        "case_name": "R v Sanders",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Gill v Attorney-General [2010] NZCA 468, [2011] 1 NZLR 433",
+        "case_name": "Gill v Attorney-General",
+        "neutral_citation": "[2010] NZCA 468",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Lorigan v R [2012] NZCA 264, (2012) 25 CRNZ 729",
+        "case_name": "Lorigan v R",
+        "neutral_citation": "[2012] NZCA 264",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Vu 2013 SCC 60",
+        "case_name": "R v Vu",
+        "neutral_citation": "2013 SCC 60",
+        "court": "other_jurisdiction",
+        "year": 2013
+      },
+      {
+        "verbatim": "MA v Attorney-General [2009] NZCA 490",
+        "case_name": "MA v Attorney-General",
+        "neutral_citation": "[2009] NZCA 490",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Chief Executive, Ministry of Fisheries v United Fisheries Ltd [2010] NZCA 356, [2011] NZAR 54",
+        "case_name": "Chief Executive, Ministry of Fisheries v United Fisheries Ltd",
+        "neutral_citation": "[2010] NZCA 356",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R (Faisaltex Ltd) v Crown Court at Preston [2008] EWHC 2832 (Admin), [2009] 1 WLR 1687",
+        "case_name": "R (Faisaltex Ltd) v Crown Court at Preston",
+        "neutral_citation": "[2008] EWHC 2832 (Admin)",
+        "court": "other_jurisdiction",
+        "year": 2008
+      },
+      {
+        "verbatim": "R (Glenn & Co (Essex) Ltd) v Revenue and Customs Commissioners [2010] EWHC 1469 (Admin), [2011] 1 WLR 1964",
+        "case_name": "R (Glenn & Co (Essex) Ltd) v Revenue and Customs Commissioners",
+        "neutral_citation": "[2010] EWHC 1469 (Admin)",
+        "court": "other_jurisdiction",
+        "year": 2010
+      }
+    ],
+    "precedent_application": "The Court applied Rural Timber Ltd v Hughes to hold that defects in search warrants were not so radical as to require them to be treated as nullities, and that s 204 Summary Proceedings Act could save warrants with defects in form rather than substance. The Court distinguished Auckland Medical Aid Trust v Taylor where there was a disconnect between what there were reasonable grounds to believe might be at the properties and what the warrant authorised police to take.",
+    "specific_reasoning": "Following the approach of this Court in Rural Timber Ltd v Hughes, we are satisfied that, when reading the arrest and search warrants together, a reasonable reader would have little difficulty in gathering that the offences in the search warrants were those specified in the arrest warrants and that the electronic items in Appendix A related to those offences."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Search warrants validity",
+        "admissible": true,
+        "reason": "Defects in search warrants were defects in form not substance; warrants saved by s 204 Summary Proceedings Act as no miscarriage of justice resulted",
+        "quote": "We therefore allow the appeal in respect of the validity of the search warrants. These warrants are consequently valid."
+      },
+      {
+        "evidence_category": "Removal of clones to United States",
+        "admissible": false,
+        "reason": "Removal of clones was contrary to Solicitor-General's direction under s 49 MACMA and was not authorised",
+        "quote": "We therefore uphold the declaration made by Winkelmann J in respect of the unlawful removal of the clones contrary to the Solicitor-General's direction."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This was a judicial review proceeding concerning the validity of search warrants and removal of forensic clones of electronic data, not a criminal trial admissibility determination under s 30 Evidence Act. The case involved mutual assistance in criminal matters under MACMA at the request of US authorities seeking extradition. The Court considered the application of s 204 Summary Proceedings Act to save defective warrants and the interpretation of s 49 MACMA regarding custody and disposal of things seized.",
+    "reasoning_summary": "The Court held that while the search warrants had defects (failure to specify United States as the country, general description of offences, broad categories of items), these were defects in form not substance. When read together with the arrest warrants and considering the circumstances of execution, the respondents would have understood the scope and nature of the warrants. No more items were seized than would have been without the defects, and any subsequent prejudice was a separate downstream matter. However, the Court held that s 49 MACMA gave the Attorney-General, not the Commissioner of Police, ultimate responsibility for dealing with things seized including forensic clones, and the Solicitor-General's direction required items to remain in custody and control of the Commissioner until further direction. The removal of clones to the United States without further direction was therefore unlawful."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case does not involve a s 30 Evidence Act admissibility determination. It is a judicial review proceeding concerning the validity of search warrants under MACMA and the lawfulness of removal of forensic clones. The Court did not engage in s 30 balancing or analysis of the s 30(3) factors. The case is included in the dataset because it concerns s 30 of the Evidence Act 2006 as listed in the legislation considered, and involves issues of search and seizure under NZBORA s 21, but the substantive analysis is focused on s 204 Summary Proceedings Act and s 49 MACMA rather than s 30 Evidence Act.",
+    "processed_date": "2026-07-30T13:30:39.397305",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.53,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:30:39.398116",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1034,
+          "end_position": 1037,
+          "parsed_value": 1.0,
+          "context": " copies (‘clones’) of electronic items and remove\n>>>one<<< set to US without seeking CLO direction; responde"
+        },
+        {
+          "text": "two",
+          "start_position": 6184,
+          "end_position": 6187,
+          "parsed_value": 2.0,
+          "context": "standard appeal\non a band A basis. We certify for >>>two<<< (not three) counsel. The liability of the respond"
+        },
+        {
+          "text": "three",
+          "start_position": 6193,
+          "end_position": 6198,
+          "parsed_value": 3.0,
+          "context": "appeal\non a band A basis. We certify for two (not >>>three<<<) counsel. The liability of the respondents\nfor co"
+        },
+        {
+          "text": "four",
+          "start_position": 7223,
+          "end_position": 7227,
+          "parsed_value": 4.0,
+          "context": "f America which is seeking\nthe extradition of the >>>four<<< respondents to face charges in the United States "
+        },
+        {
+          "text": "four",
+          "start_position": 7479,
+          "end_position": 7483,
+          "parsed_value": 4.0,
+          "context": "lice also obtained warrants for the arrest of the >>>four<<< respondents and they were arrested at the\nsame ti"
+        },
+        {
+          "text": "one",
+          "start_position": 8174,
+          "end_position": 8177,
+          "parsed_value": 1.0,
+          "context": "ic items seized during the searches and to remove >>>one<<< set of the clones to the United States.\n[6]\nIn Hi"
+        },
+        {
+          "text": "four",
+          "start_position": 8269,
+          "end_position": 8273,
+          "parsed_value": 4.0,
+          "context": "6]\nIn High Court judicial review proceedings, the >>>four<<< respondents successfully challenged the validity "
+        },
+        {
+          "text": "two",
+          "start_position": 8838,
+          "end_position": 8841,
+          "parsed_value": 2.0,
+          "context": "removal of the clones from New Zealand as well as >>>two<<< aspects of the consequential\norders.\n[9]\nThis app"
+        },
+        {
+          "text": "four",
+          "start_position": 11687,
+          "end_position": 11691,
+          "parsed_value": 4.0,
+          "context": "e, Winkelmann J, accepted the submissions\nfor the >>>four<<< respondents that the search warrants were invalid"
+        },
+        {
+          "text": "three",
+          "start_position": 14739,
+          "end_position": 14744,
+          "parsed_value": 3.0,
+          "context": "rst ground of invalidity, Winkelmann J identified >>>three<<< key\ndeficiencies in the warrants: 11\n“(a)\nThe war"
+        },
+        {
+          "text": "two",
+          "start_position": 15366,
+          "end_position": 15369,
+          "parsed_value": 2.0,
+          "context": "second ground of invalidity, the Judge identified >>>two<<< aspects of deficiency: 12\n(a)\nthe District Court "
+        },
+        {
+          "text": "four",
+          "start_position": 18401,
+          "end_position": 18405,
+          "parsed_value": 4.0,
+          "context": " the search warrants, including the arrest of the >>>four<<< respondents, it is clear that there was\nno miscar"
+        },
+        {
+          "text": "one",
+          "start_position": 23644,
+          "end_position": 23647,
+          "parsed_value": 1.0,
+          "context": "dical Aid Trust, where there was evidence of only >>>one<<< specific case of abortion, the warrant\nreferred t"
+        },
+        {
+          "text": "one",
+          "start_position": 27709,
+          "end_position": 27712,
+          "parsed_value": 1.0,
+          "context": "statutory background; in a case like the present, >>>one<<< can hardly elaborate\nfurther, apart from referrin"
+        },
+        {
+          "text": "four",
+          "start_position": 32928,
+          "end_position": 32932,
+          "parsed_value": 4.0,
+          "context": "e Department\nto the Attorney-General and included >>>four<<< pages outlining the sophisticated nature of fraud"
+        },
+        {
+          "text": "one",
+          "start_position": 33065,
+          "end_position": 33068,
+          "parsed_value": 1.0,
+          "context": "thorities and identifying Mr Dotcom's property as >>>one<<< of the principal sites from\nwhich Megaupload was "
+        },
+        {
+          "text": "One",
+          "start_position": 44221,
+          "end_position": 44224,
+          "parsed_value": 1.0,
+          "context": "o criminal copyright and\nmoney laundering:\n‘Count >>>One<<<: Conspiracy to commit racketeering, in violation "
+        },
+        {
+          "text": "twenty",
+          "start_position": 44359,
+          "end_position": 44365,
+          "parsed_value": 20.0,
+          "context": "ction 1962(d), which carries a maximum penalty of\n>>>twenty<<< years of imprisonment.\nCount Two: Conspiracy to c"
+        },
+        {
+          "text": "Two",
+          "start_position": 44395,
+          "end_position": 44398,
+          "parsed_value": 2.0,
+          "context": "um penalty of\ntwenty years of imprisonment.\nCount >>>Two<<<: Conspiracy to commit copyright infringement, in "
+        },
+        {
+          "text": "five",
+          "start_position": 44539,
+          "end_position": 44543,
+          "parsed_value": 5.0,
+          "context": ", Section 371, which carries a maximum penalty\nof >>>five<<< years of imprisonment.\nCount Three: Conspiracy to"
+        },
+        {
+          "text": "Three",
+          "start_position": 44573,
+          "end_position": 44578,
+          "parsed_value": 3.0,
+          "context": "imum penalty\nof five years of imprisonment.\nCount >>>Three<<<: Conspiracy to commit money laundering, in violat"
+        },
+        {
+          "text": "twenty",
+          "start_position": 44717,
+          "end_position": 44723,
+          "parsed_value": 20.0,
+          "context": "ction 1956(h), which carries a maximum penalty\nof >>>twenty<<< years of imprisonment.\nCount Four: Criminal copyr"
+        },
+        {
+          "text": "Four",
+          "start_position": 44753,
+          "end_position": 44757,
+          "parsed_value": 4.0,
+          "context": "um penalty\nof twenty years of imprisonment.\nCount >>>Four<<<: Criminal copyright infringement by distributing "
+        },
+        {
+          "text": "five",
+          "start_position": 45046,
+          "end_position": 45050,
+          "parsed_value": 5.0,
+          "context": ", Section 506, which carries a maximum\npenalty of >>>five<<< years of imprisonment.\n\nAttorney-General v Dotcom"
+        },
+        {
+          "text": "Five",
+          "start_position": 45187,
+          "end_position": 45191,
+          "parsed_value": 5.0,
+          "context": " 629, 2014 WL 628894\n © Thomson Reuters.\n16\nCount >>>Five<<<: Criminal copyright infringement by electronic me"
+        },
+        {
+          "text": "five",
+          "start_position": 45455,
+          "end_position": 45459,
+          "parsed_value": 5.0,
+          "context": ",\nSection 506, which carries a maximum penalty of >>>five<<< years of imprisonment.\n“(b)\nOn 5 January 2012 a w"
+        },
+        {
+          "text": "Four",
+          "start_position": 47145,
+          "end_position": 47149,
+          "parsed_value": 4.0,
+          "context": "by distributing work on a computer network (Count >>>Four<<<)\nand by electronic means (Count Five).\n[58]\nIn th"
+        },
+        {
+          "text": "Five",
+          "start_position": 47182,
+          "end_position": 47186,
+          "parsed_value": 5.0,
+          "context": "twork (Count Four)\nand by electronic means (Count >>>Five<<<).\n[58]\nIn the second High Court judgment, Winkelm"
+        },
+        {
+          "text": "one",
+          "start_position": 49504,
+          "end_position": 49507,
+          "parsed_value": 1.0,
+          "context": " infringement were involved. Mr Dotcom deposed in >>>one<<< of his affidavits filed in support of\nhis applica"
+        },
+        {
+          "text": "five",
+          "start_position": 50683,
+          "end_position": 50687,
+          "parsed_value": 5.0,
+          "context": "fic terms in the search warrants were in fact the >>>five<<<\nUnited States offences specified in the arrest wa"
+        },
+        {
+          "text": "Four",
+          "start_position": 50929,
+          "end_position": 50933,
+          "parsed_value": 4.0,
+          "context": "icular the electronic items referred to in Counts\n>>>Four<<< and Five.\n[66]\nFor these further reasons we are s"
+        },
+        {
+          "text": "Five",
+          "start_position": 50938,
+          "end_position": 50942,
+          "parsed_value": 5.0,
+          "context": "e electronic items referred to in Counts\nFour and >>>Five<<<.\n[66]\nFor these further reasons we are satisfied "
+        },
+        {
+          "text": "one",
+          "start_position": 53118,
+          "end_position": 53121,
+          "parsed_value": 1.0,
+          "context": " Sanders: 53\n“If there is a legal defect, but not >>>one<<< which nullifies the application, the final questi"
+        },
+        {
+          "text": "Three",
+          "start_position": 53266,
+          "end_position": 53271,
+          "parsed_value": 3.0,
+          "context": "ied that there has been a miscarriage of justice. >>>Three<<<\npoints arise here. First, the onus of proving a m"
+        },
+        {
+          "text": "one",
+          "start_position": 53670,
+          "end_position": 53673,
+          "parsed_value": 1.0,
+          "context": "since the application. In\na case like the present >>>one<<< there could be a miscarriage of justice only if t"
+        },
+        {
+          "text": "one",
+          "start_position": 57768,
+          "end_position": 57771,
+          "parsed_value": 1.0,
+          "context": "ction is given by the Attorney-General within the >>>one<<< month period, the\nCommissioner is to arrange for "
+        },
+        {
+          "text": "two",
+          "start_position": 58736,
+          "end_position": 58739,
+          "parsed_value": 2.0,
+          "context": "ore the High Court that the Solicitor General had >>>two<<< reasons for not directing\nthat the items seized b"
+        },
+        {
+          "text": "two",
+          "start_position": 60028,
+          "end_position": 60031,
+          "parsed_value": 2.0,
+          "context": "his judicial review proceeding that Mr Dotcom\nhad >>>two<<< concerns relating to the removal of the clones fr"
+        },
+        {
+          "text": "four",
+          "start_position": 61804,
+          "end_position": 61808,
+          "parsed_value": 4.0,
+          "context": "nt, Winkelmann J accepted the submissions for the >>>four<<< respondents that the release of\nthe cloned hard d"
+        },
+        {
+          "text": "one",
+          "start_position": 69021,
+          "end_position": 69024,
+          "parsed_value": 1.0,
+          "context": "nge for the “thing” to be\nkept for the prescribed >>>one<<< month period:\n“pending a direction in writing fro"
+        },
+        {
+          "text": "one",
+          "start_position": 76491,
+          "end_position": 76494,
+          "parsed_value": 1.0,
+          "context": "ner's role of custodian is a much more restricted >>>one<<<.\n[104]\nThird, the decisions of this Court relatin"
+        },
+        {
+          "text": "one",
+          "start_position": 80996,
+          "end_position": 80999,
+          "parsed_value": 1.0,
+          "context": "our interpretation of s 49, especially as s 49 is >>>one<<<\nof the provisions in the MACMA which has been ret"
+        },
+        {
+          "text": "two",
+          "start_position": 84434,
+          "end_position": 84437,
+          "parsed_value": 2.0,
+          "context": "ect of items identified as mixed content devices, >>>two<<<\ndifferent clones must be prepared — one complete "
+        },
+        {
+          "text": "one",
+          "start_position": 84474,
+          "end_position": 84477,
+          "parsed_value": 1.0,
+          "context": " devices, two\ndifferent clones must be prepared — >>>one<<< complete clone to\nbe provided to the plaintiffs a"
+        },
+        {
+          "text": "one",
+          "start_position": 84530,
+          "end_position": 84533,
+          "parsed_value": 1.0,
+          "context": "mplete clone to\nbe provided to the plaintiffs and >>>one<<< ‘disclosable’ clone, with\nany personal photograph"
+        },
+        {
+          "text": "two",
+          "start_position": 88509,
+          "end_position": 88512,
+          "parsed_value": 2.0,
+          "context": "standard appeal\non a band A basis. We certify for >>>two<<< (not three) counsel. The liability of the respond"
+        },
+        {
+          "text": "three",
+          "start_position": 88518,
+          "end_position": 88523,
+          "parsed_value": 3.0,
+          "context": "appeal\non a band A basis. We certify for two (not >>>three<<<) counsel. The liability of the respondents\nfor co"
+        },
+        {
+          "text": "four",
+          "start_position": 94264,
+          "end_position": 94268,
+          "parsed_value": 4.0,
+          "context": "f 500 pages each, 1,000 hours of video or\n250,000 >>>four<<<-minute songs: R v Vu, above n 18, at [41].\n56\nA F"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Gallichan v Police",
+    "year": 2008,
+    "citation": "HC Auckland CRI-2008-404-184",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Keane J",
+    "counsel_prosecution": "A R Longdill; Crown Solicitor, Auckland",
+    "counsel_defence": "Z K Mohamed"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court conviction; single ground of appeal regarding adequacy of rights advice"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood alcohol analysis showing 106 milligrams of alcohol per 100 millilitres of blood",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "In this the Judge had regard first to paragraph (2), subparagraph (b) especially, of the guidelines going to fairness, issued by the Chief Justice on 16 July 2007 for the purpose of s 30(6) of the Evidence Act 2006. The advice or caution called for, the Chief Justice directed, must include advice: 'That the person has the right to consult and instruct a lawyer without delay and in private before deciding whether to answer questions and that such right may be exercised without charge under the Police Detention Legal Assistance Scheme.'"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found no breach of s 23(1)(b); the right was adequately conveyed despite abstract wording"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "On the evidence, it was clearly open to the Judge, I consider, to conclude that Mr Gallichan was adequately advised of his right to advice, and that no breach of s 35(a)(c) of the Evidence Act 2006 rendered the analysis on which the charge was ultimately founded inadmissible.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach occurred, so did not assess importance or seriousness of intrusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety occurred"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Court addressed proportionality hypothetically, indicating any omission would not warrant exclusion",
+      "quote": "If, however, there could be any suggestion that the constable ought to have gone further despite Mr Gallichan's apparent lack of interest in taking advice, any omission on the constable's part ought not I think to have rendered the blood test inadmissible. In terms of s 30(2)(b) that would have been wholly disproportionate."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety, but addressed s 30(2)(b) hypothetically in obiter, indicating exclusion would be disproportionate even if there had been a minor omission"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Austin, Nichols & Co Inc v Stichsting Lodestar [2007] NZSC 103",
+        "case_name": "Austin, Nichols & Co Inc v Stichsting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Keni v Police; Batistich v Ministry of Transport (1993) 10 CRNZ 623",
+        "case_name": "Keni v Police; Batistich v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Alo [2008] 1 NZLR 168",
+        "case_name": "R v Alo",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Tye [2008] 1 NZLR 214",
+        "case_name": "R v Tye",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR, CA, at 530 — 531",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      }
+    ],
+    "precedent_application": "Court applied principles from R v Mallinson regarding when police may take at face value a detainee's response to rights advice, and R v Alo regarding the need to inform about free legal advice. Court distinguished the case from R v Tye where similar arguments about adequacy of rights advice were rejected.",
+    "specific_reasoning": "Court held that after the Chief Justice's Practice Note came into force on 1 August 2007, R v Alo ceased to be governing as to the extent of what needed to be conveyed. The Practice Note required advice that the right 'may be exercised without charge under the Police Detention Legal Assistance Scheme.' Court applied Mallinson principles that unless there are circumstances calling for obvious care and further inquiry, an officer may take at face value what a person says or does not say about advice. Court found the standard form advice, though abstract, was intelligible and adequate."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood alcohol analysis",
+        "admissible": true,
+        "reason": "No breach of s 23(1)(b) NZBORA; appellant was adequately advised of right to free legal advice under the Police Detention Legal Assistance Scheme",
+        "quote": "On the evidence, it was clearly open to the Judge, I consider, to conclude that Mr Gallichan was adequately advised of his right to advice, and that no breach of s 35(a)(c) of the Evidence Act 2006 rendered the analysis on which the charge was ultimately founded inadmissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved challenge to the standard form of rights advice following the Chief Justice's Practice Note of 16 July 2007. Appellant argued that reference to 'Police Detention Legal Assistance Scheme' and 'without charge' was too abstract and did not adequately convey that legal advice was free. Court rejected this, holding the words were intelligible and appellant had opportunity to ask for clarification but did not.",
+    "reasoning_summary": "Court held that the standard form of advice mandated by the Chief Justice's Practice Note, though abstract, adequately conveyed the right to free legal advice. The words 'without charge under the Police Detention Legal Assistance Scheme' were intelligible. Applying Mallinson principles, the officer was entitled to take at face value the appellant's repeated confirmations that he understood his rights and did not wish to exercise them, particularly where appellant never raised any issue about cost. Court noted hypothetically that even if there had been a minor omission, exclusion would have been wholly disproportionate under s 30(2)(b)."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court found no impropriety, so s 30(3) factors were not engaged. The s 30(2)(b) proportionality discussion at paragraph [39] is obiter dicta, addressing a hypothetical scenario. The case primarily concerns interpretation of NZBORA s 23(1)(b) and adequacy of rights advice rather than a full s 30 balancing exercise.",
+    "processed_date": "2026-07-30T10:59:15.935312",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.61,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[1].court: 'unknown'",
+      "Citation format may be incorrect: 'HC Auckland CRI-2008-404-184'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:59:15.935943",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "six",
+          "start_position": 1587,
+          "end_position": 1590,
+          "parsed_value": 6.0,
+          "context": " was fined $530 and disqualified from driving for >>>six<<< months;\nan order that presently stands suspended."
+        },
+        {
+          "text": "two",
+          "start_position": 2428,
+          "end_position": 2431,
+          "parsed_value": 2.0,
+          "context": "cer that he understood his\nright to advice and on >>>two<<< occasions, those at the police station, confirmed"
+        },
+        {
+          "text": "three",
+          "start_position": 4063,
+          "end_position": 4068,
+          "parsed_value": 3.0,
+          "context": "d that this could be without cost.\nThough advised >>>three<<< times of this, he did not express any interest in"
+        },
+        {
+          "text": "one",
+          "start_position": 12757,
+          "end_position": 12760,
+          "parsed_value": 1.0,
+          "context": " Mr Gallichan's right to advice without cost from >>>one<<< of the panel\nof lawyers available.\n[22]\nThe form "
+        },
+        {
+          "text": "two",
+          "start_position": 16968,
+          "end_position": 16971,
+          "parsed_value": 2.0,
+          "context": "s, will convey to anyone arrested or detained the >>>two<<< things essential. That he or she\nis entitled to c"
+        },
+        {
+          "text": "three",
+          "start_position": 17426,
+          "end_position": 17431,
+          "parsed_value": 3.0,
+          "context": "ask. That was open to\nMr Gallichan on each of the >>>three<<< occasions on which the right was conveyed to him."
+        },
+        {
+          "text": "one",
+          "start_position": 18725,
+          "end_position": 18728,
+          "parsed_value": 1.0,
+          "context": "cise of a right does not\ncome into play until the >>>one<<< arrested or detained expresses the wish to exerci"
+        },
+        {
+          "text": "three",
+          "start_position": 19812,
+          "end_position": 19817,
+          "parsed_value": 3.0,
+          "context": "9]; and principally because Mr Tye elected on\nthe >>>three<<< occasions he was told of his right to advice not "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

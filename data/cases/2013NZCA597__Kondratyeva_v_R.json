@@ -1,0 +1,226 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Kondratyeva v R",
+    "year": 2013,
+    "citation": "[2013] NZCA 597",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Wild J, France J, Asher J",
+    "counsel_prosecution": "T Simmonds, Crown Law Office, Wellington",
+    "counsel_defence": "M J Levett for Kondratyeva; J Mather for Cruickshank"
+  },
+  "charges_context": {
+    "nature_of_charges": "Animal welfare offences",
+    "offence_categories": [
+      "regulatory"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for leave to appeal dismissed; District Court ruling affirmed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Eyewitness evidence of cats living in cruel conditions, physical evidence from premises search",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "Section 21 of the New Zealand Bill of Rights Act 1990 (the NZBORA) provides that everyone is to be secure against unreasonable search and seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court of Appeal disagreed with the District Court's finding of unlawfulness but proceeded on that basis for the appeal. The Court noted that even assuming impropriety, it was at the bottom end of the scale of seriousness."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Section 30(5)(a) of the Evidence Act 2006 deems evidence to be improperly obtained if it is obtained in consequence of a breach of any enactment or rule of law by a person to whom s 3 of the NZBORA applies.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "While the right to freedom from unlawful search is important as Mr Mather for Mr Cruickshank emphasised, the seriousness of the intrusion (if any) was minor... Even assuming impropriety, it was right at the bottom end of the scale of seriousness.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "It cannot be said in terms of s 30(3)(b) that it was deliberate, reckless or done in bad faith. The inspectors would have thought that they had permission. The Judge's characterisation of the breach as he saw it as 'not significant' was correct.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the improperly obtained evidence was of a high order. The eyewitness evidence was of highly distressed cats living in cruel conditions. The Judge was right to describe it as 'compelling'.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The use of any other investigative techniques would have led to delay.",
+      "note": "Court noted that other techniques would have caused delay, implying they were not practical in the circumstances"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Section 30(3)(h) makes 'urgency in obtaining the improperly obtained evidence' one of the considerations in undertaking the s 30(2) exercise in undertaking the s 30(2) exercise. There was an element of urgency in the situation the officers faced. There were cats present that were clearly suffering grievously and in need of urgent attention.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Good faith of inspectors and urgent need to alleviate animal suffering",
+        "direction": "favours_admission",
+        "quote": "The circumstances indicate good faith and an urgent need to alleviate suffering."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Minimal breach at the bottom end of the scale",
+      "quote": "Thus, any breach was minimal and the nature and quality of the evidence obtained compelling."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded: 'The balancing exercise comes down clearly in favour of admission.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [],
+    "precedent_application": "No precedents cited in the judgment",
+    "specific_reasoning": "The Court applied the statutory framework under s 30 of the Evidence Act 2006 directly without reference to other cases"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from downstairs search including eyewitness observations and physical evidence",
+        "admissible": true,
+        "reason": "Balancing exercise under s 30 came down clearly in favour of admission given minimal breach, compelling evidence, good faith, and urgency",
+        "quote": "Therefore we have no doubt that the evidence was properly admitted. There was no error in that assessment by the Judge."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The Court of Appeal disagreed with the District Court's finding that the search was unlawful, but proceeded on that basis for the appeal. The case involved SPCA inspectors exercising statutory powers under the Animal Welfare Act 1999. The urgency factor was tied to animal welfare concerns rather than human safety.",
+    "reasoning_summary": "The Court of Appeal dismissed the application for leave to appeal, finding no error in the District Court's admission of evidence under s 30. While accepting for appeal purposes that the search was unlawful, the Court found any breach was minimal, at the bottom end of seriousness, and not deliberate, reckless or in bad faith. The evidence was compelling, there was urgency due to animal suffering, and the inspectors acted in good faith. The balancing exercise clearly favoured admission."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "procedural_posture.proceeded_to_trial"
+    ],
+    "reviewer_notes": "The Court of Appeal expressed disagreement with the District Court's finding of unlawfulness (paragraphs 8-9) but proceeded on that basis as the Crown had not challenged it. The analysis of s 30 factors is clear and well-articulated. No precedents were cited in the judgment.",
+    "processed_date": "2026-07-30T13:12:17.844619",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.76,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:12:17.845671",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 2751,
+          "end_position": 2754,
+          "parsed_value": 2.0,
+          "context": "Act 2006.\n[2]\nThe charges arose out of a visit by >>>two<<< police constables to the property owned by one ap"
+        },
+        {
+          "text": "one",
+          "start_position": 2798,
+          "end_position": 2801,
+          "parsed_value": 1.0,
+          "context": "by two police constables to the property owned by >>>one<<< appellant, Mr\nCruickshank, following a dispute be"
+        },
+        {
+          "text": "two",
+          "start_position": 3092,
+          "end_position": 3095,
+          "parsed_value": 2.0,
+          "context": "itions. They notified the SPCA.\n[3]\nIn due course >>>two<<< SPCA inspectors arrived at the property. They wer"
+        },
+        {
+          "text": "two",
+          "start_position": 3931,
+          "end_position": 3934,
+          "parsed_value": 2.0,
+          "context": "oned the\npolice and asked them to assist.\n[5]\nThe >>>two<<< police constables who had visited the property ea"
+        },
+        {
+          "text": "three",
+          "start_position": 4305,
+          "end_position": 4310,
+          "parsed_value": 3.0,
+          "context": " that had accumulated over an estimated period of >>>three<<< to four months, and 23\ncats which were trapped in"
+        },
+        {
+          "text": "four",
+          "start_position": 4314,
+          "end_position": 4318,
+          "parsed_value": 4.0,
+          "context": " accumulated over an estimated period of three to >>>four<<< months, and 23\ncats which were trapped inside.\n[6"
+        },
+        {
+          "text": "one",
+          "start_position": 9059,
+          "end_position": 9062,
+          "parsed_value": 1.0,
+          "context": "cy in obtaining the improperly obtained evidence” >>>one<<< of\nthe considerations in undertaking the s 30(2) "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

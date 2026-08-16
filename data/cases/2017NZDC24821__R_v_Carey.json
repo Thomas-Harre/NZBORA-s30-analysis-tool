@@ -1,0 +1,242 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Carey",
+    "year": 2017,
+    "citation": "[2017] NZDC 24821",
+    "court": "NZDC",
+    "court_location": "Palmerston North",
+    "judge_name": "Judge L C Rowe",
+    "counsel_prosecution": "Mr T Tran",
+    "counsel_defence": "Ms A Graham"
+  },
+  "charges_context": {
+    "nature_of_charges": "Theft of cattle from employer - 10 calves and 20 cows",
+    "offence_categories": [
+      "property",
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application by defendant to exclude evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Information obtained from OSPRI and Silver Fern Farms by complainant, and evidence obtained by police via production orders for bank accounts",
+    "evidence_categories": [
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Alleged unreasonable search via production orders",
+        "quote": "The Production Orders therefore constituted unreasonable searches of Mr [Carey]'s private information under s 21 of the NZ Bill of Rights Act 1990"
+      },
+      {
+        "provision": "non-NZBORA",
+        "description": "Privacy Act 1993 breach - principle 11 disclosure",
+        "quote": "There is no doubt the information disclosed by OSPRI and SFF included personal information that was probably disclosed contrary to principle 11 in s 6 of the Privacy Act 1993."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court found no unreasonable search occurred; police use of information from complainant did not taint production orders"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "The information, from [the complainant]'s position, was plainly not \"obtained\" by him in any manner that could be considered unfair... The evidence sourced by [the complainant] from OSPRI and SFF was not unfairly obtained, and therefore not improperly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "qualified",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "Some of the information disclosed by OSPRI and SFF was mundane (Mr [Carey]'s trading name, booking reference, SFF field representative and the name of his carrier), some of it was moderately personal (the number of animals processed, Mr [Carey]'s NAIT number and supplier number), and some of it was more highly personal (Mr [Carey]'s bank account number, cellphone number, the amounts paid to him and the dates payments were made). This does not mean however, that Mr [Carey] had a reasonable expectation of privacy in relation to this information. There is, at the very least, a strongly prima facie case that Mr [Carey] supplied his personal information to both OSPRI and SFF in order to launder the property he had stolen. Little importance can therefore be attached to the disclosure of Mr [Carey]'s information in these circumstances, and neither is it a serious intrusion into his privacy for this information to have been disclosed.",
+      "note": "Court found privacy rights diminished because information appeared to be provided to facilitate crime"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "Neither OSPRI nor SFF could be said to have acted in bad faith in any breach of principle 11. They too had a legitimate interest in finding out whether they had been used by Mr [Carey] to facilitate a theft of cattle, and the laundering of stolen cattle through their facilities.",
+      "note": "Court found no bad faith even if Privacy Act breach occurred"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The information, coupled with [the complainant]'s knowledge, provide cogent evidence to found [the complainant]'s complaint to the police, the Production orders, and the charges which followed the police investigation.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offences with which Mr [Carey] is charged are serious and, if proved, would demonstrate that Mr [Carey] acted in a highly premeditated way, in breach of the trust of his employer.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "[The complainant] could have referred this matter to the police without making the enquiries he did but his wish to ensure he did not lay a false complaint against Mr [Carey] was commendable and understandable. Also, while the police are the state agency generally for investigating crime, this does not preclude private individuals from making enquiries of their own.",
+      "note": "Court found complainant's approach commendable rather than problematic"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": "Privacy Commissioner complaint and Human Rights Tribunal proceedings for damages",
+      "quote": "There are alternative remedies available to Mr [Carey] for any breach of his privacy rights by OSPRI or SFF. He is entitled to lay a complaint with the Privacy Commissioner, who may investigate his complaint and refer the matter to the Human Rights Tribunal to seek remedies including damages. This method of addressing any breach of Mr [Carey]'s privacy is consistent with the Privacy Act position that a breach of privacy in these circumstances is not enforceable in a Court.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Conduct and motives of the complainant in obtaining information",
+        "direction": "favours_admission",
+        "quote": "[The complainant]'s conduct cannot be criticised. He owed no duty to Mr [Carey] under the Privacy Act and merely sought information from agencies that held it... He was completely honest in his dealings with OSPRI and SFF. He identified himself and the purpose for which he wanted the information. There was no deception or misrepresentation employed by [the complainant] to obtain this information. He had legitimate reasons for these inquiries namely; to establish if his former employee had been stealing from him, and to ensure he did not make a false accusation against Mr [Carey]. [The complainant]'s conduct and motives are beyond reproach and were frankly laudable in the circumstances."
+      },
+      {
+        "description": "Analogy to privilege exception for dishonest purpose",
+        "direction": "favours_admission",
+        "quote": "This is comparable to the position in s 67 of the Evidence Act, which allows a claim of privilege to be disallowed where there is a prima facie case that a communication was made or received for a dishonest purpose, or to commit an offence."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Low weight given to any impropriety",
+      "quote": "If it was unfairly obtained, or unfairly disclosed, in breach of Mr [Carey]'s privacy rights, the exclusion of the evidence obtained or disclosed is not a proportionate response having regard to the nature of any impropriety and the need for an effective and credible system of justice."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the exclusion of the evidence obtained or disclosed is not a proportionate response having regard to the nature of any impropriety and the need for an effective and credible system of justice... Once again, if I am wrong about this, the balancing process under s 30(2) and (3) of the Evidence Act would reveal that exclusion of the evidence would not be proportionate to any impropriety, taking proper account of the need for an effective and credible system of justice."
+    },
+    "note": "Court conducted balancing exercise hypothetically even after finding no impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Alsford [2017] NZSC 42 at [38]",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2017] NZSC 42",
+        "court": "NZSC",
+        "year": 2017
+      },
+      {
+        "verbatim": "Alsford at [47]",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2017] NZSC 42",
+        "court": "NZSC",
+        "year": 2017
+      },
+      {
+        "verbatim": "Fan v R [2012] NZCA 114",
+        "case_name": "Fan v R",
+        "neutral_citation": "[2012] NZCA 114",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Wichman [2015] NZSC 198 at [502]",
+        "case_name": "R v Wichman",
+        "neutral_citation": "[2015] NZSC 198",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Dabous v R [2014] NZCA 7 at [18]",
+        "case_name": "Dabous v R",
+        "neutral_citation": "[2014] NZCA 7",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Fan v R at [44]",
+        "case_name": "Fan v R",
+        "neutral_citation": "[2012] NZCA 114",
+        "court": "NZCA",
+        "year": 2012
+      }
+    ],
+    "precedent_application": "Court applied Alsford on the relationship between Privacy Act breaches and s 30 analysis, noting that breach of privacy principle may be relevant but not determinative, and that the nature of conduct by which information was obtained is significant. Court also addressed uncertainty about survival of common law unfairness discretion, citing Fan, Wichman and Dabous.",
+    "specific_reasoning": "Court followed Alsford principle that what matters for s 30 is not the Privacy Act breach per se, but the nature of the conduct by which information was obtained. Court found complainant's conduct beyond reproach despite potential Privacy Act breach by agencies."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Information obtained by complainant from OSPRI and Silver Fern Farms",
+        "admissible": true,
+        "reason": "Not improperly obtained - complainant's conduct not unfair; alternatively, if improperly obtained, exclusion not proportionate",
+        "quote": "It follows that the information [the complainant] obtained from OSPRI and SFF is admissible at Mr [Carey]'s trial"
+      },
+      {
+        "evidence_category": "Evidence obtained by police via production orders",
+        "admissible": true,
+        "reason": "No impropriety in police receiving information from complainant and using it to obtain production orders; production orders not unreasonable searches",
+        "quote": "It follows that the information [the complainant] obtained from OSPRI and SFF is admissible at Mr [Carey]'s trial, as is the evidence obtained by the police via production orders obtained using [the complainant]'s information."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Unusual case involving private citizen investigation and potential Privacy Act breaches by third party agencies (OSPRI and SFF) rather than state actors. Court found defendant may have provided personal information to facilitate crime, analogizing to s 67 privilege exception for dishonest purpose. Court addressed whether police had duty to verify Privacy Act compliance before using information.",
+    "reasoning_summary": "Court found evidence not improperly obtained because complainant's conduct was honest, transparent and motivated by legitimate concerns. Even if Privacy Act breaches occurred, defendant had diminished privacy expectation where information appeared to be provided to facilitate crime. Alternative remedies available through Privacy Commissioner. Court conducted hypothetical s 30 balancing and found exclusion would not be proportionate given nature of any impropriety, seriousness of charges, quality of evidence, and availability of alternative remedies."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear judgment with detailed s 30 analysis. Court found no impropriety but conducted hypothetical balancing exercise. All s 30(3) factors engaged were clearly discussed with supporting quotes. Court's treatment of Privacy Act breaches and their relationship to s 30 analysis is particularly detailed.",
+    "processed_date": "2026-07-30T15:22:28.344728",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.9,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:22:28.345421",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 8868,
+          "end_position": 8873,
+          "parsed_value": 3.0,
+          "context": "ed that Mr [Carey] had sent 18 mixed aged cows in >>>three<<<\nconsignments to the SFF plant in [location delete"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

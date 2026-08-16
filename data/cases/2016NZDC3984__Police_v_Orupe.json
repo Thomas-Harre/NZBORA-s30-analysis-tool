@@ -1,0 +1,231 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Orupe",
+    "year": 2016,
+    "citation": "[2016] NZDC 3984",
+    "court": "NZDC",
+    "court_location": "Porirua",
+    "judge_name": "Judge J A Binns",
+    "counsel_prosecution": "Sgt. Paul MacKy",
+    "counsel_defence": "D Ewan"
+  },
+  "charges_context": {
+    "nature_of_charges": "Failing to remain stopped, excess breath alcohol (aggravated), driving while disqualified (aggravated), resisting police",
+    "offence_categories": [
+      "traffic",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "No case to answer submission followed by s 30 ruling"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Breath testing procedures, criminal record, identification evidence",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Unlawful entry into house without warrant - breach of Search and Surveillance Act 2012 s 8 and Land Transport Act 1998 s 119",
+        "quote": "I therefore find that Constable Campbell had no powers of entry under s 8 of the Search and Surveillance Act or s 119 of the Land Transport Act."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "Fundamental breach of legislative requirements governing warrantless entry"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The evidence of the breath testing procedures was improperly obtained. In this case the impropriety, being the wrongful entry into the house at the address, was a fundamental breach of legislative requirements which govern when an officer can enter onto a property without a warrant.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "this was a serious intrusion against the rights of the defendant",
+      "note": "Court characterized the unlawful entry as a serious intrusion on rights"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "I accept that Constable Campbell's actions were not done in bad faith",
+      "note": "Court found no bad faith but did not further characterize the impropriety as deliberate, reckless, or inadvertent"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "On the evidence I heard, I did not think that Constable Campbell's actions were necessary to avoid physical danger, which is a relevant consideration under s 30(3)(g).",
+      "note": "Court found this factor did NOT support admission - the actions were not necessary to avoid physical danger"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Fundamental breach of legislative requirements, serious intrusion against rights",
+      "quote": "In this case the impropriety, being the wrongful entry into the house at the address, was a fundamental breach of legislative requirements which govern when an officer can enter onto a property without a warrant."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Pursuant to s 30(2)(b) of the Evidence Act, I have taken into account the need for an effective and credible system of justice, however, this was a serious intrusion against the rights of the defendant"
+    },
+    "note": "Court expressly balanced both limbs but found the seriousness of the intrusion outweighed the need for effective justice"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Talwar v Police [2013] NZAR, 291",
+        "case_name": "Talwar v Police",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2013
+      },
+      {
+        "verbatim": "Caie v AG (HC, Auckland CP334-SD99, 6 April 2001)",
+        "case_name": "Caie v AG",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2001
+      },
+      {
+        "verbatim": "Dumbell v Roberts & Ors [1944] 1 All ER 326",
+        "case_name": "Dumbell v Roberts",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1944
+      },
+      {
+        "verbatim": "Craig v Attorney-General [1986] 2 CRNZ 551",
+        "case_name": "Craig v Attorney-General",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1986
+      }
+    ],
+    "precedent_application": "Talwar v Police cited for proposition that s 92 Evidence Act does not impose duty on defence counsel to cross-examine on defects in prosecution case. Caie v AG cited for discussion of police power to arrest. Dumbell and Craig cited for proposition about need to make inquiries.",
+    "specific_reasoning": "The precedents were cited primarily for procedural and evidentiary principles rather than for s 30 balancing analysis"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Breath testing procedures (excess breath alcohol charge)",
+        "admissible": false,
+        "reason": "Evidence improperly obtained through unlawful entry; exclusion proportionate to impropriety",
+        "quote": "I therefore conclude that exclusion of this evidence is proportionate to the impropriety. The charge of excess breath alcohol in its aggravated form cannot therefore be sustained."
+      },
+      {
+        "evidence_category": "Criminal record (driving while disqualified charge)",
+        "admissible": true,
+        "reason": "Not improperly obtained - obtained subsequently as matter of formal record, unrelated to wrongful entry",
+        "quote": "I consider that Mr Orupe's criminal record in relation to his previous convictions which records his indefinite disqualification and previous convictions for a third or subsequent charge of driving while disqualified, even though obtained following Constable Campbell's wrongful entry into the house is admissible and I do not consider, that, that evidence, was improperly obtained. It was obtained subsequently. It is a matter of formal record. Because the objective facts in relation to Mr Orupe driving the vehicle on the road were prior to the wrongful entry, any impropriety was unrelated to the driving while disqualified charge."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Court found officer had no power of entry under either Search and Surveillance Act s 8 or Land Transport Act s 119. Court distinguished between evidence obtained through the unlawful entry (breath test - excluded) and evidence obtained independently (criminal record - admitted). Court also dismissed resisting police charge because officer was not acting in execution of duty when he had no lawful authority to be on property.",
+    "reasoning_summary": "Judge found Constable Campbell lacked reasonable grounds to suspect imprisonable offence before entering house, and therefore had no power under s 8 Search and Surveillance Act. Also found no power under s 119 Land Transport Act. The breath testing evidence was excluded as improperly obtained through this unlawful entry. However, the criminal record evidence for the driving while disqualified charge was admitted as it was obtained subsequently and the driving observations were made before the unlawful entry. Charges of excess breath alcohol and resisting police were dismissed; failing to remain charge dismissed on separate grounds; driving while disqualified conviction entered."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_3_factors.g_avoid_physical_danger.direction"
+    ],
+    "reviewer_notes": "The court's treatment of s 30(3)(g) (avoid physical danger) is somewhat ambiguous. The court said the actions were NOT necessary to avoid physical danger, which I have coded as favours_admission (meaning: this factor, if it had been present, would have favoured admission, but it was not present). However, this could also be read as the court finding the factor engaged but pointing toward exclusion (i.e., the absence of danger made the entry less justifiable). The quote is clear but the directional coding requires interpretation.",
+    "processed_date": "2026-07-30T14:54:04.535292",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.76,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[0].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[3].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:54:04.536888",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 958,
+          "end_position": 962,
+          "parsed_value": 4.0,
+          "context": "UDGE J A BINNS\nJudge J A Binns\n[1]\nMr Orupe faces >>>four<<< charges which arise out of events on 7 October 20"
+        },
+        {
+          "text": "Three",
+          "start_position": 32597,
+          "end_position": 32602,
+          "parsed_value": 3.0,
+          "context": "lying to a Judge;\n(d)\nHis evidence was illogical. >>>Three<<< people were identified as being at the address; h"
+        },
+        {
+          "text": "three",
+          "start_position": 32760,
+          "end_position": 32765,
+          "parsed_value": 3.0,
+          "context": "Campbell's evidence satisfied me that he knew all >>>three<<< people including Mr\nOrupe who he saw driving. Con"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

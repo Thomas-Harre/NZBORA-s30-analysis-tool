@@ -1,0 +1,485 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Foreman (No 2)",
+    "year": 2008,
+    "citation": "[2008] NZCA 55",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Hammond J, John Hansen J, Priestley J",
+    "counsel_prosecution": "B J Horsley and T Singh for Crown; Crown Law Office, Wellington",
+    "counsel_defence": "R B Squire QC and C W J Stevenson for Appellant; Leo Lafferty, Napier for Appellant"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder and wilfully attempting to pervert the course of justice by making false statement to police",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal against change of venue dismissed; appeal against admissibility of evidence allowed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Monitors' logs and transcripts from interception warrants",
+    "evidence_categories": [
+      "surveillance_video",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "unclear"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Breach of s 312J(1) Crimes Act 1961 - failure to destroy records of intercepted communications",
+        "quote": "The monitors' logs ought to have been destroyed as a result of the instruction given... As a result, the logs have been illegally retained."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The right of citizens to live in their homes free from unlawful intrusion and surveillance is a right to which high value is accorded in democratic society. It is a right which, in terms of s 28 of the New Zealand Bill of Rights Act, must not be abrogated or restricted. Section 6, in the context of this case, obliges the Court to interpret s 312L of the Crimes Act 1961 by preference in a way which is consistent with that right."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "There can be no serious quarrel with the proposition the monitors' logs ought to have been destroyed as a result of the instruction given... As a result, the logs have been illegally retained.",
+    "extraction_confidence": 0.85
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The intrusion into the homes and motor vehicles of citizens by police officers and planting surveillance devices, with all the attendant secrecy which the interception process involves, is a major intrusion into private property rights. So too is the retention and use of intercepted conversations and communications most of which will have no relevance to the crime being investigated.",
+      "note": "The majority judgment emphasized the high value accorded to the right to live free from unlawful intrusion and surveillance"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Statutory interpretation of s 312L(a) Crimes Act 1961 - whether monitors' logs constitute 'full particulars' of private communications",
+        "direction": "favours_exclusion",
+        "quote": "The monitors' logs do not constitute full particulars of the private communications which the monitors were hearing, listening to, recording, and monitoring. It is no answer to assert that full particulars can be supplied of the relevant portions of the logs on which the Crown wishes to rely."
+      },
+      {
+        "description": "Purpose and function of monitors' logs",
+        "direction": "favours_exclusion",
+        "quote": "The monitors' logs were never intended to be a record of the full particulars of the intercepted conversation. They were instead an adjunct to the recording process... But the purpose of that note keeping was far from being to prepare 'full particulars' of the private communication noted down in the expectation that the monitor would at some subsequent stage give oral evidence about what he or she had heard."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The majority judgment excluded the evidence on statutory interpretation grounds under s 312L rather than conducting a full s 30 balancing exercise. Hammond J noted that if the evidence were admissible, a s 30 balancing exercise would be required at trial."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Johnson CA60/04 29 March 2004",
+        "case_name": "R v Johnson",
+        "neutral_citation": "CA60/04",
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Johns [1987] 1 NZLR 136, 140 (CA)",
+        "case_name": "R v Johns",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1987
+      },
+      {
+        "verbatim": "Hansen v R [2007] 3 NZLR 1",
+        "case_name": "Hansen v R",
+        "neutral_citation": null,
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "United States v Rappy, 157 F.2d 964 at 967 (2d cir. 1946)",
+        "case_name": "United States v Rappy",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1946
+      },
+      {
+        "verbatim": "R v Fliss [2002] SCC 16",
+        "case_name": "R v Fliss",
+        "neutral_citation": "[2002] SCC 16",
+        "court": "other_jurisdiction",
+        "year": 2002
+      }
+    ],
+    "precedent_application": "The Court applied Hansen v R for the proposition that courts must prefer interpretations consistent with NZBORA rights. R v Johns was cited for the purpose of s 312L as a notice provision. R v Fliss was noted by Hammond J (dissenting) regarding memory refreshment from excluded evidence, though he noted it has not been free from controversy.",
+    "specific_reasoning": "The majority focused on statutory interpretation of s 312L(a) Crimes Act 1961, holding that monitors' logs do not constitute 'full particulars' of private communications as required by the statute. The Court emphasized that s 6 NZBORA obliged interpretation consistent with the right to be free from unlawful intrusion and surveillance."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Transcripts of intercepted communications",
+        "admissible": false,
+        "reason": "Transcripts cannot be admitted without the underlying sound recordings, which have been destroyed. This violates the requirement in s 312L(a) that transcripts accompany recordings.",
+        "quote": "What the prosecution appears to be wanting to do here is to produce the two transcripts without the underlying sound recordings, because they no longer exist. This must be objectionable on just about every basis that one can think of in the law of evidence"
+      },
+      {
+        "evidence_category": "Monitors' logs for memory refreshment",
+        "admissible": false,
+        "reason": "Monitors' logs do not constitute 'full particulars' of private communications as required by s 312L(a) Crimes Act 1961. The logs were an adjunct to the recording process, not intended to be the basis for oral evidence.",
+        "quote": "The monitors' logs do not constitute full particulars of the private communications which the monitors were hearing, listening to, recording, and monitoring... The monitors' logs, on which the Crown wishes to rely to allow monitors to refresh their memory about conversations which they recorded in the logs, can[not] be received in evidence in Mr Foreman's High Court trial."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a split decision with Hammond J dissenting on the monitors' logs issue. The case turned primarily on statutory interpretation of s 312L Crimes Act 1961 rather than a traditional s 30 balancing exercise. The evidence had been illegally retained contrary to s 312J(1) which required destruction. The majority emphasized the highly intrusive nature of interception warrants and the need for strict compliance with statutory safeguards.",
+    "reasoning_summary": "The majority (John Hansen and Priestley JJ) held that monitors' logs could not be used to refresh witnesses' memories because they did not constitute 'full particulars' of private communications as required by s 312L(a) Crimes Act 1961. The logs were merely an adjunct to the recording process, not intended as a basis for oral evidence. The Court emphasized that s 6 NZBORA required interpretation consistent with the right to be free from unlawful intrusion. Hammond J (dissenting) would have excluded the transcripts but allowed the monitors' logs, finding adequate particulars had been given. All judges agreed the transcripts should be excluded."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_2b_balance.proportionality_determination",
+      "evidence_details.critical_to_prosecution_case"
+    ],
+    "reviewer_notes": "The case primarily turned on statutory interpretation of s 312L rather than a full s 30 Evidence Act analysis. Hammond J's dissenting judgment suggested that if the evidence were admissible under s 312L, a s 30 balancing exercise would still be required at trial. The majority did not reach the s 30 balancing stage because they excluded the evidence on statutory grounds. The s 30(3) factors were largely not engaged because the exclusion was based on statutory interpretation rather than the proportionality balancing exercise.",
+    "processed_date": "2026-07-30T10:42:25.027442",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.62,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:42:25.028657",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "Two",
+          "start_position": 3561,
+          "end_position": 3564,
+          "parsed_value": 2.0,
+          "context": "e, by making a false statement to the police.\n[3]\n>>>Two<<< concerns have arisen, pre-trial.\n[4]\nFirst, the i"
+        },
+        {
+          "text": "six",
+          "start_position": 4384,
+          "end_position": 4387,
+          "parsed_value": 6.0,
+          "context": " this appeal. The trial is projected to take some\n>>>six<<< weeks. The depositions list over 80 witnesses.\n[8"
+        },
+        {
+          "text": "one",
+          "start_position": 5359,
+          "end_position": 5362,
+          "parsed_value": 1.0,
+          "context": "appeal point, in part. Because the issue involves >>>one<<< of principle there are separate judgments\non the "
+        },
+        {
+          "text": "one",
+          "start_position": 5825,
+          "end_position": 5828,
+          "parsed_value": 1.0,
+          "context": "amental principle is the longstanding notion that >>>one<<< should be tried by a jury of one's “peers”. It\nal"
+        },
+        {
+          "text": "one",
+          "start_position": 5858,
+          "end_position": 5861,
+          "parsed_value": 1.0,
+          "context": "ding notion that one should be tried by a jury of >>>one<<<'s “peers”. It\nalso better enables persons from th"
+        },
+        {
+          "text": "one",
+          "start_position": 7334,
+          "end_position": 7337,
+          "parsed_value": 1.0,
+          "context": "quire's point, we do not think that this issue is >>>one<<< which can or should be\nresolved in a semantic man"
+        },
+        {
+          "text": "one",
+          "start_position": 7421,
+          "end_position": 7424,
+          "parsed_value": 1.0,
+          "context": "n a semantic manner. Ultimately the issue must be >>>one<<< of the circumstances attendant on\na particular tr"
+        },
+        {
+          "text": "one",
+          "start_position": 7820,
+          "end_position": 7823,
+          "parsed_value": 1.0,
+          "context": "ient” for the Court or\ncounsel to have a trial in >>>one<<< particular city rather than another. Absent very "
+        },
+        {
+          "text": "one",
+          "start_position": 7991,
+          "end_position": 7994,
+          "parsed_value": 1.0,
+          "context": "ideration. The issue is a “fair trial” issue, not >>>one<<< of the\nconvenience of the Court and its officers."
+        },
+        {
+          "text": "two",
+          "start_position": 8093,
+          "end_position": 8096,
+          "parsed_value": 2.0,
+          "context": ".\n[17]\nIn this instance the application rested on >>>two<<< pillars. First, Mr Squire pointed to the high deg"
+        },
+        {
+          "text": "six",
+          "start_position": 8352,
+          "end_position": 8355,
+          "parsed_value": 6.0,
+          "context": "ve committed it. Second, affidavits were filed\nby >>>six<<< persons described by the Judge as “responsible co"
+        },
+        {
+          "text": "one",
+          "start_position": 9658,
+          "end_position": 9661,
+          "parsed_value": 1.0,
+          "context": ".\nAs we apprehend the evidence, the Crown case is >>>one<<< of circumstantial evidence garnered as a result\no"
+        },
+        {
+          "text": "one",
+          "start_position": 9834,
+          "end_position": 9837,
+          "parsed_value": 1.0,
+          "context": "arent from a subsequent part\nof this judgment, at >>>one<<< point the police were “stymied”. The case went co"
+        },
+        {
+          "text": "one",
+          "start_position": 13040,
+          "end_position": 13043,
+          "parsed_value": 1.0,
+          "context": "and the need to put all questions of prejudice\nto >>>one<<< side.\n\nR v Foreman (No 2), [2008] NZCA 55 (2008)\n"
+        },
+        {
+          "text": "one",
+          "start_position": 13257,
+          "end_position": 13260,
+          "parsed_value": 1.0,
+          "context": " take the view he did. The\njudgment was a careful >>>one<<< in which the Judge weighed all the relevant facto"
+        },
+        {
+          "text": "One",
+          "start_position": 16741,
+          "end_position": 16744,
+          "parsed_value": 1.0,
+          "context": "out extracts as examples from the monitors' logs. >>>One<<< will suffice for present purposes.\nIt has Mr Fore"
+        },
+        {
+          "text": "three",
+          "start_position": 16974,
+          "end_position": 16979,
+          "parsed_value": 3.0,
+          "context": "ect for that Nicholas thing … they said there was >>>three<<< of us and im at\nthe top of the heap … me and him "
+        },
+        {
+          "text": "two",
+          "start_position": 19895,
+          "end_position": 19898,
+          "parsed_value": 2.0,
+          "context": "also intended to have the officer who transcribed >>>two<<< such communications\ngive evidence of the transcri"
+        },
+        {
+          "text": "two",
+          "start_position": 20066,
+          "end_position": 20069,
+          "parsed_value": 2.0,
+          "context": "t to be made therefore is that there appear to be >>>two<<< distinct kind of exercises contemplated\nhere. The"
+        },
+        {
+          "text": "two",
+          "start_position": 20139,
+          "end_position": 20142,
+          "parsed_value": 2.0,
+          "context": "ercises contemplated\nhere. They correspond to the >>>two<<< different kinds of operations provided for in s 3"
+        },
+        {
+          "text": "two",
+          "start_position": 20336,
+          "end_position": 20339,
+          "parsed_value": 2.0,
+          "context": "39]\nWhat I mean by that is s 312L(a) contemplates >>>two<<< kinds of things. First, if the prosecution is goi"
+        },
+        {
+          "text": "two",
+          "start_position": 20961,
+          "end_position": 20964,
+          "parsed_value": 2.0,
+          "context": "ppears to be wanting to do here is to produce the >>>two<<< transcripts without the\nunderlying sound recordin"
+        },
+        {
+          "text": "one",
+          "start_position": 21106,
+          "end_position": 21109,
+          "parsed_value": 1.0,
+          "context": "t be objectionable on just about\nevery basis that >>>one<<< can think of in the law of evidence: it is the so"
+        },
+        {
+          "text": "one",
+          "start_position": 21324,
+          "end_position": 21327,
+          "parsed_value": 1.0,
+          "context": "cking the transcript against\nthe sound recording; >>>one<<< would have thought that such a process would nece"
+        },
+        {
+          "text": "one",
+          "start_position": 21547,
+          "end_position": 21550,
+          "parsed_value": 1.0,
+          "context": "the thesis\nof the first part of s 312L(a) is that >>>one<<< cannot have one without the other.\n[41]\nIn fairne"
+        },
+        {
+          "text": "one",
+          "start_position": 21563,
+          "end_position": 21566,
+          "parsed_value": 1.0,
+          "context": "e first part of s 312L(a) is that one cannot have >>>one<<< without the other.\n[41]\nIn fairness to the High C"
+        },
+        {
+          "text": "two",
+          "start_position": 21778,
+          "end_position": 21781,
+          "parsed_value": 2.0,
+          "context": "is attempting to pursue this particular course on >>>two<<< transcripts.\nSimon France J speaks only of “monit"
+        },
+        {
+          "text": "five",
+          "start_position": 24880,
+          "end_position": 24884,
+          "parsed_value": 5.0,
+          "context": "before trial. The brief may have been taken (say) >>>five<<<\nyears earlier. That is why there is a salutary pr"
+        },
+        {
+          "text": "one",
+          "start_position": 25066,
+          "end_position": 25069,
+          "parsed_value": 1.0,
+          "context": "ds — not in counsel's translation — and requiring >>>one<<<'s own witness to sign the\nbrief. Of course opposi"
+        },
+        {
+          "text": "one",
+          "start_position": 29504,
+          "end_position": 29507,
+          "parsed_value": 1.0,
+          "context": "ems to me the Act recognises the reality that for >>>one<<< reason or another there may not be a\nrecording or"
+        },
+        {
+          "text": "Seven",
+          "start_position": 37751,
+          "end_position": 37756,
+          "parsed_value": 7.0,
+          "context": "uded that\nnothing of relevance had been obtained. >>>Seven<<< months later, in the same time frame that a decis"
+        },
+        {
+          "text": "two",
+          "start_position": 40698,
+          "end_position": 40701,
+          "parsed_value": 2.0,
+          "context": "ed.\n[74]\nThe Judge's direction (at [67]) contains >>>two<<< examples of monitors' logs. The first is where wh"
+        },
+        {
+          "text": "two",
+          "start_position": 41743,
+          "end_position": 41746,
+          "parsed_value": 2.0,
+          "context": "e left evidence\ninadmissible. The section covered >>>two<<< situations. The first was where a recording of a "
+        },
+        {
+          "text": "one",
+          "start_position": 43685,
+          "end_position": 43688,
+          "parsed_value": 1.0,
+          "context": " recording being led in evidence. So\ntoo, if only >>>one<<< sentence recorded in a monitors' log was to be le"
+        },
+        {
+          "text": "one",
+          "start_position": 43798,
+          "end_position": 43801,
+          "parsed_value": 1.0,
+          "context": "rown then, if there were full\nparticulars of that >>>one<<< sentence, there had been sufficient compliance.\n\n"
+        },
+        {
+          "text": "three",
+          "start_position": 48011,
+          "end_position": 48016,
+          "parsed_value": 3.0,
+          "context": " private communication? We consider each of these >>>three<<<\nquestions must be answered in the negative.\n[90]\n"
+        },
+        {
+          "text": "two",
+          "start_position": 52852,
+          "end_position": 52855,
+          "parsed_value": 2.0,
+          "context": "orised the warrant with a report (s 312P) are but >>>two<<< examples.\n[100]\nFor this reason and the other rea"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

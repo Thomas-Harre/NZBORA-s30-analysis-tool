@@ -1,0 +1,403 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Sanft",
+    "year": 2017,
+    "citation": "[2017] NZHC 923",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Downs J",
+    "counsel_prosecution": "KE Hogan and DB Stevens",
+    "counsel_defence": "SS Fernando and AS Bloem"
+  },
+  "charges_context": {
+    "nature_of_charges": "Manslaughter",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility hearing"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Statements made by defendant to police officers at scene and at police station",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 22",
+        "description": "Alleged arbitrary detention",
+        "quote": "Mr Fernando submits the defendant's statements were obtained contrary to s 23(1)(b) of the New Zealand Bill of Rights Act. Constable Kanai did not arrest the defendant; Detective Ralph did so later. ... It is trite law Police have no general power to detain a suspect for questioning. A suspect's rights pursuant to s 23(1) of the New Zealand Bill of Rights Act arise upon arrest or detention. Accordingly, I assume Mr Fernando's argument is that the defendant was arbitrarily detained, contrary to s 22 of the Bill of Rights Act (in the absence of rights' advice pursuant to s 23(1) of that Act)."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court found no arbitrary detention occurred; no substantial deprivation of personal liberty"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "It follows Constable Kanai should have cautioned the defendant during his unsolicited ambulance admissions. The officer should also have invited the defendant to review his notebook entries. Clauses 2 and 5 of the Practice Note were breached.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "qualified",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "Any rights' intrusion was relatively minor. Constable Kanai made no attempt to question the defendant, whose statements were unsolicited and voluntarily.",
+      "note": "Court found intrusion minor for Constable Kanai sequence; more serious for Detective Ralph's 3 June questioning"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "No question of bad faith arises. Indeed, Constable Kanai was affected by what he saw.",
+      "note": "For Detective Ralph's 3 June questioning: 'The impropriety arises more from circumstance than conduct. No specific right was infringed. And bad faith is not suggested.'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence has high probative value.",
+      "note": "For Detective Ralph's 3 June questioning: 'In isolation the probative value of the evidence is high, but much of what was said is already in evidence. The sequence adds little.'"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The alleged offending is serious.",
+      "note": "For Detective Ralph's 3 June questioning: 'An element of involuntariness arises. Consequently, the seriousness of the offence here supports exclusion.'"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Causal connection between impropriety and evidence obtained",
+        "direction": "favours_admission",
+        "quote": "I am satisfied on the balance of probabilities the breaches were not causative: they did not produce admissions that would not otherwise have been made. The defendant knew he was speaking to a Police officer who was making notes of what he said. The defendant's concern was not anything he said; it was Amokura, and more particularly, what he had done to her."
+      },
+      {
+        "description": "Voluntariness and spontaneity of statements",
+        "direction": "favours_admission",
+        "quote": "Constable Kanai made no attempt to question the defendant, whose statements were unsolicited and voluntarily."
+      },
+      {
+        "description": "Element of involuntariness in Detective Ralph's 3 June questioning",
+        "direction": "favours_exclusion",
+        "quote": "However, the officer decided against video recording because the defendant seemed reluctant to answer questions. That points toward exclusion. An element of involuntariness arises."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Minor for Constable Kanai sequence; more significant for Detective Ralph's 3 June questioning",
+      "quote": "In any event, exclusion of the defendant's admissions to Constable Kanai would be disproportionate to any impropriety"
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found exclusion disproportionate for Constable Kanai and Detective Ralph's 2 June statements, but proportionate for Detective Ralph's 3 June questioning: 'The s 30 exercise is finely balanced... Overall, exclusion is not disproportionate to the impropriety.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Holtham [2008] 2 NZLR 758",
+        "case_name": "R v Holtham",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Wichman [2015] NZSC 198, [2016] 1 NZLR 753",
+        "case_name": "R v Wichman",
+        "neutral_citation": "[2015] NZSC 198",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Mills v R [2010] NZCA 286",
+        "case_name": "Mills v R",
+        "neutral_citation": "[2010] NZCA 286",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Hart v R [2010] NZSC 91; [2011] 1 NZLR 1",
+        "case_name": "Hart v R",
+        "neutral_citation": "[2010] NZSC 91",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Andrews (1987) 84 Cr App R 382; [1987] 1 All ER 513",
+        "case_name": "R v Andrews",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1987
+      },
+      {
+        "verbatim": "Police v Smith & Herewini [1994] 2 NZLR 306 (CA)",
+        "case_name": "Police v Smith & Herewini",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Goodwin [1993] 2 NZLR 153",
+        "case_name": "R v Goodwin",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Perry [2016] NZSC 102",
+        "case_name": "R v Perry",
+        "neutral_citation": "[2016] NZSC 102",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Jones v R [2016] NZCA 185",
+        "case_name": "Jones v R",
+        "neutral_citation": "[2016] NZCA 185",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Boskell v R [2014] NZCA 497",
+        "case_name": "Boskell v R",
+        "neutral_citation": "[2014] NZCA 497",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      }
+    ],
+    "precedent_application": "Court applied Wichman on reliability assessment under s 28, considering actual reliability including congruence with objective facts. Applied Holtham on definition of 'statement' and 'assertion'. Applied Boskell and Chetty on requirement for causal connection between impropriety and evidence obtained.",
+    "specific_reasoning": "Court applied Wichman's principle that 'congruence (or the reverse) between what is asserted in the statement and the objective facts and the general plausibility (or otherwise) of the statement are relevant to the s 28(2) decision.' Court also applied requirement from Boskell and Chetty that there must be a causal connection between impropriety and evidence obtained."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Statements to Constable Kanai at scene",
+        "admissible": true,
+        "reason": "Reliable under s 28; breaches of Practice Note not causative; exclusion would be disproportionate to impropriety",
+        "quote": "I am satisfied on the balance of probabilities the defendant's scene statements to Constable Kanai are reliable in the s 28(2) sense... I am satisfied on the balance of probabilities the breaches were not causative... In any event, exclusion of the defendant's admissions to Constable Kanai would be disproportionate to any impropriety"
+      },
+      {
+        "evidence_category": "Statements to Detective Ralph on 2 June 2016 (post-video interview and DNA sample sequences)",
+        "admissible": true,
+        "reason": "Not unfairly obtained; or if unfairly obtained, exclusion would be disproportionate",
+        "quote": "Consequently, I am satisfied the evidence in relation to both sequences was not unfairly obtained. And, I would have admitted it even if it were"
+      },
+      {
+        "evidence_category": "Statements to Detective Ralph on 3 June 2016 (morning welfare check)",
+        "admissible": false,
+        "reason": "Unfairly obtained; exclusion proportionate to impropriety",
+        "quote": "The combination is unfortunate. In totality, causative unfairness is exhibited... Overall, exclusion is not disproportionate to the impropriety."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Highly unusual case involving defendant's accidental shooting of his own child; defendant in extreme distress throughout; statements were largely spontaneous and unsolicited; defendant wanted video interview admitted despite alleging rights violations; court addressed both s 28 reliability and s 30 impropriety issues; court considered whether spontaneous utterances constitute 'statements' for purposes of Evidence Act",
+    "reasoning_summary": "Court found statements to Constable Kanai reliable under s 28 despite defendant's trauma, noting internal consistency and corroboration with other evidence. Court found breaches of Practice Note (failure to caution and provide opportunity to review notes) but concluded breaches were not causative of admissions. For 2 June statements to Detective Ralph, court found no unfairness or that exclusion would be disproportionate. For 3 June statements, court found combination of factors (defendant groggy, reluctant, upset, no video recording offered, urgency, in custody overnight, questioning suspended due to distress) created causative unfairness warranting exclusion. Court emphasized causal connection requirement between impropriety and evidence obtained."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_3_factors.d_seriousness_of_offence.direction"
+    ],
+    "reviewer_notes": "The seriousness of offence factor is unusual: court cited it as favouring admission for Constable Kanai and Detective Ralph 2 June sequences, but as favouring exclusion for Detective Ralph 3 June sequence due to element of involuntariness. The court stated: 'An element of involuntariness arises. Consequently, the seriousness of the offence here supports exclusion.' This appears to be a contextual application where seriousness combined with involuntariness pointed toward exclusion rather than admission. The direction coding reflects the 3 June ruling where this factor was most fully analyzed in the proportionality balance.",
+    "processed_date": "2026-07-30T15:41:09.751628",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.79,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:41:09.751996",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 881,
+          "end_position": 884,
+          "parsed_value": 2.0,
+          "context": "The defendant is charged with manslaughter of his >>>two<<< year old daughter.\nHe shot her at close range wit"
+        },
+        {
+          "text": "four",
+          "start_position": 1668,
+          "end_position": 1672,
+          "parsed_value": 4.0,
+          "context": "e 2016 the defendant was at his Mangere home with >>>four<<< children,\nincluding Amokura, the deceased. The fa"
+        },
+        {
+          "text": "Three",
+          "start_position": 1767,
+          "end_position": 1772,
+          "parsed_value": 3.0,
+          "context": "he family was preparing to move to a new address. >>>Three<<< adult\nfriends were helping. A number of couches w"
+        },
+        {
+          "text": "one",
+          "start_position": 1866,
+          "end_position": 1869,
+          "parsed_value": 1.0,
+          "context": "ches were in the driveway. Amokura was jumping on >>>one<<< of them.\n[4]\nThere is evidence the defendant was "
+        },
+        {
+          "text": "one",
+          "start_position": 2346,
+          "end_position": 2349,
+          "parsed_value": 1.0,
+          "context": " Police cars were waved down. Constable Kanai was >>>one<<< of the first on the scene.\nAdmissions to Constabl"
+        },
+        {
+          "text": "one",
+          "start_position": 5390,
+          "end_position": 5393,
+          "parsed_value": 1.0,
+          "context": " notebook; and he was\nthen restrained by at least >>>one<<< officer. The defendant said an officer stood “blo"
+        },
+        {
+          "text": "one",
+          "start_position": 8573,
+          "end_position": 8576,
+          "parsed_value": 1.0,
+          "context": "assertion of any matter. The latter can be put to >>>one<<< side.\n[16]\nIn R v Holtham, Simon France J conside"
+        },
+        {
+          "text": "one",
+          "start_position": 8967,
+          "end_position": 8970,
+          "parsed_value": 1.0,
+          "context": "e rise to an assertion, and hence a statement. On >>>one<<< view,\nthe defendant was thinking aloud. Indeed, d"
+        },
+        {
+          "text": "one",
+          "start_position": 14289,
+          "end_position": 14292,
+          "parsed_value": 1.0,
+          "context": "hly distressing news, such as the loss of a loved\n>>>one<<<. No attempt was made to question the defendant. T"
+        },
+        {
+          "text": "one",
+          "start_position": 16680,
+          "end_position": 16683,
+          "parsed_value": 1.0,
+          "context": " by the courts. 14\n[31]\nHowever, the issue may be >>>one<<< of degree. The Practice Note is informed by fairn"
+        },
+        {
+          "text": "three",
+          "start_position": 20711,
+          "end_position": 20716,
+          "parsed_value": 3.0,
+          "context": " I return to that topic later. The evidence spans >>>three<<< sequences: the period immediately after\nthe defen"
+        },
+        {
+          "text": "one",
+          "start_position": 27936,
+          "end_position": 27939,
+          "parsed_value": 1.0,
+          "context": "ation. For these reasons, we adjourned briefly on >>>one<<< occasion. On another, I\nexplained the prosecutor "
+        },
+        {
+          "text": "three",
+          "start_position": 28906,
+          "end_position": 28911,
+          "parsed_value": 3.0,
+          "context": "ach of cl 5 of the Practice Note is common to all >>>three<<< sequences. Detective Ralph said he\nwas preoccupie"
+        },
+        {
+          "text": "one",
+          "start_position": 29246,
+          "end_position": 29249,
+          "parsed_value": 1.0,
+          "context": "ht to do anything”.\n[53]\nNothing else in sequence >>>one<<< or two implies the evidence was unfairly obtained"
+        },
+        {
+          "text": "two",
+          "start_position": 29253,
+          "end_position": 29256,
+          "parsed_value": 2.0,
+          "context": "o anything”.\n[53]\nNothing else in sequence one or >>>two<<< implies the evidence was unfairly obtained. The a"
+        },
+        {
+          "text": "two",
+          "start_position": 29600,
+          "end_position": 29603,
+          "parsed_value": 2.0,
+          "context": "f a voluntary DNA sample were made in response to >>>two<<< questions. The\nquestions were unobjectionable. Th"
+        },
+        {
+          "text": "one",
+          "start_position": 31146,
+          "end_position": 31149,
+          "parsed_value": 1.0,
+          "context": "ened. A series of questions was asked, not merely >>>one<<< or two. No\nrecord of those was made. Questioning "
+        },
+        {
+          "text": "two",
+          "start_position": 31153,
+          "end_position": 31156,
+          "parsed_value": 2.0,
+          "context": " series of questions was asked, not merely one or >>>two<<<. No\nrecord of those was made. Questioning was sus"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

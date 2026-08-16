@@ -1,0 +1,262 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Balloch",
+    "year": 2011,
+    "citation": "DC Hastings CRI-2011-020-353, 16 September 2011",
+    "court": "NZDC",
+    "court_location": "Hastings",
+    "judge_name": "Judge A D Garland",
+    "counsel_prosecution": "Sergeant A Horne",
+    "counsel_defence": "Mr A Malic"
+  },
+  "charges_context": {
+    "nature_of_charges": "Intentional damage to property (car tyre) under s 189(2) Crimes Act 1961",
+    "offence_categories": [
+      "property"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Defended hearing on admissibility of confession; charge dismissed after evidence excluded"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Oral admissions/confession made to Constable Stevenson",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Breach of Chief Justice's Practice Note on Police Questioning, specifically Clause 4",
+        "quote": "In my view, the Constable's question was in breach of the substance and spirit of Clause 4 of the Practice Note."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The Practice Note promotes the affording and protection of rights articulated in ss 23 and 24 of the New Zealand Bill of Rights Act 1990, but no direct NZBORA breach was found"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "I am satisfied on the balance of probabilities that the evidence of the defendant's confession was unfairly and therefore improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "For the reasons expressed by the Court of Appeal in Hennessey, there is a considerable public interest in maintaining compliance with the standard of conduct set out in the guidelines. While there was no substantial risk in this case that the departure resulted in a false confession, it is important that police questioning is conducted in a fair and proper manner.",
+      "note": "Court emphasized public interest in compliance with Practice Note guidelines which promote NZBORA rights"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "I am satisfied that the question was deliberately phrased so as to give the impression to the defendant that the police did have evidence of his involvement in the offence.",
+      "note": "Court found the misleading question was deliberately phrased, though less seriously misleading than in Hennessey"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The evidence is of the nature of a confessional statement.",
+      "note": "Court noted it was a confession but did not indicate this pointed either way in the balance"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The charge is not a serious one.",
+      "note": "Intentional damage to property - contrasted with the serious charge in Hennessey"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There were other investigatory techniques not involving a breach of the Practice Note available, but not used.",
+      "note": "Court found alternative questioning methods were available that would not have breached the Practice Note"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There is no alternative remedy to exclusion of the evidence which would adequately provide redress.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The impropriety was not necessary to avoid apprehended danger to anyone.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no urgency in obtaining the improperly obtained evidence.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Availability of other evidence to prosecution",
+        "direction": "neutral",
+        "quote": "In that event, there is no other evidence to support the charge against the defendant."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Deliberate misleading conduct requiring exclusion despite less serious charge",
+      "quote": "I acknowledge that the conduct of the Detective in Hennessey was more seriously misleading than that of the Constable in the present case, but in Hennessey, the accused was also facing a much more serious charge."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "I am satisfied in the present case that exclusion of the evidence is a proportionate response, and one necessary in the overall interests of the maintenance of an effective and credible system of justice."
+    },
+    "note": "Court balanced less serious impropriety against less serious charge, finding exclusion proportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Wilson HC Rotorua, 22 November 2010, Wylie J",
+        "case_name": "R v Wilson",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Hennessey (2009) NZCA 363",
+        "case_name": "R v Hennessey",
+        "neutral_citation": "[2009] NZCA 363",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Wong Kam-ming v R [1980] AC 247",
+        "case_name": "Wong Kam-ming v R",
+        "neutral_citation": null,
+        "court": "UKPC",
+        "year": 1980
+      },
+      {
+        "verbatim": "R v Convery [1968] NZLR 426 (CA)",
+        "case_name": "R v Convery",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1968
+      }
+    ],
+    "precedent_application": "Court applied R v Hennessey extensively, finding similar breach of Practice Note Clause 4 through misleading questioning. Distinguished Hennessey on basis that while impropriety was less serious, so was the charge. Applied principles from Wong Kam-ming and Convery regarding need to maintain effective control over police procedure.",
+    "specific_reasoning": "Court followed Hennessey's approach to s 30(3) balancing, working through each factor systematically. Distinguished on facts: Hennessey involved more serious misrepresentation and more serious charge. Court found that despite less serious impropriety, the less serious charge meant exclusion remained proportionate."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Oral admissions/confession to Constable Stevenson",
+        "admissible": false,
+        "reason": "Evidence obtained unfairly through deliberately misleading question in breach of Practice Note Clause 4; exclusion proportionate to impropriety",
+        "quote": "For the foregoing reasons, I hold that the evidence of the oral statements made by the defendant to Constable Stevenson is inadmissible."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved relatively minor property damage charge. Officer candidly admitted he was 'just making a general inquiry to see if he could get lucky' with misleading question. Defence acknowledged that if confession admitted, defendant would be guilty; if excluded, prosecution case would fail. Court accepted officer's failure to have defendant review and sign notes did not cause unfairness as accuracy was not disputed. Court also accepted that video interview was not necessary in circumstances.",
+    "reasoning_summary": "Judge found Constable deliberately asked misleading question 'Why did you slash the tyre?' when police only knew a male was involved, not that defendant was involved. This breached Practice Note Clause 4 requiring fair explanation of evidence. Though breach less serious than in Hennessey, and charge less serious, exclusion remained proportionate response necessary to maintain effective and credible justice system. All s 30(3) factors except seriousness of offence pointed toward exclusion. Charge dismissed as confession was only evidence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and well-structured judgment systematically applying s 30 framework. Judge explicitly worked through each s 30(3) factor. Only minor uncertainty is whether 'nature and quality of evidence' factor pointed any particular direction - coded as neutral as court simply noted it was confessional without indicating direction.",
+    "processed_date": "2026-07-30T12:22:20.120999",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.99,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'DC Hastings CRI-2011-020-353, 16 September 2011'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:22:20.121683",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "One",
+          "start_position": 2423,
+          "end_position": 2426,
+          "parsed_value": 1.0,
+          "context": "nt replied:\n“Last week my brother had his 16 th . >>>One<<< of the guys went out with one of friends. She dum"
+        },
+        {
+          "text": "one",
+          "start_position": 2453,
+          "end_position": 2456,
+          "parsed_value": 1.0,
+          "context": "her had his 16 th . One of the guys went out with >>>one<<< of friends. She dumped\nhim and he went psycho. He"
+        },
+        {
+          "text": "seven",
+          "start_position": 17368,
+          "end_position": 17373,
+          "parsed_value": 7.0,
+          "context": "hat Hennessey was the offender which consisted of >>>seven<<< or eight witnesses who had seen the\nassault and i"
+        },
+        {
+          "text": "eight",
+          "start_position": 17377,
+          "end_position": 17382,
+          "parsed_value": 8.0,
+          "context": "ssey was the offender which consisted of seven or >>>eight<<< witnesses who had seen the\nassault and identified"
+        },
+        {
+          "text": "three",
+          "start_position": 20132,
+          "end_position": 20137,
+          "parsed_value": 3.0,
+          "context": " of\nDetective MacDonald. The fact that there were >>>three<<< respects in which the evidence\nwas misstated by D"
+        },
+        {
+          "text": "one",
+          "start_position": 23104,
+          "end_position": 23107,
+          "parsed_value": 1.0,
+          "context": "ce is, we consider, a proportionate response, and >>>one<<< necessary\nin the overall interests of the mainten"
+        },
+        {
+          "text": "one",
+          "start_position": 24673,
+          "end_position": 24676,
+          "parsed_value": 1.0,
+          "context": "ssional statement.\nd)\nThe charge is not a serious >>>one<<<.\ne)\nThere were other investigatory techniques not"
+        },
+        {
+          "text": "one",
+          "start_position": 25492,
+          "end_position": 25495,
+          "parsed_value": 1.0,
+          "context": " of the evidence is a proportionate response, and >>>one<<<\nnecessary in the overall interests of the mainten"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

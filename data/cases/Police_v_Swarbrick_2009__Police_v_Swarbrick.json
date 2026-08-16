@@ -1,0 +1,273 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Swarbrick",
+    "year": 2009,
+    "citation": "CRI-2008-061-1552",
+    "court": "NZDC",
+    "court_location": "Rangiora",
+    "judge_name": "Judge R E Neave",
+    "counsel_prosecution": "Sergeant Kay",
+    "counsel_defence": "D C Dickson"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving a motor vehicle on a road while the proportion of alcohol in breath exceeded 400 micrograms of alcohol per litre of breath (829 micrograms)",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "First instance admissibility ruling in District Court"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test results",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 22",
+        "description": "Right not to be arbitrarily detained",
+        "quote": "There are no lawful shades of grey between the white of liberty and the black of arbitrary detention."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The issue was whether requiring the defendant to accompany the officer to the police car for a breath screening test constituted an arbitrary detention in breach of the New Zealand Bill of Rights Act 1990"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "unclear",
+    "quote": "I have already ruled that I have not found that there was such a requirement as opposed to a request. However, on the basis that there was a requirement and thus an arbitrary detention (although it seems there is also a highly arguable proposition that any detention in this case might not properly be described as arbitrary) and that therefore the evidence was obtained improperly in terms of s 30 of the Evidence Act 2006, I therefore go on to consider the matters required by s 30.",
+    "extraction_confidence": 0.85
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_exclusion",
+      "quote": "The importance of the right not to be detained is of high value.",
+      "note": "Court found the right important in the abstract but the actual intrusion trivial"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "technical",
+      "direction": "favours_admission",
+      "quote": "For the police it was submitted that the breach, if any, was extremely technical",
+      "note": "Court also noted 'there is no suggestion that there was a deliberate impropriety or that the constable was acting recklessly or in bad faith'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "He concedes that the evidence in question is important and, indeed, is crucial to the establishment of the charge. Furthermore it is accepted that the quality of the evidence is high (given the unchallenged evidence of compliance with the required procedures)... the evidence is of the highest quality",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "It is submitted this is not the most serious of offences (or at least as that was discussed in Shaheed).",
+      "note": "Defence submitted it was not the most serious, but court did not expressly adopt this characterisation as favouring exclusion"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "It was submitted that the constable could have approached the defendant with a breath screening device and asked him to undergo the test. There is perhaps some merit in that, the constable already had his attention directed to the issue of driving, these devices are readily portable, and nor does it seem there was any suggestion that the defendant was about to decamp... it would have been a simple matter for the police officer to take the breath screening test with him and administer it when he caught up with the defendant.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "It is submitted there are no alternative remedies to the exclusion of the evidence which could provide redress to the defendant and I cannot think of any independently.",
+      "remedy_identified": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "It is submitted that the impropriety was not necessary to avoid any danger to the police or others (it may be that this is where my earlier comments have some relevance).",
+      "note": "Court noted earlier that moving from the middle of the road for safety would be reasonable, but this was not the situation here"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "It was submitted there was no urgency in the situation requiring the unlawful detention... while there was no urgency the police officer was nonetheless going after somebody who, on one view of it could be said to leaving the scene and there could be every reason why he would not necessarily wish to lose sight of the defendant.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Triviality of the detention - the difference between administering the test on the street versus a few steps away at the police car",
+        "direction": "favours_admission",
+        "quote": "the detention, if it should be described as such, is as trivial as it is possible to get. The officer was administering a test he was entitled to administer as a matter of law, the difference between administering the test on the street or by asking the suspect to walk a few steps back to the police car made no difference to the nature of the interference with the defendant's rights between those in fact authorised by the statute and the allegedly unauthorised manner of their exercise in this case. The detention was brief in time not accompanied by any impropriety other than a lack of authority."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Appropriate weight given to the impropriety",
+      "quote": "In those circumstances and giving appropriate weight to the impropriety but also taking into account the need for an effective and credible system of justice, I am of the view that even if the evidence were improperly obtained exclusion on the facts of this case would not be proportionate to the impropriety"
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In those circumstances and giving appropriate weight to the impropriety but also taking into account the need for an effective and credible system of justice, I am of the view that even if the evidence were improperly obtained exclusion on the facts of this case would not be proportionate to the impropriety"
+    },
+    "note": "Court conducted balancing exercise hypothetically, having found no requirement (and thus no impropriety) on the facts"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Excell v New Zealand Police (HC Tauranga, AP75/01, 29 April 2002, Nicholson J)",
+        "case_name": "Excell v New Zealand Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2002
+      },
+      {
+        "verbatim": "Gallichan v Police [2009] NZCA 79",
+        "case_name": "Gallichan v Police",
+        "neutral_citation": "[2009] NZCA 79",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Ambler v Ministry of Transport (HC Dunedin, M 104/80, 19 November 1980)",
+        "case_name": "Ambler v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1980
+      },
+      {
+        "verbatim": "Ryan v Police (HC Invercargill, AP53/92, 27 November 1992)",
+        "case_name": "Ryan v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1992
+      },
+      {
+        "verbatim": "Cook v Police",
+        "case_name": "Cook v Police",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      }
+    ],
+    "precedent_application": "The court followed Excell v New Zealand Police in holding that there is no power under s 68 Land Transport Act 1998 to require a person to accompany an officer for a breath screening test, rejecting the 'matter of degree' approach in Ambler and Ryan. The court agreed with Nicholson J that 'there are no lawful shades of grey between the white of liberty and the black of arbitrary detention' and that if the legislature had intended to grant such a power under s 68 it would have said so expressly as it did in s 69.",
+    "specific_reasoning": "The court distinguished between a requirement and a request, finding on the facts that the evidence was evenly balanced and therefore the court could not find that the officer required (as opposed to requested) the defendant to accompany him. The court then conducted a hypothetical s 30 balancing exercise, finding that even if there had been an impropriety, the triviality of the detention would make exclusion disproportionate."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test results",
+        "admissible": true,
+        "reason": "Court found no requirement (and thus no impropriety) on the balance of probabilities. Alternatively, even if evidence was improperly obtained, exclusion would not be proportionate to the impropriety given the triviality of the detention.",
+        "quote": "It therefore follows that regardless of my analysis of the facts, that the evidence obtained by the police officer is admissible. If that is the case the charge is proven beyond reasonable doubt."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a factual dispute about whether the officer made a requirement or a request. The court found the evidence evenly balanced and therefore could not find impropriety on the balance of probabilities. The court then conducted a hypothetical s 30 balancing exercise, finding that even if there had been an impropriety, the extreme triviality of the detention (walking a few steps to the police car) would make exclusion disproportionate.",
+    "reasoning_summary": "The court agreed with Excell that there is no statutory power to require accompaniment for a breath screening test under s 68 Land Transport Act 1998. However, on the facts, the court could not find on the balance of probabilities that the officer made a requirement rather than a request. The court then conducted a hypothetical s 30 balancing exercise and found that even if the evidence was improperly obtained, the key factor was the triviality of the detention - the officer was administering a test he was lawfully entitled to administer, and the difference between doing it on the street versus a few steps away at the police car made no meaningful difference to the interference with the defendant's rights. This triviality, combined with the high quality of the evidence, meant exclusion would not be proportionate to the impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_2a_impropriety_finding.improperly_obtained",
+      "s30_3_factors.d_seriousness_of_offence.direction"
+    ],
+    "reviewer_notes": "The court's finding on impropriety is somewhat ambiguous - it found no requirement on the facts (thus no impropriety), but then conducted a hypothetical balancing exercise 'on the basis that there was a requirement and thus an arbitrary detention'. I have coded improperly_obtained as 'no' based on the actual finding, but the hypothetical analysis is fully captured in the s30_3_factors. On factor (d) seriousness of offence, defence submitted it was not the most serious but the court did not expressly adopt this as favouring exclusion - I have coded it as favouring admission based on the overall context and outcome.",
+    "processed_date": "2026-07-30T11:29:00.140578",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.99,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[4].court: 'unknown'",
+      "Citation format may be incorrect: 'CRI-2008-061-1552'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:29:00.142448",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 8128,
+          "end_position": 8131,
+          "parsed_value": 1.0,
+          "context": "idence honestly. There are\nno independent factors >>>one<<< way or another which would enable me to determine"
+        },
+        {
+          "text": "one",
+          "start_position": 8187,
+          "end_position": 8190,
+          "parsed_value": 1.0,
+          "context": "r another which would enable me to determine that >>>one<<< party was\ndefinitely telling the truth at the exp"
+        },
+        {
+          "text": "one",
+          "start_position": 11698,
+          "end_position": 11701,
+          "parsed_value": 1.0,
+          "context": "to go from the place where he is approached until >>>one<<< or other\nof the stipulated conditions for the mak"
+        },
+        {
+          "text": "two",
+          "start_position": 12997,
+          "end_position": 13000,
+          "parsed_value": 2.0,
+          "context": " from the quotation above effectively is the last >>>two<<< sentences. The judgment\nsuggests that a common se"
+        },
+        {
+          "text": "one",
+          "start_position": 16636,
+          "end_position": 16639,
+          "parsed_value": 1.0,
+          "context": "detention, or at least\ncertainly not an arbitrary >>>one<<<.\n[23]\nI have to confess to being attracted to the"
+        },
+        {
+          "text": "one",
+          "start_position": 18036,
+          "end_position": 18039,
+          "parsed_value": 1.0,
+          "context": "eath screening test. If the officer does not have >>>one<<< when he deals with a suspect then he is not\nentit"
+        },
+        {
+          "text": "one",
+          "start_position": 21958,
+          "end_position": 21961,
+          "parsed_value": 1.0,
+          "context": " (a) the importance of the right, which indeed is >>>one<<<\nof the paramount rights when viewed in the abstra"
+        },
+        {
+          "text": "one",
+          "start_position": 22343,
+          "end_position": 22346,
+          "parsed_value": 1.0,
+          "context": "icer\nwas nonetheless going after somebody who, on >>>one<<< view of it could be said to leaving the scene and"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

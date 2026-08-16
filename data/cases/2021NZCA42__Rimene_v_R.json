@@ -1,0 +1,475 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Rimene v R",
+    "year": 2021,
+    "citation": "[2021] NZCA 42",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Nation J (with Brown J and Duffy J)",
+    "counsel_prosecution": "P D Marshall and J M Irwin; Crown Law Office, Wellington",
+    "counsel_defence": "K F Preston and L A Caris"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of Class A controlled drug (methamphetamine); possession of Class B controlled drug for supply (GBL); unlawful possession of a pistol; receiving; possession of utensils for consumption of methamphetamine",
+    "offence_categories": [
+      "drugs",
+      "firearms",
+      "property"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Leave to appeal granted; appeal dismissed. District Court found evidence improperly obtained but admitted it. Court of Appeal found evidence lawfully obtained and also agreed with admissibility determination."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence obtained from warrantless search: pistol, methamphetamine, GBL, glass pipe, stolen bicycle, cash",
+    "evidence_categories": [
+      "drugs_physical",
+      "firearms",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "It is well established that the right to be free from arbitrary search and seizure is a fundamental right and there is a high expectation of privacy in relation to a residential property."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The District Court Judge found the search unlawful and thus a breach of s 21 NZBORA. The Court of Appeal found the search lawful and thus no breach occurred."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Accordingly we find, contrary to the Judge, that the evidence was lawfully obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "It is well established that the right to be free from arbitrary search and seizure is a fundamental right and there is a high expectation of privacy in relation to a residential property. However, here I have found that the officers going to and into the sleep-out was authorised by the warrant to arrest Mr Rimene, which in my view lessens the seriousness of the intrusion.",
+      "note": "District Court Judge's analysis. Court of Appeal agreed with this assessment at [57]."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "The breach of s 20 of the Search and Surveillance Act I have found was in my view an error as a result of a regrettable lack of familiarity or training but did not involve gross carelessness, or deliberate recklessness or bad faith.",
+      "note": "District Court Judge's analysis. Court of Appeal agreed at [64] that failure to comply with reporting obligations was consequence of lack of awareness or training and did not provide basis for finding of gross carelessness, deliberate recklessness or bad faith."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The search identified controlled drugs, including methamphetamine, a small firearm and a stolen bike valued at $3,000. It is highly probative. It is the sole evidence on which the charges are based.",
+      "note": "District Court Judge's analysis, agreed by Court of Appeal at [66]."
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offence of receiving stolen property carries the highest maximum penalty being seven years' imprisonment. Possession of a firearm is moderately serious, carrying a three year maximum penalty. The other charges are at the minor end of the scale.",
+      "note": "District Court Judge's analysis. Court of Appeal at [69] stated: 'We agree with the Crown submission that the seriousness of the offending, as charged and as resulting from the search, is at least moderate.'"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "It is accepted a warrant could have been sought. I accept however, the Crown submission that as the Court of Appeal said in McGarrett v R, the fact that lawful investigatory techniques were available favoured admission because the search could have been conducted in any event.",
+      "note": "District Court Judge's analysis. Court of Appeal at [70] agreed: 'we agree with the District Court Judge's conclusion that, in all the circumstances, it was not practicable to delay a search through first seeking a warrant.'"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There are no alternative remedies.",
+      "note": "District Court Judge's analysis. Court of Appeal at [71] agreed: 'The Crown did not suggest there was an alternative remedy to address the potential impropriety.'"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The risk assessment carried out by the Police prior to going to the address resulted in the Constable Wailling being armed and four police officers attending to address concerns about Police safety.",
+      "note": "District Court Judge noted this but did not indicate direction. Court of Appeal at [72] stated: 'the Crown did not suggest that there was a threat of physical danger to any person that justified the search being carried out as it was.'"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no urgency.",
+      "note": "District Court Judge's analysis. Court of Appeal at [73] agreed: 'It was not suggested there was any particular urgency about the general situation that justified the impropriety.'"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "District Court Judge at [54] concluded: 'On balance the Judge found that the exclusion of the evidence of the search was not proportionate to the impropriety.' Court of Appeal at [74] stated: 'Weighing these several factors, we reach the same conclusion as the Judge that the exclusion of the disputed evidence would not be proportionate to the impropriety that the Judge had found in the warrantless search.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Jefferies",
+        "case_name": "R v Jefferies",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      },
+      {
+        "verbatim": "R v Taylor",
+        "case_name": "R v Taylor",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Devich v R [2014] NZCA 386, (2014) 27 CRNZ 154",
+        "case_name": "Devich v R",
+        "neutral_citation": "[2014] NZCA 386",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "McGarrett v R [2017] NZCA 204",
+        "case_name": "McGarrett v R",
+        "neutral_citation": "[2017] NZCA 204",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Mehrtens v R [2018] NZCA 446",
+        "case_name": "Mehrtens v R",
+        "neutral_citation": "[2018] NZCA 446",
+        "court": "NZCA",
+        "year": 2018
+      },
+      {
+        "verbatim": "Alberton v R [2014] NZCA 317",
+        "case_name": "Alberton v R",
+        "neutral_citation": "[2014] NZCA 317",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Smith (1996) 13 CRNZ 481 (CA)",
+        "case_name": "R v Smith",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1996
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Mellas v R [2020] NZCA 418",
+        "case_name": "Mellas v R",
+        "neutral_citation": "[2020] NZCA 418",
+        "court": "NZCA",
+        "year": 2020
+      },
+      {
+        "verbatim": "Round v R [2020] NZCA 557",
+        "case_name": "Round v R",
+        "neutral_citation": "[2020] NZCA 557",
+        "court": "NZCA",
+        "year": 2020
+      }
+    ],
+    "precedent_application": "Court applied R v Smith to conclude that failure to comply with s 133 reporting obligations could not retrospectively render a lawful search unlawful. Applied R v Chetty on causative link requirement. Referenced McGarrett v R on alternative investigatory techniques favouring admission. Referenced Devich v R on s 117 powers.",
+    "specific_reasoning": "The Court applied R v Smith's principle that post-search reporting failures cannot retrospectively invalidate a search that was lawful when conducted, finding no causative link between failure to provide inventory and obtaining the evidence. The Court distinguished s 117 powers (securing scene pending warrant) from s 20 warrantless search powers, finding they address different situations and that s 117 was not a mandatory intermediate step."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All physical evidence from warrantless search (pistol, methamphetamine, GBL, glass pipe, stolen bicycle, cash)",
+        "admissible": true,
+        "reason": "Court of Appeal found search was lawful, contrary to District Court. Even assuming District Court's finding of unlawfulness was correct, exclusion would not be proportionate to the impropriety.",
+        "quote": "Accordingly we find, contrary to the Judge, that the evidence was lawfully obtained."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved cross-appeal by Crown supporting judgment on different grounds (lawfulness of search). Court addressed both whether search was lawful and, assuming it was unlawful, whether exclusion would be proportionate. Significant discussion of interaction between s 20 warrantless search powers and s 117 powers to secure scene pending warrant application. Court rejected suggestion that police manufactured search opportunity using arrest warrant.",
+    "reasoning_summary": "Court of Appeal reversed District Court's finding that search was unlawful. Found Detective Sergeant Wasson implicitly considered obtaining warrant when deciding to conduct warrantless search. Held that failure to comply with s 133 reporting obligations could not retrospectively invalidate lawful search, applying R v Smith. Found s 117 powers to secure scene were not mandatory intermediate step before exercising s 20 warrantless search powers. Even assuming search was unlawful as District Court found, Court of Appeal agreed exclusion would not be proportionate given: inadvertent nature of impropriety, high probative value of evidence, moderate seriousness of offending, and fact that lawful search could have been conducted in any event."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case is unusual in that the Court of Appeal found the evidence was lawfully obtained, contrary to the District Court. The s 30(3) factor analysis extracted is primarily from the District Court judgment (which the Court of Appeal reviewed and largely agreed with on the balancing exercise, assuming the search had been unlawful). The Court of Appeal's ultimate finding was that no impropriety occurred, so technically the s 30 analysis was obiter. However, the Court expressly addressed it 'for completeness' at [52]-[74].",
+    "processed_date": "2026-07-30T19:14:43.642465",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.96,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:14:43.643024",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 2585,
+          "end_position": 2590,
+          "parsed_value": 3.0,
+          "context": "9 at about 9.15 am, Detective Sergeant Wasson and >>>three<<< police officers from the\nMasterton Police Station"
+        },
+        {
+          "text": "two",
+          "start_position": 2879,
+          "end_position": 2882,
+          "parsed_value": 2.0,
+          "context": "the back door of the house the detective spoke to >>>two<<< men, one of whom he knew to be Mr\nRimene's father"
+        },
+        {
+          "text": "one",
+          "start_position": 2888,
+          "end_position": 2891,
+          "parsed_value": 1.0,
+          "context": "door of the house the detective spoke to two men, >>>one<<< of whom he knew to be Mr\nRimene's father, and ind"
+        },
+        {
+          "text": "three",
+          "start_position": 4770,
+          "end_position": 4775,
+          "parsed_value": 3.0,
+          "context": " search power Detective Sergeant Wasson asked the >>>three<<< males, including Mr\nRimene, to step into a small "
+        },
+        {
+          "text": "three",
+          "start_position": 5033,
+          "end_position": 5038,
+          "parsed_value": 3.0,
+          "context": "'s presence, Constable\nWaling advised each of the >>>three<<< males of their detention and that the police were"
+        },
+        {
+          "text": "two",
+          "start_position": 5813,
+          "end_position": 5816,
+          "parsed_value": 2.0,
+          "context": "e place being searched under s 20 of the SSA, the >>>two<<< men were also\nsearched pursuant to s 21. Constabl"
+        },
+        {
+          "text": "two",
+          "start_position": 6743,
+          "end_position": 6746,
+          "parsed_value": 2.0,
+          "context": "$3,000;\n(c)\n41 milligrams of methamphetamine;\n(d)\n>>>two<<< millilitres of Gamma-Butyrolactone; and\n(e)\na gla"
+        },
+        {
+          "text": "six",
+          "start_position": 8289,
+          "end_position": 8292,
+          "parsed_value": 6.0,
+          "context": ", which allows police to secure a\nscene for up to >>>six<<< hours while a warrant is being obtained. 10\n[16]\n"
+        },
+        {
+          "text": "four",
+          "start_position": 11824,
+          "end_position": 11828,
+          "parsed_value": 4.0,
+          "context": "royed,\nconcealed, altered, or damaged.”\n[22]\nThus >>>four<<< preconditions must be satisfied before a place is"
+        },
+        {
+          "text": "six",
+          "start_position": 14333,
+          "end_position": 14336,
+          "parsed_value": 6.0,
+          "context": " power to secure a search scene,\nMr Marshall made >>>six<<< points:\n“(a)\nSection 20 does not on its face requ"
+        },
+        {
+          "text": "two",
+          "start_position": 14721,
+          "end_position": 14724,
+          "parsed_value": 2.0,
+          "context": "ss entry in relation to\ncontrolled drugs.\n(c)\nThe >>>two<<< provisions are directed at somewhat different sit"
+        },
+        {
+          "text": "one",
+          "start_position": 17537,
+          "end_position": 17540,
+          "parsed_value": 1.0,
+          "context": "n his experience a warrant application\ncould take >>>one<<< to three hours to process.\n(b)\nThe search of the "
+        },
+        {
+          "text": "three",
+          "start_position": 17544,
+          "end_position": 17549,
+          "parsed_value": 3.0,
+          "context": "xperience a warrant application\ncould take one to >>>three<<< hours to process.\n(b)\nThe search of the property "
+        },
+        {
+          "text": "six",
+          "start_position": 17841,
+          "end_position": 17844,
+          "parsed_value": 6.0,
+          "context": "l officer.\n(d)\nBy 9.20 am there were no less than >>>six<<< police officers present and more were available.\n"
+        },
+        {
+          "text": "six",
+          "start_position": 19785,
+          "end_position": 19788,
+          "parsed_value": 6.0,
+          "context": "eclined, or if the warrant\nis not available after >>>six<<< hours from the time the enforcement officer first"
+        },
+        {
+          "text": "three",
+          "start_position": 25846,
+          "end_position": 25851,
+          "parsed_value": 3.0,
+          "context": "w, in terms of staff safety, there was myself and >>>three<<< other\nofficers two relatively junior in service a"
+        },
+        {
+          "text": "two",
+          "start_position": 25867,
+          "end_position": 25870,
+          "parsed_value": 2.0,
+          "context": "safety, there was myself and three other\nofficers >>>two<<< relatively junior in service and there were now t"
+        },
+        {
+          "text": "three",
+          "start_position": 25919,
+          "end_position": 25924,
+          "parsed_value": 3.0,
+          "context": "o relatively junior in service and there were now >>>three<<< males within the house, two,\nwell, the defendant "
+        },
+        {
+          "text": "two",
+          "start_position": 25949,
+          "end_position": 25952,
+          "parsed_value": 2.0,
+          "context": " and there were now three males within the house, >>>two<<<,\nwell, the defendant has connections with a gang,"
+        },
+        {
+          "text": "seven",
+          "start_position": 27095,
+          "end_position": 27100,
+          "parsed_value": 7.0,
+          "context": " search to provide to the occupier, no later than >>>seven<<<\ndays after that seizure, written notice of what w"
+        },
+        {
+          "text": "three",
+          "start_position": 27849,
+          "end_position": 27854,
+          "parsed_value": 3.0,
+          "context": "(2) be given to the Commissioner of Police within\n>>>three<<< days of the search. The Court had to consider whe"
+        },
+        {
+          "text": "seven",
+          "start_position": 30274,
+          "end_position": 30279,
+          "parsed_value": 7.0,
+          "context": "imene with an inventory of the items taken within >>>seven<<< days could not render the search unlawful\nretrosp"
+        },
+        {
+          "text": "seven",
+          "start_position": 32216,
+          "end_position": 32221,
+          "parsed_value": 7.0,
+          "context": "roperty carries the highest maximum penalty being >>>seven<<< years'\nimprisonment. Possession of a firearm is m"
+        },
+        {
+          "text": "three",
+          "start_position": 32301,
+          "end_position": 32306,
+          "parsed_value": 3.0,
+          "context": "on of a firearm is moderately serious, carrying a >>>three<<< year\nmaximum penalty. The other charges are at th"
+        },
+        {
+          "text": "four",
+          "start_position": 33037,
+          "end_position": 33041,
+          "parsed_value": 4.0,
+          "context": "esulted\nin the Constable Wailling being armed and >>>four<<< police officers attending to address\nconcerns abo"
+        },
+        {
+          "text": "two",
+          "start_position": 35243,
+          "end_position": 35246,
+          "parsed_value": 2.0,
+          "context": "fficers and\nScene of Crime officers and discussed >>>two<<< people as to whom warrants to arrest had been iss"
+        },
+        {
+          "text": "one",
+          "start_position": 35651,
+          "end_position": 35654,
+          "parsed_value": 1.0,
+          "context": "d\nanother meeting scheduled for 10.00 am.\n[60]\nAt >>>one<<< point in the cross-examination, counsel suggested"
+        },
+        {
+          "text": "three",
+          "start_position": 36445,
+          "end_position": 36450,
+          "parsed_value": 3.0,
+          "context": " despite being the officer in charge. Each\nof the >>>three<<< other officers who attended gave evidence that, p"
+        },
+        {
+          "text": "seven",
+          "start_position": 38599,
+          "end_position": 38604,
+          "parsed_value": 7.0,
+          "context": "r provide it to an\noccupier of the address within >>>seven<<< days was not an impropriety which enabled the pol"
+        },
+        {
+          "text": "seven",
+          "start_position": 39654,
+          "end_position": 39659,
+          "parsed_value": 7.0,
+          "context": "operty carried the highest maximum penalty, being\n>>>seven<<< years' imprisonment. 32 Given the value of the pr"
+        },
+        {
+          "text": "three",
+          "start_position": 39838,
+          "end_position": 39843,
+          "parsed_value": 3.0,
+          "context": " a firearm is also moderately serious, carrying a >>>three<<< year maximum\npenalty. It was submitted for Mr Rim"
+        },
+        {
+          "text": "one",
+          "start_position": 40259,
+          "end_position": 40262,
+          "parsed_value": 1.0,
+          "context": "n size, easily capable of being held and fired in >>>one<<< hand, and\neasily able to be concealed and hidden."
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

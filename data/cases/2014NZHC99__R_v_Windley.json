@@ -1,0 +1,359 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Windley",
+    "year": 2014,
+    "citation": "[2014] NZHC 99",
+    "court": "NZHC",
+    "court_location": "Palmerston North",
+    "judge_name": "Collins J",
+    "counsel_prosecution": "B D Vanderkolk for Crown; Crown Solicitor, Palmerston North",
+    "counsel_defence": "F D Steedman for Defendant Windley; R B Crowley and D M Goodlet for Defendant Militch; R B Crowley and D M Goodlet (acting on instructions on behalf of Mr O S Winter) for Defendant Zimmerman"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder and conspiracy to pervert the course of justice",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application by Crown to admit statement made by co-defendant Militch"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Statement made by defendant Militch to Detective Sergeant Joines on 2 February 2013",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "Section 23(1)(b) of the NZBORA guarantees those arrested or detained the right to consult and instruct a lawyer without delay."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found that s 23 rights were not engaged because Militch was not arrested or detained. Even if he had been, the court found he was properly informed of his rights."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I have found on the balance of probabilities that Mr Militch's statement was not obtained improperly.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30(3) balancing"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "Any impropriety was minor. Any impropriety was not deliberate, reckless or committed in bad faith",
+      "note": "Court addressed this hypothetically in case it had been necessary to undertake the balancing exercise"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The seriousness of the offence with which Mr Militch has been charged.",
+      "note": "Court addressed this hypothetically in case it had been necessary to undertake the balancing exercise"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "minor",
+      "quote": "Had it been necessary for me to undertake the balancing exercise set out in s 30(2) I would have concluded that excluding the statement would have been a disproportionate response to any impropriety. My reasons for that conclusion would have been based on the following: (1) Any impropriety was minor."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety so did not need to undertake balancing exercise, but indicated hypothetically what the outcome would have been"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Ministry of Transport v Noort [1992] 3 NZLR 260 at 279-280 (CA)",
+        "case_name": "Ministry of Transport v Noort",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528 (CA)",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "F v R [2010] NZCA 520 at [73]",
+        "case_name": "F v R",
+        "neutral_citation": "[2010] NZCA 520",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Roper [2012] NZCA 568",
+        "case_name": "R v Roper",
+        "neutral_citation": "[2012] NZCA 568",
+        "court": "NZCA",
+        "year": 2012
+      }
+    ],
+    "precedent_application": "The court applied Ministry of Transport v Noort and R v Mallinson on the requirements for informing suspects of their s 23 rights. The court applied F v R on the permissibility of police questioning techniques, and R v Roper on the fairness of questioning that included some cross-examination and emotive language.",
+    "specific_reasoning": "The court found that Detective Sergeant Joines' questioning was substantially similar to that approved in R v Roper, where 'questioning of a similar nature was held to be fair.' The court applied F v R's guidance that there is nothing unfair about police questioning suspects in relation to serious offending, refusing to accept denials, and asking questions beyond seeking clarification."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "statement_confession",
+        "admissible": true,
+        "reason": "Statement was not improperly obtained - Militch was not arrested or detained, was properly informed of his rights, and was not cross-examined or questioned unfairly",
+        "quote": "The statement made by Mr Militch to the police was obtained properly and may be produced as evidence by the Crown."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved a co-defendant's statement being sought for admission by the Crown. The court found that the Practice Note on Police Questioning applied because police had sufficient evidence to charge Militch at the time of interview, even though he was not in custody. The court conducted detailed analysis of whether isolated instances of cross-examination and possibly emotive language rendered the interview unfair.",
+    "reasoning_summary": "The court found that Militch was not arrested or detained when he made his statement, so s 23 NZBORA rights were not engaged. Even if they had been, he was properly informed of his rights. The court found that while Detective Sergeant Joines occasionally breached clause 3 of the Practice Note on Police Questioning through isolated cross-examination and possibly emotive language, the vast majority of questions were unobjectionable, the approach was moderate and non-threatening, and the questioning was fair when viewed in context. The court also found no breach of clause 4 regarding explanation of other evidence. Having found no impropriety, the court did not need to undertake the s 30(2)(b) balancing exercise, but indicated hypothetically that exclusion would have been disproportionate given any impropriety was minor, not deliberate or in bad faith, and the offence was serious."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "The court's treatment of s 30(3) factors was hypothetical only, as it found no impropriety. Only factors (b) and (d) were mentioned in the hypothetical analysis. The court's detailed analysis of the Practice Note on Police Questioning and whether specific questioning techniques were fair provides useful guidance on the 'unfairly obtained' ground under s 30(5)(c).",
+    "processed_date": "2026-07-30T13:55:03.527833",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.65,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:55:03.528545",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 3140,
+          "end_position": 3145,
+          "parsed_value": 3.0,
+          "context": "ight at which stage Mr Valentine was stabbed. All >>>three<<< defendants\nare charged on the basis that they eit"
+        },
+        {
+          "text": "three",
+          "start_position": 4235,
+          "end_position": 4240,
+          "parsed_value": 3.0,
+          "context": "s vehicle.\n[6]\nThe Crown says Mr Militch gathered >>>three<<< knives and a sharpening steel which he took to Mr"
+        },
+        {
+          "text": "two",
+          "start_position": 4420,
+          "end_position": 4423,
+          "parsed_value": 2.0,
+          "context": "ntine's home\nin Mr Zimmerman's vehicle. They took >>>two<<< dogs with them.\n[7]\nWhen the three defendants arr"
+        },
+        {
+          "text": "three",
+          "start_position": 4453,
+          "end_position": 4458,
+          "parsed_value": 3.0,
+          "context": "hicle. They took two dogs with them.\n[7]\nWhen the >>>three<<< defendants arrived at Mr Valentine's home they co"
+        },
+        {
+          "text": "three",
+          "start_position": 4862,
+          "end_position": 4867,
+          "parsed_value": 3.0,
+          "context": "lose to his neck. The sharpening\nsteel broke into >>>three<<< pieces. Mr Militch then stood back a short distan"
+        },
+        {
+          "text": "three",
+          "start_position": 5495,
+          "end_position": 5500,
+          "parsed_value": 3.0,
+          "context": "14)\n2014 WL 495718\n © Thomson Reuters.\n3\n[10]\nThe >>>three<<< defendants quickly left the scene taking the whit"
+        },
+        {
+          "text": "Two",
+          "start_position": 5656,
+          "end_position": 5659,
+          "parsed_value": 2.0,
+          "context": "eir vehicle as they were driving back to Levin. 4 >>>Two<<< other knives were left at the scene.\n[11]\nMs Ham "
+        },
+        {
+          "text": "three",
+          "start_position": 6515,
+          "end_position": 6520,
+          "parsed_value": 3.0,
+          "context": " at Mr Valentine.\n[13]\nThe police interviewed all >>>three<<< defendants on 2 February 2013. When spoken to by "
+        },
+        {
+          "text": "two",
+          "start_position": 7219,
+          "end_position": 7222,
+          "parsed_value": 2.0,
+          "context": "f Mr Militch's statement\n[15]\nMr Militch advances >>>two<<< grounds for objecting to his statement to the pol"
+        },
+        {
+          "text": "one",
+          "start_position": 7704,
+          "end_position": 7707,
+          "parsed_value": 1.0,
+          "context": "dence is improperly obtained if it is obtained by >>>one<<< of three ways specified in s 30(5) of the Evidenc"
+        },
+        {
+          "text": "three",
+          "start_position": 7711,
+          "end_position": 7716,
+          "parsed_value": 3.0,
+          "context": "s improperly obtained if it is obtained by one of >>>three<<< ways specified in s 30(5) of the Evidence\nAct. Th"
+        },
+        {
+          "text": "two",
+          "start_position": 11505,
+          "end_position": 11508,
+          "parsed_value": 2.0,
+          "context": ". However, while Mr Militch admitted having taken >>>two<<< knives and the\nsharpening steel to Mr Valentine's"
+        },
+        {
+          "text": "two",
+          "start_position": 15288,
+          "end_position": 15291,
+          "parsed_value": 2.0,
+          "context": "signed the detective sergeant's notebook.\n[36]\nAt >>>two<<< other times in the interview Detective Sergeant J"
+        },
+        {
+          "text": "four",
+          "start_position": 18035,
+          "end_position": 18039,
+          "parsed_value": 4.0,
+          "context": "o Mr Valentine's death. Those events included all >>>four<<< men fighting on\nthe ground at the front of Mr Val"
+        },
+        {
+          "text": "eight",
+          "start_position": 20404,
+          "end_position": 20409,
+          "parsed_value": 8.0,
+          "context": "emotive questioning techniques. I have identified >>>eight<<< examples of cross-examination and\npassages that m"
+        },
+        {
+          "text": "two",
+          "start_position": 21670,
+          "end_position": 21673,
+          "parsed_value": 2.0,
+          "context": "en given information that would suggest that you, >>>two<<< other persons\nand two dogs went in a white Pajero"
+        },
+        {
+          "text": "two",
+          "start_position": 21692,
+          "end_position": 21695,
+          "parsed_value": 2.0,
+          "context": "hat would suggest that you, two other persons\nand >>>two<<< dogs went in a white Pajero to 589 Main Road Nort"
+        },
+        {
+          "text": "two",
+          "start_position": 21873,
+          "end_position": 21876,
+          "parsed_value": 2.0,
+          "context": "ere was an altercation between a person there and\n>>>two<<< of the persons that were in the white Pajero, and"
+        },
+        {
+          "text": "one",
+          "start_position": 24243,
+          "end_position": 24246,
+          "parsed_value": 1.0,
+          "context": " WL 495718\n © Thomson Reuters.\n10\nSM: Yeah, I had >>>one<<< knife, but I didn't use it. It was on the ground."
+        },
+        {
+          "text": "eight",
+          "start_position": 24811,
+          "end_position": 24816,
+          "parsed_value": 8.0,
+          "context": "oad?\nSM: Yes.\nGJ: Pardon?\nSM: Yes.”\n[53]\nAs these >>>eight<<< examples demonstrate, Detective Sergeant Joines o"
+        },
+        {
+          "text": "two",
+          "start_position": 27206,
+          "end_position": 27209,
+          "parsed_value": 2.0,
+          "context": "en given information that would suggest that you, >>>two<<< other persons\nand two dogs, went in a white Pajer"
+        },
+        {
+          "text": "two",
+          "start_position": 27228,
+          "end_position": 27231,
+          "parsed_value": 2.0,
+          "context": "hat would suggest that you, two other persons\nand >>>two<<< dogs, went in a white Pajero to 589 Main Road Nor"
+        },
+        {
+          "text": "two",
+          "start_position": 27410,
+          "end_position": 27413,
+          "parsed_value": 2.0,
+          "context": "ere was an altercation between a person there and\n>>>two<<< of the persons that were in the white Pajero, and"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

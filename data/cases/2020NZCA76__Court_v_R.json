@@ -1,0 +1,411 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Court v R",
+    "year": 2020,
+    "citation": "[2020] NZCA 76",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Ellis J (Goddard J, Brewer J concurring)",
+    "counsel_prosecution": "C Ure; Crown Law Office, Wellington",
+    "counsel_defence": "J W Wall"
+  },
+  "charges_context": {
+    "nature_of_charges": "Six charges of receiving stolen property, two charges of burglary, and three charges of unlawful possession of a firearm",
+    "offence_categories": [
+      "property",
+      "dishonesty",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Court of Appeal reversed District Court ruling and excluded evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Items found during warrantless search and admissions made during police interview",
+    "evidence_categories": [
+      "other",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure from unreasonable search and seizure",
+        "quote": "the right infringed here was not simply a right to privacy — it was the right to be secure from unreasonable search and seizure. That right is confirmed by s 21 of the New Zealand Bill of Rights Act 1990 (NZBORA)."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "In this case, the evidence was obtained as the direct result of a serious and sustained breach of rights protected under NZBORA."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The District Court Judge's admissibility decision proceeded on the basis of a Crown concession (made during the hearing) that: … the search was unlawful in that it was not made in compliance with s 8 Search and Surveillance Act and that the evidence was improperly obtained",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "the right infringed here was a significant one — one that warrants NZBORA protection. And as to the seriousness of that infringement, a misuse of the s 8 power (a power that this Court rightly described in Hawkes v R as being of an 'extraordinary nature') is also significant. The initial search did not even have a semblance of statutory authorisation. The invocation of s 8 of the SSA was obviously misconceived. It was clear that s 8 did not apply at the time it was invoked, and the officers should have appreciated this. The infringement of the rights of Mr Court (and, probably, others) by the initial search purportedly conducted under s 8 was compounded by a series of further unlawful searches — all of which were causally linked to, and tainted by, what had happened earlier. The matters required to be considered under s 30(3)(a) strongly favour exclusion of the evidence.",
+      "note": "Court found the intrusion serious in nature, extent and duration, involving multiple unlawful searches over several hours"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_exclusion",
+      "quote": "In our view the impropriety here was serious. It was at best grossly negligent; it may have been reckless. That, too, counts against admission.",
+      "note": "Court found it was at best grossly negligent, possibly reckless. Crown had initially conceded recklessness in District Court but withdrew that concession on appeal. Court found officers' approach 'extremely casual' and that they 'completely failed to appreciate that the exercise of a warrantless search power is a serious matter.'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Putting the method of its acquisition to one side, we accept Ms Ure's submission that the evidence obtained was cogent and reliable. This point favours admission.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "we would regard the seriousness of the alleged offending here as a relatively neutral factor. The alleged offending has a premeditated and commercial aspect. And while the burglary charges carry the greater maximum penalty, the charges in relation to illegal firearms are also serious, particularly when viewed in the wider context of the other alleged offending. But the offending is not at the most serious end of the criminal spectrum.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "As she accepted, the obvious alternative investigatory technique was to make further inquiries and apply for a search warrant. If a warrant was sought, and if police had the requisite grounds to believe that evidence might be disposed of, the interim power under s 117 of the SSA to enter and secure the Whakataha Road property would then have been available. ... This factor points against admission of the evidence.",
+      "note": "Court noted that had police adopted lawful approach, evidence for charges may not have been obtained, and it was uncertain whether a search warrant would have been granted"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "It was common ground that no alternative remedies are available.",
+      "remedy_identified": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no physical danger to police or others that warranted the officers' entry and search in this case.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "We have dealt with this above. We do not agree with the Judge that the officers had, at the time, reasonable grounds to believe that there was any urgency here.",
+      "note": "Court rejected District Court Judge's finding that there was urgency"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious and sustained breach requiring exclusion",
+      "quote": "In this case, the evidence was obtained as the direct result of a serious and sustained breach of rights protected under NZBORA. The approach adopted by the police officers was, at best, grossly negligent. It may have been reckless. There were no factors that justified the approach they took. There were other lawful and viable alternative courses of action that could, and should, have been adopted. The impropriety of the manner in which the evidence was obtained is stark, and no alternative remedy for that impropriety has been identified."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In our view the need for an effective and credible system of justice underscores the appropriateness of excluding the evidence in this case. It needs to be quite clear to police that care must be taken to understand the nature and limits of warrantless search powers. Permitting the fruits of a search of this kind to be used as evidence risks being seen as condonation of serious illegality. It would also send the wrong message to the community about the commitment of the courts to protecting the rights guaranteed by NZBORA."
+    },
+    "note": "Court cited Hamed v R extensively on the meaning of 'effective and credible system of justice' and emphasized that it requires giving substantive effect to human rights and the rule of law"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hawkes v R [2015] NZCA 49",
+        "case_name": "Hawkes v R",
+        "neutral_citation": "[2015] NZCA 49",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Stevenson v R [2011] NZCA 220",
+        "case_name": "Stevenson v R",
+        "neutral_citation": "[2011] NZCA 220",
+        "court": "NZCA",
+        "year": 2011
+      }
+    ],
+    "precedent_application": "Court applied Hawkes v R to characterize s 8 power as 'extraordinary nature'. Court extensively cited and applied Hamed v R on the meaning of 'effective and credible system of justice' under s 30(2)(b), emphasizing that it requires giving substantive effect to human rights and the rule of law, and that monetary compensation will seldom be an adequate remedy for breach of s 21 NZBORA.",
+    "specific_reasoning": "Court quoted Hamed extensively to establish that 'the need for an effective and credible system of justice' is not a consideration that points only to admissibility, but rather focuses on maintenance of 'the integrity of, and public confidence in, the justice system' over the long term. Court emphasized that in New Zealand, an effective and credible system of justice is one that gives substantive effect to human rights and the rule of law."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All evidence obtained as a result of the police searches of the property situated at 143 Whakataha Road, Waimate North on 5 March 2018 (including the interviews with Mr Court)",
+        "admissible": false,
+        "reason": "Exclusion proportionate to the impropriety - serious and sustained breach of NZBORA rights, at best grossly negligent or possibly reckless conduct, no justifying factors, alternative lawful investigatory techniques available, and need for effective and credible system of justice requires exclusion",
+        "quote": "We therefore conclude that exclusion of the evidence would be proportionate to the impropriety of the manner in which it was obtained."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Property was Maori freehold land with 48 owners; officers misunderstood and misapplied s 8 of Search and Surveillance Act 2012 which allows entry to search for and arrest a person, not to search for property; officers failed to complete required s 169 report; GPS tracking showed stolen vehicle had been moved and burnt before search but officers claimed not to know this; District Court Judge rejected Crown's concession of recklessness but Court of Appeal found conduct was at best grossly negligent, possibly reckless",
+    "reasoning_summary": "Court of Appeal reversed District Court's admission ruling, finding that the warrantless search was fundamentally misconceived from the outset. The s 8 power was invoked to justify a search for property when it only authorizes entry to search for and arrest a person. The impropriety was serious and sustained, involving multiple unlawful searches over several hours. The officers' conduct was at best grossly negligent, possibly reckless, and they failed to appreciate the serious nature of exercising warrantless search powers. Alternative lawful investigatory techniques (obtaining a warrant) were available. The need for an effective and credible system of justice required exclusion to make clear that police must understand the nature and limits of warrantless search powers, and that courts are committed to protecting NZBORA rights. The Court emphasized that permitting use of such evidence would risk appearing to condone serious illegality."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very thorough Court of Appeal judgment with detailed analysis of all s 30(3) factors. Court explicitly engaged with Hamed v R on the meaning of 'effective and credible system of justice' and found it favored exclusion. The characterization of the impropriety as 'at best grossly negligent; it may have been reckless' reflects the Court's inability to definitively determine subjective recklessness due to incomplete cross-examination, but the Court was clear the conduct was serious either way.",
+    "processed_date": "2026-07-30T16:37:46.297399",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:37:46.298259",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "six",
+          "start_position": 1604,
+          "end_position": 1607,
+          "parsed_value": 6.0,
+          "context": "\n © Thomson Reuters.\n2\nEllis J\n[1]\nMr Court faces >>>six<<< charges of receiving stolen property, two charges"
+        },
+        {
+          "text": "two",
+          "start_position": 1646,
+          "end_position": 1649,
+          "parsed_value": 2.0,
+          "context": "t faces six charges of receiving stolen property, >>>two<<< charges of burglary, and three charges of\nunlawfu"
+        },
+        {
+          "text": "three",
+          "start_position": 1675,
+          "end_position": 1680,
+          "parsed_value": 3.0,
+          "context": "ing stolen property, two charges of burglary, and >>>three<<< charges of\nunlawful possession of a firearm.\n[2]\n"
+        },
+        {
+          "text": "two",
+          "start_position": 3613,
+          "end_position": 3616,
+          "parsed_value": 2.0,
+          "context": "cles, trailers and trucks.\n…\nOver the span of the >>>two<<< burglaries three diggers, three trailers, a tract"
+        },
+        {
+          "text": "three",
+          "start_position": 3628,
+          "end_position": 3633,
+          "parsed_value": 3.0,
+          "context": "and trucks.\n…\nOver the span of the two burglaries >>>three<<< diggers, three trailers, a tractor/road sweeper a"
+        },
+        {
+          "text": "three",
+          "start_position": 3643,
+          "end_position": 3648,
+          "parsed_value": 3.0,
+          "context": "ver the span of the two burglaries three diggers, >>>three<<< trailers, a tractor/road sweeper and two\ntrucks w"
+        },
+        {
+          "text": "two",
+          "start_position": 3686,
+          "end_position": 3689,
+          "parsed_value": 2.0,
+          "context": "ggers, three trailers, a tractor/road sweeper and >>>two<<<\ntrucks were stolen.\n…\nOne of the stolen trucks wa"
+        },
+        {
+          "text": "One",
+          "start_position": 3712,
+          "end_position": 3715,
+          "parsed_value": 1.0,
+          "context": "ractor/road sweeper and two\ntrucks were stolen.\n…\n>>>One<<< of the stolen trucks was a Mitsubishi Fuso which "
+        },
+        {
+          "text": "one",
+          "start_position": 4837,
+          "end_position": 4840,
+          "parsed_value": 1.0,
+          "context": "as told about\nthe burglary. He was also told that >>>one<<< of the stolen vehicles had been GPS tracked to\nan"
+        },
+        {
+          "text": "six",
+          "start_position": 5352,
+          "end_position": 5355,
+          "parsed_value": 6.0,
+          "context": " to Mr Owens from Broadspectrum who told him that >>>six<<< vehicles (diggers and\ntrucks) had been taken.\n(h)"
+        },
+        {
+          "text": "one",
+          "start_position": 5654,
+          "end_position": 5657,
+          "parsed_value": 1.0,
+          "context": " … the sum of the information that I had was that >>>one<<< of the vehicles or vehicles\nwas indicating via GP"
+        },
+        {
+          "text": "four",
+          "start_position": 6400,
+          "end_position": 6404,
+          "parsed_value": 4.0,
+          "context": "saw, including (but not limited to):\n(i)\na Toyota >>>four<<<-wheel drive displaying the registration plate PQ8"
+        },
+        {
+          "text": "four",
+          "start_position": 9487,
+          "end_position": 9491,
+          "parsed_value": 4.0,
+          "context": "e course of that walk he located and photographed >>>four<<< vehicles:\n(i)\na yellow two-tonne Yanmar Digger (i"
+        },
+        {
+          "text": "two",
+          "start_position": 9515,
+          "end_position": 9518,
+          "parsed_value": 2.0,
+          "context": "ated and photographed four vehicles:\n(i)\na yellow >>>two<<<-tonne Yanmar Digger (in the bush);\n(ii)\nan orange"
+        },
+        {
+          "text": "two",
+          "start_position": 10173,
+          "end_position": 10176,
+          "parsed_value": 2.0,
+          "context": "rred to at [10](q)(i) and [10](q)(ii) above)\nwere >>>two<<< of the vehicles taken from Broadspectrum earlier "
+        },
+        {
+          "text": "one",
+          "start_position": 15850,
+          "end_position": 15853,
+          "parsed_value": 1.0,
+          "context": "by Constable Leigh that he would find firearms\nin >>>one<<< of them, as indeed he did.\nThe intrusion on Mr Co"
+        },
+        {
+          "text": "one",
+          "start_position": 17263,
+          "end_position": 17266,
+          "parsed_value": 1.0,
+          "context": "er that the intrusion on this right was a serious >>>one<<<, in terms of its nature, extent and duration:\n(a)"
+        },
+        {
+          "text": "one",
+          "start_position": 18330,
+          "end_position": 18333,
+          "parsed_value": 1.0,
+          "context": "as invoked the officers could not have\nknown that >>>one<<< of the missing vehicles had been burnt-out. And, "
+        },
+        {
+          "text": "one",
+          "start_position": 19522,
+          "end_position": 19525,
+          "parsed_value": 1.0,
+          "context": "mmary, the right infringed here was a significant >>>one<<< — one that warrants NZBORA protection.\nAnd as to "
+        },
+        {
+          "text": "one",
+          "start_position": 19528,
+          "end_position": 19531,
+          "parsed_value": 1.0,
+          "context": " the right infringed here was a significant one — >>>one<<< that warrants NZBORA protection.\nAnd as to the se"
+        },
+        {
+          "text": "one",
+          "start_position": 22633,
+          "end_position": 22636,
+          "parsed_value": 1.0,
+          "context": "at the breach by the officers was\nreckless is the >>>one<<< given in the passage we have italicised, namely t"
+        },
+        {
+          "text": "one",
+          "start_position": 24118,
+          "end_position": 24121,
+          "parsed_value": 1.0,
+          "context": "•\nHad a more than reasonable belief that at least >>>one<<< vehicle stolen in the burglary was\non the propert"
+        },
+        {
+          "text": "one",
+          "start_position": 24991,
+          "end_position": 24994,
+          "parsed_value": 1.0,
+          "context": "]\nFirst, and notwithstanding the possibility that >>>one<<< or more of the offenders might be found at the pr"
+        },
+        {
+          "text": "one",
+          "start_position": 26007,
+          "end_position": 26010,
+          "parsed_value": 1.0,
+          "context": "d the offenders had a scanner. Indeed, this forms >>>one<<< of the critical planks of her “reasonable\ngrounds"
+        },
+        {
+          "text": "one",
+          "start_position": 29495,
+          "end_position": 29498,
+          "parsed_value": 1.0,
+          "context": "(c)\n[38]\nPutting the method of its acquisition to >>>one<<< side, we accept Ms Ure's submission that the evid"
+        },
+        {
+          "text": "one",
+          "start_position": 31550,
+          "end_position": 31553,
+          "parsed_value": 1.0,
+          "context": "his\nproperty would have been granted. And without >>>one<<<, the vehicles that were found to contain firearms"
+        },
+        {
+          "text": "one",
+          "start_position": 34518,
+          "end_position": 34521,
+          "parsed_value": 1.0,
+          "context": "d, an effective and credible system of justice is >>>one<<< that gives\nsubstantive effect to human rights and"
+        },
+        {
+          "text": "two",
+          "start_position": 37617,
+          "end_position": 37620,
+          "parsed_value": 2.0,
+          "context": "rence or suggestion was made in evidence that the >>>two<<< police officers who first attended the scene\nwere"
+        },
+        {
+          "text": "One",
+          "start_position": 38027,
+          "end_position": 38030,
+          "parsed_value": 1.0,
+          "context": "had been used to transport the stolen vehicles.\n8\n>>>One<<< was prepared in relation to the searches of the c"
+        },
+        {
+          "text": "one",
+          "start_position": 38673,
+          "end_position": 38676,
+          "parsed_value": 1.0,
+          "context": "\nHawkes v R [2015] NZCA 49 at [10].\n18\nThat being >>>one<<< of the matters that must ultimately be weighed in"
+        },
+        {
+          "text": "one",
+          "start_position": 38933,
+          "end_position": 38936,
+          "parsed_value": 1.0,
+          "context": "formation they had received about\nthe location of >>>one<<< of the missing vehicles.\n21\nCiting Stevenson v R "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

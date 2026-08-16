@@ -1,0 +1,460 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Clarke",
+    "year": 2011,
+    "citation": "DC Kaikohe CRI-2009-027-2513, 4 July 2011",
+    "court": "NZDC",
+    "court_location": "Kaikohe",
+    "judge_name": "Judge Duncan G. Harvey",
+    "counsel_prosecution": "M Jarman-Taylor for the Crown; M B Smith, Crown Solicitor, Whangarei",
+    "counsel_defence": "G Anson, Kerikeri"
+  },
+  "charges_context": {
+    "nature_of_charges": "11 counts of possession of objectionable publications (child exploitation images and videos), each count being representative",
+    "offence_categories": [
+      "sexual",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility hearing on challenge to search warrant"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Child exploitation images and videos found on computers, flash drives, and discs",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - search warrant should not have been issued",
+        "quote": "The accused challenges the admissibility of the evidence of the objectionable publications found on his computer on the grounds that the search warrant that was issued in respect of his property should not have been issued and, accordingly, that the search was unreasonable in terms of s 21 New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Unreasonable search due to unlawfully issued search warrant"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The Takau Bay warrant has been issued using informations from two earlier warrants, both of which were unlawfully issued. The Crown accept that the logical consequence of that finding is that the Takau Bay search warrant was tainted by the earlier search warrants and that the evidence gathered was likely improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Those passages demonstrate only too clearly the importance of the right that was, in this case, breached by the impropriety. It would be hard to image a more serious intrusion than that which occurred in this case.",
+      "note": "Judge extensively quoted from Gourde regarding privacy interests in computers and adopted Court of Appeal's reasoning in Durham about high level of privacy interest"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "I accept that the breach in this case may not necessarily be described as grossly careless, but it was careless and sloppy and the impropriety here is serious involving a breach of a very important privacy interest.",
+      "note": "Judge found the Sledgehammer warrant application 'extremely sloppy and would have to be classified as unsatisfactory' and the Takou Bay warrant application 'very careless' overall. Judge rejected defence submission of bad faith."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There is no dispute that the nature and the quality of the improperly obtained evidence here is very good. It is real and reliable evidence.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "It may be, given the very large amount of material found on this accused's computer, that a substantial term of imprisonment would be imposed upon conviction. However, I am unable to say that the starting point would be four years or more.",
+      "note": "Judge acknowledged Crown submission about seriousness and Fogarty J's comments in Dalton, but applied Durham's guidance that offences unlikely to attract 4-year starting point identified in R v Williams as threshold for 'serious'"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Clearly there were none.",
+      "note": "Brief engagement, no elaboration on direction"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There are no appropriate alternative remedies which would adequately redress the breach of the accused's privacy rights.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The impropriety was not necessary to avoid physical danger.",
+      "note": "Brief engagement, no elaboration on direction"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "It cannot be argued that there was any urgency involved in obtaining the evidence. Considerable time had passed between the obtaining of the information from the international authorities. In relation to Operation Rainbow, the information was received on 11 December 2007 and in relation to Operation Sledgehammer the information was received on 12 December 2007. The search warrant for the Takou Bay property was not applied for until 20 April 2009.",
+      "note": "Approximately 16 months elapsed between receiving information and applying for warrant"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious impropriety involving breach of very important privacy interest",
+      "quote": "I accept that the breach in this case may not necessarily be described as grossly careless, but it was careless and sloppy and the impropriety here is serious involving a breach of a very important privacy interest."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Judge applied Durham principle: 'When the impropriety is serious and involves breach of an important privacy interest, the balancing exercise will normally result in exclusion of the evidence, even where the crime is serious; particularly if the breach has been occasioned (as in this case) by 'grossly careless' conduct on the part of the Police.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Durham [2011] NZCA 69",
+        "case_name": "R v Durham",
+        "neutral_citation": "[2011] NZCA 69",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Morelli [2010] 1 SCR 253",
+        "case_name": "R v Morelli",
+        "neutral_citation": "[2010] 1 SCR 253",
+        "court": "other_jurisdiction",
+        "year": 2010
+      },
+      {
+        "verbatim": "United States v Gourde 416F 3d 1065 (9th Cir 2006)",
+        "case_name": "United States v Gourde",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2006
+      },
+      {
+        "verbatim": "Dalton v Department of Internal Affairs (HC, Christchurch, CRI-2009-409-000070, 8 July 2009)",
+        "case_name": "Dalton v Department of Internal Affairs",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Judge heavily relied on R v Durham as directly analogous case involving unlawfully issued search warrants for child exploitation material. Applied Durham's test for when subsequent searches are unreasonable and Durham's balancing approach. Distinguished case from Durham only in degree of carelessness ('careless and sloppy' vs 'grossly careless'). Applied R v Williams threshold for 'serious offences' (4-year starting point). Quoted extensively from Gourde on privacy interests in computers.",
+    "specific_reasoning": "Judge found case governed by Durham principles: (1) subsequent searches unreasonable unless evidence independent or connection attenuated - not met here; (2) when impropriety serious and involves breach of important privacy interest, balancing normally results in exclusion even where crime serious, particularly if breach occasioned by grossly careless conduct. Judge found Durham's reasoning directly applicable despite slightly lesser degree of carelessness."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Child exploitation images and videos from computers, flash drives and discs (78,263 images and 152 movie files)",
+        "admissible": false,
+        "reason": "Evidence improperly obtained through unlawfully issued search warrant; exclusion proportionate to impropriety given serious breach of important privacy interest through careless police conduct",
+        "quote": "On the basis of the information before me and with some reluctance, I find that I have no alternative other than to exclude this improperly obtained evidence."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved three-tier warrant structure where final warrant (Takou Bay) relied on two earlier unlawful warrants (Operation Rainbow and Operation Sledgehammer). Operation Rainbow warrant applied under wrong Act (Summary Proceedings Act instead of Films, Videos, and Publications Classification Act). Operation Sledgehammer warrant based on inadequate information - applicant had not viewed images, could not establish reasonable grounds for believing offence committed, and failed to explain technical concepts or demonstrate possession. Judge found both upstream warrants unlawful, tainting downstream Takou Bay warrant despite some independent police enquiries. Large volume of material seized (78,263 images, 152 videos). Significant time lag (16 months) between receiving international intelligence and applying for warrant.",
+    "reasoning_summary": "Judge found evidence improperly obtained because Takou Bay search warrant relied on two earlier unlawfully issued warrants (Operation Rainbow and Operation Sledgehammer). Applied Durham test and found evidence not independent of earlier breaches and connection not sufficiently attenuated. In balancing exercise, judge found: (1) very high privacy interest in computer data with very serious intrusion; (2) careless and sloppy impropriety (though not bad faith); (3) good quality evidence; (4) offence serious but unlikely to meet Williams 4-year threshold; (5) no alternative investigatory techniques; (6) no alternative remedies; (7) no physical danger; (8) no urgency (16-month delay). Following Durham, judge concluded that when impropriety is serious and involves breach of important privacy interest, exclusion normally follows even for serious crimes, particularly where breach occasioned by careless conduct. Excluded all evidence with reluctance."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very clear judgment with detailed analysis of each factor. Judge explicitly addressed all s 30(3) factors. Only minor uncertainty is whether 'effective and credible system of justice' limb was implicitly engaged through discussion of seriousness of offending and Fogarty J quote, but judge did not use that specific language so coded as not engaged. Judge's reluctance in excluding evidence is noted but does not affect the clear proportionality determination.",
+    "processed_date": "2026-07-30T12:23:48.014017",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.95,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'DC Kaikohe CRI-2009-027-2513, 4 July 2011'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:23:48.015016",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 2005,
+          "end_position": 2008,
+          "parsed_value": 2.0,
+          "context": "n, that the accused came to notice as a result of >>>two<<<\ninternational investigations, one codenamed “Oper"
+        },
+        {
+          "text": "one",
+          "start_position": 2039,
+          "end_position": 2042,
+          "parsed_value": 1.0,
+          "context": " as a result of two\ninternational investigations, >>>one<<< codenamed “Operation Rainbow”, the other codename"
+        },
+        {
+          "text": "one",
+          "start_position": 2207,
+          "end_position": 2210,
+          "parsed_value": 1.0,
+          "context": "would not have come to notice had it not been for\n>>>one<<< or both of those investigations.\n[6]\nAs a result "
+        },
+        {
+          "text": "two",
+          "start_position": 2855,
+          "end_position": 2858,
+          "parsed_value": 2.0,
+          "context": "result of those enquiries, “D” was identified and >>>two<<< further warrants were sought,\nfirst in respect of"
+        },
+        {
+          "text": "two",
+          "start_position": 3108,
+          "end_position": 3111,
+          "parsed_value": 2.0,
+          "context": " was\nimproperly obtained, went on to focus on the >>>two<<< search warrants issued downstream of the Operatio"
+        },
+        {
+          "text": "one",
+          "start_position": 4506,
+          "end_position": 4509,
+          "parsed_value": 1.0,
+          "context": "for present purposes,\nthe Court can simply put to >>>one<<< side all details in the Takou Bay application ref"
+        },
+        {
+          "text": "one",
+          "start_position": 4843,
+          "end_position": 4846,
+          "parsed_value": 1.0,
+          "context": "hat even if the\nCourt was prepared to put that to >>>one<<< side, the application for the warrant in Operatio"
+        },
+        {
+          "text": "two",
+          "start_position": 7255,
+          "end_position": 7258,
+          "parsed_value": 2.0,
+          "context": "”\n[18]\nThe Court in R v Durham (supra) identified >>>two<<< separate pathways by which a District Court Judge"
+        },
+        {
+          "text": "two",
+          "start_position": 7996,
+          "end_position": 7999,
+          "parsed_value": 2.0,
+          "context": " to be able to answer affirmatively the following >>>two<<< questions:\n(a)\nAre there reasonable grounds for b"
+        },
+        {
+          "text": "Ninety",
+          "start_position": 9157,
+          "end_position": 9163,
+          "parsed_value": 90.0,
+          "context": "(Internet Protocol) address allocated in Estonia. >>>Ninety<<< nine images were\nuploaded to the site. These imag"
+        },
+        {
+          "text": "nine",
+          "start_position": 9164,
+          "end_position": 9168,
+          "parsed_value": 9.0,
+          "context": "et Protocol) address allocated in Estonia. Ninety >>>nine<<< images were\nuploaded to the site. These images de"
+        },
+        {
+          "text": "12 million",
+          "start_position": 9570,
+          "end_position": 9580,
+          "parsed_value": 12000000.0,
+          "context": "ormation in the\napplication as to how many of the >>>12 million<<< hits on the website were for the purposes of astr"
+        },
+        {
+          "text": "three",
+          "start_position": 9972,
+          "end_position": 9977,
+          "parsed_value": 3.0,
+          "context": "he reference to a s 131A offence required, on all >>>three<<< applications, a need to establish\nreasonable grou"
+        },
+        {
+          "text": "two",
+          "start_position": 12959,
+          "end_position": 12962,
+          "parsed_value": 2.0,
+          "context": " that the Takou Bay warrant application relied\non >>>two<<< earlier search warrants, both of which were unlaw"
+        },
+        {
+          "text": "two",
+          "start_position": 14331,
+          "end_position": 14334,
+          "parsed_value": 2.0,
+          "context": "o accept that the officer obtained details\nof the >>>two<<< images that had been downloaded. However, none of"
+        },
+        {
+          "text": "two",
+          "start_position": 14584,
+          "end_position": 14587,
+          "parsed_value": 2.0,
+          "context": "y warrant has been issued using informations from >>>two<<< earlier warrants, both of which\nwere unlawfully i"
+        },
+        {
+          "text": "three",
+          "start_position": 15141,
+          "end_position": 15146,
+          "parsed_value": 3.0,
+          "context": "ropriety.\n[36]\nIn Durham the Court was faced with >>>three<<< search warrants, the first being Rainbow, the sec"
+        },
+        {
+          "text": "two",
+          "start_position": 15926,
+          "end_position": 15929,
+          "parsed_value": 2.0,
+          "context": "he same situation although only have to deal with >>>two<<< search warrants, as opposed\nto three.\nThe importa"
+        },
+        {
+          "text": "three",
+          "start_position": 15961,
+          "end_position": 15966,
+          "parsed_value": 3.0,
+          "context": "e to deal with two search warrants, as opposed\nto >>>three<<<.\nThe importance of any right breached by the impr"
+        },
+        {
+          "text": "two",
+          "start_position": 16545,
+          "end_position": 16548,
+          "parsed_value": 2.0,
+          "context": "e information stored on it. The Court quotes from >>>two<<< decisions, R v Morelli 2 and\nUnited States v Gour"
+        },
+        {
+          "text": "one",
+          "start_position": 16637,
+          "end_position": 16640,
+          "parsed_value": 1.0,
+          "context": "ates v Gourde 3 . It will suffice for me to quote >>>one<<< passage from Gourde:\n“There are just too many sec"
+        },
+        {
+          "text": "three",
+          "start_position": 17132,
+          "end_position": 17137,
+          "parsed_value": 3.0,
+          "context": "of anyone else's business. Or a married mother\nof >>>three<<< may be carrying on a steamy email correspondence "
+        },
+        {
+          "text": "two",
+          "start_position": 19376,
+          "end_position": 19379,
+          "parsed_value": 2.0,
+          "context": "Crown submit that the applicant's reliance on the >>>two<<<\nprior search warrants was done in good faith and "
+        },
+        {
+          "text": "two",
+          "start_position": 19609,
+          "end_position": 19612,
+          "parsed_value": 2.0,
+          "context": " particular, the Crown point\nto the fact that the >>>two<<< images had been viewed by the applicant for the s"
+        },
+        {
+          "text": "two",
+          "start_position": 21001,
+          "end_position": 21004,
+          "parsed_value": 2.0,
+          "context": "ke the elementary\nprecaution of ensuring that the >>>two<<< images were examined prior to the application for"
+        },
+        {
+          "text": "two",
+          "start_position": 21611,
+          "end_position": 21614,
+          "parsed_value": 2.0,
+          "context": "ce of the application, the police were relying on >>>two<<< earlier search warrants\nwhich greatly bolstered t"
+        },
+        {
+          "text": "one",
+          "start_position": 21792,
+          "end_position": 21795,
+          "parsed_value": 1.0,
+          "context": "he accused's IP address had been extracted by not >>>one<<<, but two international investigations. I would\nha"
+        },
+        {
+          "text": "two",
+          "start_position": 21801,
+          "end_position": 21804,
+          "parsed_value": 2.0,
+          "context": "d's IP address had been extracted by not one, but >>>two<<< international investigations. I would\nhave to cat"
+        },
+        {
+          "text": "nine",
+          "start_position": 23852,
+          "end_position": 23856,
+          "parsed_value": 9.0,
+          "context": " the fact that in Durham the appellant was facing >>>nine<<< counts but only in respect\nof 600 images, but in "
+        },
+        {
+          "text": "four",
+          "start_position": 24607,
+          "end_position": 24611,
+          "parsed_value": 4.0,
+          "context": "rious but unlikely to attract a starting point of >>>four<<< years\nimprisonment. That was the level identified"
+        },
+        {
+          "text": "one",
+          "start_position": 24820,
+          "end_position": 24823,
+          "parsed_value": 1.0,
+          "context": " maximum penalty for physical\nindecent assault is >>>one<<< of seven years imprisonment, as compared with fiv"
+        },
+        {
+          "text": "seven",
+          "start_position": 24827,
+          "end_position": 24832,
+          "parsed_value": 7.0,
+          "context": "m penalty for physical\nindecent assault is one of >>>seven<<< years imprisonment, as compared with five years i"
+        },
+        {
+          "text": "five",
+          "start_position": 24870,
+          "end_position": 24874,
+          "parsed_value": 5.0,
+          "context": "one of seven years imprisonment, as compared with >>>five<<< years imprisonment\nfor the s 131A offence. Only r"
+        },
+        {
+          "text": "four",
+          "start_position": 24955,
+          "end_position": 24959,
+          "parsed_value": 4.0,
+          "context": "31A offence. Only rarely will a starting point of >>>four<<< years be used for an offence\ninvolving physical i"
+        },
+        {
+          "text": "four",
+          "start_position": 25252,
+          "end_position": 25256,
+          "parsed_value": 4.0,
+          "context": "am unable to say that the starting\npoint would be >>>four<<< years or more.\nOther investigatory techniques\n[56"
+        },
+        {
+          "text": "one",
+          "start_position": 27631,
+          "end_position": 27634,
+          "parsed_value": 1.0,
+          "context": "idering the Takou Bay warrant I can simply put\nto >>>one<<< side all reference to the Rainbow warrant but, as"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

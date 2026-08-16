@@ -1,0 +1,422 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Round v Police",
+    "year": 2020,
+    "citation": "[2020] NZHC 262",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Gendall J",
+    "counsel_prosecution": "SRDD Bicknell (Raymond Donnelly & Co, Christchurch)",
+    "counsel_defence": "O Jarvis and K Cook (Public Defence Service, Christchurch)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol, two charges of failing to stop, two charges of careless driving, and one charge of refusing to accompany an enforcement officer for breath/blood test",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against District Court pre-trial ruling that breath testing results were admissible"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Breath screening test result showing 943 micrograms of alcohol per litre of breath",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search of Mr Round's home",
+        "quote": "the entry was an unreasonable interference with his reasonable expectation of privacy. As such, the entry also constituted an unreasonable search of his property and person, and it put the Police in breach of Mr Round's rights under s 21 NZBORA."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The entry constituted an unreasonable search in breach of s 21 NZBORA due to unreasonable interference with reasonable expectation of privacy in the home"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "the entry was unlawful and the evidence as a result was improperly obtained... the entry was an unreasonable interference with his reasonable expectation of privacy. As such, the entry also constituted an unreasonable search of his property and person, and it put the Police in breach of Mr Round's rights under s 21 NZBORA.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "the right to be secure from trespass and unreasonable search in the privacy of one's own home is one of the most fundamental in our society. The breach must also be seen as serious given the sanctity of sanctuary one expects in their own home, especially from agents of the State. Evidence obtained in the course of an agent's breach of such a fundamental right should not be allowed into evidence lightly.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_exclusion",
+      "quote": "The nature of the impropriety in this case cannot be characterised as deliberate or made in bad faith. It could be characterised as somewhat reckless, particularly in light of the opening of the garage door... there was a degree of recklessness in the unlawful and unreasonable search.",
+      "note": "Court found it was not deliberate or in bad faith, but was reckless"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Clearly the evidence is of a high quality and is essential to the prosecution case on the charge of driving with excess breath alcohol.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offence is also viewed seriously in terms of the danger drink driving poses to road users... in the case of alleged drink driving of a serious kind, the public expects offenders to be brought to account for actions that endanger innocent road users.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There was also urgency in obtaining the breath or blood alcohol evidence as the level of alcohol was dissipating in Mr Round's bloodstream as time was passing.",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Appropriately weighted but outweighed by public interest",
+      "quote": "Weighing these relevant factors, by a fine margin I find that exclusion here would be not be proportionate to the impropriety... the public interest in holding drink driving offenders accountable only marginally tips the balance in favour of admitting the evidence in light of the appropriately weighted impropriety."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The need for an effective and credible justice system is of particular relevance in these cases... in the case of alleged drink driving of a serious kind, the public expects offenders to be brought to account for actions that endanger innocent road users. The need for an effective and credible justice system is of particular relevance in these cases."
+    },
+    "note": "Court emphasized this was a fine margin decision and that the effective justice factor will not always justify admission"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Leonard [2007] NZCA 452, (2007) 23 CRNZ 624",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, [2010] 3 NZLR 734",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Tararo v R [2010] NZSC 157, [2012] 1 NZLR 145",
+        "case_name": "Tararo v R",
+        "neutral_citation": "[2010] NZSC 157",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Pollard [2010] NZCA 294",
+        "case_name": "R v Pollard",
+        "neutral_citation": "[2010] NZCA 294",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Hawkes v R [2015] NZCA 49",
+        "case_name": "Hawkes v R",
+        "neutral_citation": "[2015] NZCA 49",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Missouri v McNeely 569 US 141 (2013)",
+        "case_name": "Missouri v McNeely",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Sanders [1994] 3 NZLR 3450 (CA)",
+        "case_name": "R v Sanders",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Seven Seas Publishing Pty Ltd v Sullivan [1968] NZLR 663 (SC)",
+        "case_name": "Seven Seas Publishing Pty Ltd v Sullivan",
+        "neutral_citation": null,
+        "court": "other",
+        "year": 1968
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350 (CA)",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Yeung v R [2010] NZCA 605",
+        "case_name": "Yeung v R",
+        "neutral_citation": "[2010] NZCA 605",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73, [2018] 2 NZLR 1",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Robson v Hallett [1967] 2 QB 939",
+        "case_name": "Robson v Hallett",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1967
+      },
+      {
+        "verbatim": "Transport Ministry v Payn [1977] 2 NZLR 50 (CA)",
+        "case_name": "Transport Ministry v Payn",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1977
+      }
+    ],
+    "precedent_application": "Court applied Tararo on implied licence to enter property; Pollard on breach of implied licence when physically manipulating garage door; Hawkes on strict construction of s 8 Search and Surveillance Act; Hamed on s 21 NZBORA protection of privacy. Court distinguished Missouri v McNeely as inapplicable given different constitutional and legislative frameworks.",
+    "specific_reasoning": "Court found implied licence revoked when officers pried garage door open, relying on Pollard. Applied Tararo principle that police have no greater implied licence than ordinary members of public. Used Hawkes to emphasize s 8 must be exercised within 'carefully prescribed statutory limits' requiring arrest before evidence gathering. Applied Hamed on fundamental nature of privacy rights in the home."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Breath screening test result",
+        "admissible": true,
+        "reason": "Although improperly obtained through unlawful entry and breach of s 21 NZBORA, exclusion not proportionate to impropriety under s 30 balancing exercise",
+        "quote": "The evidence was improperly obtained through an unlawful entry of Mr Round's house, but exclusion of the evidence would not be proportionate to the impropriety."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved warrantless entry into home under s 8 Search and Surveillance Act 2012 based on dissipation of blood alcohol evidence. Court found entry unlawful because officers engaged in evidence gathering (breath screening test) before effecting arrest, contrary to strict requirements of s 8. Court also found officers breached implied licence by prying garage door open. Despite finding serious breach of fundamental privacy rights in the home, court admitted evidence by narrow margin based on public interest in prosecuting drink driving.",
+    "reasoning_summary": "Court found police entry unlawful on two grounds: (1) breach of implied licence when prying garage door open, and (2) failure to arrest immediately upon entry under s 8, instead engaging in evidence gathering first. Entry constituted unreasonable search breaching s 21 NZBORA. However, applying s 30 balancing test, court found exclusion not proportionate despite serious breach of fundamental privacy rights. Decision turned on high quality of evidence, seriousness of drink driving endangering public, urgency of obtaining evidence before dissipation, and need for effective justice system. Court emphasized decision was by fine margin and that effective justice factor will not always justify admission."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed s 30 analysis. Court explicitly addressed impropriety finding, multiple s 30(3) factors, and proportionality balancing. Judge emphasized decision was by 'fine margin' and that effective justice consideration will not always justify admission. All key quotes extracted verbatim from judgment.",
+    "processed_date": "2026-07-30T16:48:19.440372",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.86,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:48:19.441202",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 4654,
+          "end_position": 4657,
+          "parsed_value": 2.0,
+          "context": "this pre-trial ruling.\n[2]\nAdditionally, he faces >>>two<<< charges of failing to stop, two charges of carele"
+        },
+        {
+          "text": "two",
+          "start_position": 4686,
+          "end_position": 4689,
+          "parsed_value": 2.0,
+          "context": "ionally, he faces two charges of failing to stop, >>>two<<< charges of careless driving and one charge of\nref"
+        },
+        {
+          "text": "one",
+          "start_position": 4722,
+          "end_position": 4725,
+          "parsed_value": 1.0,
+          "context": "ling to stop, two charges of careless driving and >>>one<<< charge of\nrefusing to accompany an enforcement of"
+        },
+        {
+          "text": "One",
+          "start_position": 5841,
+          "end_position": 5844,
+          "parsed_value": 1.0,
+          "context": " the outside\nof the house to investigate further. >>>One<<< of the officers knocked on the bedroom window whi"
+        },
+        {
+          "text": "One",
+          "start_position": 6174,
+          "end_position": 6177,
+          "parsed_value": 1.0,
+          "context": " citing s 8 Search and Surveillance Act 2012.\n[6]\n>>>One<<< of the officers pulled the garage door slightly a"
+        },
+        {
+          "text": "One",
+          "start_position": 6508,
+          "end_position": 6511,
+          "parsed_value": 1.0,
+          "context": "Round by calling out to him,\nwithout success.\n[7]\n>>>One<<< of the officers then found a spare house key outs"
+        },
+        {
+          "text": "one",
+          "start_position": 6668,
+          "end_position": 6671,
+          "parsed_value": 1.0,
+          "context": "he house. They entered the living room finding no >>>one<<<. Moving through the house, they found\nMr Round in"
+        },
+        {
+          "text": "One",
+          "start_position": 6789,
+          "end_position": 6792,
+          "parsed_value": 1.0,
+          "context": "the door closed, lying in his bed in his pyjamas. >>>One<<< of the officers\ninformed Mr Round he was required"
+        },
+        {
+          "text": "one",
+          "start_position": 11608,
+          "end_position": 11611,
+          "parsed_value": 1.0,
+          "context": "he admissibility of evidence that is important\nto >>>one<<< of the parties and that the proposed grounds of a"
+        },
+        {
+          "text": "one",
+          "start_position": 13786,
+          "end_position": 13789,
+          "parsed_value": 1.0,
+          "context": "s 8(2)(a). As she\npoints out, that offence is not >>>one<<< for which a person may be arrested without warran"
+        },
+        {
+          "text": "two",
+          "start_position": 22415,
+          "end_position": 22418,
+          "parsed_value": 2.0,
+          "context": "had witnessed and followed a vehicle that had hit >>>two<<< vehicles, the driver failing to stop both times.\n"
+        },
+        {
+          "text": "three",
+          "start_position": 22704,
+          "end_position": 22709,
+          "parsed_value": 3.0,
+          "context": "nable grounds\nto suspect the driver had committed >>>three<<< imprisonable offences for which he may have been "
+        },
+        {
+          "text": "two",
+          "start_position": 22785,
+          "end_position": 22788,
+          "parsed_value": 2.0,
+          "context": " which he may have been arrested\nwithout warrant: >>>two<<< of failing to stop and one of driving with excess"
+        },
+        {
+          "text": "one",
+          "start_position": 22812,
+          "end_position": 22815,
+          "parsed_value": 1.0,
+          "context": "ested\nwithout warrant: two of failing to stop and >>>one<<< of driving with excess breath or blood alcohol.\n["
+        },
+        {
+          "text": "two",
+          "start_position": 30457,
+          "end_position": 30460,
+          "parsed_value": 2.0,
+          "context": "f the public who\nhad witnessed the driver hitting >>>two<<< vehicles and failing to stop both times. That per"
+        },
+        {
+          "text": "one",
+          "start_position": 32448,
+          "end_position": 32451,
+          "parsed_value": 1.0,
+          "context": "ver's body. While the\nofficers gave evidence that >>>one<<< of the reasons for entry was the belief that the "
+        },
+        {
+          "text": "one",
+          "start_position": 33110,
+          "end_position": 33113,
+          "parsed_value": 1.0,
+          "context": "ered if entry was not effected immediately.\nWhile >>>one<<< available reading of the words “destroyed, concea"
+        },
+        {
+          "text": "one",
+          "start_position": 39145,
+          "end_position": 39148,
+          "parsed_value": 1.0,
+          "context": "respass and unreasonable search in the privacy of >>>one<<<'s own home is one of the most\nfundamental in our "
+        },
+        {
+          "text": "one",
+          "start_position": 39163,
+          "end_position": 39166,
+          "parsed_value": 1.0,
+          "context": "onable search in the privacy of one's own home is >>>one<<< of the most\nfundamental in our society. The breac"
+        },
+        {
+          "text": "one",
+          "start_position": 39279,
+          "end_position": 39282,
+          "parsed_value": 1.0,
+          "context": "e seen as serious given the sanctity of sanctuary\n>>>one<<< expects in their own home, especially from agents"
+        },
+        {
+          "text": "Seven",
+          "start_position": 42417,
+          "end_position": 42422,
+          "parsed_value": 7.0,
+          "context": "s\n1\nR v Sanders [1994] 3 NZLR 3450 (CA) at 461.\n2\n>>>Seven<<< Seas Publishing Pty Ltd v Sullivan [1968] NZLR 66"
+        },
+        {
+          "text": "Seven",
+          "start_position": 44125,
+          "end_position": 44130,
+          "parsed_value": 7.0,
+          "context": "3, at 354—355.\n27\nSanders, above n 1, at 461; and >>>Seven<<< Seas Publishing, above n 2, at 666.\n28\nSee Laugal"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

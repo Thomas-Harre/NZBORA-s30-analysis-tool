@@ -1,0 +1,443 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Alsford",
+    "year": 2015,
+    "citation": "[2015] NZCA 628",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Ellen France P, French J, Winkelmann J",
+    "counsel_prosecution": "G A Kelly; Crown Law Office, Wellington",
+    "counsel_defence": "J H M Eaton QC and H C Coutts"
+  },
+  "charges_context": {
+    "nature_of_charges": "Four counts of cultivating cannabis, one count of possession of cannabis for sale, two counts of supplying cannabis and one count of permitting premises to be used for the cultivation of cannabis",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "dismissed",
+    "note": "Crown appeal against District Court Judge's determination that applications for production order and search warrants were invalid and evidence inadmissible. French J dissented and would have allowed the appeal."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Cannabis plants, cannabis head and leaf, cultivation equipment, cash, fingerprints on cultivation items",
+    "evidence_categories": [
+      "drugs_physical",
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure - privacy",
+        "quote": "given serious nature of defects and infringement of A's right to privacy, DC Judge did not consider the evidence should be admitted"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The right to privacy is fundamental"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Judge Neave concluded that the production order was invalid because the grounds for the issue of a lawful production order did not exist. The Judge said that if there was insufficient evidence for the production order to issue, the text messages from Mr Alsford's phone should not have been available. On this basis there was insufficient evidence for a search warrant, so the warrants were invalid.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Judge Neave noted that the right infringed, the right to privacy, was fundamental. The Judge emphasised there were 'serious defects' in the warrant application.",
+      "note": "The Court of Appeal agreed with this characterization"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_exclusion",
+      "quote": "The circumstances of the earlier breach. Of that he said: '... That too involved a breach of privacy and it was found that there had been a blatant trespass. While there was no suggestion of bad faith, the warrant eventually obtained was considered to be an attempt to shore up actions known to be illegal and in excess of authority. I doubt that this is behaviour which ought to be encouraged.'",
+      "note": "Judge Neave found no bad faith in the 2012 search but considered the earlier 2010 breach circumstances relevant. The 2010 breach was characterized as 'blatant' and involving 'gross trespass' with 'no urgency' and in 'blatant disregard' of rights."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the evidence was 'as good as it could possibly be'.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The likely term of imprisonment suggested this was medium to low range offending and the police themselves had not treated it as a high priority.",
+      "note": "The characterization as 'medium to low range' and not treated as 'high priority' suggests this factor did not weigh heavily in favour of admission"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There were other investigative techniques available.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "There was no alternative remedy",
+      "note": "The court found there was no alternative remedy available"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "no suggestion of danger",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "no... urgency",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Circumstances of earlier exclusion of 2010 evidence and pattern of police conduct",
+        "direction": "favours_exclusion",
+        "quote": "the circumstances of the earlier breach must be relevant to the nature of the impropriety. It is not a question of punishing the police but, rather, reflecting the importance of the right infringed and the seriousness of the infringement... While it is impossible to ignore the fact that this seems to be the second occasion on which the accused may well have got away with identical behaviour, equally, the Police are making the same mistakes over and again. There was no excuse for the lack of proper care being taken in the obtaining of the various orders."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious defects warranting exclusion; circumstances of earlier breach relevant to nature of impropriety",
+      "quote": "the circumstances of that breach must be relevant to the nature of the impropriety. It is not a question of punishing the police but, rather, reflecting the importance of the right infringed and the seriousness of the infringement."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "A credible system of justice is not one where the citizenry is expected to follow the law and face sanctions if they do not, but the police may ignore the law without consequence."
+    },
+    "note": "The Court of Appeal agreed with Judge Neave's conclusion that exclusion was proportionate to the impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Saggers [2009] NZCA 164",
+        "case_name": "R v Saggers",
+        "neutral_citation": "[2009] NZCA 164",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Bowman v R [2013] NZCA 459",
+        "case_name": "Bowman v R",
+        "neutral_citation": "[2013] NZCA 459",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Thompson [2001] 1 NZLR 129 (CA)",
+        "case_name": "R v Thompson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "R v Crowe [1996] 3 NZLR 415 (CA)",
+        "case_name": "R v Crowe",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1996
+      },
+      {
+        "verbatim": "R v Evans [1996] 1 SCR 8",
+        "case_name": "R v Evans",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1996
+      },
+      {
+        "verbatim": "Clark v R [2013] NZCA 143, (2013) 26 CRNZ 214",
+        "case_name": "Clark v R",
+        "neutral_citation": "[2013] NZCA 143",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Fenemor v R [2011] NZSC 127, [2012] 1 NZLR 298",
+        "case_name": "Fenemor v R",
+        "neutral_citation": "[2011] NZSC 127",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Kokesch [1990] 3 SCR 3",
+        "case_name": "R v Kokesch",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1990
+      },
+      {
+        "verbatim": "R v Grant [1993] 3 SCR 223",
+        "case_name": "R v Grant",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Ngan [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "R v Ngan",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      }
+    ],
+    "precedent_application": "The Court applied Saggers regarding the use of previously excluded evidence in warrant applications, finding that such evidence should not have been included without providing the issuing officer with the earlier exclusion decision. The Court distinguished Bowman where high electricity usage combined with Crimestoppers information justified a warrant. Canadian authorities (Evans, Kokesch, Grant) were considered regarding the treatment of tainted evidence in warrant applications. The Court also considered Clark and Fenemor regarding the potential admissibility of previously excluded evidence as propensity evidence.",
+    "specific_reasoning": "The Court held that the circumstances of the earlier illegality were 'in themselves a blatant abuse of process' and that evidence obtained as a result of the earlier unlawful search should not have been included in the production order application. Following the approach in Crowe, the Court excluded the tainted information and determined whether the warrant could have been authorized on the remaining evidence. The Court found it could not. The Court distinguished this case from Bowman because the electricity consumption information here lacked probative value."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All evidence obtained from 19 December 2012 searches",
+        "admissible": false,
+        "reason": "Search warrants were invalid due to insufficient grounds for production order when previously excluded evidence was properly excised. Exclusion was proportionate to the impropriety under s 30 of the Evidence Act.",
+        "quote": "In my view, the Judge was right to conclude exclusion was a proportionate response to the impropriety."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a second search of premises where an earlier 2010 search had been ruled unlawful and evidence excluded. The 2012 investigation began independently with a Crimestoppers call, but police relied on the previously excluded evidence in their production order application. The case raised important questions about whether and how previously excluded evidence can be used in subsequent warrant applications. French J dissented, finding the defect relatively minor and that the evidence should have been admitted. Winkelmann J wrote separately to outline broader policy issues requiring future consideration.",
+    "reasoning_summary": "The majority (Ellen France P and Winkelmann J) held that the previously excluded evidence from the 2010 search should not have been included in the 2012 production order application, particularly given the blatant nature of the earlier abuse of process. When that tainted evidence was excised, the remaining information (Crimestoppers call and electricity consumption data) was insufficient to justify the production order. Without the production order, the text messages were unavailable, and without those messages there was insufficient basis for the search warrants. The warrants were therefore invalid. Under s 30, exclusion was proportionate given: the fundamental nature of the privacy right; the serious defects in the applications; the pattern of police mistakes; the medium-to-low range offending; availability of other investigative techniques; and the need for a credible justice system where police follow the law. French J dissented, finding the defect minor and that the 2012 matter arose independently of the earlier illegality, so the evidence should be admitted."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a split decision with French J dissenting. The extraction reflects the majority reasoning. The case involved complex issues about use of previously excluded evidence in warrant applications, which the Court noted did not need to be finally resolved but which will require future consideration. The s 30 analysis was conducted by the District Court Judge and affirmed by the Court of Appeal majority.",
+    "processed_date": "2026-07-30T14:07:41.823168",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 1.0,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:07:41.824307",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2026,
+          "end_position": 2029,
+          "parsed_value": 1.0,
+          "context": "included in production order and should be put to >>>one<<< side; circumstances of earlier illegality were in"
+        },
+        {
+          "text": "two",
+          "start_position": 6127,
+          "end_position": 6130,
+          "parsed_value": 2.0,
+          "context": "Street. 1 Mr Alsford or his interests owned these >>>two<<<\n\nR v Alsford, [2015] NZCA 628 (2015)\n2015 WL 9855"
+        },
+        {
+          "text": "two",
+          "start_position": 8445,
+          "end_position": 8448,
+          "parsed_value": 2.0,
+          "context": "vate cannabis. His home address is described as a >>>two<<<-storey, weatherboard\nconstructed house in which G"
+        },
+        {
+          "text": "two",
+          "start_position": 8559,
+          "end_position": 8562,
+          "parsed_value": 2.0,
+          "context": " with his female partner (name unknown) and their >>>two<<<\nchildren aged around eight and 10 years old.\nThe "
+        },
+        {
+          "text": "eight",
+          "start_position": 8584,
+          "end_position": 8589,
+          "parsed_value": 8.0,
+          "context": "(name unknown) and their two\nchildren aged around >>>eight<<< and 10 years old.\nThe property contains no dogs a"
+        },
+        {
+          "text": "six",
+          "start_position": 9080,
+          "end_position": 9083,
+          "parsed_value": 6.0,
+          "context": " is described as a white male, early to mid-40s, [>>>six<<<\n\nR v Alsford, [2015] NZCA 628 (2015)\n2015 WL 9855"
+        },
+        {
+          "text": "two",
+          "start_position": 9858,
+          "end_position": 9861,
+          "parsed_value": 2.0,
+          "context": "scription of the\nCrimestoppers informant and that >>>two<<< vehicles parked at this address were registered i"
+        },
+        {
+          "text": "two",
+          "start_position": 10902,
+          "end_position": 10905,
+          "parsed_value": 2.0,
+          "context": "rch;\n•\ninformation about power consumption at the >>>two<<< addresses; and\n•\nconfirmation the police did not "
+        },
+        {
+          "text": "two",
+          "start_position": 11252,
+          "end_position": 11255,
+          "parsed_value": 2.0,
+          "context": "anonymous letter, which stated:\n“Greg ALSFORD has >>>two<<< houses. He lives mostly at his house in Pannell A"
+        },
+        {
+          "text": "Fifty",
+          "start_position": 12213,
+          "end_position": 12218,
+          "parsed_value": 50.0,
+          "context": " with chemicals and fertilisers was also located.\n>>>Fifty<<< snap-lock bags each containing one ounce of canna"
+        },
+        {
+          "text": "one",
+          "start_position": 12250,
+          "end_position": 12253,
+          "parsed_value": 1.0,
+          "context": "lso located.\nFifty snap-lock bags each containing >>>one<<< ounce of cannabis plant material were located alo"
+        },
+        {
+          "text": "four",
+          "start_position": 14374,
+          "end_position": 14378,
+          "parsed_value": 4.0,
+          "context": "usually be expected for a house of that size with >>>four<<< occupants, corroborating\nthe informant's informat"
+        },
+        {
+          "text": "three",
+          "start_position": 16542,
+          "end_position": 16547,
+          "parsed_value": 3.0,
+          "context": "[27]\nAs I have noted, searches were undertaken at >>>three<<< addresses on 19 December 2012. In a smaller garag"
+        },
+        {
+          "text": "five",
+          "start_position": 16831,
+          "end_position": 16835,
+          "parsed_value": 5.0,
+          "context": "nursery. In a freezer\nin that garage police found >>>five<<< plastic shopping bags containing 1.190 kg of cann"
+        },
+        {
+          "text": "four",
+          "start_position": 22919,
+          "end_position": 22923,
+          "parsed_value": 4.0,
+          "context": "epted in evidence before Judge Neave that for the >>>four<<< months in 2012 for\nwhich information was availabl"
+        },
+        {
+          "text": "three",
+          "start_position": 23127,
+          "end_position": 23132,
+          "parsed_value": 3.0,
+          "context": "he national average figure adopted was based on a >>>three<<< bedroom home\nin which five persons were living. T"
+        },
+        {
+          "text": "five",
+          "start_position": 23155,
+          "end_position": 23159,
+          "parsed_value": 5.0,
+          "context": "dopted was based on a three bedroom home\nin which >>>five<<< persons were living. There was a lack of clarity "
+        },
+        {
+          "text": "two",
+          "start_position": 27954,
+          "end_position": 27957,
+          "parsed_value": 2.0,
+          "context": "emorandum of understanding was ever produced. The >>>two<<< requests\nto Contact and Meridian Energy, by contr"
+        },
+        {
+          "text": "two",
+          "start_position": 28990,
+          "end_position": 28993,
+          "parsed_value": 2.0,
+          "context": "e fact the earlier excluded evidence was now some >>>two<<< years old. 31\nHowever, he considered if there had"
+        },
+        {
+          "text": "One",
+          "start_position": 35413,
+          "end_position": 35416,
+          "parsed_value": 1.0,
+          "context": "igh gate, which was bolted and topped with nails. >>>One<<< of the officers climbed over the gate and\nunbolte"
+        },
+        {
+          "text": "one",
+          "start_position": 37323,
+          "end_position": 37326,
+          "parsed_value": 1.0,
+          "context": ". The tainted evidence should therefore be put\nto >>>one<<< side and not considered further. 52\n[76]\nIf the a"
+        },
+        {
+          "text": "one",
+          "start_position": 40564,
+          "end_position": 40567,
+          "parsed_value": 1.0,
+          "context": "od practices. A credible system of justice is not >>>one<<< where\nthe citizenry is expected to follow the law"
+        },
+        {
+          "text": "five",
+          "start_position": 44385,
+          "end_position": 44389,
+          "parsed_value": 5.0,
+          "context": "hat provided by the police\nin this case. Yet, the >>>five<<<-judge bench in Thompson had no hesitation in hold"
+        },
+        {
+          "text": "Four",
+          "start_position": 51388,
+          "end_position": 51392,
+          "parsed_value": 4.0,
+          "context": "vidence obtained\nfrom that search inadmissible.\n2\n>>>Four<<< counts of cultivating cannabis, one count of poss"
+        },
+        {
+          "text": "one",
+          "start_position": 51425,
+          "end_position": 51428,
+          "parsed_value": 1.0,
+          "context": "dmissible.\n2\nFour counts of cultivating cannabis, >>>one<<< count of possession of cannabis for sale, two cou"
+        },
+        {
+          "text": "two",
+          "start_position": 51471,
+          "end_position": 51474,
+          "parsed_value": 2.0,
+          "context": "is, one count of possession of cannabis for sale, >>>two<<< counts of supplying\ncannabis and one count of per"
+        },
+        {
+          "text": "one",
+          "start_position": 51508,
+          "end_position": 51511,
+          "parsed_value": 1.0,
+          "context": "is for sale, two counts of supplying\ncannabis and >>>one<<< count of permitting premises to be used for the c"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

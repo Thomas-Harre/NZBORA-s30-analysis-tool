@@ -1,0 +1,223 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Comins v R",
+    "year": 2013,
+    "citation": "[2013] NZCA 228",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Lang J (Randerson J, Rodney Hansen J concurring)",
+    "counsel_prosecution": "K A L Bicknell; Crown Law Office, Wellington",
+    "counsel_defence": "M B Meyrick"
+  },
+  "charges_context": {
+    "nature_of_charges": "Several charges relating to possession and/or supply of pseudoephedrine, methamphetamine and iodine",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "District Court Judge E M Thomas found the search lawful and reasonable and made an order under s 344A of the Crimes Act 1961 declaring evidence admissible. Court of Appeal reversed, finding search unlawful and unreasonable, and set aside the admissibility order."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical drug-related items found in searches: methamphetamine pipe, 22.6 grams of pseudoephedrine, electronic scales, residues of amphetamine and methamphetamine; text messages from cell phone; documents ('tick lists') from home search",
+    "evidence_categories": [
+      "drugs_physical",
+      "digital_electronic",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "It follows that the constable searched the backpack in breach of Mr Beet's right under s 21 of the New Zealand Bill of Rights Act 1990 to be free from unreasonable search and seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court of Appeal found the search of the backpack was both unlawful and unreasonable, constituting a breach of s 21 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Any evidence obtained as a result of the search was therefore improperly obtained in terms of s 30(5)(a) of the Evidence Act 2006.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "The court identified the s 21 breach but did not expressly discuss the importance of the right or seriousness of intrusion in the s 30 analysis"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "The court did not characterise the impropriety as deliberate, reckless, bad faith, inadvertent, etc."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "While safety concerns were central to the lawfulness analysis, the court did not engage this as a s 30(3) factor in the balancing exercise"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The Court stated it would ordinarily undertake the s 30(2)(b) balancing process but did not do so because the Crown accepted it would not seek to adduce evidence relating to the backpack search at trial, and the validity of subsequent search warrants was not determined by the District Court Judge and was left for future determination."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Noble [2006] 3 NZLR 551 (HC) at [35]",
+        "case_name": "R v Noble",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "Craig v Attorney-General (1986) 2 CRNZ 551 (HC) at 562",
+        "case_name": "Craig v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1986
+      },
+      {
+        "verbatim": "Everitt v Attorney-General [2002] 1 NZLR 82 (CA) at [72]",
+        "case_name": "Everitt v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      }
+    ],
+    "precedent_application": "The Court applied the common law principle from R v Noble that a police officer who arrests a person has a common law power to search that person and his or her immediate physical surroundings if the officer is satisfied this is necessary for a reason incidental to the arrest. The lawfulness depends on whether the reasons are objectively reasonable. Craig and Everitt were cited for the proposition that safety concerns may justify such a search where the officer has reason to believe the person is in possession of a weapon.",
+    "specific_reasoning": "The Court distinguished the facts from the safety justification cases, finding that the presence of another police officer, the cooperative nature of the arrestees, the absence of evidence of violent tendencies, and the fact that both occupants were outside the vehicle and away from the backpack meant that any risk was neutralised and the safety concerns were not objectively reasonable."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from backpack search (needle, syringe, gauze, filters)",
+        "admissible": false,
+        "reason": "Search was unlawful and unreasonable, breaching s 21 NZBORA; evidence improperly obtained under s 30(5)(a)",
+        "quote": "We consider the search of the backpack was both unlawful and unreasonable... Any evidence obtained as a result of the search was therefore improperly obtained in terms of s 30(5)(a) of the Evidence Act 2006."
+      }
+    ],
+    "case_level_disposition": "not_determined",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The Court of Appeal did not complete the s 30(2)(b) balancing exercise because the Crown conceded it would not seek to adduce the backpack evidence at trial. The only relevant evidence was pseudoephedrine found in a subsequent search warrant execution, the validity of which was not determined by the District Court and was left for future determination. The case turned on whether the officer's safety concerns were objectively reasonable to justify a common law search incidental to arrest.",
+    "reasoning_summary": "The Court of Appeal reversed the District Court's finding that the backpack search was lawful. While accepting the officer honestly held safety concerns, the Court found those concerns were not objectively reasonable given: (1) another officer was present; (2) the arrestees were cooperative with no history of violence; (3) both were outside the vehicle and away from the backpack when it was searched; and (4) the suspicious fact of sitting on the backpack did not naturally suggest it contained weapons. The search therefore breached s 21 NZBORA and was both unlawful and unreasonable. The Court did not complete the s 30 balancing exercise as the Crown would not adduce the backpack evidence, and left the validity of subsequent search warrants for future determination."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [
+      "outcome.proceeded_to_trial"
+    ],
+    "reviewer_notes": "The Court explicitly stated it would ordinarily undertake the s 30(2)(b) balancing process but did not do so in this case. The s 30(3) factors were not engaged because the balancing exercise was not completed. The case was remitted for potential further hearing on the validity of search warrants. The admissibility ruling relates only to the backpack search evidence; the ultimate admissibility of other evidence (from subsequent searches) was not determined.",
+    "processed_date": "2026-07-30T13:07:48.686075",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.57,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:07:48.686651",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 3466,
+          "end_position": 3469,
+          "parsed_value": 1.0,
+          "context": "hey executed search warrants issued in respect of >>>one<<< of her friend's vehicles that she was travelling "
+        },
+        {
+          "text": "two",
+          "start_position": 5575,
+          "end_position": 5578,
+          "parsed_value": 2.0,
+          "context": " © Thomson Reuters.\n3\nout of the vehicle carrying >>>two<<< bags. Constable Viljoen kept an eye on her, whils"
+        },
+        {
+          "text": "one",
+          "start_position": 6429,
+          "end_position": 6432,
+          "parsed_value": 1.0,
+          "context": "ng the s 18 search, the officers established that >>>one<<< of the bags that Ms Comins was carrying\nbelonged "
+        },
+        {
+          "text": "One",
+          "start_position": 10556,
+          "end_position": 10559,
+          "parsed_value": 1.0,
+          "context": "able in the particular circumstances of the case. >>>One<<< reason that\nmay justify a search is a concern tha"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

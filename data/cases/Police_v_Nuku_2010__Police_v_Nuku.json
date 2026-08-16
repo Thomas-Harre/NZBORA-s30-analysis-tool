@@ -1,0 +1,468 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Nuku",
+    "year": 2010,
+    "citation": "DC Porirua CRI-2009-091-2722, 1 April 2010",
+    "court": "NZDC",
+    "court_location": "Porirua",
+    "judge_name": "Judge J Johnston",
+    "counsel_prosecution": "P Kirsopp",
+    "counsel_defence": "P Foster"
+  },
+  "charges_context": {
+    "nature_of_charges": "Excess breath alcohol under s 56(1) Land Transport Act 1998",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "First instance District Court application to exclude evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result showing 646 micrograms of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay and to be informed of that right",
+        "quote": "I find the evidence relied on being the evidential breath test result was obtained in consequence of a breach of s 23(1)(b) Bill of Rights Act. Mr Nuku did not have his rights as set out in that Section conveyed to him in a way he could understand and use to make an informed choice."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Mr Nuku's rights pursuant to s 23(1)(b) afforded him no protection as they were not conveyed to him in a way he was able to understand"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I find the evidence relied on being the evidential breath test result was obtained in consequence of a breach of s 23(1)(b) Bill of Rights Act. Mr Nuku did not have his rights as set out in that Section conveyed to him in a way he could understand and use to make an informed choice.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The fact there may be limited options does not mean that the protected right is any less applicable in drink driving procedures. If so why give detained persons those rights. Why have Courts been watchful to see that such rights are properly observed.",
+      "note": "Court extensively discussed the importance of s 23(1)(b) rights, citing purposes from Butler & Butler commentary including allowing informed decisions, ensuring knowledge of rights, and independent representation"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "There was no suggestion that Constable Southon acted improperly or in bad faith. He was simply unsure what to do at that time.",
+      "note": "Court found officer acted civilly but should have taken more care"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "While the evidence is reliable and pivotal, and there was urgency in obtaining it the evidential breath test result should not be admitted as evidence.",
+      "note": "Court acknowledged evidence was reliable and pivotal but still excluded it"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As for the seriousness of the crime, Mr Nuku was noticed as he was driving on a dark night without his lights on. There was no other identified driving fault such as speeding, weaving across the road, or hitting any item or person. It is his third offence for drink driving. However the two previous convictions were in 1988 and 1997.",
+      "note": "Court noted it was third offence but previous convictions were 12 and 22 years earlier, and no dangerous driving observed beyond lights being off"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Constable Southon wrote a name of a person he thought Mr Nuku may have been drinking with that evening. Constable Southon was not asked who that person was or how the Constable came up with the name, or whether that person, from knowing Mr Nuku could have assisted with communication. Likewise when the Constable had seen a number on Mr Nuku's cellphone and asked him whether it was his lawyer's number, the Constable could have considered asking Mr Nuku if he (the Constable) could ring that number and speak with someone who may have been able to assist with communication.",
+      "note": "Court identified alternative techniques that could have been used to facilitate communication"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "While the evidence is reliable and pivotal, and there was urgency in obtaining it the evidential breath test result should not be admitted as evidence.",
+      "note": "Court acknowledged urgency but still excluded evidence"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Absence of police guidelines for dealing with deaf suspects",
+        "direction": "favours_exclusion",
+        "quote": "In oral submissions, the prosecutor stated that the police had no guidelines for the situation Constable Southon confronted."
+      },
+      {
+        "description": "Availability of NZ Sign Language interpreters and official status of NZ Sign Language",
+        "direction": "favours_exclusion",
+        "quote": "As NZ Sign Language is an official language of New Zealand (New Zealand Sign Language Act 2006) perhaps the police should have among its own staff, some officers who are competent in NZ Sign. Alternatively it should have access to interpreters in NZ Sign."
+      },
+      {
+        "description": "Existence of police manual guidelines for suspects with disabilities",
+        "direction": "favours_exclusion",
+        "quote": "As for guidelines, in R v Samuelu 2003-2005 21 CRNZ 902 at 917 Frater J referred to the Manual for the New Zealand Police CIB Training Programme [September 2003 at p 61] Suspects with Disabilities: 'You must be satisfied that full communication is possible with a person. Suspects who are deaf or blind, have impaired hearing or vision, are illiterate or mentally impaired require special consideration.'"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant weight given to the complete failure to convey rights in an understandable manner to a deaf mute person",
+      "quote": "I find that while the evidence is reliable and pivotal, and there was urgency in obtaining it the evidential breath test result should not be admitted as evidence. The same applies to Mr Nuku's apparent admission that he had consumed three bottles of Jim Beam that evidence being neither reliable or crucial if the breath test result were allowed. I find the exclusion is proportionate to the impropriety."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "An effective and credible system of justice requires persons with disabilities to enjoy as far as practicable and, to a greater extent than was afforded to Mr Nuku, rights set out in the Bill of Rights Act. As Frater J said in R v Samuelu (above) at para [135]: 'The public has a sense of fair play. They do not want a conviction at any price.'"
+    },
+    "note": "Court explicitly balanced factors and found exclusion proportionate despite reliability and urgency"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Macklin v Police 4 CRNZ 563",
+        "case_name": "Macklin v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": null
+      },
+      {
+        "verbatim": "R v Mallinson 7 CRNZ 707",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": null
+      },
+      {
+        "verbatim": "R v Dobler 8 CRNZ 3",
+        "case_name": "R v Dobler",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      },
+      {
+        "verbatim": "NZ Police v Aveyard Wellington District Court CRI-2008-085-006302, 27 April 2009, Broadmore DCJ",
+        "case_name": "Police v Aveyard",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Te Kira [1993] 3 NZLR 257",
+        "case_name": "R v Te Kira",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Ministry of Transport v Noort; Police v Curran [1992] 3 NZLR 260",
+        "case_name": "Ministry of Transport v Noort; Police v Curran",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "Police v Kohler [1993] 3 NZLR 129",
+        "case_name": "Police v Kohler",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Samuelu 2003-2005 21 CRNZ 902",
+        "case_name": "R v Samuelu",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": null
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      }
+    ],
+    "precedent_application": "Court applied Macklin v Police extensively as directly analogous case involving police interrogation of severely deaf person. Applied Mallinson for principle that rights must be 'brought home' to accused and that more than vague acknowledgement required where disability affects comprehension. Applied Kohler for principle that s 23(1)(b) violations in drink driving context warrant exclusion. Applied Samuelu for police manual guidelines on suspects with disabilities.",
+    "specific_reasoning": "Court found Macklin particularly relevant as it established that objective assessment of communication is required when dealing with deaf suspects, and that general questions should be asked to test comprehension. Court adopted Mallinson's principle that the crucial question is whether rights were brought home to the person, not whether police were justified in assuming understanding. Court cited Kohler to reject inevitable discovery reasoning in breath testing context."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": false,
+        "reason": "Obtained in consequence of breach of s 23(1)(b) NZBORA; exclusion proportionate to impropriety",
+        "quote": "I find the evidence relied on being the evidential breath test result was obtained in consequence of a breach of s 23(1)(b) Bill of Rights Act. Mr Nuku did not have his rights as set out in that Section conveyed to him in a way he could understand and use to make an informed choice."
+      },
+      {
+        "evidence_category": "Admission regarding consumption of three bottles of Jim Beam",
+        "admissible": false,
+        "reason": "Neither reliable nor crucial if breath test excluded",
+        "quote": "The same applies to Mr Nuku's apparent admission that he had consumed three bottles of Jim Beam that evidence being neither reliable or crucial if the breath test result were allowed."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved deaf mute defendant with reading age of average five year old. Expert evidence from deaf advocate established defendant could not lip read effectively or comprehend written rights. Officer used gestures, writing, and lip reading attempts but made no objective assessment of comprehension. Court emphasized official status of NZ Sign Language and need for police to have access to interpreters. Case highlights intersection of disability rights and criminal procedure rights.",
+    "reasoning_summary": "Court found s 23(1)(b) breach where deaf mute defendant with limited literacy was shown written rights and officer attempted lip reading without objectively assessing comprehension. Despite evidence being reliable, pivotal and urgently needed, and officer acting in good faith, court excluded evidence finding exclusion proportionate. Court emphasized that effective and credible justice system requires persons with disabilities to enjoy NZBORA rights, and that limited options in drink driving procedures do not diminish applicability of those rights. Charge dismissed."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very thorough judgment with clear findings on all key issues. Court engaged extensively with s 30(3) factors and proportionality balancing. Expert evidence on deaf communication was central to findings. Court's discussion of effective and credible justice system was explicit and well-developed.",
+    "processed_date": "2026-07-30T12:05:54.158846",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.94,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[2].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Porirua CRI-2009-091-2722, 1 April 2010'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:05:54.159440",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 7158,
+          "end_position": 7161,
+          "parsed_value": 1.0,
+          "context": "you wish to undergo a blood test you must request >>>one<<< within 10 minutes.\n5.\nIf you in fact undergo a bl"
+        },
+        {
+          "text": "one",
+          "start_position": 8642,
+          "end_position": 8645,
+          "parsed_value": 1.0,
+          "context": " to side and he took that to mean he did not want >>>one<<<.\nHe described Mr Nuku's demeanour to be “very coo"
+        },
+        {
+          "text": "three",
+          "start_position": 9610,
+          "end_position": 9615,
+          "parsed_value": 3.0,
+          "context": "by the Constable which was that\nMr Nuku had drunk >>>three<<<, 300ml bottles of Jim Beam.\n[24]\nWhen asked why h"
+        },
+        {
+          "text": "two",
+          "start_position": 9969,
+          "end_position": 9972,
+          "parsed_value": 2.0,
+          "context": "\n[25]\nThe Constable accepted he gave Mr Nuku only >>>two<<< minutes to read the Advice of Positive Evidential"
+        },
+        {
+          "text": "one",
+          "start_position": 11650,
+          "end_position": 11653,
+          "parsed_value": 1.0,
+          "context": "e said he did want a lawyer and wanted to talk to >>>one<<< without\nthe police present. He said he was wrong "
+        },
+        {
+          "text": "one",
+          "start_position": 11770,
+          "end_position": 11773,
+          "parsed_value": 1.0,
+          "context": "ade a mistake when he signed that he did\nnot want >>>one<<<.\n[30]\nAs to whether or not he wanted a blood test"
+        },
+        {
+          "text": "one",
+          "start_position": 11850,
+          "end_position": 11853,
+          "parsed_value": 1.0,
+          "context": " he wanted a blood test, Mr Nuku said he did want >>>one<<<. When it was put to him that\nthe blood test resul"
+        },
+        {
+          "text": "three",
+          "start_position": 12048,
+          "end_position": 12053,
+          "parsed_value": 3.0,
+          "context": "rocess that information. He said he did not drink >>>three<<< bottles of Jim Beam but three glasses.\nKaren Poin"
+        },
+        {
+          "text": "three",
+          "start_position": 12078,
+          "end_position": 12083,
+          "parsed_value": 3.0,
+          "context": "id he did not drink three bottles of Jim Beam but >>>three<<< glasses.\nKaren Pointon's Evidence\n\nPolice v Nuku,"
+        },
+        {
+          "text": "two",
+          "start_position": 13290,
+          "end_position": 13293,
+          "parsed_value": 2.0,
+          "context": " have found it confusing trying to respond to the >>>two<<< visual demands, observing\nlips and reading a form"
+        },
+        {
+          "text": "five",
+          "start_position": 14468,
+          "end_position": 14472,
+          "parsed_value": 5.0,
+          "context": "Mr Nuku's reading age would be that of an average >>>five<<< year old. Reading and\ncomprehending for him would"
+        },
+        {
+          "text": "two",
+          "start_position": 14554,
+          "end_position": 14557,
+          "parsed_value": 2.0,
+          "context": "ding for him would be a very slow process. In the >>>two<<< minutes he was given he would not\nhave understood"
+        },
+        {
+          "text": "one",
+          "start_position": 18384,
+          "end_position": 18387,
+          "parsed_value": 1.0,
+          "context": " arrested person are jeopardised, not prejudicing >>>one<<<'s\nlegal position by words or conduct without the "
+        },
+        {
+          "text": "two",
+          "start_position": 19512,
+          "end_position": 19515,
+          "parsed_value": 2.0,
+          "context": "\n•\nThe defendant has been through this process on >>>two<<< previous occasions, it is conceded\none of these o"
+        },
+        {
+          "text": "one",
+          "start_position": 19551,
+          "end_position": 19554,
+          "parsed_value": 1.0,
+          "context": "process on two previous occasions, it is conceded\n>>>one<<< of these occasions was prior to the Bill of Right"
+        },
+        {
+          "text": "seven",
+          "start_position": 19679,
+          "end_position": 19684,
+          "parsed_value": 7.0,
+          "context": "mant also\npoints out the second occasion was some >>>seven<<< years after the implementation of the Bill\nof Rig"
+        },
+        {
+          "text": "one",
+          "start_position": 21595,
+          "end_position": 21598,
+          "parsed_value": 1.0,
+          "context": "t bring to the\nConstable's attention the need for >>>one<<<.\n\nPolice v Nuku, DC Porirua CRI-2009-091-2722, 1 "
+        },
+        {
+          "text": "one",
+          "start_position": 22076,
+          "end_position": 22079,
+          "parsed_value": 1.0,
+          "context": " have a blood test and the consequences of having >>>one<<<, it\nwas submitted that what Constable Southon did"
+        },
+        {
+          "text": "one",
+          "start_position": 23514,
+          "end_position": 23517,
+          "parsed_value": 1.0,
+          "context": "n opportunity for legal advice before prejudicing >>>one<<<'s legal position by\nwords “or conduct” (emphasis "
+        },
+        {
+          "text": "five",
+          "start_position": 24590,
+          "end_position": 24594,
+          "parsed_value": 5.0,
+          "context": "nd comprehend. He\nhad a reading age of an average >>>five<<< year old. As demonstrated in Court he could hardl"
+        },
+        {
+          "text": "two",
+          "start_position": 27011,
+          "end_position": 27014,
+          "parsed_value": 2.0,
+          "context": "itive Evidential\nBreath Test which he had had for >>>two<<< minutes in front of him to read. I find he would "
+        },
+        {
+          "text": "three",
+          "start_position": 28372,
+          "end_position": 28377,
+          "parsed_value": 3.0,
+          "context": " evidence that Mr Nuku\nhad indicated he had drunk >>>three<<< bottles of Jim Beam, and the Constable took that "
+        },
+        {
+          "text": "three",
+          "start_position": 28435,
+          "end_position": 28440,
+          "parsed_value": 3.0,
+          "context": " of Jim Beam, and the Constable took that to mean >>>three<<< 300ml\nbottles. Mr Nuku in evidence stated he had "
+        },
+        {
+          "text": "three",
+          "start_position": 28496,
+          "end_position": 28501,
+          "parsed_value": 3.0,
+          "context": "\nbottles. Mr Nuku in evidence stated he had drunk >>>three<<< glasses.\n[73]\nApart from underlining or drawing a"
+        },
+        {
+          "text": "two",
+          "start_position": 29036,
+          "end_position": 29039,
+          "parsed_value": 2.0,
+          "context": "\nthe EBA process it was accepted that Mr Nuku had >>>two<<< previous convictions for drink driving. On 22\nSep"
+        },
+        {
+          "text": "one",
+          "start_position": 35101,
+          "end_position": 35104,
+          "parsed_value": 1.0,
+          "context": "the moment he or she is\nin jeopardy. Knowledge of >>>one<<<'s rights and obligations under the law is crucial"
+        },
+        {
+          "text": "one",
+          "start_position": 37518,
+          "end_position": 37521,
+          "parsed_value": 1.0,
+          "context": "blood test. It\nmight not have benefitted him, but >>>one<<< cannot be certain.”\n[84]\nThe conviction for exces"
+        },
+        {
+          "text": "two",
+          "start_position": 38936,
+          "end_position": 38939,
+          "parsed_value": 2.0,
+          "context": " you to interview a suspect with a disability has >>>two<<< roles:\n•\nTo help you and the suspect to communica"
+        },
+        {
+          "text": "two",
+          "start_position": 41122,
+          "end_position": 41125,
+          "parsed_value": 2.0,
+          "context": " his third offence for drink driving. However the >>>two<<< previous convictions were in 1988 and 1997.\nWhile"
+        },
+        {
+          "text": "three",
+          "start_position": 41912,
+          "end_position": 41917,
+          "parsed_value": 3.0,
+          "context": "Mr Nuku's apparent admission\nthat he had consumed >>>three<<< bottles of Jim Beam that evidence being neither r"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

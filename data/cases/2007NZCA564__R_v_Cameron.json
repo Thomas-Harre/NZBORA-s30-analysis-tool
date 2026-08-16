@@ -1,0 +1,398 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Cameron",
+    "year": 2007,
+    "citation": "[2007] NZCA 564",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Ellen France J, John Hansen J, Heath J",
+    "counsel_prosecution": "S B Manning, Crown Solicitor, Gisborne",
+    "counsel_defence": "D J Sharp, Burnard Bull & Co, Gisborne"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder of Balwinder Singh",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from High Court admissibility ruling; statements to undercover officer and video-taped interview admitted, statements at police station excluded"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Statements made to undercover police officer (scenario evidence), statements made at police station, and video-taped interview",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(3)",
+        "description": "Right to be brought before court at earliest opportunity - breach on Saturday 28 October",
+        "quote": "In terms of the questioning at the police station, Venning J found that on Saturday 28 October there had been a breach of the appellant's right to be brought before the court at the earliest opportunity in terms of s 23(3) of the New Zealand Bill of Rights Act 1990."
+      },
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to be advised of right to a lawyer when questioning changed to murder inquiry",
+        "quote": "Next, the Judge said there was a breach of the appellant's right to be advised of his right to a lawyer in terms of s 23(1)(b) of the Bill of Rights when the Detective said that he wanted to speak to the appellant about Mr Singh and that he was 'still under caution'."
+      },
+      {
+        "provision": "s 23",
+        "description": "Right to silence breached on Sunday morning when Detective sought to re-interview after lawyer said appellant did not wish to speak",
+        "quote": "Venning J would also have been prepared to find that the appellant's right to silence was breached on the Sunday morning by Detective Wilkie seeking to re-interview him after Mr Sceats had told the Detective that the appellant did not wish to speak to the police."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breaches of s 23(3) and s 23(1)(b) found by High Court; Court of Appeal affirmed these findings in relation to statements at police station but found no causative link to video-taped interview"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Having decided that there were breaches of s 23 of the Bill of Rights, the Judge then turned to the effect of those breaches on the admissibility of the question and answer statements taken on 28 October and the record of the exchanges between the appellant and the detectives on the next morning. The Judge applied s 30 of the Evidence Act (improperly obtained evidence).",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "In terms of the factors set out in s 30(3), Venning J described the right of a person arrested to be brought as soon as possible before a court as lying close to 'the heart' of a free and democratic society but the seriousness of the breach as moderate (at [56]). The right to be given a caution was seen as fundamental, but, again, the breach moderate (at [56]).",
+      "note": "High Court found rights fundamental but breaches moderate in seriousness"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "As to whether the impropriety was deliberate, reckless or in bad faith, the Judge accepted that the detectives were not acting in bad faith rather, they considered it was a valid investigatory technique to hold the appellant at the station. Venning J said that it was however a deliberate breach of the right. His Honour continued at [56]: 'The reference to the earlier caution was not an attempt to defeat the [appellant's] rights, it was simply an ill-considered shortcut. Again, I accept the attempt to continue to re-interview on the Sunday morning was not done in bad faith. Detective Wilkie considered that as he had not made an agreement with Mr Sceats he was entitled to do so.'",
+      "note": "Deliberate but not in bad faith; described as 'ill-considered shortcut'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Judge then dealt with the nature and quality of the improperly obtained evidence (s 30(3)(c)). As to the evidence of discussions on the Sunday, the Judge saw those as having little probative value. The evidence on the Saturday was of more value but again, the Judge said, consisted largely of denials by the appellant. Overall, this evidence was seen as 'generally' of limited value to the prosecution (at [56]).",
+      "note": "Evidence of limited probative value to prosecution"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In terms of the remaining factors in s 30, Venning J noted: that the appellant was charged with murder, the most serious offence",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "this was not a case where other investigatory techniques were available or applicable",
+      "note": "High Court found no other techniques available; Court of Appeal rejected appellant's argument that scenario technique should only be used as last resort"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "there were no remedies apart from the exclusion of the evidence to adequately provide redress",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "the impropriety was not necessary to avoid any danger to the police or others",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "it could not be said there was any urgency",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "High Court excluded statements at police station after balancing exercise; Court of Appeal did not revisit this balance as it was not challenged"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Tofilau v The Queen (2007) 238 ALR 650 at [219] (HCA)",
+        "case_name": "Tofilau v The Queen",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Tofilau (2003) 13 VR 1 at [34] (VSC)",
+        "case_name": "R v Tofilau",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2003
+      },
+      {
+        "verbatim": "R v Christou [1992] 4 All ER 559 (CA)",
+        "case_name": "R v Christou",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Greenaway [1995] 1 NZLR 204 (CA)",
+        "case_name": "R v Greenaway",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Rogers [2006] 2 NZLR 156 (CA)",
+        "case_name": "R v Rogers",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Meyers (1985) 1 CRNZ 656",
+        "case_name": "R v Meyers",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1985
+      },
+      {
+        "verbatim": "Deokinanan v R [1969] 1 AC 20",
+        "case_name": "Deokinanan v R",
+        "neutral_citation": null,
+        "court": "UKPC",
+        "year": 1969
+      },
+      {
+        "verbatim": "R v Stewart [1970] 1 All ER 689",
+        "case_name": "R v Stewart",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1970
+      },
+      {
+        "verbatim": "R v Loughlin [1982] 1 NZLR 236",
+        "case_name": "R v Loughlin",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1982
+      },
+      {
+        "verbatim": "R v Williams (1990) 7 CRNZ 378",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1990
+      },
+      {
+        "verbatim": "Nielson v Attorney-General [2001] 3 NZLR 433",
+        "case_name": "Nielson v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "R v Pethig [1977] 1 NZLR 448 (SC)",
+        "case_name": "R v Pethig",
+        "neutral_citation": null,
+        "court": "NZSC",
+        "year": 1977
+      },
+      {
+        "verbatim": "Police v Lavalle [1979] 1 NZLR 45 (CA)",
+        "case_name": "Police v Lavalle",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1979
+      },
+      {
+        "verbatim": "R v Tofilau (2006) 13 VR 28 at [181] and [183] (VSCA)",
+        "case_name": "R v Tofilau",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2006
+      }
+    ],
+    "precedent_application": "Court of Appeal applied R v Greenaway test for causative link between NZBORA breach and subsequent evidence. Distinguished R v Rogers on waiver. Considered scenario evidence cases from other jurisdictions (Tofilau, Christou) and New Zealand undercover officer cases (Meyers, Loughlin, Williams). Applied Nielson v Attorney-General on fairness.",
+    "specific_reasoning": "Court held that scenario technique is lawful and does not need to be used as last resort, rejecting appellant's reliance on Tofilau. Applied Greenaway to find no real and substantial connection between s 23(3) breach and video interview. Distinguished Rogers because appellant initiated contact and was reminded of rights. Found environment not inherently coercive, applying reliability analysis under s 28 Evidence Act."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Statements to undercover officer (scenario evidence)",
+        "admissible": true,
+        "reason": "No breach of NZBORA; environment not inherently coercive; appellant knew he could leave; questioning not directory when viewed in context; circumstances did not adversely affect reliability under s 28 Evidence Act",
+        "quote": "We are satisfied in these circumstances that the appellant's submission that what occurred was inadequate to waive his rights cannot succeed."
+      },
+      {
+        "evidence_category": "Statements at police station on 28-29 October",
+        "admissible": false,
+        "reason": "Breaches of s 23(3) and s 23(1)(b) NZBORA; exclusion proportionate to impropriety under s 30 balancing; evidence of limited probative value",
+        "quote": "On balance, having regard to the above factors, the Judge ruled that the question and answer statements on the Saturday and Sunday morning were not admissible (at [57]). There is no challenge to these conclusions."
+      },
+      {
+        "evidence_category": "Video-taped interview on 29 October",
+        "admissible": true,
+        "reason": "No causative link between earlier NZBORA breaches and video interview; appellant initiated contact; proper waiver of rights after being reminded; appellant understood rights and wanted to speak",
+        "quote": "We are satisfied in these circumstances that the appellant's submission that what occurred was inadequate to waive his rights cannot succeed... We see no basis for disturbing the Judge's findings that there was no causative link between the earlier breaches and the video interview."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "First New Zealand appellate consideration of 'scenario evidence' technique under Evidence Act 2006. Court addressed whether scenario technique must be used as investigative technique of last resort. Novel application of s 28 reliability test to undercover operation. Consideration of waiver after lawyer instructed police not to question client.",
+    "reasoning_summary": "Court of Appeal upheld High Court's mixed ruling. Scenario evidence admitted because technique is lawful, environment not coercive, and circumstances did not adversely affect reliability under s 28. Statements at police station excluded due to NZBORA breaches and s 30 balancing (not challenged on appeal). Video interview admitted despite earlier breaches because: (1) no causative link - appellant would inevitably have been detained on murder charge; (2) appellant initiated contact after being reminded of rights; (3) proper waiver demonstrated. Court rejected argument that scenario technique can only be used as last resort, holding focus should be on reliability and fairness in particular circumstances."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "s30_2b_balance.weight_given_to_impropriety",
+      "s30_2b_balance.effective_credible_justice"
+    ],
+    "reviewer_notes": "High Court conducted s 30 balancing for police station statements only; Court of Appeal did not revisit this as it was not challenged. The s 30(2)(b) limbs were not expressly discussed in the judgment. Court's analysis of scenario evidence focused primarily on s 28 reliability rather than s 30 impropriety. Note obiter comment at [66] doubting relevance of common law 'person in authority' rules under Evidence Act.",
+    "processed_date": "2026-07-30T10:33:30.398996",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.92,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:33:30.399639",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 4130,
+          "end_position": 4133,
+          "parsed_value": 2.0,
+          "context": " were\ndiscovered in November 2005 in a forest, by >>>two<<< forestry workers. As a result of their inquiries,"
+        },
+        {
+          "text": "one",
+          "start_position": 4590,
+          "end_position": 4593,
+          "parsed_value": 1.0,
+          "context": "urse of which a number of admissions were made to >>>one<<< of the\nundercover officers, a man known under the"
+        },
+        {
+          "text": "three",
+          "start_position": 6008,
+          "end_position": 6013,
+          "parsed_value": 3.0,
+          "context": ".\nBackground\n[7]\nWe consider the background under >>>three<<< headings. First, we describe the facts as at depo"
+        },
+        {
+          "text": "three",
+          "start_position": 6850,
+          "end_position": 6855,
+          "parsed_value": 3.0,
+          "context": " Singh, he was not expecting to see him.\n[10]\nThe >>>three<<< men then drove into the forest. Mr Koia went to l"
+        },
+        {
+          "text": "two",
+          "start_position": 7054,
+          "end_position": 7057,
+          "parsed_value": 2.0,
+          "context": " later, while returning to the car, Mr Koia heard\n>>>two<<< loud bangs. The Crown case is that what Mr Koia h"
+        },
+        {
+          "text": "one",
+          "start_position": 9435,
+          "end_position": 9438,
+          "parsed_value": 1.0,
+          "context": "id oh there's the only thing mate is that there's >>>one<<< drama from back in the\nearly nineties that could "
+        },
+        {
+          "text": "one",
+          "start_position": 10916,
+          "end_position": 10919,
+          "parsed_value": 1.0,
+          "context": " and the pastor said that he had made to them. At >>>one<<< stage he said\n“just charge me and then I'll ring "
+        },
+        {
+          "text": "two",
+          "start_position": 15547,
+          "end_position": 15550,
+          "parsed_value": 2.0,
+          "context": "5245\n © Thomson Reuters.\n6\nup the road and buried >>>two<<< cars in the forest. The Judge said the implausibi"
+        },
+        {
+          "text": "two",
+          "start_position": 23462,
+          "end_position": 23465,
+          "parsed_value": 2.0,
+          "context": "o the video-taped interview. Venning J identified >>>two<<< issues in\nrelation to that. First, whether the in"
+        },
+        {
+          "text": "Two",
+          "start_position": 24242,
+          "end_position": 24245,
+          "parsed_value": 2.0,
+          "context": "to Detective Wilkie on the Sunday afternoon.\n[41]\n>>>Two<<< factors were relevant to this conclusion. The fir"
+        },
+        {
+          "text": "one",
+          "start_position": 28190,
+          "end_position": 28193,
+          "parsed_value": 1.0,
+          "context": "dence is relevant, that the\ntechnique is a lawful >>>one<<<, and that there may be circumstances where the po"
+        },
+        {
+          "text": "one",
+          "start_position": 30804,
+          "end_position": 30807,
+          "parsed_value": 1.0,
+          "context": "o into that question and express no opinion on it >>>one<<< way or the other. (See\nalso: R v Williams (1990) "
+        },
+        {
+          "text": "one",
+          "start_position": 35760,
+          "end_position": 35763,
+          "parsed_value": 1.0,
+          "context": "y.\nThe environment was not an inherently coercive >>>one<<<. It was made plain to the appellant that he could"
+        },
+        {
+          "text": "two",
+          "start_position": 36919,
+          "end_position": 36922,
+          "parsed_value": 2.0,
+          "context": "of video-taped interview\n[67]\nThe appellant makes >>>two<<< primary submissions on this aspect. First, that w"
+        },
+        {
+          "text": "two",
+          "start_position": 39493,
+          "end_position": 39496,
+          "parsed_value": 2.0,
+          "context": "f the interview briefly went over\nground that the >>>two<<< had canvassed but very promptly reverted to the o"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

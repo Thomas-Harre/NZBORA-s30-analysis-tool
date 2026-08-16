@@ -1,0 +1,431 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v R",
+    "year": 2015,
+    "citation": "[2015] NZHC 713",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Winkelmann J",
+    "counsel_prosecution": "Mr Raftery & Mr Walker for Crown (applicant)",
+    "counsel_defence": "Mr Wilkinson-Smith & Mr Brosnahan for defendant (respondent)"
+  },
+  "charges_context": {
+    "nature_of_charges": "murder and sexual violation",
+    "offence_categories": [
+      "violence",
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application under s 101 Criminal Procedure Act 2011"
+  },
+  "evidence_details": {
+    "type_of_evidence": "GPS tracking data from electronic monitoring ankle bracelet showing defendant's movements on dates of alleged offending",
+    "evidence_categories": [
+      "digital_electronic",
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 27",
+        "description": "Right to observance of principles of natural justice - Parole Board failed to give adequate reasons for decision imposing electronic monitoring conditions",
+        "quote": "I am satisfied that in failing to provide adequate reasons the Board breached the principles of natural justice."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The defendant says that this evidence was obtained in consequence of a breach of s 27 of the Bill of Rights."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The defendant says that this evidence was obtained in consequence of a breach of s 27 of the Bill of Rights... I am satisfied that in failing to provide adequate reasons the Board breached the principles of natural justice. This was an error of law... In this case it cannot be said that there was no causal connection between the breach of s 27 of the Bill of Rights and the collection of the evidence.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "Here, although the Board failed to give reasons for the imposition of the conditions, there was an overwhelming case for those conditions and that they should last for the six months... There were therefore clearly good, and it could properly be said, compelling grounds for the imposition of each of the conditions having regard to the relevant statutory considerations, and guiding principles. The defendant cannot claim to have been prejudiced by the absence of reasons. Any fresh consideration of the conditions on review would inevitably have resulted in the imposition of curfew and freedom of movement conditions, and the imposition of electronic monitoring.",
+      "note": "Court found the right important but the intrusion minimal given conditions would have been imposed anyway"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "I also take into account that there was no bad faith in the Board's error. It seems quite likely that the Board viewed this decision as one that stood to be read in the context of the broader processes surrounding the defendant and alongside its other decisions.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained is inherently reliable, and in this case is critical evidence linking the defendant's movements to where Mrs Gotingco disappeared, and also to where her body was found.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Crown proposes to rely upon this evidence in prosecuting the most serious of charges, murder.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Urgency was discussed in relation to Police obtaining the data (not a breach), but not in relation to the s 30 balancing"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Inevitability of conditions being imposed - any review would have resulted in same conditions",
+        "direction": "favours_admission",
+        "quote": "There were therefore clearly good, and it could properly be said, compelling grounds for the imposition of each of the conditions having regard to the relevant statutory considerations, and guiding principles. The defendant cannot claim to have been prejudiced by the absence of reasons. Any fresh consideration of the conditions on review would inevitably have resulted in the imposition of curfew and freedom of movement conditions, and the imposition of electronic monitoring."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Limited weight given to impropriety due to lack of prejudice and inevitability of conditions",
+      "quote": "Here, although the Board failed to give reasons for the imposition of the conditions, there was an overwhelming case for those conditions and that they should last for the six months... The defendant cannot claim to have been prejudiced by the absence of reasons."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted balancing exercise and concluded: 'Taking these various matters into account, I am satisfied that the balance falls heavily in favour of admission of the evidence.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Director of Civil Aviation v Paterson (No 3) HC Wellington CIV-2005-485-606, 23 June 2005 at [98]",
+        "case_name": "Director of Civil Aviation v Paterson (No 3)",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2005
+      },
+      {
+        "verbatim": "Canterbury Pipe Lines Ltd v Christchurch Drainage Board [1979] 2 NZLR 347 (CA) at 357",
+        "case_name": "Canterbury Pipe Lines Ltd v Christchurch Drainage Board",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1979
+      },
+      {
+        "verbatim": "Dandelion Investments Ltd v Commissioner of Inland Revenue [2003] 1 NZLR 600 (CA) at [59]",
+        "case_name": "Dandelion Investments Ltd v Commissioner of Inland Revenue",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "Drew v Attorney-General [2002] 1 NZLR 58 (CA)",
+        "case_name": "Drew v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Secretary of State for the Home Office, Ex Parte Tarrant [1985] QB 251 (QB)",
+        "case_name": "R v Secretary of State for the Home Office, Ex Parte Tarrant",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1985
+      },
+      {
+        "verbatim": "Ronberg v Chief Executive, Department of Labour [1995] NZAR 509 (HC) at 520-521",
+        "case_name": "Ronberg v Chief Executive, Department of Labour",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Awatere [1982] 1 NZLR 644 (CA) at 649",
+        "case_name": "R v Awatere",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1982
+      },
+      {
+        "verbatim": "Lewis v Wilson & Horton Ltd [2000] 3 NZLR 546 (CA) at [81]",
+        "case_name": "Lewis v Wilson & Horton Ltd",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "Singh v Chief Executive, Department of Labour [1999] NZAR 258 (CA) at 262-263",
+        "case_name": "Singh v Chief Executive, Department of Labour",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "Bovaird v J [2008] NZCA 325, [2008] NZAR 667 at [74]",
+        "case_name": "Bovaird v J",
+        "neutral_citation": "[2008] NZCA 325",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Murray v Whakatane District Council [1999] 3 NZLR 276 (HC) at 320",
+        "case_name": "Murray v Whakatane District Council",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52 at [98] and [100]",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Wise [1992] 1 SCR 527 at 533",
+        "case_name": "R v Wise",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1992
+      }
+    ],
+    "precedent_application": "Court applied R v Williams for the 'slightly attenuated but for test' for causation under s 30. Applied Murray v Whakatane District Council for principle that unlawful administrative acts are operative until set aside. Applied Drew v Attorney-General and Ex Parte Tarrant for principles governing legal representation before Parole Board. Applied Hamed v R for definition of search under s 21 NZBORA.",
+    "specific_reasoning": "Court found that while the Parole Board's failure to give reasons was a breach of natural justice, the conditions would inevitably have been imposed on review, meaning the defendant suffered no prejudice. The court treated this as analogous to inevitability of discovery cases in unreasonable search jurisprudence, addressing it in the s 30 balancing rather than at the causation stage."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "GPS tracking data for 24-25 May 2014",
+        "admissible": true,
+        "reason": "Although improperly obtained due to Parole Board's breach of natural justice in failing to give adequate reasons, exclusion not proportionate to impropriety given overwhelming case for conditions, no bad faith, reliability of evidence, seriousness of charges, and lack of prejudice to defendant",
+        "quote": "Taking these various matters into account, I am satisfied that the balance falls heavily in favour of admission of the evidence."
+      },
+      {
+        "evidence_category": "Evidence obtained subsequent to GPS data being released to Police",
+        "admissible": true,
+        "reason": "Derivative evidence admitted following admission of GPS data",
+        "quote": "The Crown's application for admission of the evidence is granted."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved multiple potential grounds of impropriety: (1) Parole Board's failure to provide legal representation; (2) Parole Board's failure to give adequate reasons; (3) Police obtaining GPS data without warrant. Court found only the second ground established. Court also addressed whether Police obtaining data was a search under s 21 NZBORA and found it was not, as disclosure was permitted under Privacy Act principle 11. Defendant had been subject to electronic monitoring as condition of release from prison after serving full sentence for previous sexual offending against children.",
+    "reasoning_summary": "Court found Parole Board breached natural justice by failing to give adequate reasons for imposing electronic monitoring conditions, making GPS evidence improperly obtained. However, court admitted evidence after s 30 balancing, finding: (1) overwhelming case existed for conditions regardless of reasons; (2) no bad faith by Board; (3) evidence highly reliable and critical to prosecution; (4) most serious charges (murder); (5) defendant not prejudiced as conditions would inevitably have been imposed on any review. Court distinguished between procedural defect and substantive invalidity, noting conditions were operative until set aside and would have been reimposed. Balance fell 'heavily in favour of admission'."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "s30_2b_balance.effective_credible_justice.engaged"
+    ],
+    "reviewer_notes": "Court did not expressly invoke the 'effective and credible system of justice' language from s 30(2)(b), though it did emphasize the seriousness of the charges and reliability of evidence. The proportionality determination was clear. Note this decision was later disapproved by R v Alsford [2017] NZSC (per KeyCite flag), though the judgment does not indicate on what grounds.",
+    "processed_date": "2026-07-30T14:29:52.525656",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.76,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:29:52.526711",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 3101,
+          "end_position": 3104,
+          "parsed_value": 2.0,
+          "context": "90 (Bill of Rights). The defendant says there are >>>two<<< aspects to this. First, the Board\ndid not adjourn"
+        },
+        {
+          "text": "six",
+          "start_position": 3449,
+          "end_position": 3452,
+          "parsed_value": 6.0,
+          "context": "y\nthose conditions should be imposed for the full >>>six<<< months.\n(b)\nThe GPS data was unlawfully obtained "
+        },
+        {
+          "text": "two",
+          "start_position": 13857,
+          "end_position": 13860,
+          "parsed_value": 2.0,
+          "context": "\nbasis for his concerns. He did so in relation to >>>two<<< of the conditions, the requirement for drug and\na"
+        },
+        {
+          "text": "six",
+          "start_position": 15670,
+          "end_position": 15673,
+          "parsed_value": 6.0,
+          "context": "ed as recommended”, saying that these\nwill be for >>>six<<< months beyond the defendant's statutory release d"
+        },
+        {
+          "text": "two",
+          "start_position": 18633,
+          "end_position": 18636,
+          "parsed_value": 2.0,
+          "context": "dance with the law, a matter relating to the next >>>two<<< points.\n(3)\nAssistance to those affected in decid"
+        },
+        {
+          "text": "six",
+          "start_position": 20015,
+          "end_position": 20018,
+          "parsed_value": 6.0,
+          "context": "ion of\nthe conditions. The only discussion of the >>>six<<< month period is recorded in the transcript\nof its"
+        },
+        {
+          "text": "six",
+          "start_position": 20160,
+          "end_position": 20163,
+          "parsed_value": 6.0,
+          "context": " hearing. There a member of the board\nsays of the >>>six<<< months “ … a fair amount of that six months could"
+        },
+        {
+          "text": "six",
+          "start_position": 20197,
+          "end_position": 20200,
+          "parsed_value": 6.0,
+          "context": "\nsays of the six months “ … a fair amount of that >>>six<<< months could be taken up getting\nestablished and "
+        },
+        {
+          "text": "two",
+          "start_position": 22622,
+          "end_position": 22625,
+          "parsed_value": 2.0,
+          "context": "ed at the hearing, the reason why it was amending >>>two<<<\nof the conditions proposed in the report, and the"
+        },
+        {
+          "text": "one",
+          "start_position": 26302,
+          "end_position": 26305,
+          "parsed_value": 1.0,
+          "context": "eclining to\nset the decision aside, the principal >>>one<<< being that there were good grounds to impose the "
+        },
+        {
+          "text": "one",
+          "start_position": 28038,
+          "end_position": 28041,
+          "parsed_value": 1.0,
+          "context": "ght be argued that the defect in the decision was >>>one<<< of\nform only in the sense that the impositions of"
+        },
+        {
+          "text": "hundred",
+          "start_position": 29970,
+          "end_position": 29977,
+          "parsed_value": 100.0,
+          "context": "in March 2014, there was an incident within a few >>>hundred<<< metres of the defendant's home\nwhich involved a s"
+        },
+        {
+          "text": "two",
+          "start_position": 30709,
+          "end_position": 30712,
+          "parsed_value": 2.0,
+          "context": "m investigating the disappearance of Mrs\nGotingco >>>two<<< days earlier. His evidence was that at about 3.25"
+        },
+        {
+          "text": "nine",
+          "start_position": 31945,
+          "end_position": 31949,
+          "parsed_value": 9.0,
+          "context": "d called Mr Cooper back to give him the detail of\n>>>nine<<< locations the defendant had been at between 4.54 "
+        },
+        {
+          "text": "one",
+          "start_position": 37483,
+          "end_position": 37486,
+          "parsed_value": 1.0,
+          "context": "s,—\n(a)\nThat the disclosure of the information is >>>one<<< of the purposes in connection\nwith which the info"
+        },
+        {
+          "text": "one",
+          "start_position": 38557,
+          "end_position": 38560,
+          "parsed_value": 1.0,
+          "context": "e authorised under the Privacy Act because it\nwas >>>one<<< of the purposes for which it was collected?\n[65]\n"
+        },
+        {
+          "text": "one",
+          "start_position": 38663,
+          "end_position": 38666,
+          "parsed_value": 1.0,
+          "context": " Crown submits the disclosure of the GPS data was >>>one<<< of the purposes in connection with which\nthe info"
+        },
+        {
+          "text": "one",
+          "start_position": 42844,
+          "end_position": 42847,
+          "parsed_value": 1.0,
+          "context": " of s 15A, allowing Police access to the data was >>>one<<< of the purposes for which\nthe information was col"
+        },
+        {
+          "text": "one",
+          "start_position": 49975,
+          "end_position": 49978,
+          "parsed_value": 1.0,
+          "context": "tained evidence.”\n[81]\nThe first consideration is >>>one<<< of the most important in this case. Here, althoug"
+        },
+        {
+          "text": "six",
+          "start_position": 50187,
+          "end_position": 50190,
+          "parsed_value": 6.0,
+          "context": "hose conditions and\nthat they should last for the >>>six<<< months. This conclusion was apparent from the mat"
+        },
+        {
+          "text": "one",
+          "start_position": 51992,
+          "end_position": 51995,
+          "parsed_value": 1.0,
+          "context": "ite likely that the Board\nviewed this decision as >>>one<<< that stood to be read in the context of the broad"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

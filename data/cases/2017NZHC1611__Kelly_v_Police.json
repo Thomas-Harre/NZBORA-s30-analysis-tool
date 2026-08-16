@@ -1,0 +1,295 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Kelly v Police",
+    "year": 2017,
+    "citation": "[2017] NZHC 1611",
+    "court": "NZHC",
+    "court_location": "Blenheim",
+    "judge_name": "Collins J",
+    "counsel_prosecution": "K B Bell; Crown Solicitor, Nelson",
+    "counsel_defence": "R A Harrison"
+  },
+  "charges_context": {
+    "nature_of_charges": "Dangerous driving and driving with excess breath alcohol on a third or subsequent occasion",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court conviction; Judge Couch admitted the breath screening test result"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result showing 766 micrograms of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "The Judge decided Mr Kelly's right to consult a lawyer under s 23(1)(b) of the NZBORA was breached."
+      },
+      {
+        "provision": "s 23(5)",
+        "description": "Right to be treated with humanity and respect",
+        "quote": "Judge Couch also concluded Mr Kelly: … was prevented from obtaining medical treatment as soon as reasonably possible and that this constituted a breach of the obligation to treat him with humanity [and respect, as set out in s 23(5) of the NZBORA]."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "High Court found no breach of s 23(1)(b) but confirmed breach of s 23(5); District Court found both breaches were 'minor'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Thus, I find myself disagreeing with Judge Couch's conclusion that the obtaining of the evidence in question was not 'in consequence' of the breach of s 23(5) of the NZBORA. It is therefore necessary for me to undertake the balancing exercise required by s 30(2)(b) to determine if the breath screening test result was admissible.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The right to be treated with humanity and respect is an important right derived from the International Covenant on Civil and Political Rights. It is a hallmark of civilised societies that those who are arrested or detained are not treated inhumanely or disrespectfully.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "It is clear that the officers did not intend to breach Mr Kelly's rights under s 23(5) of the NZBORA and that they did so inadvertently. The clearest evidence of this came from Constable Green, one of the arresting officers, who said he would have taken Mr Kelly directly to hospital if he had appreciated Mr Kelly was injured.",
+      "note": "Judge also noted officers acted in good faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Crown correctly submits that there can be no doubt the breath screening test result was accurate and reliable.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offences with which Mr Kelly was charged were moderately serious. The charge of driving with an excess breath alcohol level on a third or subsequent occasion carries a maximum penalty of two years' imprisonment. In the circumstances of this case, Mr Kelly's offending was serious because it involved significant issues of road and public safety as well as being his third offence of this kind",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "It would have been entirely feasible for the police to have taken Mr Kelly directly to Nelson Hospital and whilst there requested a medical practitioner to take a specimen of his blood pursuant to s 75 of the Land Transport Act 1998. He would have committed an offence if he had refused to permit a blood specimen to be taken. In light of the fact Mr Kelly's breath alcohol level was almost twice the legal limit, it is highly likely a blood alcohol test would have resulted in a finding that he had been driving with excess blood alcohol.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There is no realistic alternative to excluding the evidence. The evidence is either admitted or it is rejected. This is not a case where there is any other practical remedy.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The impropriety was not necessary in order to avoid any risk of physical danger to the police or others.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no real urgency to obtaining a breath screening test result as the police had the option of taking Mr Kelly to Nelson Hospital and requesting a blood specimen under s 75 of the Land Transport Act.",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The overall interests of maintaining an effective and credible system of justice are best served by allowing the breath screening test result to be admissible in the prosecution of Mr Kelly.",
+      "note": null
+    },
+    "note": "Court concluded: 'In balancing these factors I conclude that the seriousness of Mr Kelly's offending and the inadvertent nature of the police impropriety outweigh the factors that favour the exclusion of the breath screening test result.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528 (CA)",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Taunoa v Attorney-General [2007] NZSC 70, [2008] 1 NZLR 429",
+        "case_name": "Taunoa v Attorney-General",
+        "neutral_citation": "[2007] NZSC 70",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Ministry of Transport v Entwisle [1990-92] 1 NZBORR 374 (DC)",
+        "case_name": "Ministry of Transport v Entwisle",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 1990
+      },
+      {
+        "verbatim": "Archbold v Attorney-General [2003] NZAR 563 (HC)",
+        "case_name": "Archbold v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2003
+      },
+      {
+        "verbatim": "Beagle v Attorney-General [2007] DCR 596 (DC)",
+        "case_name": "Beagle v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Falwasser v Attorney-General [2010] NZAR 445 (HC)",
+        "case_name": "Falwasser v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Reekie v Attorney-General [2012] NZHC 1867",
+        "case_name": "Reekie v Attorney-General",
+        "neutral_citation": "[2012] NZHC 1867",
+        "court": "NZHC",
+        "year": 2012
+      },
+      {
+        "verbatim": "Attorney-General v Udompun [2005] 3 NZLR 204 (CA)",
+        "case_name": "Attorney-General v Udompun",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "Nicol v R [2017] NZCA 140",
+        "case_name": "Nicol v R",
+        "neutral_citation": "[2017] NZCA 140",
+        "court": "NZCA",
+        "year": 2017
+      }
+    ],
+    "precedent_application": "Court applied Taunoa and related authorities to define scope of s 23(5) breach; applied Nicol v R on causation test for 'in consequence' under s 30(5)(a); applied Mallinson on s 23(1)(b) requirements",
+    "specific_reasoning": "Court disagreed with District Court on causation, finding real and substantial connection between breach and evidence obtained. Court applied Taunoa framework to find conduct 'excessive and demeaning' constituting breach of s 23(5). Court distinguished its finding on s 23(1)(b) from District Court, finding no breach where appellant made informed decision not to exercise right."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": true,
+        "reason": "Although improperly obtained, exclusion not proportionate to impropriety under s 30(2)(b) balancing test",
+        "quote": "In balancing these factors I conclude that the seriousness of Mr Kelly's offending and the inadvertent nature of the police impropriety outweigh the factors that favour the exclusion of the breath screening test result."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "High Court reached same outcome as District Court but via different reasoning - found evidence was improperly obtained (disagreeing with District Court) but still admissible after balancing. Court also disagreed with District Court finding of s 23(1)(b) breach. Case involved injured defendant who declined lawyer to avoid delay in medical treatment.",
+    "reasoning_summary": "Court found breach of s 23(5) NZBORA when police failed to take injured defendant to hospital, making evidence improperly obtained. However, applying s 30(2)(b) balancing test, court found seriousness of offending (third drink-driving offence, public safety risk) and inadvertent nature of breach outweighed factors favouring exclusion. Alternative investigatory techniques were available but this did not tip balance. Court emphasized need for effective and credible justice system."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with comprehensive s 30(3) analysis. All eight factors expressly addressed. Court found impropriety but admitted evidence. Note divergence between High Court and District Court on both causation and s 23(1)(b) breach.",
+    "processed_date": "2026-07-30T15:30:10.989914",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.94,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:30:10.990802",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 3008,
+          "end_position": 3013,
+          "parsed_value": 3.0,
+          "context": "ry 2017. 3\nMr Kelly was subsequently sentenced to >>>three<<< months' home detention and disqualified for one y"
+        },
+        {
+          "text": "one",
+          "start_position": 3058,
+          "end_position": 3061,
+          "parsed_value": 1.0,
+          "context": "three months' home detention and disqualified for >>>one<<< year and\none day in relation to the driving offen"
+        },
+        {
+          "text": "one",
+          "start_position": 3071,
+          "end_position": 3074,
+          "parsed_value": 1.0,
+          "context": " home detention and disqualified for one year and\n>>>one<<< day in relation to the driving offences.\n[5]\nMr K"
+        },
+        {
+          "text": "eight",
+          "start_position": 17204,
+          "end_position": 17209,
+          "parsed_value": 8.0,
+          "context": "ence Act.\nEvidence Act 2006 — s 30(2)(b)\n[35]\nAll >>>eight<<< factors listed in s 30(3) of the Evidence Act are"
+        },
+        {
+          "text": "one",
+          "start_position": 18424,
+          "end_position": 18427,
+          "parsed_value": 1.0,
+          "context": "arest evidence of this came from Constable\nGreen, >>>one<<< of the arresting officers, who said he would have"
+        },
+        {
+          "text": "two",
+          "start_position": 18982,
+          "end_position": 18985,
+          "parsed_value": 2.0,
+          "context": " subsequent occasion carries a maximum penalty of >>>two<<< years'\nimprisonment. In the circumstances of this"
+        },
+        {
+          "text": "three",
+          "start_position": 21475,
+          "end_position": 21480,
+          "parsed_value": 3.0,
+          "context": " Transport Act 1998, s 35(1)(b). Maximum sentence >>>three<<< months' imprisonment or a fine not\nexceeding $4,5"
+        },
+        {
+          "text": "two",
+          "start_position": 21579,
+          "end_position": 21582,
+          "parsed_value": 2.0,
+          "context": "500.\n2\nSections 56(1) and 56(4). Maximum sentence >>>two<<< years' imprisonment or a fine not exceeding $6,00"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

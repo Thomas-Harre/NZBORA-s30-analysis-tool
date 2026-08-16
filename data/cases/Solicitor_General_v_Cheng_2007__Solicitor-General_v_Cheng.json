@@ -1,0 +1,692 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Solicitor-General v Cheng",
+    "year": 2007,
+    "citation": "HC Auckland CIV-2005-404-3834, 19 September 2007",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Harrison J",
+    "counsel_prosecution": "Anna Longdill for Applicant; Meredith Connell (Auckland) for Applicant",
+    "counsel_defence": "Stephen Bonnar and Marie Dyhrberg for Respondent; Stephen Bonnar and Marie Dyhrberg (Auckland) for Respondent"
+  },
+  "charges_context": {
+    "nature_of_charges": "Selling methamphetamine between 1 August 2003 and 7 August 2004",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Civil forfeiture proceeding under Proceeds of Crime Act 1991 where respondent absconded; treated as if criminal trial for purposes of proving guilt beyond reasonable doubt"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical items seized from three searches: car keys, tick books, snaplock bags, cash (NZ$7,560 and US$6,360 from vehicle; over $400,000 from security deposit box), diaries, knife, cigarette packet, mobile phones with text messages",
+    "evidence_categories": [
+      "drugs_physical",
+      "documentary",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - unlawful seizure of car keys following lawful personal search",
+        "quote": "in my judgment the seizure was unlawful and unreasonable: s 21 New Zealand Bill of Rights Act 1990 (NZBORA)"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The unlawful seizure of Mr Cheng's keys was a substantive breach of a statutory right. It was neither minor nor technical in nature. Its occurrence rendered the subsequent two searches unreasonable."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "in my judgment the seizure was unlawful and unreasonable: s 21 New Zealand Bill of Rights Act 1990 (NZBORA). This conclusion is directly material and leads logically to the next search conducted by Constable Alofa... I have already found that Constable Alofa's seizure of Mr Cheng's keys was unlawful. It follows that he had no legal right to use the keys to locate and search Mr Cheng's vehicle... There was an undeniable temporal link between the unlawful seizure and the search. This causal connection tainted and invalidated the next two searches. All were linked as part of the same chain or single transaction. The evidence yielded subsequently was unreasonably seized",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The unlawful seizure of Mr Cheng's keys was a substantive breach of a statutory right. It was neither minor nor technical in nature... While the seizure in this case was unreasonable, in the sense that it was neither trifling nor technical, I am satisfied that it was not of the most serious kind. In terms of a sliding scale, it could be characterised as moderately serious",
+      "note": "Court found breach substantive but mitigated by several factors including that it was seizure following lawful search rather than unlawful search itself, and involved property rights rather than personal privacy"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "I am satisfied that the police did not undertake a deliberate, reckless or grossly careless course of conduct in contravention of Mr Cheng's rights. The first search was lawful and reasonable and, although tainted by the unlawful seizure, each of the subsequent two searches was also otherwise lawful and reasonable. On all occasions there were sufficient grounds for invoking the powers available under the Misuse of Drugs Act. I regard this factor as carrying particular weight.",
+      "note": "Court emphasized this as a mitigating factor carrying particular weight"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The probative value of the evidence is high. The tick books and the empty plastic snaplock bags are directly associated with methamphetamine dealing, especially when considered in conjunction with discovery of Mr Cheng's fingerprint at Mr Brand's home. The large and unexplained volumes of cash suggest the proceeds of dealing in that drug. The relevance and reliability of this evidence goes without question.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The crime of buying or selling methamphetamine is extremely serious. The maximum penalty prescribed by Parliament for this offence is life imprisonment: s 6(2) Misuse of Drugs Act... Annual receipts of, say, $800,000 would equate to sales of about one kilogram of the drug. The starting point for a sentence of imprisonment imposed upon Mr Cheng would be in the range of 10 years to life",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "if the police had had sufficient time to obtain a warrant to search the vehicle — the course which Mr Bonnar says they should have followed — the evidence would inevitably have been discovered... This finding is made without any risk of speculation, given Constable Alofa's unchallenged evidence of what was found there.",
+      "note": "Court found warrant could have been obtained and evidence would inevitably have been discovered"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": "Civil action for tort of conversion",
+      "quote": "Mr Cheng has other remedies. He may be entitled to take civil action against the police for the tort of conversion. Whether he would wish to avail himself of that option is not material. The point is that he is entitled to pursue a remedy in damages if he wishes.",
+      "note": "Court noted this was different from criminal trial context where imprisonment risk rules out other remedies"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "there was, in the unusual circumstances prevailing, urgency in locating and obtaining access to Mr Cheng's car... Mr Cheng had already lied twice to Constable Alofa, even when confronted with the discovery of his car key. There was, in the unusual circumstances prevailing, urgency in locating and obtaining access to Mr Cheng's car.",
+      "note": "Urgency related to risk that Mr Cheng might have separate set of keys and could access vehicle"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Nature of privacy interest - property rights rather than personal rights",
+        "direction": "favours_admission",
+        "quote": "The breached right was a right to property. The police did not improperly invade Mr Cheng's privacy: Power at [12]. While there was, of course, a degree of connection between Mr Cheng and his keys, property or ownership rights are accorded less weight than personal rights"
+      },
+      {
+        "description": "Breach provided opportunity but did not create evidence",
+        "direction": "favours_admission",
+        "quote": "the breach did no more than provide an opportunity to obtain the evidence. It was not created by the breach. The items found in the car were merely brought to light because of the breach"
+      },
+      {
+        "description": "Police had sufficient grounds for warrant with or without keys",
+        "direction": "favours_admission",
+        "quote": "by the time he seized the keys, Constable Alofa had sufficient grounds to search the car... the police had sufficient evidence to obtain a warrant to search his car, with or without the keys"
+      },
+      {
+        "description": "Police misconduct in arranging access block at apartment",
+        "direction": "favours_exclusion",
+        "quote": "I agree with Mr Bonnar that the police misconducted themselves when arranging for Mr Alashoti to block Mr Cheng's access to his apartment. This conduct had two inappropriate aspects. One was encouraging the Metropolis to take a step which doubtless constituted a breach of its contractual obligations, by interfering with Mr Cheng's right of access and entry to his own personal property. The other was that Mr Cheng was misled when he asked for assistance on his arrival on 7 August... This step was unnecessary."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Moderately serious but mitigated by multiple factors",
+      "quote": "While the seizure in this case was unreasonable, in the sense that it was neither trifling nor technical, I am satisfied that it was not of the most serious kind. In terms of a sliding scale, it could be characterised as moderately serious"
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I am in no doubt, after taking account of all of these factors, that the remedy of exclusion of the evidence would be disproportionate to the breach. This case is not of a type where its admission could be construed as condoning a serious breach of a right such as would bring the administration of justice into disrepute. To the contrary, I believe exclusion would have that effect. The seized evidence provides cogent proof of Mr Cheng's participation in a serious crime. Even allowing for the nature of the breach, and for the earlier misconduct of the police, I am satisfied, despite Mr Bonnar's confident assertion to the contrary, that the public interest in admitting the evidence is overwhelming."
+    },
+    "note": "Court conducted full Shaheed balancing test, noting s 30 Evidence Act 2006 came into force immediately after hearing and largely confirmed Shaheed principles"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Black v R (1997) 15 CRNZ 278 (CA)",
+        "case_name": "Black v R",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Karalus (2005) 21 CRNZ 728 (CA)",
+        "case_name": "R v Karalus",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Ririnui (1993) 11 CRNZ 435",
+        "case_name": "R v Ririnui",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Carroll HC AK CRI 2003-004-041192 21 May 2004, Rodney Hansen J",
+        "case_name": "R v Carroll",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2004
+      },
+      {
+        "verbatim": "Collins v Police HC AK CRI 2006-404-000152 8 November 2006, Cooper J",
+        "case_name": "Collins v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Pratt [1994] 3 NZLR 21 (CA)",
+        "case_name": "R v Pratt",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Hill v Attorney-General (1990) 6 CRNZ 219 (CA)",
+        "case_name": "Hill v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1990
+      },
+      {
+        "verbatim": "R v Maihi (2002) 19 CRNZ 453 (CA)",
+        "case_name": "R v Maihi",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Williams (2007) 23 CRNZ 1 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v McMahon [2007] NZCA 71",
+        "case_name": "R v McMahon",
+        "neutral_citation": "[2007] NZCA 71",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Power (1999) 17 CRNZ 662 (CA)",
+        "case_name": "R v Power",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Gray (Ruling No.18) HC AK CRI 2006-004-3200 16 May 2007, Allan J",
+        "case_name": "R v Gray",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Iwihora CA463/06 5 February 2007",
+        "case_name": "R v Iwihora",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v McColl (2000) 17 CRNZ 136 (CA)",
+        "case_name": "R v McColl",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "Auckland Medical Aid Trust v Taylor [1975] 1 NZLR 728 (CA)",
+        "case_name": "Auckland Medical Aid Trust v Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1975
+      },
+      {
+        "verbatim": "R v Sanders [1994] 3 NZLR 450 (CA)",
+        "case_name": "R v Sanders",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Trompert v Police [1985] 1 NZLR 357 (CA)",
+        "case_name": "Trompert v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1985
+      },
+      {
+        "verbatim": "R v Fatu [2006] 2 NZLR 72 (CA)",
+        "case_name": "R v Fatu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Chu-Wang Yeh HC AK CRI 2006-004-22722 31 August 2007",
+        "case_name": "R v Chu-Wang Yeh",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied Shaheed balancing test (now largely confirmed by s 30 Evidence Act 2006) and Williams framework for assessing seriousness of breach and proportionality. Distinguished Karalus on basis that multiple factors combined to create reasonable grounds for belief. Distinguished Collins where demeanour alone was insufficient. Applied Power regarding unlawful seizure following lawful search being less serious than unlawful search itself.",
+    "specific_reasoning": "Court conducted detailed analysis of whether searches were lawful under Misuse of Drugs Act ss 18(2) and 18(3), requiring 'reasonable grounds for believing' rather than mere suspicion. Found personal search lawful based on combination of demeanour, fingerprint evidence, and complaint. Found seizure of keys unlawful under s 18(3) which limits seizure to controlled drugs found. Found vehicle and deposit box searches tainted by unlawful seizure but otherwise lawful. Applied Williams framework for proportionality balancing, characterizing breach as moderately serious but finding multiple mitigating factors and strong public interest in admission given seriousness of offending and high probative value of evidence."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from personal search of Mr Cheng",
+        "admissible": true,
+        "reason": "Search was lawful under s 18(3) Misuse of Drugs Act based on reasonable grounds for believing Mr Cheng possessed controlled drugs",
+        "quote": "I am satisfied that Constable Alofa's decision was based upon a combination of grounds: his observation of Mr Cheng's conduct and demeanour coupled with his knowledge of discovery of his fingerprint at a drug dealer's house, where an Asian male had been identified as the dealer supplier, and a reliable complaint that Mr Cheng was providing drugs to Ms Kusonoki. In my judgment they went beyond suspicion, and objectively provided 'reasonable grounds for believing' that Mr Cheng was in possession of methamphetamine when the decision was made to search him."
+      },
+      {
+        "evidence_category": "Evidence from vehicle search (tick books, snaplock bags, cash, diaries, mobile phones)",
+        "admissible": true,
+        "reason": "Although search was tainted by unlawful seizure of keys and thus unreasonable, exclusion would be disproportionate to the breach after balancing exercise",
+        "quote": "I am in no doubt, after taking account of all of these factors, that the remedy of exclusion of the evidence would be disproportionate to the breach... the public interest in admitting the evidence is overwhelming... Accordingly, I rule that the evidence obtained by the police from the searches both of Mr Cheng's motor vehicle and of his security deposit box is admissible."
+      },
+      {
+        "evidence_category": "Evidence from security deposit box search (over $400,000 cash, diaries)",
+        "admissible": true,
+        "reason": "Although search was tainted by unlawful seizure of keys and thus unreasonable, exclusion would be disproportionate to the breach after balancing exercise",
+        "quote": "I am in no doubt, after taking account of all of these factors, that the remedy of exclusion of the evidence would be disproportionate to the breach... the public interest in admitting the evidence is overwhelming... Accordingly, I rule that the evidence obtained by the police from the searches both of Mr Cheng's motor vehicle and of his security deposit box is admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "This was a civil forfeiture proceeding under Proceeds of Crime Act 1991 where the respondent had absconded. Court was required to prove guilt beyond reasonable doubt as if criminal trial, but without the accused present. Court noted availability of alternative civil remedies (tort of conversion) distinguished this from typical criminal case where imprisonment risk rules out other remedies. Court also noted artificiality of protecting property rights in assets plainly acquired from methamphetamine trafficking proceeds. Earlier unlawful search of apartment by Sergeant O'Neill on 30 July treated as aggravating factor in police conduct.",
+    "reasoning_summary": "Court found personal search lawful under s 18(3) based on combination of demeanour, fingerprint at dealer's residence, and complaint. However, seizure of car keys was unlawful as s 18(3) limits seizure to controlled drugs found. This unlawful seizure tainted subsequent vehicle and deposit box searches, rendering them unreasonable despite being otherwise lawful. Court conducted full Shaheed/s 30 balancing exercise, characterizing breach as moderately serious but finding multiple mitigating factors: breach was inadvertent not deliberate; involved property not personal rights; police had grounds for warrant; evidence would inevitably have been discovered; breach only provided opportunity, didn't create evidence; alternative civil remedies available. Strong public interest factors favoured admission: extremely serious offending (life imprisonment maximum), high probative value of evidence, evidence critical to case. Court found exclusion would be disproportionate and would itself bring administration of justice into disrepute. All evidence admitted. Court ultimately found respondent guilty beyond reasonable doubt and ordered forfeiture of all tainted property."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a comprehensive judgment with detailed analysis of both the lawfulness of searches and the s 30/Shaheed balancing exercise. The court explicitly noted that s 30 Evidence Act 2006 came into force immediately after the hearing and largely confirmed Shaheed principles. The case is unusual in being a civil forfeiture proceeding requiring criminal standard of proof, which affected the court's analysis of alternative remedies. All key findings are well-supported by verbatim quotes from the judgment.",
+    "processed_date": "2026-07-30T10:28:58.474889",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.97,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[3].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[4].court: 'unknown'",
+      "Citation format may be incorrect: 'HC Auckland CIV-2005-404-3834, 19 September 2007'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:28:58.475616",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "five",
+          "start_position": 5467,
+          "end_position": 5471,
+          "parsed_value": 5.0,
+          "context": "n offence punishable by a term of imprisonment of >>>five<<< years or more: s 2(1).\n[6]\nThe Act defines “absco"
+        },
+        {
+          "text": "three",
+          "start_position": 6286,
+          "end_position": 6291,
+          "parsed_value": 3.0,
+          "context": " with the\noffence of selling methamphetamine. All >>>three<<< constituent elements of the statutory test are sa"
+        },
+        {
+          "text": "four",
+          "start_position": 9114,
+          "end_position": 9118,
+          "parsed_value": 4.0,
+          "context": "on guilt. The Crown's principal witnesses are the >>>four<<< police officers involved in the three\nsearches; a"
+        },
+        {
+          "text": "three",
+          "start_position": 9151,
+          "end_position": 9156,
+          "parsed_value": 3.0,
+          "context": "sses are the four police officers involved in the >>>three<<<\nsearches; an officer who undertook an analysis of"
+        },
+        {
+          "text": "three",
+          "start_position": 10248,
+          "end_position": 10253,
+          "parsed_value": 3.0,
+          "context": "r\nReagan Brand in June 2004. Empty snaplock bags, >>>three<<< snaplock bags containing methamphetamine,\nwith a "
+        },
+        {
+          "text": "one",
+          "start_position": 10511,
+          "end_position": 10514,
+          "parsed_value": 1.0,
+          "context": "lice found a “Mild 7” cigarette packet\ncontaining >>>one<<< ounce of methamphetamine. Within the apartment an"
+        },
+        {
+          "text": "One",
+          "start_position": 11306,
+          "end_position": 11309,
+          "parsed_value": 1.0,
+          "context": ", yielding a net balance of $13,500 to Mr Cheng). >>>One<<< of Mr Brand's\nassociates, Mr Anthony Moore, advis"
+        },
+        {
+          "text": "three",
+          "start_position": 12834,
+          "end_position": 12839,
+          "parsed_value": 3.0,
+          "context": " evidence obtained by the police from each of the >>>three<<<\nsubsequent searches. He says all were unlawful an"
+        },
+        {
+          "text": "two",
+          "start_position": 13091,
+          "end_position": 13094,
+          "parsed_value": 2.0,
+          "context": "e\nillegality or unreasonableness of the preceding >>>two<<< searches. He submits further that I should exerci"
+        },
+        {
+          "text": "three",
+          "start_position": 13510,
+          "end_position": 13515,
+          "parsed_value": 3.0,
+          "context": "ce.\n[21]\nAccordingly, I shall address each of the >>>three<<< searches in chronological sequence.\n(1)\nPersonal "
+        },
+        {
+          "text": "Two",
+          "start_position": 13990,
+          "end_position": 13993,
+          "parsed_value": 2.0,
+          "context": ".\n[23]\nMr Alashoti immediately phoned the police. >>>Two<<< police officers, Constables Reginald Alofa and Ow"
+        },
+        {
+          "text": "two",
+          "start_position": 14229,
+          "end_position": 14232,
+          "parsed_value": 2.0,
+          "context": "ance. Constable Alofa wanted to interview him for >>>two<<< reasons: the\ndiscovery of his fingerprint at Mr B"
+        },
+        {
+          "text": "two",
+          "start_position": 15036,
+          "end_position": 15039,
+          "parsed_value": 2.0,
+          "context": "ot medically trained. By August 2004 he had spent >>>two<<< years working at the\nDowntown Police Station and "
+        },
+        {
+          "text": "two",
+          "start_position": 18406,
+          "end_position": 18409,
+          "parsed_value": 2.0,
+          "context": "n Reuters.\n7\n[31]\nThe Solicitor-General relies on >>>two<<< facts in addition to Constable Alofa's observatio"
+        },
+        {
+          "text": "One",
+          "start_position": 18487,
+          "end_position": 18490,
+          "parsed_value": 1.0,
+          "context": "ble Alofa's observations of Mr Cheng's\ndemeanour. >>>One<<< is the officer's knowledge of the fingerprint. Mr"
+        },
+        {
+          "text": "two",
+          "start_position": 18710,
+          "end_position": 18713,
+          "parsed_value": 2.0,
+          "context": "ight could be given to a\nfingerprint located some >>>two<<< months earlier on a portable laptop; he says it d"
+        },
+        {
+          "text": "two",
+          "start_position": 18925,
+          "end_position": 18928,
+          "parsed_value": 2.0,
+          "context": "[32]\nI disagree. In Karalus the police waited for >>>two<<< months after obtaining evidence of low level drug"
+        },
+        {
+          "text": "two",
+          "start_position": 18996,
+          "end_position": 18999,
+          "parsed_value": 2.0,
+          "context": "ining evidence of low level drug dealing\n(selling >>>two<<< cannabis joints in a car park for $50) before app"
+        },
+        {
+          "text": "three",
+          "start_position": 19314,
+          "end_position": 19319,
+          "parsed_value": 3.0,
+          "context": "plying. Here, the police rely on a\ncombination of >>>three<<< factors — the fingerprint, Mr Kusonoki's informat"
+        },
+        {
+          "text": "three",
+          "start_position": 24392,
+          "end_position": 24397,
+          "parsed_value": 3.0,
+          "context": "he had a conscious appreciation throughout of the >>>three<<< relevant factors,\nand that all influenced his dec"
+        },
+        {
+          "text": "three",
+          "start_position": 24533,
+          "end_position": 24538,
+          "parsed_value": 3.0,
+          "context": "r not he deliberately adverted to and\nweighed all >>>three<<< at the instant of making up his mind that he had "
+        },
+        {
+          "text": "two",
+          "start_position": 29711,
+          "end_position": 29714,
+          "parsed_value": 2.0,
+          "context": "ausal\nconnection tainted and invalidated the next >>>two<<< searches. All were linked as part of the same cha"
+        },
+        {
+          "text": "two",
+          "start_position": 31376,
+          "end_position": 31379,
+          "parsed_value": 2.0,
+          "context": "led drugs might be in the\ncar. He says Mr Cheng's >>>two<<< lies that he did not have a vehicle parked on the"
+        },
+        {
+          "text": "three",
+          "start_position": 31525,
+          "end_position": 31530,
+          "parsed_value": 3.0,
+          "context": "[54]\nI agree with Ms Longdill. In addition to the >>>three<<< factors upon which he relied to search Mr Cheng,\n"
+        },
+        {
+          "text": "three",
+          "start_position": 32443,
+          "end_position": 32448,
+          "parsed_value": 3.0,
+          "context": " dealing; and that\nfactor combined with the other >>>three<<< nominated factors was sufficient to meet the obje"
+        },
+        {
+          "text": "one",
+          "start_position": 34021,
+          "end_position": 34024,
+          "parsed_value": 1.0,
+          "context": "mely the “Mild 7” brand of cigarettes “similar to >>>one<<< located at Mr Brand's address that contained\n20-2"
+        },
+        {
+          "text": "two",
+          "start_position": 35250,
+          "end_position": 35253,
+          "parsed_value": 2.0,
+          "context": "ted $215,000 in $50 notes, $193,960 in $20 notes, >>>two<<< green 2004 diaries containing names and\nfigures, "
+        },
+        {
+          "text": "two",
+          "start_position": 37789,
+          "end_position": 37792,
+          "parsed_value": 2.0,
+          "context": "\nBrand's residence and other evidence linking the >>>two<<< men, pointed compellingly to methamphetamine\ndeal"
+        },
+        {
+          "text": "two",
+          "start_position": 38093,
+          "end_position": 38096,
+          "parsed_value": 2.0,
+          "context": "at the\npolice had not actually found drugs in the >>>two<<< previous searches.\n[65]\nSecond, Mr Bonnar says th"
+        },
+        {
+          "text": "one",
+          "start_position": 40816,
+          "end_position": 40819,
+          "parsed_value": 1.0,
+          "context": "disagree. The obligation imposed on the police is >>>one<<< of candour, to present the decision-maker with\nth"
+        },
+        {
+          "text": "three",
+          "start_position": 41967,
+          "end_position": 41972,
+          "parsed_value": 3.0,
+          "context": "ion to exclude all the evidence obtained from the\n>>>three<<< searches. He proceeds on the premise that each se"
+        },
+        {
+          "text": "two",
+          "start_position": 42406,
+          "end_position": 42409,
+          "parsed_value": 2.0,
+          "context": "r Cheng's keys\nwas unreasonable and that the next >>>two<<< searches were tainted by that unlawfulness and th"
+        },
+        {
+          "text": "three",
+          "start_position": 43085,
+          "end_position": 43090,
+          "parsed_value": 3.0,
+          "context": " inquiry. It can be\nconveniently broken down into >>>three<<< components — the extent of the illegality, the na"
+        },
+        {
+          "text": "two",
+          "start_position": 43610,
+          "end_position": 43613,
+          "parsed_value": 2.0,
+          "context": "in nature. Its occurrence rendered the\nsubsequent >>>two<<< searches unreasonable.\n[75]\nHowever, an unlawful "
+        },
+        {
+          "text": "one",
+          "start_position": 44998,
+          "end_position": 45001,
+          "parsed_value": 1.0,
+          "context": "\nAggravating factors\n[77]\nIn my judgment there is >>>one<<< aggravating factor. I agree with Mr Bonnar that t"
+        },
+        {
+          "text": "two",
+          "start_position": 45178,
+          "end_position": 45181,
+          "parsed_value": 2.0,
+          "context": "Cheng's access to his apartment. This conduct\nhad >>>two<<< inappropriate aspects. One was encouraging the Me"
+        },
+        {
+          "text": "One",
+          "start_position": 45205,
+          "end_position": 45208,
+          "parsed_value": 1.0,
+          "context": "ment. This conduct\nhad two inappropriate aspects. >>>One<<< was encouraging the Metropolis to take a step whi"
+        },
+        {
+          "text": "one",
+          "start_position": 46981,
+          "end_position": 46984,
+          "parsed_value": 1.0,
+          "context": "\nWhile a search of the car park may have revealed >>>one<<< or a number of Porsches, the police would have\nha"
+        },
+        {
+          "text": "Two",
+          "start_position": 47126,
+          "end_position": 47129,
+          "parsed_value": 2.0,
+          "context": "ithout seizing the key containing the alarm.\n[81]\n>>>Two<<< other means might have been available. One was to"
+        },
+        {
+          "text": "One",
+          "start_position": 47169,
+          "end_position": 47172,
+          "parsed_value": 1.0,
+          "context": ".\n[81]\nTwo other means might have been available. >>>One<<< was to follow Mr Cheng if he had refused a reques"
+        },
+        {
+          "text": "two",
+          "start_position": 48068,
+          "end_position": 48071,
+          "parsed_value": 2.0,
+          "context": "d by the unlawful seizure, each of the subsequent >>>two<<< searches was also otherwise lawful and\nreasonable"
+        },
+        {
+          "text": "two",
+          "start_position": 49292,
+          "end_position": 49295,
+          "parsed_value": 2.0,
+          "context": "\nMr Cheng's privacy; Mr Cheng had lied to them on >>>two<<< occasions about his ownership of a vehicle; the\np"
+        },
+        {
+          "text": "one",
+          "start_position": 51219,
+          "end_position": 51222,
+          "parsed_value": 1.0,
+          "context": " of, say, $800,000\nwould equate to sales of about >>>one<<< kilogram of the drug. The starting point for a se"
+        },
+        {
+          "text": "one",
+          "start_position": 53385,
+          "end_position": 53388,
+          "parsed_value": 1.0,
+          "context": "why in most of the subsequent cases the remedy is >>>one<<< of\nextremes — admission or exclusion. There is no"
+        },
+        {
+          "text": "two",
+          "start_position": 56798,
+          "end_position": 56801,
+          "parsed_value": 2.0,
+          "context": "is admissible.\nAdditional Evidence\n[99]\nThere are >>>two<<< other pieces of relevant evidence. First, as I ha"
+        },
+        {
+          "text": "two",
+          "start_position": 56999,
+          "end_position": 57002,
+          "parsed_value": 2.0,
+          "context": "$850,000, including cash of $423,000 found\nin the >>>two<<< searches. Mr Bonnar submits that this evidence is"
+        },
+        {
+          "text": "two",
+          "start_position": 57942,
+          "end_position": 57945,
+          "parsed_value": 2.0,
+          "context": "olice have analysed text messages downloaded from >>>two<<< mobile telephones found in Mr\nCheng's Porsche on "
+        },
+        {
+          "text": "one",
+          "start_position": 60642,
+          "end_position": 60645,
+          "parsed_value": 1.0,
+          "context": "g dealing, call for an\nexplanation if an innocent >>>one<<< exists. Mr Cheng's silence is damming.\n[108]\nI am"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

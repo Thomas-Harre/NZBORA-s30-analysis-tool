@@ -1,0 +1,228 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Richards",
+    "year": 2012,
+    "citation": "DC Lower Hutt CRI-2011-032-357, 21 March 2012",
+    "court": "NZDC",
+    "court_location": "Lower Hutt",
+    "judge_name": "Judge B Davidson",
+    "counsel_prosecution": "Sergeant J Lawrence",
+    "counsel_defence": "C Tennet for Defendant Cummings; K Smith for Defendant Richards"
+  },
+  "charges_context": {
+    "nature_of_charges": "Cultivating cannabis (both defendants); receiving stolen property (Cummings only)",
+    "offence_categories": [
+      "drugs",
+      "property"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "First instance admissibility hearing in District Court"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence from search: 24 cannabis plants, grow room equipment, laptop; fingerprints; admissions by defendants",
+    "evidence_categories": [
+      "drugs_physical",
+      "biological_forensic",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - alleged breach due to search warrant being for wrong address (2C instead of 2A)",
+        "quote": "On behalf of both defendants it is argued that the evidence should be excluded as improperly obtained under s 30 of the Evidence Act 2006 because it was in breach of s 21 of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court found no breach of s 21 occurred; search was lawful under s 18(2) Misuse of Drugs Act 1975"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "It follows that I find the search of the property was lawful, the evidence properly obtained and not in breach of s 30.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach occurred, so did not assess this factor"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "The only hint of impropriety that could arise relates to the non-disclosure of the fact that the informant was facing active criminal charges. This I find to be a matter of no consequence at all.",
+      "note": "Court characterized the non-disclosure as minor and the address misdescription as an honest mistake"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In the end real evidence of a moderately serious charge was found. That evidence in turn is supported by other evidence.",
+      "note": "Court noted evidence was real evidence supported by fingerprints and admissions"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In the end real evidence of a moderately serious charge was found.",
+      "note": "Court characterized the offence as 'moderately serious'"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "He openly acknowledged that this was only one of several options available to him. Others included continuing the search with the occupants' consent; searching the property incidental to arrest; and to retreat and seek a warrant with the correct address.",
+      "note": "Court acknowledged alternatives existed but found the chosen course reasonable"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "there was some urgency in that Mr Cummings could not be detained by the police at the Petone roadside for any great length of time under s 114 of the Land Transport Act.",
+      "note": "Court accepted urgency as one of the reasons for invoking warrantless search power"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Police were already at the address when the error was discovered",
+        "direction": "favours_admission",
+        "quote": "He said his reasons for invoking the power of warrantless search were as follows: 1) the police were actually at the address at the time"
+      },
+      {
+        "description": "Cannabis had already been seen and smelt before the address error was discovered",
+        "direction": "favours_admission",
+        "quote": "2) cannabis had been seen and smelt"
+      },
+      {
+        "description": "Re-seeking a warrant would involve delay and redeployment of police resources",
+        "direction": "favours_admission",
+        "quote": "3) re-seeking a warrant would involve some delay and inevitably a redeployment of police resources"
+      },
+      {
+        "description": "Occupant confirmed the co-defendant lived at the address and that address confusion was common",
+        "direction": "favours_admission",
+        "quote": "Ms Richards had confirmed that Mr Cummings lived at the address and that it was common for visitors to be mistaken about the actual address description."
+      },
+      {
+        "description": "This was the right house physically, just misdescribed",
+        "direction": "favours_admission",
+        "quote": "In summary, this is not a case of searching the wrong house but a case of searching the right, but misdescribed, house."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Matter of no consequence; wholly disproportionate to exclude",
+      "quote": "The only hint of impropriety that could arise relates to the non-disclosure of the fact that the informant was facing active criminal charges. This I find to be a matter of no consequence at all. If it led to any finding of illegality or unlawfulness then, in my view, exclusion would be a wholly disproportionate response."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety in the search itself, only a minor non-disclosure issue which would not warrant exclusion even if it constituted impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [],
+    "precedent_application": "No precedents cited in the judgment",
+    "specific_reasoning": "Court relied on statutory interpretation of s 18(2) Misuse of Drugs Act 1975 and analysis of the specific facts regarding the warrant application and execution"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All search evidence including cannabis plants, grow equipment, laptop, and derivative evidence",
+        "admissible": true,
+        "reason": "Search was lawful under s 18(2) Misuse of Drugs Act 1975; evidence properly obtained; no breach of s 30 Evidence Act 2006",
+        "quote": "It follows that I find the search of the property was lawful, the evidence properly obtained and not in breach of s 30."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved a search warrant for the correct physical address but with wrong unit number (2C instead of 2A) in a cul-de-sac with multiple units. Police converted to warrantless search under s 18(2) Misuse of Drugs Act upon discovering the error. Court found the warrant application was based on reliable informant information and would have issued even if informant's pending charges had been disclosed. The physical description in the warrant matched the actual house searched.",
+    "reasoning_summary": "Court found the search lawful because: (1) the warrant application contained sufficient reliable information to justify issuance; (2) non-disclosure of informant's pending charges was immaterial as no advantage was offered or discussed; (3) the address misdescription was an honest and common mistake; (4) police lawfully invoked s 18(2) warrantless search power when they discovered the error, having already observed cannabis; (5) urgency existed due to limited detention powers over co-defendant stopped elsewhere. Court characterized any hint of impropriety as 'a matter of no consequence' and found exclusion would be 'wholly disproportionate.' Both defendants were convicted based on the admitted evidence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court's analysis is primarily focused on whether the search was lawful rather than conducting a full s 30 balancing exercise, because it found no impropriety. The s 30(3) factors engaged are those the court discussed in explaining why the search was reasonable and lawful, particularly in the context of the decision to invoke s 18(2) warrantless search powers. The court's statement about 'wholly disproportionate' response relates to the hypothetical scenario if the minor non-disclosure issue were found to constitute impropriety.",
+    "processed_date": "2026-07-30T13:03:54.581550",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.76,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'DC Lower Hutt CRI-2011-032-357, 21 March 2012'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:03:54.582279",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 3492,
+          "end_position": 3495,
+          "parsed_value": 1.0,
+          "context": "ome, described as No 2 is on the immediate right, >>>one<<< section back from the corner with Hamstead\nStreet"
+        },
+        {
+          "text": "one",
+          "start_position": 3996,
+          "end_position": 3999,
+          "parsed_value": 1.0,
+          "context": "geant Murray had learned only moments before that >>>one<<< of the believed occupants,\nthe defendant Cummings"
+        },
+        {
+          "text": "one",
+          "start_position": 4342,
+          "end_position": 4345,
+          "parsed_value": 1.0,
+          "context": "nt Ms Richards\nopened the door. On entry at least >>>one<<< officer could smell cannabis; cannabis was soon o"
+        },
+        {
+          "text": "one",
+          "start_position": 10220,
+          "end_position": 10223,
+          "parsed_value": 1.0,
+          "context": "gs Act. He openly acknowledged that\nthis was only >>>one<<< of several options available to him. Others inclu"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

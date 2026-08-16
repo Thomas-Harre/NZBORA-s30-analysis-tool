@@ -1,0 +1,1161 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Collins",
+    "year": 2008,
+    "citation": "HC Auckland CRI-2007-044-3210, 25 September 2008",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Keane J",
+    "counsel_prosecution": "J C Gordon & N E Walker for Crown; Crown Solicitor, Auckland",
+    "counsel_defence": "M W Ryan for Collins; E B Leary for De Fontenay & Musin"
+  },
+  "charges_context": {
+    "nature_of_charges": "Manufacture of methamphetamine, possession of equipment and materials for manufacture, possession of methamphetamine for supply, possession of firearms and ammunition, receiving stolen property, cultivating cannabis, escape from custody, harbouring",
+    "offence_categories": [
+      "drugs",
+      "firearms",
+      "property"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application under s 344A"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence from three contested searches (clandestine laboratory equipment, chemicals, precursor substances, firearms, ammunition, cannabis plants, stolen property) and video interview admissions",
+    "evidence_categories": [
+      "drugs_physical",
+      "statement_confession",
+      "firearms",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay - video interview conducted after Collins requested lawyer but before consultation occurred",
+        "quote": "Section 23(1)(b) of the New Zealand Bill of Rights Act 1990 provides that: 'Everyone who is arrested or who is detained under any enactment— … (b) Shall have the right to consult and instruct a lawyer without delay and to be informed of that right.'"
+      },
+      {
+        "provision": "non-NZBORA",
+        "description": "Unlawful searches under various statutory provisions (Fire Service Act, Arms Act, Summary Proceedings Act, common law)",
+        "quote": null
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found potential breaches of s 23(1)(b) regarding the video interview, but found waiver. For the searches, the court analyzed whether they were unlawful under various statutory provisions and common law, which would make them unreasonable under Williams."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "multiple",
+    "quote": "Assuming that initial entry was unlawful, and therefore, in terms of Williams [2007] 3 NZLR 207, CA, para [21], unreasonable, the issue remains whether the items discovered, incriminating Mr Collins principally, were discovered as a result of the breach: s 30(2)(a) Evidence Act 2006.",
+    "extraction_confidence": 0.85
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "If the incriminating items were discovered before Mr Collins made his admission the intrusion on his privacy, the entry into the house, into his bedroom in particular, was serious; and any into the garage less serious but still material to the analysis under s 30(3)(a).",
+      "note": "Applied to third search at Ridge Road"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "As against that, I find, any impropriety was not deliberate, it was not reckless, nor was it in bad faith: s 30(3)(b), (f). There is nothing covert about the police intent to search as well as arrest. That was set out in the operation order. They did not have grounds to obtain a search warrant. Nor is there any reference to that in the order. The search they contemplated was in the exercise of the s 22(2) power. That did not apply. Inspector Hall could have, but omitted to, clothe his officers with s 61 authority. These were mistakes not misdemeanours.",
+      "note": "Applied to third search at Ridge Road"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There can be no question either about the nature and quality of the evidence obtained: s 30(3)(c).",
+      "note": "Applied to third search at Ridge Road. Court detailed extensive evidence of manufacturing capacity and other serious offending."
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Nor that the evidence obtained was of offending of a serious order: s 33(3)(d). There was capacity to manufacture between 132 — 200 grams of methamphetamine. A single batch would have yielded 100 grams of methamphetamine. On the waste found at least 1.5 kilograms of methamphetamine had been manufactured.",
+      "note": "Applied to third search at Ridge Road"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "A state of emergency was declared immediately.",
+      "note": "Mentioned in context of third search but not explicitly tied to s 30(3)(g). Court noted safety concerns throughout regarding clandestine laboratories and firearms."
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Police obtained search warrant after initial entry",
+        "direction": "favours_admission",
+        "quote": "A state of emergency was declared immediately. The police set about obtaining a search warrant."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Limited weight given to impropriety due to inadvertent nature and police good faith",
+      "quote": "For these reasons I conclude under s 30(2) that, if the evidence was improperly obtained, to exclude it would be disproportionate. That would give undue weight to the impropriety when set against the need for an effective and credible system of justice."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "For these reasons I conclude under s 30(2) that, if the evidence was improperly obtained, to exclude it would be disproportionate. That would give undue weight to the impropriety when set against the need for an effective and credible system of justice."
+    },
+    "note": "Court applied balancing test to third search. For first search, found entry lawful or any impropriety disproportionate to exclude. For second search, found entry lawful under s 61 Arms Act."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Williams (2007) 23 CRNZ 1 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v McGaughey [2007] NZCA 411 (CA)",
+        "case_name": "R v McGaughey",
+        "neutral_citation": "[2007] NZCA 411",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Dehn v Attorney-General [1988] 2 NZLR 564",
+        "case_name": "Dehn v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1988
+      },
+      {
+        "verbatim": "R v Dunn, Chang, Hair, Marsh, Marsh, Tang and Teo HC AK 17 April 2008, Andrews J",
+        "case_name": "R v Dunn",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Dunlea & Ors v Attorney General (CA 306/98, 14 June 2000)",
+        "case_name": "Dunlea v Attorney General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "R v Karalus (2005) 21 CRNZ 728 CA",
+        "case_name": "R v Karalus",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Ah-Wong (HC AK, CRI 2004-092-010705, 24 June 2005) Rodney Hansen J",
+        "case_name": "R v Ah-Wong",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2005
+      },
+      {
+        "verbatim": "Fyfe v Attorney-General [2004] NZAR 731",
+        "case_name": "Fyfe v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Pou (2002) 19 CRNZ 563, CA",
+        "case_name": "R v Pou",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Noble [2006] 3 NZLR 551",
+        "case_name": "R v Noble",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Harder (2004) 21 CRNZ 255",
+        "case_name": "R v Harder",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Ormsby (CA 493/04, 8 April 2005)",
+        "case_name": "R v Ormsby",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Hebert [1990] 2 SCR 151",
+        "case_name": "R v Hebert",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1990
+      },
+      {
+        "verbatim": "R v Taylor [1993] 1 NZLR 646, CA",
+        "case_name": "R v Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Wallace [2007] NZCA 265, 29 June 2007",
+        "case_name": "R v Wallace",
+        "neutral_citation": "[2007] NZCA 265",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Parris v Attorney General [2004] 1 NZLR 519, CA",
+        "case_name": "Parris v Attorney General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Wilson [1996] 14 CRNZ 471",
+        "case_name": "R v Wilson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1996
+      },
+      {
+        "verbatim": "R v Humphries [1982] 1 NZLR 353",
+        "case_name": "R v Humphries",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1982
+      },
+      {
+        "verbatim": "R v Christou [1997] AC 17",
+        "case_name": "R v Christou",
+        "neutral_citation": null,
+        "court": "UKHL",
+        "year": 1997
+      },
+      {
+        "verbatim": "Kitiseni & Savaiinaea v R (HC AK, T 23161, 11 August 2003)",
+        "case_name": "Kitiseni & Savaiinaea v R",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2003
+      },
+      {
+        "verbatim": "R v Steedman (CA 307/01, 27 February 2003)",
+        "case_name": "R v Steedman",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "R v Accused (CA 215/94) (1994) 12 CRNZ 500",
+        "case_name": "R v Accused",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      }
+    ],
+    "precedent_application": "Court applied Williams framework for determining whether unlawful searches were unreasonable. Applied Dehn for common law power to enter to preserve life/prevent harm. Applied Dunn and other cases on s 61 Arms Act powers. Applied Harder, Ormsby, Taylor and Wallace on s 23(1)(b) right to counsel and waiver. Applied Noble on common law search power incidental to arrest.",
+    "specific_reasoning": "Court found first search lawful under common law emergency power per Dehn. Found second search lawful under s 61 Arms Act following Dunn - commissioned officer may act on suspicion and entry justified even after arrest to ensure safety. Found third search probably unlawful but exclusion disproportionate under s 30(2)(b) balancing. Found video interview admissible despite s 23(1)(b) issue because Collins waived right following Taylor/Wallace - he was intelligent, knew his rights, and voluntarily confirmed prior admissions to exculpate his sister."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "First search - 15B Rupeke Place (8-9 June 2004)",
+        "admissible": true,
+        "reason": "Entry lawful under common law emergency power to preserve life/prevent harm. Fire Service and clanlab entries authorized under Fire Service Act s 28. Any technical impropriety in authority would be disproportionate to exclude under s 30(2)(b).",
+        "quote": "If then the entries made by fire officers at 4.50 pm and by the clanlab team at 5.45 pm are tainted by any unlawfulness arising from a lack of authority on Mr Hegarty's part that, I consider, under s 30 of the Evidence Act 2007, ought not to result in the evidence discovered being excluded. That would be disproportionate."
+      },
+      {
+        "evidence_category": "Second search - 361 West Coast Road (3 August 2005)",
+        "admissible": true,
+        "reason": "Entry lawful under s 61 Arms Act authority. Inspector Hall had reason to suspect firearms at address based on Collins' history. Entry justified even after arrest to ensure safety.",
+        "quote": "I find, as did Andrews J on the identical application, that Inspector Hall had 'reason to suspect' Mr Collins or others had access to firearms at the address and that justified entry after his arrest."
+      },
+      {
+        "evidence_category": "Third search - 563 Ridge Road (8 May 2007)",
+        "admissible": true,
+        "reason": "Initial entry probably unlawful but exclusion disproportionate under s 30(2)(b). Impropriety inadvertent, not deliberate/reckless/bad faith. Evidence high quality, offending serious. Emergency declared and warrant obtained.",
+        "quote": "For these reasons I conclude under s 30(2) that, if the evidence was improperly obtained, to exclude it would be disproportionate. That would give undue weight to the impropriety when set against the need for an effective and credible system of justice."
+      },
+      {
+        "evidence_category": "Video interview",
+        "admissible": true,
+        "reason": "Collins waived s 23(1)(b) right to counsel. He was intelligent, knew his rights, voluntarily confirmed prior admissions. Police only sought to confirm, not elicit new evidence.",
+        "quote": "Mr Collins, I find, was well aware of what he was doing. He knew what his rights were and he was capable of exercising them... So when he continued with the interview, that must have been conscious and it was unforced."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Complex case involving three separate searches at different addresses over three years. Multiple statutory powers analyzed (Fire Service Act, Arms Act, Summary Proceedings Act, Hazardous Substances Act, common law). Court also dealt with severance application and s 347 discharge application for co-accused. Evidence included active clandestine methamphetamine laboratories at all three addresses.",
+    "reasoning_summary": "Court found first search lawful under common law emergency power and Fire Service Act. Found second search lawful under s 61 Arms Act - commissioned officer had reason to suspect firearms and entry justified after arrest for safety. Found third search probably unlawful (no s 61 authority, s 22(2) did not apply, common law search power exceeded) but exclusion disproportionate - impropriety inadvertent/technical, evidence high quality, offending serious, emergency declared and warrant obtained. Video interview admissible despite s 23(1)(b) issue - Collins intelligently waived right to confirm prior admissions and exculpate sister."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_3_factors.g_avoid_physical_danger.engaged",
+      "s30_2a_impropriety_finding.improperly_obtained"
+    ],
+    "reviewer_notes": "Court's analysis of first search is complex - found entry lawful but also stated that if there was any impropriety it would be disproportionate to exclude. For third search, court stated 'probably unlawful' but then applied s 30(2)(b) balancing. The impropriety finding is therefore somewhat equivocal. Physical danger (s 30(3)(g)) was mentioned in context but not explicitly tied to that statutory factor. Court extensively analyzed multiple statutory frameworks (Fire Service Act, Hazardous Substances Act, Arms Act) and their interaction.",
+    "processed_date": "2026-07-30T11:00:55.966892",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.88,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Auckland CRI-2007-044-3210, 25 September 2008'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:00:55.967851",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 1590,
+          "end_position": 1594,
+          "parsed_value": 4.0,
+          "context": "xtensive indictment.\n[2]\nMr Collins is alleged on >>>four<<< occasions, and at three addresses, over almost th"
+        },
+        {
+          "text": "three",
+          "start_position": 1613,
+          "end_position": 1618,
+          "parsed_value": 3.0,
+          "context": "]\nMr Collins is alleged on four occasions, and at >>>three<<< addresses, over almost three years, 8 June 2004 —"
+        },
+        {
+          "text": "three",
+          "start_position": 1642,
+          "end_position": 1647,
+          "parsed_value": 3.0,
+          "context": "ur occasions, and at three addresses, over almost >>>three<<< years, 8 June 2004 —\n8 May 2007, to have manufact"
+        },
+        {
+          "text": "two",
+          "start_position": 1865,
+          "end_position": 1868,
+          "parsed_value": 2.0,
+          "context": "have supplied it to others. He is also alleged at >>>two<<<\n\nR v Collins, HC Auckland CRI-2007-044-3210, 25 S"
+        },
+        {
+          "text": "three",
+          "start_position": 2701,
+          "end_position": 2706,
+          "parsed_value": 3.0,
+          "context": " conviction, knowing him to\nbe manufacturing. All >>>three<<< are said to have cultivated cannabis.\n[4]\nThe Cro"
+        },
+        {
+          "text": "three",
+          "start_position": 2816,
+          "end_position": 2821,
+          "parsed_value": 3.0,
+          "context": "nder s 344A, an order admitting the fruits of the >>>three<<< contested searches, the first\nof two made at the "
+        },
+        {
+          "text": "two",
+          "start_position": 2855,
+          "end_position": 2858,
+          "parsed_value": 2.0,
+          "context": "its of the three contested searches, the first\nof >>>two<<< made at the first address and those made at the s"
+        },
+        {
+          "text": "three",
+          "start_position": 3400,
+          "end_position": 3405,
+          "parsed_value": 3.0,
+          "context": "rance of the indictment as it relates to him into >>>three<<<, or even\nfour, separate trials. Ms Musin and Mr D"
+        },
+        {
+          "text": "four",
+          "start_position": 3415,
+          "end_position": 3419,
+          "parsed_value": 4.0,
+          "context": "dictment as it relates to him into three, or even\n>>>four<<<, separate trials. Ms Musin and Mr De Fontenay joi"
+        },
+        {
+          "text": "three",
+          "start_position": 3856,
+          "end_position": 3861,
+          "parsed_value": 3.0,
+          "context": "ace jointly.\nArray of Issues\n[6]\nThe first of the >>>three<<< contested searches, at 15B Rupeke Place, Henderso"
+        },
+        {
+          "text": "three",
+          "start_position": 4226,
+          "end_position": 4231,
+          "parsed_value": 3.0,
+          "context": "of 563 Ridge Road, Coatesville.\n[7]\nEach of these >>>three<<< searches, the defence says, rests on an unlawful "
+        },
+        {
+          "text": "two",
+          "start_position": 5302,
+          "end_position": 5305,
+          "parsed_value": 2.0,
+          "context": " re-enter until they had a warrant.\n[9]\nThere are >>>two<<< issues, broadly speaking. One is whether before 8"
+        },
+        {
+          "text": "One",
+          "start_position": 5332,
+          "end_position": 5335,
+          "parsed_value": 1.0,
+          "context": "rant.\n[9]\nThere are two issues, broadly speaking. >>>One<<< is whether before 8 June 2004 the police had grou"
+        },
+        {
+          "text": "four",
+          "start_position": 5567,
+          "end_position": 5571,
+          "parsed_value": 4.0,
+          "context": "n their common law or statutory powers. The first >>>four<<< counts in the indictment arising\nfrom that search"
+        },
+        {
+          "text": "seven",
+          "start_position": 6200,
+          "end_position": 6205,
+          "parsed_value": 7.0,
+          "context": "quad. The result was, as is reflected in the next >>>seven<<< counts in the indictment, counts 5 — 11,\nagain al"
+        },
+        {
+          "text": "two",
+          "start_position": 6364,
+          "end_position": 6367,
+          "parsed_value": 2.0,
+          "context": "nd related possession charges. Also\npossession of >>>two<<< rifles and ammunition. One of the rifles was, whe"
+        },
+        {
+          "text": "One",
+          "start_position": 6391,
+          "end_position": 6394,
+          "parsed_value": 1.0,
+          "context": "es. Also\npossession of two rifles and ammunition. >>>One<<< of the rifles was, when found, loaded and ready t"
+        },
+        {
+          "text": "eight",
+          "start_position": 7846,
+          "end_position": 7851,
+          "parsed_value": 8.0,
+          "context": "methamphetamine\nfor supply and of ammunition, and >>>eight<<< counts of receiving.\n[14]\nAn apparently isolated "
+        },
+        {
+          "text": "two",
+          "start_position": 8405,
+          "end_position": 8408,
+          "parsed_value": 2.0,
+          "context": "rom those arising on the preceding\nsearch, almost >>>two<<< years before. The fate of the balance of the coun"
+        },
+        {
+          "text": "two",
+          "start_position": 9919,
+          "end_position": 9922,
+          "parsed_value": 2.0,
+          "context": "pply and supply, cultivating cannabis, possessing >>>two<<< sawn off shotguns and\nammunition, and an explosiv"
+        },
+        {
+          "text": "four",
+          "start_position": 9986,
+          "end_position": 9990,
+          "parsed_value": 4.0,
+          "context": "guns and\nammunition, and an explosive device, and >>>four<<< instances of receiving.\n[18]\nMs Musin, who held t"
+        },
+        {
+          "text": "three",
+          "start_position": 10970,
+          "end_position": 10975,
+          "parsed_value": 3.0,
+          "context": "ion 30 inquiry\n[20]\nThe challenges concerning the >>>three<<< searches and the interview are to be decided in t"
+        },
+        {
+          "text": "three",
+          "start_position": 12949,
+          "end_position": 12954,
+          "parsed_value": 3.0,
+          "context": "1957, after the property had already been entered >>>three<<< times,\nand the main incriminating evidence identi"
+        },
+        {
+          "text": "two",
+          "start_position": 14411,
+          "end_position": 14414,
+          "parsed_value": 2.0,
+          "context": " address.\n7.\nA witness near the dwelling reported >>>two<<< males and a female decamping from the\naddress sho"
+        },
+        {
+          "text": "two",
+          "start_position": 14688,
+          "end_position": 14691,
+          "parsed_value": 2.0,
+          "context": "selves of the immediate\narea.\n9.\nAt about 3.30 pm >>>two<<< boys (Levi and Kyle Wood) aged 12 and 13 arrived "
+        },
+        {
+          "text": "two",
+          "start_position": 15550,
+          "end_position": 15553,
+          "parsed_value": 2.0,
+          "context": "ed in the upstairs part of the address. There\nare >>>two<<< glass Pyrex dishes with scrapings of a white powd"
+        },
+        {
+          "text": "one",
+          "start_position": 20773,
+          "end_position": 20776,
+          "parsed_value": 1.0,
+          "context": "arrant, or was seeking a pretext to enter without >>>one<<<. On 8 June, moreover, what Mr\nRankin told Detecti"
+        },
+        {
+          "text": "two",
+          "start_position": 21109,
+          "end_position": 21112,
+          "parsed_value": 2.0,
+          "context": "e responded.\n[38]\nMr Rankin also said that he saw >>>two<<< men and a woman leave rapidly in a station wagon."
+        },
+        {
+          "text": "One",
+          "start_position": 21163,
+          "end_position": 21166,
+          "parsed_value": 1.0,
+          "context": "men and a woman leave rapidly in a station wagon. >>>One<<< man,\nwhom he described, as is now apparent, looke"
+        },
+        {
+          "text": "two",
+          "start_position": 21289,
+          "end_position": 21292,
+          "parsed_value": 2.0,
+          "context": "woman, whom he said had moved\nback to the address >>>two<<< months before, with her two boys, as is now appar"
+        },
+        {
+          "text": "two",
+          "start_position": 21317,
+          "end_position": 21320,
+          "parsed_value": 2.0,
+          "context": "d\nback to the address two months before, with her >>>two<<< boys, as is now apparent, was in all likelihood\nM"
+        },
+        {
+          "text": "three",
+          "start_position": 21636,
+          "end_position": 21641,
+          "parsed_value": 3.0,
+          "context": "onsistent.\nSenior Sergeant Miller, accompanied by >>>three<<< officers, went immediately to the address. He not"
+        },
+        {
+          "text": "three",
+          "start_position": 23247,
+          "end_position": 23252,
+          "parsed_value": 3.0,
+          "context": "s\n[43]\nAt 3.37 pm the Fire Service arrived led by >>>three<<< senior officers, the area commander, the station\n"
+        },
+        {
+          "text": "one",
+          "start_position": 24119,
+          "end_position": 24122,
+          "parsed_value": 1.0,
+          "context": "so prepared to send in officers to\nensure that no->>>one<<< within the address was injured. They were not pre"
+        },
+        {
+          "text": "two",
+          "start_position": 24441,
+          "end_position": 24444,
+          "parsed_value": 2.0,
+          "context": "of a clandestine laboratory\nteam.\n[46]\nAt 4.50 pm >>>two<<< fire officers, authorised by Mr Hegarty under s 2"
+        },
+        {
+          "text": "six",
+          "start_position": 24597,
+          "end_position": 24600,
+          "parsed_value": 6.0,
+          "context": "hepa, entered the unit and made a check that took >>>six<<< minutes. They confirmed that there\nwas no-one ins"
+        },
+        {
+          "text": "one",
+          "start_position": 24643,
+          "end_position": 24646,
+          "parsed_value": 1.0,
+          "context": "ook six minutes. They confirmed that there\nwas no->>>one<<< inside, and no risk of fire or explosion. In the "
+        },
+        {
+          "text": "three",
+          "start_position": 25132,
+          "end_position": 25137,
+          "parsed_value": 3.0,
+          "context": "a\nHenderson justice of the peace.\n[48]\nAt 5.20 pm >>>three<<< ESR staff arrived and they were joined by Detecti"
+        },
+        {
+          "text": "six",
+          "start_position": 25706,
+          "end_position": 25709,
+          "parsed_value": 6.0,
+          "context": "d guard.\nThe search warrant, obtained at 9:10 pm, >>>six<<< hours after the first entry and four hours after "
+        },
+        {
+          "text": "four",
+          "start_position": 25742,
+          "end_position": 25746,
+          "parsed_value": 4.0,
+          "context": "d at 9:10 pm, six hours after the first entry and >>>four<<< hours after the second,\ndid not, Detective Sergea"
+        },
+        {
+          "text": "two",
+          "start_position": 25955,
+          "end_position": 25958,
+          "parsed_value": 2.0,
+          "context": " day.\nIssues of authority\n[50]\nThe defence mounts >>>two<<< attacks to these two entries, each of which depen"
+        },
+        {
+          "text": "two",
+          "start_position": 25976,
+          "end_position": 25979,
+          "parsed_value": 2.0,
+          "context": "rity\n[50]\nThe defence mounts two attacks to these >>>two<<< entries, each of which depended on the exercise o"
+        },
+        {
+          "text": "two",
+          "start_position": 26326,
+          "end_position": 26329,
+          "parsed_value": 2.0,
+          "context": "ry by the clandestine laboratory\nteam, if not the >>>two<<< fire officers, the s 28(3A) power was incapable o"
+        },
+        {
+          "text": "two",
+          "start_position": 28660,
+          "end_position": 28663,
+          "parsed_value": 2.0,
+          "context": "cally.\n[57]\nThe extraordinary powers given by the >>>two<<< Acts, those in s 28(4) of the 1975 Act and those "
+        },
+        {
+          "text": "two",
+          "start_position": 28888,
+          "end_position": 28891,
+          "parsed_value": 2.0,
+          "context": "4. And, moreover, those clothed with power by the >>>two<<< Acts are the same. An enforcement\nofficer under t"
+        },
+        {
+          "text": "one",
+          "start_position": 29377,
+          "end_position": 29380,
+          "parsed_value": 1.0,
+          "context": " when there has not already been a response under\n>>>one<<< of a number of other statutes; and, most pertinen"
+        },
+        {
+          "text": "two",
+          "start_position": 29888,
+          "end_position": 29891,
+          "parsed_value": 2.0,
+          "context": "whether, contrary to the concerted schemes\nof the >>>two<<< Acts, and even if the 1975 Act were pre-emptive, "
+        },
+        {
+          "text": "one",
+          "start_position": 31101,
+          "end_position": 31104,
+          "parsed_value": 1.0,
+          "context": "ut understanding how the arms engaged interrelate >>>one<<< with another. Section 135\nof the 1996 Act confers"
+        },
+        {
+          "text": "two",
+          "start_position": 31527,
+          "end_position": 31530,
+          "parsed_value": 2.0,
+          "context": "n questioning Mr Hegarty's right to authorise the >>>two<<< entries made. That turns on s 28(3A),\nthe purpose"
+        },
+        {
+          "text": "two",
+          "start_position": 31935,
+          "end_position": 31938,
+          "parsed_value": 2.0,
+          "context": "e no question that when Mr Hegarty authorised the >>>two<<< entries to be made, that was what he\nwas setting "
+        },
+        {
+          "text": "two",
+          "start_position": 33239,
+          "end_position": 33242,
+          "parsed_value": 2.0,
+          "context": "icular powers; the most pertinent being the first >>>two<<< and the most general\nof the last. He or she:\n“(a)"
+        },
+        {
+          "text": "one",
+          "start_position": 36403,
+          "end_position": 36406,
+          "parsed_value": 1.0,
+          "context": "sistent with a tick book. Detective Sinisa seized >>>one<<< plastic bag containing 70 grams of powder and\nano"
+        },
+        {
+          "text": "two",
+          "start_position": 38227,
+          "end_position": 38230,
+          "parsed_value": 2.0,
+          "context": "ve .22\nrounds and empty shell casings. There were >>>two<<< rifle telescopes. Of greater concern, there was a"
+        },
+        {
+          "text": "two",
+          "start_position": 38439,
+          "end_position": 38442,
+          "parsed_value": 2.0,
+          "context": "\ndiscovered downstairs. A bomb in the bedroom and >>>two<<< in the warehouse were also discovered. They\nwere "
+        },
+        {
+          "text": "two",
+          "start_position": 40202,
+          "end_position": 40205,
+          "parsed_value": 2.0,
+          "context": "Coast Road is a commercial property with at least >>>two<<< businesses on it.\n6.\n361 is the number shown on t"
+        },
+        {
+          "text": "two",
+          "start_position": 43015,
+          "end_position": 43018,
+          "parsed_value": 2.0,
+          "context": "en an explosion from within the\nbuilding and that >>>two<<< males and a female had decamped in a vehicle.\n20."
+        },
+        {
+          "text": "two",
+          "start_position": 44313,
+          "end_position": 44316,
+          "parsed_value": 2.0,
+          "context": "ufactured and Collins' fingerprints were found on\n>>>two<<< pieces of equipment which were used in this proce"
+        },
+        {
+          "text": "two",
+          "start_position": 44958,
+          "end_position": 44961,
+          "parsed_value": 2.0,
+          "context": "e knew that Mr Collins was at the address.\nOn the >>>two<<< earlier searches they had located evidence of off"
+        },
+        {
+          "text": "two",
+          "start_position": 48498,
+          "end_position": 48501,
+          "parsed_value": 2.0,
+          "context": "hat decision, Keith J at para [15], describes the >>>two<<< powers conferred as “important and\nunusual”, espe"
+        },
+        {
+          "text": "two",
+          "start_position": 48701,
+          "end_position": 48704,
+          "parsed_value": 2.0,
+          "context": "ibed further in para [16]. But in identifying the >>>two<<< features of those powers that he describes\nas not"
+        },
+        {
+          "text": "two",
+          "start_position": 48868,
+          "end_position": 48871,
+          "parsed_value": 2.0,
+          "context": "cised. All that he does is to describe\nwhat those >>>two<<< features are, and he does so neutrally. He says t"
+        },
+        {
+          "text": "two",
+          "start_position": 52758,
+          "end_position": 52761,
+          "parsed_value": 2.0,
+          "context": " accept, from Senior Constable Haynes of at least >>>two<<< Head Hunter\ngang members or associates at the add"
+        },
+        {
+          "text": "two",
+          "start_position": 53759,
+          "end_position": 53762,
+          "parsed_value": 2.0,
+          "context": "derstood Mr Collins had,\nor was believed to have, >>>two<<< shotguns; as to which he made a contemporary note"
+        },
+        {
+          "text": "two",
+          "start_position": 54087,
+          "end_position": 54090,
+          "parsed_value": 2.0,
+          "context": "n clear. In the recent search of 15B Rupeke\nPlace >>>two<<< rifles had been found and, in addition .22 rounds"
+        },
+        {
+          "text": "two",
+          "start_position": 54233,
+          "end_position": 54236,
+          "parsed_value": 2.0,
+          "context": "s.\nIt is conceivable that in their discussion the >>>two<<< became conflated. Inspector Hall's contemporary n"
+        },
+        {
+          "text": "two",
+          "start_position": 54926,
+          "end_position": 54929,
+          "parsed_value": 2.0,
+          "context": "gnificant. It may be that he saw, as he says, the >>>two<<< shotguns as “icing on the cake”,\nand that he migh"
+        },
+        {
+          "text": "two",
+          "start_position": 55867,
+          "end_position": 55870,
+          "parsed_value": 2.0,
+          "context": "weapons were discovered in the address, let alone >>>two<<< shotguns. But that is not\ndecisive either. On the"
+        },
+        {
+          "text": "two",
+          "start_position": 56004,
+          "end_position": 56007,
+          "parsed_value": 2.0,
+          "context": "I now come, Mr Collins was found in possession\nof >>>two<<< sawn-off shotguns. Inspector Hall's exercise of d"
+        },
+        {
+          "text": "one",
+          "start_position": 61151,
+          "end_position": 61154,
+          "parsed_value": 1.0,
+          "context": "d 20 — 30 cannabis plants\nthat were approximately >>>one<<< metre in height.\n16.\nUpon discovery of the clande"
+        },
+        {
+          "text": "two",
+          "start_position": 61524,
+          "end_position": 61527,
+          "parsed_value": 2.0,
+          "context": "s of cash. In Mr Collins' bedroom they\ndiscovered >>>two<<< sawn-off shotguns and ammunition.\n\nR v Collins, H"
+        },
+        {
+          "text": "one",
+          "start_position": 65746,
+          "end_position": 65749,
+          "parsed_value": 1.0,
+          "context": "t 563 Ridge Road a number of times. There, at any >>>one<<< time, in clear view,\nwere as many as 8 — 12 vehic"
+        },
+        {
+          "text": "One",
+          "start_position": 65844,
+          "end_position": 65847,
+          "parsed_value": 1.0,
+          "context": "vehicles. He began to check registration numbers. >>>One<<<, he discovered, was\nregistered in the name of Gay"
+        },
+        {
+          "text": "one",
+          "start_position": 66339,
+          "end_position": 66342,
+          "parsed_value": 1.0,
+          "context": "lity and he recalled that Mr Collins\nused to have >>>one<<<. He checked the registration plate. It ought, he "
+        },
+        {
+          "text": "three",
+          "start_position": 67013,
+          "end_position": 67018,
+          "parsed_value": 3.0,
+          "context": "ration order. For the reasons that applied\non the >>>three<<< earlier occasions, he decided that the armed offe"
+        },
+        {
+          "text": "two",
+          "start_position": 67421,
+          "end_position": 67424,
+          "parsed_value": 2.0,
+          "context": "e target address.” This was to be\naccomplished in >>>two<<< phases, the first surveillance and the second thi"
+        },
+        {
+          "text": "one",
+          "start_position": 67895,
+          "end_position": 67898,
+          "parsed_value": 1.0,
+          "context": "e made under the warrant. Amongst the field tasks >>>one<<< sets out the sequence\ncontemplated most explicitl"
+        },
+        {
+          "text": "Three",
+          "start_position": 69869,
+          "end_position": 69874,
+          "parsed_value": 3.0,
+          "context": "er s 61.\nArmed offenders squad incident log\n[127]\n>>>Three<<< armed offenders squad teams were sent into the ad"
+        },
+        {
+          "text": "Two",
+          "start_position": 69974,
+          "end_position": 69977,
+          "parsed_value": 2.0,
+          "context": "dress that morning to cordon, contain and\nappeal. >>>Two<<< were to clear the address. The third was to secur"
+        },
+        {
+          "text": "one",
+          "start_position": 70308,
+          "end_position": 70311,
+          "parsed_value": 1.0,
+          "context": "nts to come out. At 6.10 am\ncontact was made with >>>one<<< man in the house. He was instructed to come out. "
+        },
+        {
+          "text": "one",
+          "start_position": 70468,
+          "end_position": 70471,
+          "parsed_value": 1.0,
+          "context": "as made. This went to an answer phone. By 6.20 am >>>one<<< man was in\ncustody and squad members had entered "
+        },
+        {
+          "text": "three",
+          "start_position": 72120,
+          "end_position": 72125,
+          "parsed_value": 3.0,
+          "context": ".30 am Constable Hayde became responsible for the >>>three<<< others. He told them they were detained\nunder s 6"
+        },
+        {
+          "text": "three",
+          "start_position": 72243,
+          "end_position": 72248,
+          "parsed_value": 3.0,
+          "context": "em and advised them of their right to advice. All >>>three<<< elected to remain\nsilent. Before 6.40 am he learn"
+        },
+        {
+          "text": "two",
+          "start_position": 78582,
+          "end_position": 78585,
+          "parsed_value": 2.0,
+          "context": " had been\nmanufactured.\n[144]\nAlso found were the >>>two<<< sawn-off shotguns and shells, the improvised expl"
+        },
+        {
+          "text": "two",
+          "start_position": 78706,
+          "end_position": 78709,
+          "parsed_value": 2.0,
+          "context": "nabis\nupstairs, the pipes, the pocket scales, the >>>two<<< plastic containers with cannabis, and 27 cannabis"
+        },
+        {
+          "text": "one",
+          "start_position": 84349,
+          "end_position": 84352,
+          "parsed_value": 1.0,
+          "context": "ement while the police were attempting to contact >>>one<<<; a statement\nthat implicated him indirectly. The "
+        },
+        {
+          "text": "One",
+          "start_position": 84652,
+          "end_position": 84655,
+          "parsed_value": 1.0,
+          "context": " to Taylor and to Harder at para [60] said this:\n“>>>One<<< possible argument would be that once a detainee s"
+        },
+        {
+          "text": "one",
+          "start_position": 85863,
+          "end_position": 85866,
+          "parsed_value": 1.0,
+          "context": "n agreement).\nQ.\nWhat garage is it in?\nA.\nThe big >>>one<<<, nothing anywhere else.\nQ.\nAnd who has been doing"
+        },
+        {
+          "text": "six",
+          "start_position": 88943,
+          "end_position": 88946,
+          "parsed_value": 6.0,
+          "context": "er name,\nand that she had not seen Mr Collins for >>>six<<< years but agreed to let him stay because of probl"
+        },
+        {
+          "text": "two",
+          "start_position": 89161,
+          "end_position": 89164,
+          "parsed_value": 2.0,
+          "context": "arrived at the police station, Ms Musin also said >>>two<<< other\nthings in general conversation. She did not"
+        },
+        {
+          "text": "two",
+          "start_position": 90034,
+          "end_position": 90037,
+          "parsed_value": 2.0,
+          "context": "be supported by the evidence. In most cases these >>>two<<< propositions are\nlikely to amount to much the sam"
+        },
+        {
+          "text": "three",
+          "start_position": 90853,
+          "end_position": 90858,
+          "parsed_value": 3.0,
+          "context": "ultivation of cannabis count, is laid against all >>>three<<<. It relates to all the cannabis in the\nhouse. In "
+        },
+        {
+          "text": "seven",
+          "start_position": 90981,
+          "end_position": 90986,
+          "parsed_value": 7.0,
+          "context": "nnabis plants in 25 pots. In the downstairs room, >>>seven<<< cannabis plants\none metre tall, and 13 cannabis p"
+        },
+        {
+          "text": "one",
+          "start_position": 91003,
+          "end_position": 91006,
+          "parsed_value": 1.0,
+          "context": "ts. In the downstairs room, seven cannabis plants\n>>>one<<< metre tall, and 13 cannabis plants 15 — 20 centim"
+        },
+        {
+          "text": "six",
+          "start_position": 91126,
+          "end_position": 91129,
+          "parsed_value": 6.0,
+          "context": "e, and 17 cannabis plants 10\ncentimetres tall and >>>six<<< cannabis plants five centimetres tall in a growin"
+        },
+        {
+          "text": "five",
+          "start_position": 91146,
+          "end_position": 91150,
+          "parsed_value": 5.0,
+          "context": "lants 10\ncentimetres tall and six cannabis plants >>>five<<< centimetres tall in a growing cabinet.\n[171]\nMs M"
+        },
+        {
+          "text": "two",
+          "start_position": 91362,
+          "end_position": 91365,
+          "parsed_value": 2.0,
+          "context": "s and mini scales. In the bathroom next door were >>>two<<< containers of cannabis. A jury might\ninfer that M"
+        },
+        {
+          "text": "three",
+          "start_position": 94295,
+          "end_position": 94300,
+          "parsed_value": 3.0,
+          "context": "erance of the counts, as they relate to him, into >>>three<<<, or even four. He seeks a\nseparate trial as to th"
+        },
+        {
+          "text": "four",
+          "start_position": 94310,
+          "end_position": 94314,
+          "parsed_value": 4.0,
+          "context": "ounts, as they relate to him, into three, or even >>>four<<<. He seeks a\nseparate trial as to the counts resul"
+        },
+        {
+          "text": "two",
+          "start_position": 94378,
+          "end_position": 94381,
+          "parsed_value": 2.0,
+          "context": "eparate trial as to the counts resulting from the >>>two<<< searches of 15B Rupeke Place, Henderson, or\nperha"
+        },
+        {
+          "text": "two",
+          "start_position": 94434,
+          "end_position": 94437,
+          "parsed_value": 2.0,
+          "context": "arches of 15B Rupeke Place, Henderson, or\nperhaps >>>two<<< trials. He seeks separate trials in respect of th"
+        },
+        {
+          "text": "three",
+          "start_position": 94574,
+          "end_position": 94579,
+          "parsed_value": 3.0,
+          "context": " Eden,\nand 563 Ridge Road, Coatesville.\n[179]\nThe >>>three<<< or four sets of counts, he contends, are all sepa"
+        },
+        {
+          "text": "four",
+          "start_position": 94583,
+          "end_position": 94587,
+          "parsed_value": 4.0,
+          "context": "d 563 Ridge Road, Coatesville.\n[179]\nThe three or >>>four<<< sets of counts, he contends, are all separated by"
+        },
+        {
+          "text": "three",
+          "start_position": 94647,
+          "end_position": 94652,
+          "parsed_value": 3.0,
+          "context": "ounts, he contends, are all separated by time and >>>three<<< as to place. A year\nlies between the counts resul"
+        },
+        {
+          "text": "Two",
+          "start_position": 94799,
+          "end_position": 94802,
+          "parsed_value": 2.0,
+          "context": " those emanating from\nthe West Coast Road search. >>>Two<<< years lies between those latter counts and those "
+        },
+        {
+          "text": "one",
+          "start_position": 95732,
+          "end_position": 95735,
+          "parsed_value": 1.0,
+          "context": "nversely, s 340(3) provides that severance of any\n>>>one<<< or more of such counts may be ordered where it is"
+        },
+        {
+          "text": "one",
+          "start_position": 95928,
+          "end_position": 95931,
+          "parsed_value": 1.0,
+          "context": "t must balance the interests of an accused on the >>>one<<< hand against\nthe public interest in the fair and "
+        },
+        {
+          "text": "three",
+          "start_position": 97119,
+          "end_position": 97124,
+          "parsed_value": 3.0,
+          "context": "as it is, is that he manufactured\npersistently at >>>three<<< addresses at which he lived and committed, invari"
+        },
+        {
+          "text": "three",
+          "start_position": 97328,
+          "end_position": 97333,
+          "parsed_value": 3.0,
+          "context": "and equipment at each address. He\nwas also at all >>>three<<< addresses in possession of ammunition, and at two"
+        },
+        {
+          "text": "two",
+          "start_position": 97380,
+          "end_position": 97383,
+          "parsed_value": 2.0,
+          "context": "ree addresses in possession of ammunition, and at >>>two<<< of the addresses firearms. Also\nstolen property a"
+        },
+        {
+          "text": "two",
+          "start_position": 97435,
+          "end_position": 97438,
+          "parsed_value": 2.0,
+          "context": "f the addresses firearms. Also\nstolen property at >>>two<<< and on all three occasions cannabis.\n[185]\nDespit"
+        },
+        {
+          "text": "three",
+          "start_position": 97450,
+          "end_position": 97455,
+          "parsed_value": 3.0,
+          "context": " firearms. Also\nstolen property at two and on all >>>three<<< occasions cannabis.\n[185]\nDespite the fact that t"
+        },
+        {
+          "text": "three",
+          "start_position": 97515,
+          "end_position": 97520,
+          "parsed_value": 3.0,
+          "context": " cannabis.\n[185]\nDespite the fact that there were >>>three<<< addresses, and significant time did pass, that co"
+        },
+        {
+          "text": "three",
+          "start_position": 98877,
+          "end_position": 98882,
+          "parsed_value": 3.0,
+          "context": "order admitting the fruits of the searches at the >>>three<<<\naddresses, and Mr Collins' video interview after "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

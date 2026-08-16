@@ -1,0 +1,248 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Paki",
+    "year": 2023,
+    "citation": "[2023] NZDC 14686",
+    "court": "NZDC",
+    "court_location": "Tauranga",
+    "judge_name": "Judge P G Mabey KC",
+    "counsel_prosecution": "L Mulder",
+    "counsel_defence": "W Nabney"
+  },
+  "charges_context": {
+    "nature_of_charges": "Sexual violation by rape and receiving commercial sexual services without a condom",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application in District Court"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Video recording of sexual activity made by hidden camera in motel room",
+    "evidence_categories": [
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "unclear"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Privacy rights in engaging in intimate sexual activity",
+        "quote": "The defendant's privacy rights in engaging in intimate sexual activity with the complainant are high. He has a reasonable expectation of privacy, indeed it is difficult to imagine anything more private than sexual intercourse — perhaps the intense intimacy of child birth and the privacy rights that would attach to that."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "There is no dispute that the defendant is not subject to s 3 of the NZ Bill of Rights Act 1990."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "I have reached the clear view that the recording amounts to improperly obtained evidence as it was procured unfairly.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The defendant's right to privacy in these circumstances is high and the intrusion is serious.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "The intrusion was deliberate and I consider a lack of bad faith is neutral.",
+      "note": "Court found deliberate nature pointed to exclusion, but lack of bad faith was neutral"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the improperly obtained evidence is probative of the offending.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offences are serious",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "That said, I have already noted Mr Nabney's submission, with which I agree, that if the complainant's safety was at the heart of [witness A]'s actions he need not have made a recording. The recording did not enhance his ability to protect his partner.",
+      "note": "Court agreed that recording was unnecessary; other techniques (microphone, standing outside door) were available"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": "Criminal prosecution of witness A",
+      "quote": "I do not consider there are any alternative remedies to exclusion. The fact that [witness A] has now been charged with a criminal offence is not a remedy to assuage the serious intrusion of the defendant's right to privacy.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Abuse of process",
+        "direction": "favours_exclusion",
+        "quote": "Acknowledging the probative value of the recording and the seriousness of the offences, no matter which road I travel I inevitably reach a destination named abuse of process. I consider that to allow the prosecution to use the evidence contained in the recording would be an abuse of process. It would be an affront to justice for the Court to condone the breach of the defendant's privacy and for the Crown to rely upon the illegally and unfairly obtained recording."
+      },
+      {
+        "description": "Pre-emptive, contrived nature of evidence gathering",
+        "direction": "favours_exclusion",
+        "quote": "The recording was not, as in Keighran, in response to sexual offending and done under pressure. The acts of [witness A] and his partner, the complainant, cannot be excused as a mistake or a technical breach. To the contrary their acts are pre- emptive, contrived, controlled, deliberate, illegal and in my view unfair."
+      },
+      {
+        "description": "Impact on sex work industry and client privacy expectations",
+        "direction": "favours_exclusion",
+        "quote": "Sex work is a legal and popular industry in this country. For the court to condone the actions of [witness A] and his partner not only undermines public confidence in our system of justice it would seriously undermine the integrity of those that practise as sex workers whose clients can rightly expect privacy."
+      },
+      {
+        "description": "Prosecution still has a case without the recording",
+        "direction": "favours_exclusion",
+        "quote": "But the Crown still have a case against Mr Paki. The complainant can give evidence of what occurred in the room. [Witness A] has an admission by Mr Paki that he removed the condom."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "For the purposes of s 30(2)(b) of the Act the exclusion of the evidence is proportionate to the impropriety taking into account the need for an effective and credible system of justice. Sex work is a legal and popular industry in this country. For the court to condone the actions of [witness A] and his partner not only undermines public confidence in our system of justice it would seriously undermine the integrity of those that practise as sex workers whose clients can rightly expect privacy.",
+      "note": null
+    },
+    "note": null
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Holford [2001] 1 NZLR 385",
+        "case_name": "R v Holford",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "Keighran v R [2022] NZCA 75",
+        "case_name": "Keighran v R",
+        "neutral_citation": "[2022] NZCA 75",
+        "court": "NZCA",
+        "year": 2022
+      },
+      {
+        "verbatim": "R v Wichman [2015] NZSC 198",
+        "case_name": "R v Wichman",
+        "neutral_citation": "[2015] NZSC 198",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Fan v R [2012] NZCA 114",
+        "case_name": "Fan v R",
+        "neutral_citation": "[2012] NZCA 114",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Moore v R [2022] NZCA 109",
+        "case_name": "Moore v R",
+        "neutral_citation": "[2022] NZCA 109",
+        "court": "NZCA",
+        "year": 2022
+      },
+      {
+        "verbatim": "R v Reynolds [2017] NZCA 611",
+        "case_name": "R v Reynolds",
+        "neutral_citation": "[2017] NZCA 611",
+        "court": "NZCA",
+        "year": 2017
+      }
+    ],
+    "precedent_application": "Court distinguished Keighran v R on the facts. In Keighran, a photograph was taken in the heat of the moment after an indecent assault and was held admissible. Here, the camera was pre-installed and recordings were kept for 30 days. Court applied Holford's abuse of process analysis and Reynolds' principle that evidence from criminal activity of which defendant was victim is properly categorised as unfairly obtained.",
+    "specific_reasoning": "The Court found Keighran distinguishable because in that case the photograph was taken in response to sexual offending under pressure, whereas here the recording was 'pre-emptive, contrived, controlled, deliberate, illegal'. The Court applied Reynolds to find that admitting evidence from criminal activity (s 216 Crimes Act breach) of which defendant was victim constitutes unfairly obtained evidence. The Court also applied Holford's abuse of process framework, considering competing public interests including effective prosecution."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Video recording of sexual activity",
+        "admissible": false,
+        "reason": "Improperly obtained under s 30(5)(c) as unfairly obtained; exclusion proportionate to impropriety; abuse of process",
+        "quote": "The Crown cannot use the recording in evidence and [witness A] cannot give evidence of what he saw or heard through use of the camera."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a private citizen (not state agent) making an intimate visual recording in breach of s 216 Crimes Act. The recording was made in the context of sex work, with the stated purpose of ensuring the safety of the sex worker. The court extended s 30 analysis to non-state actors and considered the broader implications for the sex work industry and client privacy expectations.",
+    "reasoning_summary": "The court found the video recording was improperly obtained under s 30(5)(c) as unfairly obtained. Although NZBORA did not apply (non-state actor), the defendant had high privacy rights in intimate sexual activity and the intrusion was serious. The recording was deliberate, pre-emptive and contrived, not a heat-of-the-moment response to offending. Alternative investigatory techniques were available. The recording was unnecessary for safety purposes. No alternative remedy could address the privacy breach. Despite the probative value of the evidence and seriousness of the charges, exclusion was proportionate and necessary to avoid abuse of process and maintain public confidence in justice, particularly given the legitimate privacy expectations of clients in the legal sex work industry."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a clear and well-reasoned judgment with explicit findings on most s 30 factors. The court also excluded any oral evidence from witness A based on his observations through the camera, extending the exclusion beyond just the recording itself. The judgment contains detailed analysis of abuse of process and the residual common law discretion to exclude unfairly obtained evidence.",
+    "processed_date": "2026-07-30T19:33:04.513182",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.82,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:33:04.513569",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 5820,
+          "end_position": 5823,
+          "parsed_value": 1.0,
+          "context": "usiness as a sex worker. He\nsaid that Tauranga is >>>one<<< of their best cities to visit as they get a lot o"
+        },
+        {
+          "text": "one",
+          "start_position": 10843,
+          "end_position": 10846,
+          "parsed_value": 1.0,
+          "context": "ht of the\ncircumstances as a technical breach and >>>one<<< that was arguably justifiable in the circumstance"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

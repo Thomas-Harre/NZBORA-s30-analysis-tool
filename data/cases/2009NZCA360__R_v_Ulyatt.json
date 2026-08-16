@@ -1,0 +1,220 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Ulyatt",
+    "year": 2009,
+    "citation": "[2009] NZCA 360",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Baragwanath J, Randerson J, Panckhurst J",
+    "counsel_prosecution": "H A Wrigley; Crown Law Office, Wellington",
+    "counsel_defence": "R A A Weir; Teltley-Jones Thom Sexton, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Cultivation of cannabis, possession of cannabis for supply and possession of equipment",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for leave to appeal dismissed; Court of Appeal found no reasonable prospect of success"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Cannabis plants, dried cannabis plant material and equipment for cultivating cannabis found during search",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "It may be, as Mr Weir submitted, that the illegality of the search also rendered it unreasonable for the purposes of s 21 of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court acknowledged possible s 21 breach but did not make final determination, noting it was unnecessary because same conclusion would be reached whether search was characterised as unreasonable as well as illegal"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "the Chief Judge found that evidence of cannabis cultivation found at the applicant's address was admissible at his trial despite a finding that the police did not, at the time of the search, have with them a warrant for the search of the applicant's property... The Judge found that the mistake by the police was technical in nature and although the search was illegal",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_admission",
+      "quote": "The importance of the right breached, while more than merely technical, was less serious in the present case because both the applicant and the co-offender were aware of the purpose for which the warrant was being executed and did not ask to see a copy of the warrant",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "There is no challenge to the finding by the Judge that the police acted in good faith and that their conduct was no more than 'sloppy'",
+      "note": "Court also found 'by an oversight, the correct warrant was not taken to the property at the time of the search' and 'the police did not know about their mistake at the time of the search'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the improperly obtained evidence is vital to the success of the prosecution",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The offences with which the applicant is charged are serious but are not at the top end of seriousness amongst offences generally",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Not relevant",
+      "note": "Court explicitly stated this factor was not relevant"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There were no alternative remedies to the exclusion of the evidence which could provide adequate redress to the applicant",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Not relevant",
+      "note": "Court explicitly stated this factor was not relevant"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no particular urgency in obtaining the improperly obtained evidence",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Police had validly obtained a warrant authorising the search",
+        "direction": "favours_admission",
+        "quote": "the police had properly obtained a valid warrant which authorised them to search the property"
+      },
+      {
+        "description": "Discovery of evidence was inevitable - correct warrant could have been easily obtained",
+        "direction": "favours_admission",
+        "quote": "we are prepared to infer on the evidence available to us that it would have been a straightforward matter for the police to have had the correct warrant delivered to the premises had their mistake been drawn to their attention at the time. It follows that the discovery of the evidence was inevitable despite the mistake by the police."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "More than merely technical but less serious due to circumstances",
+      "quote": "We are disposed to agree with Mr Weir's submission that the failure by the police to have the correct warrant in their possession at the time of the search was more than a mere technicality... The importance of the right breached, while more than merely technical, was less serious in the present case"
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded: 'we are satisfied there is no reasonable basis to challenge the Chief Judge's conclusion that the exclusion of the evidence would be disproportionate in terms of s 30(2) of the Evidence Act in the circumstances of this case'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Leonard [2008] NZLR 218 (CA)",
+        "case_name": "R v Leonard",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Rural Timber Ltd v Hughes [1987] 2 CRNZ 663 at 675 (HC)",
+        "case_name": "Rural Timber Ltd v Hughes",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1987
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied R v Leonard Practice Note on leave to appeal criteria. Court adopted reasoning from Rural Timber Ltd v Hughes on importance of strict compliance with search warrant requirements, agreeing that breach of s 198(8) cannot ordinarily be treated as merely technical. Court distinguished R v Williams, noting its observations about minor breaches had no direct application to warrant cases.",
+    "specific_reasoning": "Court emphasized that 'it is clearly necessary that the warrant should be available and should be produced... He who is actually being searched is entitled himself to see the scope and extent of the warrant' (quoting Rural Timber). However, distinguished the case from typical warrant breaches because police had validly obtained the correct warrant and the discovery of evidence was inevitable."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Cannabis plants, dried cannabis plant material and equipment for cultivating cannabis",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to impropriety despite illegal search; police had valid warrant, acted in good faith, evidence discovery was inevitable, and evidence vital to prosecution",
+        "quote": "we are satisfied there is no reasonable basis to challenge the Chief Judge's conclusion that the exclusion of the evidence would be disproportionate in terms of s 30(2) of the Evidence Act in the circumstances of this case"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Unusual case where police had validly obtained correct warrant but mistakenly brought wrong warrant to search. Court emphasized inevitability of discovery - correct warrant could have been easily delivered if mistake had been noticed. Both occupants were aware of search purpose and did not request to see warrant.",
+    "reasoning_summary": "Court of Appeal dismissed leave to appeal application. While agreeing the breach was more than merely technical and the search was illegal, Court found no reasonable basis to challenge District Court's proportionality determination. Key factors: police good faith, valid warrant existed, evidence discovery inevitable, evidence vital to prosecution, occupants aware of search purpose. Court concluded exclusion would be disproportionate whether search characterized as illegal only or as both illegal and unreasonable."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [
+      "nzbora_analysis.rights_breached[0].provision"
+    ],
+    "reviewer_notes": "Court explicitly stated it was unnecessary to make final determination on whether search was unreasonable under s 21 NZBORA, as same conclusion would be reached either way. The s 30(3) factors marked as 'Not relevant' by the court have been coded as engaged:true with direction:neutral to reflect that the court explicitly addressed them.",
+    "processed_date": "2026-07-30T11:16:59.817326",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.96,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[2].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:16:59.818151",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 5599,
+          "end_position": 5602,
+          "parsed_value": 1.0,
+          "context": "by the applicant's co-offender. The evidence\nfrom >>>one<<< of the officers (Detective Beale) was that he exp"
+        },
+        {
+          "text": "two",
+          "start_position": 10657,
+          "end_position": 10660,
+          "parsed_value": 2.0,
+          "context": " the improperly obtained evidence.\n[17]\nThere are >>>two<<< other critical findings by the Judge which suppor"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,600 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Murphy",
+    "year": 2010,
+    "citation": "HC Hamilton CRI-2009-039-796, 30 June 2010",
+    "court": "NZHC",
+    "court_location": "Hamilton",
+    "judge_name": "Allan J",
+    "counsel_prosecution": "M N Sturm for Crown; Crown Solicitor Hamilton",
+    "counsel_defence": "D P H Jones QC and A Barraclough for Murphy; B Hesketh for Simpson-Whiu"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of methamphetamine for supply, possession of equipment for manufacturing methamphetamine, child cruelty charges",
+    "offence_categories": [
+      "drugs",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility hearing pursuant to s 344A Crimes Act 1961"
+  },
+  "evidence_details": {
+    "type_of_evidence": "1.6kg of methamphetamine, dealing indicia, and equipment for manufacturing methamphetamine discovered during warrantless search",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - warrantless search of private dwelling",
+        "quote": "The search was therefore conducted in breach of s 21 of the New Zealand Bill of Rights Act."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The search was unlawful and unreasonable, conducted in breach of s 21 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Evidence obtained in consequence of the search was accordingly improperly obtained for the purposes of s 30 of the Evidence Act 2006.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The Crown acknowledges that, this being a search of a private home, the unlawful entry by the police must be classified as a serious breach.",
+      "note": "Court emphasized high value placed on privacy in one's own home"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "I am satisfied that the conduct of the police, and in particular that of DS Carpinter, although not dishonest or amounting to a ruse, was nevertheless grossly careless. What occurred fell short of prudent policing standards.",
+      "note": "Court found gross carelessness but not deliberate misconduct or bad faith. DS Carpinter 'ought to have sought advice about what he intended to do' and 'was grossly careless' in assuming he could rely on s 42"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As Mr Sturm submits, this is a factor which very heavily favours the admission of the evidence. The police found 1.6kg of methamphetamine worth more than $1 million. They also found dealing indicia and equipment capable of being used to manufacture methamphetamine. If the evidence is excluded then the Crown case will not survive. Accordingly, evidence of the finding of the methamphetamine and other items is plainly highly relevant, probative and cogent. The centrality of the evidence to the prosecution case remains of relevance",
+      "note": "Evidence described as reliable, highly probative, crucial to Crown case, and central to prosecution"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The charge of possession of methamphetamine for supply is extremely serious. It carries a maximum penalty of life imprisonment. Given the quantities involved here, the accused, if convicted, would fall to be sentenced under band 4 of the categories prescribed in R v Fatu [2006] 2 NZLR 72 (CA). A very significant term of imprisonment would appear inevitable... On any view this was very serious alleged offending, a factor that must weigh heavily in the balance for s 30 assessment purposes.",
+      "note": "Court found starting point would be in excess of 10 years imprisonment, described as 'major drug offending'"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "It is common ground that, at least in theory, the police had available an alternative investigatory technique, namely a place of safety warrant under s 39 of the CYPF Act... In my view there were other investigation techniques not involving any breach of the rights of the accused that were known to be available to the police, but not used.",
+      "note": "Court identified s 39 warrant and various basic inquiries that could have been undertaken"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "It is common ground that there are no alternative remedies to the exclusion of the improperly obtained evidence which could adequately provide redress to the accused.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As earlier discussed, I conclude that DS Carpinter was subjectively of the opinion that the children were in immediate physical danger if they were in the house.",
+      "note": "Court found DS Carpinter subjectively believed children were in danger, though objectively this was not established"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "In the present case, this factor is largely co-extensive with that considered under s 30(3)(e). There was nothing in the situation as it presented itself to DS Carpinter that, viewed objectively, indicated that s 42 ought to be invoked.",
+      "note": "Court found no objective urgency despite DS Carpinter's subjective view"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious breach involving gross carelessness that would ordinarily lead to exclusion",
+      "quote": "In the present case, I have described breaches resulting from gross carelessness on the part of the police. That would ordinarily lead to exclusion."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In other words I think that in order to take '… proper account of the need for an effective and credible system of justice' this evidence must be admitted. In the particular circumstances of this case, I do not consider that result to put at risk the integrity of the justice system."
+    },
+    "note": "Court applied Williams [146] exception for major drug offending where evidence is reliable, highly probative and crucial to Crown case"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Kahu [1995] 2 NZLR 3",
+        "case_name": "R v Kahu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "Re Children CYPF 41/001/91 [1991] 7 FRNZ 472",
+        "case_name": "Re Children",
+        "neutral_citation": null,
+        "court": "other",
+        "year": 1991
+      },
+      {
+        "verbatim": "DE v Chief Executive of the Ministry of Social Development [2008] NZFLR 85",
+        "case_name": "DE v Chief Executive of the Ministry of Social Development",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "B v Director-General of Social Welfare [1991] NZFLR 288",
+        "case_name": "B v Director-General of Social Welfare",
+        "neutral_citation": null,
+        "court": "other",
+        "year": 1991
+      },
+      {
+        "verbatim": "R v Pou [2002] 3 NZLR 637",
+        "case_name": "R v Pou",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Solicitor-General v Schroder (1996) 3 HRNZ 157 (CA)",
+        "case_name": "Solicitor-General v Schroder",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1996
+      },
+      {
+        "verbatim": "R v McColl (1999) 5 HRNZ 256 (CA)",
+        "case_name": "R v McColl",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Fatu [2006] 2 NZLR 72 (CA)",
+        "case_name": "R v Fatu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      }
+    ],
+    "precedent_application": "Court applied Williams extensively, particularly the discussion of police misconduct, gross carelessness, and the balancing exercise. Court relied on Williams [146] which reserved the possibility of admission even where there is gross carelessness, in cases involving very serious crimes (serial rape, murder or major drugs offending) where evidence is reliable, highly probative and crucial to Crown case.",
+    "specific_reasoning": "Court found this to be 'one of those relatively rare cases' contemplated in Williams [146] where despite significant police shortcomings (gross carelessness), the evidence should be admitted due to the major drug offending nature of the charges and the centrality of the evidence. Court distinguished from cases involving deliberate misconduct or bad faith, which would have led to exclusion."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Methamphetamine, dealing indicia, and manufacturing equipment found during search",
+        "admissible": true,
+        "reason": "Despite unlawful search and gross carelessness by police, public interest in convicting major drug offenders outweighed the impropriety where evidence was reliable, highly probative and crucial to Crown case",
+        "quote": "There will be an order declaring evidence obtained during the police search of Mr Murphy's residence near Morrinsville on 18 May 2009 to be admissible at the trial of the accused."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved misuse of s 42 Children, Young Persons, and Their Families Act 1989 (emergency child protection powers) to conduct what was effectively a drugs search. Police believed they were acting lawfully but were grossly careless in failing to verify preconditions for warrantless search and in failing to seek legal advice. Court found police did not act dishonestly or in bad faith, distinguishing from cases involving deliberate misconduct.",
+    "reasoning_summary": "Court found search unlawful and unreasonable, conducted in breach of s 21 NZBORA. Police were grossly careless in invoking s 42 CYPF Act without reasonable grounds. However, applying Williams [146], court admitted evidence as this was major drug offending (1.6kg methamphetamine, band 4 Fatu sentencing), evidence was central to Crown case, and police did not act dishonestly. Court emphasized this was a rare case where public interest in convicting serious offenders outweighed the impropriety, and admission would not risk integrity of justice system. Had police acted dishonestly or offending been less serious, outcome would have been different."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very detailed judgment with extensive discussion of s 30 factors. Court's reasoning is clear and well-structured. The case represents an important application of the Williams [146] exception for major drug offending despite gross carelessness by police.",
+    "processed_date": "2026-07-30T12:11:11.525081",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Hamilton CRI-2009-039-796, 30 June 2010'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:11:11.525878",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 868,
+          "end_position": 871,
+          "parsed_value": 1.0,
+          "context": "for order declaring relevant evidence admissible; >>>one<<< morning Wootton\n(‘W’) began driving to Morrinsvil"
+        },
+        {
+          "text": "three",
+          "start_position": 954,
+          "end_position": 959,
+          "parsed_value": 3.0,
+          "context": "ing to Morrinsville with purpose of uplifting his >>>three<<< year old granddaughter (‘G’) from her\nhome; G was"
+        },
+        {
+          "text": "four",
+          "start_position": 2299,
+          "end_position": 2303,
+          "parsed_value": 4.0,
+          "context": "erty's suspected use in methamphetamine activity; >>>four<<< police officers attended\nthe scene; they did not "
+        },
+        {
+          "text": "three",
+          "start_position": 2567,
+          "end_position": 2572,
+          "parsed_value": 3.0,
+          "context": " 1975 (MODA) and arrested M\nand another; when all >>>three<<< of M's children later found and examined each had"
+        },
+        {
+          "text": "three",
+          "start_position": 7670,
+          "end_position": 7675,
+          "parsed_value": 3.0,
+          "context": "ve\nto Morrinsville. His purpose was to uplift his >>>three<<< year old granddaughter, Genesis, from her home ne"
+        },
+        {
+          "text": "two",
+          "start_position": 8323,
+          "end_position": 8326,
+          "parsed_value": 2.0,
+          "context": "he learned of the alleged\nassault over the day or >>>two<<< preceding 18 May, and formed the view that he sho"
+        },
+        {
+          "text": "two",
+          "start_position": 8488,
+          "end_position": 8491,
+          "parsed_value": 2.0,
+          "context": "it, to give Rose a break for a while. Genesis has >>>two<<< siblings, one\nyear old twins, but Mr Wootton did "
+        },
+        {
+          "text": "one",
+          "start_position": 8502,
+          "end_position": 8505,
+          "parsed_value": 1.0,
+          "context": "se a break for a while. Genesis has two siblings, >>>one<<<\nyear old twins, but Mr Wootton did not feel it ne"
+        },
+        {
+          "text": "One",
+          "start_position": 15245,
+          "end_position": 15248,
+          "parsed_value": 1.0,
+          "context": " Wootton's initial visit to Mr Murphy's property.\n>>>One<<< of the two witnesses is obviously mistaken, but t"
+        },
+        {
+          "text": "two",
+          "start_position": 15256,
+          "end_position": 15259,
+          "parsed_value": 2.0,
+          "context": "initial visit to Mr Murphy's property.\nOne of the >>>two<<< witnesses is obviously mistaken, but the point is"
+        },
+        {
+          "text": "One",
+          "start_position": 16013,
+          "end_position": 16016,
+          "parsed_value": 1.0,
+          "context": "nce about the information imparted by Mr Wootton. >>>One<<<\nissue in particular should be mentioned at this p"
+        },
+        {
+          "text": "one",
+          "start_position": 18699,
+          "end_position": 18702,
+          "parsed_value": 1.0,
+          "context": "arlier evidence was that he put those comments to >>>one<<< side because the issue at\nhand was the immediate "
+        },
+        {
+          "text": "five",
+          "start_position": 22006,
+          "end_position": 22010,
+          "parsed_value": 5.0,
+          "context": "evidence is that he was at the property for about >>>five<<< minutes. As he reached the main road again he\nwas"
+        },
+        {
+          "text": "one",
+          "start_position": 22943,
+          "end_position": 22946,
+          "parsed_value": 1.0,
+          "context": "equest to the\npolice station for someone to check >>>one<<< of his files.\n[37]\nThe Court heard evidence from "
+        },
+        {
+          "text": "one",
+          "start_position": 23652,
+          "end_position": 23655,
+          "parsed_value": 1.0,
+          "context": "Telephone records were\nproduced which indicated a >>>one<<< minute call between the pair. Tania thought she w"
+        },
+        {
+          "text": "two",
+          "start_position": 25435,
+          "end_position": 25438,
+          "parsed_value": 2.0,
+          "context": " Constable Dixon lagged\nsomewhat behind the other >>>two<<<, and in the intervening period of no more than a "
+        },
+        {
+          "text": "two",
+          "start_position": 25969,
+          "end_position": 25972,
+          "parsed_value": 2.0,
+          "context": "file was a file note dated 27 February 2009, some\n>>>two<<< and a half months earlier, containing certain sec"
+        },
+        {
+          "text": "two",
+          "start_position": 26904,
+          "end_position": 26907,
+          "parsed_value": 2.0,
+          "context": "ormation was by no means fresh. Between them, the >>>two<<< officers formed\nthe view that Mr Murphy might wel"
+        },
+        {
+          "text": "two",
+          "start_position": 27726,
+          "end_position": 27729,
+          "parsed_value": 2.0,
+          "context": "ayed no part in the discussions between the other >>>two<<< officers, nor in the ultimate\ndecision to invoke "
+        },
+        {
+          "text": "eight",
+          "start_position": 28541,
+          "end_position": 28546,
+          "parsed_value": 8.0,
+          "context": "at he had been involved in s 42 searches on about >>>eight<<< previous\noccasions, and so had some familiarity w"
+        },
+        {
+          "text": "Four",
+          "start_position": 29039,
+          "end_position": 29043,
+          "parsed_value": 4.0,
+          "context": "t the target property at 1.26 pm.\nThe search\n[51]\n>>>Four<<< police officers attended the scene: DS Carpinter,"
+        },
+        {
+          "text": "one",
+          "start_position": 30312,
+          "end_position": 30315,
+          "parsed_value": 1.0,
+          "context": " garage door was open but there appeared to be no->>>one<<< in it. Constable Dixon says that\nwhen she emerged"
+        },
+        {
+          "text": "two",
+          "start_position": 33697,
+          "end_position": 33700,
+          "parsed_value": 2.0,
+          "context": "ovements at the time. It is to be remembered that >>>two<<< other officers were in the vicinity.\n[63]\nHaving "
+        },
+        {
+          "text": "two",
+          "start_position": 33797,
+          "end_position": 33800,
+          "parsed_value": 2.0,
+          "context": "ng gained entry through the ranchslider door, the >>>two<<< officers made their way through the house.\nThey f"
+        },
+        {
+          "text": "two",
+          "start_position": 35758,
+          "end_position": 35761,
+          "parsed_value": 2.0,
+          "context": "appeared to be a white crystalline substance. The >>>two<<< officers\nproceeded to the ensuite bathroom. There"
+        },
+        {
+          "text": "two",
+          "start_position": 36140,
+          "end_position": 36143,
+          "parsed_value": 2.0,
+          "context": " s 18(2) of the Misuse of Drugs Act 1975, and the >>>two<<< accused were arrested and advised\nof their rights"
+        },
+        {
+          "text": "two",
+          "start_position": 36348,
+          "end_position": 36351,
+          "parsed_value": 2.0,
+          "context": "ce\nstation. On his account he was there for about >>>two<<< and a half hours before any officer connected wit"
+        },
+        {
+          "text": "three",
+          "start_position": 36689,
+          "end_position": 36694,
+          "parsed_value": 3.0,
+          "context": " were located later that evening in Hamilton. All\n>>>three<<< children were later physically examined. Each was"
+        },
+        {
+          "text": "four",
+          "start_position": 42703,
+          "end_position": 42707,
+          "parsed_value": 4.0,
+          "context": "ation conveyed to the police by the father of the >>>four<<<\nchildren who are concerned in this case.\n…\nIt is "
+        },
+        {
+          "text": "one",
+          "start_position": 45570,
+          "end_position": 45573,
+          "parsed_value": 1.0,
+          "context": " car was not there when he visited and because no->>>one<<< answered the door.\n[82]\nDS Carpinter evidently be"
+        },
+        {
+          "text": "one",
+          "start_position": 52032,
+          "end_position": 52035,
+          "parsed_value": 1.0,
+          "context": "pt that submission. It has been said on more than >>>one<<< occasion that the ends do not justify\nthe means.\n"
+        },
+        {
+          "text": "five",
+          "start_position": 56355,
+          "end_position": 56359,
+          "parsed_value": 5.0,
+          "context": "l evidence to the Court.\n[97]\nMr Jones identifies >>>five<<< separate instances of what is said to be bad fait"
+        },
+        {
+          "text": "three",
+          "start_position": 57941,
+          "end_position": 57946,
+          "parsed_value": 3.0,
+          "context": "ossly careless:\nWilliams at [120].\n[101]\nThe next >>>three<<< points made by Mr Jones in the course of his bad "
+        },
+        {
+          "text": "eight",
+          "start_position": 59479,
+          "end_position": 59484,
+          "parsed_value": 8.0,
+          "context": "id he had been involved in s 42 searches on about >>>eight<<<\nprevious occasions. Mr Hikaka was surprised at th"
+        },
+        {
+          "text": "two",
+          "start_position": 61208,
+          "end_position": 61211,
+          "parsed_value": 2.0,
+          "context": "occurred during the search\nitself. Here there are >>>two<<< separate issues. The first concerns the way in wh"
+        },
+        {
+          "text": "three",
+          "start_position": 62721,
+          "end_position": 62726,
+          "parsed_value": 3.0,
+          "context": "itten report to the\nCommissioner of Police within >>>three<<< days thereafter. That section appears to have bee"
+        },
+        {
+          "text": "two",
+          "start_position": 63060,
+          "end_position": 63063,
+          "parsed_value": 2.0,
+          "context": "around his neck. It must have been plain that the >>>two<<< were police officers, and in the case of\nDS Carpi"
+        },
+        {
+          "text": "two",
+          "start_position": 63256,
+          "end_position": 63259,
+          "parsed_value": 2.0,
+          "context": "rd.\n[111]\nBut at no point does it appear that the >>>two<<< officers disclosed to any person that they were i"
+        },
+        {
+          "text": "1 million",
+          "start_position": 67978,
+          "end_position": 67987,
+          "parsed_value": 1000000.0,
+          "context": "e found 1.6kg of methamphetamine worth more than $>>>1 million<<<. They also found dealing indicia\nand equipment ca"
+        },
+        {
+          "text": "three",
+          "start_position": 69717,
+          "end_position": 69722,
+          "parsed_value": 3.0,
+          "context": " based upon the detrimental effect on Mr Murphy's >>>three<<< children of\nmethamphetamine-related activities in"
+        },
+        {
+          "text": "three",
+          "start_position": 69794,
+          "end_position": 69799,
+          "parsed_value": 3.0,
+          "context": "tamine-related activities in the house during the >>>three<<< month period prior to 18 May 2009.\n[123]\nThe maxi"
+        },
+        {
+          "text": "five",
+          "start_position": 69982,
+          "end_position": 69986,
+          "parsed_value": 5.0,
+          "context": "inst Mr\nMurphy with his partner Rose Wootton), is >>>five<<< years imprisonment. That is also the maximum pena"
+        },
+        {
+          "text": "four",
+          "start_position": 70686,
+          "end_position": 70690,
+          "parsed_value": 4.0,
+          "context": " it\nwould take too long to obtain such a warrant (>>>four<<< to five hours in his estimation) and that the pot"
+        },
+        {
+          "text": "five",
+          "start_position": 70694,
+          "end_position": 70698,
+          "parsed_value": 5.0,
+          "context": "d take too long to obtain such a warrant (four to >>>five<<< hours in his estimation) and that the potential\nh"
+        },
+        {
+          "text": "one",
+          "start_position": 72202,
+          "end_position": 72205,
+          "parsed_value": 1.0,
+          "context": "eabouts of the children\nwas erroneous, but it was >>>one<<< genuinely reached by DS Carpinter in the light of"
+        },
+        {
+          "text": "Two",
+          "start_position": 74189,
+          "end_position": 74192,
+          "parsed_value": 2.0,
+          "context": "idence is proportionate to the\nimpropriety.\n[134]\n>>>Two<<< factors tend to support exclusion. The first is t"
+        },
+        {
+          "text": "one",
+          "start_position": 74369,
+          "end_position": 74372,
+          "parsed_value": 1.0,
+          "context": " value is to be placed on the right to privacy in >>>one<<<'s own home. The second\nis the nature of the impro"
+        },
+        {
+          "text": "Two",
+          "start_position": 74659,
+          "end_position": 74662,
+          "parsed_value": 2.0,
+          "context": "d fell short of prudent policing standards.\n[135]\n>>>Two<<< principal factors weigh against exclusion. The fi"
+        },
+        {
+          "text": "four",
+          "start_position": 75056,
+          "end_position": 75060,
+          "parsed_value": 4.0,
+          "context": "starting point is likely to be in the vicinity of >>>four<<< years imprisonment\nor more.\n[136]\nHere, the quant"
+        },
+        {
+          "text": "three",
+          "start_position": 75477,
+          "end_position": 75482,
+          "parsed_value": 3.0,
+          "context": "500 grams. The amount involved here was more than >>>three<<<\ntimes that figure. It can therefore confidently b"
+        },
+        {
+          "text": "one",
+          "start_position": 79288,
+          "end_position": 79291,
+          "parsed_value": 1.0,
+          "context": ", than that”.\n[143]\nI have concluded that this is >>>one<<< of those relatively rare cases in which despite t"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

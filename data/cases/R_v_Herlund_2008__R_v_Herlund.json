@@ -1,0 +1,593 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Herlund",
+    "year": 2008,
+    "citation": "HC Auckland CRI-2006-004-21413, 28 May 2008",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Duffy J",
+    "counsel_prosecution": "N R Webby for the Crown; Meredith Connell P O Box 2213 Auckland",
+    "counsel_defence": "P H H Tomlinson (on the 14 October 2006 charge) and J J Corby (on the 8 December 2006 charges) for Mr Herlund; P H H Tomlinson (on the 14 October 2006 charge) P O Box 194 Shortland Street Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of methamphetamine for supply (14 October 2006); possession of methamphetamine for supply, possession of LSD for supply and possession of cannabis for supply (8 December 2006)",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Crown applications under s 344A Crimes Act 1961 to determine admissibility of evidence from two separate searches"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical drugs, drug utensils, cash, and digital scales found in two separate vehicle searches",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search of vehicle on 8 December 2006",
+        "quote": "Since the error in this case was substantial it renders the search unreasonable as well as unlawful; the search was in breach of Mr Herlund's rights under s 21 of the New Zealand Bill of Rights."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The search on 8 December 2006 was unreasonable and in breach of s 21 NZBORA; the search on 14 October 2006 was lawful"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "It follows that I find there was no proper foundation on which the Sergeant could base his decision to conduct a s 18 search. This means there was no lawful basis for carrying out the search. This in turn means that the evidence obtained from the search on 8 December 2006 was improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "In terms of s 30(3)(a), here the right breached by the impropriety is that Mr Herlund has been subjected to an unlawful search. The error in this case is not minor or technical... A breach of this right is important and an intrusion upon it serious.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "neutral",
+      "quote": "As regards s 30(3)(b), there is no evidence before me to suggest that the search was done deliberately, recklessly or in bad faith. The impression I gained of the Sergeant was that he genuinely believed that the factors he identified as giving him grounds to invoke the search powers under s 18 were right and proper. He was mistaken on that account, but that is as far as it goes.",
+      "note": "Court later noted at [100]: 'The absence of the breach being deliberate or done with reckless disregard is neutral, as is undoubted good faith on the part of the Police responsible for the breach'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As regards s 30(3)(c), the evidence improperly obtained is the only evidence to support the charges arising from that search. Without the improperly obtained evidence, the Crown has no case.",
+      "note": "The court identified this as a factor but ultimately weighed it against exclusion given the seriousness of the breach"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Whilst possession for supply of a class A drug that is above the presumptive level, and possession for supply of other class A, class B and class C drugs below the presumptive level is serious offending, it is less so than cases where the offending falls into a higher level of band two in Fatu or other higher bands in that case. It follows that Mr Herlund's offending is at the lower end of the scale for these type of offences.",
+      "note": "The court characterized the offending as serious but at the lower end of the scale"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": null,
+      "quote": "First, s 30(3)(e). I was not directed to any other investigatory technique that would not have involved a breach of rights and which was known to be available, but was not used. Nor can I think of any such technique.",
+      "note": "Court found this factor had no application"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": "Secondly, s 30(3)(f). There are no alternative remedies to exclusion of evidence that can provide adequate redress to Mr Herlund.",
+      "note": "Court found this factor had no application"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": null,
+      "quote": "Thirdly, s 30(3)(g) and (h). The Crown led no evidence to establish that the impropriety was necessary to avoid apprehended physical danger to the Police or others.",
+      "note": "Court found this factor had no application"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": null,
+      "quote": "Thirdly, s 30(3)(g) and (h). The Crown led no evidence to establish that the impropriety was necessary to avoid apprehended physical danger to the Police or others. Nor did the Crown lead evidence to establish there was any urgency in obtaining the improperly obtained evidence.",
+      "note": "Court found this factor had no application"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Privacy interest in vehicle",
+        "direction": "favours_exclusion",
+        "quote": "I consider that the privacy interest Mr Herlund has in his vehicle has some value. In this regard I rely on the recognition given to such interests in Maihi; Bogue; R v M and McFall and Collins."
+      },
+      {
+        "description": "Absence of mitigating factors",
+        "direction": "favours_exclusion",
+        "quote": "None of the mitigating factors identified in R v Williams at [122]-[128] are present in this case. Hence, there is nothing to diminish the breach of Mr Herlund's s 21 rights."
+      },
+      {
+        "description": "Departure from statutory scheme",
+        "direction": "favours_exclusion",
+        "quote": "In R v Williams, at [117] the Court of Appeal categorised departure from statutory schemes authorising search as an aggravating factor for the purpose of the balancing exercise."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Appropriate and significant weight given to breach of s 21 rights",
+      "quote": "The starting point is the principle that a Court is 'to give appropriate and significant weight to the fact that … s 21 rights were breached': see Maihi at [38]."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The importance of the right breached, the absence of mitigating factors to diminish the breach, and the presence of an aggravating factor (the breach of statutory requirements for exercising warrantless searches) all cause me to conclude that the proportionate response is to exclude the improperly obtained evidence. To not do so would be to cast doubt on the effectiveness and credibility of our system of justice. A system of justice that does not have some operative protection for its citizens to protect them from unreasonable search will lose its credibility."
+    },
+    "note": "Court concluded that vindication of rights did not undermine the need for an effective and credible system of justice, following Maihi"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350 at 355 and 356 (CA)",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Crock [1981] 2 NZLR 53, 57 (CA)",
+        "case_name": "R v Crock",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1981
+      },
+      {
+        "verbatim": "Hill v A-G (1990) 6 CRNZ 219 (CA)",
+        "case_name": "Hill v A-G",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1990
+      },
+      {
+        "verbatim": "Collins v Police HC AK CRI-2006-404-000152 8 November 2006",
+        "case_name": "Collins v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Yeh & Ors [2007] NZCA 580",
+        "case_name": "R v Yeh",
+        "neutral_citation": "[2007] NZCA 580",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Anderson (2005) 21 CRNZ 393",
+        "case_name": "R v Anderson",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Carroll HC AK CRI-2003-004-041192 21 May 2004",
+        "case_name": "R v Carroll",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] 3 NZLR 207",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Fatu [2006] 2 NZLR 72 (CA)",
+        "case_name": "R v Fatu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "Ngan v R [2007] NZSC 105",
+        "case_name": "Ngan v R",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Maihi (2002) 19 CRNZ 453 (CA)",
+        "case_name": "R v Maihi",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Iwihora CA463/06 5 February 2007",
+        "case_name": "R v Iwihora",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Bogue v Police (2004) 20 CRNZ 1024",
+        "case_name": "Bogue v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v M HC HAM T022528 4 October 2002 Heath J",
+        "case_name": "R v M",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v McFall HC HAM T20514 2 June 2005 Priestley J",
+        "case_name": "R v McFall",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2005
+      }
+    ],
+    "precedent_application": "The court applied the principles from R v Williams and R v Maihi regarding the balancing exercise under s 30. The court distinguished R v Iwihora on the basis that there were mitigating factors present in that case which were absent here. The court followed R v Carroll in finding that a combination of factors could elevate suspicion to reasonable grounds for belief in the 14 October search. The court applied Collins v Police in rejecting reliance on appearance and demeanour alone as sufficient for a s 18 search.",
+    "specific_reasoning": "The court found the case analogous to Maihi, where evidence from an unlawful vehicle search was excluded despite the evidence being central to the prosecution case and the offending being at a relatively low level. The court applied Williams' framework for assessing the seriousness of breach by combining the extent of illegality with the nature of the privacy interest, and noted Williams' recognition that departure from statutory schemes is an aggravating factor."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from 14 October 2006 search (methamphetamine, drug utensils, cash, scales)",
+        "admissible": true,
+        "reason": "Search was lawful under s 18 Misuse of Drugs Act - reasonable grounds for belief established by combination of defendant's prior drug charges and withdrawal of consent to search after query about P pipe",
+        "quote": "For all of the above reasons, I find that the search of Mr Herlund on 14 October 2006 was lawful."
+      },
+      {
+        "evidence_category": "Evidence from 8 December 2006 search (methamphetamine, LSD, MDMA, cannabis, drug utensils, cash, scales)",
+        "admissible": false,
+        "reason": "Search was unlawful and unreasonable - no reasonable grounds for belief under s 18; exclusion proportionate to breach of s 21 NZBORA",
+        "quote": "It follows that the evidence improperly obtained from the search on 8 December 2006 should not be admitted at Mr Herlund's trial."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved two separate searches of the same defendant on different dates, with different legal outcomes. The court made detailed credibility findings about the police officers' evidence, particularly regarding what was recorded contemporaneously versus what was recalled later. The court engaged in detailed analysis of what constitutes 'reasonable grounds for belief' versus 'reasonable grounds to suspect' under s 18 Misuse of Drugs Act.",
+    "reasoning_summary": "The court found the 14 October 2006 search lawful because the combination of the defendant's prior drug charges and his withdrawal of consent when asked about a P pipe elevated suspicion to reasonable grounds for belief. The 8 December 2006 search was found unlawful because the factors relied upon (appearance, age difference with companion, location, time of day, prior charges) amounted only to suspicion. The improperly obtained evidence from the second search was excluded after applying the s 30 balancing test, with the court finding the breach serious, no mitigating factors present, and exclusion necessary to vindicate s 21 rights without undermining the credibility of the justice system."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "The judgment is comprehensive and clearly structured. The court explicitly addressed each s 30(3) factor and conducted a thorough balancing exercise. The distinction between the two searches and their different outcomes is clearly articulated. No significant uncertainties in extraction.",
+    "processed_date": "2026-07-30T11:03:44.945815",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.96,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Auckland CRI-2006-004-21413, 28 May 2008'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:03:44.946687",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 591,
+          "end_position": 594,
+          "parsed_value": 2.0,
+          "context": " indictment; H faced\nmethamphetamine charges from >>>two<<< separate searches of his vehicle under s 18 MDA; "
+        },
+        {
+          "text": "two",
+          "start_position": 2404,
+          "end_position": 2407,
+          "parsed_value": 2.0,
+          "context": "t\nJUDGMENT OF DUFFY J\nDuffy J\n[1]\nThe Crown makes >>>two<<< applications under s 344A of the Crimes Act 1961 "
+        },
+        {
+          "text": "two",
+          "start_position": 2586,
+          "end_position": 2589,
+          "parsed_value": 2.0,
+          "context": "ations.\n[2]\nMr Herlund faces charges arising from >>>two<<< separate incidents. On 14 October 2006 he was arr"
+        },
+        {
+          "text": "five",
+          "start_position": 6546,
+          "end_position": 6550,
+          "parsed_value": 5.0,
+          "context": "ck metal card holder, inside of which was\nlocated >>>five<<< zip-lock plastic bags, some containing white and "
+        },
+        {
+          "text": "two",
+          "start_position": 7114,
+          "end_position": 7117,
+          "parsed_value": 2.0,
+          "context": "onstable carried out. I must, therefore,\nfollow a >>>two<<<-stage process. First I must decide if the search "
+        },
+        {
+          "text": "one",
+          "start_position": 12547,
+          "end_position": 12550,
+          "parsed_value": 1.0,
+          "context": "to suggest that the Constable, having\nexperienced >>>one<<< arrest failing through his failure to follow prop"
+        },
+        {
+          "text": "one",
+          "start_position": 13750,
+          "end_position": 13753,
+          "parsed_value": 1.0,
+          "context": "was recalling details of\nthe search and arrest of >>>one<<< person that had happened more than one year ago.\n"
+        },
+        {
+          "text": "one",
+          "start_position": 13789,
+          "end_position": 13792,
+          "parsed_value": 1.0,
+          "context": " arrest of one person that had happened more than >>>one<<< year ago.\n[22]\nWitnesses can be honest and convin"
+        },
+        {
+          "text": "one",
+          "start_position": 14246,
+          "end_position": 14249,
+          "parsed_value": 1.0,
+          "context": "call aspects of Mr\nHerlund's appearance more than >>>one<<< year after encountering him. On occasion, when pr"
+        },
+        {
+          "text": "two",
+          "start_position": 16989,
+          "end_position": 16992,
+          "parsed_value": 2.0,
+          "context": "aider Place, Henderson, he noticed Mr Herlund and >>>two<<< other persons; one a young\nmale and the other a y"
+        },
+        {
+          "text": "one",
+          "start_position": 17008,
+          "end_position": 17011,
+          "parsed_value": 1.0,
+          "context": "son, he noticed Mr Herlund and two other persons; >>>one<<< a young\nmale and the other a young female, near a"
+        },
+        {
+          "text": "one",
+          "start_position": 17249,
+          "end_position": 17252,
+          "parsed_value": 1.0,
+          "context": "proached the group.\nOn his approach he recognised >>>one<<< of the group as being Christian Schollum. The Ser"
+        },
+        {
+          "text": "one",
+          "start_position": 17957,
+          "end_position": 17960,
+          "parsed_value": 1.0,
+          "context": "Place is a no-exit street with empty factories on >>>one<<< side and the Waider Apartments complex\non the oth"
+        },
+        {
+          "text": "three",
+          "start_position": 18023,
+          "end_position": 18028,
+          "parsed_value": 3.0,
+          "context": " Waider Apartments complex\non the other side. All >>>three<<< persons were described as being very nervous at t"
+        },
+        {
+          "text": "one",
+          "start_position": 19732,
+          "end_position": 19735,
+          "parsed_value": 1.0,
+          "context": " attached to the Waitakere Team Policing\nUnit and >>>one<<< of the primary functions of the unit was the exec"
+        },
+        {
+          "text": "five",
+          "start_position": 19890,
+          "end_position": 19894,
+          "parsed_value": 5.0,
+          "context": "aid that typically the unit would execute between >>>five<<< to 10 search warrants a week and that\nhe had prob"
+        },
+        {
+          "text": "one",
+          "start_position": 20752,
+          "end_position": 20755,
+          "parsed_value": 1.0,
+          "context": "nd.\n[32]\nThe Sergeant said that hyperactivity was >>>one<<< of the main identifiers of recent consumption of\n"
+        },
+        {
+          "text": "three",
+          "start_position": 20844,
+          "end_position": 20849,
+          "parsed_value": 3.0,
+          "context": "umption of\nmethamphetamine. Although he was asked >>>three<<< times to describe what he meant by Mr Herlund\nexh"
+        },
+        {
+          "text": "two",
+          "start_position": 21148,
+          "end_position": 21151,
+          "parsed_value": 2.0,
+          "context": "uggestion he appeared wide awake as if he had had >>>two<<< or more strong coffees or a sugar rush. The\n\nR v "
+        },
+        {
+          "text": "two",
+          "start_position": 22040,
+          "end_position": 22043,
+          "parsed_value": 2.0,
+          "context": " formed any view on what Mr Herlund and the other >>>two<<<\npersons had been doing. The knowledge the Sergean"
+        },
+        {
+          "text": "three",
+          "start_position": 22294,
+          "end_position": 22299,
+          "parsed_value": 3.0,
+          "context": "nvictions of Mr Schollum;\ne)\nthe demeanour of all >>>three<<< persons, and in particular Mr Herlund who the Ser"
+        },
+        {
+          "text": "one",
+          "start_position": 22537,
+          "end_position": 22540,
+          "parsed_value": 1.0,
+          "context": "n\nwas enough to cause him to believe the group or >>>one<<< or more of its members were committing offences\na"
+        },
+        {
+          "text": "one",
+          "start_position": 22749,
+          "end_position": 22752,
+          "parsed_value": 1.0,
+          "context": " vehicle. The Sergeant's primary concern was that >>>one<<< or more of the persons were committing\nthe offenc"
+        },
+        {
+          "text": "three",
+          "start_position": 23476,
+          "end_position": 23481,
+          "parsed_value": 3.0,
+          "context": "luded LSD wrapped in tinfoil, Ecstasy tablets and >>>three<<< plastic bags containing\nwhat was later found to b"
+        },
+        {
+          "text": "three",
+          "start_position": 24182,
+          "end_position": 24187,
+          "parsed_value": 3.0,
+          "context": "ice. He said he was on\npatrol, saw a vehicle with >>>three<<< persons on the street at 4.00 am in the morning s"
+        },
+        {
+          "text": "two",
+          "start_position": 26687,
+          "end_position": 26690,
+          "parsed_value": 2.0,
+          "context": " Bain that night. Mr Herlund had apparently spent >>>two<<< and a half hours driving\nMs Bain around Auckland."
+        },
+        {
+          "text": "two",
+          "start_position": 29212,
+          "end_position": 29215,
+          "parsed_value": 2.0,
+          "context": " have had the benefit of\nseeing Mr Herlund now in >>>two<<< video interviews. His appearance when interviewed"
+        },
+        {
+          "text": "One",
+          "start_position": 34720,
+          "end_position": 34723,
+          "parsed_value": 1.0,
+          "context": " a place in\na known location for drug dealing;\nb)\n>>>One<<< of the occupants of the vehicle a Mr Zhan's physi"
+        },
+        {
+          "text": "five",
+          "start_position": 36155,
+          "end_position": 36159,
+          "parsed_value": 5.0,
+          "context": "e of drugs.”\nIn Yeh it was the combination of the >>>five<<< factors that provided sufficient grounds for the "
+        },
+        {
+          "text": "One",
+          "start_position": 39482,
+          "end_position": 39485,
+          "parsed_value": 1.0,
+          "context": "ew. This turned out to be a packet of cigarettes. >>>One<<< of the Officer's evidence was that\nmethamphetamin"
+        },
+        {
+          "text": "one",
+          "start_position": 42796,
+          "end_position": 42799,
+          "parsed_value": 1.0,
+          "context": "y different from any other group of persons where >>>one<<< of their number is being dropped off at\nhis home "
+        },
+        {
+          "text": "one",
+          "start_position": 43987,
+          "end_position": 43990,
+          "parsed_value": 1.0,
+          "context": "tment block in the early hours of the morning and >>>one<<< is getting out of the vehicle,\nthis circumstance,"
+        },
+        {
+          "text": "one",
+          "start_position": 46293,
+          "end_position": 46296,
+          "parsed_value": 1.0,
+          "context": "arrest that morning. What is dirty and unkempt to >>>one<<< person\nwill not appear to be so to another. Also "
+        },
+        {
+          "text": "one",
+          "start_position": 47340,
+          "end_position": 47343,
+          "parsed_value": 1.0,
+          "context": "nable ground\nfor belief under s 18. In Yeh it was >>>one<<< of five factors that were sufficient in combinati"
+        },
+        {
+          "text": "five",
+          "start_position": 47347,
+          "end_position": 47351,
+          "parsed_value": 5.0,
+          "context": "round\nfor belief under s 18. In Yeh it was one of >>>five<<< factors that were sufficient in combination to pr"
+        },
+        {
+          "text": "three",
+          "start_position": 48403,
+          "end_position": 48408,
+          "parsed_value": 3.0,
+          "context": "grounds for a reasonable belief.\n[75]\nThis leaves >>>three<<< factors for consideration as a combination: Mr He"
+        },
+        {
+          "text": "two",
+          "start_position": 49263,
+          "end_position": 49266,
+          "parsed_value": 2.0,
+          "context": "eant knew all this. I find it understandable\nthat >>>two<<< persons, when approached by Police, in these circ"
+        },
+        {
+          "text": "two",
+          "start_position": 51191,
+          "end_position": 51194,
+          "parsed_value": 2.0,
+          "context": " discussion of R v Carroll where the evidence was >>>two<<< Police Officers\nobserved that Mr Carroll had a gl"
+        },
+        {
+          "text": "eight",
+          "start_position": 58540,
+          "end_position": 58545,
+          "parsed_value": 8.0,
+          "context": "ysis\nof the material has revealed 38 tabs of LSD, >>>eight<<< tabs of MDMA, 4.5 grams of methamphetamine, and\n1"
+        },
+        {
+          "text": "two",
+          "start_position": 58904,
+          "end_position": 58907,
+          "parsed_value": 2.0,
+          "context": "D tabs would place him at the lower level of band\n>>>two<<< in R v Fatu [2006] 2 NZLR 72 (CA) and the other d"
+        },
+        {
+          "text": "one",
+          "start_position": 58979,
+          "end_position": 58982,
+          "parsed_value": 1.0,
+          "context": "NZLR 72 (CA) and the other drugs would be at band >>>one<<< of Fatu. Though\nFatu is a case on sentencing tari"
+        },
+        {
+          "text": "two",
+          "start_position": 59443,
+          "end_position": 59446,
+          "parsed_value": 2.0,
+          "context": "e the offending falls\ninto a higher level of band >>>two<<< in Fatu or other higher bands in that case. It fo"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

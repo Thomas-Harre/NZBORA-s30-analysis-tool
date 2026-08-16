@@ -1,0 +1,377 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Harvey v Police",
+    "year": 2017,
+    "citation": "[2017] NZHC 2283",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Davidson J",
+    "counsel_prosecution": "C C White and M McClenaghan; S B Law incorporating R A Fraser & Associates, Christchurch",
+    "counsel_defence": "R W Maze; Raymond Donnelly & Co., Christchurch"
+  },
+  "charges_context": {
+    "nature_of_charges": "Cultivation and possession of cannabis, and possession of utensils under the Misuse of Drugs Act 1975",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court ruling that evidence obtained by search warrant was admissible"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence of cannabis plants, dried cannabis, cannabis head, and cultivation equipment found during search warrant execution",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure",
+        "quote": "In my view, s 21 NZBORA is central to the balancing act required under s 30, as to whether exclusion of evidence is proportionate to the impropriety, when measured against the need for an effective and credible system of justice. The importance of the right reflects the sanctity of private property."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The right to enjoy the privacy and protection of a home against unreasonable entry and search is a fundamental right"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I conclude that the search warrant was lawfully issued, and thus the evidence lawfully obtained",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "This is the right to enjoy the privacy and protection of a home against unreasonable entry and search and it is a fundamental right. It counts against the exercise of discretion to admit the evidence.",
+      "note": "Discussed in hypothetical s 30(2)(b) analysis at para 49"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "If I found an impropriety it would not be of bad faith, but a shortfall in assembly and comparing evidence of electricity consumption. Otherwise, the intrusion on the property was confined to the specific purpose of the search and there was nothing about the way it was carried out to cause the Court concern.",
+      "note": "Discussed in hypothetical s 30(2)(b) analysis at para 50"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence is what it is — decisive proof of offending although the defendant still had to be proved to be cultivating cannabis or in possession. He was caught on the spot and admitted his role.",
+      "note": "Discussed in hypothetical s 30(2)(b) analysis at para 51"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "This is not inconsequential offending, but it is not commercial.",
+      "note": "Discussed in hypothetical s 30(2)(b) analysis at para 52"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There were no other investigatory techniques available, but there could have been a better and more detailed inquiry by the Police of electricity consumption.",
+      "note": "Discussed in hypothetical s 30(2)(b) analysis at para 53"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": null,
+      "quote": "There are no such remedies.",
+      "note": "Discussed in hypothetical s 30(2)(b) analysis at para 54"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "This is of no application.",
+      "note": "Discussed in hypothetical s 30(2)(b) analysis at para 55"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no urgency.",
+      "note": "Discussed in hypothetical s 30(2)(b) analysis at para 56"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Defendant's lack of criminal history and seriousness to him of the consequence of breach of his rights",
+        "direction": "favours_exclusion",
+        "quote": "If evidence is improperly obtained by a search, the seriousness of the offending is not to be minimised, although given the appellant has no criminal history, the 'seriousness' is not to be measured just in the alleged offences, but the seriousness to him of the consequence a breach of his rights."
+      },
+      {
+        "description": "Police did not act oppressively or in bad faith; at worst there was a less than thorough inquiry",
+        "direction": "favours_admission",
+        "quote": "The Police did not act oppressively or in bad faith. At worst there was a less than thorough inquiry."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "At worst a less than thorough inquiry, not oppressive or bad faith",
+      "quote": "Had the conclusion been different, for lack of a better inquiry, I conclude that exclusion of the evidence would not be proportionate to the impropriety as s 30(2)(b) contemplates. The Police did not act oppressively or in bad faith. At worst there was a less than thorough inquiry."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Here the defendant was, it seems, caught without any obvious defence when the search revealed cultivation. His rights must be brought to account, with the need for a credible and effective system of justice. I would have come to the conclusion that the evidence derived from the search should be admitted after the balancing exercise required."
+    },
+    "note": "The s 30(2)(b) analysis was hypothetical as the court found the evidence was lawfully obtained. However, the judge stated that had s 30(2)(b) been engaged, the evidence would have been admitted."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Leonard [2007] NZCA 452; (2007) 23 CRNZ 624",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Alsford [2015] NZCA 628",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2015] NZCA 628",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Bowman v R [2013] NZCA 459",
+        "case_name": "Bowman v R",
+        "neutral_citation": "[2013] NZCA 459",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Sanders [1994] 3 NZLR 250, (1994) CRNZ 12 (CA)",
+        "case_name": "R v Sanders",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Seven Seas Publishing Pty Ltd v Sullivan [1948] NZLR 663",
+        "case_name": "Seven Seas Publishing Pty Ltd v Sullivan",
+        "neutral_citation": null,
+        "court": "other",
+        "year": 1948
+      },
+      {
+        "verbatim": "R v Crooks [1981] 2 NZLR 53 (CA)",
+        "case_name": "R v Crooks",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1981
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207, (2007) 23 CRNZ 1",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hamed v R (SC125/2010) [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      }
+    ],
+    "precedent_application": "The court extensively relied on Bowman v R which involved similar facts (Crimestoppers tip-off about cannabis cultivation verified by electricity consumption data). The court distinguished the case on the basis that Bowman had 'spiking' in electricity consumption and evidence of different consumption by different occupiers, whereas Harvey showed sustained high consumption. The court also applied Hamed v R for the proposition that there is no presumption of exclusion and the balancing exercise under s 30(2)(b).",
+    "specific_reasoning": "The court applied the two-limb test from s 6 of the Search and Surveillance Act 2012, requiring reasonable grounds to suspect an offence and reasonable grounds to believe evidence would be found. The court distinguished between 'suspicion' (likely state of affairs) and 'belief' (higher degree of likelihood), drawing on R v Williams and Law Commission commentary. The court found that while the electricity comparison could have been improved with regional and seasonal data, the consumption was sufficiently above the national average to provide verification of the Crimestoppers tip-off."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from search warrant execution (cannabis plants, dried cannabis, cultivation equipment)",
+        "admissible": true,
+        "reason": "Search warrant was lawfully issued as there were reasonable grounds to suspect cultivation of cannabis and reasonable grounds to believe evidence would be found",
+        "quote": "I conclude that the search warrant was lawfully issued, and thus the evidence lawfully obtained"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved verification of anonymous Crimestoppers information through electricity consumption data. The court engaged in detailed analysis of the distinction between 'reasonable grounds to suspect' and 'reasonable grounds to believe' under s 6 of the Search and Surveillance Act 2012. The judge provided a hypothetical s 30(2)(b) analysis despite finding the evidence was lawfully obtained, indicating that even if there had been an impropriety, the evidence would have been admitted.",
+    "reasoning_summary": "The High Court dismissed the appeal, finding that the search warrant was lawfully issued. While the electricity consumption comparison could have been more thorough (comparing with regional averages, seasonal adjustments, and specific house characteristics), the sustained consumption at more than double the national average, combined with the Crimestoppers tip-off, provided reasonable grounds to suspect cannabis cultivation. The court found this suspicion could be elevated to belief that evidence would be found. In a hypothetical s 30(2)(b) analysis, the court indicated that even if the search had been unlawful, the evidence would have been admitted as exclusion would not be proportionate to any impropriety, given the Police acted without bad faith and the defendant was caught with decisive proof of offending."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The s 30(3) factors analysis is based on the hypothetical balancing exercise at paragraphs 47-62, as the court found the evidence was lawfully obtained. The court explicitly stated it would have admitted the evidence under s 30(2)(b) had it found an impropriety. All s 30(3) factors were engaged in this hypothetical analysis.",
+    "processed_date": "2026-07-30T15:33:50.270555",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 1.0,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:33:50.271304",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 2943,
+          "end_position": 2947,
+          "parsed_value": 4.0,
+          "context": "operty in Middlepark Rd, Christchurch. There were >>>four<<<\ncannabis plants in a purpose built greenhouse fit"
+        },
+        {
+          "text": "Six",
+          "start_position": 3060,
+          "end_position": 3063,
+          "parsed_value": 6.0,
+          "context": "eet for insulation, with a thermometer and\na fan. >>>Six<<< medium sized cannabis plants were located inside "
+        },
+        {
+          "text": "five",
+          "start_position": 5259,
+          "end_position": 5263,
+          "parsed_value": 5.0,
+          "context": "e average electricity consumption for a family of >>>five<<<\nliving in a 3 bedroom house is 20-24 kWh units a "
+        },
+        {
+          "text": "one",
+          "start_position": 6515,
+          "end_position": 6518,
+          "parsed_value": 1.0,
+          "context": " describes power consumption at the property over >>>one<<< year.\nDate\nkWh used\n27/05/2015\n1695\n26/06/2015\n19"
+        },
+        {
+          "text": "five",
+          "start_position": 9542,
+          "end_position": 9546,
+          "parsed_value": 5.0,
+          "context": "sehold consumption of electricity for a family of >>>five<<<\nin a three bedroom house. The Christchurch settin"
+        },
+        {
+          "text": "three",
+          "start_position": 9552,
+          "end_position": 9557,
+          "parsed_value": 3.0,
+          "context": "sumption of electricity for a family of five\nin a >>>three<<< bedroom house. The Christchurch setting, the type"
+        },
+        {
+          "text": "one",
+          "start_position": 13382,
+          "end_position": 13385,
+          "parsed_value": 1.0,
+          "context": "seasonal pattern, so was the lowest in summer, as >>>one<<< would expect. As the national\naverage is calculat"
+        },
+        {
+          "text": "five",
+          "start_position": 13495,
+          "end_position": 13499,
+          "parsed_value": 5.0,
+          "context": "e aggregation of power consumption by a family of >>>five<<< in three bedroomed\nhouses throughout New Zealand,"
+        },
+        {
+          "text": "three",
+          "start_position": 13503,
+          "end_position": 13508,
+          "parsed_value": 3.0,
+          "context": "ation of power consumption by a family of five in >>>three<<< bedroomed\nhouses throughout New Zealand, with div"
+        },
+        {
+          "text": "one",
+          "start_position": 13749,
+          "end_position": 13752,
+          "parsed_value": 1.0,
+          "context": "eople living at the\nhouse, or there may have been >>>one<<<.\n[26]\nHe submits that for the Police to assert “e"
+        },
+        {
+          "text": "two",
+          "start_position": 15044,
+          "end_position": 15047,
+          "parsed_value": 2.0,
+          "context": "d to bring to account the power consumption being >>>two<<<\nto three times the national average, without fact"
+        },
+        {
+          "text": "three",
+          "start_position": 15051,
+          "end_position": 15056,
+          "parsed_value": 3.0,
+          "context": "ing to account the power consumption being two\nto >>>three<<< times the national average, without factoring in "
+        },
+        {
+          "text": "two",
+          "start_position": 15939,
+          "end_position": 15942,
+          "parsed_value": 2.0,
+          "context": ".\n[31]\nSection 6 of the Act requires a sequential >>>two<<< limb test. First, the issuer must decide whether "
+        },
+        {
+          "text": "two",
+          "start_position": 16219,
+          "end_position": 16222,
+          "parsed_value": 2.0,
+          "context": "ected offending. Parliament has chosen\nto provide >>>two<<< different tests, suspicion and belief, and each m"
+        },
+        {
+          "text": "two",
+          "start_position": 16387,
+          "end_position": 16390,
+          "parsed_value": 2.0,
+          "context": "n relatively little commentary about s 6 with its >>>two<<< limb test, and little guidance\nin the Parliamenta"
+        },
+        {
+          "text": "one",
+          "start_position": 17671,
+          "end_position": 17674,
+          "parsed_value": 1.0,
+          "context": "thorise any constable at any time or times within\n>>>one<<< month from the date thereof to enter and search t"
+        },
+        {
+          "text": "one",
+          "start_position": 22934,
+          "end_position": 22937,
+          "parsed_value": 1.0,
+          "context": "th\nhydroponics, and the suspect lived there, with >>>one<<< flatmate and two dogs. He had a motorbike and a\nm"
+        },
+        {
+          "text": "two",
+          "start_position": 22951,
+          "end_position": 22954,
+          "parsed_value": 2.0,
+          "context": "nd the suspect lived there, with one flatmate and >>>two<<< dogs. He had a motorbike and a\nmotor vehicle and "
+        },
+        {
+          "text": "four",
+          "start_position": 23857,
+          "end_position": 23861,
+          "parsed_value": 4.0,
+          "context": "dant took over, the account consumption increased >>>four<<<-fold and the most recent\nreading was well in exce"
+        },
+        {
+          "text": "Seven",
+          "start_position": 34677,
+          "end_position": 34682,
+          "parsed_value": 7.0,
+          "context": "1994] 3 NZLR 250, (1994) CRNZ 12 (CA) at 461, 21; >>>Seven<<< Seas Publishing Pty Ltd v\nSullivan [1948] NZLR 66"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

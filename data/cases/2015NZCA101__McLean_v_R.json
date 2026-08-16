@@ -1,0 +1,296 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "McLean v R",
+    "year": 2015,
+    "citation": "[2015] NZCA 101",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Andrews J (Cooper J, Venning J, Andrews J)",
+    "counsel_prosecution": "M D Downs, Crown Law Office, Wellington",
+    "counsel_defence": "C D Bean for McLean; G R Boot for Lovini"
+  },
+  "charges_context": {
+    "nature_of_charges": "Representative charges of supplying and offering to supply methamphetamine (class A controlled drug)",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal from District Court pre-trial ruling on admissibility; Court of Appeal reversed and excluded evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Text messages obtained via production order following warrantless cellphone search",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right not to be subjected to unreasonable search or seizure - warrantless search of cellphone",
+        "quote": "the Judge held that Senior Constable van Selm had no authority to carry out the cellphone search without a warrant, and had improperly obtained evidence by reviewing the text messages on the cellphone"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The right to be secure against unreasonable search and seizure is an important right. The authorities referred to earlier support the conclusion that the privacy interest which a person has in his or her cellphone can be particularly high."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "the Judge held that Senior Constable van Selm had no authority to carry out the cellphone search without a warrant, and had improperly obtained evidence by reviewing the text messages on the cellphone",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The right to be secure against unreasonable search and seizure is an important right. The authorities referred to earlier support the conclusion that the privacy interest which a person has in his or her cellphone can be particularly high. While the breach of Mr McLean's privacy may not have been at the most serious end of the scale, it was nonetheless serious.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "Senior Constable van Selm's actions in removing the cellphone and examining it were deliberate and, in the circumstances, verged on reckless. However, it was not contended that he acted in bad faith.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The text information obtained by way of the production order led to the disclosure of evidence of methamphetamine dealing, and that evidence is crucial for the Crown case on the charges laid subsequently.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Mr McLean and Ms Lovini have been charged with supplying and offering to supply methamphetamine, a class A controlled drug. It is serious offending.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Senior Constable van Selm could have applied for a search warrant for the cellphone, when Mr McLean was still at the police station. There was no urgency such as would justify a warrantless search.",
+      "note": "Court found District Court Judge erred in finding no alternative investigatory technique available"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "It was not contended that alternative remedies are available that would adequately provide redress to Mr McLean and Ms Lovini.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "It was not contended that this factor is applicable.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "As we have said earlier, there was no urgency in conducting the cellphone search, or in obtaining the evidence disclosed by way of the production order.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Duration of production order - 15 days was excessive and unreasonable",
+        "direction": "favours_exclusion",
+        "quote": "As the opening words of the subsection state, the matters set out in s 30(3) may be considered among other matters. It is also appropriate in this case to have regard to the duration of the production order. At 15 days, the duration of the order was well outside the range of a reasonable period, and compounded the seriousness of the intrusion on Mr McLean's privacy."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant weight given to the impropriety, particularly the availability of alternative investigatory techniques and excessive duration of production order",
+      "quote": "the importance of the right breached, the impropriety of the officer's actions (particularly when he could have applied for a search warrant), and the excessive duration of the production order leads us to conclude that the evidence obtained pursuant to the production order should not be admitted at the appellants' trial. Exclusion of the evidence is proportionate to the impropriety in obtaining it."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The Court is required by s 30(2), having regard to the matters set out above, to determine whether exclusion of the evidence disclosed by way of the production order is proportionate to the impropriety. The Court is also required to take account of the need for an effective and credible system of justice. In essence, the Court is required to stand back and make an overall assessment, in the context of the particular case.",
+      "note": "Court acknowledged the requirement but did not expressly weigh it in favour of admission or exclusion"
+    },
+    "note": "Court described the balancing exercise as 'difficult in this case' but ultimately concluded exclusion was proportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Riley v California 573 US __ (2014), Docket No 13-132",
+        "case_name": "Riley v California",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Fearon 2014 SCC 77",
+        "case_name": "R v Fearon",
+        "neutral_citation": "2014 SCC 77",
+        "court": "other_jurisdiction",
+        "year": 2014
+      },
+      {
+        "verbatim": "Dotcom v Attorney-General [2014] NZSC 199",
+        "case_name": "Dotcom v Attorney-General",
+        "neutral_citation": "[2014] NZSC 199",
+        "court": "NZSC",
+        "year": 2014
+      }
+    ],
+    "precedent_application": "Court relied heavily on Dotcom v Attorney-General for recognition of heightened privacy interests in electronic devices including cellphones. Riley and Fearon cited as supporting authorities from US and Canadian jurisdictions recognizing special privacy concerns with cellphone searches.",
+    "specific_reasoning": "The Supreme Court's comments in Dotcom reinforced the fundamental nature of the right to be secure against unreasonable search and seizure protected by s 21 of the Bill of Rights Act, particularly regarding searches of computers and cellphones which 'raise special privacy concerns, because of the nature and extent of information that they hold'."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Text messages obtained via production order following warrantless cellphone search",
+        "admissible": false,
+        "reason": "Evidence improperly obtained through unlawful cellphone search and excessive production order; exclusion proportionate to impropriety",
+        "quote": "Accordingly, we grant leave to appeal, and both appeals are allowed. The evidence obtained pursuant to the production order is not admissible at the appellants' trial."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved multiple searches (roadside, rub down, vehicle, watchhouse, cellphone) with only the cellphone search found unlawful. Production order tainted by both the unlawful cellphone search and its excessive 15-day duration. Court emphasized heightened privacy interests in cellphones following recent Supreme Court authority in Dotcom.",
+    "reasoning_summary": "Court of Appeal reversed District Court, finding that while the offending was serious and the evidence crucial, the importance of privacy rights in cellphones, the deliberate nature of the impropriety, the availability of a search warrant as an alternative, and the excessive duration of the production order all favoured exclusion. The balancing exercise was described as difficult but ultimately exclusion was found proportionate to the impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear Court of Appeal decision reversing District Court. All key factors explicitly addressed. The court's treatment of the 'effective and credible system of justice' limb was minimal - it acknowledged the requirement but did not expressly weigh it in favour of admission, focusing instead on the proportionality of exclusion to the impropriety.",
+    "processed_date": "2026-07-30T13:56:57.829512",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.98,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:56:57.830375",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 5915,
+          "end_position": 5918,
+          "parsed_value": 1.0,
+          "context": "During this\nsearch a cannabis tinnie was found in >>>one<<< of Mr McLean's pockets. The police took possessio"
+        },
+        {
+          "text": "two",
+          "start_position": 7536,
+          "end_position": 7539,
+          "parsed_value": 2.0,
+          "context": " also other text messages relating to the\nlaptop, >>>two<<< television sets, and a PlayStation 3. He also loo"
+        },
+        {
+          "text": "two",
+          "start_position": 12089,
+          "end_position": 12092,
+          "parsed_value": 2.0,
+          "context": "ssues on appeal\n[16]\nCounsel's submissions raised >>>two<<< issues:\n(a)\nWhether the Judge erred in finding th"
+        },
+        {
+          "text": "three",
+          "start_position": 17060,
+          "end_position": 17065,
+          "parsed_value": 3.0,
+          "context": "ed through contact details. The process took some >>>three<<< to five minutes,\nand was based on a reasonable ap"
+        },
+        {
+          "text": "five",
+          "start_position": 17069,
+          "end_position": 17073,
+          "parsed_value": 5.0,
+          "context": "h contact details. The process took some three to >>>five<<< minutes,\nand was based on a reasonable apprehensi"
+        },
+        {
+          "text": "one",
+          "start_position": 22088,
+          "end_position": 22091,
+          "parsed_value": 1.0,
+          "context": "the test, text messages\nto see what they were and >>>one<<< of the texts I saw was from ‘My Babe’, saying tha"
+        },
+        {
+          "text": "one",
+          "start_position": 22360,
+          "end_position": 22363,
+          "parsed_value": 1.0,
+          "context": "ent through a couple more texts after seeing that >>>one<<< and there was further texts\nin there talking abou"
+        },
+        {
+          "text": "two",
+          "start_position": 22442,
+          "end_position": 22445,
+          "parsed_value": 2.0,
+          "context": "in there talking about PS3 and an open laptop and >>>two<<< TVs. I didn't record anything because I\nwas going"
+        },
+        {
+          "text": "two",
+          "start_position": 23754,
+          "end_position": 23757,
+          "parsed_value": 2.0,
+          "context": "ample, saying that “the text information from the >>>two<<< cellphones provided a\nclear evidential basis for "
+        },
+        {
+          "text": "two",
+          "start_position": 26309,
+          "end_position": 26312,
+          "parsed_value": 2.0,
+          "context": "e day of his arrest.\nThe request for an order for >>>two<<< weeks before the actual burglary date, to look fo"
+        },
+        {
+          "text": "four",
+          "start_position": 26681,
+          "end_position": 26685,
+          "parsed_value": 4.0,
+          "context": "ceded in oral submissions that an order for up to >>>four<<< days\nwould have been reasonable.\n[39]\nMr Boot sup"
+        },
+        {
+          "text": "one",
+          "start_position": 29845,
+          "end_position": 29848,
+          "parsed_value": 1.0,
+          "context": "hat if a person speaks about items in relation\nto >>>one<<< burglary, that possibly means they have been invo"
+        },
+        {
+          "text": "one",
+          "start_position": 30893,
+          "end_position": 30896,
+          "parsed_value": 1.0,
+          "context": "n acknowledged) an order for a little longer\nthan >>>one<<< day (but not more than four days) would have been"
+        },
+        {
+          "text": "four",
+          "start_position": 30920,
+          "end_position": 30924,
+          "parsed_value": 4.0,
+          "context": "r a little longer\nthan one day (but not more than >>>four<<< days) would have been reasonable. The order for 1"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

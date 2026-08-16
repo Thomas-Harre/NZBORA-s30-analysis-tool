@@ -1,0 +1,235 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Butters",
+    "year": 2025,
+    "citation": "[2025] NZCA 302",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Downs J (French P, Lang J, Downs J)",
+    "counsel_prosecution": "A J Ewing and E L Sidnam; Crown Law Office | Te Tari Ture o te Karauna, Wellington",
+    "counsel_defence": "T J Jackson and M L Bonniface; Jmj Lawyers Ltd, Timaru"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of cannabis for supply",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "allowed",
+    "note": "Crown appeal against District Court exclusion ruling; Court of Appeal reversed and admitted evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Cannabis found in plastic buckets in outhouse",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "The Judge held that the evidence should be excluded, largely because of the right to be free from unreasonable search and seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "District Court found breach of s 21 NZBORA; Court of Appeal found evidence properly obtained under s 8 Search and Surveillance Act 2012"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Given all this, the Judge's reasoning cannot stand.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "only a modest expectation of privacy could attach to the outhouse",
+      "note": "Court found modest expectation of privacy in the outhouse, suggesting low intrusion despite s 21 right being engaged"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "police were acting in good faith to arrest a defendant for family violence",
+      "note": "Court emphasized good faith conduct by police"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the evidence is central to the prosecution case; and the evidence is reliable",
+      "note": "Court found evidence both central and reliable"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found evidence properly obtained, so did not need to conduct full s 30 balancing. However, Court stated 'In any event' it would admit even if improperly obtained, and briefly addressed certain factors"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "W (CA624/2022) v R [2023] NZCA 397, [2024] NZLR 61",
+        "case_name": "W v R",
+        "neutral_citation": "[2023] NZCA 397",
+        "court": "NZCA",
+        "year": 2023
+      },
+      {
+        "verbatim": "Hurdle v R [2022] NZCA 160 at [18]",
+        "case_name": "Hurdle v R",
+        "neutral_citation": "[2022] NZCA 160",
+        "court": "NZCA",
+        "year": 2022
+      },
+      {
+        "verbatim": "Vercoe v R [2022] NZCA 582 at [30]",
+        "case_name": "Vercoe v R",
+        "neutral_citation": "[2022] NZCA 582",
+        "court": "NZCA",
+        "year": 2022
+      },
+      {
+        "verbatim": "R v Pou [2002] 3 NZLR 637 (CA) at [38]",
+        "case_name": "R v Pou",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Pitman v Police [2020] NZHC 399",
+        "case_name": "Pitman v Police",
+        "neutral_citation": "[2020] NZHC 399",
+        "court": "NZHC",
+        "year": 2020
+      }
+    ],
+    "precedent_application": "Court applied Hurdle v R principle that s 8 should be applied absent 'unrealistic standards' given fast-moving situations. Relied on Vercoe v R and R v Pou for proposition that police need only reasonably grounded belief of presence, not knowledge of precise location. Referenced Pitman v Police via Vercoe.",
+    "specific_reasoning": "Court emphasized that s 8 Search and Surveillance Act 2012 permits warrantless entry to any 'place' where statutory criteria met, not just arrestee's property. Reasoned that requiring arrestee to be on their own property would render s 8 of little practical value as person could avoid arrest by stepping onto neighbouring property. Found all s 8 criteria satisfied: reasonable grounds to suspect imprisonable offence, reasonable belief of presence (groceries with cold milk, warm car engine, apparent movement), and reasonable belief person would avoid arrest if entry not immediate."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Cannabis found in outhouse",
+        "admissible": true,
+        "reason": "Evidence properly obtained under s 8 Search and Surveillance Act 2012; warrantless search lawful as all statutory criteria satisfied",
+        "quote": "The appeal is allowed, the determination of the District Court quashed, and the evidence is admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved warrantless search under s 8 Search and Surveillance Act 2012 during attempted arrest for family violence matters. Cannabis discovered incidentally while searching for arrestee. District Court found outhouse was on neighbouring property and excluded evidence. Court of Appeal held property boundaries irrelevant as s 8 applies to any 'place' where criteria met. Police had 'flags' indicating defendant's history of evading arrest.",
+    "reasoning_summary": "Court of Appeal reversed District Court exclusion, finding evidence properly obtained under s 8 Search and Surveillance Act 2012. All statutory criteria satisfied: reasonable suspicion of imprisonable offence, reasonable belief of presence (groceries, warm car, movement), and reasonable belief arrestee would evade if entry not immediate. Court rejected relevance of property boundaries, holding s 8 applies to any place where criteria met. Police acted in good faith searching for arrestee, not conducting drug investigation. Court stated even if improperly obtained, would admit given good faith, modest privacy expectation in outhouse, centrality and reliability of evidence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_3_factors.a_right_importance.intrusion_seriousness"
+    ],
+    "reviewer_notes": "Court found evidence properly obtained, so did not conduct full s 30 analysis. However, at [18] Court stated 'In any event' it would admit even if improperly obtained and briefly addressed certain factors (good faith, modest privacy expectation, centrality, reliability). These have been coded as engaged factors even though Court's primary holding was no impropriety. The 'modest expectation of privacy' language suggests low intrusion seriousness, though Court did not explicitly characterize it as such.",
+    "processed_date": "2026-07-30T20:11:49.162823",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.71,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:11:49.163725",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 6948,
+          "end_position": 6951,
+          "parsed_value": 1.0,
+          "context": "\n4\nthe Respondent had still not been located, and >>>one<<< of the grounds for the application\nof the oral wa"
+        },
+        {
+          "text": "one",
+          "start_position": 7220,
+          "end_position": 7223,
+          "parsed_value": 1.0,
+          "context": "that he had quickly established that there was no >>>one<<< inside the\nmain dwelling, which was prior to him "
+        },
+        {
+          "text": "one",
+          "start_position": 7764,
+          "end_position": 7767,
+          "parsed_value": 1.0,
+          "context": "hat a person is at\nthe place being searched, when >>>one<<< of those factors relies upon immediate entry to\np"
+        },
+        {
+          "text": "four",
+          "start_position": 10177,
+          "end_position": 10181,
+          "parsed_value": 4.0,
+          "context": "\nthe Judge's reasoning cannot stand. We emphasise >>>four<<< points.\n[12]\nFirst, Constable Forsyth said he ope"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

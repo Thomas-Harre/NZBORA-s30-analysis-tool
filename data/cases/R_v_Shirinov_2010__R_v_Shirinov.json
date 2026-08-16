@@ -1,0 +1,339 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Shirinov",
+    "year": 2010,
+    "citation": "DC Wellington CRI-2009-085-5349, 12 May 2010",
+    "court": "NZDC",
+    "court_location": "Wellington",
+    "judge_name": "Judge B M Mackintosh",
+    "counsel_prosecution": "G M Kelly",
+    "counsel_defence": "R J Stevens"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession and supply of Class A controlled drug (methamphetamine); careless use of motor vehicle",
+    "offence_categories": [
+      "drugs",
+      "traffic"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application under s 30 Evidence Act 2006"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence seized from vehicle searches: methamphetamine, scales, tick lists, empty point bags, drug paraphernalia",
+    "evidence_categories": [
+      "drugs_physical",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - warrantless search of vehicle under s 18(2) Misuse of Drugs Act",
+        "quote": "Clearly my determination that the search of the vehicle was unlawful and also unreasonable means that the evidence was improperly obtained in terms of s 30 of the Evidence Act."
+      },
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "It was not a breach of his rights to require him to wait until arriving at the Police Station before giving him the opportunity to speak with a lawyer."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The search was unlawful and unreasonable (s 21 breach); no breach of s 23(1)(b) as delay was reasonable in the circumstances"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Clearly my determination that the search of the vehicle was unlawful and also unreasonable means that the evidence was improperly obtained in terms of s 30 of the Evidence Act.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "It is acknowledged that the right to be free from unreasonable search and seizure is important. However it is well established that a person has a lesser expectation of privacy in driving a motor vehicle on a public road than they would inside a private dwelling",
+      "note": "Court acknowledged importance but qualified it by noting lesser expectation of privacy in vehicle on public road"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "There was no gross impropriety. The search procedures offered by the officer demonstrated that conscious care was taken to comply with his legal duties. However it is correct that this warrantless search was unjustified as the circumstances failed to satisfy the statutory criteria for a search without a warrant therefore the illegality in this case is serious.",
+      "note": "Court found no gross impropriety and conscious care taken, but illegality was serious"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the evidence is high, it is reliable and extremely probative. This is particularly because the of the Accused's fingerprints were later lifted from one of the items seized.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offending is serious it relates to the possession and supply of a class A controlled drug and carries a maximum penalty of life imprisonment. A sentence of imprisonment would be inevitable especially as the Accused has previously been sentenced to a period of five years imprisonment for similar offending.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "At the time at the roadside there were no other avenues open to the Police to obtain the evidence without searching the car. As the evidence was located in the car there could be said to be an element of urgency to uplift it and secure it as to avoid destruction and/or loss of evidence.",
+      "note": "Court found no other avenues available at the time"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As the evidence was located in the car there could be said to be an element of urgency to uplift it and secure it as to avoid destruction and/or loss of evidence.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Common law power to search on arrest would have been available",
+        "direction": "favours_admission",
+        "quote": "While it is accepted in the present case that the Police Officer searched pursuant to the Misuse of Drugs Act pursuant to section 18(2) it is relevant to the balancing exercise that there would have been a common law power pursuant to arrest in any event to search the vehicle had Constable Flaus chosen to exercise that."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious illegality but no gross impropriety, conscious care taken to comply with legal duties",
+      "quote": "Given all of those circumstances the exclusion of the evidence would be disproportionate to the impropriety giving appropriate weight to the impropriety but also taking into proper account the need for an effective and credible justice system."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Given all of those circumstances the exclusion of the evidence would be disproportionate to the impropriety giving appropriate weight to the impropriety but also taking into proper account the need for an effective and credible justice system."
+    },
+    "note": null
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams CA 372/05, 7 March 2007",
+        "case_name": "R v Williams",
+        "neutral_citation": "CA 372/05",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Queen v Yeh [2007] NZCA 580",
+        "case_name": "R v Yeh",
+        "neutral_citation": "[2007] NZCA 580",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hill v Attorney-General [1990] 6 CRNZ 219",
+        "case_name": "Hill v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1990
+      },
+      {
+        "verbatim": "Queen v Maihi [2002] 19 CRNZ 453",
+        "case_name": "R v Maihi",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Iwihari CA 463/06 5 February 2007",
+        "case_name": "R v Iwihari",
+        "neutral_citation": "CA 463/06",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Noble High Court Auckland CRI 2005-044-841, Decision 23 February and 3 April 2006",
+        "case_name": "R v Noble",
+        "neutral_citation": "CRI 2005-044-841",
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      }
+    ],
+    "precedent_application": "Court applied Williams on reasonable grounds to believe standard; applied Yeh on cumulative factors supporting reasonable belief; applied Hill on requirement to search for specific scheduled drug; applied Maihi and Iwihari on lesser expectation of privacy in vehicles; applied Noble on common law power to search on arrest; applied Mallinson on s 23(1)(b) 'without delay' meaning",
+    "specific_reasoning": "Court found that unlike Yeh, there were insufficient cumulative factors to establish reasonable grounds to believe drugs were in the vehicle. Court distinguished the case from Yeh on the basis that there was no evidence of the vehicle being in a known drug dealing location or suspicious behaviour on seeing police. Court applied Hill to find that while officer initially said he didn't know what drug he was looking for, on fuller examination of evidence the officer did have methamphetamine and/or fantasy in mind, which are scheduled drugs."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from vehicle searches (methamphetamine, scales, tick lists, empty point bags, drug paraphernalia)",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to the impropriety under s 30(2)(b) balancing exercise",
+        "quote": "Given all of those circumstances the exclusion of the evidence would be disproportionate to the impropriety giving appropriate weight to the impropriety but also taking into proper account the need for an effective and credible justice system."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Court found the initial search under s 18(2) Misuse of Drugs Act was unlawful because officer lacked reasonable grounds to believe drugs were in vehicle (only suspicion), but admitted evidence on basis that: (1) no gross impropriety and conscious care taken; (2) high quality probative evidence including fingerprints; (3) serious offending; (4) no other investigatory techniques available; (5) urgency to prevent destruction; and (6) common law power to search on arrest would have been available anyway. Court also found officer did have specific scheduled drugs in mind (methamphetamine/fantasy) despite initial testimony to contrary.",
+    "reasoning_summary": "Judge found search unlawful as officer had only suspicion, not reasonable belief, that drugs were in vehicle. However, applying s 30(2)(b) balancing test, exclusion would be disproportionate given: no gross impropriety; high quality reliable evidence; serious Class A drug offending with life imprisonment maximum; no alternative investigatory techniques; urgency to prevent destruction; lesser privacy expectation in vehicle on public road; and common law search power on arrest would have been available. Evidence admitted despite unlawful search."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed s 30 analysis. Court found evidence improperly obtained but admitted it after balancing exercise. All key factors explicitly addressed in judgment with supporting quotes.",
+    "processed_date": "2026-07-30T12:04:54.651712",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.88,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'DC Wellington CRI-2009-085-5349, 12 May 2010'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:04:54.652498",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 959,
+          "end_position": 963,
+          "parsed_value": 4.0,
+          "context": "seen by Constable Flaus swerving across the lanes >>>four<<< times in total\nso he stopped the vehicle at the H"
+        },
+        {
+          "text": "two",
+          "start_position": 1744,
+          "end_position": 1747,
+          "parsed_value": 2.0,
+          "context": "her items were located including a set of scales, >>>two<<< handwritten lick lists, a number of\nempty point b"
+        },
+        {
+          "text": "four",
+          "start_position": 3501,
+          "end_position": 3505,
+          "parsed_value": 4.0,
+          "context": " was swerving in and\nout of the lanes on at least >>>four<<< occasions. He stopped the vehicle finally at the "
+        },
+        {
+          "text": "four",
+          "start_position": 5074,
+          "end_position": 5078,
+          "parsed_value": 4.0,
+          "context": "r of his driving and the fact\nthat it had changed >>>four<<< times and combining that with his observation of "
+        },
+        {
+          "text": "one",
+          "start_position": 9514,
+          "end_position": 9517,
+          "parsed_value": 1.0,
+          "context": "resentation which was\nobviously inconsistent with >>>one<<< of his explanations as to the manner of driving i"
+        },
+        {
+          "text": "four",
+          "start_position": 9700,
+          "end_position": 9704,
+          "parsed_value": 4.0,
+          "context": "ccount::\na)\nThe manner of driving and swerving on >>>four<<< occasions between the commencement of\nthe observa"
+        },
+        {
+          "text": "four",
+          "start_position": 10300,
+          "end_position": 10304,
+          "parsed_value": 4.0,
+          "context": "is explanations for the driving manner changed on >>>four<<< occasions, none of which\nappeared to be reasonabl"
+        },
+        {
+          "text": "five",
+          "start_position": 12659,
+          "end_position": 12663,
+          "parsed_value": 5.0,
+          "context": "earch\nof a motor vehicle. In that case there were >>>five<<< grounds which the Crown relied on cumulatively to"
+        },
+        {
+          "text": "One",
+          "start_position": 13061,
+          "end_position": 13064,
+          "parsed_value": 1.0,
+          "context": " drug dealing at an early hour of the\nmorning.\nb)\n>>>One<<< of the car's occupants had a physical appearance "
+        },
+        {
+          "text": "one",
+          "start_position": 15313,
+          "end_position": 15316,
+          "parsed_value": 1.0,
+          "context": " unless he was searching for a specific drug i.e. >>>one<<< that is listed in\nthe first part of the schedule "
+        },
+        {
+          "text": "one",
+          "start_position": 18192,
+          "end_position": 18195,
+          "parsed_value": 1.0,
+          "context": "stances led me to believe that it would have been >>>one<<< of those specified\ngiven by his demeanour.\nQ.\nOne"
+        },
+        {
+          "text": "One",
+          "start_position": 18242,
+          "end_position": 18245,
+          "parsed_value": 1.0,
+          "context": "one of those specified\ngiven by his demeanour.\nQ.\n>>>One<<< of those specified? Sleeping tablets specified in"
+        },
+        {
+          "text": "one",
+          "start_position": 18532,
+          "end_position": 18535,
+          "parsed_value": 1.0,
+          "context": "\nof controlled drugs, methamphetamine being a big >>>one<<< given that it is such a problem\nin New Zealand an"
+        },
+        {
+          "text": "one",
+          "start_position": 23790,
+          "end_position": 23793,
+          "parsed_value": 1.0,
+          "context": "the Accused's fingerprints were later lifted from >>>one<<< of the items seized.\nd)\nSeriousness of the offenc"
+        },
+        {
+          "text": "five",
+          "start_position": 24118,
+          "end_position": 24122,
+          "parsed_value": 5.0,
+          "context": "used has previously been sentenced to a period of >>>five<<< years imprisonment for similar\noffending.\ne)\nOthe"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

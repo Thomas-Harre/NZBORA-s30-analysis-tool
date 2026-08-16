@@ -1,0 +1,669 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Gill v Attorney-General",
+    "year": 2009,
+    "citation": "HC Auckland CIV-2008-404-8247, 23 September 2009",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Hugh Williams J",
+    "counsel_prosecution": "A M Adams and H H Ifwersen for First Defendant (Attorney-General on behalf of Ministry of Health)",
+    "counsel_defence": "R J Hooker and Ms Homes/Ms Taylor for plaintiffs"
+  },
+  "charges_context": {
+    "nature_of_charges": "Suspected offences of dishonestly using a document to obtain a pecuniary advantage (s 228(b) Crimes Act 1961) and obtaining by deception (s 240(1)(a) Crimes Act 1961) relating to PHO capitation funding claims",
+    "offence_categories": [
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "This is a judicial review proceeding challenging the validity of a search warrant and its execution, not a criminal trial or appeal. No charges have been laid."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Medical records (consultation records, financial records, enrolment forms, registration forms, computer hard drives containing electronic data, staff rosters, work diaries, wage records) seized under search warrant",
+    "evidence_categories": [
+      "documentary",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search or seizure",
+        "quote": "Everyone is entitled to be 'secure against unreasonable search or seizure' (s 21 NZBoRA)."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The nub of the plaintiffs' claims is that what occurred on the obtaining and execution of the search warrant amounted to unreasonable search and seizure in breach of s 21 of NZBoRA. For the reasons given, the conclusion is that no case has been made out for breach of s 21."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "For the reasons given, the conclusion is that no case has been made out for breach of s 21. The warrant affidavit did not mislead the Issuing Officer. It did not need to exhibit the voluminous material suggested by Mr Hooker. The manner of its execution — particularly the wholesale removal of the plaintiffs' practice records - was not unreasonable. The way in which the computer hard drive was cloned was unexceptionable.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "neutral",
+      "quote": "Whilst execution of the search warrant intruded upon the privacy interests of Dr Gill, it was to no greater an extent than was inherent in such an exercise.",
+      "note": "The court acknowledged the importance of doctor-patient confidentiality but found the intrusion was not unreasonable given the circumstances and safeguards in place."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "No impropriety was found, so this factor was not engaged."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The crimes MoH suspects Dr Gill of committing are serious and the evidence uplifted by the search is plainly material to MoH's investigation and, if it bears out their views, material to any subsequent prosecution. It may exonerate her.",
+      "note": "Court found the evidence was material and probative."
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The crimes MoH suspects Dr Gill of committing are serious",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Section 22G could not provide evidential documents for prosecution. There was a necessity to obtain relevant information from patient records.",
+      "note": "The court found that alternative methods (s 22G audit powers) were insufficient for the criminal investigation."
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Custody issue under s 199 - files held by MoH rather than Police",
+        "direction": "favours_exclusion",
+        "quote": "once the files were removed from Dr Gill's surgery, it could only be said with difficulty they remained in Police custody as required by s 199. There was no evidence of any Police involvement with anything to do with the files after they were removed."
+      },
+      {
+        "description": "MoH's compliance with audit protocols and safeguards for confidentiality",
+        "direction": "favours_admission",
+        "quote": "MoH held the files in accordance with its detailed audit protocols. They are likely to have been at least as stringent in terms of physical custody as those which might have been applied by the Police. MoH restricted access to specific named experienced officers when all police officers would have had access to them in the Police Exhibits Store. MoH's audit protocols are impressively detailed, particularly in their protection of confidentiality."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "minor breach of custody requirement only",
+      "quote": "In terms of Shaheed the only error was in the 'custody' issue which was not of great magnitude for the reasons earlier outlined, though in breach of s 199."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Exclusion of the evidence obtained by the search warrant and its execution would, on the evidence as it currently stands, be out of all proportion to the way in which the warrant was obtained and executed."
+    },
+    "note": "The court conducted a tentative Shaheed balancing exercise even though exclusion was not formally sought, finding that any breach was minor and exclusion would be disproportionate."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] 3 NZLR 207",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Kissling [2009] 1 NZLR 641",
+        "case_name": "R v Kissling",
+        "neutral_citation": "[2009] 1 NZLR 641",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "A Firm of Solicitors v District Court at Auckland [2006] 1 NZLR 586 (CA)",
+        "case_name": "A Firm of Solicitors",
+        "neutral_citation": "[2006] 1 NZLR 586",
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Sanders [1994] 3 NZLR 450",
+        "case_name": "R v Sanders",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377",
+        "case_name": "R v Shaheed",
+        "neutral_citation": "[2002] 2 NZLR 377",
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Tranz Rail Ltd v Wellington District Court [2002] 3 NZLR 780 (CA)",
+        "case_name": "Tranz Rail",
+        "neutral_citation": "[2002] 3 NZLR 780",
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Complaints Assessment Committee v Medical Practitioners Disciplinary Tribunal [2006] 3 NZLR 577 (SC)",
+        "case_name": "Complaints Assessment Committee",
+        "neutral_citation": "[2006] 3 NZLR 577",
+        "court": "NZSC",
+        "year": 2006
+      },
+      {
+        "verbatim": "Rural Timber Limited v Hughes [1989] 3 NZLR 178",
+        "case_name": "Rural Timber",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1989
+      },
+      {
+        "verbatim": "R v Pickering (1996) 3 HRNZ 449",
+        "case_name": "R v Pickering",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1996
+      },
+      {
+        "verbatim": "Jacks v Hastings District Court (HC Napier CIV-2004-441-000093 16 December 2004)",
+        "case_name": "Jacks v Hastings District Court",
+        "neutral_citation": "HC Napier CIV-2004-441-000093",
+        "court": "NZHC",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Serendip Physiotherapy Clinic (2004) 245 DLR (4th) 88",
+        "case_name": "R v Serendip Physiotherapy Clinic",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Dyment [1988] 2 SCR 417",
+        "case_name": "R v Dyment",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1988
+      }
+    ],
+    "precedent_application": "The court applied Williams extensively for the requirements of search warrant applications and the Shaheed balancing test. It distinguished Canadian authorities on doctor-patient privilege as inapplicable to New Zealand law. The court followed A Firm of Solicitors on the lawfulness of cloning computer hard drives and removing material for off-site sifting. Sanders was applied on the non-delegable duties of constables executing warrants, but Pickering was used to interpret those duties purposively in the context of team searches.",
+    "specific_reasoning": "The court held that the primacy of s 198 must be maintained and that search warrant applications should not be subject to overly technical requirements. The court distinguished between doctor-patient confidentiality (which exists) and privilege (which does not exist in New Zealand law for search warrant purposes). The court found that wholesale removal of files for off-site sifting was justified under Reynolds and consistent with A Firm of Solicitors, given the volume of material and the need for security. The court interpreted 'custody' under s 199 liberally following Rural Timber."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Medical records and computer data seized under search warrant",
+        "admissible": true,
+        "reason": "No breach of s 21 NZBORA found. Search warrant was validly issued and reasonably executed. Any technical breach of s 199 custody requirement was minor and would not warrant exclusion.",
+        "quote": "For the reasons given, the conclusion is that no case has been made out for breach of s 21. The warrant affidavit did not mislead the Issuing Officer. It did not need to exhibit the voluminous material suggested by Mr Hooker. The manner of its execution — particularly the wholesale removal of the plaintiffs' practice records - was not unreasonable. The way in which the computer hard drive was cloned was unexceptionable."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This was a judicial review proceeding challenging a search warrant before any criminal charges were laid. The case involved extensive issues of doctor-patient confidentiality in the context of a regulatory investigation into alleged PHO funding fraud. The court had to address the distinction between confidentiality and privilege, the requirements for search warrants involving medical records, the lawfulness of cloning entire computer hard drives, and the level of Police involvement required when other agencies execute search warrants. The seized materials remained in the custody of the Court pending resolution of the judicial review.",
+    "reasoning_summary": "The court dismissed all causes of action for judicial review. It held that the search warrant affidavit was sufficient under s 198 and did not need to exhibit voluminous contractual documents. The warrant was not too general and adequately addressed confidentiality concerns. Doctor-patient confidentiality, while important, does not give rise to privilege that would prevent search warrants. The execution of the warrant, including wholesale removal of files and cloning of the computer hard drive, was reasonable given the circumstances and the safeguards in place. While there was a technical breach of s 199 regarding Police custody of the seized materials, this was minor and would not warrant exclusion. The court conducted a tentative Shaheed balancing exercise and concluded that exclusion would be disproportionate to any breach."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "proceeded_to_trial"
+    ],
+    "reviewer_notes": "This case is unusual as it is a judicial review of a search warrant before criminal proceedings commenced, rather than a typical s 30 admissibility ruling in a criminal trial. The court's s 30/Shaheed analysis at paragraphs [240]-[241] is expressly tentative ('the views which follow can only be based on the evidence so far given'). The case primarily concerns the validity of the search warrant under s 198 and s 21 NZBORA rather than exclusion of evidence under s 30. The court found no impropriety, so most s 30(3) factors were not engaged in the traditional sense, though the court did address some factors in its tentative balancing exercise.",
+    "processed_date": "2026-07-30T11:23:33.592057",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.8,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Auckland CIV-2008-404-8247, 23 September 2009'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:23:33.593601",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 3796,
+          "end_position": 3799,
+          "parsed_value": 1.0,
+          "context": "S IS TO AUTHORISE YOU at any time or times within >>>one<<< month from the date of this\nwarrant to enter and "
+        },
+        {
+          "text": "three",
+          "start_position": 8051,
+          "end_position": 8056,
+          "parsed_value": 3.0,
+          "context": " the number of visits made by patients during any >>>three<<< year period and are\nextended by any subsequent co"
+        },
+        {
+          "text": "three",
+          "start_position": 8564,
+          "end_position": 8569,
+          "parsed_value": 3.0,
+          "context": "t affidavit said generally medical practices have >>>three<<< categories of patients:\na)\n“Enrolled patients” en"
+        },
+        {
+          "text": "three",
+          "start_position": 9759,
+          "end_position": 9764,
+          "parsed_value": 3.0,
+          "context": " doctor receives subsidy on a quarterly basis for >>>three<<< years\nunless the patient terminates enrolment. Th"
+        },
+        {
+          "text": "one",
+          "start_position": 12494,
+          "end_position": 12497,
+          "parsed_value": 1.0,
+          "context": "m 1343 were “contested”. A\n“contested” patient is >>>one<<< who appears on the roll of another practice. The "
+        },
+        {
+          "text": "One",
+          "start_position": 13622,
+          "end_position": 13625,
+          "parsed_value": 1.0,
+          "context": "w Zealand\nat the time of service provision”.\n[23]\n>>>One<<< hundred patient forms concerning “uncontested” pa"
+        },
+        {
+          "text": "hundred",
+          "start_position": 13626,
+          "end_position": 13633,
+          "parsed_value": 100.0,
+          "context": "aland\nat the time of service provision”.\n[23]\nOne >>>hundred<<< patient forms concerning “uncontested” patients w"
+        },
+        {
+          "text": "Sixty-one",
+          "start_position": 13735,
+          "end_position": 13744,
+          "parsed_value": 61.0,
+          "context": "e requested to assess the number of\ncasual users. >>>Sixty-one<<< were assessed as falling into that category. Dr G"
+        },
+        {
+          "text": "One",
+          "start_position": 18898,
+          "end_position": 18901,
+          "parsed_value": 1.0,
+          "context": "arch Auckland Metro Doctors and Travelcare,\nLevel >>>One<<<, 125 Queen Street, Auckland, NEW ZEALAND for the "
+        },
+        {
+          "text": "two",
+          "start_position": 19202,
+          "end_position": 19205,
+          "parsed_value": 2.0,
+          "context": "there was a conversation between them. There were >>>two<<< versions in evidence. In her affidavit\nsworn in t"
+        },
+        {
+          "text": "Two",
+          "start_position": 24547,
+          "end_position": 24550,
+          "parsed_value": 2.0,
+          "context": "(2009)\n2009 WL 6981406\n © Thomson Reuters.\n9\n[39]\n>>>Two<<< extra MoH officials arrived at 2:30pm and two pol"
+        },
+        {
+          "text": "two",
+          "start_position": 24593,
+          "end_position": 24596,
+          "parsed_value": 2.0,
+          "context": "39]\nTwo extra MoH officials arrived at 2:30pm and >>>two<<< police officers at 2:35pm. They identified\nthemse"
+        },
+        {
+          "text": "two",
+          "start_position": 25196,
+          "end_position": 25199,
+          "parsed_value": 2.0,
+          "context": "about 3:55pm a doctor and another man arrived and >>>two<<< more MoH officials arrived later. Some files\nwere"
+        },
+        {
+          "text": "one",
+          "start_position": 27645,
+          "end_position": 27648,
+          "parsed_value": 1.0,
+          "context": " a secure portion of MoH facilities\nwith at least >>>one<<< dedicated staff member present at all times. Spec"
+        },
+        {
+          "text": "two",
+          "start_position": 29161,
+          "end_position": 29164,
+          "parsed_value": 2.0,
+          "context": "site after business ceased.\nHe was able to “burn” >>>two<<< CDs that evening but for technical reasons was un"
+        },
+        {
+          "text": "one",
+          "start_position": 30252,
+          "end_position": 30255,
+          "parsed_value": 1.0,
+          "context": "he 9276 patients by searching for those with only >>>one<<< transaction,\nthose travelling on an overseas pass"
+        },
+        {
+          "text": "one",
+          "start_position": 30412,
+          "end_position": 30415,
+          "parsed_value": 1.0,
+          "context": " than 10\nweeks, and those having a transaction on >>>one<<< of five dates given him by Ms Rolls. That produce"
+        },
+        {
+          "text": "five",
+          "start_position": 30419,
+          "end_position": 30423,
+          "parsed_value": 5.0,
+          "context": "0\nweeks, and those having a transaction on one of >>>five<<< dates given him by Ms Rolls. That produced the\nli"
+        },
+        {
+          "text": "one",
+          "start_position": 35270,
+          "end_position": 35273,
+          "parsed_value": 1.0,
+          "context": "© Thomson Reuters.\n12\n(8)\nIt is the duty of every >>>one<<< executing any search warrant to have it with him "
+        },
+        {
+          "text": "one",
+          "start_position": 66310,
+          "end_position": 66313,
+          "parsed_value": 1.0,
+          "context": "in a residential property as against a commercial\n>>>one<<<. …\n…\nEffect of a breach on downstream evidence\n[2"
+        },
+        {
+          "text": "four",
+          "start_position": 69024,
+          "end_position": 69028,
+          "parsed_value": 4.0,
+          "context": "f any sentence is likely to be in the vicinity of >>>four<<< years or\nmore or where there are elements of a th"
+        },
+        {
+          "text": "one",
+          "start_position": 72630,
+          "end_position": 72633,
+          "parsed_value": 1.0,
+          "context": "en, this application was argued more as if it was >>>one<<< to exclude from any subsequent\nlitigation between"
+        },
+        {
+          "text": "one",
+          "start_position": 79505,
+          "end_position": 79508,
+          "parsed_value": 1.0,
+          "context": "t the\ntime of seeking services and falls into any >>>one<<< or more of the following categories:\n(7)\nIn respe"
+        },
+        {
+          "text": "three",
+          "start_position": 80695,
+          "end_position": 80700,
+          "parsed_value": 3.0,
+          "context": "of Part A of version 17 of the PHO contract lists >>>three<<< versions of documents\nand their purpose, includin"
+        },
+        {
+          "text": "three",
+          "start_position": 80897,
+          "end_position": 80902,
+          "parsed_value": 3.0,
+          "context": "s Adams, leading counsel for MoH, said there were >>>three<<< categories of\npatients: those enrolled who were e"
+        },
+        {
+          "text": "one",
+          "start_position": 82352,
+          "end_position": 82355,
+          "parsed_value": 1.0,
+          "context": "or Casual Users which would be considered\nto be a >>>one<<<-off payment as described by Ms Rolls. Casual User"
+        },
+        {
+          "text": "three",
+          "start_position": 84141,
+          "end_position": 84146,
+          "parsed_value": 3.0,
+          "context": "information provided. If Ms Rolls' summary of the >>>three<<< groups of patients was, he\nsubmitted, inadequate "
+        },
+        {
+          "text": "one",
+          "start_position": 85246,
+          "end_position": 85249,
+          "parsed_value": 1.0,
+          "context": "em worked and created the\nimpression “there was a >>>one<<<-off consultation payment which adopted the claim "
+        },
+        {
+          "text": "two",
+          "start_position": 85941,
+          "end_position": 85944,
+          "parsed_value": 2.0,
+          "context": "ot aware many of Dr\nGill's patients chose to have >>>two<<< doctors because of the centrality of her practice"
+        },
+        {
+          "text": "ten",
+          "start_position": 86094,
+          "end_position": 86097,
+          "parsed_value": 10.0,
+          "context": "atistics Ms Rolls produced.\n[89]\nMr Hooker listed >>>ten<<< matters of detail he submitted should have been d"
+        },
+        {
+          "text": "one",
+          "start_position": 86425,
+          "end_position": 86428,
+          "parsed_value": 1.0,
+          "context": "to disclose to the Court that there was more than >>>one<<< enrolment guideline on the MoH website which\nvari"
+        },
+        {
+          "text": "one",
+          "start_position": 88699,
+          "end_position": 88702,
+          "parsed_value": 1.0,
+          "context": ". It should\nhave included, as its sole condition, >>>one<<< “restricting Police access after cloning to the n"
+        },
+        {
+          "text": "one",
+          "start_position": 98152,
+          "end_position": 98155,
+          "parsed_value": 1.0,
+          "context": " balancing competing interests between MoH on the >>>one<<< hand and Dr Gill and her patients\non the other by"
+        },
+        {
+          "text": "three",
+          "start_position": 98873,
+          "end_position": 98878,
+          "parsed_value": 3.0,
+          "context": "id enrol\nsuch patients, she was entitled to up to >>>three<<< years of capitation funding for each.\n[117]\nShe s"
+        },
+        {
+          "text": "four",
+          "start_position": 103693,
+          "end_position": 103697,
+          "parsed_value": 4.0,
+          "context": "ce.\n[127]\nShe therefore condensed the issues into >>>four<<<: whether the Registrar had reasonable grounds to "
+        },
+        {
+          "text": "three",
+          "start_position": 105317,
+          "end_position": 105322,
+          "parsed_value": 3.0,
+          "context": "itting the PHO register for funding payments; the >>>three<<<\nyear duration of funding unless the patient is so"
+        },
+        {
+          "text": "one",
+          "start_position": 107691,
+          "end_position": 107694,
+          "parsed_value": 1.0,
+          "context": "\n[136]\nMs Adams made the point the audit was only >>>one<<< aspect of the evidence supporting of the Issuing\n"
+        },
+        {
+          "text": "two",
+          "start_position": 109066,
+          "end_position": 109069,
+          "parsed_value": 2.0,
+          "context": "of enrolled patients being casual\nusers and about >>>two<<<-thirds incorrectly enrolled. It was reasonable to"
+        },
+        {
+          "text": "one",
+          "start_position": 112875,
+          "end_position": 112878,
+          "parsed_value": 1.0,
+          "context": "relating to doctors' surgeries where the issue\nis >>>one<<< of confidentiality not privilege.\n\nGill v Attorne"
+        },
+        {
+          "text": "one",
+          "start_position": 116503,
+          "end_position": 116506,
+          "parsed_value": 1.0,
+          "context": "ve\nseen as primarily an ethical issue rather than >>>one<<< that should be entirely regulated\nby the law. The"
+        },
+        {
+          "text": "one",
+          "start_position": 118765,
+          "end_position": 118768,
+          "parsed_value": 1.0,
+          "context": "ime between doctor/patient confidentiality on\nthe >>>one<<< hand and privilege on the other. That led, in her"
+        },
+        {
+          "text": "One",
+          "start_position": 129780,
+          "end_position": 129783,
+          "parsed_value": 1.0,
+          "context": "les in Rotoscans, Eastlights, boxes and archived. >>>One<<< shelf in the reception area contained 392 files:\n"
+        },
+        {
+          "text": "one",
+          "start_position": 131611,
+          "end_position": 131614,
+          "parsed_value": 1.0,
+          "context": "discovered at Dr Gill's practice was a reasonable >>>one<<<. It was part of a genuine attempt to identify\nmat"
+        },
+        {
+          "text": "three",
+          "start_position": 141303,
+          "end_position": 141308,
+          "parsed_value": 3.0,
+          "context": "te the length of this judgment to date, there are >>>three<<< additional issues which need noting or decision\nb"
+        },
+        {
+          "text": "eight",
+          "start_position": 141775,
+          "end_position": 141780,
+          "parsed_value": 8.0,
+          "context": "s and single visits and then discussed, over some >>>eight<<< pages, each category\nby reference to the PHO agre"
+        },
+        {
+          "text": "three",
+          "start_position": 141906,
+          "end_position": 141911,
+          "parsed_value": 3.0,
+          "context": "vidual bases for the views expressed. It attached\n>>>three<<< lengthy schedules, again listing patients' names "
+        },
+        {
+          "text": "four",
+          "start_position": 142005,
+          "end_position": 142009,
+          "parsed_value": 4.0,
+          "context": "names and other details. That produced an undated >>>four<<<\npage response from the plaintiffs saying they dee"
+        },
+        {
+          "text": "two",
+          "start_position": 142683,
+          "end_position": 142686,
+          "parsed_value": 2.0,
+          "context": "s' patient enrolment form was front and back of a >>>two<<< page document containing, as might\nbe expected, p"
+        },
+        {
+          "text": "seven",
+          "start_position": 143119,
+          "end_position": 143124,
+          "parsed_value": 7.0,
+          "context": " in the ProCare Primary Health Organisation” with >>>seven<<< statements\nfollowing, including an understanding "
+        },
+        {
+          "text": "five",
+          "start_position": 143698,
+          "end_position": 143702,
+          "parsed_value": 5.0,
+          "context": "d to some evidential statements taken by MoH from >>>five<<< persons who\nhad visited the plaintiffs and who ha"
+        },
+        {
+          "text": "one",
+          "start_position": 144334,
+          "end_position": 144337,
+          "parsed_value": 1.0,
+          "context": "aring the statements were ruled inadmissible with >>>one<<< exception.\n[188]\nIt has been found possible to dr"
+        },
+        {
+          "text": "two",
+          "start_position": 148310,
+          "end_position": 148313,
+          "parsed_value": 2.0,
+          "context": " PHO contract question occupied\nmore than half to >>>two<<<-thirds of the hearing time of a case which was ex"
+        },
+        {
+          "text": "two",
+          "start_position": 148378,
+          "end_position": 148381,
+          "parsed_value": 2.0,
+          "context": "hearing time of a case which was expected to last\n>>>two<<< days and took nearly twice as long. That is no cr"
+        },
+        {
+          "text": "three",
+          "start_position": 164470,
+          "end_position": 164475,
+          "parsed_value": 3.0,
+          "context": "ution of Search Warrant:\n[212]\nBroadly, there are >>>three<<< aspects of execution of the search warrant which "
+        },
+        {
+          "text": "two",
+          "start_position": 173720,
+          "end_position": 173723,
+          "parsed_value": 2.0,
+          "context": " must be seen as the\npreferable choice out of the >>>two<<< inconvenient options. It did ensure the records w"
+        },
+        {
+          "text": "two",
+          "start_position": 174501,
+          "end_position": 174504,
+          "parsed_value": 2.0,
+          "context": "oned\nmust be seen as the better choice out of the >>>two<<< available. The plaintiffs' criticism of the choic"
+        },
+        {
+          "text": "five",
+          "start_position": 180465,
+          "end_position": 180469,
+          "parsed_value": 5.0,
+          "context": " issues of costs, memoranda may be filed\n(maximum >>>five<<< pages) with that from the defendant within 28 day"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

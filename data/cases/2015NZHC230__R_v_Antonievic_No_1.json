@@ -1,0 +1,468 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Antonievic (No 1)",
+    "year": 2015,
+    "citation": "[2015] NZHC 230",
+    "court": "NZHC",
+    "court_location": "Nelson",
+    "judge_name": "Collins J",
+    "counsel_prosecution": "J M Webber for Crown; Crown Solicitor, Nelson",
+    "counsel_defence": "P B H Hall QC for Defendants Bashford, Lee and Stacey; K H Cook for Defendants Griffiths and Kirkwood; J R Rapley for Defendant Patrick; C W Stevenson for Defendant Thompson; S W Rollo for Defendants Friend and Pahl; C P Stevenson and T H A Spear for Defendant Hayward; A J D Bamford for Defendants Jones, Lloyd and Page; J C S Sandston for Defendant Rutledge; Zindels, Nelson for Defendants Antonievic and Smith"
+  },
+  "charges_context": {
+    "nature_of_charges": "Wide range of offences including possession and sale of drugs (methamphetamine, LSD, cannabis), possession of explosives and firearms, Arms Act offences, conspiracy to cause grievous bodily harm, dishonesty offences, and participating in an organised criminal group",
+    "offence_categories": [
+      "drugs",
+      "violence",
+      "firearms",
+      "dishonesty",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial ruling on s 30 Evidence Act application following Court of Appeal reversal of stay granted by Simon France J"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidence obtained by undercover police officers following false warrant and prosecution scenario, including direct observations of alleged criminal offending, participation in alleged offences, and evidence supporting interception warrants",
+    "evidence_categories": [
+      "drugs_physical",
+      "surveillance_video",
+      "statement_confession",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Court of Appeal determined that rights of defendants themselves were not violated; primary victim was owner of storage facility shown false warrant",
+        "quote": "I must accept the findings of the Court of Appeal that the rights of the defendants themselves were not violated by the police misconduct."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The Court of Appeal found that the rights of the defendants themselves were not violated by the police misconduct, though the owner of the storage facility's rights were breached and the Court's integrity was compromised"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "multiple",
+    "quote": "I am satisfied, on the balance of probabilities, that the false warrant and prosecution scenario involved breaches of enactments by some of the police involved in that scenario. I am also satisfied the ability of the police to obtain evidence from June 2010 to March 2011 as a consequence of the false warrant and prosecution scenario means that evidence was obtained improperly within the meaning of s 30(5) of the Act... I have no hesitation in concluding that evidence which was obtained as a consequence of the false warrant and prosecution scenario falls within the category of evidence that was obtained 'unfairly', and therefore improperly, within the meaning of s 30(5) of the Act.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "qualified",
+      "intrusion_seriousness": "moderate",
+      "direction": "neutral",
+      "quote": "Simon France J and the Court of Appeal have already determined that the primary 'victim' of the police misconduct in this case was the owner of the storage facility in Motueka who was shown the false warrant and who gave access to the lockup facility. They have also found that the Court's integrity was also compromised by the police misconduct. I must accept the findings of the Court of Appeal that the rights of the defendants themselves were not violated by the police misconduct.",
+      "note": "Court accepted that defendants' own rights were not violated, but rights of third party and Court integrity were affected"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_exclusion",
+      "quote": "I also accept Simon France J's assessment that the police did not act in bad faith. The police officers concerned appeared to have convinced themselves of the righteousness of their conduct. Simon France J, however, described the police conduct as reckless. That is an accurate assessment.",
+      "note": "Court endorsed Simon France J's characterisation as reckless but not bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Crown rightly acknowledges that the evidence obtained by the police subsequent to the false warrant and prosecution scenario is 'highly probative and central to the Crown case'. The Crown points out that if the evidence of the undercover officers post the false warrant and prosecution scenario is excluded many of the charges will fall. The entire case would have to be reassessed in terms of its viability.",
+      "note": "Evidence described as highly probative and central to Crown case"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I am, at this stage, satisfied that some of the charges that arise from evidence gathered after the police engaged in the false warrant and prosecution scenario are likely to be 'serious'. I will, however, refrain from making a final decision on what if any charges are 'serious' until after the parties have had an opportunity to make submissions to me on 6 March 2015.",
+      "note": "Court found some charges serious but deferred final determination; this factor was pivotal to the decision"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "In my assessment, the impugned false warrant and prosecution scenario was devised by the police because no other strategies appeared to be available to convince the Red Devils that Mr 'Wilson' and Ms 'Robinson' were not undercover police officers. Whether or not there were other available techniques known to be available or whether there were alternatives simply not considered is entirely speculative. Therefore I do not consider this is a factor upon which I can appropriately place any weight.",
+      "note": "Court found this too speculative to weigh"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "The Crown properly accepts that excluding improperly obtained evidence is the only remedy available in this case.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The Crown accepts that there was no urgency, emergency or necessity in this case.",
+      "note": "Though safety of undercover officers was a concern, court did not treat this as justifying the impropriety under this factor"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The Crown accepts that there was no urgency, emergency or necessity in this case.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Causal connection between police misconduct and evidence obtained",
+        "direction": "favours_exclusion",
+        "quote": "I am satisfied that the false warrant and prosecution scenario was a pivotal feature of the police investigation into the suspected criminal activities of the defendants and in the ability of the police to gather evidence against the defendants from June 2010 to March 2011."
+      },
+      {
+        "description": "Gravity of police misconduct",
+        "direction": "favours_exclusion",
+        "quote": "The Court of Appeal described the police actions as 'grave' misconduct. I am in no doubt the community would not condone the police committing acts of grave misconduct, and that judged by the yardstick of the ordinary New Zealander, the police in this case obtained evidence in relation to most of the charges by resorting to means that were unfair."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Grave misconduct warranting exclusion for non-serious charges",
+      "quote": "I have concluded that the evidence obtained by the police after the commencement of the false warrant and prosecution scenario must be excluded in relation to the charges which are not serious. In reaching this conclusion I have carefully weighed the police impropriety against the relevant factors in s 30(3) of the Act, and the need to have proper regard for an effective and credible system of justice."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I am satisfied, albeit by a very fine margin, that the evidence in relation to any serious charges should not be excluded. In my assessment, it is in the overall interests of society that the defendants who are charged with serious offences should be brought to justice notwithstanding the grave impropriety on the part of the police in this case. This conclusion is consistent with an effective and credible system of justice which requires those charged with serious offending to be tried, even when, as in this case, the evidence against them has been obtained improperly."
+    },
+    "note": "Court conducted bifurcated analysis: exclusion for non-serious charges, admission for serious charges (to be determined at further hearing)"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Antonievic [2012] NZHC 2686",
+        "case_name": "R v Antonievic",
+        "neutral_citation": "[2012] NZHC 2686",
+        "court": "NZHC",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Antonievic [2013] NZCA 483, [2013] 3 NZLR 806",
+        "case_name": "R v Antonievic",
+        "neutral_citation": "[2013] NZCA 483",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Boskell v R [2014] NZCA 497",
+        "case_name": "Boskell v R",
+        "neutral_citation": "[2014] NZCA 497",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "M v R [2014] NZCA 339, [2015] 2 NZLR 137",
+        "case_name": "M v R",
+        "neutral_citation": "[2014] NZCA 339",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Moresi (No 2) (1996) 14 CRNZ 322 (HC)",
+        "case_name": "R v Moresi (No 2)",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1996
+      },
+      {
+        "verbatim": "Fan v R [2012] NZCA 114, [2012] 3 NZLR 29",
+        "case_name": "Fan v R",
+        "neutral_citation": "[2012] NZCA 114",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      }
+    ],
+    "precedent_application": "Court applied Boskell requirement of causal connection between impropriety and evidence; applied Williams/Shaheed attenuated 'but for' test for causation; applied M v R test for unfairness under s 30(5)(c); distinguished from Simon France J and Court of Appeal findings on causation based on new evidence",
+    "specific_reasoning": "Court found that new evidence (Detective Inspector Wormald's testimony, Detective Sergeant Mackie's affidavit, and police summaries of facts) established a causal connection that Simon France J and Court of Appeal had found lacking. Applied Blanchard J's attenuated 'but for' test from Shaheed as endorsed in Williams to find evidence would not have been obtained but for the false warrant scenario."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence obtained prior to June 2010",
+        "admissible": true,
+        "reason": "Obtained before false warrant and prosecution scenario commenced",
+        "quote": "All evidence obtained by the police prior to June 2010 will be admissible."
+      },
+      {
+        "evidence_category": "Evidence obtained June 2010 to March 2011 relating to non-serious charges",
+        "admissible": false,
+        "reason": "Exclusion proportionate to grave police impropriety for non-serious charges",
+        "quote": "The evidence obtained by the police from June 2010 to March 2011 in relation to charges which are not 'serious' will be excluded from the defendants' trial."
+      },
+      {
+        "evidence_category": "Evidence obtained June 2010 to March 2011 relating to serious charges",
+        "admissible": true,
+        "reason": "Need for effective and credible system of justice requires serious charges to proceed despite impropriety",
+        "quote": "I am satisfied, albeit by a very fine margin, that the evidence in relation to any serious charges should not be excluded. In my assessment, it is in the overall interests of society that the defendants who are charged with serious offences should be brought to justice notwithstanding the grave impropriety on the part of the police in this case."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Highly unusual case involving police creating false search warrant, forging judicial signature, laying false charges, and conducting fictitious prosecution through multiple court appearances. Evidence not previously before Simon France J or Court of Appeal established strong causal connection between impropriety and evidence obtained. Court adopted bifurcated approach based on seriousness of charges, with further hearing required to determine which specific charges are 'serious'.",
+    "reasoning_summary": "Court found evidence improperly obtained under both s 30(5)(a) (breach of enactments including false oaths, forgery, bail breach) and s 30(5)(c) (unfairly obtained). New evidence established causal connection that previous courts had found lacking - false warrant scenario was pivotal in allaying defendants' suspicions and enabling undercover officers to gather evidence from June 2010 to March 2011. Court balanced grave police misconduct (described as 'extremely grave' by Court of Appeal) against highly probative evidence and seriousness of charges. Concluded exclusion proportionate for non-serious charges but not for serious charges, where need for effective justice system required trial to proceed. Decision finely balanced and deferred final determination of which charges are 'serious' to further hearing."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [
+      "outcome.proceeded_to_trial"
+    ],
+    "reviewer_notes": "This is judgment No 1 of two; final determination of which specific charges are 'serious' was deferred to second judgment after 6 March 2015 hearing. The bifurcated approach to admissibility based on charge seriousness is unusual and represents a nuanced application of s 30 proportionality analysis. Court's finding of causal connection differs from both Simon France J and Court of Appeal based on new evidence not previously available.",
+    "processed_date": "2026-07-30T14:21:19.042688",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.99,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:21:19.043852",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 2049,
+          "end_position": 2052,
+          "parsed_value": 2.0,
+          "context": "\n2\nIntroduction\n[1]\nThis judgment is the first of >>>two<<< I am delivering in relation to applications broug"
+        },
+        {
+          "text": "two",
+          "start_position": 2949,
+          "end_position": 2952,
+          "parsed_value": 2.0,
+          "context": "m, however, not excluding evidence in relation to >>>two<<< categories of charges, namely:\n(1)\na small number"
+        },
+        {
+          "text": "one",
+          "start_position": 3798,
+          "end_position": 3801,
+          "parsed_value": 1.0,
+          "context": "ecution scenario initiated by the police involved >>>one<<< of two police undercover officers\nwho infiltrated"
+        },
+        {
+          "text": "two",
+          "start_position": 3805,
+          "end_position": 3808,
+          "parsed_value": 2.0,
+          "context": " scenario initiated by the police involved one of >>>two<<< police undercover officers\nwho infiltrated the Re"
+        },
+        {
+          "text": "two",
+          "start_position": 4051,
+          "end_position": 4054,
+          "parsed_value": 2.0,
+          "context": "s but decline the applications in relation to the >>>two<<< categories of charges referred\nto in paragraph [4"
+        },
+        {
+          "text": "four",
+          "start_position": 6763,
+          "end_position": 6767,
+          "parsed_value": 4.0,
+          "context": "stages of Operation Explorer the police knew that >>>four<<< of the defendants occupied senior\npositions in th"
+        },
+        {
+          "text": "two",
+          "start_position": 7689,
+          "end_position": 7692,
+          "parsed_value": 2.0,
+          "context": " led to the police deciding in November 2009\nthat >>>two<<< undercover officers should infiltrate the Red Dev"
+        },
+        {
+          "text": "One",
+          "start_position": 7877,
+          "end_position": 7880,
+          "parsed_value": 1.0,
+          "context": "e investigation was called “Operation Holy”.\n[19]\n>>>One<<< of the undercover officers was Constable “Michael"
+        },
+        {
+          "text": "two",
+          "start_position": 11020,
+          "end_position": 11023,
+          "parsed_value": 2.0,
+          "context": "word [was] going around Motueka that there [were] >>>two<<< agents\nin town. Their names are Kasey and Mike”. "
+        },
+        {
+          "text": "Twenty-one",
+          "start_position": 14863,
+          "end_position": 14873,
+          "parsed_value": 21.0,
+          "context": "\nTermination of Operations Explorer and Holy\n[41]\n>>>Twenty-one<<< members and associates of the Red Devils were arr"
+        },
+        {
+          "text": "One",
+          "start_position": 15247,
+          "end_position": 15250,
+          "parsed_value": 1.0,
+          "context": " drugs such as methamphetamine, LSD and\ncannabis. >>>One<<< defendant, Mr Thompson, was charged with possessi"
+        },
+        {
+          "text": "Ten",
+          "start_position": 15528,
+          "end_position": 15531,
+          "parsed_value": 10.0,
+          "context": "defendants were charged with dishonesty offences. >>>Ten<<<\nof the defendants were charged with participating"
+        },
+        {
+          "text": "two",
+          "start_position": 15679,
+          "end_position": 15682,
+          "parsed_value": 2.0,
+          "context": "the defendants and charges have been divided into >>>two<<< groups. The first group comprises\n11 defendants, "
+        },
+        {
+          "text": "four",
+          "start_position": 15997,
+          "end_position": 16001,
+          "parsed_value": 4.0,
+          "context": "in August 2015 (the second trial).\n[43]\nThe first >>>four<<< charges in the indictment for the first trial all"
+        },
+        {
+          "text": "twenty-one",
+          "start_position": 17907,
+          "end_position": 17917,
+          "parsed_value": 21.0,
+          "context": "ns. He said that: 14\n“The allegations against the >>>twenty-one<<< accused are plainly serious, but in the context o"
+        },
+        {
+          "text": "three",
+          "start_position": 20845,
+          "end_position": 20850,
+          "parsed_value": 3.0,
+          "context": " warrant and prosecution scenario\n[54]\nThere were >>>three<<< objectives of the false warrant and prosecution s"
+        },
+        {
+          "text": "two",
+          "start_position": 21486,
+          "end_position": 21489,
+          "parsed_value": 2.0,
+          "context": " before me. He correctly explained that the first >>>two<<<\nobjectives of the false warrant and prosecution s"
+        },
+        {
+          "text": "One",
+          "start_position": 22045,
+          "end_position": 22048,
+          "parsed_value": 1.0,
+          "context": "ments are borne out by other sources of evidence. >>>One<<< source is a\nparagraph in an affidavit sworn by De"
+        },
+        {
+          "text": "one",
+          "start_position": 22589,
+          "end_position": 22592,
+          "parsed_value": 1.0,
+          "context": " his affidavit Detective Sergeant Mackie\nexplains >>>one<<< consequence of the false warrant and prosecutions"
+        },
+        {
+          "text": "four",
+          "start_position": 27612,
+          "end_position": 27616,
+          "parsed_value": 4.0,
+          "context": "es into the Red Devils. 32\n[67]\nIn my assessment, >>>four<<< key pieces of evidence that were before me signif"
+        },
+        {
+          "text": "three",
+          "start_position": 30044,
+          "end_position": 30049,
+          "parsed_value": 3.0,
+          "context": "g firmly establishes that the police achieved all >>>three<<<\nobjectives of the false warrant and prosecution s"
+        },
+        {
+          "text": "six",
+          "start_position": 30633,
+          "end_position": 30636,
+          "parsed_value": 6.0,
+          "context": "ants from June 2010 to March 2011.\n[74]\nThere are >>>six<<< reasons why I have reached this conclusion.\n[75]\n"
+        },
+        {
+          "text": "two",
+          "start_position": 37156,
+          "end_position": 37159,
+          "parsed_value": 2.0,
+          "context": "obtained improperly?\n[91]\nIn this case, there are >>>two<<< limbs to s 30(5) of the Act that impact on whethe"
+        },
+        {
+          "text": "two",
+          "start_position": 37357,
+          "end_position": 37360,
+          "parsed_value": 2.0,
+          "context": "cution scenario. Those limbs\nengage the following >>>two<<< questions:\n(1)\nDid the police obtain evidence “in"
+        },
+        {
+          "text": "three",
+          "start_position": 38483,
+          "end_position": 38488,
+          "parsed_value": 3.0,
+          "context": "d\nunfairly is to the same effect. In terms of all >>>three<<< situations provided by s 30(5) the statement\ncan "
+        },
+        {
+          "text": "one",
+          "start_position": 50122,
+          "end_position": 50125,
+          "parsed_value": 1.0,
+          "context": "ters.\n17\n[114]\nSimon France J suggested that with >>>one<<< exception (Mr Jones) the allegations against the "
+        },
+        {
+          "text": "one",
+          "start_position": 55130,
+          "end_position": 55133,
+          "parsed_value": 1.0,
+          "context": " evidence was summarised by Lord Moulton as being >>>one<<< that\nwas exercisable if the possible effect of th"
+        },
+        {
+          "text": "nine",
+          "start_position": 61664,
+          "end_position": 61668,
+          "parsed_value": 9.0,
+          "context": ", on the basis of Mr\n“Wilson's” observations that >>>nine<<< of the defendants met on 5 February 2011 and agre"
+        },
+        {
+          "text": "one",
+          "start_position": 65120,
+          "end_position": 65123,
+          "parsed_value": 1.0,
+          "context": "ion (1) of this section.\n50\n110\nFalse oaths\nEvery >>>one<<< is liable to imprisonment for a term not exceedin"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

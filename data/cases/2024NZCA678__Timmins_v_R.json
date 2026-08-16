@@ -1,0 +1,349 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Timmins v R",
+    "year": 2024,
+    "citation": "[2024] NZCA 678",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Collins J, Brewer J, Osborne J",
+    "counsel_prosecution": "S C Baker for Respondent; Crown Law Office, Wellington for Respondent",
+    "counsel_defence": "Appellant in person; V C Nisbet and S W O Campbell as counsel to assist the Court"
+  },
+  "charges_context": {
+    "nature_of_charges": "Cultivation of cannabis, unlawful possession of ammunition, theft (power meter tampering)",
+    "offence_categories": [
+      "drugs",
+      "firearms",
+      "property"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "varied",
+    "note": "Appeal allowed in part. Conviction for unlawful possession of ammunition set aside. Convictions for cultivation of cannabis and theft affirmed (implicitly, as only ammunition conviction quashed)."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical items seized from property (cannabis plants, ammunition, power meter, documents); handwriting comparison documents from government agencies",
+    "evidence_categories": [
+      "drugs_physical",
+      "documentary",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - search warrant obtained without full disclosure of informant's criminal history",
+        "quote": "unlawful search of a person's property is a serious breach of their right under s 21 of the New Zealand Bill of Rights Act 1990 (NZBORA) not to be subjected to unreasonable search and seizure of their property."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court found the search warrant application breached the duty of candour by failing to disclose the informant's relevant criminal history, particularly convictions for dishonesty and providing false information to police, which constituted impropriety engaging s 21 NZBORA."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Unlike Judge Roberts, we think the errors in the application were significant and had those matters been properly drawn to the attention of a diligent and objective issuing officer, he or she may not have issued the search warrant. Even if the search warrant was defective, thereby causing the evidence to have been obtained improperly, it may still have been admissible under s 30 of the Evidence Act.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "When we assess the importance of the right breached and the seriousness of the breach, we conclude that unlawful search of a person's property is a serious breach of their right under s 21 of the New Zealand Bill of Rights Act 1990 (NZBORA) not to be subjected to unreasonable search and seizure of their property... This consideration weighs in favour of excluding the evidence.",
+      "note": "Court cited F v R affirming that a person's home is a special place where fundamental right to privacy is protected"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "neutral",
+      "quote": "As we have noted, it is very difficult for us to reach any conclusions about the nature of the impropriety and in particular whether the failure to disclose the information relating to the informant's criminal history was deliberate, reckless or done in bad faith. We accept that the references in the application to Mr Ponga were an inadvertent error.",
+      "note": "Court could not determine whether the failure to disclose was deliberate, reckless or in bad faith. Accepted the error regarding Mr Ponga was inadvertent."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "When we consider the nature and quality of the improperly obtained evidence, it is very clear that the items obtained from the property were significant and ultimately resulted in the charges against Mr Timmins being proven. This consideration weighs in favour of admitting the evidence.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The cannabis cultivation offending was moderately serious. We place more significance on the seriousness of the Arms Act offending, particularly given the number of rounds of ammunition found in the property. This factor weighs in favour of admitting the evidence.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There are no other investigatory techniques not involving any breach of rights that were known to be available but were not used. This factor also weighs in favour of admitting the evidence.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There is no alternative remedy to excluding the evidence that could adequately provide redress to Mr Timmins.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The impropriety was not necessary to avoid apprehended physical danger to police or others. This factor weighs towards excluding the evidence.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We accept there was some urgency involved in searching for weapons at the property based on the information provided by the informant. This factor weighs in favour of admitting the evidence.",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant but not sufficient to warrant exclusion given inability to determine if deliberate",
+      "quote": "Ultimately, we have decided, albeit by a very fine margin, that excluding the evidence would be a disproportionate response to the way the evidence seized from the property was improperly obtained. In reaching this conclusion, we have given weight to the impropriety and for proper account to be taken of the need for an effective and credible system of justice. We add that had there been evidence the police deliberately failed to inform the issuing officer about the informant's relevant criminal history, we would have reached a different conclusion."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In reaching this conclusion, we have given weight to the impropriety and for proper account to be taken of the need for an effective and credible system of justice."
+    },
+    "note": "Court decided by 'very fine margin' that exclusion would be disproportionate. Noted that if police had deliberately failed to disclose informant's criminal history, different conclusion would have been reached."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Reti [2020] NZSC 16, [2020] 1 NZLR 108",
+        "case_name": "R v Reti",
+        "neutral_citation": "[2020] NZSC 16",
+        "court": "NZSC",
+        "year": 2020
+      },
+      {
+        "verbatim": "R v Mccoll (1999) 17 CRNZ 136 (CA)",
+        "case_name": "R v Mccoll",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "Tranz Rail Ltd v Wellington District Court [2002] 3 NZLR 780 (CA)",
+        "case_name": "Tranz Rail Ltd v Wellington District Court",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "F v R [2014] NZCA 313",
+        "case_name": "F v R",
+        "neutral_citation": "[2014] NZCA 313",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Alsford [2017] NZSC 42, [2017] 1 NZLR 710",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2017] NZSC 42",
+        "court": "NZSC",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Coultas [2009] NZCA 71",
+        "case_name": "R v Coultas",
+        "neutral_citation": "[2009] NZCA 71",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v McKeown (1988) 3 CRNZ 438 (CA)",
+        "case_name": "R v McKeown",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1988
+      },
+      {
+        "verbatim": "R v Wickliffe [2009] NZCA 504",
+        "case_name": "R v Wickliffe",
+        "neutral_citation": "[2009] NZCA 504",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Heemi v R [2018] NZCA 359",
+        "case_name": "Heemi v R",
+        "neutral_citation": "[2018] NZCA 359",
+        "court": "NZCA",
+        "year": 2018
+      },
+      {
+        "verbatim": "Hooper v Police HC Christchurch AP253/93, 22 July 1993",
+        "case_name": "Hooper v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1993
+      }
+    ],
+    "precedent_application": "Court applied R v Reti on duty of candour in search warrant applications. Applied R v Alsford on reasonable expectation of privacy for documents obtained from government agencies. Applied R v Coultas and R v McKeown on meaning of 'occupation' under Arms Act s 66.",
+    "specific_reasoning": "Court held that duty of candour requires disclosure of informant's convictions for dishonesty, particularly those involving undermining the course of justice, where such convictions would likely influence the issuing officer's assessment of reliability. Distinguished between documents that engage reasonable expectation of privacy (WINZ documents containing personal financial information) and those that do not (passport, transport agency, and police firearms applications)."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Items seized from property pursuant to search warrant (cannabis plants, ammunition, power meter, documents)",
+        "admissible": true,
+        "reason": "Although improperly obtained due to defective search warrant application, exclusion would be disproportionate to the impropriety under s 30(2)(b) balancing exercise",
+        "quote": "Ultimately, we have decided, albeit by a very fine margin, that excluding the evidence would be a disproportionate response to the way the evidence seized from the property was improperly obtained."
+      },
+      {
+        "evidence_category": "Handwriting comparison documents from government agencies (excluding WINZ documents)",
+        "admissible": true,
+        "reason": "No reasonable expectation of privacy engaged; not improperly obtained",
+        "quote": "In respect of the firearms application, we doubt there could be any reasonable expectation that the contents of that form were private... Similarly, the passport application and the form obtained from the New Zealand Transport Agency, do not contain sensitive personal information that would engage a reasonable expectation of privacy."
+      },
+      {
+        "evidence_category": "WINZ documents for handwriting comparison",
+        "admissible": true,
+        "reason": "Although improperly obtained (engaged reasonable expectation of privacy), admissible under s 30 balancing exercise",
+        "quote": "Even if the WINZ documents were improperly obtained by police, we would hold that those documents were nevertheless admissible under s 30 of the Evidence Act."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved multiple grounds of appeal including admissibility of evidence, jury direction errors on Arms Act reverse onus provision, and adequacy of trial counsel representation. Conviction for ammunition possession quashed due to trial judge's misdirection in removing available defence from jury consideration, not due to admissibility issues. Court noted that had there been evidence police deliberately failed to disclose informant's criminal history, different conclusion would have been reached on admissibility.",
+    "reasoning_summary": "Court of Appeal found evidence was improperly obtained due to defective search warrant application that failed to disclose informant's relevant criminal history, breaching duty of candour. However, applying s 30(2)(b) balancing test, Court held by 'very fine margin' that exclusion would be disproportionate. Factors favouring admission: nature and quality of evidence, seriousness of offending, no alternative investigatory techniques, some urgency. Factors favouring exclusion: importance of s 21 right and seriousness of breach, no alternative remedies, no physical danger justification. Court unable to characterize whether impropriety was deliberate, reckless or in bad faith, which was significant to the balancing exercise. Separately addressed WINZ documents as improperly obtained but admissible under s 30. Ammunition conviction quashed on separate ground of trial judge error in jury directions."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "s30_3_factors.b_nature_of_impropriety.characterisation"
+    ],
+    "reviewer_notes": "Court explicitly stated it could not determine whether the impropriety was deliberate, reckless or in bad faith, which is unusual. The 'very fine margin' language suggests this was a close case on the s 30(2)(b) balancing exercise. Note that the ammunition conviction was quashed on jury direction grounds, not admissibility grounds. The case involved both property search evidence and separately obtained government agency documents, each analyzed under different impropriety frameworks.",
+    "processed_date": "2026-07-30T19:53:22.903543",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.99,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:53:22.904238",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 1435,
+          "end_position": 1440,
+          "parsed_value": 3.0,
+          "context": " in 2019, Mr Timmins was convicted in relation to >>>three<<<\ncharges: cultivation of cannabis, unlawful posses"
+        },
+        {
+          "text": "four",
+          "start_position": 4625,
+          "end_position": 4629,
+          "parsed_value": 4.0,
+          "context": " police informant, but he had previously provided\n>>>four<<< reports that resulted in the arrest of persons in"
+        },
+        {
+          "text": "two",
+          "start_position": 4801,
+          "end_position": 4804,
+          "parsed_value": 2.0,
+          "context": "ication was any reference to the informant having >>>two<<< convictions\nfor dishonesty, one of which involved"
+        },
+        {
+          "text": "one",
+          "start_position": 4833,
+          "end_position": 4836,
+          "parsed_value": 1.0,
+          "context": " informant having two convictions\nfor dishonesty, >>>one<<< of which involved him supplying false details to "
+        },
+        {
+          "text": "two",
+          "start_position": 5004,
+          "end_position": 5007,
+          "parsed_value": 2.0,
+          "context": "nformant had been granted diversion in respect of >>>two<<< charges of theft.\n[10]\nThe application for the se"
+        },
+        {
+          "text": "one",
+          "start_position": 5436,
+          "end_position": 5439,
+          "parsed_value": 1.0,
+          "context": "h the assistance of the\nArmed Offenders Squad. No >>>one<<< was present at the address.\n[12]\nAt some point, t"
+        },
+        {
+          "text": "three",
+          "start_position": 6394,
+          "end_position": 6399,
+          "parsed_value": 3.0,
+          "context": "bedroom of the property 204 rounds of ammunition, >>>three<<< firearm magazines, a\nsilencer and a rifle bolt.\n["
+        },
+        {
+          "text": "one",
+          "start_position": 12068,
+          "end_position": 12071,
+          "parsed_value": 1.0,
+          "context": "ay in question.\n[30]\nThe law allows for more than >>>one<<< person to be in occupation of the land or buildin"
+        },
+        {
+          "text": "one",
+          "start_position": 13489,
+          "end_position": 13492,
+          "parsed_value": 1.0,
+          "context": " do not have to be\nconcerned with that because no >>>one<<< is setting up a suggestion here that that is so. "
+        },
+        {
+          "text": "two",
+          "start_position": 18868,
+          "end_position": 18871,
+          "parsed_value": 2.0,
+          "context": "lication in this case was materially deficient in >>>two<<< respects: namely,\nthe failure to disclose the inf"
+        },
+        {
+          "text": "two",
+          "start_position": 22782,
+          "end_position": 22785,
+          "parsed_value": 2.0,
+          "context": "her or not it is nevertheless\nadmissible. It is a >>>two<<<-step process:\n“(a)\nFirst, the Judge is required t"
+        },
+        {
+          "text": "three",
+          "start_position": 27713,
+          "end_position": 27718,
+          "parsed_value": 3.0,
+          "context": " obtained from other government agencies included >>>three<<< documents from WINZ:\n\nTimmins v R, [2024] NZCA 67"
+        },
+        {
+          "text": "one",
+          "start_position": 33614,
+          "end_position": 33617,
+          "parsed_value": 1.0,
+          "context": "ties. 18\n[76]\nAs we have noted, Mr Timmins called >>>one<<< witness, namely Ms Whānau, who had been living at"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

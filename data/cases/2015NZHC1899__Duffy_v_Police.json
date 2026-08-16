@@ -1,0 +1,343 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Duffy v Police",
+    "year": 2015,
+    "citation": "[2015] NZHC 1899",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Asher J",
+    "counsel_prosecution": "S O'Connor (Meredith Connell, Auckland)",
+    "counsel_defence": "A Haskett (Auckland)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court conviction by Judge N Mathers on 26 March 2015"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood alcohol test result and evidence of election to undergo blood test",
+    "evidence_categories": [
+      "biological_forensic",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Breach of clause 5 of the Chief Justice's Practice Note on Police Questioning - failure to obtain signature confirming written record of election",
+        "quote": "It would seem, therefore, that Mr Duffy was not asked if he wished to confirm the written record of his election as correct by signing it, and did not do so. In my view, therefore, Sergeant Kennedy's omission to ask Mr Duffy to sign to confirm his consent was a failure to comply with cl 5."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Practice Note is referenced in relation to s 30(6) of the Evidence Act which requires guidelines to be taken into account in assessing unfairness"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "In the surrounding circumstances that I have set out, where I am satisfied that Mr Duffy did elect on a fully informed basis to give a blood specimen and the officer was acting in good faith, but overlooked the filling in of a box on a new form, the evidence was not unfairly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "no",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "There is no 'right' for a defendant to have the form filled in, and in terms of s 30(3)(a) no important right has been breached.",
+      "note": "Court found no important right breached in the context of hypothetical s 30 analysis"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "technical",
+      "direction": "favours_admission",
+      "quote": "The officer's omission was unintentional and of a technical nature. It did not 'undermine the justice of the trial', and did not in my view run contrary to community expectations of fair conduct by the Police... the impropriety would be slight; a single careless act in relation to a new form, involving no bad faith or deliberate action or inaction... As I have stated, the impropriety was not deliberate, reckless or done in bad faith so s 30(3)(b) does not assist Mr Duffy.",
+      "note": "Court characterized the breach as technical, unintentional, careless, involving no bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Lack of causative link between the breach and the decision to elect blood test",
+        "direction": "favours_admission",
+        "quote": "I also accept Mr O'Connor's submission that the Police error in not obtaining Mr Duffy's signature cannot be seen as having any causative link to his decision to elect a blood test. The appellant's decision was proven to be voluntary, and if asked to do so I consider that he would have signed without hesitation."
+      },
+      {
+        "description": "Technical and non-deliberate nature of the clause 5 breach",
+        "direction": "favours_admission",
+        "quote": "This conclusion should not be surprising given the technical and non-deliberate nature of the cl 5 breach."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "slight",
+      "quote": "if there had been, that impropriety would be slight; a single careless act in relation to a new form, involving no bad faith or deliberate action or inaction"
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted hypothetical s 30(2) balancing analysis even though it found evidence was not improperly obtained"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Edmonds v R [2012] NZCA 472",
+        "case_name": "Edmonds v R",
+        "neutral_citation": "[2012] NZCA 472",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Davison v Ministry of Transport (1987) 2 CRNZ 426 (HC)",
+        "case_name": "Davison v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1987
+      },
+      {
+        "verbatim": "Police v Waata HC Auckland CRI-2005-404-389, 16 May 2006",
+        "case_name": "Police v Waata",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "Bloomfield v R [2010] NZCA 222",
+        "case_name": "Bloomfield v R",
+        "neutral_citation": "[2010] NZCA 222",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Hennessey [2009] NZCA 363",
+        "case_name": "R v Hennessey",
+        "neutral_citation": "[2009] NZCA 363",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Sang [1980] AC 402 (HL)",
+        "case_name": "R v Sang",
+        "neutral_citation": null,
+        "court": "UKHL",
+        "year": 1980
+      },
+      {
+        "verbatim": "Richards v R [2014] NZCA 520",
+        "case_name": "Richards v R",
+        "neutral_citation": "[2014] NZCA 520",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Boskell v R [2014] NZCA 497",
+        "case_name": "Boskell v R",
+        "neutral_citation": "[2014] NZCA 497",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Taiatini v R [2013] NZCA 593",
+        "case_name": "Taiatini v R",
+        "neutral_citation": "[2013] NZCA 593",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Gallichan v Police [2009] NZCA 79",
+        "case_name": "Gallichan v Police",
+        "neutral_citation": "[2009] NZCA 79",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Gallichan v Police [2009] DCR 116 (HC)",
+        "case_name": "Gallichan v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Salter v Police HC Tauranga CRI-2008-470-18, 10 October 2010",
+        "case_name": "Salter v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Bath v R [2010] NZCA 527",
+        "case_name": "Bath v R",
+        "neutral_citation": "[2010] NZCA 527",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Marra v Police HC Auckland CRI-2009-404-309, 18 November 2009",
+        "case_name": "Marra v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "Court applied Bloomfield v R for purposive interpretation of Practice Note clause 5. Applied R v Sang test for unfairness. Applied Richards v R and Boskell v R on causative link. Distinguished Davison v Ministry of Transport on facts (no vacillation here). Distinguished Police v Waata on facts (clear evidence of freely given advice here).",
+    "specific_reasoning": "Court found that clause 5 of the Practice Note applies to booze bus scenarios based on purposive interpretation following Bloomfield v R. However, found that completion of procedure sheet constitutes sufficient written record. Found breach of clause 5 in failure to obtain signature, but applying R v Sang test, found this did not undermine justice of trial. Applied causation test from Richards v R and Boskell v R to find no causative link between breach and election decision."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence of election to undergo blood test and blood alcohol test result",
+        "admissible": true,
+        "reason": "Evidence not unfairly obtained despite technical breach of Practice Note clause 5. Officer acted in good faith, breach was unintentional and technical, no causative link to election decision.",
+        "quote": "In the surrounding circumstances that I have set out, where I am satisfied that Mr Duffy did elect on a fully informed basis to give a blood specimen and the officer was acting in good faith, but overlooked the filling in of a box on a new form, the evidence was not unfairly obtained."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved detailed analysis of applicability of Chief Justice's Practice Note on Police Questioning to booze bus scenarios. Court found clause 5 applies but that completion of standard procedure sheet constitutes sufficient written record. Court also addressed whether verbal election to blood test constitutes admissible statement under s 27(1) Evidence Act and whether officer's evidence was opinion evidence.",
+    "reasoning_summary": "Court rejected multiple grounds of appeal including: (1) that evidence of election was inadmissible; (2) that it was opinion evidence; (3) that there was insufficient evidence of election; (4) that there was no final valid election; and (5) that evidence was unfairly obtained. Found that while there was technical breach of Practice Note clause 5 in failing to obtain signature, this did not render evidence unfairly obtained given good faith, unintentional nature of breach, lack of causation, and voluntary informed election. Conducted hypothetical s 30(2) balancing and found exclusion would be disproportionate to any impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court found evidence was NOT improperly obtained, but conducted hypothetical s 30 analysis. The s 30(3) factors engaged reflect this hypothetical analysis. Court's primary finding was that there was a technical breach of Practice Note clause 5 but this did not constitute unfair obtaining of evidence under s 30.",
+    "processed_date": "2026-07-30T14:17:49.712024",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.74,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:17:49.713006",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "six",
+          "start_position": 1037,
+          "end_position": 1040,
+          "parsed_value": 6.0,
+          "context": "sts of $130 and disqualified him from driving for >>>six<<< months.\n[2]\nThe incident which led to Mr Duffy be"
+        },
+        {
+          "text": "Ten",
+          "start_position": 4631,
+          "end_position": 4634,
+          "parsed_value": 10.0,
+          "context": ".\n[9]\nThere is then on the form Section L headed “>>>Ten<<< minute period to consider option of blood”. The 1"
+        },
+        {
+          "text": "one",
+          "start_position": 6817,
+          "end_position": 6820,
+          "parsed_value": 1.0,
+          "context": "uest for a blood test Your Honour was that within >>>one<<< minute of\nstarting, or one minute of starting the"
+        },
+        {
+          "text": "one",
+          "start_position": 6844,
+          "end_position": 6847,
+          "parsed_value": 1.0,
+          "context": "Honour was that within one minute of\nstarting, or >>>one<<< minute of starting the 10 minute period, which is"
+        },
+        {
+          "text": "one",
+          "start_position": 7064,
+          "end_position": 7067,
+          "parsed_value": 1.0,
+          "context": "and in the\nblood specimen form that he would like >>>one<<<, Your Honour, so … ”\nHe later reiterated:\n“Your H"
+        },
+        {
+          "text": "one",
+          "start_position": 7147,
+          "end_position": 7150,
+          "parsed_value": 1.0,
+          "context": " reiterated:\n“Your Honour, he said yes, he wanted >>>one<<<, within one minute of the start of the 10 minute\n"
+        },
+        {
+          "text": "one",
+          "start_position": 7159,
+          "end_position": 7162,
+          "parsed_value": 1.0,
+          "context": "\n“Your Honour, he said yes, he wanted one, within >>>one<<< minute of the start of the 10 minute\nperiod.”\n[14"
+        },
+        {
+          "text": "three",
+          "start_position": 16970,
+          "end_position": 16975,
+          "parsed_value": 3.0,
+          "context": " cl 2 requirements are replicated almost verbatim >>>three<<< times in the current breath and blood\nalcohol pro"
+        },
+        {
+          "text": "one",
+          "start_position": 21709,
+          "end_position": 21712,
+          "parsed_value": 1.0,
+          "context": "ht be broadly described as a\nprocedural matter or >>>one<<< outside an investigative questioning context. How"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

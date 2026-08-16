@@ -1,0 +1,283 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Monk",
+    "year": 2012,
+    "citation": "DC Auckland CRI-2009-004-21770, 23 April 2012",
+    "court": "NZDC",
+    "court_location": "Auckland",
+    "judge_name": "Judge A E Kiernan",
+    "counsel_prosecution": "Mr Walker",
+    "counsel_defence": "B Hart and A Haskett"
+  },
+  "charges_context": {
+    "nature_of_charges": "One count of possession of Class B controlled drug (GBL) for supply; two counts of possession of offensive weapons",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application under s 344A Crimes Act 1961"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Class B drug (GBL), offensive weapons (knuckle duster, extendable metal baton, knife), cash ($47,850 in bag, almost $2,000 in car)",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search of vehicle",
+        "quote": "I must reach the conclusion that the search of Mr Monk's vehicle was unlawful and unreasonable."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found the vehicle search was unlawful and unreasonable, engaging s 21 NZBORA, but found other police actions (entry to bar, questioning, search of bag, s 18 search and arrest) did not breach NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I must reach the conclusion that the search of Mr Monk's vehicle was unlawful and unreasonable. The evidence therefore was improperly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "clearly the right to be free from unlawful and unreasonable search is an important right even a fundamental right and any breach therefore serious.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "As to the nature of the impropriety, this was a search of a car of a person who had been arrested. It does not appear to me to have been conducted in a reckless manner or with bad faith. Although, as I have decided, the car was searched unlawfully, had the officers applied for a search warrant that would likely have been granted. As was clear from Constable Yang's evidence, he considered that the search was reasonably connected to the arrest and in any even felt it was justified by s 202B. I have found that those beliefs were not legally justified but they do go to the balancing exercise in s 30.",
+      "note": "Court found officers believed search was lawful under s 202B or as incident to arrest, though this belief was incorrect"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the improperly obtained evidence was an amount of a Class B drug sufficient to found a charge of possession for supply, a knife with a 14 centimetre blade, an extendable baton, a large amount of money in cash and some other related items. The evidence obtained is central to the Crown's case and is of probative value.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The charge laid of possession of Class B drug for supply is a serious charge carrying a maximum penalty of 14 years imprisonment. The other charge alleging possession of the offensive weapon though a more minor offence still carries a maximum penalty of 2 years imprisonment.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "No other investigative technique was available at the time other than an application for a search warrant. It is conceivable that the officers could have maintained a guard on the car and then obtained a search warrant before searching it but in the situation on that morning this may have been impractical.",
+      "note": "Court acknowledged search warrant was available but may have been impractical"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Circumstances of the search - defendant had lied about car location and had been found with offensive weapon and appeared under influence of drugs",
+        "direction": "favours_admission",
+        "quote": "This search was conducted in a situation where police had been told by Mr Monk that his car was at Sky City. As I have found, a s 18(3) search revealed an offensive weapon on a person who appeared to the officers to be under the influence of methamphetamine and a person about whom they had information relating to previous possession of offensive weapons and drugs."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Court must also take account of a credible system of justice.",
+      "note": "Brief reference only"
+    },
+    "note": "Court conducted balancing exercise and concluded: 'In those circumstances and having conducted the balancing exercise set out in s 30 Evidence Act I am satisfied that the evidence revealed by the improper search of Mr Monk's car should not be excluded. Exclusion of this evidence would be disproportionate to the impropriety of the search.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Tararo v R 2010 NZSC 157",
+        "case_name": "Tararo v R",
+        "neutral_citation": "[2010] NZSC 157",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Wiltshire v Police AP 220/2006 High Court Napier Asher J 3 August 2006",
+        "case_name": "Wiltshire v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Ngan 2008 2 NZRL 48",
+        "case_name": "R v Ngan",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Shirinov v R 2010 NZCA 434",
+        "case_name": "Shirinov v R",
+        "neutral_citation": "[2010] NZCA 434",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Noble 2006 3 NZLR 551",
+        "case_name": "R v Noble",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "Hamed v R 2011 NZSC 101",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      }
+    ],
+    "precedent_application": "Court applied Ngan principles regarding police authority to open property found in suspicious circumstances. Distinguished Tararo (covert surveillance) and Wiltshire (unlawful entry to residence) as factually different. Considered Noble and Shirinov on search incident to arrest and s 202B powers. Referenced Hamed on s 30 balancing exercise.",
+    "specific_reasoning": "Court relied heavily on Ngan for the proposition that police acting for predominant purpose of preservation/investigation may reasonably search property to ascertain ownership, and that if search is lawful and reasonable, evidence should not be excluded based on its use. Applied Ngan quote: 'I do not consider that what would otherwise be a reasonable search can become unreasonable on account of the particular use which was made of the resulting evidence.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Questioning and observations in bar",
+        "admissible": true,
+        "reason": "Police lawfully entered under Sale of Liquor Act 1989 and lawfully questioned defendant under s 176. No NZBORA breach.",
+        "quote": "In my judgement the events concerning Mr Monk in the Albion Hotel at the time of his conversation with Constable Lee do not bring into play the Bill of Rights Act 1990 in any respect. He could not be said to be detained whilst sitting at the gaming machine and answering the officer's questions. Objection to unlawful police presence or questioning in the bar fails. This evidence is admissible."
+      },
+      {
+        "evidence_category": "Black bag and contents ($47,850 cash)",
+        "admissible": true,
+        "reason": "Officer acted reasonably and lawfully under common law duty to investigate. Opening bag was reasonable to ascertain ownership.",
+        "quote": "In my judgement, Constable Yang's actions in locating and opening the bag were not a breach of Mr Monk's rights (assuming for the moment that Mr Monk was the owner of the bag). The officer had a common law duty to investigate and the officer acted reasonably and justifiably in opening the black bag. As the officer said in his evidence, he was suspicious about Mr Monk, curious about the bag and keen to discover what was in it and speak to Mr Monk about it. I rule the evidence regarding location and contents of the bag admissible."
+      },
+      {
+        "evidence_category": "Knuckle duster found during s 18 search",
+        "admissible": true,
+        "reason": "Search properly conducted under s 18(3) Misuse of Drugs Act based on reasonable grounds. Arrest following discovery of offensive weapon was lawful.",
+        "quote": "On the evidence there were ample reasonable grounds for believing that Mr Monk was in possession of a controlled substance. His behaviour and appearance led officers to the view that he was under the influence of methamphetamine... Once s 18 power had been properly invoked and the search in fact revealed the offensive weapon an arrest was properly made."
+      },
+      {
+        "evidence_category": "Evidence from vehicle search (Class B drug, extendable baton, knife, cash)",
+        "admissible": true,
+        "reason": "Although search was unlawful and unreasonable, exclusion would be disproportionate to impropriety under s 30 balancing exercise.",
+        "quote": "In those circumstances and having conducted the balancing exercise set out in s 30 Evidence Act I am satisfied that the evidence revealed by the improper search of Mr Monk's car should not be excluded. Exclusion of this evidence would be disproportionate to the impropriety of the search."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved multiple stages of police interaction with defendant, only one of which (vehicle search) was found unlawful. Court found police had lawful authority under Sale of Liquor Act for initial contact, common law for bag search, and s 18 Misuse of Drugs Act for person search. Vehicle search failed under both s 202B and search incident to arrest doctrines but evidence admitted under s 30.",
+    "reasoning_summary": "Judge found most police actions lawful but concluded vehicle search was unlawful as it lacked proper statutory authority under s 202B (insufficient proximity) and was not justified as search incident to arrest (police had earlier been told car was at Sky City). However, applying s 30, judge found exclusion disproportionate given: (1) officers acted in good faith believing search was lawful; (2) evidence was highly probative and central to serious charges; (3) search warrant likely would have been granted; (4) defendant had lied about car location and had been found with weapon while appearing drug-affected. Court emphasized importance of s 21 right but found other factors outweighed the impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed s 30 analysis. Judge explicitly worked through s 30(3) factors for vehicle search. All other evidence found lawfully obtained so s 30 only applied to vehicle search evidence. Court's proportionality determination was explicit and well-reasoned.",
+    "processed_date": "2026-07-30T13:01:26.216318",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.8,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'DC Auckland CRI-2009-004-21770, 23 April 2012'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:01:26.216657",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1001,
+          "end_position": 1004,
+          "parsed_value": 1.0,
+          "context": " alleging offending on 7 September 2009. There is >>>one<<< count\nalleging possession of a Class B controlled"
+        },
+        {
+          "text": "two",
+          "start_position": 1139,
+          "end_position": 1142,
+          "parsed_value": 2.0,
+          "context": "ly, contrary to s 61 Misuse\nof Drugs Act 1975 and >>>two<<< counts alleging possession of offensive weapons c"
+        },
+        {
+          "text": "one",
+          "start_position": 1254,
+          "end_position": 1257,
+          "parsed_value": 1.0,
+          "context": " 202A(4)(a)\nCrimes Act 1961. The Class B drug and >>>one<<< of the offensive weapons was found in Mr Monk's c"
+        },
+        {
+          "text": "Three",
+          "start_position": 2717,
+          "end_position": 2722,
+          "parsed_value": 3.0,
+          "context": "unt for criminals and drug users\nand dealers.\n[6]\n>>>Three<<< of the police officers gave evidence concerning M"
+        },
+        {
+          "text": "three",
+          "start_position": 7236,
+          "end_position": 7241,
+          "parsed_value": 3.0,
+          "context": "er the Sale of Liquor Act\n1989 s 175. None of the >>>three<<< officers I heard from during the hearing had pers"
+        },
+        {
+          "text": "one",
+          "start_position": 15569,
+          "end_position": 15572,
+          "parsed_value": 1.0,
+          "context": " not be done unreasonably. An excessive search or >>>one<<< conducted for\nan ulterior purpose, in order, for "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

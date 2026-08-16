@@ -1,0 +1,251 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "O'Brien v R",
+    "year": 2023,
+    "citation": "[2023] NZSC 32",
+    "court": "NZSC",
+    "court_location": null,
+    "judge_name": "Glazebrook J, Williams J, Kós J",
+    "counsel_prosecution": "M J Lillico; Crown Law Office, Wellington",
+    "counsel_defence": "P H B Hall KC and E Huda"
+  },
+  "charges_context": {
+    "nature_of_charges": "Unlawful possession and dealing in controlled drugs, unlawful possession of firearms and explosives",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Leave to appeal application dismissed. District Court found evidence improperly obtained but admitted it under s 30(3) balancing. Court of Appeal found search lawful and reasonable, no impropriety. Supreme Court declined leave to appeal."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Controlled drugs, ammunition, and firearms found during warrantless search",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "The District Court Judge found that the warrantless search breached the SSA... The search was also unreasonable under s 21 of the New Zealand Bill of Rights Act 1990 (NZBORA)"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "District Court found breach of s 21; Court of Appeal found search lawful and reasonable under s 21; Supreme Court did not make independent finding"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "not_determined",
+    "basis": "unclear",
+    "quote": null,
+    "extraction_confidence": 0.85
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "although the search was a serious intrusion on the applicant's right to be secure in his home",
+      "note": "District Court finding, referenced in Supreme Court judgment at [6]"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "the Police could have reasonably obtained a warrant",
+      "note": "District Court finding, referenced in Supreme Court judgment at [6]"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Urgency was discussed in relation to s 21 reasonableness, not as a s 30(3) factor"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Voluntary surrender of keys and combination by applicant",
+        "direction": "favours_admission",
+        "quote": "A crucial, though not the only, factor weighing against exclusion was that the applicant voluntarily surrendered the keys and combination for the locked room and safe where the evidence was located to the Police."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "District Court conducted s 30(3) balancing and found evidence admissible. Court of Appeal agreed with this conclusion but did not need to undertake analysis as it found no impropriety. Supreme Court did not conduct independent s 30 analysis."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Smith v Police [2019] NZHC 2371",
+        "case_name": "Smith v Police",
+        "neutral_citation": "[2019] NZHC 2371",
+        "court": "NZHC",
+        "year": 2019
+      },
+      {
+        "verbatim": "Morgan v R [2015] NZSC 179",
+        "case_name": "Morgan v R",
+        "neutral_citation": "[2015] NZSC 179",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "MacKenzie v R [2013] NZSC 143",
+        "case_name": "MacKenzie v R",
+        "neutral_citation": "[2013] NZSC 143",
+        "court": "NZSC",
+        "year": 2013
+      }
+    ],
+    "precedent_application": "Smith v Police distinguished on facts - in that case Police had suspected unlawful firearms for five days before search, whereas here search was in response to urgent family harm callout. Morgan v R and MacKenzie v R cited for principles on granting leave to appeal pre-trial decisions.",
+    "specific_reasoning": "Court applied Morgan v R principle that where proposed pre-trial appeal disputes factual assessment, it is not appropriate to grant leave. Applied MacKenzie v R on requirement that interests of justice make it necessary to determine issue before trial."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Controlled drugs, ammunition, and firearms from warrantless search",
+        "admissible": true,
+        "reason": "District Court: admitted under s 30(3) balancing despite impropriety. Court of Appeal: search lawful and reasonable, no impropriety. Supreme Court: declined leave to appeal.",
+        "quote": "agreed with the District Court that the balancing process clearly favoured admitting the evidence"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This is a leave to appeal application to the Supreme Court, not a substantive appeal. The Supreme Court did not conduct its own s 30 analysis but rather assessed whether the proposed appeal raised matters of general importance or principle warranting pre-trial determination. The Court found the urgency assessment was largely factual evaluation unlikely to raise point of principle. Applicant's voluntary surrender of keys and safe combination was treated as crucial factor by District Court.",
+    "reasoning_summary": "Supreme Court dismissed leave application on basis that: (1) urgency assessment and s 30 balancing are largely factual evaluations unlikely to raise points of principle; (2) while relevance of s 117 SSA (securing premises while obtaining warrant) might raise point of principle, no special reasons made it necessary to determine before trial. Court noted applicant faced two difficulties: factual nature of assessments and lack of necessity for pre-trial determination."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.8,
+    "uncertain_fields": [
+      "s30_2a_impropriety_finding.improperly_obtained",
+      "s30_3_factors engagement levels"
+    ],
+    "reviewer_notes": "This is a leave application, not a substantive appeal, so the Supreme Court did not conduct its own s 30 analysis. The s 30(3) factors recorded are from the District Court judgment as summarized by the Supreme Court. The Court of Appeal found no impropriety so did not need to apply s 30. The Supreme Court's role was limited to assessing whether leave should be granted. Most s 30(3) factors were not explicitly discussed in the portions of lower court judgments summarized by the Supreme Court.",
+    "processed_date": "2026-07-30T20:34:08.527923",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.8,
+    "completeness_score": 0.67,
+    "confidence_score": 0.8
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:34:08.530399",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "Two",
+          "start_position": 4220,
+          "end_position": 4223,
+          "parsed_value": 2.0,
+          "context": "secure room and rounds of ammunition in the safe. >>>Two<<<\nrifles were subsequently found in a garage.\nLower"
+        },
+        {
+          "text": "one",
+          "start_position": 6607,
+          "end_position": 6610,
+          "parsed_value": 1.0,
+          "context": "s on the property. 12 In fact, it transpired that >>>one<<< other person was found\nin a caravan located on th"
+        },
+        {
+          "text": "two",
+          "start_position": 7271,
+          "end_position": 7274,
+          "parsed_value": 2.0,
+          "context": "arch did not breach s 18 of the SSA, but advances >>>two<<< potential grounds\nof appeal:\n“(a)\nthe Court of Ap"
+        },
+        {
+          "text": "six",
+          "start_position": 7924,
+          "end_position": 7927,
+          "parsed_value": 6.0,
+          "context": " secure a place,\nvehicle or other thing for up to >>>six<<< hours while taking steps to obtain a search warra"
+        },
+        {
+          "text": "two",
+          "start_position": 8544,
+          "end_position": 8547,
+          "parsed_value": 2.0,
+          "context": "ncluded. 15\n[14]\nThe applicant in this case faces >>>two<<< difficulties. First, the urgency assessment under"
+        },
+        {
+          "text": "one",
+          "start_position": 9916,
+          "end_position": 9919,
+          "parsed_value": 1.0,
+          "context": " applicant's partner was inside the house, as was >>>one<<< other person. A fourth person was found in a\ncara"
+        },
+        {
+          "text": "five",
+          "start_position": 10865,
+          "end_position": 10869,
+          "parsed_value": 5.0,
+          "context": " there were unlawful firearms at the property for >>>five<<< days\nbefore the search.\n13\nCA judgment, above n 4"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

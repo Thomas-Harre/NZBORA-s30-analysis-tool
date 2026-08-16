@@ -1,0 +1,324 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Commissioner of Police v O'Carroll",
+    "year": 2025,
+    "citation": "[2025] NZHC 1347",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Walker J",
+    "counsel_prosecution": "M Harborow and N Narayanan for the Applicant; Meredith Connell, Crown Solicitor, Auckland",
+    "counsel_defence": "C Fredric and W Hite for the Respondent; C Fredric, Barrister, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Civil forfeiture proceedings under Criminal Proceeds (Recovery) Act 2009 concerning cryptocurrency; underlying allegations include cocaine importation, firearms and ammunition charges (withdrawn), and parole breach",
+    "offence_categories": [
+      "drugs",
+      "firearms",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Interlocutory application in civil forfeiture proceedings for exclusion of evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Recorded prison phone calls made by Mr O'Carroll during custody",
+    "evidence_categories": [
+      "surveillance_video",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "no"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 22",
+        "description": "Right not to be arbitrarily arrested or detained",
+        "quote": "He argues that his arrest was unlawful, his detention consequently arbitrary in breach of s 22 of the New Zealand Bill of Rights Act 1990 (NZBORA) and the evidence obtained as a consequence of his detention inadmissible."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court acknowledged the alleged breach but did not determine whether it occurred, finding instead that there was insufficient causal connection between any alleged breach and the impugned evidence"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "not_determined",
+    "basis": "unclear",
+    "quote": "As a sufficient connection must be established between the alleged impropriety or breach and the challenged evidence, the application must fail. It therefore becomes unnecessary to establish whether the arrest was unlawful and the detention arbitrary, so I decline to determine those issues on the summary information before this Court.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court did not reach this factor as it found insufficient causal connection"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court did not determine whether impropriety occurred"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "I agree that the prison phone call evidence is not compelling or particularly probative. As mentioned, it appears that the Commissioner seeks to rely on that evidence simply to damage Mr O'Carroll's credibility by showing he subsequently made comments in his prison phone calls which are inconsistent with the position he originally took. This is not a case where the challenged evidence is critical to the plaintiff's case.",
+      "note": "Court found evidence not compelling or particularly probative, but this was in context of discussing what would have been relevant if causal connection had been established"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Causal connection between alleged breach and impugned evidence - whether sufficient nexus exists",
+        "direction": "favours_admission",
+        "quote": "I am satisfied that there is no or insufficient causal connection between the arrest and the recording of the telephone calls on the facts of the present case. This means that, even if the arrest was unlawful and the custodial remand an arbitrary detention, the link between that impropriety and the evidence is too tenuous."
+      },
+      {
+        "description": "Defendant's knowledge of call monitoring and voluntary choice to speak about cryptocurrency",
+        "direction": "favours_admission",
+        "quote": "it can reasonably be inferred that, having previously spent significant period of time in prison, Mr O'Carroll was well aware about the phone call monitoring and would have known that his calls might be listened to... speaking about cryptocurrency on the monitored call was the equivalent of an intervening act interrupting any weak causal connection that might have otherwise existed."
+      },
+      {
+        "description": "Defendant actively using monitored calls to advance his own narrative",
+        "direction": "favours_admission",
+        "quote": "there is an adequate foundation for the Commissioner's argument that Mr O'Carroll was actively using those calls and his knowledge of monitoring to advance his own narrative about ownership of the cryptocurrency."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court did not reach the proportionality balancing exercise because it found insufficient causal connection between any alleged breach and the evidence"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Marwood v R [2016] NZSC 139, [2017] 1 NZLR 260",
+        "case_name": "Marwood v R",
+        "neutral_citation": "[2016] NZSC 139",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Perry v R [2015] NZCA 530",
+        "case_name": "Perry v R",
+        "neutral_citation": "[2015] NZCA 530",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Boskell v R [2014] NZCA 497",
+        "case_name": "Boskell v R",
+        "neutral_citation": "[2014] NZCA 497",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Richards v R [2014] NZCA 520",
+        "case_name": "Richards v R",
+        "neutral_citation": "[2014] NZCA 520",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Wright-Meldrum [2023] NZHC 3857",
+        "case_name": "R v Wright-Meldrum",
+        "neutral_citation": "[2023] NZHC 3857",
+        "court": "NZHC",
+        "year": 2023
+      },
+      {
+        "verbatim": "R v Reti [2020] NZSC 16, [2020] 1 NZLR 108",
+        "case_name": "R v Reti",
+        "neutral_citation": "[2020] NZSC 16",
+        "court": "NZSC",
+        "year": 2020
+      },
+      {
+        "verbatim": "Vincent v Commissioner of Police [2013] NZCA 412",
+        "case_name": "Vincent v Commissioner of Police",
+        "neutral_citation": "[2013] NZCA 412",
+        "court": "NZCA",
+        "year": 2013
+      }
+    ],
+    "precedent_application": "Court applied s 30 Evidence Act jurisprudence by analogy to civil forfeiture proceedings, particularly the causation test from Shaheed and Williams requiring a 'real and substantial connection' between breach and evidence. Court adopted the 'but for' test qualified by requirements that evidence not be independent of breach and connection not be so attenuated as to be non-causative.",
+    "specific_reasoning": "Court found that while phone calls would not have occurred 'but for' the arrest, the defendant's voluntary and knowing decision to speak about cryptocurrency on monitored calls constituted an intervening act that broke the causal chain. Court distinguished between 'causing the loss' and 'creating the opportunity for the loss to be suffered', finding the alleged breach only created an opportunity for evidence that was independently volunteered."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Recorded prison phone calls",
+        "admissible": true,
+        "reason": "Insufficient causal connection between alleged arbitrary detention and the evidence; defendant's voluntary choice to speak about cryptocurrency on monitored calls constituted an intervening act",
+        "quote": "I find that the evidence of the recorded telephone discussions made by Mr O'Carroll and referred to in Detective Opie's affidavit at 2.1 to 2.7 is admissible in this civil proceeding."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This is a civil forfeiture proceeding under the Criminal Proceeds (Recovery) Act 2009, not a criminal prosecution. The court applied s 30 Evidence Act principles by analogy via s 11 of the Evidence Act which preserves inherent powers to provide remedies for NZBORA breaches. The court emphasized that a causal link between alleged impropriety and impugned evidence must be established before reaching the proportionality balancing exercise. The defendant's knowledge of call monitoring and apparent strategic use of monitored calls to advance his narrative were significant factors.",
+    "reasoning_summary": "Court found that even assuming the arrest was unlawful and detention arbitrary, there was insufficient causal connection between that alleged breach and the prison phone call recordings. The defendant's voluntary and knowing decision to discuss cryptocurrency on calls he knew were monitored constituted an intervening act that broke any causal chain. The alleged breach merely created an opportunity for evidence that was independently volunteered, rather than causing the evidence to be obtained. Because causation was not established, the court did not need to determine whether the arrest was unlawful or reach the proportionality balancing exercise."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_3_factors.c_nature_quality_of_evidence.engaged"
+    ],
+    "reviewer_notes": "The court engaged with the nature and quality of evidence factor (s 30(3)(c)) in a conditional way - discussing what would have been relevant if causation had been established. I coded this as 'engaged: true' because the court did expressly discuss it, though in a hypothetical context. The court's analysis focused heavily on causation as a threshold issue, applying s 30 principles by analogy in a civil context. The court explicitly declined to determine whether impropriety occurred, making this case primarily about the causation requirement rather than the full s 30 analysis.",
+    "processed_date": "2026-07-30T20:14:56.467461",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.59,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:14:56.467853",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 6155,
+          "end_position": 6160,
+          "parsed_value": 3.0,
+          "context": "s Act 1975. He\nwas convicted on 2 October 2015 of >>>three<<< charges of manufacturing methamphetamine and sent"
+        },
+        {
+          "text": "five",
+          "start_position": 6232,
+          "end_position": 6236,
+          "parsed_value": 5.0,
+          "context": "ing methamphetamine and sentenced\nto 16 years and >>>five<<< months' imprisonment with a minimum non parole pe"
+        },
+        {
+          "text": "eight",
+          "start_position": 6294,
+          "end_position": 6299,
+          "parsed_value": 8.0,
+          "context": " imprisonment with a minimum non parole period of >>>eight<<< years and two\nmonths. 7 That was not his first le"
+        },
+        {
+          "text": "two",
+          "start_position": 6310,
+          "end_position": 6313,
+          "parsed_value": 2.0,
+          "context": "th a minimum non parole period of eight years and >>>two<<<\nmonths. 7 That was not his first lengthy prison t"
+        },
+        {
+          "text": "one",
+          "start_position": 15770,
+          "end_position": 15773,
+          "parsed_value": 1.0,
+          "context": "he cryptocurrency was a voluntary and intervening >>>one<<< made\nwith knowledge that the calls were recorded "
+        },
+        {
+          "text": "eight",
+          "start_position": 16839,
+          "end_position": 16844,
+          "parsed_value": 8.0,
+          "context": "s and will not\neven come close to vindicating the >>>eight<<< months' of arbitrary detention experienced.\n[33]\n"
+        },
+        {
+          "text": "four",
+          "start_position": 20102,
+          "end_position": 20106,
+          "parsed_value": 4.0,
+          "context": "ed between the parties, memoranda of no more than >>>four<<< pages can be\nfiled within 20 working days with an"
+        },
+        {
+          "text": "four",
+          "start_position": 20200,
+          "end_position": 20204,
+          "parsed_value": 4.0,
+          "context": "ith any memorandum in response, also no more than >>>four<<< pages, within\na further five days.\nAll Citations\n"
+        },
+        {
+          "text": "five",
+          "start_position": 20229,
+          "end_position": 20233,
+          "parsed_value": 5.0,
+          "context": "e, also no more than four pages, within\na further >>>five<<< days.\nAll Citations\n[2025] NZHC 1347, 2025 WL 150"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

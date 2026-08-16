@@ -1,0 +1,435 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Gill v Police",
+    "year": 2016,
+    "citation": "[2016] NZHC 1790",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Duffy J",
+    "counsel_prosecution": "I S Ko; Crown Solicitor, Manukau",
+    "counsel_defence": "S Blake"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol (1190 mg of alcohol per litre of breath)",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court Judge-alone trial conviction"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test results showing 1190 mg of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 22",
+        "description": "Arbitrary detention - Mr Gill was handcuffed and kept in handcuffs during transport to police station without being given his rights",
+        "quote": "All parties accept that this was an unlawful detention and a breach of s 22 of the New Zealand Bill of Rights Act 1990 ('NZBORA'), which protects individuals from arbitrary arrest or detention."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Unlawful detention in contravention of the NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The evidential breath test result was not obtained in consequence of the handcuffing of the defendant. He had already failed a breath screening test. He had been lawfully required to accompany the police and the evidential breath test was an inevitable next step in the procedure whether the defendant was handcuffed or not. The evidence which is challenged was not obtained in consequence of a breach of the New Zealand Bill of Rights Act and there is no jurisdiction to exclude it.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no causal connection between NZBORA breach and evidence, so did not reach s 30 balancing"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": "civil remedy",
+      "quote": "On that basis, the Judge found that the appropriate remedy in respect of the NZBORA breach was of a civil nature, rather than the exclusion of evidence.",
+      "note": "District Court Judge found civil remedy appropriate; High Court affirmed this approach"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Causal connection between breach and evidence - whether evidence obtained 'in consequence of' the NZBORA breach",
+        "direction": "favours_admission",
+        "quote": "The evidential breath test result was not obtained in consequence of the handcuffing of the defendant. He had already failed a breath screening test. He had been lawfully required to accompany the police and the evidential breath test was an inevitable next step in the procedure whether the defendant was handcuffed or not."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court did not reach s 30(2)(b) balancing because it found evidence was not improperly obtained under s 30(5)(a) - no causal connection between NZBORA breach and evidence"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Wheeler v Police HC Auckland CRI-2009-404-150, 31 August 2009",
+        "case_name": "Wheeler v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Kavanagh v Police HC Christchurch CRI-2005-409-000231, 27 February 2006",
+        "case_name": "Kavanagh v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "McCarthy v Police HC Wellington AP312/02, 19 February 2003",
+        "case_name": "McCarthy v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2003
+      },
+      {
+        "verbatim": "Kydd v Police HC Christchurch CRI-2007-409-134, 29 June 2007",
+        "case_name": "Kydd v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Ariki v Police HC Auckland CRI-2007-404-000174, 6 November 2007",
+        "case_name": "Ariki v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Talwar v Police [2013] NZHC 315",
+        "case_name": "Talwar v Police",
+        "neutral_citation": "[2013] NZHC 315",
+        "court": "NZHC",
+        "year": 2013
+      },
+      {
+        "verbatim": "Leota v Police HC Auckland CRI-2009-404-373, 3 March 2010",
+        "case_name": "Leota v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Lawrence v Ministry of Transport [1982] 1 NZLR 219 (CA)",
+        "case_name": "Lawrence v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1982
+      },
+      {
+        "verbatim": "Matenga v R [2009] NZSC 18",
+        "case_name": "Matenga v R",
+        "neutral_citation": "[2009] NZSC 18",
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Sungsuwan [2006] 1 NZLR 730 (SC)",
+        "case_name": "R v Sungsuwan",
+        "neutral_citation": null,
+        "court": "NZSC",
+        "year": 2006
+      }
+    ],
+    "precedent_application": "Court applied line of authority on what constitutes 'without delay' under s 77(3) LTA, distinguishing cases where delays of 8-17 minutes were found unacceptable. Court found 4-9 minute delay in this case at threshold of acceptability but not crossing into unacceptable territory.",
+    "specific_reasoning": "Court distinguished this case from precedents on basis that the 9 minute period was at the outer end of potential timeframe, whereas in other cases the 9 minute timeframe was either approximate or the start of or somewhere within a longer timeframe. On NZBORA issue, court applied causation analysis finding no consequence between breach and evidence obtained."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test results",
+        "admissible": true,
+        "reason": "Evidence not obtained in consequence of NZBORA breach; delay in advising of blood test right was between 4-9 minutes, at threshold of acceptability but not crossing into unacceptable delay under s 77(3) LTA",
+        "quote": "I consider that a period of between four to nine minutes rests at the threshold of what is acceptable under s 77(3), but it does not cross over into the territory of unacceptable delay."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved both a NZBORA s 22 breach (unlawful detention) and a separate statutory compliance issue under s 77(3) LTA regarding timing of advice about blood test rights. Court found NZBORA breach did not taint evidence due to lack of causal connection. Also involved procedural issue regarding admissibility of procedure sheet as evidence.",
+    "reasoning_summary": "High Court dismissed appeal. On NZBORA ground, court held evidential breath test was not obtained 'in consequence of' the unlawful detention because defendant had already failed breath screening test and evidential test was inevitable next step regardless of handcuffing. On delay ground, court found 4-9 minute delay in advising of blood test right was at threshold of acceptability under s 77(3) LTA but did not cross into unacceptable territory, distinguishing cases with longer or more ambiguous delays. Court noted appropriate remedy for NZBORA breach was civil rather than exclusion of evidence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case is unusual in that the court found a NZBORA breach but held evidence was not 'improperly obtained' under s 30 due to lack of causal connection. The s 30(3) factors were therefore not engaged in the traditional balancing sense. The alternative remedy discussion (factor f) was engaged but in context of explaining why exclusion was not appropriate rather than as part of a full s 30 balancing exercise.",
+    "processed_date": "2026-07-30T14:57:01.829242",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.65,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:57:01.830098",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 725,
+          "end_position": 729,
+          "parsed_value": 4.0,
+          "context": "told of his right to request a blood test between >>>four<<< to nine minutes after the results of the breath t"
+        },
+        {
+          "text": "nine",
+          "start_position": 733,
+          "end_position": 737,
+          "parsed_value": 9.0,
+          "context": "his right to request a blood test between four to >>>nine<<< minutes after the results of the breath test\nwere"
+        },
+        {
+          "text": "four",
+          "start_position": 817,
+          "end_position": 821,
+          "parsed_value": 4.0,
+          "context": "the breath test\nwere available\nHeld, the delay of >>>four<<< or nine minutes was at the edge of the threshold "
+        },
+        {
+          "text": "nine",
+          "start_position": 825,
+          "end_position": 829,
+          "parsed_value": 9.0,
+          "context": "th test\nwere available\nHeld, the delay of four or >>>nine<<< minutes was at the edge of the threshold for an a"
+        },
+        {
+          "text": "two",
+          "start_position": 1954,
+          "end_position": 1957,
+          "parsed_value": 2.0,
+          "context": " at Manukau. He appeals against his conviction on\n>>>two<<< grounds.\n[2]\nFirst, Mr Gill submits that there wa"
+        },
+        {
+          "text": "seven",
+          "start_position": 5278,
+          "end_position": 5283,
+          "parsed_value": 7.0,
+          "context": "the printout indicated that the test had occupied >>>seven<<< minutes. The Judge concluded that if the test had"
+        },
+        {
+          "text": "seven",
+          "start_position": 5383,
+          "end_position": 5388,
+          "parsed_value": 7.0,
+          "context": "\nbeen commenced at 4.10 pm and the test had taken >>>seven<<< minutes to complete, then it must have been\n\nGill"
+        },
+        {
+          "text": "three",
+          "start_position": 5729,
+          "end_position": 5734,
+          "parsed_value": 3.0,
+          "context": "e Judge determined that at most, there\nhad been a >>>three<<< minute delay between the result of the test and i"
+        },
+        {
+          "text": "four",
+          "start_position": 6341,
+          "end_position": 6345,
+          "parsed_value": 4.0,
+          "context": "d at 4.38 pm.\n[11]\nRegarding the further delay of >>>four<<< minutes between 4.20 pm and 4.24 pm, Judge McNaug"
+        },
+        {
+          "text": "four",
+          "start_position": 11504,
+          "end_position": 11508,
+          "parsed_value": 4.0,
+          "context": "e Judge erred in finding that there was at most a >>>four<<< minute delay between the\nresults of the test beco"
+        },
+        {
+          "text": "three",
+          "start_position": 12618,
+          "end_position": 12623,
+          "parsed_value": 3.0,
+          "context": " hearing. They show that the prosecution produced >>>three<<< exhibits: (a) exhibit 1 certificate\nof compliance"
+        },
+        {
+          "text": "one",
+          "start_position": 14367,
+          "end_position": 14370,
+          "parsed_value": 1.0,
+          "context": "ld not be admissible, unless it could come within >>>one<<< of the exceptions\nprovided in s 35 of the Evidenc"
+        },
+        {
+          "text": "four",
+          "start_position": 16056,
+          "end_position": 16060,
+          "parsed_value": 4.0,
+          "context": "ice regarding the right to a blood test was given >>>four<<< minutes later at 4.24 pm.\nEven if the time on the"
+        },
+        {
+          "text": "nine",
+          "start_position": 16213,
+          "end_position": 16217,
+          "parsed_value": 9.0,
+          "context": "shows the test was completed\nat 4.15 pm, which is >>>nine<<< minutes before 4.24 pm. It is not clear from the "
+        },
+        {
+          "text": "nine",
+          "start_position": 16617,
+          "end_position": 16621,
+          "parsed_value": 9.0,
+          "context": "r time spent giving the advice, this\nis at most a >>>nine<<< minute period before the advice was given.\n[29]\nI"
+        },
+        {
+          "text": "nine",
+          "start_position": 16963,
+          "end_position": 16967,
+          "parsed_value": 9.0,
+          "context": "s positive. In Kavanagh v Police a delay of “some >>>nine<<< minutes”\nwas fatal to the prosecution. 8 In McCar"
+        },
+        {
+          "text": "eight",
+          "start_position": 17170,
+          "end_position": 17175,
+          "parsed_value": 8.0,
+          "context": "n Kydd v Police, Chisholm J found that a delay of >>>eight<<< to 10\nminutes did not satisfy s 77(3). 10 In Arik"
+        },
+        {
+          "text": "nine",
+          "start_position": 17273,
+          "end_position": 17277,
+          "parsed_value": 9.0,
+          "context": "iki v Police, Keane J would not accept a delay of >>>nine<<< to 11\nminutes met the requirements of s 77(3). 11"
+        },
+        {
+          "text": "four",
+          "start_position": 17476,
+          "end_position": 17480,
+          "parsed_value": 4.0,
+          "context": " 12\n[30]\nIn the present case the delay is between >>>four<<< minutes and nine minutes depending on the records"
+        },
+        {
+          "text": "nine",
+          "start_position": 17493,
+          "end_position": 17497,
+          "parsed_value": 9.0,
+          "context": "resent case the delay is between four minutes and >>>nine<<< minutes depending on the records taken\nby the dif"
+        },
+        {
+          "text": "nine",
+          "start_position": 18173,
+          "end_position": 18177,
+          "parsed_value": 9.0,
+          "context": "\nwhich I have referred is the fact that here, the >>>nine<<< minute period is at the outer end of the potentia"
+        },
+        {
+          "text": "nine",
+          "start_position": 18272,
+          "end_position": 18276,
+          "parsed_value": 9.0,
+          "context": "ential time\nframe whereas in the other cases, the >>>nine<<< minute timeframe was either approximate or the st"
+        },
+        {
+          "text": "nine",
+          "start_position": 18380,
+          "end_position": 18384,
+          "parsed_value": 9.0,
+          "context": "of or\nsomewhere within a longer time frame. Here, >>>nine<<< minutes is the cut-off period.\n\nGill v Police, [2"
+        },
+        {
+          "text": "four",
+          "start_position": 18535,
+          "end_position": 18539,
+          "parsed_value": 4.0,
+          "context": "uters.\n7\n[32]\nI consider that a period of between >>>four<<< to nine minutes rests at the threshold of what is"
+        },
+        {
+          "text": "nine",
+          "start_position": 18543,
+          "end_position": 18547,
+          "parsed_value": 9.0,
+          "context": "\n[32]\nI consider that a period of between four to >>>nine<<< minutes rests at the threshold of what is accepta"
+        },
+        {
+          "text": "four",
+          "start_position": 19071,
+          "end_position": 19075,
+          "parsed_value": 4.0,
+          "context": " given by Constable Patel for why it took between >>>four<<< and nine minutes to provide\nMr Gill with the advi"
+        },
+        {
+          "text": "nine",
+          "start_position": 19080,
+          "end_position": 19084,
+          "parsed_value": 9.0,
+          "context": " Constable Patel for why it took between four and >>>nine<<< minutes to provide\nMr Gill with the advice regard"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Guivalu v R",
+    "year": 2023,
+    "citation": "[2023] NZCA 231",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Fitzgerald J (Cooper P, Moore J, Fitzgerald J)",
+    "counsel_prosecution": "R B Annandale and T A Needham; Crown Solicitor, Whangārei",
+    "counsel_defence": "A B Fairley and M A Heffernan; Thomson Wilson, Whangārei"
+  },
+  "charges_context": {
+    "nature_of_charges": "Sexual violation by rape",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Pre-trial appeal from District Court ruling admitting evidential interview. Court of Appeal granted leave and allowed appeal, excluding the evidence."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential video interview",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "no"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "right to silence",
+        "description": "Right to silence under NZBORA",
+        "quote": "Mr Guivalu's right to silence was accordingly undermined."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Important NZBORA right was breached, namely Mr Guivalu's right to silence."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The evidence was therefore improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "First, an important right was breached, namely Mr Guivalu's right to silence. As noted, there was a degree of deliberate manipulation of Mr Guivalu in getting him to participate in the interview.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "While not in bad faith, the breach of his right to silence was the result of manipulation directed at inducing his participation in the evidentiary interview.",
+      "note": "Court found manipulation but not bad faith. District Court had found it was not in bad faith."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "On the other hand, we do not see the evidence as being crucial to the Crown's case. It is questionable whether Mr Guivalu made any admissions in the interview, given that his nod in response to the statement that the text messages reflected a conversation between him and the complainant's brother-in-law is somewhat equivocal.",
+      "note": "Court found evidence not crucial and of questionable probative value."
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court of Appeal did not expressly weigh this factor, though District Court had taken it into account."
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "District Court found no alternative remedies available except exclusion, but Court of Appeal did not expressly engage with this factor."
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "District Court found this factor not engaged; Court of Appeal did not discuss it."
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "District Court found this factor not engaged; Court of Appeal did not discuss it."
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Vulnerability of the accused - no prior experience with police, seriousness of allegation",
+        "direction": "favours_exclusion",
+        "quote": "We take into account, however, that there is no suggestion Mr Guivalu has any particular experience in being interviewed by the police, or indeed any prior interactions with the police as a suspect. Given that, and the inherent seriousness of the allegation against him, Mr Guivalu was in a vulnerable position."
+      },
+      {
+        "description": "Other evidence (text messages and video images) admissible in any event",
+        "direction": "favours_exclusion",
+        "quote": "The text messages will be admissible at trial in any event, and the Crown will no doubt invite the jury to infer from their content an admission of guilt. As to Mr Guivalu's response when Detective Adamson showed him the video images, Ms Heffernan confirmed that it will not form part of the defence case that Mr Guivalu was not at the party that evening. Again, the video images will be in evidence in any event.",
+        "note": "This reduced the importance of the improperly obtained evidence."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant weight given to the breach of an important right through deliberate manipulation",
+      "quote": "First, an important right was breached, namely Mr Guivalu's right to silence. As noted, there was a degree of deliberate manipulation of Mr Guivalu in getting him to participate in the interview."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded: 'For these reasons, we conclude that exclusion of the evidence is proportionate to the impropriety involved.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Perry [2016] NZSC 102",
+        "case_name": "R v Perry",
+        "neutral_citation": "[2016] NZSC 102",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Perry v R [2015] NZCA 530",
+        "case_name": "Perry v R",
+        "neutral_citation": "[2015] NZCA 530",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Perry [2015] NZHC 1860",
+        "case_name": "R v Perry",
+        "neutral_citation": "[2015] NZHC 1860",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Wallace [2007] NZCA 265",
+        "case_name": "R v Wallace",
+        "neutral_citation": "[2007] NZCA 265",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Li v R [2022] NZCA 35, (2022) 13 HRNZ 139",
+        "case_name": "Li v R",
+        "neutral_citation": "[2022] NZCA 35",
+        "court": "NZCA",
+        "year": 2022
+      }
+    ],
+    "precedent_application": "The Court applied the principles from Perry v R (NZCA) regarding when a suspect has exercised the right to silence and when further questioning is legitimate. The Court noted divergence in Court of Appeal decisions on whether police may continue questioning after right to silence is exercised, but followed Perry v R as authoritative. The Court also applied Li v R regarding the need for voluntary submission to interrogative process and legitimate means of persuasion.",
+    "specific_reasoning": "The Court applied Perry v R's contextual approach to determining whether the right to silence was exercised, considering what was said, how it was understood, and the circumstances. The Court distinguished the case from the majority view in R v Perry (NZSC) where the suspect was 'in two minds', finding here that Mr Guivalu clearly intended to follow his lawyer's advice. The Court applied the principle from Perry v R (NZCA) that legitimacy of further questioning depends on voluntary submission and informed waiver, which was absent here."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential video interview / statements made by Mr Guivalu",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety - important right to silence breached through deliberate manipulation, evidence not crucial to Crown case, other evidence admissible in any event",
+        "quote": "The statements made by Mr Guivalu to Detective Adamson in the evidential interview conducted on 15 November 2021 are inadmissible against Mr Guivalu at trial."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved manipulation by police to secure participation in an evidential interview under the guise of merely 'informing' the accused of allegations, when the accused had exercised right to silence on lawyer's advice. The accused was vulnerable due to lack of prior police experience and seriousness of allegation. The Court found the accused's nods during interview to be equivocal and of questionable probative value.",
+    "reasoning_summary": "The Court of Appeal allowed the pre-trial appeal and excluded the evidential interview. The Court found Mr Guivalu had exercised his right to silence by conveying his lawyer's advice not to answer questions. Detective Adamson undermined this right through deliberate manipulation - telling Mr Guivalu the interview was merely to inform him of allegations, when she then proceeded to question him. While not in bad faith, this was improper. The Court found the evidence was not crucial to the Crown case, as text messages and video images would be admissible anyway, and Mr Guivalu's responses were equivocal. The breach of an important right through deliberate manipulation outweighed the value of the evidence, making exclusion proportionate."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "The Court of Appeal judgment is clear and comprehensive. The District Court had found the evidence improperly obtained but admissible; the Court of Appeal reversed on the s 30(2)(b) balancing exercise. Note that the Court of Appeal did not expressly engage with all s 30(3) factors that the District Court had considered (e.g., seriousness of offence), focusing instead on the key factors of right importance, nature of impropriety, and quality/importance of evidence.",
+    "processed_date": "2026-07-30T19:22:51.274585",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 2,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.81,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:22:51.275543",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1384,
+          "end_position": 1387,
+          "parsed_value": 1.0,
+          "context": "\n © Thomson Reuters.\n2\n[1]\nJosateki Guivalu faces >>>one<<< charge of sexual violation by rape. 1 He is to be"
+        },
+        {
+          "text": "one",
+          "start_position": 9202,
+          "end_position": 9205,
+          "parsed_value": 1.0,
+          "context": " It's not very clear,\nI know, but, here's another >>>one<<<, that might be a bit clearer.\nJG (Nods)\nKA Yeah?\n"
+        },
+        {
+          "text": "one",
+          "start_position": 9323,
+          "end_position": 9326,
+          "parsed_value": 1.0,
+          "context": "'m just gonna mark that um, A, and I'll mark that >>>one<<< B. (Indicates) That's just another\none of you sit"
+        },
+        {
+          "text": "one",
+          "start_position": 9362,
+          "end_position": 9365,
+          "parsed_value": 1.0,
+          "context": " mark that one B. (Indicates) That's just another\n>>>one<<< of you sitting down. Just same, same time but jus"
+        },
+        {
+          "text": "one",
+          "start_position": 9442,
+          "end_position": 9445,
+          "parsed_value": 1.0,
+          "context": "same, same time but just, yup. And I'll mark that >>>one<<< C. During\nthe (inaudible) um, investigation, I wa"
+        },
+        {
+          "text": "one",
+          "start_position": 10027,
+          "end_position": 10030,
+          "parsed_value": 1.0,
+          "context": "ld do to cause grief in a family.\nWe are close to >>>one<<< an, another and you went above me to commit such "
+        },
+        {
+          "text": "two",
+          "start_position": 12789,
+          "end_position": 12792,
+          "parsed_value": 2.0,
+          "context": "wn intended to rely on the interview at trial for >>>two<<< purposes: first, “to\nhighlight the interview” (wh"
+        },
+        {
+          "text": "four",
+          "start_position": 13389,
+          "end_position": 13393,
+          "parsed_value": 4.0,
+          "context": "because of the cumulative effect of the following >>>four<<< factors: 7\n“(a)\nthe right to silence (though it i"
+        },
+        {
+          "text": "four",
+          "start_position": 17247,
+          "end_position": 17251,
+          "parsed_value": 4.0,
+          "context": "t to the Crown case, and it will be\nrelied on for >>>four<<< purposes:\n\nGuivalu v R, [2023] NZCA 231 (2023)\n20"
+        },
+        {
+          "text": "one",
+          "start_position": 23088,
+          "end_position": 23091,
+          "parsed_value": 1.0,
+          "context": "y likely that he would have\nmade a firm decision, >>>one<<< way or the other, about a statement prior to talk"
+        },
+        {
+          "text": "two",
+          "start_position": 23226,
+          "end_position": 23229,
+          "parsed_value": 2.0,
+          "context": "the majority concluded that Mr Perry had been “in >>>two<<< minds” about whether he should\nmake a statement t"
+        },
+        {
+          "text": "four",
+          "start_position": 25601,
+          "end_position": 25605,
+          "parsed_value": 4.0,
+          "context": "ercising his\nright to silence. In response to the >>>four<<< instances where Detective Adamson asked Mr Guival"
+        },
+        {
+          "text": "two",
+          "start_position": 26372,
+          "end_position": 26375,
+          "parsed_value": 2.0,
+          "context": "here is nothing to suggest that Mr Guivalu was in >>>two<<< minds about making a statement,\nor that he had an"
+        },
+        {
+          "text": "one",
+          "start_position": 27893,
+          "end_position": 27896,
+          "parsed_value": 1.0,
+          "context": " provided the waiver is an informed\nand voluntary >>>one<<<.\n(c)\nIn determining whether there has been an inf"
+        },
+        {
+          "text": "one",
+          "start_position": 34729,
+          "end_position": 34732,
+          "parsed_value": 1.0,
+          "context": "nterview, Mr Guivalu knew that the allegation was >>>one<<< of rape.\n31\nAbove n 27, at [30] (footnote omitted"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

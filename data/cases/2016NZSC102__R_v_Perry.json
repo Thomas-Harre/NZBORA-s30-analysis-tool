@@ -1,0 +1,977 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Perry",
+    "year": 2016,
+    "citation": "[2016] NZSC 102",
+    "court": "NZSC",
+    "court_location": null,
+    "judge_name": "William Young J (for majority: William Young, Arnold, O'Regan JJ); Glazebrook J (dissent); Elias CJ (dissent)",
+    "counsel_prosecution": "J C Pike QC and P D Marshall for Appellant; Crown Law Office, Wellington for Appellant",
+    "counsel_defence": "R E Harrison QC, S G Bailey and E Huda for Respondent"
+  },
+  "charges_context": {
+    "nature_of_charges": "Assault with intent to rob and manslaughter",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "allowed",
+    "note": "High Court admitted evidence; Court of Appeal excluded evidence; Supreme Court (majority) allowed Crown appeal and admitted evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Two inculpatory statements made on 4 June 2014 and 6 June 2014, and a walk-through at crime scene on 6 June 2014",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay and in private before deciding whether to answer any questions",
+        "quote": "The right to legal counsel is fundamental in our criminal justice system. The breach of that right by the deliberate undermining of legal advice led to Mr Perry making statements that were against his interests"
+      },
+      {
+        "provision": "s 23(4)",
+        "description": "Right to refrain from making any statement",
+        "quote": "In context, Mr Perry's relaying of the advice he had been given, having already stopped the interview in order to obtain legal advice, was sufficient invocation of the right recognised by s 23(4) of the New Zealand Bill of Rights Act to refrain from making a statement."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Majority found impropriety but minor; dissents found serious breach of fundamental rights"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "the statement can be said to have been improperly obtained and accordingly, its admissibility turns on the application of s 30 of the Evidence Act 2006.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The right to legal counsel is fundamental in our criminal justice system. The breach of that right by the deliberate undermining of legal advice led to Mr Perry making statements that were against his interests",
+      "note": "Dissents emphasized fundamental importance; majority acknowledged importance but found intrusion less serious"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "Detective Inspector Fitzgerald's intervention was in breach of the important rights recognised in s 23 of the New Zealand Bill of Rights Act to refrain from making a statement and to obtain legal advice... Detective Inspector Fitzgerald's intervention was deliberately proffered to counter the legal advice Mr Perry had received.",
+      "note": "Majority: 'we are of the view that he ought not to have done so' but found it minor in context; Dissents: deliberate and calculated breach"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the evidence in question is highly cogent",
+      "note": "Majority emphasized cogency of evidence"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the charges faced by the respondent are serious",
+      "note": "Majority emphasized seriousness of charges"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no urgency which would justify the impropriety of the approach made by Detective Inspector Fitzgerald, or would have prevented providing another opportunity to Mr Perry to speak again to the lawyer before deciding to give a further statement.",
+      "note": "Elias CJ found lack of urgency favoured exclusion; majority did not expressly address"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Causative effect of impropriety - majority found limited causative effect; dissents found substantial causative effect",
+        "direction": "favours_admission",
+        "quote": "In these circumstances we see the impropriety as, at worst, a minor contributing cause of the respondent's decision to resume the interview."
+      },
+      {
+        "description": "Failure to record interactions in breach of Practice Note rule 5",
+        "direction": "favours_exclusion",
+        "quote": "This case shows that recording may be material not just to the accuracy of admissions which are attributed to a suspect but also as to how and why they came about... we consider that interactions between police officers and detainees which are closely connected to a statement which the suspect is, or is contemplating, making and which are likely to be material to what the suspect says or does should, where practicable, be recorded."
+      },
+      {
+        "description": "Context in which impropriety occurred - Detective Inspector may not have known suspect was detained; broad application of Practice Note rule 5",
+        "direction": "favours_admission",
+        "quote": "our conclusions as to impropriety rest on the assumption that the respondent was detained at the relevant times. It may well be that this is not what Detective Inspector Fitzgerald thought at the time. As well, in relation to the non-recording of the discussions, our conclusion proceeds on the basis of a reasonably broad application of r 5 of the Chief Justice's Practice Note."
+      },
+      {
+        "description": "Limited and low-key nature of Detective Inspector's remarks",
+        "direction": "favours_admission",
+        "quote": "the remarks made by the Detective Inspector were limited and, in a context in which he considered, accurately, on our assessment of the case, that the respondent was in two minds about making a statement."
+      },
+      {
+        "description": "Pressure felt by suspect arose from events of his own making",
+        "direction": "favours_admission",
+        "quote": "Such pressure arose out of events which were substantially of his making and we do not see it as having been significantly added to by the 'advice' that if he believed he was not involved, staying silent might not be his best option."
+      },
+      {
+        "description": "Incomplete and misleading nature of police advice regarding party liability",
+        "direction": "favours_exclusion",
+        "quote": "the Detective Inspector's advice was incomplete and misleading. This made the impropriety even more serious."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Minor impropriety with limited causative effect (majority); Serious impropriety (dissents)",
+      "quote": "In reaching it, we are primarily influenced by the limited causative effect of the impropriety (as just explained) and, in terms of its seriousness, the context in which it occurred."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "it would not serve the interests of an effective and credible system of justice to permit the resulting evidence to be admitted and that exclusion was proportionate to the impropriety.",
+      "note": "This quote is from the Court of Appeal decision which the majority reversed; the majority implicitly found that admission would serve effective and credible justice"
+    },
+    "note": "Majority found exclusion not proportionate given limited causative effect, context, cogency of evidence and seriousness of charges. Dissents found exclusion proportionate given fundamental nature of rights breached and deliberate undermining of legal advice."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Ormsby CA493/04, 8 April 2005",
+        "case_name": "R v Ormsby",
+        "neutral_citation": "CA493/04",
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Ministry of Transport v Noort [1992] 3 NZLR 260 (CA)",
+        "case_name": "Ministry of Transport v Noort",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Burlingham [1995] SCR 206",
+        "case_name": "R v Burlingham",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Sinclair [2010] 2 SCR 310",
+        "case_name": "R v Sinclair",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Edmondson 2005 SKCA 51",
+        "case_name": "R v Edmondson",
+        "neutral_citation": "2005 SKCA 51",
+        "court": "other_jurisdiction",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v I (LR) and T(E) [1993] 4 SCR 504",
+        "case_name": "R v I(LR) and T(E)",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Wichman [2015] NZSC 198",
+        "case_name": "R v Wichman",
+        "neutral_citation": "[2015] NZSC 198",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Kumar [2015] NZSC 124, [2016] 1 NZLR 204",
+        "case_name": "R v Kumar",
+        "neutral_citation": "[2015] NZSC 124",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Barrie v R [2012] NZCA 485, [2013] 1 NZLR 55",
+        "case_name": "Barrie v R",
+        "neutral_citation": "[2012] NZCA 485",
+        "court": "NZCA",
+        "year": 2012
+      }
+    ],
+    "precedent_application": "Court declined to resolve divergence in Court of Appeal authorities regarding continued questioning after assertion of right to silence, as this was not such a case. Court applied Chetty regarding recording requirements. Dissents applied Canadian authorities on undermining legal advice (Burlingham, Sinclair) and derivative evidence (I(LR) and T(E)).",
+    "specific_reasoning": "Majority distinguished case from Ormsby line of cases because issue was not continued questioning but police conduct in obtaining change of position regarding rights. Majority found impropriety minor in context. Dissents found police deliberately undermined legal advice in breach of fundamental rights, relying on broader conception of right to counsel from Noort and rejecting narrow Canadian approach in Sinclair."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "4 June 2014 statement",
+        "admissible": true,
+        "reason": "Majority found exclusion not proportionate to impropriety given limited causative effect, context, cogency of evidence and seriousness of charges",
+        "quote": "We conclude that the statement should be admitted. This accords with the view tentatively expressed by Mander J. In reaching it, we are primarily influenced by the limited causative effect of the impropriety (as just explained) and, in terms of its seriousness, the context in which it occurred."
+      },
+      {
+        "evidence_category": "6 June 2014 statement and walk-through",
+        "admissible": true,
+        "reason": "Majority found no basis for exclusion given 4 June statement admissible",
+        "quote": "The 4 June statement being admissible, there is no basis for excluding the 6 June statement and walk-through.",
+        "note": "Dissents would have excluded as substantially influenced by first statement under derivative evidence test"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Split 3-2 decision with detailed dissents. Case involved police giving advice contrary to legal advice received by suspect. Significant focus on failure to record key interactions. Majority and dissents differed fundamentally on whether suspect had asserted right to silence and on causative effect of impropriety. Court declined to resolve divergence in Ormsby line of cases.",
+    "reasoning_summary": "Majority (William Young, Arnold, O'Regan JJ): Evidence improperly obtained but impropriety minor with limited causative effect. Detective Inspector's remarks limited and low-key. Suspect in two minds before police intervention. Pressure arose from suspect's own actions. Context included uncertainty whether suspect detained and broad application of Practice Note. Cogent evidence and serious charges. Exclusion not proportionate. Glazebrook J (dissent): Suspect asserted right to silence. Police deliberately undermined legal advice in breach of fundamental rights. Advice incomplete and misleading regarding party liability. Detective Inspector's advice was substantial cause of statement. Exclusion proportionate. Elias CJ (dissent): Suspect invoked right to silence. Detective Inspector's intervention deliberately countered legal advice. Impropriety serious given fundamental nature of rights. No urgency justified approach. Exclusion proportionate."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Complex split decision with detailed majority and two dissenting judgments. All judges agreed evidence improperly obtained but differed on proportionality. Key differences on whether suspect asserted right to silence and causative effect of impropriety. Majority emphasized context and limited causative effect; dissents emphasized fundamental nature of rights breached and deliberate police conduct.",
+    "processed_date": "2026-07-30T15:00:49.401995",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.91,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:00:49.402344",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 408,
+          "end_position": 411,
+          "parsed_value": 2.0,
+          "context": "own against Court of Appeal (CA) ruling excluding >>>two<<< inculpatory statements and a\nfurther statement fo"
+        },
+        {
+          "text": "two",
+          "start_position": 528,
+          "end_position": 531,
+          "parsed_value": 2.0,
+          "context": "rough at crime scene, by P; P, Ms Lucas (‘L’) and >>>two<<< co-defendants were\ncharged with assault with inte"
+        },
+        {
+          "text": "two",
+          "start_position": 716,
+          "end_position": 719,
+          "parsed_value": 2.0,
+          "context": "ered; Crown alleged that L lured G to where P and >>>two<<< others were waiting to rob G of drugs and G drown"
+        },
+        {
+          "text": "two",
+          "start_position": 3850,
+          "end_position": 3853,
+          "parsed_value": 2.0,
+          "context": "ffered to counter lawyer’s\nadvice; this put P ‘in >>>two<<< minds’ about the limited legal advice he had rece"
+        },
+        {
+          "text": "two",
+          "start_position": 6019,
+          "end_position": 6022,
+          "parsed_value": 2.0,
+          "context": "“Toby” Lucas) to a\nplace where the respondent and >>>two<<< other men (the co-defendants) were waiting with a"
+        },
+        {
+          "text": "Two",
+          "start_position": 7640,
+          "end_position": 7643,
+          "parsed_value": 2.0,
+          "context": "hich broadly corresponds to the Crown's case.\n[3]\n>>>Two<<< days after the interview, 6 June, the respondent "
+        },
+        {
+          "text": "two",
+          "start_position": 7934,
+          "end_position": 7937,
+          "parsed_value": 2.0,
+          "context": "more detailed than, his 4 June statement.\n[4]\nThe >>>two<<< inculpatory statements and evidence as to the wal"
+        },
+        {
+          "text": "one",
+          "start_position": 8655,
+          "end_position": 8658,
+          "parsed_value": 1.0,
+          "context": " address of Ms Curtis. 4 There she, Ms Curtis and >>>one<<< of the co-\ndefendants put together a plan to inti"
+        },
+        {
+          "text": "four",
+          "start_position": 9552,
+          "end_position": 9556,
+          "parsed_value": 4.0,
+          "context": "ice and the respondent\n[6]\nOn 4 June at 12.35 pm, >>>four<<< police officers approached the respondent and Ms "
+        },
+        {
+          "text": "two",
+          "start_position": 9799,
+          "end_position": 9802,
+          "parsed_value": 2.0,
+          "context": "anied the respondent to the station and the other >>>two<<< accompanied Ms Curtis. The\nrespondent was told th"
+        },
+        {
+          "text": "one",
+          "start_position": 14520,
+          "end_position": 14523,
+          "parsed_value": 1.0,
+          "context": "sed] for\nmethamphetamine. That fact that you and [>>>one<<< of the co-defendants], who you said haven't seen."
+        },
+        {
+          "text": "one",
+          "start_position": 14758,
+          "end_position": 14761,
+          "parsed_value": 1.0,
+          "context": "ext messages to come through but I've already got >>>one<<<\ntext message.\nVP Mmm hmm.\nMV At around 4 am in th"
+        },
+        {
+          "text": "three",
+          "start_position": 17035,
+          "end_position": 17040,
+          "parsed_value": 3.0,
+          "context": "re\njust … say nothing” and that she told him that >>>three<<< or four times. He said that she had asked him if "
+        },
+        {
+          "text": "four",
+          "start_position": 17044,
+          "end_position": 17048,
+          "parsed_value": 4.0,
+          "context": " say nothing” and that she told him that three or >>>four<<< times. He said that she had asked him if he\nwante"
+        },
+        {
+          "text": "two",
+          "start_position": 21040,
+          "end_position": 21043,
+          "parsed_value": 2.0,
+          "context": "greed to speak\nto the Detective Inspector and the >>>two<<< of them walked away from Detective Carolan.\n[21]\n"
+        },
+        {
+          "text": "two",
+          "start_position": 23329,
+          "end_position": 23332,
+          "parsed_value": 2.0,
+          "context": "nce which addressed this point. 10\n[25]\nThere are >>>two<<< relevant passages from the cross-examination of t"
+        },
+        {
+          "text": "two",
+          "start_position": 23653,
+          "end_position": 23656,
+          "parsed_value": 2.0,
+          "context": "ke a statement,\nyes or no?\nA. Yes.\nQ. You were in >>>two<<< minds at that point weren't you?\nA. I was, yes.\nQ"
+        },
+        {
+          "text": "two",
+          "start_position": 25332,
+          "end_position": 25335,
+          "parsed_value": 2.0,
+          "context": "ation of the situation which was that you were in >>>two<<< minds, was the\nposition wasn't it?\nA. Correct.”\n["
+        },
+        {
+          "text": "two",
+          "start_position": 25684,
+          "end_position": 25687,
+          "parsed_value": 2.0,
+          "context": ", and the prosecutor said to you that you were in >>>two<<< minds at that point when the\ninterview stopped. Y"
+        },
+        {
+          "text": "two",
+          "start_position": 25821,
+          "end_position": 25824,
+          "parsed_value": 2.0,
+          "context": "ak to a lawyer. I just want to clarify,\nyou're in >>>two<<< minds before or after you spoke with your lawyer "
+        },
+        {
+          "text": "two",
+          "start_position": 25892,
+          "end_position": 25895,
+          "parsed_value": 2.0,
+          "context": "fter you spoke with your lawyer or when you're in >>>two<<< minds\nabout possibly continuing at what point?\nA."
+        },
+        {
+          "text": "two",
+          "start_position": 26018,
+          "end_position": 26021,
+          "parsed_value": 2.0,
+          "context": "r the, after the break or during the break I'm in >>>two<<< minds of what to do.\nQ. When you spoke to your la"
+        },
+        {
+          "text": "one",
+          "start_position": 26176,
+          "end_position": 26179,
+          "parsed_value": 1.0,
+          "context": "ell, no,\nshe's not happy. She offered to speak to >>>one<<< of the officers and you said that wasn't necessar"
+        },
+        {
+          "text": "two",
+          "start_position": 26581,
+          "end_position": 26584,
+          "parsed_value": 2.0,
+          "context": "o just to clarify again. When you say you were in >>>two<<< minds, at the point you spoke to your\nlawyer you "
+        },
+        {
+          "text": "two",
+          "start_position": 26742,
+          "end_position": 26745,
+          "parsed_value": 2.0,
+          "context": "ect, yes.\nQ. So were you then — did you become in >>>two<<< minds after talking to Detective Fitzgerald?\nA. C"
+        },
+        {
+          "text": "two",
+          "start_position": 27157,
+          "end_position": 27160,
+          "parsed_value": 2.0,
+          "context": " WL 4258900\n © Thomson Reuters.\n11\n[27]\nThere are >>>two<<< relevant passages in the transcript of the cross-"
+        },
+        {
+          "text": "one",
+          "start_position": 28975,
+          "end_position": 28978,
+          "parsed_value": 1.0,
+          "context": " if you\n— unless you knew he wasn't going to make >>>one<<< or wasn't keen to make one?\nA. No, I think it's t"
+        },
+        {
+          "text": "one",
+          "start_position": 29002,
+          "end_position": 29005,
+          "parsed_value": 1.0,
+          "context": "e wasn't going to make one or wasn't keen to make >>>one<<<?\nA. No, I think it's the other way. I wouldn't ha"
+        },
+        {
+          "text": "one",
+          "start_position": 29111,
+          "end_position": 29114,
+          "parsed_value": 1.0,
+          "context": "ouraged him if he had been determined\nnot to make >>>one<<<.\n…\nQ. Well, I do put it to you that you were very"
+        },
+        {
+          "text": "Two",
+          "start_position": 33240,
+          "end_position": 33243,
+          "parsed_value": 2.0,
+          "context": "The walk-through and supplementary statement\n[35]\n>>>Two<<< days later, on 6 June, the respondent went to the"
+        },
+        {
+          "text": "two",
+          "start_position": 33941,
+          "end_position": 33944,
+          "parsed_value": 2.0,
+          "context": "ce as to the point at which the respondent was in >>>two<<< minds as to whether to make a statement.\nWithout "
+        },
+        {
+          "text": "two",
+          "start_position": 37350,
+          "end_position": 37353,
+          "parsed_value": 2.0,
+          "context": "with the Detective Inspector that put Mr Perry in >>>two<<<\nminds about whether he was right to maintain his "
+        },
+        {
+          "text": "one",
+          "start_position": 40020,
+          "end_position": 40023,
+          "parsed_value": 1.0,
+          "context": "uch that his waiver of his\nrights was not a valid >>>one<<<.”\n[43]\nThe Court continued on to discuss the bala"
+        },
+        {
+          "text": "two",
+          "start_position": 42342,
+          "end_position": 42345,
+          "parsed_value": 2.0,
+          "context": "urt of Appeal's judgment proceeds on the basis of >>>two<<< key and inter-related findings: first that the\nre"
+        },
+        {
+          "text": "two",
+          "start_position": 42581,
+          "end_position": 42584,
+          "parsed_value": 2.0,
+          "context": "gerald's intervention which put the respondent in >>>two<<< minds about\nmaking a statement.\n[47]\nIn the High "
+        },
+        {
+          "text": "one",
+          "start_position": 43781,
+          "end_position": 43784,
+          "parsed_value": 1.0,
+          "context": "y likely that he would\nhave made a firm decision, >>>one<<< way or the other, about a statement prior to talk"
+        },
+        {
+          "text": "two",
+          "start_position": 44400,
+          "end_position": 44403,
+          "parsed_value": 2.0,
+          "context": "erald's initial belief that\nthe respondent was in >>>two<<< minds was based on what he had been told by Detec"
+        },
+        {
+          "text": "two",
+          "start_position": 45003,
+          "end_position": 45006,
+          "parsed_value": 2.0,
+          "context": "rted a wish to remain silent and was genuinely in >>>two<<< minds about whether or not to say anything\nfurthe"
+        },
+        {
+          "text": "two",
+          "start_position": 46336,
+          "end_position": 46339,
+          "parsed_value": 2.0,
+          "context": "lent might\nnot be his best option.\n[51]\nThere are >>>two<<< other relevant considerations which favour admiss"
+        },
+        {
+          "text": "two",
+          "start_position": 51208,
+          "end_position": 51211,
+          "parsed_value": 2.0,
+          "context": "ctive Inspector Fitzgerald,\nthe respondent was in >>>two<<< minds as to whether he should make a full stateme"
+        },
+        {
+          "text": "two",
+          "start_position": 53446,
+          "end_position": 53449,
+          "parsed_value": 2.0,
+          "context": "ssessment of the\ncase, that the respondent was in >>>two<<< minds about making a statement. Finally, the evid"
+        },
+        {
+          "text": "two",
+          "start_position": 55031,
+          "end_position": 55034,
+          "parsed_value": 2.0,
+          "context": "rectly after speaking with his lawyer, he was “in >>>two<<< minds” about making a statement to police,\nunless"
+        },
+        {
+          "text": "two",
+          "start_position": 56439,
+          "end_position": 56442,
+          "parsed_value": 2.0,
+          "context": " assert his right to silence?\n(d)\nWas Mr Perry in >>>two<<< minds and, if so, when and why?\n(e)\nShould Detect"
+        },
+        {
+          "text": "two",
+          "start_position": 61515,
+          "end_position": 61518,
+          "parsed_value": 2.0,
+          "context": "largely consistent as to what was said,\nexcept in >>>two<<< significant particulars. Mr Perry said that he co"
+        },
+        {
+          "text": "two",
+          "start_position": 67343,
+          "end_position": 67346,
+          "parsed_value": 2.0,
+          "context": "u know\nif there — there was a big gap between the >>>two<<<.\n\nR v Perry, [2016] NZSC 102 (2016)\n2016 WL 42589"
+        },
+        {
+          "text": "two",
+          "start_position": 73997,
+          "end_position": 74000,
+          "parsed_value": 2.0,
+          "context": "as anything said to suggest that Mr Perry was in\n“>>>two<<< minds” about the advice.\n[99]\nI agree with the ma"
+        },
+        {
+          "text": "two",
+          "start_position": 75049,
+          "end_position": 75052,
+          "parsed_value": 2.0,
+          "context": "hts Act 1990 (Bill\nof Rights). 62\nWas Mr Perry in >>>two<<< minds and, if so, when and why?\n[101]\nThe only ev"
+        },
+        {
+          "text": "two",
+          "start_position": 75194,
+          "end_position": 75197,
+          "parsed_value": 2.0,
+          "context": ", directly after speaking to his lawyer, to be in\n>>>two<<< minds as to whether or not he would make a statem"
+        },
+        {
+          "text": "two",
+          "start_position": 75641,
+          "end_position": 75644,
+          "parsed_value": 2.0,
+          "context": " in\nevidence that he understood Mr Perry to be in >>>two<<< minds after speaking with his lawyer. 63 He certa"
+        },
+        {
+          "text": "two",
+          "start_position": 75787,
+          "end_position": 75790,
+          "parsed_value": 2.0,
+          "context": "hat any police understanding that Mr Perry was in >>>two<<< minds\ncame from anything said by Mr Perry, as not"
+        },
+        {
+          "text": "two",
+          "start_position": 76091,
+          "end_position": 76094,
+          "parsed_value": 2.0,
+          "context": "nce at the pre-trial hearing on when he became in >>>two<<< minds may have been\ncontradictory. The Court of A"
+        },
+        {
+          "text": "two",
+          "start_position": 76254,
+          "end_position": 76257,
+          "parsed_value": 2.0,
+          "context": "evidence,\noperated on the basis that he became in >>>two<<< minds only after speaking with Detective Inspecto"
+        },
+        {
+          "text": "two",
+          "start_position": 76444,
+          "end_position": 76447,
+          "parsed_value": 2.0,
+          "context": "with the\nDetective Inspector that put Mr Perry in >>>two<<< minds about whether he was right to maintain his "
+        },
+        {
+          "text": "two",
+          "start_position": 76811,
+          "end_position": 76814,
+          "parsed_value": 2.0,
+          "context": "ith Detective Inspector Fitzgerald, he “became in >>>two<<< minds”. 66 It is true that Mander J also recites\n"
+        },
+        {
+          "text": "two",
+          "start_position": 77119,
+          "end_position": 77122,
+          "parsed_value": 2.0,
+          "context": "e Detective Inspector in evidence that he was in “>>>two<<< minds”. 67 In that same paragraph, however,\nMande"
+        },
+        {
+          "text": "two",
+          "start_position": 77445,
+          "end_position": 77448,
+          "parsed_value": 2.0,
+          "context": "Detective Inspector's advice that put Mr Perry in >>>two<<< minds. 69\n[104]\nIt is worth analysing Mr Perry's "
+        },
+        {
+          "text": "one",
+          "start_position": 78093,
+          "end_position": 78096,
+          "parsed_value": 1.0,
+          "context": " WL 4258900\n © Thomson Reuters.\n26\n[105]\nThere is >>>one<<< other relevant passage in examination-in-chief wh"
+        },
+        {
+          "text": "two",
+          "start_position": 78183,
+          "end_position": 78186,
+          "parsed_value": 2.0,
+          "context": "n-in-chief which suggests that Mr Perry became in\n>>>two<<< minds after speaking to Detective Inspector Fitzg"
+        },
+        {
+          "text": "two",
+          "start_position": 78634,
+          "end_position": 78637,
+          "parsed_value": 2.0,
+          "context": "ed with the proposition put to him that he was in >>>two<<< minds after speaking to\nthe lawyer and also agree"
+        },
+        {
+          "text": "two",
+          "start_position": 79111,
+          "end_position": 79114,
+          "parsed_value": 2.0,
+          "context": "least that he had not\nconveyed the fact he was in >>>two<<< minds to Detective Varnam, if indeed he was. Late"
+        },
+        {
+          "text": "two",
+          "start_position": 79700,
+          "end_position": 79703,
+          "parsed_value": 2.0,
+          "context": "ation of the situation which was that you were in >>>two<<< minds, was the\nposition wasn't it?\nA. Correct.”\n["
+        },
+        {
+          "text": "two",
+          "start_position": 79981,
+          "end_position": 79984,
+          "parsed_value": 2.0,
+          "context": "e chose to use”, suggests that\nMr Perry became in >>>two<<< minds after talking to the Detective Inspector an"
+        },
+        {
+          "text": "two",
+          "start_position": 80117,
+          "end_position": 80120,
+          "parsed_value": 2.0,
+          "context": "tion Mr Perry was asked to clarify when he was in >>>two<<< minds about possibly continuing\nwith an interview"
+        },
+        {
+          "text": "two",
+          "start_position": 80254,
+          "end_position": 80257,
+          "parsed_value": 2.0,
+          "context": "r the, after the break or during the break I'm in >>>two<<<\nminds of what to do”. Again this suggests that, a"
+        },
+        {
+          "text": "two",
+          "start_position": 80343,
+          "end_position": 80346,
+          "parsed_value": 2.0,
+          "context": "ggests that, as the courts below found, he was in >>>two<<< minds after\ntalking to the Detective Inspector ra"
+        },
+        {
+          "text": "two",
+          "start_position": 80421,
+          "end_position": 80424,
+          "parsed_value": 2.0,
+          "context": "he Detective Inspector rather than that he was in >>>two<<< minds when he spoke to Detective\nVarnam directly "
+        },
+        {
+          "text": "two",
+          "start_position": 81045,
+          "end_position": 81048,
+          "parsed_value": 2.0,
+          "context": "o just to clarify again. When you say you were in >>>two<<< minds, at the point you spoke to your\nlawyer you "
+        },
+        {
+          "text": "two",
+          "start_position": 81206,
+          "end_position": 81209,
+          "parsed_value": 2.0,
+          "context": "ect, yes.\nQ. So were you then — did you become in >>>two<<< minds after talking to Detective Fitzgerald?\nA. C"
+        },
+        {
+          "text": "two",
+          "start_position": 81326,
+          "end_position": 81329,
+          "parsed_value": 2.0,
+          "context": " is true that the clarification that he became in >>>two<<< minds after talking to Detective Inspector Fitzge"
+        },
+        {
+          "text": "two",
+          "start_position": 81589,
+          "end_position": 81592,
+          "parsed_value": 2.0,
+          "context": "onse to a leading question) that he had become in\n>>>two<<< minds after or during the break, which, in line w"
+        },
+        {
+          "text": "two",
+          "start_position": 81746,
+          "end_position": 81749,
+          "parsed_value": 2.0,
+          "context": "nd re-examination, did suggest that he was not in >>>two<<< minds directly after speaking to his lawyer but\nb"
+        },
+        {
+          "text": "two",
+          "start_position": 81808,
+          "end_position": 81811,
+          "parsed_value": 2.0,
+          "context": "rectly after speaking to his lawyer but\nbecame in >>>two<<< minds after the Detective Inspector's unsolicited"
+        },
+        {
+          "text": "two",
+          "start_position": 81924,
+          "end_position": 81927,
+          "parsed_value": 2.0,
+          "context": "]\nFurther, the reasons Mr Perry gave for being in >>>two<<< minds all relate to what the Detective Inspector\n"
+        },
+        {
+          "text": "two",
+          "start_position": 82385,
+          "end_position": 82388,
+          "parsed_value": 2.0,
+          "context": "2]\nIn addition, the evidence that Mr Perry was in >>>two<<< minds after speaking to his lawyer was in respons"
+        },
+        {
+          "text": "two",
+          "start_position": 82815,
+          "end_position": 82818,
+          "parsed_value": 2.0,
+          "context": "e prosecutor's question as meaning that he was in >>>two<<< minds directly after speaking with\nhis lawyer rat"
+        },
+        {
+          "text": "two",
+          "start_position": 82899,
+          "end_position": 82902,
+          "parsed_value": 2.0,
+          "context": "with\nhis lawyer rather than that he had become in >>>two<<< minds shortly afterwards during the break and aft"
+        },
+        {
+          "text": "two",
+          "start_position": 83143,
+          "end_position": 83146,
+          "parsed_value": 2.0,
+          "context": "ach the\ncase on the basis that Mr Perry became in >>>two<<< minds after the Detective Inspector spoke to him."
+        },
+        {
+          "text": "one",
+          "start_position": 83361,
+          "end_position": 83364,
+          "parsed_value": 1.0,
+          "context": "ective Varnam and that Detective Varnam (the only >>>one<<< present directly after Mr Perry had spoken\nto his"
+        },
+        {
+          "text": "two",
+          "start_position": 83479,
+          "end_position": 83482,
+          "parsed_value": 2.0,
+          "context": "o evidence either that he thought Mr Perry was in >>>two<<< minds at that point, or of\nanything said or done "
+        },
+        {
+          "text": "two",
+          "start_position": 83603,
+          "end_position": 83606,
+          "parsed_value": 2.0,
+          "context": "t that he was.\n[114]\nEven if Mr Perry had been in >>>two<<< minds immediately after speaking to his lawyer, h"
+        },
+        {
+          "text": "one",
+          "start_position": 87497,
+          "end_position": 87500,
+          "parsed_value": 1.0,
+          "context": " right of detained persons to consult a lawyer is >>>one<<< of a number of rights that are aimed at ensuring\n"
+        },
+        {
+          "text": "one",
+          "start_position": 88334,
+          "end_position": 88337,
+          "parsed_value": 1.0,
+          "context": "be left under a “veil of ignorance”. Knowledge of\n>>>one<<<'s rights and obligations under the law is crucial"
+        },
+        {
+          "text": "two",
+          "start_position": 93569,
+          "end_position": 93572,
+          "parsed_value": 2.0,
+          "context": " detainee had the right to remain silent 102 (and >>>two<<< three minute\ntelephone calls to the suspect's law"
+        },
+        {
+          "text": "three",
+          "start_position": 93573,
+          "end_position": 93578,
+          "parsed_value": 3.0,
+          "context": "ainee had the right to remain silent 102 (and two >>>three<<< minute\ntelephone calls to the suspect's lawyer we"
+        },
+        {
+          "text": "one",
+          "start_position": 101313,
+          "end_position": 101316,
+          "parsed_value": 1.0,
+          "context": "this could all fall on\nmy head and I could be the >>>one<<< on the chopping block.\nQ. And did you think about"
+        },
+        {
+          "text": "two",
+          "start_position": 103949,
+          "end_position": 103952,
+          "parsed_value": 2.0,
+          "context": ") was a major cause of Mr\nPerry first becoming in >>>two<<< minds as to whether to make a statement and later"
+        },
+        {
+          "text": "two",
+          "start_position": 106144,
+          "end_position": 106147,
+          "parsed_value": 2.0,
+          "context": "tion of the first\nstatement. 124 It was made only >>>two<<< days after the first statement and at the instanc"
+        },
+        {
+          "text": "one",
+          "start_position": 107102,
+          "end_position": 107105,
+          "parsed_value": 1.0,
+          "context": " wasn't it to do?\nA. Well I had already made that >>>one<<<, that second statement I made and I thought after"
+        },
+        {
+          "text": "two",
+          "start_position": 112332,
+          "end_position": 112335,
+          "parsed_value": 2.0,
+          "context": "r Fitzgerald's intervention that put Mr Perry in “>>>two<<< minds” about the advice he had received.\nThe effe"
+        },
+        {
+          "text": "two",
+          "start_position": 113608,
+          "end_position": 113611,
+          "parsed_value": 2.0,
+          "context": "nd, Ms Curtis. When approached by the police, the >>>two<<<\nwere leaving the District Court where Mr Perry ha"
+        },
+        {
+          "text": "two",
+          "start_position": 116614,
+          "end_position": 116617,
+          "parsed_value": 2.0,
+          "context": " the accounts given as to the\nconversation by the >>>two<<< men in the voir dire before Mander J, the account"
+        },
+        {
+          "text": "two",
+          "start_position": 120916,
+          "end_position": 120919,
+          "parsed_value": 2.0,
+          "context": "ath of Arran Gairns. He acknowledged\naccompanying >>>two<<< other men who had earlier been with him at Ms Cur"
+        },
+        {
+          "text": "two",
+          "start_position": 122353,
+          "end_position": 122356,
+          "parsed_value": 2.0,
+          "context": "tzgerald when he arranged the meeting between the >>>two<<<, after having\nobtained the impression that Ms Cur"
+        },
+        {
+          "text": "one",
+          "start_position": 123833,
+          "end_position": 123836,
+          "parsed_value": 1.0,
+          "context": "cit invocation. The matter has to be addressed as >>>one<<< of substance, as is consistent with a\ngenerous ap"
+        },
+        {
+          "text": "one",
+          "start_position": 135407,
+          "end_position": 135410,
+          "parsed_value": 1.0,
+          "context": "said in his examination-in-chief that the “number >>>one<<<” thing Mr Perry wanted\nto do before making any de"
+        },
+        {
+          "text": "one",
+          "start_position": 136964,
+          "end_position": 136967,
+          "parsed_value": 1.0,
+          "context": "or that.\n58\nSee above at [10]—[11].\n59\nI leave to >>>one<<< side whether the police would have been entitled "
+        },
+        {
+          "text": "two",
+          "start_position": 137458,
+          "end_position": 137461,
+          "parsed_value": 2.0,
+          "context": "meant to accept the proposition that he\nbecame in >>>two<<< minds after talking to the Detective Inspector.\n6"
+        },
+        {
+          "text": "four",
+          "start_position": 138290,
+          "end_position": 138294,
+          "parsed_value": 4.0,
+          "context": "ovided Mr Perry with a list of lawyers and called >>>four<<< lawyers\nnominated by Mr Perry who did not answer."
+        },
+        {
+          "text": "one",
+          "start_position": 143159,
+          "end_position": 143162,
+          "parsed_value": 1.0,
+          "context": "have reached counsel. Keep your mouth shut. Press >>>one<<< to repeat this message”: at [86] and [152].\n103\nA"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

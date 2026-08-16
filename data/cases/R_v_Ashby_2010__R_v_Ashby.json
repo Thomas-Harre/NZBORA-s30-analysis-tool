@@ -1,0 +1,748 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Ashby",
+    "year": 2010,
+    "citation": "DC Whangarei CRI-2006-088-3528, 17 February 2010",
+    "court": "NZDC",
+    "court_location": "Whangarei",
+    "judge_name": "Judge D J McDonald",
+    "counsel_prosecution": "G Winter and A Patterson for the Crown; M B Smith, Crown Solicitor, Whangarei",
+    "counsel_defence": "A Fairley for Accused Ashby; Duff for Accused Dixon on October and December 2008; Lawrie for Accused Dixon on 9 July 2009; B J Hart, Auckland; Thomson Wilson, Whangarei"
+  },
+  "charges_context": {
+    "nature_of_charges": "Dixon: three charges of cultivating cannabis at three different houses; Ashby: one charge of being an accessory after the fact",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility hearing"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence from searches (cannabis plants, hydroponic equipment, documents, cellphones, gumboots with cannabis remnants); oral admissions",
+    "evidence_categories": [
+      "drugs_physical",
+      "documentary",
+      "digital_electronic",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - search of Dixon's vehicle without statutory authority",
+        "quote": "I find that the police had no statutory authority for conducting a warrantless search of Mr Dixon's vehicle. The evidence obtained as a consequence of that initial search was therefore obtained improperly"
+      },
+      {
+        "provision": "s 23(1)(a)",
+        "description": "Right to be informed of reason for arrest or detention - challenged but found complied with",
+        "quote": "Section 23(1)(a) of the New Zealand Bill of Rights Act which states that everyone who is arrested or detained 'shall be informed at the time of the arrest or detention of the reason for it.'"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found NZBORA engaged in relation to searches and detention, particularly s 21 regarding unreasonable search and seizure"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I find that the police had no statutory authority for conducting a warrantless search of Mr Dixon's vehicle. The evidence obtained as a consequence of that initial search was therefore obtained improperly; s 30(2)(a) of the Evidence Act.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "As the Court noted in Moreton there are privacy interests associated with motor vehicles, although they are less than associated with residential premises. The level of privacy interests in this particular motor vehicle are moderate to relatively low.",
+      "note": "Court found privacy interests in vehicle moderate to relatively low, and noted evidence would have been inevitably discovered"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "The search of the vehicle was conducted without statutory authorisation but did not exhibit signs of deliberateness, recklessness, or bad faith. It was an error of judgment. This was a developing investigation.",
+      "note": "Court characterized as error of judgment in developing investigation, not deliberate or reckless"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence is important to the overall Crown case. What is of particular importance was a magazine found in a foot well of the car which had a name of Ngamarino Ashby, 32 Paranui Valley Road. The silver cellphone, the contents of which was searched the following day, showed text messages that had been received and sent which indicated involvement in the cultivation of cannabis at another address. It is one strand of circumstantial evidence linking Dixon to 32 Paranui Valley Road.",
+      "note": "Evidence described as important to overall Crown case, linking accused to other properties"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The accused is facing a moderately serious charge of cultivation of cannabis, in category three in Terewi (supra).",
+      "note": "Court characterized as moderately serious, category three cultivation"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "As was found in Campen it would have been open for the police to have obtained a search warrant for the vehicle, which they ultimately did the following day.",
+      "note": "Court noted warrant could have been obtained, and was obtained the following day"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "There are no alternative remedies available.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The accused, Mr Dixon, had already been placed under arrest so there can be no suggestion that a search was necessary to avoid danger.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no particular urgency in carrying out a search that day back at 109 Otaika Road.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Inevitable discovery - police obtained warrant next day and conducted more detailed search",
+        "direction": "favours_admission",
+        "quote": "The following day, as I have said, the police did obtain a search warrant and under the warrant conducted a more detailed search of the vehicle. Discovery of the evidence that had been located the day before in the vehicle was inevitable."
+      },
+      {
+        "description": "Police did not take shortcuts",
+        "direction": "favours_admission",
+        "quote": "I bear in mind what was said in Campen at paragraph [60]. I do not consider that the police here took shortcuts. The impropriety was addressed the following day when Constable Barrell sought and obtained a search warrant for the car to carry out a more thorough search now it was back at the Whangarei Police Station."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded with proportionality determination but did not expressly invoke the two limbs of s 30(2)(b)"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Moran 1",
+        "case_name": "R v Moran",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      },
+      {
+        "verbatim": "Mortensen v Police 2",
+        "case_name": "Mortensen v Police",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      },
+      {
+        "verbatim": "R v Bradley 3",
+        "case_name": "R v Bradley",
+        "neutral_citation": "(1997) 15 CRNZ 363",
+        "court": "unknown",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Gurnick 4",
+        "case_name": "R v Gurnick",
+        "neutral_citation": "(1999) 16 CRNZ 513",
+        "court": "unknown",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v T & Ors 5 alt cit R v HVT",
+        "case_name": "R v HVT",
+        "neutral_citation": "[2008] NZCA 99",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Fraser 7",
+        "case_name": "R v Fraser",
+        "neutral_citation": "[2005] 2 NZLR 109",
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Soma 8",
+        "case_name": "R v Soma",
+        "neutral_citation": "(2004) 21 CRNZ 23",
+        "court": "unknown",
+        "year": 2004
+      },
+      {
+        "verbatim": "Ngan v R 9",
+        "case_name": "Ngan v R",
+        "neutral_citation": "2007 NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Williams 10",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] 3 NZLR 207",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Kissling 11",
+        "case_name": "R v Kissling",
+        "neutral_citation": "[2008] NZCA 559",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Delbridge 12",
+        "case_name": "Delbridge",
+        "neutral_citation": "[2009] NZCA 301",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Terewi 13",
+        "case_name": "R v Terewi",
+        "neutral_citation": "[1999] 3 NZLR 62 (CA)",
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "Police v Anderson 14",
+        "case_name": "Police v Anderson",
+        "neutral_citation": "[1972] NZLR 233 (CA)",
+        "court": "NZCA",
+        "year": 1972
+      },
+      {
+        "verbatim": "R v Moreton 15",
+        "case_name": "R v Moreton",
+        "neutral_citation": "[2009] NZCA 121",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Campen 16",
+        "case_name": "R v Campen",
+        "neutral_citation": "(HC, Auckland, CRI-2007-004-18646, 7 April 2009, Lang J)",
+        "court": "NZHC",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Ruakawa 17",
+        "case_name": "R v Ruakawa",
+        "neutral_citation": "(CA 233/02,258.02, 16 October 2002)",
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Maihi 18",
+        "case_name": "R v Maihi",
+        "neutral_citation": "(2002) 19 CRNZ 453",
+        "court": "unknown",
+        "year": 2002
+      },
+      {
+        "verbatim": "Wi v R 19",
+        "case_name": "Wi v R",
+        "neutral_citation": "[2009] NZSC 121",
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Hawea 21",
+        "case_name": "R v Hawea",
+        "neutral_citation": "[2009] NZCA 127",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Patten 22",
+        "case_name": "R v Patten",
+        "neutral_citation": "(HC, Auckland, CRI-2006-004-3200, 8 April 2008)",
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Cameron 23",
+        "case_name": "R v Cameron",
+        "neutral_citation": "[2009] NZCA 87",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v R 24",
+        "case_name": "R v R",
+        "neutral_citation": "(2003) 20 CRNZ 327 (CA)",
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "Plumb v New Zealand Police 25",
+        "case_name": "Plumb v New Zealand Police",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      },
+      {
+        "verbatim": "R v Horsfall 26",
+        "case_name": "R v Horsfall",
+        "neutral_citation": "[1981] 1 NZLR 116 (CA)",
+        "court": "NZCA",
+        "year": 1981
+      },
+      {
+        "verbatim": "R v Hennessey 27",
+        "case_name": "R v Hennessey",
+        "neutral_citation": "[2009] NZCA 363",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Weaver & Hammon 28",
+        "case_name": "R v Weaver & Hammon",
+        "neutral_citation": "[1956] NZLR 590",
+        "court": "unknown",
+        "year": 1956
+      },
+      {
+        "verbatim": "R v Hartley 29",
+        "case_name": "R v Hartley",
+        "neutral_citation": "[1978] 2 NZLR 199 (CA)",
+        "court": "NZCA",
+        "year": 1978
+      },
+      {
+        "verbatim": "R v Bucknall & Nathan 31",
+        "case_name": "R v Bucknall & Nathan",
+        "neutral_citation": "(CA 248/01, 251/01, 18 December 2001)",
+        "court": "NZCA",
+        "year": 2001
+      }
+    ],
+    "precedent_application": "Court applied Williams guidelines for search warrant applications, Bradley and Fraser on implied licence doctrine, Moreton and Campen on vehicle searches, Hawea on confessional statements framework, and Bucknall & Nathan on breaches of Judges' Rules",
+    "specific_reasoning": "Court found Williams guidelines were not strictly followed but were 'wise words' not prescriptive rules. Applied Bradley's 'trained instincts' reasoning to justify removal of paper from vent. Distinguished Maihi on tainted evidence, finding no real and substantial connection between trespass in garage and subsequent lawful search. Applied Bucknall & Nathan to admit statements despite Rule 9 breach where breach not flagrant or deliberate and circumstances were fast-moving."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from search of 109 Otaika Road",
+        "admissible": true,
+        "reason": "Search lawful - Constable Te Puni acting within implied licence; removal of paper from vent not a search or if search, not unreasonable; warrant validly issued",
+        "quote": "I find that Constable Te Puni was on the property pursuant to the implied licence that he had. The removal of the paper from the vent was not a search... I find that the warrant for 109 Otaika Road was validly issued."
+      },
+      {
+        "evidence_category": "Evidence from search of Dixon's vehicle",
+        "admissible": true,
+        "reason": "Search unlawful but admitted under s 30 balancing - impropriety not deliberate, evidence important, inevitable discovery, offence serious",
+        "quote": "I find that the police had no statutory authority for conducting a warrantless search of Mr Dixon's vehicle. The evidence obtained as a consequence of that initial search was therefore obtained improperly; s 30(2)(a) of the Evidence Act. I find that the evidence is admissible pursuant to the balancing exercise to be conducted under s 30 of the Evidence Act... I consider that the exclusion of the evidence would be disproportionate to the impropriety: s 30(2)(b) of the Evidence Act."
+      },
+      {
+        "evidence_category": "Evidence from search of Dixon's person",
+        "admissible": true,
+        "reason": "Search lawful pursuant to arrest",
+        "quote": "Mr Duff accepted that the search of Mr Dixon's person by Constable Te Puni would be lawful if the search of the Otaika Road property is found to be lawful. I have done so."
+      },
+      {
+        "evidence_category": "Evidence from search of 32 Paranui Valley Road",
+        "admissible": true,
+        "reason": "Warrant validly issued - sufficient information to meet s 198 threshold",
+        "quote": "I rule the application meets the threshold under s 198 of the Summary Proceedings Act... I rule that the warrant was validly issued. The search of 32 Paranui Valley Road was pursuant to a valid search warrant. The evidence obtained as a result of that search is admissible."
+      },
+      {
+        "evidence_category": "Evidence from search of 109A King Street",
+        "admissible": true,
+        "reason": "Entry to garage was trespass but no material connection to subsequent lawful search under s 18(2) Misuse of Drugs Act; alternatively admitted under s 30 balancing",
+        "quote": "I am of the view that the unlawful entry into the garage did not taint the invocation of the powers under s 18(2) of the Misuse of Drugs Act by Constable Te Puni... I therefore find that there was no connection between the breach and the obtaining of the evidence following the invoking of s 18(2)."
+      },
+      {
+        "evidence_category": "Envelope addressed to 'Ashby' found at 109 Otaika Road",
+        "admissible": false,
+        "reason": "Excluded under s 8 - probative value outweighed by unfair prejudice where first name unknown and could be addressed to accused's wife",
+        "quote": "I rule that without knowing for certain who the envelope was addressed to allow this evidence to come before a jury would run the risk of unfairly prejudicing the proceedings against the accused... I rule that Constable Te Puni's evidence concerning the envelope is inadmissible."
+      },
+      {
+        "evidence_category": "Oral admissions by Ashby to Constable Te Puni at 109A King Street",
+        "admissible": true,
+        "reason": "No oppression under s 29; not reliability issue under s 28 but credibility for jury; breach of Judges' Rule 9 but not flagrant or deliberate, fast-moving situation, admitted under s 30",
+        "quote": "I rule that Constable Te Puni's evidence of the accused's admissions should be admitted. I do not consider that exclusion of the evidence would be a proportionate response to the 'impropriety in this case', or that the breach of Rule 9 was so unfair to the accused that the statements should be excluded."
+      },
+      {
+        "evidence_category": "Gumboots, socks and cannabis remnants",
+        "admissible": true,
+        "reason": "Relevant under s 7, probative value not outweighed by prejudice under s 8; credibility issue for jury",
+        "quote": "The evidence is relevant, s 7... I do not consider that the prejudicial effect of such evidence outweighs its probative value... This is a matter not of admissibility, but of credibility. Credibility is for the jury... I rule that this evidence is admissible."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Multiple properties searched in sequence with evidence from earlier searches informing later warrant applications; inevitable discovery doctrine applied where warrant obtained day after unlawful search; distinction between trespass and search; application of Judges' Rules to pre-Evidence Act 2006 conduct; detailed analysis of implied licence doctrine including entry to garage",
+    "reasoning_summary": "Court conducted extensive analysis of multiple searches across three properties. Found most searches lawful but admitted evidence from one unlawful vehicle search under s 30 balancing, emphasizing error of judgment rather than deliberate misconduct, importance of evidence, seriousness of offending, and inevitable discovery. Excluded one piece of evidence (envelope) under s 8 due to unfair prejudice. Admitted oral admissions despite breach of Judges' Rule 9, finding breach not flagrant in fast-moving circumstances and matter ultimately one of credibility for jury. Court emphasized that Williams guidelines are best practice not prescriptive rules, and that courts should not engage in 'nit-picking exercises' in reviewing warrant applications."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_2b_balance.weight_given_to_impropriety",
+      "s30_2b_balance.effective_credible_justice"
+    ],
+    "reviewer_notes": "Court conducted s 30 balancing for vehicle search but did not expressly invoke the two limbs of s 30(2)(b) - weight given to impropriety and need for effective and credible system of justice. The proportionality determination is clear but the specific limbs were not explicitly addressed. Court also applied pre-Evidence Act law (Judges' Rules) to 2006 conduct while purporting to apply Evidence Act 2006 framework, creating some analytical complexity. Multiple accused with different challenges to different evidence.",
+    "processed_date": "2026-07-30T12:10:14.824660",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.91,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[0].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[1].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[2].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[3].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[6].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[16].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[22].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[25].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Whangarei CRI-2006-088-3528, 17 February 2010'"
+    ],
+    "quality_score": 0.75,
+    "validation_date": "2026-07-30T12:10:14.825128",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 1257,
+          "end_position": 1262,
+          "parsed_value": 3.0,
+          "context": "McDonald\nIndictment\n[1]\nThe accused, Dixon, faces >>>three<<< charges of cultivating cannabis at three differen"
+        },
+        {
+          "text": "three",
+          "start_position": 1298,
+          "end_position": 1303,
+          "parsed_value": 3.0,
+          "context": "n, faces three charges of cultivating cannabis at >>>three<<< different houses in Whangarei;\nnamely 109 Otaika "
+        },
+        {
+          "text": "one",
+          "start_position": 1434,
+          "end_position": 1437,
+          "parsed_value": 1.0,
+          "context": "d 109A King Street.\n[2]\nThe accused, Ashby, faces >>>one<<< charge of being an accessory after the fact in re"
+        },
+        {
+          "text": "two",
+          "start_position": 3513,
+          "end_position": 3516,
+          "parsed_value": 2.0,
+          "context": "ni decided to go to the address. His reasons were >>>two<<<-fold; to see if\nanyone lived there and was at hom"
+        },
+        {
+          "text": "two",
+          "start_position": 4830,
+          "end_position": 4833,
+          "parsed_value": 2.0,
+          "context": "able Te Puni did smell cannabis, both when he was >>>two<<< to three steps from his car, and\nonce he had remo"
+        },
+        {
+          "text": "three",
+          "start_position": 4837,
+          "end_position": 4842,
+          "parsed_value": 3.0,
+          "context": " Puni did smell cannabis, both when he was two to >>>three<<< steps from his car, and\nonce he had removed the p"
+        },
+        {
+          "text": "one",
+          "start_position": 5307,
+          "end_position": 5310,
+          "parsed_value": 1.0,
+          "context": "knew from the information he had received that no >>>one<<< was living at the address. He\nhad no intention of"
+        },
+        {
+          "text": "one",
+          "start_position": 9713,
+          "end_position": 9716,
+          "parsed_value": 1.0,
+          "context": "\nAs I have already accepted, the logical way once >>>one<<< drives up the driveway is to the flat area at the"
+        },
+        {
+          "text": "three",
+          "start_position": 11715,
+          "end_position": 11720,
+          "parsed_value": 3.0,
+          "context": "1]\nIn Bradley (supra) while searching a house for >>>three<<< suspects, police officers noticed a flap of linol"
+        },
+        {
+          "text": "three",
+          "start_position": 14706,
+          "end_position": 14711,
+          "parsed_value": 3.0,
+          "context": "oad. This was an\nelevated position from which the >>>three<<< police officers could see 109 Otaika Road and the"
+        },
+        {
+          "text": "one",
+          "start_position": 15720,
+          "end_position": 15723,
+          "parsed_value": 1.0,
+          "context": "und growing in most of the rooms\nin the house. No >>>one<<< appeared to live there, there was no food or bedd"
+        },
+        {
+          "text": "one",
+          "start_position": 17636,
+          "end_position": 17639,
+          "parsed_value": 1.0,
+          "context": " address. On arrival I knocked on the door\nand no >>>one<<< answered. I could immediately smell the aroma of "
+        },
+        {
+          "text": "five",
+          "start_position": 18094,
+          "end_position": 18098,
+          "parsed_value": 5.0,
+          "context": "e paper\nand smelt the aroma of cannabis.\n5.\nIn my >>>five<<< years of policing, I have attended numerous drug "
+        },
+        {
+          "text": "one",
+          "start_position": 23989,
+          "end_position": 23992,
+          "parsed_value": 1.0,
+          "context": "th this\ninformant and so presumably could not say >>>one<<< way or another how reliable he thought that infor"
+        },
+        {
+          "text": "one",
+          "start_position": 25105,
+          "end_position": 25108,
+          "parsed_value": 1.0,
+          "context": "rily would have a high expectation\nof privacy, no >>>one<<< was in fact residing at the property at the time "
+        },
+        {
+          "text": "seven",
+          "start_position": 26087,
+          "end_position": 26092,
+          "parsed_value": 7.0,
+          "context": "tivation of cannabis carries a maximum penalty of >>>seven<<< years. Diverting\nelectricity pursuant to s 271 of"
+        },
+        {
+          "text": "five",
+          "start_position": 26179,
+          "end_position": 26183,
+          "parsed_value": 5.0,
+          "context": "t to s 271 of the Crimes Act carries a penalty of >>>five<<< years. On the basis of R v\nTerewi 13 this offendi"
+        },
+        {
+          "text": "four",
+          "start_position": 26426,
+          "end_position": 26430,
+          "parsed_value": 4.0,
+          "context": "rganisation. The starting point will generally be >>>four<<< years or more.”\n\nR v Ashby, DC Whangarei CRI-2006"
+        },
+        {
+          "text": "three",
+          "start_position": 26611,
+          "end_position": 26616,
+          "parsed_value": 3.0,
+          "context": "4])\n[46]\nThere was some urgency as can be seen by >>>three<<< police officers taking up a static observation po"
+        },
+        {
+          "text": "one",
+          "start_position": 27649,
+          "end_position": 27652,
+          "parsed_value": 1.0,
+          "context": "nto the driveway and come partly up it. There\nwas >>>one<<< person in the vehicle as there had been earlier. "
+        },
+        {
+          "text": "three",
+          "start_position": 28927,
+          "end_position": 28932,
+          "parsed_value": 3.0,
+          "context": "n the boot of the vehicle Constable Barrell found >>>three<<< unopened boxes of New\nLife Technology's Root Repa"
+        },
+        {
+          "text": "one",
+          "start_position": 34270,
+          "end_position": 34273,
+          "parsed_value": 1.0,
+          "context": "dence Act is\nthat where a challenge is mounted by >>>one<<< party to the evidence to be called by another, th"
+        },
+        {
+          "text": "one",
+          "start_position": 39035,
+          "end_position": 39038,
+          "parsed_value": 1.0,
+          "context": "cultivation of cannabis at another address. It\nis >>>one<<< strand of circumstantial evidence linking Dixon t"
+        },
+        {
+          "text": "three",
+          "start_position": 39235,
+          "end_position": 39240,
+          "parsed_value": 3.0,
+          "context": "us charge of cultivation of cannabis, in category >>>three<<< in Terewi\n(supra).\n\nR v Ashby, DC Whangarei CRI-2"
+        },
+        {
+          "text": "three",
+          "start_position": 41138,
+          "end_position": 41143,
+          "parsed_value": 3.0,
+          "context": "the address to which\nMr Dixon said “approximately >>>three<<< weeks”. He then added that there was no one else "
+        },
+        {
+          "text": "one",
+          "start_position": 41184,
+          "end_position": 41187,
+          "parsed_value": 1.0,
+          "context": "ely three weeks”. He then added that there was no >>>one<<< else involved in the\ngrowing of the cannabis that"
+        },
+        {
+          "text": "one",
+          "start_position": 41785,
+          "end_position": 41788,
+          "parsed_value": 1.0,
+          "context": "has not been pursued at all, I make no ruling. If >>>one<<< is required I will hear from counsel further.\nNar"
+        },
+        {
+          "text": "one",
+          "start_position": 42179,
+          "end_position": 42182,
+          "parsed_value": 1.0,
+          "context": "0 WL 2199060\n © Thomson Reuters.\n15\nwas more than >>>one<<< house involved in the cannabis growing operation."
+        },
+        {
+          "text": "one",
+          "start_position": 47460,
+          "end_position": 47463,
+          "parsed_value": 1.0,
+          "context": "es, Police have ascertained\nthat the property was >>>one<<< of three that this Defendant is using for cultiva"
+        },
+        {
+          "text": "three",
+          "start_position": 47467,
+          "end_position": 47472,
+          "parsed_value": 3.0,
+          "context": "ice have ascertained\nthat the property was one of >>>three<<< that this Defendant is using for cultivating\nCann"
+        },
+        {
+          "text": "two",
+          "start_position": 50993,
+          "end_position": 50996,
+          "parsed_value": 2.0,
+          "context": "address as well.\n[92]\nThere are links between the >>>two<<< properties. The arrest of Mr Dixon led to that ev"
+        },
+        {
+          "text": "two",
+          "start_position": 51938,
+          "end_position": 51941,
+          "parsed_value": 2.0,
+          "context": " A clear similarity that was\nobserved between the >>>two<<< properties; blacked out windows, people coming an"
+        },
+        {
+          "text": "two",
+          "start_position": 53804,
+          "end_position": 53807,
+          "parsed_value": 2.0,
+          "context": "e house at the rear up a\nlong metal driveway. The >>>two<<< persons at 109 King Street provided information t"
+        },
+        {
+          "text": "two",
+          "start_position": 55010,
+          "end_position": 55013,
+          "parsed_value": 2.0,
+          "context": "movement by the sliding door at the bottom of the >>>two<<< storey house and a person\nappeared who had gumboo"
+        },
+        {
+          "text": "one",
+          "start_position": 55503,
+          "end_position": 55506,
+          "parsed_value": 1.0,
+          "context": "suse of Drugs Act and entered the house.\n[102]\nNo >>>one<<< was inside. The hydroponic cannabis cultivation s"
+        },
+        {
+          "text": "One",
+          "start_position": 55930,
+          "end_position": 55933,
+          "parsed_value": 1.0,
+          "context": "Mr Dixon was found by\nthe police on State Highway >>>One<<< Hikurangi sitting in his car. He was soaking wet."
+        },
+        {
+          "text": "three",
+          "start_position": 61286,
+          "end_position": 61291,
+          "parsed_value": 3.0,
+          "context": " the offence\n[116]\nMr Dixon has been charged with >>>three<<< counts of cultivating cannabis; in respect of thr"
+        },
+        {
+          "text": "three",
+          "start_position": 61338,
+          "end_position": 61343,
+          "parsed_value": 3.0,
+          "context": "ree counts of cultivating cannabis; in respect of >>>three<<< different houses.\nIf he is convicted of all three"
+        },
+        {
+          "text": "three",
+          "start_position": 61388,
+          "end_position": 61393,
+          "parsed_value": 3.0,
+          "context": "three different houses.\nIf he is convicted of all >>>three<<< then a cumulative sentence in excess and well in "
+        },
+        {
+          "text": "four",
+          "start_position": 61453,
+          "end_position": 61457,
+          "parsed_value": 4.0,
+          "context": "mulative sentence in excess and well in excess of >>>four<<< years is\nhighly likely, if not inevitable.\n(e)\nOt"
+        },
+        {
+          "text": "one",
+          "start_position": 64425,
+          "end_position": 64428,
+          "parsed_value": 1.0,
+          "context": "elevant. The threshold imposed by s 7(3) is a low >>>one<<<. I\nfind that the evidence of the envelope is rele"
+        },
+        {
+          "text": "three",
+          "start_position": 68206,
+          "end_position": 68211,
+          "parsed_value": 3.0,
+          "context": "d:\n“In our view, the legislative scheme reveals a >>>three<<< tier approach to confessional statements:\n(a)\nAt "
+        },
+        {
+          "text": "one",
+          "start_position": 70481,
+          "end_position": 70484,
+          "parsed_value": 1.0,
+          "context": "h\nthe confessional statement was obtained becomes >>>one<<< of the number of balancing\nfactors set out in s 3"
+        },
+        {
+          "text": "one",
+          "start_position": 72055,
+          "end_position": 72058,
+          "parsed_value": 1.0,
+          "context": "d the defendant himself “a dickhead”\non more than >>>one<<< occasion. He told the accused that he did not bel"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Panapa v R",
+    "year": 2015,
+    "citation": "[2015] NZCA 18",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Venning J (Cooper J, Andrews J)",
+    "counsel_prosecution": "S K Barr; Crown Law Office, Wellington",
+    "counsel_defence": "I M Brookie"
+  },
+  "charges_context": {
+    "nature_of_charges": "Aggravated burglary",
+    "offence_categories": [
+      "property",
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal against District Court pre-trial ruling that interview statement was admissible"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Video recorded police interview containing admissions",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "Section 23(1)(b) of the New Zealand Bill of Rights Act 1990 (Bill of Rights Act) provides that everyone who is arrested or detained shall have the right to consult and instruct a lawyer without delay and to be informed of that right."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Mr Panapa did not waive his right to counsel. At the outset he made it clear that he wanted to speak to his lawyer. The Detective was obliged to facilitate that request rather than ignore it."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "We conclude the evidence was improperly obtained due to a breach of s 23(1)(b) of the Bill of Rights Act and that Mr Panapa did not waive his right to silence.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "As noted, the right breached, the right to counsel is a fundamental right... We consider the fundamental importance of the right breached and that the Detective Constable's breach was deliberate and compounded by aspects of the interview, all support exclusion.",
+      "note": "Court repeatedly emphasized the fundamental nature of the rights to counsel and silence"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "Judge Winter rejected the defence submission that the Detective Constable's conduct was malicious. He considered the Detective Constable to have been careless and '[keen] to have Mr Panapa tell him about the events'. To that extent his actions were deliberate. It was not in bad faith. However, whatever the Detective Constable's motivation, he deliberately ignored Mr Panapa's clear request to speak to a lawyer. It was not carelessness. He insisted on carrying on the interview. In doing so he deliberately overrode Mr Panapa's rights.",
+      "note": "Court rejected District Court's characterization of carelessness, finding the breach was deliberate though not in bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The features in favour of admission are that the evidence is important, possibly crucial to the prosecution case",
+      "note": "Evidence was highly probative and possibly crucial to prosecution"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The features in favour of admission are that the evidence is important, possibly crucial to the prosecution case, and that the crime of aggravated burglary is serious. Although the seriousness of the crime is not determinative it is a relevant consideration.",
+      "note": "Court acknowledged seriousness but also noted appellant's limited role as passenger"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There is no effective redress available to Mr Panapa aside from excluding the evidence.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Compounding aspects of the interview including cross-examination and leading questions",
+        "direction": "favours_exclusion",
+        "quote": "When the interview in the present case is read as a whole, not only did the Detective Constable deliberately fail to facilitate the right to a lawyer but there are a number of instances of cross-examination or leading questions. The Judge accepted the need to redact certain parts of the transcript. We consider the fundamental importance of the right breached and that the Detective Constable's breach was deliberate and compounded by aspects of the interview, all support exclusion."
+      },
+      {
+        "description": "Appellant's limited role in the offending",
+        "direction": "favours_exclusion",
+        "quote": "Against that, however, there is Mr Panapa's allegedly limited role as a passenger in the car.",
+        "note": "Weighed against the seriousness of the offence"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted balancing exercise and concluded: 'Weighing those factors, we consider that exclusion is proportionate in this case.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Collins [2009] NZCA 388",
+        "case_name": "R v Collins",
+        "neutral_citation": "[2009] NZCA 388",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Rogers [2006] 2 NZLR 156 (CA)",
+        "case_name": "R v Rogers",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Taylor [1993] 1 NZLR 647 (CA)",
+        "case_name": "R v Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Boskell v R [2014] NZCA 497",
+        "case_name": "Boskell v R",
+        "neutral_citation": "[2014] NZCA 497",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Lisiate v R [2011] NZCA 170",
+        "case_name": "Lisiate v R",
+        "neutral_citation": "[2011] NZCA 170",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "Waipuka v R [2012] NZCA 526",
+        "case_name": "Waipuka v R",
+        "neutral_citation": "[2012] NZCA 526",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Winitana HC Rotorua CRI-2009-263-163, 28 July 2011",
+        "case_name": "R v Winitana",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied principles from Rogers and Taylor regarding informed waiver of rights, requiring full information and free choice. Distinguished Lisiate where appellant had spoken to counsel and chose to speak despite counsel's request that police not interview. Applied Boskell on causative link between breach and statement. Applied Williams on importance of police conduct in balancing exercise.",
+    "specific_reasoning": "Court emphasized that waiver must be informed and freely given. Unlike Lisiate where appellant had spoken to counsel, here Panapa was denied access to lawyer. Court found that if Panapa had spoken to lawyer, lawyer would almost inevitably have advised him not to make statement given his limited role. Applied Rogers principle that Crown bears onus of establishing informed waiver."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Video interview containing admissions",
+        "admissible": false,
+        "reason": "Evidence improperly obtained through breach of s 23(1)(b) right to counsel; exclusion proportionate to impropriety given fundamental importance of right breached, deliberate nature of breach, compounding aspects of interview, and absence of alternative remedies",
+        "quote": "Leave to appeal is granted. The appeal is granted. Mr Panapa's video interview is inadmissible."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved young defendant (19 years old) who was passenger in vehicle and had limited role in offending. Detective's conduct included not only denying access to lawyer but also lulling defendant into false sense of security by suggesting interview was just to find out what he knew and 'we'll be all good'. Interview also contained cross-examination and leading questions requiring redaction.",
+    "reasoning_summary": "Court of Appeal reversed District Court ruling, finding that while evidence was important and offence serious, the fundamental importance of the right to counsel, the deliberate nature of the breach, the compounding impropriety in the interview conduct, and the absence of alternative remedies all supported exclusion. Court rejected characterization of breach as careless, finding it was deliberate. Court also rejected argument that defendant waived right to silence, finding no informed waiver where he was denied access to counsel and lulled into false sense of security."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment with explicit findings on all key issues. Court's reasoning on each s 30(3) factor is well articulated. Only minor uncertainty relates to whether court's discussion of limited role as passenger should be coded as separate 'other factor' or as part of seriousness of offence analysis - coded as separate factor given distinct treatment.",
+    "processed_date": "2026-07-30T13:58:40.857245",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.82,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:58:40.857921",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "Three",
+          "start_position": 4074,
+          "end_position": 4079,
+          "parsed_value": 3.0,
+          "context": "t drove to the Papakura\nhome of the complainants. >>>Three<<< of Mr Panapa's co-defendants entered the house an"
+        },
+        {
+          "text": "three",
+          "start_position": 4344,
+          "end_position": 4349,
+          "parsed_value": 3.0,
+          "context": "he driver remained in the car. They picked up the >>>three<<<\nco-defendants after they left the house. They wer"
+        },
+        {
+          "text": "two",
+          "start_position": 10388,
+          "end_position": 10391,
+          "parsed_value": 2.0,
+          "context": "the\nappellant had waived his right to silence for >>>two<<< main reasons. First, he was well aware of his rig"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

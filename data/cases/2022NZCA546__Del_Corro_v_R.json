@@ -1,0 +1,325 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Del Corro v R",
+    "year": 2022,
+    "citation": "[2022] NZCA 546",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Muir J (Miller J, Muir J, Gendall J)",
+    "counsel_prosecution": "HDL Steele and R N Benic; Crown Solicitor, Auckland",
+    "counsel_defence": "M J English and MYH Ip; Public Defence Service, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Sexual conduct with a young person under 16 years (consensual sexual connection with a 14-year-old female)",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal from District Court ruling admitting evidential video interview; Court of Appeal reversed and excluded the evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential video interview (EVI) containing admissions of digital penetration and attempted penile penetration",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(a)",
+        "description": "Right to be informed at the time of arrest or detention of the reason for it",
+        "quote": "Section 23 of the NZBORA relevantly provides that: '23 Rights of persons arrested or detained (1) Everyone who is arrested or who is detained under any enactment— (a) shall be informed at the time of the arrest or detention of the reason for it'"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court found that the appellant did not understand the nature of the jeopardy he faced - that he was being detained on suspicion of sexual conduct with a young person under 16 - and that this constituted a breach of s 23(1)(a)"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "multiple",
+    "quote": "There was also, in our view, a clear breach of the Practice Note in that the police did not put to the appellant the complainant's statement that he had asked her age and she had told him she was 14... We are satisfied that it is the nature of the jeopardy which must be fairly explained and that a suspect's belief that he was facing more serious charges did not excuse the impropriety in this case",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The rights enshrined in s 23(1)(a) of the NZBORA and recognised in cl 4 of the Practice Note go to the heart of fair interview techniques. There is considerable public interest in maintaining compliance with both... we inevitably see the intrusion on the appellant's rights as more serious than did the Judge whose conclusion was that the breach of the Practice Note was 'slight' and the intrusion on the s 23 right 'minor'.",
+      "note": "Court emphasized that the right to be informed of the reason for detention goes to the heart of fair interview techniques and that the intrusion was serious, not minor as the District Court had found"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "There is force in Mr English's submission that the police must be taken as having made a deliberate decision not to reveal the complainant's age, albeit the appellant's misapprehension was obvious, in the hope that he would implicate himself on a charge under s 134(1). We are satisfied that there were many earlier opportunities to correct the position and that the police's failure to do so until over 70 minutes into the interview reflected the fact that they had, by that stage, already obtained a detailed confession and needed only to rule out a defence under s 134A by establishing the appellant had not taken steps to ascertain the complainant's age.",
+      "note": "While the Court accepted the genesis was not a deliberate attempt to suppress age, it found the police made a deliberate decision not to correct the appellant's misapprehension during the interview"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In terms of the nature and quality of the improperly obtained evidence, we agree that, as with most confessional statements, it is of a high value to the Crown case. But that simply underscores the premium attaching to the rules and procedures designed to ensure that such statements are fairly obtained.",
+      "note": "Court acknowledged high value to Crown case but emphasized this underscores importance of fair procedures"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "We accept that the alleged offending is serious. The complainant was not only aged 14 but also had other vulnerabilities stemming from a brain injury at birth... However, in our view, exclusion of the evidence need not be fatal... Moreover, the question of the seriousness of the charge cuts both ways. As the Supreme Court has observed, where an offence is serious and the penal stakes are high, there is a heightened interest in ensuring that a suspect's rights are protected.",
+      "note": "Court acknowledged seriousness but noted it cuts both ways - serious charges heighten the need to protect rights"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Causation - whether there was a causative link between the impropriety and the admissions",
+        "direction": "favours_exclusion",
+        "quote": "We are persuaded that the conduct was causative of the breach. If properly informed of the nature of the police inquiry, he might well have been more circumspect in his admissions about sexual activity or he might well have sought legal advice. In the latter case, a lawyer likely would have advised him not to make a statement in the circumstances."
+      },
+      {
+        "description": "Availability of other evidence to the Crown",
+        "direction": "favours_admission",
+        "quote": "However, in our view, exclusion of the evidence need not be fatal, at least on an amended charge of attempted sexual connection under s 134(2)... There is reasonable circumstantial evidence available to the Crown from the complainant's friend who says that the defendant asked her to get out of the car so that he could have sex with the complainant and who, while standing nearby, observed the vehicle rocking in a manner consistent with sexual activity."
+      },
+      {
+        "description": "General deterrence and maintaining effective control of police procedures",
+        "direction": "favours_exclusion",
+        "quote": "As this Court observed in R v Hennessey, 'a civilised society cannot tolerate confessions being extracted by improper means'. A court is entitled to take into account not only the case before it, but also the necessity of maintaining effective control of police procedures in the generality of cases."
+      },
+      {
+        "description": "Additional breach of Practice Note regarding mischaracterization of evidence",
+        "direction": "favours_exclusion",
+        "quote": "We agree that this mischaracterisation of the evidence added a further layer of unfairness to the interview both in the specific sense recognised in s 30(6) and in the more general sense in s 30(5)(c)."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious impropriety warranting exclusion",
+      "quote": "Accepting, as we do, that it is the nature of the jeopardy which must be fairly explained and that a suspect's belief that he was facing more serious charges did not excuse the impropriety in this case, we inevitably see the intrusion on the appellant's rights as more serious than did the Judge... Likewise, we consider the nature of the impropriety more serious."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The rights enshrined in s 23(1)(a) of the NZBORA and recognised in cl 4 of the Practice Note go to the heart of fair interview techniques. There is considerable public interest in maintaining compliance with both. As this Court observed in R v Hennessey, 'a civilised society cannot tolerate confessions being extracted by improper means'. A court is entitled to take into account not only the case before it, but also the necessity of maintaining effective control of police procedures in the generality of cases.",
+      "note": null
+    },
+    "note": "Court concluded that exclusion was proportionate to the impropriety, reversing the District Court's finding"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Caie v Attorney-General [2005] NZAR 703 (HC)",
+        "case_name": "Caie v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Robinson CA16/97, 12 May 1997",
+        "case_name": "R v Robinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "Taylor v Chief Constable Thames Valley Police [2004] EWCA Civ 858, [2004] 1 WLR 3155",
+        "case_name": "Taylor v Chief Constable Thames Valley Police",
+        "neutral_citation": "[2004] EWCA Civ 858",
+        "court": "other_jurisdiction",
+        "year": 2004
+      },
+      {
+        "verbatim": "Pese v R [2017] NZCA 106",
+        "case_name": "Pese v R",
+        "neutral_citation": "[2017] NZCA 106",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Z (CA318/2007) [2007] NZCA 401",
+        "case_name": "R v Z",
+        "neutral_citation": "[2007] NZCA 401",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Tawhiti [1993] 3 NZLR 594 (HC)",
+        "case_name": "R v Tawhiti",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Hennessey [2009] NZCA 363",
+        "case_name": "R v Hennessey",
+        "neutral_citation": "[2009] NZCA 363",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Convery [1968] NZLR 426 (CA)",
+        "case_name": "R v Convery",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1968
+      },
+      {
+        "verbatim": "Ibrahim v R [1914] AC 599 (PC)",
+        "case_name": "Ibrahim v R",
+        "neutral_citation": null,
+        "court": "UKPC",
+        "year": 1914
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Grant [2009] SCC 32, [2009] 2 SCR 353",
+        "case_name": "R v Grant",
+        "neutral_citation": "[2009] SCC 32",
+        "court": "other_jurisdiction",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Reti [2020] NZSC 16, [2020] 1 NZLR 108",
+        "case_name": "R v Reti",
+        "neutral_citation": "[2020] NZSC 16",
+        "court": "NZSC",
+        "year": 2020
+      },
+      {
+        "verbatim": "R v Wichman [2015] NZSC 198, [2016] 1 NZLR 753",
+        "case_name": "R v Wichman",
+        "neutral_citation": "[2015] NZSC 198",
+        "court": "NZSC",
+        "year": 2015
+      }
+    ],
+    "precedent_application": "The Court applied R v Tawhiti as analogous - where a defendant was arrested on one charge but interviewed about a more serious charge without being informed, leading to exclusion. The Court also relied on R v Chetty regarding causation requirements, R v Hennessey regarding the intolerance of improperly extracted confessions, and Hamed v R and R v Reti regarding heightened protection of rights in serious cases.",
+    "specific_reasoning": "The Court distinguished this case from the District Court's reasoning by emphasizing that understanding the nature of jeopardy is critical, not just the general seriousness. The Court found R v Tawhiti directly applicable where a suspect was not told the true nature of the investigation. The Court also applied Supreme Court authority that serious charges heighten rather than diminish the need to protect suspect rights."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential video interview statement taken on 20 June 2021",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety - serious breach of s 23(1)(a) NZBORA and Practice Note cl 4, deliberate failure to correct appellant's misapprehension about nature of jeopardy, causative link established, and need to maintain effective control of police procedures",
+        "quote": "We conclude that exclusion of the evidence is, in this case, proportionate to the impropriety... The Crown may not adduce the statement taken from the appellant on 20 June 2021."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved a suspect who believed he was being investigated for a more serious offence (rape/non-consensual sex) when the actual investigation concerned consensual sex with an underage person. The Court found this did not mitigate the breach because the nature of the jeopardy was materially different. The police deliberately withheld the complainant's age for over 70 minutes despite the appellant's obvious misapprehension. There was also a separate breach involving mischaracterization of medical evidence (stating semen was 'in' the vagina when it was only possibly on the labia, and ultimately not present at all).",
+    "reasoning_summary": "The Court of Appeal reversed the District Court's admission ruling, finding that the impropriety was more serious than the lower court had assessed. The appellant was not properly informed of the nature of the jeopardy he faced - that he was suspected of sexual conduct with a person under 16 - and instead believed the issue was consent. The police had multiple opportunities to correct this misapprehension but deliberately chose not to do so until after obtaining detailed admissions. The Court found this breach of s 23(1)(a) NZBORA and the Practice Note was causative of the admissions, went to the heart of fair interview techniques, and required exclusion to maintain effective control of police procedures. While the offence was serious and the evidence valuable to the Crown, these factors cut both ways as serious charges heighten the need to protect rights. The Court concluded exclusion was proportionate to the impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a clear Court of Appeal decision reversing a District Court admission ruling. The Court engaged extensively with s 30 factors and provided detailed reasoning. The characterization of impropriety as 'deliberate' is based on the Court's finding that police made a deliberate decision not to correct the misapprehension, though the genesis was not deliberately suppressing age. The Court's treatment of seriousness of offence as cutting both ways is coded as 'neutral' in direction.",
+    "processed_date": "2026-07-30T17:28:18.768029",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.85,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:28:18.769062",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2520,
+          "end_position": 2523,
+          "parsed_value": 1.0,
+          "context": "it.\nThe alleged offending\n[4]\nThe appellant faces >>>one<<< charge of consensual sexual connection (digital a"
+        },
+        {
+          "text": "one",
+          "start_position": 8856,
+          "end_position": 8859,
+          "parsed_value": 1.0,
+          "context": "contrast, the charge he potentially faced was not >>>one<<< where\nconsent was available as a defence.\n\nDel Co"
+        },
+        {
+          "text": "one",
+          "start_position": 12246,
+          "end_position": 12249,
+          "parsed_value": 1.0,
+          "context": "12 The obligation has been variously described as\n>>>one<<< to identify “the act or omission” for which the d"
+        },
+        {
+          "text": "one",
+          "start_position": 15206,
+          "end_position": 15209,
+          "parsed_value": 1.0,
+          "context": "tive omissions (failure to obtain consent, on the\n>>>one<<< hand, and failure to take reasonable steps to asc"
+        },
+        {
+          "text": "two",
+          "start_position": 16660,
+          "end_position": 16663,
+          "parsed_value": 2.0,
+          "context": "parently confessional mode,\nreferring to karma on >>>two<<< occasions and continuing to engage with the inter"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

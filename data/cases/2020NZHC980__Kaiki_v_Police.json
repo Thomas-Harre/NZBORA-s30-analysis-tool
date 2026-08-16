@@ -1,0 +1,336 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Kaiki v Police",
+    "year": 2020,
+    "citation": "[2020] NZHC 980",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Cooke J",
+    "counsel_prosecution": "D Moore; G J Burston, Crown Solicitor, Wellington",
+    "counsel_defence": "A Shaw, Wellington"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol (third or subsequent)",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court conviction; appellant challenged admissibility of blood test result under s 30 Evidence Act"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential blood test result showing 172 milligrams of alcohol per 100 millilitres of blood",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "The essential argument on appeal is that the evidential blood test result was improperly obtained within the meaning of s 30 of the Evidence Act 2006 and ought to have been ruled inadmissible. Mr Shaw for Ms Smith submits the result was obtained in circumstances involving breaches of Ms Smith's right to counsel"
+      },
+      {
+        "provision": "s 22",
+        "description": "Right to be free from arbitrary detention",
+        "quote": "Mr Shaw submits that Ms Smith's right to be free from arbitrary detention under s 22 of the BORA was breached by the enforcement officer during the breath and blood alcohol testing procedures."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found no breach of ss 22 or 23 occurred: 'In my view the evidence was lawfully obtained. There was no breach of ss 22 or 23 in obtaining the evidential blood test results.'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "In my view the evidence was lawfully obtained. There was no breach of ss 22 or 23 in obtaining the evidential blood test results. So no issue arises as to whether the evidence ought to be excluded by way of s 30.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach occurred, so did not assess this factor"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety occurred"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety, so s 30(2)(b) balancing exercise was not reached"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Sena v New Zealand Police [2019] NZSC 55",
+        "case_name": "Sena v New Zealand Police",
+        "neutral_citation": "[2019] NZSC 55",
+        "court": "NZSC",
+        "year": 2019
+      },
+      {
+        "verbatim": "Austin, Nichols & Co Ltd v Stitchting Lodestar [2007] NZSC 103, [2008] 2 NZLR 141",
+        "case_name": "Austin, Nichols & Co Ltd v Stitchting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528 (CA)",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Liu [2015] NZHC 746",
+        "case_name": "R v Liu",
+        "neutral_citation": "[2015] NZHC 746",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Shriek [1997] 2 NZLR 139 (CA)",
+        "case_name": "R v Shriek",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "Rae v Police [2000] 3 NZLR 452 (CA)",
+        "case_name": "Rae v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      }
+    ],
+    "precedent_application": "The court applied Rae v Police as the lead authority on the right to legal advice during breath and blood alcohol testing procedures, holding that a motorist has a continuing right to consult legal counsel throughout such procedures. The court also applied R v Mallinson on the obligation to 'inform' an accused of their rights in a way that brings the content of the right 'home'. The court applied Sena v New Zealand Police on the approach to appeals from Judge-alone trials.",
+    "specific_reasoning": "The court distinguished the case from a breach scenario by finding that the appellant was informed at 3.55 pm that she had a right to speak to a lawyer and that right continued throughout the procedure, and was again advised at 4.04 pm. The court held: 'The officer was not obliged to facilitate her right by telling her of it a further time. There was ample opportunity for her to consider and decide whether she wished to consult a lawyer.' The court emphasized that 'the question of compliance needs to be considered in a substantive rather than formalistic way.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential blood test result",
+        "admissible": true,
+        "reason": "No breach of NZBORA ss 22 or 23 found; evidence lawfully obtained",
+        "quote": "In my view the evidence was lawfully obtained. There was no breach of ss 22 or 23 in obtaining the evidential blood test results. So no issue arises as to whether the evidence ought to be excluded by way of s 30."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved technical issues with the standard police form used to advise rights, including that the statement 'these rights will continue throughout the blood alcohol testing procedure' appeared in the wrong place on the form, and the form did not ask 'do you understand your rights?' The court acknowledged these shortcomings but found they did not result in a breach in the circumstances.",
+    "reasoning_summary": "The High Court dismissed the appeal, finding no error in the District Court's factual findings that the appellant understood her rights and that the enforcement officer discharged the obligation to inform her of her rights. The court held that while there were technical deficiencies in how rights were communicated (not fully advised at roadside, form had structural issues, rights not repeated during one-hour wait for nurse), the appellant was informed of her right to consult a lawyer three times, was asked if she wanted to consult a lawyer three times, and signed acknowledgments twice. The court emphasized a substantive rather than formalistic approach to compliance, finding there was ample opportunity for the appellant to consider and decide whether to exercise her right to counsel. As no breach was found, s 30 analysis was not required."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a case where the court found no impropriety occurred, so the s 30 balancing exercise was not reached. The District Court judgment is also referenced and some findings are attributed to that court rather than the High Court on appeal. The High Court's role was to review the District Court's factual findings on whether rights were adequately communicated and understood.",
+    "processed_date": "2026-07-30T16:53:27.629603",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.57,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:53:27.630743",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 995,
+          "end_position": 998,
+          "parsed_value": 1.0,
+          "context": "e J\n[1]\nThe appellant, Ms Smith, was convicted of >>>one<<< charge of driving with excess blood alcohol (thir"
+        },
+        {
+          "text": "nine",
+          "start_position": 1157,
+          "end_position": 1161,
+          "parsed_value": 9.0,
+          "context": " Porirua. 1 She was sentenced in February 2020\nto >>>nine<<< months' supervision, three months' community dete"
+        },
+        {
+          "text": "three",
+          "start_position": 1183,
+          "end_position": 1188,
+          "parsed_value": 3.0,
+          "context": "ced in February 2020\nto nine months' supervision, >>>three<<< months' community detention and disqualified from"
+        },
+        {
+          "text": "one",
+          "start_position": 1251,
+          "end_position": 1254,
+          "parsed_value": 1.0,
+          "context": "unity detention and disqualified from driving for >>>one<<<\nyear and one day. 2\n[2]\nMs Smith appeals her conv"
+        },
+        {
+          "text": "one",
+          "start_position": 1264,
+          "end_position": 1267,
+          "parsed_value": 1.0,
+          "context": "on and disqualified from driving for one\nyear and >>>one<<< day. 2\n[2]\nMs Smith appeals her conviction on the"
+        },
+        {
+          "text": "two",
+          "start_position": 1842,
+          "end_position": 1845,
+          "parsed_value": 2.0,
+          "context": " October 2018. In the aftermath of the\ncollision, >>>two<<< eye witnesses reported Ms Smith appeared to be in"
+        },
+        {
+          "text": "one",
+          "start_position": 1994,
+          "end_position": 1997,
+          "parsed_value": 1.0,
+          "context": "ing. Police were called to the scene and informed >>>one<<< of the parties involved in the crash was\nbelieved"
+        },
+        {
+          "text": "One",
+          "start_position": 2090,
+          "end_position": 2093,
+          "parsed_value": 1.0,
+          "context": "elieved to be under the influence of alcohol.\n[4]\n>>>One<<< of the attending officers approached Ms Smith and"
+        },
+        {
+          "text": "two",
+          "start_position": 3066,
+          "end_position": 3069,
+          "parsed_value": 2.0,
+          "context": "icer\nexplained that he had not read out the final >>>two<<< bullet points on the procedure sheet correspondin"
+        },
+        {
+          "text": "two",
+          "start_position": 8560,
+          "end_position": 8563,
+          "parsed_value": 2.0,
+          "context": "of blood.\nDistrict Court decision\n[15]\nThere were >>>two<<< key issues before the District Court. 3 First, wh"
+        },
+        {
+          "text": "three",
+          "start_position": 9157,
+          "end_position": 9162,
+          "parsed_value": 3.0,
+          "context": "of\nthis right at the roadside, and in each of the >>>three<<< occasions that he advised her of her rights he fa"
+        },
+        {
+          "text": "seven",
+          "start_position": 12047,
+          "end_position": 12052,
+          "parsed_value": 7.0,
+          "context": "\nas could be seen from her attempting to do so on >>>seven<<< occasions. 9 The Judge was satisfied all the\nelem"
+        },
+        {
+          "text": "three",
+          "start_position": 20234,
+          "end_position": 20239,
+          "parsed_value": 3.0,
+          "context": "ith was informed of her right to consult a lawyer >>>three<<< times — at the\nroadside, upon arrival of the stat"
+        },
+        {
+          "text": "three",
+          "start_position": 20392,
+          "end_position": 20397,
+          "parsed_value": 3.0,
+          "context": ". She was asked if she\nwanted to consult a lawyer >>>three<<< times. Ms Smith signed the breath and blood alcoh"
+        },
+        {
+          "text": "two",
+          "start_position": 20469,
+          "end_position": 20472,
+          "parsed_value": 2.0,
+          "context": "d the breath and blood alcohol procedure sheet\non >>>two<<< occasions to confirm the officer had advised her "
+        },
+        {
+          "text": "two",
+          "start_position": 21900,
+          "end_position": 21903,
+          "parsed_value": 2.0,
+          "context": "ort Act 1998, ss 56(2) and 56(4), maximum\npenalty >>>two<<< years' imprisonment or $6,000 fine.\n2\nNew Zealand"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

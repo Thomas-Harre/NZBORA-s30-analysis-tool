@@ -1,0 +1,442 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Osborne",
+    "year": 2014,
+    "citation": "DC Thames CRI-2013-019-2174, 11 March 2014",
+    "court": "NZDC",
+    "court_location": "Thames",
+    "judge_name": "Judge P R Connell",
+    "counsel_prosecution": "Sergeant R McFarland",
+    "counsel_defence": "G Foley"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol under s 56(1) of the Land Transport Act 1998",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "First instance District Court hearing on admissibility and validity of charging document"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result showing 599 micrograms of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "Section 23(1)(b) of the New Zealand Bill of Rights Act 1990 states: '(1) Everyone who is arrested or who is detained under any enactment— (b) Shall have the right to consult and instruct a lawyer without delay and to be informed of that right;'"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found no breach occurred, stating: 'I do not consider Mr Osborne was in such a condition that he could not comprehend what the officer told him about his right to talk to a lawyer and I reject his purported belief that the officer was confining his right to speak only to a duty lawyer.'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "In all the circumstances as traversed in this judgment, the police officer had complied with his obligations to inform the defendant of his rights and again in the circumstances, he was not obliged to give any further explanation to the defendant about his right to consult a lawyer. I reject the defence explanation as to the defendant's understanding claimed at the time of his apprehension.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": null,
+      "direction": "favours_exclusion",
+      "quote": "However, the crime involved is a low level of seriousness and the right to seek legal advice important.",
+      "note": "This was discussed in the hypothetical s 30 analysis ('If I am wrong in reaching that conclusion and there was a breach')"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "There was no bad faith on the constable's behalf.",
+      "note": "This was discussed in the hypothetical s 30 analysis"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Furthermore, the evidence obtained is reliable.",
+      "note": "This was discussed in the hypothetical s 30 analysis"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "However, the crime involved is a low level of seriousness and the right to seek legal advice important.",
+      "note": "This was discussed in the hypothetical s 30 analysis"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There was also no immediate or ongoing risk to the public (the defendant had ceased driving before being approached by police).",
+      "note": "This was discussed in the hypothetical s 30 analysis. The court noted the absence of danger, which appears to favour admission by not supporting exclusion"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Defendant never sought clarification of the extent of his right to legal advice",
+        "direction": "favours_admission",
+        "quote": "It is noted that the defendant was informed of his right but he claims to have misunderstood the full extent of this. The defendant never sought clarification of the extent of the right."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Section 30 makes it clear that the task is to weigh the impropriety while also taking proper account of the need for an effective and credible system of justice.",
+      "note": "The court referenced the statutory requirement but did not elaborate on how this factor specifically influenced the outcome"
+    },
+    "note": "The court conducted a hypothetical s 30 analysis in case it was wrong about finding no breach. It concluded: 'Considering those factors, I could not hold the evidence should be excluded nor that the prosecution should fail.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "McNeill v Ministry of Transport (HC Dunedin A.P No. 12/92 1 April 1992 Tipping J)",
+        "case_name": "McNeill v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1992
+      },
+      {
+        "verbatim": "Gallichan v Police (No 2) (HC, Auckland, CRI-2008-404-000184, 31 October 2008, Keane J)",
+        "case_name": "Gallichan v Police (No 2)",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Wyatt v Ministry of Transport (HC Auckland, AP 58/91, 4 June 1991)",
+        "case_name": "Wyatt v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1991
+      },
+      {
+        "verbatim": "Gallichan v Police [2009] DCR 116 (HC)",
+        "case_name": "Gallichan v Police",
+        "neutral_citation": "[2009] DCR 116",
+        "court": "NZHC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Gallichan v Police [2009] NZCA 79",
+        "case_name": "Gallichan v Police",
+        "neutral_citation": "[2009] NZCA 79",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Police v Grootjans [1989] 3 NZLR 587",
+        "case_name": "Police v Grootjans",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1989
+      },
+      {
+        "verbatim": "Grootjans v Patuawa; Zanetich v Patuawa (1981) 4 CRNZ 474",
+        "case_name": "Grootjans v Patuawa",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1981
+      },
+      {
+        "verbatim": "Salter v Police (HC Tauranga CRI-2008-470-18, 10 October 2008)",
+        "case_name": "Salter v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Police v Aveyard (DC Wellington CRI-2008-085-6302, 27 April 2009)",
+        "case_name": "Police v Aveyard",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Bath v R [2010] NZCA 527",
+        "case_name": "Bath v R",
+        "neutral_citation": "[2010] NZCA 527",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528; (1992) 8 CRNZ 707 (CA)",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Baxter v MOT (1990) 6 CRNZ 445",
+        "case_name": "Baxter v MOT",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1990
+      },
+      {
+        "verbatim": "MOT v Kalff unreported, 18 March 1985, HC Rotorua M162/84",
+        "case_name": "MOT v Kalff",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1985
+      },
+      {
+        "verbatim": "Wren v Police (1989) 4 CRNZ 421 (HC)",
+        "case_name": "Wren v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1989
+      }
+    ],
+    "precedent_application": "The court applied Gallichan v Police for the proposition that a person confused about their rights must ask for clarification, and that police are not required to provide further explanation unless confusion is evident. The court distinguished Police v Aveyard, noting that the Court of Appeal in Bath v R had limited its application to its own facts. The court applied R v Mallinson regarding the need for more than bare statements of rights where a person is intoxicated or has comprehension difficulties, but found the defendant was not in such a condition.",
+    "specific_reasoning": "The court found that unlike in Aveyard, where the word 'may' created confusion, here the confusion arose from the defendant's own actions rather than the wording of the caution. Following Gallichan, the court held that the defendant should have sought clarification if confused. The court rejected the defendant's evidence that he believed he could only speak to a duty lawyer, finding he was sufficiently cognizant and had signed documentation acknowledging his rights without any mention of limitation to duty lawyers."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": true,
+        "reason": "No breach of s 23(1)(b) NZBORA found; police complied with obligations to inform defendant of rights; defendant's claimed confusion rejected as not credible",
+        "quote": "I find the case proved beyond reasonable doubt."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved complex procedural issues regarding the validity of charging documents filed under transitional provisions between the Summary Proceedings Act 1957 and the Criminal Procedure Act 2011. The court also addressed whether the ten-minute period for considering a blood test was properly observed. The defendant's claimed confusion arose not from the wording of the caution itself (as in many precedent cases) but from alleged actions and statements by the officer after the caution was given.",
+    "reasoning_summary": "The court found no breach of NZBORA s 23(1)(b) occurred. The defendant was properly informed of his right to consult a lawyer and signed documentation acknowledging this. The court rejected the defendant's evidence that he believed he could only speak to a duty lawyer, finding this claim not credible given his demeanor, his past experience with lawyers, and his statements at the time. The court found the defendant was sufficiently cognizant and not in a condition requiring additional explanation under R v Mallinson. Even if there had been a breach, the court conducted a hypothetical s 30 analysis and concluded exclusion would not be proportionate, given the lack of bad faith, the reliability of the evidence, and the defendant's failure to seek clarification. The court also found the charging document valid and the ten-minute period properly observed."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_3_factors.g_avoid_physical_danger.direction"
+    ],
+    "reviewer_notes": "The s 30 analysis was conducted hypothetically ('If I am wrong in reaching that conclusion and there was a breach') because the court found no breach occurred. The court's statement about 'no immediate or ongoing risk to the public' under factor (g) was coded as favouring admission, though the court's reasoning is somewhat ambiguous - it may simply be noting the absence of danger as a factual matter rather than weighing it as a factor favouring admission. The defendant had ceased driving before being approached, so there was no ongoing danger requiring urgent action.",
+    "processed_date": "2026-07-30T13:56:00.163762",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.83,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[5].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[6].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Thames CRI-2013-019-2174, 11 March 2014'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:56:00.164929",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2160,
+          "end_position": 2163,
+          "parsed_value": 1.0,
+          "context": "ting on 11\nMarch 2014.\nFacts\n[3]\nMr Osborne faces >>>one<<< count of driving with excess breath alcohol under"
+        },
+        {
+          "text": "ten",
+          "start_position": 3803,
+          "end_position": 3806,
+          "parsed_value": 10.0,
+          "context": " “no.”\n[6]\nAt that point Constable Adam began the >>>ten<<< minute period. During this period there was some "
+        },
+        {
+          "text": "Twelve",
+          "start_position": 3957,
+          "end_position": 3963,
+          "parsed_value": 12.0,
+          "context": "f Mr Osborne's. This was initiated by Mr Osborne. >>>Twelve<<<\nminutes after the period began, Constable Adam en"
+        },
+        {
+          "text": "ten",
+          "start_position": 4021,
+          "end_position": 4024,
+          "parsed_value": 10.0,
+          "context": " after the period began, Constable Adam ended the >>>ten<<< minute period.\n[7]\nConstable Adam then issued Mr "
+        },
+        {
+          "text": "seven",
+          "start_position": 4463,
+          "end_position": 4468,
+          "parsed_value": 7.0,
+          "context": "c holiday. This information was\nsworn outside the >>>seven<<< day time period required by s 19B of the Summary "
+        },
+        {
+          "text": "three",
+          "start_position": 5353,
+          "end_position": 5358,
+          "parsed_value": 3.0,
+          "context": "yself.\nCounsel submissions\n[10]\nThe defence raise >>>three<<< challenges to the charge. Firstly they argue the "
+        },
+        {
+          "text": "ten",
+          "start_position": 5702,
+          "end_position": 5705,
+          "parsed_value": 10.0,
+          "context": "ak to a duty lawyer. Finally, they argue that the >>>ten<<< minute period was interrupted and therefore\ndefec"
+        },
+        {
+          "text": "six",
+          "start_position": 6467,
+          "end_position": 6470,
+          "parsed_value": 6.0,
+          "context": " s 25 of the Criminal Procedure Act 2011 (CPA) is >>>six<<< months from when the\noffence was committed. The i"
+        },
+        {
+          "text": "four",
+          "start_position": 9437,
+          "end_position": 9441,
+          "parsed_value": 4.0,
+          "context": "ends on when the proceedings commenced. There are\n>>>four<<< possible points when the current proceeding could"
+        },
+        {
+          "text": "seven",
+          "start_position": 10258,
+          "end_position": 10263,
+          "parsed_value": 7.0,
+          "context": "tion was designed to cover the scenario where the >>>seven<<< day\nperiod was to be complied with. Given that th"
+        },
+        {
+          "text": "seven",
+          "start_position": 10315,
+          "end_position": 10320,
+          "parsed_value": 7.0,
+          "context": "ay\nperiod was to be complied with. Given that the >>>seven<<< day period was not complied with, the information"
+        },
+        {
+          "text": "one",
+          "start_position": 11972,
+          "end_position": 11975,
+          "parsed_value": 1.0,
+          "context": "plies that there can be multiple proceedings were >>>one<<< matter is\nconcerned. The withdrawal of the charge"
+        },
+        {
+          "text": "ten",
+          "start_position": 22094,
+          "end_position": 22097,
+          "parsed_value": 10.0,
+          "context": "e said no. The usual form was then signed and the >>>ten<<< minute period\ncommenced. In cross-examination of "
+        },
+        {
+          "text": "two",
+          "start_position": 28802,
+          "end_position": 28805,
+          "parsed_value": 2.0,
+          "context": "WL 4202537\n © Thomson Reuters.\n10\n[38]\nThere were >>>two<<< possible interruptions to the ten minute period. "
+        },
+        {
+          "text": "ten",
+          "start_position": 28836,
+          "end_position": 28839,
+          "parsed_value": 10.0,
+          "context": "[38]\nThere were two possible interruptions to the >>>ten<<< minute period. Firstly, at the beginning when the"
+        },
+        {
+          "text": "ten",
+          "start_position": 29253,
+          "end_position": 29256,
+          "parsed_value": 10.0,
+          "context": "s which noted\nthe importance of allowing the full >>>ten<<< minute period. In conclusion with reference to MO"
+        },
+        {
+          "text": "one",
+          "start_position": 29454,
+          "end_position": 29457,
+          "parsed_value": 1.0,
+          "context": "“ … such period, to be a full 10 minutes, must be >>>one<<< in which consideration to the possibility\nof a re"
+        },
+        {
+          "text": "ten",
+          "start_position": 29858,
+          "end_position": 29861,
+          "parsed_value": 10.0,
+          "context": "0]\nIt is noted that Constable Adam terminated the >>>ten<<< minute period twelve minutes after it began.\nCons"
+        },
+        {
+          "text": "twelve",
+          "start_position": 29876,
+          "end_position": 29882,
+          "parsed_value": 12.0,
+          "context": "t Constable Adam terminated the ten minute period >>>twelve<<< minutes after it began.\nConsequently, even if a c"
+        },
+        {
+          "text": "ten",
+          "start_position": 30068,
+          "end_position": 30071,
+          "parsed_value": 10.0,
+          "context": "f the period, the defendant still received a full >>>ten<<< minutes of contemplation post that\nconversation.\n"
+        },
+        {
+          "text": "ten",
+          "start_position": 31144,
+          "end_position": 31147,
+          "parsed_value": 10.0,
+          "context": "used some undue interruption the extension of the >>>ten<<< minute\nperiod to twelve minutes would create reas"
+        },
+        {
+          "text": "twelve",
+          "start_position": 31165,
+          "end_position": 31171,
+          "parsed_value": 12.0,
+          "context": "ruption the extension of the ten minute\nperiod to >>>twelve<<< minutes would create reasonable compliance. 2\nCon"
+        },
+        {
+          "text": "ten",
+          "start_position": 31826,
+          "end_position": 31829,
+          "parsed_value": 10.0,
+          "context": "t the time of his apprehension.\n(c)\nThe necessary >>>ten<<< minute period was correctly complied with.\n[45]\nI"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

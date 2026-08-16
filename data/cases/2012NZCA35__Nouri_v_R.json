@@ -1,0 +1,339 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Nouri v R",
+    "year": 2012,
+    "citation": "[2012] NZCA 35",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Stevens J, Ronald Young J, Andrews J",
+    "counsel_prosecution": "M D Downs, Crown Law Office, Wellington",
+    "counsel_defence": "M Ryan for Appellant Nouri; S Clark for Appellant Pearce"
+  },
+  "charges_context": {
+    "nature_of_charges": "Two counts of supplying Class A controlled drug methamphetamine; one count of possession of methamphetamine for purposes of supply; one count of possession of Class C controlled drug cannabis for sale; one count of possession of precursor substance pseudoephedrine; Mr Nouri additionally charged with two counts of possession of Class B controlled drugs opium and methadone",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court pre-trial ruling by Judge Sharp; leave to appeal granted but appeals dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Drugs, cash and drug-related paraphernalia seized from hotel room search",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - warrantless search of hotel room",
+        "quote": "The search constituted a breach of s 21 of the New Zealand Bill of Rights Act 1990 (NZBORA)."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Judge found Constable Young did not have reasonable grounds for believing that there was a controlled drug in the hotel room and could not invoke the search power in s 18(2) of the Misuse of Drugs Act. The search constituted a breach of s 21 of the New Zealand Bill of Rights Act 1990."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The evidence found in room 1003 was thus improperly obtained under s 30(5) of the Evidence Act as it was obtained in consequence of a breach of s 21 by a person to whom s 3 of the NZBORA applied.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "qualified",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "A person's privacy interest in a rented hotel room is less than their privacy in their own home. The right breached by the police's impropriety and the intrusion was therefore not very great.",
+      "note": "Court of Appeal agreed with District Court finding and elaborated: 'the Judge did not regard the breach of any right to privacy as serious, given the suspicions that had been raised by hotel employees as to possible cannabis use and the fact the police announced their presence by knocking loudly on the door. Furthermore, the right to privacy itself was not judged to be important in this case, a finding no doubt influenced by the contractual nature of the right to use the hotel room and its temporary nature (a single night).'"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "There was no bad faith and no police misconduct. ... If anything the police were careless.",
+      "note": "Court of Appeal stated: 'We are satisfied that the Judge properly assessed the nature of the impropriety involved. If anything we consider that her view of the actions of the police was more critical than it could have been, given all the circumstances.'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence was real and the drug offending very serious. The evidence that was secured as a result of the search indicated offending in band 3 of R v Fatu.",
+      "note": "Court of Appeal stated: 'This case involved real evidence of a substantial quantity of controlled drugs in the hotel room.'"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence was real and the drug offending very serious. The evidence that was secured as a result of the search indicated offending in band 3 of R v Fatu.",
+      "note": "Court of Appeal stated: 'Whether applying the \"generic\" or the \"individualised\" assessment of seriousness discussed in the decision of the Supreme Court in Hamed v R, the offending was plainly serious. We are satisfied that, on a totality basis, the Judge rightly assessed the offending as within band 3 in R v Fatu.'"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There were no other reasonable investigatory techniques available to police. If they had applied for a search warrant then the evidence could likely have been removed.",
+      "note": "Court of Appeal agreed: 'The Judge considered that this was not a situation where the police should have waited to obtain a search warrant. She made the obvious point that had they done so, in all likelihood the evidence would have been removed. We agree. Given the nature of the activity concerned, there was a clear need for urgency on the part of the police.'"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "There were no alternative remedies to the exclusion of the evidence that could adequately provide redress to the appellants.",
+      "note": "Factor noted but no alternative remedy identified as available"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The impropriety was not necessary to avoid physical danger to the police.",
+      "note": "Factor noted but not present in this case"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There was some urgency in searching the room in case the evidence was removed before a warrant could be executed.",
+      "note": "Court of Appeal agreed with this assessment"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Low weight given to impropriety - described as only just falling short of lawful threshold",
+      "quote": "In the end we are reluctant to overturn the finding of the Judge. It is perhaps a fair conclusion that the constable was in the 'twilight zone' between suspicion and reasonable grounds to believe. Here, the required threshold was not quite reached - but only just. This conclusion will be relevant when we deal with the s 30 balancing process to which we now turn."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "District Court found 'while the evidence was improperly obtained, exclusion of the evidence would not be proportionate to the impropriety committed by police.' Court of Appeal stated: 'We conclude that the appellants have not shown any error in the approach of the Judge in the s 30 balancing process... We consider that the exclusion of the real evidence in this case would not have been proportionate to the impropriety involved.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Fatu [2006] 2 NZLR 72 (CA)",
+        "case_name": "R v Fatu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Poelman (2004) 21 CRNZ 69 (CA)",
+        "case_name": "R v Poelman",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "Austin, Nichols & Co Inc v Stichting Lodestar [2007] NZSC 103, [2008] 2 NZLR 141",
+        "case_name": "Austin, Nichols & Co Inc v Stichting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Shirinov v R [2010] NZCA 434",
+        "case_name": "Shirinov v R",
+        "neutral_citation": "[2010] NZCA 434",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Wong [1990] 3 SCR 36",
+        "case_name": "R v Wong",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1990
+      },
+      {
+        "verbatim": "Stoner v State of California 376 US 483 (1964)",
+        "case_name": "Stoner v State of California",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1964
+      },
+      {
+        "verbatim": "Duncan v R [2010] NZCA 318",
+        "case_name": "Duncan v R",
+        "neutral_citation": "[2010] NZCA 318",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Jones v United States 362 US 257 (1960)",
+        "case_name": "Jones v United States",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1960
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Climie [2007] NZCA 490",
+        "case_name": "R v Climie",
+        "neutral_citation": "[2007] NZCA 490",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court distinguished Duncan v R (which involved recklessness and residential home with higher privacy interests). Court compared case to R v Climie where evidence was admitted despite unlawful search. Court applied R v Wong principles on reasonable expectation of privacy in hotel rooms. Court applied Hamed v R framework for assessing seriousness of offending.",
+    "specific_reasoning": "Court found this case 'a far cry from Duncan v R' because 'there was recklessness by the police which is not present in this case. Moreover, the privacy interests there involved a residential home.' Court noted case 'has some comparison to the facts of R v Climie' where drugs found in residential home were admitted despite unlawful search, and noted 'in this case the drugs were found in a residential home in a woman's handbag, which involved higher expectations of privacy than a rented hotel room.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All evidence seized from hotel room including drugs, cash and paraphernalia",
+        "admissible": true,
+        "reason": "While evidence improperly obtained, exclusion not proportionate to impropriety under s 30 balancing test",
+        "quote": "The Judge found, on the balance of probabilities, that while the evidence was improperly obtained, exclusion of the evidence would not be proportionate to the impropriety committed by police. The evidence was admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved 'twilight zone' between suspicion and reasonable grounds to believe - threshold for lawful search only just not met. Court noted that given this fine margin, 'the case against excluding the challenged evidence was in fact stronger than the Judge thought.' Involved temporary hotel room occupancy (single night) with contractual relationship affecting privacy expectations. Substantial quantity of methamphetamine (approximately 210 grams with street value of approximately $200,000) found along with other drugs and dealing paraphernalia.",
+    "reasoning_summary": "Court of Appeal dismissed appeals from District Court pre-trial ruling admitting improperly obtained evidence. While Court upheld finding that search was unlawful (Constable Young lacked reasonable grounds to invoke s 18(2) Misuse of Drugs Act warrantless search power), it found no error in s 30 balancing exercise. Key factors favouring admission: low privacy expectation in temporary hotel room; police conduct only careless not deliberate/reckless; real evidence of serious drug offending (band 3 Fatu); no practical alternative to warrantless search given risk of evidence removal; urgency present. Court emphasized the unlawfulness was marginal - police were in 'twilight zone' between suspicion and reasonable grounds, making case for exclusion weaker than District Court judge had assessed."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed reasoning on all s 30 factors. Court of Appeal provided additional analysis beyond District Court ruling. The 'twilight zone' characterization is significant - while technically upholding impropriety finding, Court emphasized how close police came to having lawful grounds, which strengthened case for admission.",
+    "processed_date": "2026-07-30T12:32:52.312731",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:32:52.313634",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 3143,
+          "end_position": 3146,
+          "parsed_value": 2.0,
+          "context": ". 1\nThe appellants have been jointly charged with >>>two<<< counts of supplying the Class A controlled drug\nm"
+        },
+        {
+          "text": "one",
+          "start_position": 3212,
+          "end_position": 3215,
+          "parsed_value": 1.0,
+          "context": "ying the Class A controlled drug\nmethamphetamine; >>>one<<< count of possession of methamphetamine for the pu"
+        },
+        {
+          "text": "one",
+          "start_position": 3283,
+          "end_position": 3286,
+          "parsed_value": 1.0,
+          "context": "on of methamphetamine for the purposes of supply; >>>one<<< count\nof possession of the Class C controlled dru"
+        },
+        {
+          "text": "one",
+          "start_position": 3360,
+          "end_position": 3363,
+          "parsed_value": 1.0,
+          "context": "the Class C controlled drug cannabis for sale and >>>one<<< count of possession of a precursor\nsubstance pseu"
+        },
+        {
+          "text": "two",
+          "start_position": 3463,
+          "end_position": 3466,
+          "parsed_value": 2.0,
+          "context": "doephedrine. Mr Nouri faces additional charges of >>>two<<< counts of possession of Class B\ncontrolled drugs "
+        },
+        {
+          "text": "two",
+          "start_position": 3978,
+          "end_position": 3981,
+          "parsed_value": 2.0,
+          "context": " 18(2) of the Misuse of\nDrugs Act 1975. There are >>>two<<< issues for determination. First, was the challeng"
+        },
+        {
+          "text": "one",
+          "start_position": 4283,
+          "end_position": 4286,
+          "parsed_value": 1.0,
+          "context": " central Auckland. Mr Pearce\nbooked room 1003 for >>>one<<< night and both men entered the room. That evening"
+        },
+        {
+          "text": "two",
+          "start_position": 5284,
+          "end_position": 5287,
+          "parsed_value": 2.0,
+          "context": "ager, Mr Liebig, contacted the police. At 8.10 pm >>>two<<< police\nconstables arrived at the hotel. It was sh"
+        },
+        {
+          "text": "one",
+          "start_position": 7140,
+          "end_position": 7143,
+          "parsed_value": 1.0,
+          "context": " issue for the Judge was whether Constable Young, >>>one<<<\nof the policemen who attended room 1003 on the ni"
+        },
+        {
+          "text": "one",
+          "start_position": 13966,
+          "end_position": 13969,
+          "parsed_value": 1.0,
+          "context": "ated that once he arrived outside the hotel room,\n>>>one<<< of the police officers (he did not know which one"
+        },
+        {
+          "text": "one",
+          "start_position": 14016,
+          "end_position": 14019,
+          "parsed_value": 1.0,
+          "context": "one of the police officers (he did not know which >>>one<<<) said “he [could] smell a bit of cannabis in, by\n"
+        },
+        {
+          "text": "one",
+          "start_position": 14453,
+          "end_position": 14456,
+          "parsed_value": 1.0,
+          "context": "iebig's evidence did support the proposition that >>>one<<< of police\nofficers who attended room 1003 smelt c"
+        },
+        {
+          "text": "one",
+          "start_position": 24564,
+          "end_position": 24567,
+          "parsed_value": 1.0,
+          "context": " relating to a domestic disturbance. He overheard >>>one<<< of the\noccupants of the house telling another to "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

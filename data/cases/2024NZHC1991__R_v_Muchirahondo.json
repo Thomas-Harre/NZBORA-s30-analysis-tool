@@ -1,0 +1,1243 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Muchirahondo",
+    "year": 2024,
+    "citation": "[2024] NZHC 1991",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Preston J",
+    "counsel_prosecution": "A M Harvey, A M S Williams, H C Coutts, K N Stitely, W S Taffs (Crown Solicitor, Christchurch)",
+    "counsel_defence": "A M S Williams, K J Basire, K N Stitely (A M S Williams, Barrister, Christchurch)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Multiple serious sexual charges alleging sexual violations, by rape or by unlawful connection, against 16 complainants",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial applications in the High Court"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Photographs and videos found on cellphones seized under search warrant",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - unlawful retention of cellphone in breach of s 151 Search and Surveillance Act 2012",
+        "quote": "For these reasons I accept there was a breach of the duty immediately to return the black Samsung, at least from 7 December until it was made available to Mr Muchirahondo four days' later, and for a further 8 days from 16 December before the warrant was sought. During those periods the police retained the phone unlawfully in breach of s 151(1)(e)."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The importance of the protection in s 21 of New Zealand Bill of Rights Act 1990 against unlawful search and seizure is uncontroversial."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The police unlawfully retained the black Samsung for a period of at least 12 days in breach of their duty in s 151; the evidence was for this reason improperly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "As Mr Williams notes, the importance of the protection in s 21 of New Zealand Bill of Rights Act 1990 against unlawful search and seizure is uncontroversial. He submits the repeated and intrusive nature of the unlawful actions here weigh heavily in favour of exclusion of the evidence... The search did not involve the defendant's home but there are significant privacy interests in the contents of a personal cellphone, as the Crown accepts... Weighing these factors together, the unlawfulness in the process here is in favour of the exclusion of the evidence, although not as heavily as in a case such as Reti.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "I accept having heard the evidence on voir dire any police error in the original search warrant process — as reflected in the District Court Judge's findings — was not done in bad faith or recklessly... I do consider Constable Schurgers careless in removing the phone pending the application for the further warrant, given she did not action the application for another eight days. However, the further delay is explained by operational priorities... I also conclude the omission was not reckless nor done in bad faith, although the further delay between receipt of the fresh information on 15 December and the actual application on 24 December undoubtedly should not have occurred... Weighing all those matters together I do not consider the nature of the impropriety demands exclusion.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence is real; its quality is high... Exclusion of that evidence would therefore likely result in the charges against her being dismissed, a factor which weighs strongly in favour of admission... It follows that the exclusion of the evidence upon both the black and white Samsung phones in relation to offending alleged against … would likely result in the dismissal of those charges. This factor also weighs strongly in favour of admission... Having regard to the nature and quality of the evidence as outlined I consider its exclusion would be disproportionate.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In this case, the allegations are of serious and extensive offending against multiple women across a number of years. I consider on balance this factor weighs in favour of admission.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "As Mr Muchirahondo's counsel accepts, police could have sought an extension of time to retain the exhibit under s 153 of the SSA. It appears the officer did not turn her mind to this alternative: no application was made. Had the phone been returned to Mr Muchirahondo, police would have been able to uplift it under a fresh warrant. This is not a case where police deliberately took a short cut, electing not to use an alternative search provision or any other, lawful, route to obtain the evidence.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": "civil remedies",
+      "quote": "Other than by civil remedies the Crown accepts there is no practical remedy for the breach of Mr Muchirahondo's rights.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no danger to police.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "No urgency existed to justify the unlawful retention of the phone.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Defendant did not collect the phone when it was made available",
+        "direction": "favours_admission",
+        "quote": "Finally, and materially as Constable Schurgers' application identified, neither Mr Muchirahondo nor his ex-partner had collected the exhibits since he had been advised they were available on 11 December... But as the phone had not in fact been collected, I consider the issuing officer would have had grounds to issue the warrant in any event."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Moderate weight given to impropriety, but not as heavy as in cases like Reti",
+      "quote": "Weighing these factors together, the unlawfulness in the process here is in favour of the exclusion of the evidence, although not as heavily as in a case such as Reti."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Weighing all these matters, I consider the exclusion of the evidence would not be proportionate to the breach as I have found it to be, particularly having regard to the seriousness of the charges, the nature of the impropriety and the nature and quality of the evidence."
+    },
+    "note": null
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Reti [2020] NZSC 16, [2020] 1 NZLR 108",
+        "case_name": "R v Reti",
+        "neutral_citation": "[2020] NZSC 16",
+        "court": "NZSC",
+        "year": 2020
+      },
+      {
+        "verbatim": "R v McColl (1999) 17 CRNZ 136 (CA)",
+        "case_name": "R v McColl",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "Beckham v R [2015] NZSC 98, [2016] 1 NZLR 505",
+        "case_name": "Beckham v R",
+        "neutral_citation": "[2015] NZSC 98",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Hager v Attorney-General [2015] NZHC 3268, [2016] 2 NZLR 523",
+        "case_name": "Hager v Attorney-General",
+        "neutral_citation": "[2015] NZHC 3268",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312, [2017] 2 NZLR 433",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Kueh v R [2013] NZCA 616",
+        "case_name": "Kueh v R",
+        "neutral_citation": "[2013] NZCA 616",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Rihia v R [2016] NZCA 200",
+        "case_name": "Rihia v R",
+        "neutral_citation": "[2016] NZCA 200",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Keil v Police [2017] NZCA 430",
+        "case_name": "Keil v Police",
+        "neutral_citation": "[2017] NZCA 430",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Wi v R [2009] NZSC 121, [2010] 2 NZLR 11",
+        "case_name": "Wi v R",
+        "neutral_citation": "[2009] NZSC 121",
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Bain v R [2009] NZSC 16, [2010] 1 NZLR 1",
+        "case_name": "Bain v R",
+        "neutral_citation": "[2009] NZSC 16",
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "W (SC 38/2019) v R [2020] NZSC 93, [2020] 1 NZLR 382",
+        "case_name": "W v R",
+        "neutral_citation": "[2020] NZSC 93",
+        "court": "NZSC",
+        "year": 2020
+      },
+      {
+        "verbatim": "Richardson v R [2022] NZCA 361",
+        "case_name": "Richardson v R",
+        "neutral_citation": "[2022] NZCA 361",
+        "court": "NZCA",
+        "year": 2022
+      },
+      {
+        "verbatim": "R v Muchirahondo [2022] NZHC 350",
+        "case_name": "R v Muchirahondo",
+        "neutral_citation": "[2022] NZHC 350",
+        "court": "NZHC",
+        "year": 2022
+      },
+      {
+        "verbatim": "R v Muchirahondo [2022] NZHC 3334",
+        "case_name": "R v Muchirahondo",
+        "neutral_citation": "[2022] NZHC 3334",
+        "court": "NZHC",
+        "year": 2022
+      },
+      {
+        "verbatim": "R v Muchirahondo [2023] NZHC 1782",
+        "case_name": "R v Muchirahondo",
+        "neutral_citation": "[2023] NZHC 1782",
+        "court": "NZHC",
+        "year": 2023
+      },
+      {
+        "verbatim": "X v District Court at Auckland [2020] NZHC 2952",
+        "case_name": "X v District Court at Auckland",
+        "neutral_citation": "[2020] NZHC 2952",
+        "court": "NZHC",
+        "year": 2020
+      },
+      {
+        "verbatim": "R v Alsford [2017] NZSC 42, [2017] 1 NZLR 710",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2017] NZSC 42",
+        "court": "NZSC",
+        "year": 2017
+      }
+    ],
+    "precedent_application": "The court distinguished Reti on the basis that there was no material non-disclosure that would have affected the issuing officer's decision, unlike in Reti where police relied on conduct they had encouraged. The court also distinguished Bain, finding that unlike Bain where there was an antecedent factual dispute about whether sounds were speech or exhalation, here the evidence was real evidence from which inferences could be drawn.",
+    "specific_reasoning": "The court found this case quite different from Reti because there was no reliance upon inadmissible material and the omissions, while relevant, were not material non-disclosures that would have changed the issuing officer's decision. The court found the warrant would have issued in any event given the legitimate grounds based on new information. The court also found the impropriety less serious than in Reti, noting the unlawfulness arose from delay in returning the exhibit rather than from the original warrant itself."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Photographs and videos on black Samsung phone (search challenge)",
+        "admissible": true,
+        "reason": "Although improperly obtained due to unlawful retention in breach of s 151 SSA, exclusion would not be proportionate to the breach having regard to the seriousness of charges, nature of impropriety, and nature and quality of evidence",
+        "quote": "Weighing all these matters, I consider the exclusion of the evidence would not be proportionate to the breach as I have found it to be, particularly having regard to the seriousness of the charges, the nature of the impropriety and the nature and quality of the evidence. It is admissible, accordingly."
+      },
+      {
+        "evidence_category": "Videos and images of unidentified women (sleep expert challenge)",
+        "admissible": true,
+        "reason": "Evidence is relevant and sufficiently reliable despite expert opinion; probative value not outweighed by prejudicial effect",
+        "quote": "For all these reasons and in summary I find under the ss 7 and 8 analysis the digital evidence of the unidentified females is relevant, admissible as propensity and that its probative value is not outweighed by the risk of it having an unfairly prejudicial effect on the proceeding."
+      },
+      {
+        "evidence_category": "Propensity evidence - videos and images of unidentified women",
+        "admissible": true,
+        "reason": "Evidence has necessary probative value as propensity evidence showing tendency to engage in sexual acts with sleeping or vulnerable women",
+        "quote": "For these reasons I find all the evidence of videos and images identified as propensity upon the Crown table dated 16 April 2024 admissible as propensity."
+      },
+      {
+        "evidence_category": "Propensity evidence - witness [name redacted]",
+        "admissible": false,
+        "reason": "Does not demonstrate tendency to engage in sexual activity with intoxicated or vulnerable woman or indifference to consent when engaging in sexual activity",
+        "quote": "While it demonstrates a tendency to act sexually towards a complainant in a social setting with an indifference to consent, it does not evidence him engaging in coercive behaviour — albeit that it may be that was rather a result of the presence and assistance of … 's friend. For this reason, the evidence is not admissible as propensity."
+      },
+      {
+        "evidence_category": "Propensity evidence - witness [name redacted]",
+        "admissible": true,
+        "reason": "Shows tendency to engage in sexual activity with intoxicated or vulnerable woman, indifferent to consent",
+        "quote": "I accept the evidence of … has the necessary probative value as propensity evidence, showing Mr Muchirahondo's tendency to engage in sexual activity with an intoxicated or otherwise vulnerable woman, indifferent to consent."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved multiple pre-trial applications including search challenge, propensity applications, and applications to withdraw and dismiss charges. The search challenge turned on unlawful retention of a phone after dismissal of a PIN charge, rather than unlawfulness of the original warrant. The court also addressed novel issues regarding admissibility of videos/images of unidentified women in light of sleep expert evidence.",
+    "reasoning_summary": "The court found the evidence was improperly obtained due to unlawful retention of the phone in breach of s 151 SSA for at least 12 days. However, the impropriety was characterized as careless rather than deliberate or reckless. The court found the omission to disclose the delay in warrant applications was not a material non-disclosure because the warrants would have issued anyway based on legitimate new grounds. Under the s 30 balancing test, the court admitted the evidence finding exclusion would be disproportionate, particularly given the high quality of the evidence, seriousness of charges, and that exclusion would likely result in dismissal of charges against two complainants who were unaware of the offending until police found the images."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a lengthy and complex judgment dealing with multiple applications. The s 30 analysis is thorough and explicit. The court clearly found impropriety but admitted the evidence. All s 30(3) factors were engaged and discussed. The judgment also contains extensive discussion of propensity evidence and relevance/reliability issues under ss 7 and 8, which are separate from but related to the s 30 analysis.",
+    "processed_date": "2026-07-30T20:01:50.503090",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.94,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:01:50.503610",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2035,
+          "end_position": 2038,
+          "parsed_value": 1.0,
+          "context": "duce evidence — photographs and videos — found on >>>one<<< of Mr\nMuchirahondo's cellphones seized by Police "
+        },
+        {
+          "text": "two",
+          "start_position": 3024,
+          "end_position": 3027,
+          "parsed_value": 2.0,
+          "context": "ges of unidentified women; 2 and\n(ii)\nevidence of >>>two<<< non-complainant witnesses, … .\n(d)\nCrown applicat"
+        },
+        {
+          "text": "one",
+          "start_position": 5008,
+          "end_position": 5011,
+          "parsed_value": 1.0,
+          "context": "ncludes photographs and video evidence located on >>>one<<< or more of three of Mr\nMuchirahondo's phones. 8 T"
+        },
+        {
+          "text": "three",
+          "start_position": 5023,
+          "end_position": 5028,
+          "parsed_value": 3.0,
+          "context": "aphs and video evidence located on one or more of >>>three<<< of Mr\nMuchirahondo's phones. 8 The evidence on on"
+        },
+        {
+          "text": "one",
+          "start_position": 5076,
+          "end_position": 5079,
+          "parsed_value": 1.0,
+          "context": "ee of Mr\nMuchirahondo's phones. 8 The evidence on >>>one<<< of the phones, a black Samsung, is subject of the"
+        },
+        {
+          "text": "two",
+          "start_position": 5258,
+          "end_position": 5261,
+          "parsed_value": 2.0,
+          "context": "ideos founding charges alleging offending against >>>two<<< women, …\nand … , who say they have no recollectio"
+        },
+        {
+          "text": "one",
+          "start_position": 6585,
+          "end_position": 6588,
+          "parsed_value": 1.0,
+          "context": "ility of video and photographic evidence found on >>>one<<< of Mr\nMuchirahondo's phones which was seized by P"
+        },
+        {
+          "text": "One",
+          "start_position": 7699,
+          "end_position": 7702,
+          "parsed_value": 1.0,
+          "context": "ing during execution of the warrant, as follows:\n“>>>One<<< way to access this information is by using the mo"
+        },
+        {
+          "text": "Two",
+          "start_position": 8524,
+          "end_position": 8527,
+          "parsed_value": 2.0,
+          "context": " a PIN code for his phone) (the PIN charge).\n[25]\n>>>Two<<< days after the search, Mr Muchirahondo attended a"
+        },
+        {
+          "text": "one",
+          "start_position": 12294,
+          "end_position": 12297,
+          "parsed_value": 1.0,
+          "context": " in\norder to put it into airplane mode so that no >>>one<<< could then remove information from\nit remotely. I"
+        },
+        {
+          "text": "two",
+          "start_position": 13930,
+          "end_position": 13933,
+          "parsed_value": 2.0,
+          "context": "Schurgers was out of Christchurch for a period of >>>two<<< weeks and so he was sent away.\n(b)\nOn 11 December"
+        },
+        {
+          "text": "two",
+          "start_position": 16133,
+          "end_position": 16136,
+          "parsed_value": 2.0,
+          "context": "iped.”\nThe admissibility challenge\n[33]\nThere are >>>two<<< heads of Mr Muchirahondo's search challenge.\n[34]"
+        },
+        {
+          "text": "one",
+          "start_position": 18902,
+          "end_position": 18905,
+          "parsed_value": 1.0,
+          "context": "re placed in locker 8. Counsel\nsubmits a delay of >>>one<<< month cannot be said to be immediate return as is"
+        },
+        {
+          "text": "four",
+          "start_position": 20290,
+          "end_position": 20294,
+          "parsed_value": 4.0,
+          "context": "e Crown case at its highest there was\na period of >>>four<<< days before the phone was made available to Mr Mu"
+        },
+        {
+          "text": "eight",
+          "start_position": 20792,
+          "end_position": 20797,
+          "parsed_value": 8.0,
+          "context": "could have done under s 153 of the SSA. A further >>>eight<<< days\nelapsed before the warrant was sought and ob"
+        },
+        {
+          "text": "four",
+          "start_position": 21129,
+          "end_position": 21133,
+          "parsed_value": 4.0,
+          "context": "er until it was made available to Mr Muchirahondo >>>four<<< days' later, and for a further\n8 days from 16 Dec"
+        },
+        {
+          "text": "one",
+          "start_position": 23877,
+          "end_position": 23880,
+          "parsed_value": 1.0,
+          "context": "nt search unlawful. 18 The enquiry\nis a realistic >>>one<<<; mere omission of information does not necessaril"
+        },
+        {
+          "text": "one",
+          "start_position": 27946,
+          "end_position": 27949,
+          "parsed_value": 1.0,
+          "context": "he Christchurch Central Police Station. [ … ] was\n>>>one<<< of the occupants at the address of the warrant an"
+        },
+        {
+          "text": "one",
+          "start_position": 30480,
+          "end_position": 30483,
+          "parsed_value": 1.0,
+          "context": "to give his pin for a couple of reasons, the main >>>one<<<\nbeing that the warrant had to be read verbatim al"
+        },
+        {
+          "text": "two",
+          "start_position": 34795,
+          "end_position": 34798,
+          "parsed_value": 2.0,
+          "context": ",\nbased on material new information from at least >>>two<<< sources. The DFU advised they could extract\nthe p"
+        },
+        {
+          "text": "two",
+          "start_position": 37370,
+          "end_position": 37373,
+          "parsed_value": 2.0,
+          "context": "ecember undoubtedly\nshould not have occurred.\nThe >>>two<<< subsequent warrants: was there a material non-dis"
+        },
+        {
+          "text": "eight",
+          "start_position": 42081,
+          "end_position": 42086,
+          "parsed_value": 8.0,
+          "context": "en she did not action the application for another >>>eight<<< days. However, the further delay is\nexplained by "
+        },
+        {
+          "text": "Twenty",
+          "start_position": 43065,
+          "end_position": 43071,
+          "parsed_value": 20.0,
+          "context": "There are 33 files in total on the black Samsung. >>>Twenty<<< six of these are only located on that device. Sav"
+        },
+        {
+          "text": "six",
+          "start_position": 43072,
+          "end_position": 43075,
+          "parsed_value": 6.0,
+          "context": "re 33 files in total on the black Samsung. Twenty >>>six<<< of these are only located on that device. Save\nfo"
+        },
+        {
+          "text": "three",
+          "start_position": 43311,
+          "end_position": 43316,
+          "parsed_value": 3.0,
+          "context": "other 32 files are photographs and images, of the >>>three<<< trial\ncomplainants … , … and … and other images o"
+        },
+        {
+          "text": "Two",
+          "start_position": 43516,
+          "end_position": 43519,
+          "parsed_value": 2.0,
+          "context": "unconscious when the image or video was recorded. >>>Two<<<\nof the videos, each nine seconds' duration, have "
+        },
+        {
+          "text": "nine",
+          "start_position": 43540,
+          "end_position": 43544,
+          "parsed_value": 9.0,
+          "context": "ge or video was recorded. Two\nof the videos, each >>>nine<<< seconds' duration, have previously been ruled adm"
+        },
+        {
+          "text": "three",
+          "start_position": 44376,
+          "end_position": 44381,
+          "parsed_value": 3.0,
+          "context": "ion.\n[92]\nThe black Samsung is also the source of >>>three<<< other images of a second complainant, … . These i"
+        },
+        {
+          "text": "one",
+          "start_position": 44558,
+          "end_position": 44561,
+          "parsed_value": 1.0,
+          "context": "different positions in bed,\napparently asleep. In >>>one<<< of the images she is lying on her righthand side "
+        },
+        {
+          "text": "five",
+          "start_position": 44762,
+          "end_position": 44766,
+          "parsed_value": 5.0,
+          "context": "tographs and videos, showing the alleged rape and >>>five<<< charges of sexual violation by digital\npenetratio"
+        },
+        {
+          "text": "two",
+          "start_position": 45802,
+          "end_position": 45805,
+          "parsed_value": 2.0,
+          "context": "y in favour of admission.\n[94]\nThe images include >>>two<<< further images only located on the black Samsung "
+        },
+        {
+          "text": "four",
+          "start_position": 46128,
+          "end_position": 46132,
+          "parsed_value": 4.0,
+          "context": "eeks to adduce the remaining images and videos\nof >>>four<<< unidentified women on the black Samsung as propen"
+        },
+        {
+          "text": "one",
+          "start_position": 46546,
+          "end_position": 46549,
+          "parsed_value": 1.0,
+          "context": "\n © Thomson Reuters.\n16\nasleep or unconscious. In >>>one<<< Mr Muchirahondo is touching the subject's genital"
+        },
+        {
+          "text": "Thirteen",
+          "start_position": 46617,
+          "end_position": 46625,
+          "parsed_value": 13.0,
+          "context": "s touching the subject's genitalia to display it. >>>Thirteen<<<\nof those images or videos, relating to two of the"
+        },
+        {
+          "text": "two",
+          "start_position": 46665,
+          "end_position": 46668,
+          "parsed_value": 2.0,
+          "context": ". Thirteen\nof those images or videos, relating to >>>two<<< of the unidentified women, are solely located on "
+        },
+        {
+          "text": "Two",
+          "start_position": 46737,
+          "end_position": 46740,
+          "parsed_value": 2.0,
+          "context": "d women, are solely located on the black\nSamsung. >>>Two<<< further videos of a third unidentified woman who "
+        },
+        {
+          "text": "three",
+          "start_position": 49426,
+          "end_position": 49431,
+          "parsed_value": 3.0,
+          "context": "ing Mr Muchirahondo performing the sexual acts on >>>three<<< women: “unknown female\none”, 27 “unknown female t"
+        },
+        {
+          "text": "one",
+          "start_position": 49455,
+          "end_position": 49458,
+          "parsed_value": 1.0,
+          "context": "g the sexual acts on three women: “unknown female\n>>>one<<<”, 27 “unknown female three” 28 and “unknown femal"
+        },
+        {
+          "text": "three",
+          "start_position": 49480,
+          "end_position": 49485,
+          "parsed_value": 3.0,
+          "context": "e women: “unknown female\none”, 27 “unknown female >>>three<<<” 28 and “unknown female four”. 29\n[105]\nThe video"
+        },
+        {
+          "text": "four",
+          "start_position": 49510,
+          "end_position": 49514,
+          "parsed_value": 4.0,
+          "context": " 27 “unknown female three” 28 and “unknown female >>>four<<<”. 29\n[105]\nThe videos comprise the sole evidence "
+        },
+        {
+          "text": "two",
+          "start_position": 50472,
+          "end_position": 50475,
+          "parsed_value": 2.0,
+          "context": "s finger or fingers into her genitalia. There are\n>>>two<<< short video clips which support this charge, both"
+        },
+        {
+          "text": "nine",
+          "start_position": 50950,
+          "end_position": 50954,
+          "parsed_value": 9.0,
+          "context": " aside her labia. Each clip is only approximately >>>nine<<< seconds long.\n[22]\nCharge [36], alleging sexual v"
+        },
+        {
+          "text": "two",
+          "start_position": 52268,
+          "end_position": 52271,
+          "parsed_value": 2.0,
+          "context": "sidered a Crown application for leave to withdraw\n>>>two<<< other charges in relation to similar offending wh"
+        },
+        {
+          "text": "two",
+          "start_position": 52396,
+          "end_position": 52399,
+          "parsed_value": 2.0,
+          "context": "s of a fourth unidentified\nwoman, “unknown female >>>two<<<”. 31 Mr Muchirahondo had applied to dismiss these"
+        },
+        {
+          "text": "seven",
+          "start_position": 54912,
+          "end_position": 54917,
+          "parsed_value": 7.0,
+          "context": "tos found on the defendant's\ncellphones depicting >>>seven<<< unidentified women. 34 Some of these images have "
+        },
+        {
+          "text": "one",
+          "start_position": 55273,
+          "end_position": 55276,
+          "parsed_value": 1.0,
+          "context": "ther,\nthe defence challenge is a more fundamental >>>one<<<, based on the report of a sleep expert who review"
+        },
+        {
+          "text": "Three",
+          "start_position": 55799,
+          "end_position": 55804,
+          "parsed_value": 3.0,
+          "context": ". Dr Stanley summarised his opinion in this way:\n“>>>Three<<< of the video/audio clips suggest behaviour that c"
+        },
+        {
+          "text": "three",
+          "start_position": 57770,
+          "end_position": 57775,
+          "parsed_value": 3.0,
+          "context": "ote they\ninclude 16 video clips or photographs of >>>three<<< other unidentified women, in addition to the vide"
+        },
+        {
+          "text": "four",
+          "start_position": 57874,
+          "end_position": 57878,
+          "parsed_value": 4.0,
+          "context": "eo clips\nand photographs relating to the original >>>four<<< “unknown females” which were the subject of charg"
+        },
+        {
+          "text": "one",
+          "start_position": 58068,
+          "end_position": 58071,
+          "parsed_value": 1.0,
+          "context": "d in the following examples.\n[118]\n“Person/folder >>>one<<<” is a series of nine videos and photographs of a "
+        },
+        {
+          "text": "nine",
+          "start_position": 58088,
+          "end_position": 58092,
+          "parsed_value": 9.0,
+          "context": "xamples.\n[118]\n“Person/folder one” is a series of >>>nine<<< videos and photographs of a female, which begins "
+        },
+        {
+          "text": "nine",
+          "start_position": 58149,
+          "end_position": 58153,
+          "parsed_value": 9.0,
+          "context": " and photographs of a female, which begins with a >>>nine<<<\nsecond video of the female lying naked face down "
+        },
+        {
+          "text": "nine",
+          "start_position": 58452,
+          "end_position": 58456,
+          "parsed_value": 9.0,
+          "context": "can be seen, she appears to be asleep. In another >>>nine<<< second\nvideo the female is lying naked, asleep on"
+        },
+        {
+          "text": "two",
+          "start_position": 59107,
+          "end_position": 59110,
+          "parsed_value": 2.0,
+          "context": " looking back at the camera.\n[119]\n“Person/folder >>>two<<<” includes a seven second video of a female lying "
+        },
+        {
+          "text": "seven",
+          "start_position": 59123,
+          "end_position": 59128,
+          "parsed_value": 7.0,
+          "context": " the camera.\n[119]\n“Person/folder two” includes a >>>seven<<< second video of a female lying on her back on a b"
+        },
+        {
+          "text": "one",
+          "start_position": 59467,
+          "end_position": 59470,
+          "parsed_value": 1.0,
+          "context": "Her eyes are closed, she appears to be asleep. On >>>one<<< of the other photographs\nthe female is lying on h"
+        },
+        {
+          "text": "nine",
+          "start_position": 59659,
+          "end_position": 59663,
+          "parsed_value": 9.0,
+          "context": "ed, as in all of the images.\n[120]\n“Person/folder >>>nine<<<” includes a six second video showing Mr Muchiraho"
+        },
+        {
+          "text": "six",
+          "start_position": 59676,
+          "end_position": 59679,
+          "parsed_value": 6.0,
+          "context": "the images.\n[120]\n“Person/folder nine” includes a >>>six<<< second video showing Mr Muchirahondo's penis ente"
+        },
+        {
+          "text": "eighteen",
+          "start_position": 60381,
+          "end_position": 60389,
+          "parsed_value": 18.0,
+          "context": "d close\nup on her genitalia.\n[121]\n“Person/folder >>>eighteen<<<” includes a 10 second video of a female wearing a"
+        },
+        {
+          "text": "nine",
+          "start_position": 61079,
+          "end_position": 61083,
+          "parsed_value": 9.0,
+          "context": "w not supporting herself with her arms. A further\n>>>nine<<< second clip shows intercourse in the same positio"
+        },
+        {
+          "text": "fifteen",
+          "start_position": 61271,
+          "end_position": 61278,
+          "parsed_value": 15.0,
+          "context": "[122]\nIn another of the videos, of “person/folder >>>fifteen<<<”, the woman depicted is conscious but slurring he"
+        },
+        {
+          "text": "two",
+          "start_position": 64858,
+          "end_position": 64861,
+          "parsed_value": 2.0,
+          "context": "y.\n[43]\nIn respect of charge 35, there are simply >>>two<<< short clips of a penis thrusting into a\nvagina. W"
+        },
+        {
+          "text": "two",
+          "start_position": 66209,
+          "end_position": 66212,
+          "parsed_value": 2.0,
+          "context": " on this evidence.\n[45]\nCharge 37 is supported by >>>two<<< videos. There is one additional factor here\ndisti"
+        },
+        {
+          "text": "one",
+          "start_position": 66230,
+          "end_position": 66233,
+          "parsed_value": 1.0,
+          "context": "5]\nCharge 37 is supported by two videos. There is >>>one<<< additional factor here\ndistinguishing it from cha"
+        },
+        {
+          "text": "two",
+          "start_position": 72944,
+          "end_position": 72947,
+          "parsed_value": 2.0,
+          "context": "rges the\ndefendant is facing. While they are just >>>two<<< examples of the alleged propensity,\nwhen seen in "
+        },
+        {
+          "text": "one",
+          "start_position": 77051,
+          "end_position": 77054,
+          "parsed_value": 1.0,
+          "context": "the interpretation of words\nthe appellant said at >>>one<<< point of the 111 call she made and, in particular"
+        },
+        {
+          "text": "two",
+          "start_position": 77637,
+          "end_position": 77640,
+          "parsed_value": 2.0,
+          "context": "uishable on multiple bases. For present purposes, >>>two<<< are relevant. First, Bain was\ndirected at an ante"
+        },
+        {
+          "text": "three",
+          "start_position": 82036,
+          "end_position": 82041,
+          "parsed_value": 3.0,
+          "context": "able body of other evidence\nincluding that of the >>>three<<< complainants who will give evidence that they did"
+        },
+        {
+          "text": "two",
+          "start_position": 84435,
+          "end_position": 84438,
+          "parsed_value": 2.0,
+          "context": "oceeding.\nPropensity applications\n[146]\nThere are >>>two<<< types of propensity evidence to be determined. In"
+        },
+        {
+          "text": "three",
+          "start_position": 84922,
+          "end_position": 84927,
+          "parsed_value": 3.0,
+          "context": "deos of presently unidentified\nwomen found on all >>>three<<< of the phones, as contained in the Crown table of"
+        },
+        {
+          "text": "two",
+          "start_position": 86402,
+          "end_position": 86405,
+          "parsed_value": 2.0,
+          "context": "o supports the admissibility as propensity of the >>>two<<< clips which Dunningham J held were\ninsufficient t"
+        },
+        {
+          "text": "six",
+          "start_position": 86778,
+          "end_position": 86781,
+          "parsed_value": 6.0,
+          "context": " images taken in broadly similar circumstances\nof >>>six<<< other presently unidentified women including when"
+        },
+        {
+          "text": "three",
+          "start_position": 87250,
+          "end_position": 87255,
+          "parsed_value": 3.0,
+          "context": "n my view by the digital files in relation to the >>>three<<< complainants … , … and … ,\neach of whom will say "
+        },
+        {
+          "text": "two",
+          "start_position": 87968,
+          "end_position": 87971,
+          "parsed_value": 2.0,
+          "context": "d ...\n[156]\nThe Crown seeks to call evidence from >>>two<<< women (not complainants), … and … who each met Mr"
+        },
+        {
+          "text": "one",
+          "start_position": 88345,
+          "end_position": 88348,
+          "parsed_value": 1.0,
+          "context": "r to keep drinking. She remembers him only having >>>one<<< or two drinks and also noticed he\nhad a clear zip"
+        },
+        {
+          "text": "two",
+          "start_position": 88352,
+          "end_position": 88355,
+          "parsed_value": 2.0,
+          "context": "ep drinking. She remembers him only having one or >>>two<<< drinks and also noticed he\nhad a clear zip-lock b"
+        },
+        {
+          "text": "one",
+          "start_position": 88667,
+          "end_position": 88670,
+          "parsed_value": 1.0,
+          "context": "owever her friend stopped\nthis from occurring. At >>>one<<< point he took her breast out of her shirt and lic"
+        },
+        {
+          "text": "two",
+          "start_position": 90682,
+          "end_position": 90685,
+          "parsed_value": 2.0,
+          "context": " to permit as propensity evidence the evidence of >>>two<<< non-\ncomplainant witnesses, … and … , of the defe"
+        },
+        {
+          "text": "One",
+          "start_position": 90776,
+          "end_position": 90779,
+          "parsed_value": 1.0,
+          "context": " the defendant's sexualised conduct towards them. >>>One<<< woman\ndescribed being grabbed on the bottom while"
+        },
+        {
+          "text": "four",
+          "start_position": 95599,
+          "end_position": 95603,
+          "parsed_value": 4.0,
+          "context": "Mr Muchirahondo is charged with raping … and with >>>four<<< counts of having unlawful sexual connection\nby di"
+        },
+        {
+          "text": "one",
+          "start_position": 99380,
+          "end_position": 99383,
+          "parsed_value": 1.0,
+          "context": "aring a\nwhite top. Her lower half\nis exposed with >>>one<<< leg on\ntop of a white/black striped\nduvet. The pi"
+        },
+        {
+          "text": "one",
+          "start_position": 99521,
+          "end_position": 99524,
+          "parsed_value": 1.0,
+          "context": "\n \nNew propensity\napplication for “person/\nfolder >>>one<<<”\nNo\n04FDC1FD4849EA0EC6B8772\n46B052DE2.media.0\n9 s"
+        },
+        {
+          "text": "One",
+          "start_position": 100825,
+          "end_position": 100828,
+          "parsed_value": 1.0,
+          "context": "her back with her\nlegs apart and her eyes\nclosed. >>>One<<< hand is above\nher head and the other is\nresting o"
+        },
+        {
+          "text": "two",
+          "start_position": 101274,
+          "end_position": 101277,
+          "parsed_value": 2.0,
+          "context": " \nNew propensity\napplication for “person /\nfolder >>>two<<<”\nNo\nB88D544D6825B8174DFB3F\n8EB6975EE1.media.0\n7 s"
+        },
+        {
+          "text": "One",
+          "start_position": 102230,
+          "end_position": 102233,
+          "parsed_value": 1.0,
+          "context": "Her eyes are\nclosed and she appears to\nbe asleep. >>>One<<< of her arms\nis hanging out from the\nbed.\n \n \nYes,"
+        },
+        {
+          "text": "seven",
+          "start_position": 102828,
+          "end_position": 102833,
+          "parsed_value": 7.0,
+          "context": "y evidence (ruled\nadmissible) of “person /\nfolder >>>seven<<<” 63\nYes, on 1UGL548\nips-0979BCCE-4A8D-4DCAB830-0B"
+        },
+        {
+          "text": "one",
+          "start_position": 103011,
+          "end_position": 103014,
+          "parsed_value": 1.0,
+          "context": " pair of\nblue underwear which\nhave been pulled to >>>one<<<\nside of her genitalia. Mr\nMuchirahondo's hand\npul"
+        },
+        {
+          "text": "nine",
+          "start_position": 103425,
+          "end_position": 103429,
+          "parsed_value": 9.0,
+          "context": " application (to\nbe ruled on) of “person/\nfolde r >>>nine<<<” 64\nYes, on 1UGL548\nips-329DC342-7F79-41BA-\nBAE4-"
+        },
+        {
+          "text": "Six",
+          "start_position": 103492,
+          "end_position": 103495,
+          "parsed_value": 6.0,
+          "context": "1UGL548\nips-329DC342-7F79-41BA-\nBAE4-06C0AB80AF81\n>>>Six<<< second video depicting\nMr Muchirahondo's penis\nen"
+        },
+        {
+          "text": "one",
+          "start_position": 104559,
+          "end_position": 104562,
+          "parsed_value": 1.0,
+          "context": "ar as\nthere have been complaints\nfrom females. At >>>one<<< point\nhe says “my name is Hope\nand I am recording"
+        },
+        {
+          "text": "three",
+          "start_position": 105892,
+          "end_position": 105897,
+          "parsed_value": 3.0,
+          "context": "o closeup\nof … 's genitalia. Mr\nMuchirahondo used >>>three<<<\nfingers and his thumb to\npull apart her genitalia"
+        },
+        {
+          "text": "one",
+          "start_position": 106357,
+          "end_position": 106360,
+          "parsed_value": 1.0,
+          "context": "a\n6 second video where … is\nlying on her back and >>>one<<<\narm can be seen crossed\nover her midriff. She doe"
+        },
+        {
+          "text": "fifteen",
+          "start_position": 107515,
+          "end_position": 107522,
+          "parsed_value": 15.0,
+          "context": "ity evidence (to\nbe ruled on) for “person/\nfolder >>>fifteen<<<” 65\nNo\n0b4fcd7c-\nb18a-4606-8078-\nd250194c7b89\n18 "
+        },
+        {
+          "text": "fourteen",
+          "start_position": 108408,
+          "end_position": 108416,
+          "parsed_value": 14.0,
+          "context": "y evidence (ruled\nadmissible) for “person/\nfolder >>>fourteen<<<” 66\nNo\nsegment_video_1\n12 second video of a\nfemal"
+        },
+        {
+          "text": "seven",
+          "start_position": 108702,
+          "end_position": 108707,
+          "parsed_value": 7.0,
+          "context": "ty evidence (ruled\nadmissible) of “person/\nfolder >>>seven<<<” 67\nYes, on 174LK1F\nips-0979BCCE-4A8D-4DCAB830-0B"
+        },
+        {
+          "text": "one",
+          "start_position": 108885,
+          "end_position": 108888,
+          "parsed_value": 1.0,
+          "context": " pair of\nblue underwear which\nhave been pulled to >>>one<<<\nside of her genitalia. Mr\nMuchirahondo's hand\npul"
+        },
+        {
+          "text": "nine",
+          "start_position": 109380,
+          "end_position": 109384,
+          "parsed_value": 9.0,
+          "context": "y application (to\nbe ruled on) of “person/\nfolder >>>nine<<<” 68\nYes, on 174LK1F\nips-329DC342-7F79-41BA-\nBAE4-"
+        },
+        {
+          "text": "Six",
+          "start_position": 109447,
+          "end_position": 109450,
+          "parsed_value": 6.0,
+          "context": "174LK1F\nips-329DC342-7F79-41BA-\nBAE4-06C0AB80AF81\n>>>Six<<< second video depicting\nMr Muchirahondo's penis\nen"
+        },
+        {
+          "text": "eighteen",
+          "start_position": 110270,
+          "end_position": 110278,
+          "parsed_value": 18.0,
+          "context": "y application (to\nbe ruled on) of “person/\nfolder >>>eighteen<<<”\nNo\n0000680_Carved\n10 second video of a\nfemale we"
+        },
+        {
+          "text": "Five",
+          "start_position": 111812,
+          "end_position": 111816,
+          "parsed_value": 5.0,
+          "context": " an unknown\nfemale's vagina.\n \n \n \n0000664_Carved\n>>>Five<<< second video of Mr\nMuchirahondo's penis\nrubbing a"
+        },
+        {
+          "text": "one",
+          "start_position": 112773,
+          "end_position": 112776,
+          "parsed_value": 1.0,
+          "context": "st dated\n17 February 2022\n \n \n \n34\nUnknown female >>>one<<<,\n“person/folder fourteen”\nsegment_video_1\nRuled a"
+        },
+        {
+          "text": "fourteen",
+          "start_position": 112793,
+          "end_position": 112801,
+          "parsed_value": 14.0,
+          "context": " 2022\n \n \n \n34\nUnknown female one,\n“person/folder >>>fourteen<<<”\nsegment_video_1\nRuled admissible as\npropensity e"
+        },
+        {
+          "text": "two",
+          "start_position": 112894,
+          "end_position": 112897,
+          "parsed_value": 2.0,
+          "context": "nsity evidence by\nDunningham J.\n35\nUnknown female >>>two<<<,\n“person/folder nine”\nips-329DC342-7F79-41BA-\nBAE"
+        },
+        {
+          "text": "nine",
+          "start_position": 112914,
+          "end_position": 112918,
+          "parsed_value": 9.0,
+          "context": "nningham J.\n35\nUnknown female two,\n“person/folder >>>nine<<<”\nips-329DC342-7F79-41BA-\nBAE4-06C0AB80AF81\nand\nss"
+        },
+        {
+          "text": "two",
+          "start_position": 113148,
+          "end_position": 113151,
+          "parsed_value": 2.0,
+          "context": "sity evidence to be\ndetermined.\n36\nUnknown female >>>two<<<,\n“person/folder nine”\nsstg-BE273C48-\nF30D-4E45-\nA"
+        },
+        {
+          "text": "nine",
+          "start_position": 113168,
+          "end_position": 113172,
+          "parsed_value": 9.0,
+          "context": "determined.\n36\nUnknown female two,\n“person/folder >>>nine<<<”\nsstg-BE273C48-\nF30D-4E45-\nAD42-1ABA8F1888AB.vid\n"
+        },
+        {
+          "text": "three",
+          "start_position": 113361,
+          "end_position": 113366,
+          "parsed_value": 3.0,
+          "context": "sity evidence to be\ndetermined.\n37\nUnknown female >>>three<<<,\n“person/folder seven”\nips-0979BCCE-4A8D-4DCAB830"
+        },
+        {
+          "text": "seven",
+          "start_position": 113383,
+          "end_position": 113388,
+          "parsed_value": 7.0,
+          "context": "termined.\n37\nUnknown female three,\n“person/folder >>>seven<<<”\nips-0979BCCE-4A8D-4DCAB830-0BC1058359A3.vid\nand\n"
+        },
+        {
+          "text": "four",
+          "start_position": 113560,
+          "end_position": 113564,
+          "parsed_value": 4.0,
+          "context": "nsity evidence by\nDunningham J.\n38\nUnknown female >>>four<<<,\n“person/folder fifteen”\nbd2b9524-046a-4dd0-\nac47"
+        },
+        {
+          "text": "fifteen",
+          "start_position": 113581,
+          "end_position": 113588,
+          "parsed_value": 15.0,
+          "context": "ningham J.\n38\nUnknown female four,\n“person/folder >>>fifteen<<<”\nbd2b9524-046a-4dd0-\nac47-65891d8deb8f\nApplicatio"
+        },
+        {
+          "text": "four",
+          "start_position": 113707,
+          "end_position": 113711,
+          "parsed_value": 4.0,
+          "context": "sity evidence to be\ndetermined.\n39\nUnknown female >>>four<<<,\n“person/folder fifteen”\n0b4fcd7c-\nb18a-4606-8078"
+        },
+        {
+          "text": "fifteen",
+          "start_position": 113728,
+          "end_position": 113735,
+          "parsed_value": 15.0,
+          "context": "etermined.\n39\nUnknown female four,\n“person/folder >>>fifteen<<<”\n0b4fcd7c-\nb18a-4606-8078-\nd250194c7b89\nApplicati"
+        },
+        {
+          "text": "one",
+          "start_position": 114893,
+          "end_position": 114896,
+          "parsed_value": 1.0,
+          "context": " in total, including some duplicates on more than >>>one<<< of the phones: 33 files on\na black Samsung 174LK1"
+        },
+        {
+          "text": "three",
+          "start_position": 116342,
+          "end_position": 116347,
+          "parsed_value": 3.0,
+          "context": "-propensity extends to all complaints made by the >>>three<<< women who\nwere in long duration intermittent rela"
+        },
+        {
+          "text": "one",
+          "start_position": 117288,
+          "end_position": 117291,
+          "parsed_value": 1.0,
+          "context": "ion to adduce as propensity\nvideos in relation to >>>one<<< of the prior unknown female charges, relating to "
+        },
+        {
+          "text": "two",
+          "start_position": 117357,
+          "end_position": 117360,
+          "parsed_value": 2.0,
+          "context": "known female charges, relating to “unknown female >>>two<<<” and found\non both the black Samsung and the Merc"
+        },
+        {
+          "text": "nine",
+          "start_position": 117565,
+          "end_position": 117569,
+          "parsed_value": 9.0,
+          "context": "24)\n2024 WL 3493202\n © Thomson Reuters.\n41\nfolder >>>nine<<<”. Dunningham J dismissed the two charges based on"
+        },
+        {
+          "text": "two",
+          "start_position": 117599,
+          "end_position": 117602,
+          "parsed_value": 2.0,
+          "context": "ters.\n41\nfolder nine”. Dunningham J dismissed the >>>two<<< charges based on those videos (former charges 35 "
+        },
+        {
+          "text": "two",
+          "start_position": 118314,
+          "end_position": 118317,
+          "parsed_value": 2.0,
+          "context": "is discussed at [128], below.\n44\nHer Honour ruled >>>two<<< of the video clips admissible as propensity.\n45\nR"
+        },
+        {
+          "text": "two",
+          "start_position": 118715,
+          "end_position": 118718,
+          "parsed_value": 2.0,
+          "context": "e n 30, at [43]-[44], relating to “unknown female >>>two<<<” charges.\n54\nThe witnesses' evidence became known"
+        },
+        {
+          "text": "three",
+          "start_position": 119074,
+          "end_position": 119079,
+          "parsed_value": 3.0,
+          "context": "issibility extends to all charges relevant to the >>>three<<< “relationship”\ncomplainants, … , … and … or only "
+        },
+        {
+          "text": "six",
+          "start_position": 119554,
+          "end_position": 119557,
+          "parsed_value": 6.0,
+          "context": "s been identified as the person in “person/folder >>>six<<<”.\n62\n… has been identified as the person in “pers"
+        },
+        {
+          "text": "five",
+          "start_position": 119617,
+          "end_position": 119621,
+          "parsed_value": 5.0,
+          "context": "s been identified as the person in “person/folder >>>five<<<” and “person/folder thirteen”.\n63\nThis relates to"
+        },
+        {
+          "text": "thirteen",
+          "start_position": 119642,
+          "end_position": 119650,
+          "parsed_value": 13.0,
+          "context": "person in “person/folder five” and “person/folder >>>thirteen<<<”.\n63\nThis relates to “unknown female three” in pr"
+        },
+        {
+          "text": "three",
+          "start_position": 119688,
+          "end_position": 119693,
+          "parsed_value": 3.0,
+          "context": "der thirteen”.\n63\nThis relates to “unknown female >>>three<<<” in previous charge lists and comprised charge 37"
+        },
+        {
+          "text": "two",
+          "start_position": 119780,
+          "end_position": 119783,
+          "parsed_value": 2.0,
+          "context": "sed charge 37.\n64\nThis relates to “unknown female >>>two<<<” in previous charge lists and comprised charges 3"
+        },
+        {
+          "text": "four",
+          "start_position": 119965,
+          "end_position": 119969,
+          "parsed_value": 4.0,
+          "context": " Dunningham J.\n65\nThis relates to “unknown female >>>four<<<” in previous charge lists, and comprised charges "
+        },
+        {
+          "text": "one",
+          "start_position": 120065,
+          "end_position": 120068,
+          "parsed_value": 1.0,
+          "context": "ges 38 and 39.\n66\nThis relates to “unknown female >>>one<<<” in previous charge lists, and comprised charge 3"
+        },
+        {
+          "text": "three",
+          "start_position": 120156,
+          "end_position": 120161,
+          "parsed_value": 3.0,
+          "context": "sed charge 34.\n67\nThis relates to “unknown female >>>three<<<” in previous charge lists and comprised charge 37"
+        },
+        {
+          "text": "two",
+          "start_position": 120248,
+          "end_position": 120251,
+          "parsed_value": 2.0,
+          "context": "sed charge 37.\n68\nThis relates to “unknown female >>>two<<<” in previous charge lists and comprised charges 3"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

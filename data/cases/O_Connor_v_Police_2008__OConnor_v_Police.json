@@ -1,0 +1,322 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "O'Connor v Police",
+    "year": 2008,
+    "citation": "HC Invercargill CRI-2008-425-12, 10 October 2008",
+    "court": "NZHC",
+    "court_location": "Invercargill",
+    "judge_name": "Fogarty J",
+    "counsel_prosecution": "M G Sinclair; Preston Russell Law, Invercargill",
+    "counsel_defence": "S Vidal; Queenstown Legal Chambers, Queenstown"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Conviction set aside; evidence excluded on appeal"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood alcohol test results and admission of driving",
+    "evidence_categories": [
+      "biological_forensic",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 20",
+        "description": "Right to be secure against unreasonable search or seizure - unlawful entry onto private property",
+        "quote": "It is supported by s 20 of the NZBORA."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The unlawful entry onto private property breached the right to be secure against unreasonable search or seizure under s 20 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I am satisfied that on the probabilities the evidence was improperly obtained by reason of the unlawful entry onto the property in the first instance.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "With reference to all the criteria in subs (3) there is no doubt that the common law has since the 18th century, at least, required all entry on private property without the consent of the owner to be empowered by some positive law... When weighing this consideration (a) in s 30(3) it is of paramount importance to take into account current Parliamentary policy. That is the policy in s 119. It reflects importance given by Parliament to entry by police officers onto private property.",
+      "note": "Court emphasized the fundamental and longstanding nature of the right to privacy in one's home and Parliament's policy constraining police entry"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "Moving on to the other criteria there is no doubt that the entry was not done in bad faith.",
+      "note": "Court found entry was not in bad faith but did not further characterize whether deliberate, reckless, or inadvertent"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There is no doubt that the accused was intoxicated and that valuable evidence as to the degree of intoxication was obtained.",
+      "note": "Court acknowledged the evidence was valuable"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Driving severely intoxicated is a serious offence. It threatens the safety of other persons on the road.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The other criteria, (e) to (h) do not really have relevance to these facts.",
+      "note": "Court stated this factor did not have relevance to the facts"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The other criteria, (e) to (h) do not really have relevance to these facts.",
+      "note": "Court stated this factor did not have relevance to the facts"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The other criteria, (e) to (h) do not really have relevance to these facts.",
+      "note": "Court stated this factor did not have relevance to the facts"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Parliamentary policy on police entry onto private property as reflected in s 119 Land Transport Act",
+        "direction": "favours_exclusion",
+        "quote": "If Parliament has constrained that to particular circumstances, where is the authority of the Court to liberalise that policy? Certainly not from the NZBORA, whose policy drives in the other direction... There is a case for liberalising entry onto private property where the question of intoxicated driving is involved. But that is an issue which Parliament has already addressed and can further address if need be."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Paramount importance given to the breach of the right to privacy in one's home and Parliamentary policy constraining police entry",
+      "quote": "When weighing this consideration (a) in s 30(3) it is of paramount importance to take into account current Parliamentary policy."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded exclusion was proportionate despite acknowledging the seriousness of the offence and value of the evidence"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Howden v Minister of Transport [1987] 2 NZLR 747",
+        "case_name": "Howden v Minister of Transport",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1987
+      },
+      {
+        "verbatim": "Tipa v Ministry of Transport CA348\\88 17 February 1989",
+        "case_name": "Tipa v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1989
+      },
+      {
+        "verbatim": "King v Police High Court Auckland CRI 2004-404-000211",
+        "case_name": "King v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": null
+      },
+      {
+        "verbatim": "Entick v Carrington (1765) 95 ER 807; 19 St Tr 1029",
+        "case_name": "Entick v Carrington",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1765
+      },
+      {
+        "verbatim": "Robson v Hallett [1967] 2 QB 939",
+        "case_name": "Robson v Hallett",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1967
+      },
+      {
+        "verbatim": "R v Bradley [1997] 15 CRNZ 363",
+        "case_name": "R v Bradley",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Pou [2002] 3 NZLR 637",
+        "case_name": "R v Pou",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2002
+      },
+      {
+        "verbatim": "Bourke v Bourke High Court Christchurch AP 191/96 16 May 1997",
+        "case_name": "Bourke v Bourke",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1997
+      },
+      {
+        "verbatim": "Smith v Police (1996) 14 CRNZ 480",
+        "case_name": "Smith v Police",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1996
+      }
+    ],
+    "precedent_application": "Court analyzed conflicting interpretations of Howden and Tipa regarding implied licence to enter private property. Distinguished between test based on occupier's reasonable expectations versus test based on police officer's lawful purpose. Preferred the former interpretation as supported by Winkelmann J in King and reinforced by NZBORA and s 119 Land Transport Act.",
+    "specific_reasoning": "Court identified two alternative ratios from Howden: (1) implied licence depends on whether occupier gives implied licence for the purposes of entry; (2) implied licence depends on police having reasonable grounds for entry. Court preferred first interpretation, holding that 'residential property occupiers do not give an implied licence to police officers to come onto their property to check whether they or their guests have been driving while intoxicated.' This was reinforced by Parliament's narrow statutory power of entry in s 119."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood alcohol test results and admission of driving",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety of unlawful entry onto private property",
+        "quote": "Moving on to subs (4), in my mind the exclusion of the blood alcohol evidence is proportionate to the impropriety and accordingly I am obliged to exclude the evidence."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved detailed analysis of implied licence doctrine and its relationship to statutory powers of entry under s 119 Land Transport Act. Court resolved conflicting High Court interpretations of Court of Appeal precedents Howden and Tipa. Emphasized that Parliament's enactment of narrow statutory entry powers post-NZBORA should constrain common law implied licence doctrine.",
+    "reasoning_summary": "Court found police entry onto private property unlawful as it could not be justified under s 119 Land Transport Act or implied licence doctrine. Held that occupiers do not give implied licence for police to enter to check for intoxicated driving. Despite acknowledging entry was not in bad faith, offence was serious, and evidence was valuable, court found exclusion proportionate given paramount importance of privacy rights and Parliamentary policy constraining police entry. Conviction set aside as no basis remained without the excluded evidence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court's treatment of factors (e), (g), and (h) was brief - stated they 'do not really have relevance to these facts' - coded as engaged but neutral. The 'effective and credible system of justice' limb of s 30(2)(b) was not expressly invoked by the court.",
+    "processed_date": "2026-07-30T10:57:41.910600",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.99,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[5].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[6].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[8].court: 'unknown'",
+      "Citation format may be incorrect: 'HC Invercargill CRI-2008-425-12, 10 October 2008'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:57:41.911492",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "six",
+          "start_position": 2730,
+          "end_position": 2733,
+          "parsed_value": 6.0,
+          "context": "legally, it should be admitted.\nBackground\n[2]\nAt >>>six<<< o'clock one morning in Queenstown a very intoxica"
+        },
+        {
+          "text": "one",
+          "start_position": 2742,
+          "end_position": 2745,
+          "parsed_value": 1.0,
+          "context": "should be admitted.\nBackground\n[2]\nAt six o'clock >>>one<<< morning in Queenstown a very intoxicated man was "
+        },
+        {
+          "text": "five",
+          "start_position": 3208,
+          "end_position": 3212,
+          "parsed_value": 5.0,
+          "context": "d into a private dwelling. The police car arrived >>>five<<< minutes later. Constable\nTurner went onto the pro"
+        },
+        {
+          "text": "two",
+          "start_position": 7382,
+          "end_position": 7385,
+          "parsed_value": 2.0,
+          "context": "submissions. It is now clear\nto me that there are >>>two<<< conflicting ratios of the decision of the Court o"
+        },
+        {
+          "text": "one",
+          "start_position": 7552,
+          "end_position": 7555,
+          "parsed_value": 1.0,
+          "context": "oing to burden this judgment with discussing each >>>one<<< of these\ncases. Essentially I have to choose betw"
+        },
+        {
+          "text": "two",
+          "start_position": 7609,
+          "end_position": 7612,
+          "parsed_value": 2.0,
+          "context": "these\ncases. Essentially I have to choose between >>>two<<< different interpretations of the Court of Appeal "
+        },
+        {
+          "text": "one",
+          "start_position": 10552,
+          "end_position": 10555,
+          "parsed_value": 1.0,
+          "context": "emoved by the gate being locked.\n[9]\nAccordingly, >>>one<<< of the available ratios of Howden is that the exi"
+        },
+        {
+          "text": "two",
+          "start_position": 11544,
+          "end_position": 11547,
+          "parsed_value": 2.0,
+          "context": " a damaged fence. At about\n11.15 pm that evening, >>>two<<< hours after finding the car, they called at the a"
+        },
+        {
+          "text": "two",
+          "start_position": 14672,
+          "end_position": 14675,
+          "parsed_value": 2.0,
+          "context": "d committed an offence.\n[15]\nTo sum up, there are >>>two<<< alternative interpretations of Howden and Tipa, w"
+        },
+        {
+          "text": "two",
+          "start_position": 15064,
+          "end_position": 15067,
+          "parsed_value": 2.0,
+          "context": "rivate property.\n[16]\nIt may be argued that those >>>two<<< interpretations are not alternatives. Certainly, "
+        },
+        {
+          "text": "two",
+          "start_position": 17046,
+          "end_position": 17049,
+          "parsed_value": 2.0,
+          "context": "et mentioned. There were in the house at the time >>>two<<< Irish\nmen, both of whom were intoxicated. However"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

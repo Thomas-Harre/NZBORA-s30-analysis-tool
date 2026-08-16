@@ -1,0 +1,643 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Gosset v R",
+    "year": 2021,
+    "citation": "[2021] NZCA 187",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Goddard J, Lang J, Hinton J",
+    "counsel_prosecution": "M J Lillico; Crown Law Office, Wellington",
+    "counsel_defence": "J R Rapley QC and S J Bird for Mr Gosset; A M Toohey and C A Twyman for Mr Martin"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder (s 167 Crimes Act 1961), party liability (s 66(2) Crimes Act 1961), plus firearm and drug offences",
+    "offence_categories": [
+      "violence",
+      "firearms",
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Both appellants appealed conviction; Mr Martin also appealed sentence. All appeals dismissed."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Video-recorded police interview with Mr Gosset containing admissions of involvement in the murder",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23",
+        "description": "Right to consult a lawyer - alleged breach by continuing to question after Mr Gosset referenced needing a lawyer",
+        "quote": "Mr Rapley submitted that the approach adopted by the officers deprived Mr Gosset of an ability to effectively exercise his right to counsel and, in consequence, his right to refrain from making a further statement about the relevant evening."
+      },
+      {
+        "provision": "s 24",
+        "description": "Right to refrain from making a statement",
+        "quote": "Contrary to ss 23 and 24 of the New Zealand Bill of Rights Act 1990 (NZBORA), the officers ignored Mr Gosset's invocations of his right to counsel and continued to question him about the night of Mr Lomax's death. This was inconsistent with his right to legal advice and to refrain from making a statement on the subject."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court found no breach of ss 23 or 24 NZBORA, concluding that Mr Gosset did not display reluctance to participate in the interview without first speaking with a lawyer, and his references to talking to a lawyer only related to the specific question of who borrowed his vehicle."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "We have concluded that although there was a breach of r 5 of the Practice Note, the admissions made during the third segment of the interview were not obtained unfairly. Nor do we consider that the other complaints made about the interview, taken together, mean that those admissions were obtained unfairly. It follows that the evidence was not improperly obtained for the purposes of s 30.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach of NZBORA rights, so did not assess importance or seriousness of intrusion in the s 30 context"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "The decision to turn off the recording device in the second break was not taken in bad faith. The omission to turn it back on again before asking questions about the relevant events was a breach of the Practice Note but was not done recklessly or in bad faith.",
+      "note": "Court found breach of Practice Note r 5 but characterized it as neither deliberate, reckless, nor in bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence sought to be excluded comprised important inculpatory admissions and was a significant and critical part of the Crown's case. The Judge had already concluded that there was no concern in relation to the reliability of those admissions.",
+      "note": "Court emphasized the admissions were reliable and critical to the Crown case"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Murder is a very serious charge: in this case, the seriousness of the charge points against exclusion of reliable evidence that sheds light on responsibility for the offending and enables the person responsible to be held accountable for their actions.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Causal link between breach and admissions",
+        "direction": "favours_admission",
+        "quote": "Importantly, any causative link between the failure to record the second break and the various other complaints about the interview process made by Mr Gosset, and the admissions sought to be excluded, was in our view at the highest indirect and weak."
+      },
+      {
+        "description": "Reliability of admissions",
+        "direction": "favours_admission",
+        "quote": "The admissions made were, as we concluded in the s 28 context, reliable."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Low weight given to impropriety due to absence of bad faith or recklessness and weak causal link to admissions",
+      "quote": "Although there was a clear breach of r 5 of the Practice Note, there was no overbearing conduct by the officers directed at Mr Gosset, nor unfairness in the way he was treated, either during the course of the recorded interview or during the unrecorded breaks."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Excluding this evidence would undermine the effectiveness and credibility of the criminal justice system. In these circumstances, it would be disproportionate to exclude Mr Gosset's admissions."
+    },
+    "note": "Court conducted hypothetical balancing exercise, concluding that even if evidence had been improperly obtained, exclusion would be disproportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Hawea [2009] NZCA 127",
+        "case_name": "R v Hawea",
+        "neutral_citation": "[2009] NZCA 127",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Edmonds v R [2012] NZCA 472",
+        "case_name": "Edmonds v R",
+        "neutral_citation": "[2012] NZCA 472",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Milina v R CA300/94, 21 March 1995",
+        "case_name": "Milina v R",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Wichman [2015] NZSC 198, [2016] 1 NZLR 753",
+        "case_name": "R v Wichman",
+        "neutral_citation": "[2015] NZSC 198",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Panoff [2008] NZCA 188",
+        "case_name": "R v Panoff",
+        "neutral_citation": "[2008] NZCA 188",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Ali CA253/99, 8 December 1999",
+        "case_name": "R v Ali",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Hennessey [2009] NZCA 363",
+        "case_name": "R v Hennessey",
+        "neutral_citation": "[2009] NZCA 363",
+        "court": "NZCA",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "The Court applied Chetty's test for cross-examination and unfairness, emphasizing that the touchstone is fairness and that the critical consideration is the effect of questioning, not its form. The Court distinguished Edmonds, finding that unlike in that case, Mr Gosset was not badgered or worn down. The Court applied Milina's principle that absence of recording does not itself constitute unfairness.",
+    "specific_reasoning": "The Court applied Chetty's framework to assess whether the questioning was aggressive, intimidatory, unnecessarily persistent or designed to wear down the suspect. The Court found the questioning approached but did not cross the boundary of what is permitted under r 3 of the Practice Note. The Court emphasized that any breach was minor and did not affect the answers given, distinguishing this from cases where persistent questioning wore down the suspect."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Video-recorded police interview containing admissions",
+        "admissible": true,
+        "reason": "Evidence not improperly obtained; no breach of ss 28 or 30 Evidence Act. Although there was a breach of Practice Note r 5 by failing to record discussions during second break, this did not render the admissions unfair or unreliable. No causal link between unrecorded break and subsequent admissions.",
+        "quote": "We have concluded that although there was a breach of r 5 of the Practice Note, the admissions made during the third segment of the interview were not obtained unfairly. Nor do we consider that the other complaints made about the interview, taken together, mean that those admissions were obtained unfairly. It follows that the evidence was not improperly obtained for the purposes of s 30."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a joint trial of two co-defendants who each blamed the other for firing the fatal shots. The Crown proceeded on the basis that it could not prove which defendant fired the fatal shots, but that both were guilty either as principal or as party to murder. The admissibility challenge focused on a video-recorded interview where the key admissions were made after an unrecorded break in which police discussed the defendant's partner and family. The Court found the catalyst for the admissions was not the unrecorded discussion but rather being confronted with the co-defendant's statement.",
+    "reasoning_summary": "The Court of Appeal dismissed Mr Gosset's appeal against conviction, finding no error in the High Court's admission of his video interview. The Court found: (1) under s 28, the circumstances of the interview were not likely to have adversely affected reliability - Mr Gosset appeared calm and rational despite methamphetamine use and lack of sleep, and understood the jeopardy he faced; (2) under s 30, although there was a breach of Practice Note r 5 by failing to record discussions during the second break, the evidence was not improperly obtained because the admissions were not obtained unfairly - the catalyst for Mr Gosset's change of position was being told of Mr Martin's statement, not the unrecorded discussions about his partner; (3) hypothetically, even if the evidence had been improperly obtained, exclusion would be disproportionate given the lack of bad faith, the reliability of the admissions, their importance to the Crown case, the seriousness of the murder charge, and the weak causal link between any impropriety and the admissions. The Court also dismissed Mr Martin's appeal against conviction and sentence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a comprehensive Court of Appeal decision addressing both s 28 and s 30 challenges. The Court found no impropriety under s 30, so most s 30(3) factors were not engaged. However, the Court conducted a hypothetical balancing exercise assuming impropriety had been found, which allowed extraction of some factor analysis. The Court's reasoning on the lack of causal connection between the unrecorded break and the admissions was central to both the s 30(2)(a) finding and the hypothetical s 30(2)(b) balancing.",
+    "processed_date": "2026-07-30T19:13:35.265934",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.8,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:13:35.266655",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1541,
+          "end_position": 1544,
+          "parsed_value": 2.0,
+          "context": "bury. Mr Lomax was\nshot numerous times, including >>>two<<< shots to the head at close range which killed him"
+        },
+        {
+          "text": "two",
+          "start_position": 1769,
+          "end_position": 1772,
+          "parsed_value": 2.0,
+          "context": " Mr Lomax. Each blames the other.\n[2]\nFollowing a >>>two<<<-week trial before Mander J in the High Court, bot"
+        },
+        {
+          "text": "one",
+          "start_position": 1846,
+          "end_position": 1849,
+          "parsed_value": 1.0,
+          "context": "r J in the High Court, both men were convicted on >>>one<<< charge\nof murder. 1 The Crown closed on the basis"
+        },
+        {
+          "text": "one",
+          "start_position": 1905,
+          "end_position": 1908,
+          "parsed_value": 1.0,
+          "context": "e\nof murder. 1 The Crown closed on the basis that >>>one<<< of the appellants must have been the person who\ns"
+        },
+        {
+          "text": "one",
+          "start_position": 4098,
+          "end_position": 4101,
+          "parsed_value": 1.0,
+          "context": "he left knee with the shotgun. A second shot from >>>one<<< of the men hit Mr\nLomax in the chest. Multiple sh"
+        },
+        {
+          "text": "One",
+          "start_position": 4195,
+          "end_position": 4198,
+          "parsed_value": 1.0,
+          "context": "ple shots were fired from the sawn-off .22 rifle. >>>One<<< of the appellants reloaded\nthe shotgun and shot M"
+        },
+        {
+          "text": "one",
+          "start_position": 5221,
+          "end_position": 5224,
+          "parsed_value": 1.0,
+          "context": "ar he had\nbeen travelling in. The shotgun was the >>>one<<< used to kill Mr Lomax. In the car, police also fo"
+        },
+        {
+          "text": "four",
+          "start_position": 5647,
+          "end_position": 5651,
+          "parsed_value": 4.0,
+          "context": "\n6.59 grams of methamphetamine, distributed among >>>four<<< bags, along with scales and a pipe. He was\ninterv"
+        },
+        {
+          "text": "three",
+          "start_position": 6027,
+          "end_position": 6032,
+          "parsed_value": 3.0,
+          "context": "missibility\n[14]\nOn 15 February 2019, following a >>>three<<<-day pre-trial hearing, Mander J ruled that Mr Gos"
+        },
+        {
+          "text": "one",
+          "start_position": 26478,
+          "end_position": 26481,
+          "parsed_value": 1.0,
+          "context": "break comes from the (largely consistent, save in >>>one<<< important respect)\nevidence given by the officers"
+        },
+        {
+          "text": "one",
+          "start_position": 26968,
+          "end_position": 26971,
+          "parsed_value": 1.0,
+          "context": "hould “tell the truth” and said that “if this was\n>>>one<<< of his children in this situation, what advice wo"
+        },
+        {
+          "text": "two",
+          "start_position": 30309,
+          "end_position": 30312,
+          "parsed_value": 2.0,
+          "context": "ond break was broadly consistent with that of\nthe >>>two<<< officers. The only real dispute was around what D"
+        },
+        {
+          "text": "four",
+          "start_position": 35312,
+          "end_position": 35316,
+          "parsed_value": 4.0,
+          "context": "\nprobably been to for, about, known you for\nabout >>>four<<< hours personally.\n[Mr Gosset]\nHmm.\n[Detective Ste"
+        },
+        {
+          "text": "four",
+          "start_position": 35410,
+          "end_position": 35414,
+          "parsed_value": 4.0,
+          "context": "ve Sterne]\nAnd what I've learned over, over those >>>four<<<\nhours, is that, you're a, you're a family man.\n[M"
+        },
+        {
+          "text": "two",
+          "start_position": 37721,
+          "end_position": 37724,
+          "parsed_value": 2.0,
+          "context": "t happened with [Mr\nLomax] is probably limited to >>>two<<< people.\n[Mr Gosset]\nTwo, two, potentials.\n[Detect"
+        },
+        {
+          "text": "Two",
+          "start_position": 37745,
+          "end_position": 37748,
+          "parsed_value": 2.0,
+          "context": "x] is probably limited to two people.\n[Mr Gosset]\n>>>Two<<<, two, potentials.\n[Detective Sergeant Power]\nTwo "
+        },
+        {
+          "text": "two",
+          "start_position": 37750,
+          "end_position": 37753,
+          "parsed_value": 2.0,
+          "context": " probably limited to two people.\n[Mr Gosset]\nTwo, >>>two<<<, potentials.\n[Detective Sergeant Power]\nTwo peopl"
+        },
+        {
+          "text": "Two",
+          "start_position": 37794,
+          "end_position": 37797,
+          "parsed_value": 2.0,
+          "context": "\nTwo, two, potentials.\n[Detective Sergeant Power]\n>>>Two<<< people.\n[Mr Gosset]\nKillers, right.\n[Detective Se"
+        },
+        {
+          "text": "one",
+          "start_position": 37982,
+          "end_position": 37985,
+          "parsed_value": 1.0,
+          "context": "etective Sterne]\n[Nods]\n[Mr Gosset]\nOkay. And so, >>>one<<< is me, potentially, and one is [Mr Martin]?\n[Dete"
+        },
+        {
+          "text": "one",
+          "start_position": 38010,
+          "end_position": 38013,
+          "parsed_value": 1.0,
+          "context": "Gosset]\nOkay. And so, one is me, potentially, and >>>one<<< is [Mr Martin]?\n[Detective Sergeant Power]\nHmm.\n["
+        },
+        {
+          "text": "one",
+          "start_position": 40101,
+          "end_position": 40104,
+          "parsed_value": 1.0,
+          "context": "church.\nMr Gosset accepted that he knew it was a “>>>one<<< way trip for Lomax”.\n[56]\nThere was one final bre"
+        },
+        {
+          "text": "one",
+          "start_position": 40141,
+          "end_position": 40144,
+          "parsed_value": 1.0,
+          "context": "it was a “one way trip for Lomax”.\n[56]\nThere was >>>one<<< final break at 4.08 pm before the conclusion of t"
+        },
+        {
+          "text": "six",
+          "start_position": 49694,
+          "end_position": 49697,
+          "parsed_value": 6.0,
+          "context": "nterview should have been excluded under s 30 for >>>six<<< (overlapping)\nreasons:\n\nGosset v R, [2021] NZCA 1"
+        },
+        {
+          "text": "two",
+          "start_position": 52162,
+          "end_position": 52165,
+          "parsed_value": 2.0,
+          "context": "uring the second break coincided\nwith that of the >>>two<<< police officers, with one exception: Mr Gosset's "
+        },
+        {
+          "text": "one",
+          "start_position": 52188,
+          "end_position": 52191,
+          "parsed_value": 1.0,
+          "context": "ncided\nwith that of the two police officers, with >>>one<<< exception: Mr Gosset's claim that he was told tha"
+        },
+        {
+          "text": "six",
+          "start_position": 54745,
+          "end_position": 54748,
+          "parsed_value": 6.0,
+          "context": "32\nDiscussion\n[72]\nWe address in turn each of the >>>six<<< matters relied on by Mr Gosset as reasons for exc"
+        },
+        {
+          "text": "two",
+          "start_position": 58490,
+          "end_position": 58493,
+          "parsed_value": 2.0,
+          "context": "uld endeavour to achieve a proper balance between >>>two<<< competing policies: on\nthe one hand, protecting a"
+        },
+        {
+          "text": "one",
+          "start_position": 58521,
+          "end_position": 58524,
+          "parsed_value": 1.0,
+          "context": "er balance between two competing policies: on\nthe >>>one<<< hand, protecting accused persons from inquisitori"
+        },
+        {
+          "text": "one",
+          "start_position": 58856,
+          "end_position": 58859,
+          "parsed_value": 1.0,
+          "context": "ing\nor closed questions may be unobjectionable in >>>one<<< context but objectionable in another. The key\ncon"
+        },
+        {
+          "text": "two",
+          "start_position": 59789,
+          "end_position": 59792,
+          "parsed_value": 2.0,
+          "context": "cases, show that false confessions typically have >>>two<<< main causes:\n‘manipulative or coercive interrogat"
+        },
+        {
+          "text": "one",
+          "start_position": 66601,
+          "end_position": 66604,
+          "parsed_value": 1.0,
+          "context": "rmal\nand unrecorded interview before embarking on >>>one<<< that is recorded, the risk is the kind of\nchallen"
+        },
+        {
+          "text": "one",
+          "start_position": 72437,
+          "end_position": 72440,
+          "parsed_value": 1.0,
+          "context": "ed my ute.\n[Detective Sterne]\nYour ute, mean the, >>>one<<< you told us about before.\n[94]\nMr Rapley submitte"
+        },
+        {
+          "text": "two",
+          "start_position": 80986,
+          "end_position": 80989,
+          "parsed_value": 2.0,
+          "context": "hat on the Monday, or at least by that night, the >>>two<<< defendants\nhad agreed to dupe Mr Lomax into accom"
+        },
+        {
+          "text": "one",
+          "start_position": 81196,
+          "end_position": 81199,
+          "parsed_value": 1.0,
+          "context": "ith a firearm, or\nto assault him with a firearm - >>>one<<< or other of those goals was the unlawful purpose\n"
+        },
+        {
+          "text": "one",
+          "start_position": 82148,
+          "end_position": 82151,
+          "parsed_value": 1.0,
+          "context": "ing from the pursuit of that unlawful goal — that >>>one<<<\nof them may kill Mr Lomax with murderous intent.\n"
+        },
+        {
+          "text": "one",
+          "start_position": 82247,
+          "end_position": 82250,
+          "parsed_value": 1.0,
+          "context": "nt.\n[81]\nThe Crown says that you can be sure that >>>one<<< of the defendants murdered Mr Lomax\nthat night by"
+        },
+        {
+          "text": "two",
+          "start_position": 82374,
+          "end_position": 82377,
+          "parsed_value": 2.0,
+          "context": "d, and that, while you may not be sure who of\nthe >>>two<<< that was, you can be sure that each was a party t"
+        },
+        {
+          "text": "two",
+          "start_position": 82756,
+          "end_position": 82759,
+          "parsed_value": 2.0,
+          "context": "Crown says it is not required to prove who of the >>>two<<< defendants killed Mr Lomax.\nProceeding on the bas"
+        },
+        {
+          "text": "one",
+          "start_position": 82891,
+          "end_position": 82894,
+          "parsed_value": 1.0,
+          "context": " Mr Lomax was murdered and\nthat it must have been >>>one<<< of the defendants who did that, the Crown says th"
+        },
+        {
+          "text": "two",
+          "start_position": 83076,
+          "end_position": 83079,
+          "parsed_value": 2.0,
+          "context": " able to\nprove beyond reasonable doubt who of the >>>two<<< defendants the murderer was, both\ndefendants are "
+        },
+        {
+          "text": "two",
+          "start_position": 83606,
+          "end_position": 83609,
+          "parsed_value": 2.0,
+          "context": "dge observed, “[i]t is well-established that when >>>two<<< or more people are charged with offending\nin a jo"
+        },
+        {
+          "text": "two",
+          "start_position": 84082,
+          "end_position": 84085,
+          "parsed_value": 2.0,
+          "context": " the nature of the Crown case against each of the >>>two<<<\ndefendants that required a different approach.\n[1"
+        },
+        {
+          "text": "two",
+          "start_position": 86211,
+          "end_position": 86214,
+          "parsed_value": 2.0,
+          "context": "eloaded the firearm and shot the victim a further >>>two<<<\ntimes in the chest. Mr Gosset then turned to the "
+        },
+        {
+          "text": "six",
+          "start_position": 86545,
+          "end_position": 86548,
+          "parsed_value": 6.0,
+          "context": "awful discharge of a firearm. He\nwas sentenced to >>>six<<< and a half years' imprisonment. 44\n[114]\nMander J"
+        },
+        {
+          "text": "two",
+          "start_position": 86752,
+          "end_position": 86755,
+          "parsed_value": 2.0,
+          "context": " case did not depend on establishing which of the >>>two<<< defendants fatally shot Mr Lomax. So\nthe evidence"
+        },
+        {
+          "text": "two",
+          "start_position": 89242,
+          "end_position": 89245,
+          "parsed_value": 2.0,
+          "context": "ted inconsistencies in the Crown case against the >>>two<<< defendants.\nShe submitted that the jury should ha"
+        },
+        {
+          "text": "one",
+          "start_position": 93368,
+          "end_position": 93371,
+          "parsed_value": 1.0,
+          "context": " that on the Monday\nnight it was the intention of >>>one<<< of the defendants, for example, to kill Mr Lomax "
+        },
+        {
+          "text": "one",
+          "start_position": 93734,
+          "end_position": 93737,
+          "parsed_value": 1.0,
+          "context": "e Monday night.\n[91]\nIf you were to conclude that >>>one<<< defendant, taking the example that I have just gi"
+        },
+        {
+          "text": "one",
+          "start_position": 94915,
+          "end_position": 94918,
+          "parsed_value": 1.0,
+          "context": "reement to\ncarry out an unlawful goal even though >>>one<<< of the defendant's intentions was more\nserious th"
+        },
+        {
+          "text": "one",
+          "start_position": 95128,
+          "end_position": 95131,
+          "parsed_value": 1.0,
+          "context": " So, again, for example, if you were to find that\n>>>one<<< of the defendants had an intention to kill Mr Lom"
+        },
+        {
+          "text": "one",
+          "start_position": 95487,
+          "end_position": 95490,
+          "parsed_value": 1.0,
+          "context": "ous harm with a firearm.\nIf you were to find that >>>one<<< defendant had an intention to kill and the other "
+        },
+        {
+          "text": "two",
+          "start_position": 95632,
+          "end_position": 95635,
+          "parsed_value": 2.0,
+          "context": "m, then the common unlawful purpose shared by the\n>>>two<<< defendants would have been an intention to assaul"
+        },
+        {
+          "text": "one",
+          "start_position": 95755,
+          "end_position": 95758,
+          "parsed_value": 1.0,
+          "context": "rearm.\nFor completeness, if you were to find that >>>one<<< defendant had an intention to cause\nbodily injury"
+        },
+        {
+          "text": "six",
+          "start_position": 96979,
+          "end_position": 96982,
+          "parsed_value": 6.0,
+          "context": "tarting point for the MPI of 16 years and added a >>>six<<<-month uplift for previous offending.\n[126]\nMs Too"
+        },
+        {
+          "text": "six",
+          "start_position": 99862,
+          "end_position": 99865,
+          "parsed_value": 6.0,
+          "context": "The Judge then went on to explain the basis for a >>>six<<<-month uplift in relation to Mr Martin:\n“[24]\nAs I"
+        },
+        {
+          "text": "six",
+          "start_position": 100534,
+          "end_position": 100537,
+          "parsed_value": 6.0,
+          "context": "t to the\ncommunity, is required to be marked by a >>>six<<< month uplift to the minimum term.”\n[132]\nGiven th"
+        },
+        {
+          "text": "six",
+          "start_position": 100987,
+          "end_position": 100990,
+          "parsed_value": 6.0,
+          "context": "Nor could there be any criticism of the uplift\nof >>>six<<< months for Mr Martin's previous offending.\n[133]\n"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

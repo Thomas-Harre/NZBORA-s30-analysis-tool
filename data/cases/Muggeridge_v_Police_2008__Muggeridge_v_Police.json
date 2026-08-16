@@ -1,0 +1,296 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Muggeridge v Police",
+    "year": 2008,
+    "citation": "HC Tauranga CRI-2008-463-57, 2 December 2008",
+    "court": "NZHC",
+    "court_location": "Tauranga",
+    "judge_name": "Woodhouse J",
+    "counsel_prosecution": "C Harold, Ronayne Hollister-Jones Lellman, Office of the Crown Solicitor, Tauranga",
+    "counsel_defence": "R Gowing, Gowing & Co., Solicitors, Whakatane"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Conviction quashed, evidence from evidential breath test ruled inadmissible, charge dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Right to elect blood test under s 70A Land Transport Act 1998",
+        "quote": "In my judgment the right provided in s 70 is an important right and I agree with Mr Gowing that the reasons for that are as set out in the Alywin decision."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The case concerned a statutory right under the Land Transport Act 1998, not NZBORA rights"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "In my judgment those steps resulted in unfairness to the appellant, notwithstanding that there is no question as to bone fides of the police officer.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "In my judgment the right provided in s 70 is an important right and I agree with Mr Gowing that the reasons for that are as set out in the Alywin decision.",
+      "note": "The court emphasized the importance of the right to elect a blood test as a safeguard introduced by Parliament"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "In my judgment those steps resulted in unfairness to the appellant, notwithstanding that there is no question as to bone fides of the police officer.",
+      "note": "The court found no bad faith or deliberate impropriety, but unfairness nonetheless resulted"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I am also mindful of the fact that under s 33 that the evidence that would otherwise be admissible is decisive; that is, the evidence from the evidential breath test.",
+      "note": "The court noted the evidence was decisive"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I also agree that the offence is not particularly serious if weighed in relation to the full range of offences in the Crimes Act and other enactments. That is not to suggest that drink driving is not a serious problem and that the offence is not of great consequence. But the task of the Court under s 33 is to weigh this offence against all other offences.",
+      "note": "The court found the offence not particularly serious when weighed against the full range of offences"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": "Reduction of fine or modification of sentence",
+      "quote": "A possibility in this case might be to reduce the fine of $450 that was imposed, or to modify the sentence in some other or additional way. However, in my opinion, that does not sufficiently deal with the consequences of what has occurred in this case.",
+      "note": "The court considered but rejected alternative remedies as inadequate"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Effect of police advice on appellant's decision-making",
+        "direction": "favours_exclusion",
+        "quote": "There was clear evidence in this case that the effect of the information provided to the appellant — about the police officer's understanding of the result of blood tests — was to persuade the appellant not to elect to provide a blood sample."
+      },
+      {
+        "description": "Partial or misleading information provided to appellant",
+        "direction": "favours_exclusion",
+        "quote": "The fact is that in this case the appellant was only partially informed, if not misinformed. The appellant's own evidence, accepted by the Judge, was that she could see no point in electing to provide the blood sample. But as the Court of Appeal made clear in R v Aylwin there is a lot of point for a motorist in electing to provide a blood sample. In this case the appellant was given some information providing a reason not to provide a blood sample. But she was not told, for example, that on the other hand if she gave a blood sample she would be able to do something which she could not do with the breath test; that is, get an independent analysis."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The court conducted the balancing exercise under s 33 (referenced as s 30 in judgment) but did not expressly articulate the two limbs of s 30(2)(b)"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Aylwin (CA227/07, 6 June 2008)",
+        "case_name": "R v Aylwin",
+        "neutral_citation": "CA227/07",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Livingston v Institute of Environmental Science and Research Ltd (2002) 20 CRNZ 253",
+        "case_name": "Livingston v Institute of Environmental Science and Research Ltd",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Butterworth v Police (2000) 18 CRNZ 122",
+        "case_name": "Butterworth v Police",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2000
+      },
+      {
+        "verbatim": "Harvey v Police (HC WGN, AP104/01, 23 August 2001, Goddard J)",
+        "case_name": "Harvey v Police",
+        "neutral_citation": "HC WGN AP104/01",
+        "court": "NZHC",
+        "year": 2001
+      },
+      {
+        "verbatim": "Driscoll v Police (HC WGN, AP108/88, 27 July 1988, Ellis J)",
+        "case_name": "Driscoll v Police",
+        "neutral_citation": "HC WGN AP108/88",
+        "court": "NZHC",
+        "year": 1988
+      },
+      {
+        "verbatim": "McCafferty v Ministry of Transport (HC AK, M347/84, 18 June 1984, Vautier J)",
+        "case_name": "McCafferty v Ministry of Transport",
+        "neutral_citation": "HC AK M347/84",
+        "court": "NZHC",
+        "year": 1984
+      }
+    ],
+    "precedent_application": "The court distinguished Harvey v Police on the basis that in Harvey there was no evidence the motorist had been influenced, whereas in this case there was clear evidence the appellant was influenced by the police officer's advice. The court relied on R v Aylwin for the proposition that the right to elect a blood test is an important safeguard.",
+    "specific_reasoning": "The court found that unlike Harvey, where the motorist made a voluntary decision 'untrammelled by any influence', in this case there was clear evidence that the appellant had been influenced by the police officer's statement that blood tests generally produce higher readings. The court emphasized that the right to elect a blood test, as explained in Aylwin, includes the ability to obtain an independent analysis, which the appellant was not informed about."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": false,
+        "reason": "Evidence excluded under s 30 Evidence Act 2006 due to unfairness in obtaining it - appellant's right to elect blood test was impaired by partial/misleading information",
+        "quote": "In my judgment, the correct course in this case would have been to exclude the evidence."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a statutory right under the Land Transport Act 1998 rather than NZBORA rights. The impropriety consisted not of failing to comply with mandatory statutory steps (which were all followed) but of taking additional steps outside the statute that resulted in unfairness. The police officer provided partial information that influenced the appellant's decision not to elect a blood test, without informing her of the benefits of doing so (such as obtaining an independent analysis).",
+    "reasoning_summary": "The High Court allowed the appeal and quashed the conviction. While the District Court had focused on whether the police officer's conduct fell below an appropriate standard (finding it did not), the High Court held the wrong question had been asked. The proper inquiry was whether what happened had the effect of influencing the appellant away from electing a blood test. The court found clear evidence that the appellant was influenced by the police officer's statement that blood tests generally produce higher readings. The court held the appellant was only partially informed or misinformed, as she was not told about the benefits of a blood test (such as obtaining an independent analysis). Although the offence was not particularly serious and the evidence was decisive, and although there was no bad faith, the court found the right to elect a blood test was an important safeguard and alternative remedies (such as reducing the fine) would not adequately address the unfairness. The evidence was therefore excluded."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The judgment refers to s 33 of the Evidence Act when discussing the balancing exercise, but this appears to be a reference to s 30 (the judgment uses both). The court did not expressly articulate the two limbs of s 30(2)(b) but did conduct a balancing exercise weighing various factors.",
+    "processed_date": "2026-07-30T10:54:07.395524",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.86,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[2].court: 'unknown'",
+      "Citation format may be incorrect: 'HC Tauranga CRI-2008-463-57, 2 December 2008'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:54:07.395898",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 4176,
+          "end_position": 4179,
+          "parsed_value": 1.0,
+          "context": " head\nI thought I might as well go with the lower >>>one<<< of the two, and then I got\nadvised that it could "
+        },
+        {
+          "text": "two",
+          "start_position": 4187,
+          "end_position": 4190,
+          "parsed_value": 2.0,
+          "context": "ught I might as well go with the lower one of the >>>two<<<, and then I got\nadvised that it could take up to "
+        },
+        {
+          "text": "one",
+          "start_position": 4796,
+          "end_position": 4799,
+          "parsed_value": 1.0,
+          "context": " because I thought I might as well take the lower\n>>>one<<< of the two.\n“12.\nUnder cross-examination, the app"
+        },
+        {
+          "text": "two",
+          "start_position": 4807,
+          "end_position": 4810,
+          "parsed_value": 2.0,
+          "context": "thought I might as well take the lower\none of the >>>two<<<.\n“12.\nUnder cross-examination, the appellant was "
+        },
+        {
+          "text": "one",
+          "start_position": 5347,
+          "end_position": 5350,
+          "parsed_value": 1.0,
+          "context": "gher reading, you might as well go with the lower >>>one<<<, that's the whole\npoint. But I may not, it may no"
+        },
+        {
+          "text": "two",
+          "start_position": 9158,
+          "end_position": 9161,
+          "parsed_value": 2.0,
+          "context": " alcohol.”\n[8]\nThe learned Judge then referred to >>>two<<< cases referred to by Mr Gowing, for the appellant"
+        },
+        {
+          "text": "two",
+          "start_position": 10652,
+          "end_position": 10655,
+          "parsed_value": 2.0,
+          "context": "vely friendly\nand open communications between the >>>two<<< protagonists, the police officer, on the one\nhand"
+        },
+        {
+          "text": "one",
+          "start_position": 10697,
+          "end_position": 10700,
+          "parsed_value": 1.0,
+          "context": " the two protagonists, the police officer, on the >>>one<<<\nhand, and Ms Muggeridge on the other. I also need"
+        },
+        {
+          "text": "one",
+          "start_position": 11636,
+          "end_position": 11639,
+          "parsed_value": 1.0,
+          "context": " compliance. The 10 minute period is\nunargued. No->>>one<<< is suggesting that 10 minutes were not given. Ful"
+        },
+        {
+          "text": "three",
+          "start_position": 16335,
+          "end_position": 16340,
+          "parsed_value": 3.0,
+          "context": "[13]\nThe submission was supported by reference to >>>three<<< cases: Harvey v Police (HC WGN, AP104/01,\n23 Augu"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

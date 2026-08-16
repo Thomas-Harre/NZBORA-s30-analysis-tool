@@ -1,0 +1,362 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Evans v Royal New Zealand Society for the Prevention of Cruelty to Animals Inc",
+    "year": 2024,
+    "citation": "[2024] NZCA 668",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Powell J (Katz J, Dunningham J, Powell J)",
+    "counsel_prosecution": "S B C O'Connor and R W Belcher; Crown Solicitor, Auckland",
+    "counsel_defence": "A M Simperingham; Woodward Chrisp Lawyers, Gisborne"
+  },
+  "charges_context": {
+    "nature_of_charges": "Ill treatment of horses and failure to ensure the needs of horses in care were met",
+    "offence_categories": [
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for leave to bring a second appeal declined. High Court had quashed 23 convictions based on CCTV evidence but upheld 7 convictions based on inspection observations and downstream evidence from seized horses."
+  },
+  "evidence_details": {
+    "type_of_evidence": "CCTV surveillance footage, inspection observations, veterinary and farrier examinations of seized horses",
+    "evidence_categories": [
+      "surveillance_video",
+      "documentary",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - CCTV surveillance",
+        "quote": "Mr Evans objected to the admissibility of the CCTV film footage. He contended the SPCA had obtained it in breach of his right under s 21 of the New Zealand Bill of Rights Act 1990 (NZBORA) to be free from unreasonable search and seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The High Court ruled that the CCTV footage was improperly obtained as the SPCA could never have legally obtained authority to undertake such video surveillance from inside the property"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Lang J ruled that the CCTV footage of the stables was improperly obtained as the SPCA could never have legally obtained the authority to undertake such video surveillance from inside the property. As a result, Lang J concluded the evidence ought to have been excluded at trial under the proportionality test in s 30 of the Evidence Act 2006 (EA).",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court of Appeal did not engage with s 30(3) factors as it was determining leave to appeal, not conducting s 30 analysis itself"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": null,
+      "quote": "ruling the downstream evidence to be properly obtained and admissible despite being connected to a search warrant that was obtained with partial reliance on illegally gathered CCTV footage is not in the public interest nor the interests of justice, and is contrary to the need to have an effective and credible system of justice."
+    },
+    "note": "This quote is from appellant's submissions, not the Court's reasoning. The Court of Appeal did not conduct s 30(2)(b) balancing as it found the downstream evidence was not improperly obtained. High Court noted it was not necessary to consider s 30(2)(b) for the downstream evidence."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26 at [47]",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Perry v R [2015] NZCA 530 at [52]",
+        "case_name": "Perry v R",
+        "neutral_citation": "[2015] NZCA 530",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "McAllister v R [2014] NZCA 175, [2014] 2 NZLR 764 at [36]",
+        "case_name": "McAllister v R",
+        "neutral_citation": "[2014] NZCA 175",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Keenan v R [2005] NZSC 63 at [5]",
+        "case_name": "Keenan v R",
+        "neutral_citation": "[2005] NZSC 63",
+        "court": "NZSC",
+        "year": 2005
+      },
+      {
+        "verbatim": "R (CA176/16) v Police [2016] NZCA 403 at [26]",
+        "case_name": "R v Police",
+        "neutral_citation": "[2016] NZCA 403",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Butler v Police [2016] NZCA 27 at [3]",
+        "case_name": "Butler v Police",
+        "neutral_citation": "[2016] NZCA 27",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Warren v R [2016] NZCA 108 at [30]",
+        "case_name": "Warren v R",
+        "neutral_citation": "[2016] NZCA 108",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Wells v R [2015] NZCA 528",
+        "case_name": "Wells v R",
+        "neutral_citation": "[2015] NZCA 528",
+        "court": "NZCA",
+        "year": 2015
+      }
+    ],
+    "precedent_application": "Court applied settled principles regarding leave to appeal, specifically that leave is unlikely to be granted where the appeal raises issues of factual assessment specific to the case circumstances or challenges application of well-established concepts to a particular fact pattern. Court also applied causation principles from Chetty regarding whether evidence would have been obtained but for the impropriety.",
+    "specific_reasoning": "The Court held that the High Court had correctly applied settled law regarding whether evidence was improperly obtained, specifically the 'but for' causation test. The Court found no novel issue or point of law arose, and that the appeal simply sought to revisit factual analysis to obtain a different result."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "CCTV surveillance footage",
+        "admissible": false,
+        "reason": "Improperly obtained in breach of s 21 NZBORA; exclusion proportionate under s 30",
+        "quote": "Lang J ruled that the CCTV footage of the stables was improperly obtained as the SPCA could never have legally obtained the authority to undertake such video surveillance from inside the property. As a result, Lang J concluded the evidence ought to have been excluded at trial under the proportionality test in s 30 of the Evidence Act 2006 (EA)."
+      },
+      {
+        "evidence_category": "Inspection observations and downstream evidence from seized horses",
+        "admissible": true,
+        "reason": "Not improperly obtained; search warrant had sufficient independent grounds without reliance on CCTV footage",
+        "quote": "As a result, although the details of the CCTV footage supported the search warrant application, Lang J held that the detailed information about the inspections provided, in of itself, ample grounds to justify the search warrant being granted... Ultimately Lang J considered that the sufficiency of evidence for a search warrant application was a matter for the Court, and that the SPCA's views on that issue were irrelevant... Justice Lang therefore concluded that the search warrant and downstream evidence was lawfully obtained."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This was an application for leave to bring a second appeal. The Court of Appeal was not conducting a fresh s 30 analysis but determining whether leave should be granted. The case involved regulatory prosecution by SPCA under Animal Welfare Act. The key issue was whether downstream evidence obtained from a search warrant was tainted by earlier unlawful CCTV surveillance, applying causation principles.",
+    "reasoning_summary": "The Court of Appeal declined leave to appeal, finding no matter of general or public importance and no risk of miscarriage of justice. The High Court had correctly applied settled causation principles to determine that the search warrant had sufficient independent grounds without the CCTV footage, so the downstream evidence was not improperly obtained. The proposed appeal merely sought to revisit factual analysis already thoroughly traversed by the lower courts."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_2b_balance.effective_credible_justice"
+    ],
+    "reviewer_notes": "This is a Court of Appeal decision on leave to appeal, not a substantive s 30 analysis. The s 30 analysis was conducted by the High Court (Lang J). The Court of Appeal did not engage with s 30(3) factors directly. The only reference to 'effective and credible system of justice' was in the appellant's submissions, not the Court's reasoning. Most s 30(3) factors are marked as not engaged because the Court of Appeal was not conducting that analysis - it was determining whether the High Court had erred in finding the downstream evidence was not improperly obtained at all.",
+    "processed_date": "2026-07-30T19:52:08.060858",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.59,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:52:08.061399",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "seven",
+          "start_position": 784,
+          "end_position": 789,
+          "parsed_value": 7.0,
+          "context": "ions which relied on\nCCTV evidence and (b) upheld >>>seven<<< convictions which relied on observations made at "
+        },
+        {
+          "text": "seven",
+          "start_position": 905,
+          "end_position": 910,
+          "parsed_value": 7.0,
+          "context": "s; E sought\nleave to appeal against the remaining >>>seven<<< convictions on the grounds that RNZSPCAI had obta"
+        },
+        {
+          "text": "seven",
+          "start_position": 3066,
+          "end_position": 3071,
+          "parsed_value": 7.0,
+          "context": "of Mr\nEvans' convictions and upheld the remaining >>>seven<<<. 5 Lang J then adjusted Mr Evans' sentence on his"
+        },
+        {
+          "text": "seven",
+          "start_position": 3213,
+          "end_position": 3218,
+          "parsed_value": 7.0,
+          "context": " seeks leave to bring a second appeal against his >>>seven<<< remaining convictions. The\napplication is opposed"
+        },
+        {
+          "text": "one",
+          "start_position": 4136,
+          "end_position": 4139,
+          "parsed_value": 1.0,
+          "context": "he administration\nof the criminal law”, including >>>one<<< that has broad application beyond the circumstanc"
+        },
+        {
+          "text": "two",
+          "start_position": 4597,
+          "end_position": 4600,
+          "parsed_value": 2.0,
+          "context": "one, because the appellant has had the benefit of >>>two<<< judgments giving reasons for those factual\nfindin"
+        },
+        {
+          "text": "seven",
+          "start_position": 8588,
+          "end_position": 8593,
+          "parsed_value": 7.0,
+          "context": "ourse of further submissions, the SPCA identified >>>seven<<< charges that did not rely on the CCTV\nevidence. I"
+        },
+        {
+          "text": "seven",
+          "start_position": 8657,
+          "end_position": 8662,
+          "parsed_value": 7.0,
+          "context": "did not rely on the CCTV\nevidence. Instead, those >>>seven<<< charges relied on the records of inspections carr"
+        },
+        {
+          "text": "eleven",
+          "start_position": 9907,
+          "end_position": 9913,
+          "parsed_value": 11.0,
+          "context": "servations of the horses and stables during their >>>eleven<<< visits between 5 April 2017\nand 6 July 2018. 17 A"
+        },
+        {
+          "text": "five",
+          "start_position": 9971,
+          "end_position": 9975,
+          "parsed_value": 5.0,
+          "context": "between 5 April 2017\nand 6 July 2018. 17 Although >>>five<<< of those visits (those that took place on and aft"
+        },
+        {
+          "text": "seven",
+          "start_position": 11953,
+          "end_position": 11958,
+          "parsed_value": 7.0,
+          "context": " dismissed Mr Evans' appeal against the remaining >>>seven<<< charges. 24 Following the\nfiling of further submi"
+        },
+        {
+          "text": "seven",
+          "start_position": 12229,
+          "end_position": 12234,
+          "parsed_value": 7.0,
+          "context": "ntences of 72\nhours community work on each of the >>>seven<<< charges and ordered to pay costs of $7,000. Final"
+        },
+        {
+          "text": "two",
+          "start_position": 12453,
+          "end_position": 12456,
+          "parsed_value": 2.0,
+          "context": "ng the person in charge of horses for a period of >>>two<<< years from 24 August 2023. 25\nThe position of Mr "
+        },
+        {
+          "text": "seven",
+          "start_position": 13557,
+          "end_position": 13562,
+          "parsed_value": 7.0,
+          "context": "r s 30 of the EA. The result would mean Mr Evans' >>>seven<<<\nremaining convictions would also be quashed.\n[20]"
+        },
+        {
+          "text": "five",
+          "start_position": 14280,
+          "end_position": 14284,
+          "parsed_value": 5.0,
+          "context": "ses.\n(c)\nThe High Court erred in holding that the >>>five<<< SPCA inspections that occurred on and\nafter 14 Ju"
+        },
+        {
+          "text": "seven",
+          "start_position": 15299,
+          "end_position": 15304,
+          "parsed_value": 7.0,
+          "context": "nt on the CCTV footage to convict Mr Evans on the >>>seven<<<\nremaining charges. He also notes that the footage"
+        },
+        {
+          "text": "seven",
+          "start_position": 18558,
+          "end_position": 18563,
+          "parsed_value": 7.0,
+          "context": "e sufficiency of the\nevidence of the proof of the >>>seven<<< charges remaining in issue, we note that this iss"
+        },
+        {
+          "text": "seven",
+          "start_position": 18932,
+          "end_position": 18937,
+          "parsed_value": 7.0,
+          "context": "and veterinarians was sufficient to establish the >>>seven<<< charges now in issue. I am\nnot being asked to rev"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

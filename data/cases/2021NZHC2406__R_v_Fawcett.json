@@ -1,0 +1,1038 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Fawcett",
+    "year": 2021,
+    "citation": "[2021] NZHC 2406",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Dunningham J",
+    "counsel_prosecution": "M N Zarifeh and B Hawes for Crown",
+    "counsel_defence": "C W J Stevenson, K H Cook and J V Kane for Defendant"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder (retrial)",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility hearing following successful appeal and retrial order. Original conviction quashed on basis of FASD diagnosis."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Police interview statements and confessions made by defendant between January 2009 and March 2012",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay and to be informed of that right - defendant in custody during non-suspect interviews without caution",
+        "quote": "Section 23(1)(b) of the BORA which states everyone detained 'shall have the right to consult and instruct a lawyer without delay and to be informed of that right;'."
+      },
+      {
+        "provision": "Chief Justice's Practice Note",
+        "description": "Failure to caution person in custody and failure to ensure caution understood given FASD",
+        "quote": "Whenever a member of the police has sufficient evidence to charge a person with an offence, or whenever a member of the police seeks to question a person in custody, the person must be cautioned before being invited to make a statement or answer questions."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court considered whether the failure to caution during non-suspect interviews while defendant was in custody breached s 23(1)(b) NZBORA and the Practice Note, and whether the standard caution given in suspect interviews was sufficient given defendant's FASD"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "not_determined",
+    "basis": "unclear",
+    "quote": null,
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court did not reach s 30 analysis as evidence excluded under s 28"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court did not reach s 30 analysis as evidence excluded under s 28"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court did not reach s 30 analysis as evidence excluded under s 28, though noted quality issues would be relevant if reached"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court did not reach s 30 analysis as evidence excluded under s 28"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court did not reach s 30 analysis as evidence excluded under s 28"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "Court did not reach s 30 analysis as evidence excluded under s 28"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court did not reach s 30 analysis as evidence excluded under s 28"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court did not reach s 30 analysis as evidence excluded under s 28"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court excluded evidence under s 28 and stated: 'As I have excluded the statement under s 28, I do not need to consider this issue.' Court noted in obiter: 'Had I not had fundamental concerns about the statements' reliability because of Mr Fawcett's FASD, coupled with the lack of evidence corroborating his involvement, I doubt that the statements could be considered improperly obtained under s 30, and I would not have to consider the balancing exercise in s 30(2)(b). However, if the balancing exercise was being considered, the obvious problems regarding the quality of the evidence would be a powerful factor pointing to its exclusion.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Fawcett v R [2017] NZCA 597",
+        "case_name": "Fawcett v R",
+        "neutral_citation": "[2017] NZCA 597",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Pora v R [2015] UKPC 9, [2016] 1 NZLR 277",
+        "case_name": "Pora v R",
+        "neutral_citation": "[2015] UKPC 9",
+        "court": "UKPC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Hawea [2009] NZCA 127",
+        "case_name": "R v Hawea",
+        "neutral_citation": "[2009] NZCA 127",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Wichman [2015] NZSC 198, [2016] 1 NZLR 753",
+        "case_name": "R v Wichman",
+        "neutral_citation": "[2015] NZSC 198",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v P (1993) 1 HRNZ 297 (CA)",
+        "case_name": "R v P",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Patten HC Auckland CRI-2006-004-3200, 8 April 2008",
+        "case_name": "R v Patten",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Kumar [2015] NZSC 124, [2016] 1 NZLR 204",
+        "case_name": "R v Kumar",
+        "neutral_citation": "[2015] NZSC 124",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Perry v R [2015] NZCA 530",
+        "case_name": "Perry v R",
+        "neutral_citation": "[2015] NZCA 530",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Perry [2016] NZSC 102",
+        "case_name": "R v Perry",
+        "neutral_citation": "[2016] NZSC 102",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v R CA184/92, 3 August 1993",
+        "case_name": "R v R",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Taliau HC Rotorua T982521, 17 December 1999",
+        "case_name": "R v Taliau",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1999
+      },
+      {
+        "verbatim": "Miranda v Arizona 384 US 436 (1966)",
+        "case_name": "Miranda v Arizona",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1966
+      },
+      {
+        "verbatim": "R v Gavin (1885) 15 Cox C. C 656",
+        "case_name": "R v Gavin",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1885
+      },
+      {
+        "verbatim": "R v Jamieson HC Timaru CRI-2008-076-328, 10 September 2008",
+        "case_name": "R v Jamieson",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Television New Zealand Ltd v Rogers [2007] NZSC 91",
+        "case_name": "Television New Zealand Ltd v Rogers",
+        "neutral_citation": "[2007] NZSC 91",
+        "court": "NZSC",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "The court extensively relied on Pora v R as a parallel case involving FASD diagnosis leading to unreliable confessions. The court applied Wichman's framework for s 28 analysis, particularly the principle that 'circumstances in which the statement was made' encompass the nature and content of the statement and congruence with objective facts. The court also applied principles from R v P regarding the need to ensure defendants with impairments subjectively understand their rights.",
+    "specific_reasoning": "The court distinguished this case from Pora in that there was considerable evidence supporting Mongrel Mob involvement in the murder, whereas Pora's confession was entirely false. However, like Pora, the court found the combination of FASD and lack of corroborating evidence of defendant's personal involvement meant the statements were unreliable. The court applied Wichman's direction that congruence between statements and objective facts is relevant to s 28(2), finding numerous contradictions between defendant's accounts and verifiable evidence (telecommunications data, forensic evidence, DNA evidence)."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Police interview statements (suspect interviews from 10 August 2009 onwards)",
+        "admissible": false,
+        "reason": "Excluded under s 28 Evidence Act - circumstances in which statements were made adversely affected their reliability due to defendant's FASD and lack of corroborating evidence of his direct involvement",
+        "quote": "Given Mr Fawcett's neurodisability which makes him an unreliable historian even when he is endeavouring to tell the truth, and without solid corroborating evidence of his involvement, I consider Mr Fawcett's FASD adversely affected the reliability of his statements and I am satisfied they should be excluded on this ground."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a defendant with foetal alcohol spectrum disorder (FASD) diagnosed after initial conviction. The court conducted extensive analysis of FASD's effects on suggestibility, confabulation, memory, and executive function. The case involved both 'non-suspect' interviews (where defendant was in custody but not cautioned) and formal suspect interviews under caution. The court found defendant gave bewildering variety of accounts, many demonstrably false when checked against telecommunications data, forensic evidence, and DNA evidence. Court distinguished between unreliability caused by deliberate lying versus unreliability caused by neurodisability affecting ability to give accurate account even when trying to tell truth.",
+    "reasoning_summary": "The court excluded the statements under s 28, finding that on the balance of probabilities, the circumstances (primarily defendant's FASD neurodisability combined with lack of corroborating evidence) adversely affected reliability. The court rejected exclusion under s 29 (oppression), finding police conduct did not meet the high threshold despite criticisms of non-suspect interviews. The court found the key admissions on 10 August 2009 were not the product of suggestion or contamination, as defendant volunteered core elements without prompting. However, the court found defendant was fundamentally unreliable as a historian due to FASD, giving accounts that contradicted objective evidence even when apparently trying to tell the truth. Without independent corroboration of his direct involvement in the murder, the statements could not be relied upon. The court noted it did not need to reach s 30 analysis, but observed in obiter that quality problems would be a powerful factor pointing to exclusion if the balancing exercise were required."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "s30_2a_impropriety_finding.improperly_obtained"
+    ],
+    "reviewer_notes": "Court did not make formal finding on whether evidence was improperly obtained under s 30 as it excluded under s 28. The s 30 analysis section contains obiter comments only. The court rejected oppression under s 29 and did not find the non-suspect interviews breached the Practice Note in a way that would make evidence inadmissible, though it was critical of some police conduct. The primary basis for exclusion was reliability under s 28, specifically the combination of FASD neurodisability and lack of corroborating evidence of defendant's direct involvement in the murder.",
+    "processed_date": "2026-07-30T17:12:57.476021",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.6,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:12:57.477105",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "One",
+          "start_position": 1716,
+          "end_position": 1719,
+          "parsed_value": 1.0,
+          "context": "estigation into the murder commenced immediately. >>>One<<< of the lines of enquiry involved\nthe Mongrel Mob."
+        },
+        {
+          "text": "two",
+          "start_position": 4014,
+          "end_position": 4017,
+          "parsed_value": 2.0,
+          "context": " and Manchester Street at around 9.15 pm. She had >>>two<<< clients in quick\nsuccession and was dropped back "
+        },
+        {
+          "text": "two",
+          "start_position": 4280,
+          "end_position": 4283,
+          "parsed_value": 2.0,
+          "context": " some\ncondoms. She was last seen on her corner by >>>two<<< people at around 10.35 pm, but she was not there "
+        },
+        {
+          "text": "one",
+          "start_position": 4338,
+          "end_position": 4341,
+          "parsed_value": 1.0,
+          "context": "le at around 10.35 pm, but she was not there when\n>>>one<<< of those people returned at around 10.45 pm.\n[9]\n"
+        },
+        {
+          "text": "one",
+          "start_position": 4816,
+          "end_position": 4819,
+          "parsed_value": 1.0,
+          "context": " Kilmore Street at the time. The phone\nmoved from >>>one<<< sector of a cell-phone tower to another during th"
+        },
+        {
+          "text": "three",
+          "start_position": 5524,
+          "end_position": 5529,
+          "parsed_value": 3.0,
+          "context": "orce head injuries;\n(b)\nmanual strangulation;\n(c)\n>>>three<<< stab wounds on her chest; and\n...”\nThere was also"
+        },
+        {
+          "text": "two",
+          "start_position": 5966,
+          "end_position": 5969,
+          "parsed_value": 2.0,
+          "context": "have stopped shortly after entering the water and\n>>>two<<< witnesses say they heard a splash in the vicinity"
+        },
+        {
+          "text": "two",
+          "start_position": 7271,
+          "end_position": 7274,
+          "parsed_value": 2.0,
+          "context": "ontact with a flowering\ngrass or grasses carrying >>>two<<<-pored grass pollen at 25 Galbraith Avenue”. 6\nEve"
+        },
+        {
+          "text": "three",
+          "start_position": 7884,
+          "end_position": 7889,
+          "parsed_value": 3.0,
+          "context": "which took place in various ways over the\nensuing >>>three<<< years, and which are set out more fully in a subs"
+        },
+        {
+          "text": "two",
+          "start_position": 9891,
+          "end_position": 9894,
+          "parsed_value": 2.0,
+          "context": " this interview. He was\nthen interviewed again on >>>two<<< further occasions in 2009, then again in early 20"
+        },
+        {
+          "text": "three",
+          "start_position": 16312,
+          "end_position": 16317,
+          "parsed_value": 3.0,
+          "context": ", which is defined by having\nsevere impairment in >>>three<<< or more of the following neurodevelopmental domai"
+        },
+        {
+          "text": "one",
+          "start_position": 19001,
+          "end_position": 19004,
+          "parsed_value": 1.0,
+          "context": "ensen had some reservations about the reliance on >>>one<<< person's view, that\nof Ms Georgakaki, to reach th"
+        },
+        {
+          "text": "three",
+          "start_position": 20028,
+          "end_position": 20033,
+          "parsed_value": 3.0,
+          "context": "sessed Mr Fawcett's verbal and visual memory with >>>three<<< tests. 19 Dr McGinn\nconcluded as a result of thes"
+        },
+        {
+          "text": "two",
+          "start_position": 20553,
+          "end_position": 20556,
+          "parsed_value": 2.0,
+          "context": "based on tests which involved immediate recall of >>>two<<< short\nstories, and recall of a 16 item list. He i"
+        },
+        {
+          "text": "three",
+          "start_position": 20650,
+          "end_position": 20655,
+          "parsed_value": 3.0,
+          "context": ". He initially scored poorly in both tests. After >>>three<<< practice trials he\ncould still only recall five i"
+        },
+        {
+          "text": "five",
+          "start_position": 20699,
+          "end_position": 20703,
+          "parsed_value": 5.0,
+          "context": " three practice trials he\ncould still only recall >>>five<<< items from the 16 item list, putting him at the f"
+        },
+        {
+          "text": "one",
+          "start_position": 22106,
+          "end_position": 22109,
+          "parsed_value": 1.0,
+          "context": " Thomson Reuters.\n8\nthe soup”, he responded “just >>>one<<< person for the cooking”. His responses indicate h"
+        },
+        {
+          "text": "two",
+          "start_position": 22728,
+          "end_position": 22731,
+          "parsed_value": 2.0,
+          "context": "ference task where he\nwas asked to switch between >>>two<<< different rules as to whether he was reading a wo"
+        },
+        {
+          "text": "Fifty",
+          "start_position": 23552,
+          "end_position": 23557,
+          "parsed_value": 50.0,
+          "context": " everything that he could recall about the story. >>>Fifty<<< minutes later, he was asked to repeat\neverything "
+        },
+        {
+          "text": "Fifteen",
+          "start_position": 23746,
+          "end_position": 23753,
+          "parsed_value": 15.0,
+          "context": "\n20 questions based on the contents of the story. >>>Fifteen<<< of the questions were loaded with misleading\nsugg"
+        },
+        {
+          "text": "five",
+          "start_position": 23818,
+          "end_position": 23822,
+          "parsed_value": 5.0,
+          "context": "ns were loaded with misleading\nsuggestions, while >>>five<<< were true questions used to conceal the real purp"
+        },
+        {
+          "text": "five",
+          "start_position": 24531,
+          "end_position": 24535,
+          "parsed_value": 5.0,
+          "context": " Fawcett's immediate recall of the story was only >>>five<<< pieces of information, putting\nhim below the thir"
+        },
+        {
+          "text": "three",
+          "start_position": 24627,
+          "end_position": 24632,
+          "parsed_value": 3.0,
+          "context": "the third percentile. His delayed recall was only >>>three<<< pieces of information, putting him at\nthe third p"
+        },
+        {
+          "text": "three",
+          "start_position": 24757,
+          "end_position": 24762,
+          "parsed_value": 3.0,
+          "context": "ate recall and at delayed recall, Mr Fawcett made >>>three<<< distortions of\nfacts and three fabrications. This"
+        },
+        {
+          "text": "three",
+          "start_position": 24788,
+          "end_position": 24793,
+          "parsed_value": 3.0,
+          "context": "l, Mr Fawcett made three distortions of\nfacts and >>>three<<< fabrications. This was more than two standard dev"
+        },
+        {
+          "text": "two",
+          "start_position": 24827,
+          "end_position": 24830,
+          "parsed_value": 2.0,
+          "context": "\nfacts and three fabrications. This was more than >>>two<<< standard deviations above the mean. It suggests t"
+        },
+        {
+          "text": "nine",
+          "start_position": 25249,
+          "end_position": 25253,
+          "parsed_value": 9.0,
+          "context": "ded with negative feedback he shifted response on >>>nine<<< out of 15 questions. His total suggestibility\nsco"
+        },
+        {
+          "text": "two",
+          "start_position": 28443,
+          "end_position": 28446,
+          "parsed_value": 2.0,
+          "context": "ew was conducted on 2 January 2009, approximately >>>two<<< weeks after Ms\nManning's body was found. Mr Fawce"
+        },
+        {
+          "text": "four",
+          "start_position": 29483,
+          "end_position": 29487,
+          "parsed_value": 4.0,
+          "context": "pend\ntime on Manchester Street. What follows are “>>>four<<< hours of general conversation” during which time "
+        },
+        {
+          "text": "two",
+          "start_position": 29653,
+          "end_position": 29656,
+          "parsed_value": 2.0,
+          "context": "t.\n[50]\nDuring this conversation Mr Fawcett gives >>>two<<< versions of his movements on 18 December, althoug"
+        },
+        {
+          "text": "three",
+          "start_position": 29920,
+          "end_position": 29925,
+          "parsed_value": 3.0,
+          "context": "hester Street. He voluntarily provides\ndetails of >>>three<<< different phone numbers that he was using. Neithe"
+        },
+        {
+          "text": "one",
+          "start_position": 30590,
+          "end_position": 30593,
+          "parsed_value": 1.0,
+          "context": "erview is commenced\nwhich lasts for approximately >>>one<<< hour and 20 minutes.\n[53]\nIn this first recorded "
+        },
+        {
+          "text": "one",
+          "start_position": 34148,
+          "end_position": 34151,
+          "parsed_value": 1.0,
+          "context": "ntinues, emphasising the fact he is at risk, with >>>one<<< officer saying “[t]here is some serious heat comi"
+        },
+        {
+          "text": "one",
+          "start_position": 34847,
+          "end_position": 34850,
+          "parsed_value": 1.0,
+          "context": "and F 24 ) were not happy that Mr Fawcett had “[d]>>>one<<< a runner” from the gang and\nthat they “think you "
+        },
+        {
+          "text": "one",
+          "start_position": 35108,
+          "end_position": 35111,
+          "parsed_value": 1.0,
+          "context": "pose the question “[a]re you\ngoing to be the next >>>one<<< in the river?” and Mr Fawcett agrees this is prob"
+        },
+        {
+          "text": "two",
+          "start_position": 36282,
+          "end_position": 36285,
+          "parsed_value": 2.0,
+          "context": " you, you've got to fucking\nhelp us”, and “it's a >>>two<<<-way thing man”. He is also warned not to tell any"
+        },
+        {
+          "text": "two",
+          "start_position": 36475,
+          "end_position": 36478,
+          "parsed_value": 2.0,
+          "context": "any cunt”.\nInterview - 28 June 2009\n[61]\nThe same >>>two<<< police officers meet with Mr Fawcett in a holding"
+        },
+        {
+          "text": "five",
+          "start_position": 36652,
+          "end_position": 36656,
+          "parsed_value": 5.0,
+          "context": " interview is notable for its length, running for >>>five<<< hours from\napproximately 3.50 pm.\n[62]\nAgain, the"
+        },
+        {
+          "text": "one",
+          "start_position": 38428,
+          "end_position": 38431,
+          "parsed_value": 1.0,
+          "context": "aw her being picked\nup in a blue station wagon by >>>one<<< of the boys from the Mob, and he also acknowledge"
+        },
+        {
+          "text": "one",
+          "start_position": 39700,
+          "end_position": 39703,
+          "parsed_value": 1.0,
+          "context": "ations that he thinks he is in trouble, asking\nat >>>one<<< point whether “[y]ouse are going to arrest me?”\n["
+        },
+        {
+          "text": "one",
+          "start_position": 40180,
+          "end_position": 40183,
+          "parsed_value": 1.0,
+          "context": "nd cell-phone, the officers take a break allowing >>>one<<< of them to contact the officer\nin charge and rece"
+        },
+        {
+          "text": "one",
+          "start_position": 40431,
+          "end_position": 40434,
+          "parsed_value": 1.0,
+          "context": "urder investigation, explains that he\nwas rung by >>>one<<< of the officers, Detective AB, asking whether Mr "
+        },
+        {
+          "text": "one",
+          "start_position": 42525,
+          "end_position": 42528,
+          "parsed_value": 1.0,
+          "context": ", the officers interview Mr Fawcett for a further\n>>>one<<< hour and 18 minutes. ... They ... return to the t"
+        },
+        {
+          "text": "three",
+          "start_position": 53525,
+          "end_position": 53530,
+          "parsed_value": 3.0,
+          "context": "ns at 1.29 pm and lasts for\njust over an hour and >>>three<<< quarters. Again, Mr Fawcett is read his Bill of R"
+        },
+        {
+          "text": "two",
+          "start_position": 55794,
+          "end_position": 55797,
+          "parsed_value": 2.0,
+          "context": "t night and he has obvious difficulty linking the >>>two<<<. He confirms this at the end, saying\n“[j]ust yeah"
+        },
+        {
+          "text": "four",
+          "start_position": 56006,
+          "end_position": 56010,
+          "parsed_value": 4.0,
+          "context": " there is a further formal interview of just over >>>four<<< hours where Mr Fawcett\nis interviewed by Detectiv"
+        },
+        {
+          "text": "one",
+          "start_position": 58957,
+          "end_position": 58960,
+          "parsed_value": 1.0,
+          "context": "ett expresses fears of retribution and says that “>>>one<<< day I'm\ngonna have to come back to Christchurch ["
+        },
+        {
+          "text": "seven",
+          "start_position": 62182,
+          "end_position": 62187,
+          "parsed_value": 7.0,
+          "context": "say is “[j]ust holes and blood”.\n[108]\nThere is a >>>seven<<< minute break in the interview while the tape is c"
+        },
+        {
+          "text": "one",
+          "start_position": 63621,
+          "end_position": 63624,
+          "parsed_value": 1.0,
+          "context": "aw G hit her with a bar and\na weapon and F. Which >>>one<<< should I believe and why, tell me.”\n\nR v Fawcett,"
+        },
+        {
+          "text": "one",
+          "start_position": 63795,
+          "end_position": 63798,
+          "parsed_value": 1.0,
+          "context": " Reuters.\n19\n[110]\nMr Fawcett's answer is “[t]his >>>one<<<, the truth Tom”. When confronted with the fact th"
+        },
+        {
+          "text": "two",
+          "start_position": 64122,
+          "end_position": 64125,
+          "parsed_value": 2.0,
+          "context": " interview is several months later and lasts some >>>two<<< hours and 18 minutes. It is conducted by\nDetectiv"
+        },
+        {
+          "text": "two",
+          "start_position": 66753,
+          "end_position": 66756,
+          "parsed_value": 2.0,
+          "context": " March 2012\n[116]\nThe last interview is more than >>>two<<< years after the previous interview. It is conduct"
+        },
+        {
+          "text": "two",
+          "start_position": 68517,
+          "end_position": 68520,
+          "parsed_value": 2.0,
+          "context": "being with\nhim that night as C reports.\n[119]\nThe >>>two<<< detectives take a break shortly before the end of"
+        },
+        {
+          "text": "Two",
+          "start_position": 70944,
+          "end_position": 70947,
+          "parsed_value": 2.0,
+          "context": "d at the\ninterview changed the police view.\n[124]\n>>>Two<<< months later, in March 2009, the police decided t"
+        },
+        {
+          "text": "two",
+          "start_position": 77093,
+          "end_position": 77096,
+          "parsed_value": 2.0,
+          "context": "Fawcett says he saw her being raped and\ndescribes >>>two<<< different individuals raping her at different tim"
+        },
+        {
+          "text": "two",
+          "start_position": 86101,
+          "end_position": 86104,
+          "parsed_value": 2.0,
+          "context": "cett would not discern the difference between the >>>two<<<. Mr Stevenson also says\nthat Mr Fawcett's right t"
+        },
+        {
+          "text": "one",
+          "start_position": 89413,
+          "end_position": 89416,
+          "parsed_value": 1.0,
+          "context": "were concerned he would not show up. In response, >>>one<<< of them\nsuggested that they should tell the guard"
+        },
+        {
+          "text": "two",
+          "start_position": 89649,
+          "end_position": 89652,
+          "parsed_value": 2.0,
+          "context": "rther on, he says they should say that\nthere are “>>>two<<< or three people that, fuckin' … want to fuckin' k"
+        },
+        {
+          "text": "three",
+          "start_position": 89656,
+          "end_position": 89661,
+          "parsed_value": 3.0,
+          "context": "n, he says they should say that\nthere are “two or >>>three<<< people that, fuckin' … want to fuckin' kill his a"
+        },
+        {
+          "text": "one",
+          "start_position": 90583,
+          "end_position": 90586,
+          "parsed_value": 1.0,
+          "context": "“Big Tom”. He was told that he was “like us” and “>>>one<<< of the fold”, and that by\nintroducing him to Tom "
+        },
+        {
+          "text": "three",
+          "start_position": 94816,
+          "end_position": 94821,
+          "parsed_value": 3.0,
+          "context": "e legislative scheme\nof the Evidence Act adopts a >>>three<<< tier approach to statements which involve confess"
+        },
+        {
+          "text": "two",
+          "start_position": 96536,
+          "end_position": 96539,
+          "parsed_value": 2.0,
+          "context": "n, 50 but there must\nbe a causal link between the >>>two<<< as the oppression must “influence” the statement."
+        },
+        {
+          "text": "one",
+          "start_position": 98663,
+          "end_position": 98666,
+          "parsed_value": 1.0,
+          "context": ". When he resists coming\nto them on 31 March 2009 >>>one<<< of them is recorded as saying to the other that t"
+        },
+        {
+          "text": "two",
+          "start_position": 98816,
+          "end_position": 98819,
+          "parsed_value": 2.0,
+          "context": " him to meet with them, suggesting that\nthey say ‘>>>two<<< or three people … want to fuckin' kill his ass’.\n"
+        },
+        {
+          "text": "three",
+          "start_position": 98823,
+          "end_position": 98828,
+          "parsed_value": 3.0,
+          "context": " meet with them, suggesting that\nthey say ‘two or >>>three<<< people … want to fuckin' kill his ass’.\n(b)\nThe p"
+        },
+        {
+          "text": "one",
+          "start_position": 99048,
+          "end_position": 99051,
+          "parsed_value": 1.0,
+          "context": "talking bashes here’ and that he may be\n‘the next >>>one<<< in the river’.\n(c)\nThe police officers also lied "
+        },
+        {
+          "text": "two",
+          "start_position": 99547,
+          "end_position": 99550,
+          "parsed_value": 2.0,
+          "context": " you, unless\nyou, you're working with, it's can't >>>two<<< way, yeah’.\n(e)\nThe officers expressly tell Mr Fa"
+        },
+        {
+          "text": "three",
+          "start_position": 99824,
+          "end_position": 99829,
+          "parsed_value": 3.0,
+          "context": "errogation, totalling\nsome 30 hours in total over >>>three<<< years, leaving Mr Fawcett distressed, bewildered\n"
+        },
+        {
+          "text": "four",
+          "start_position": 106288,
+          "end_position": 106292,
+          "parsed_value": 4.0,
+          "context": "n.\nAccordingly, the oppression must come from the >>>four<<< non–suspect interviews, and still be operative\n12"
+        },
+        {
+          "text": "one",
+          "start_position": 110559,
+          "end_position": 110562,
+          "parsed_value": 1.0,
+          "context": "s\nin advance of the 31 March 2009 interview where >>>one<<< of the officers suggests they should lie to Mr\nFa"
+        },
+        {
+          "text": "one",
+          "start_position": 110998,
+          "end_position": 111001,
+          "parsed_value": 1.0,
+          "context": "t he was in serious danger\nand could be “the next >>>one<<< in the river”. These statements were put to one o"
+        },
+        {
+          "text": "one",
+          "start_position": 111046,
+          "end_position": 111049,
+          "parsed_value": 1.0,
+          "context": "t one in the river”. These statements were put to >>>one<<< of the officers, Detective\nSuperintendent AB, in "
+        },
+        {
+          "text": "one",
+          "start_position": 111269,
+          "end_position": 111272,
+          "parsed_value": 1.0,
+          "context": "tt the danger he was in. They had also identified >>>one<<< of his\nvulnerabilities was that he was a prospect"
+        },
+        {
+          "text": "one",
+          "start_position": 111454,
+          "end_position": 111457,
+          "parsed_value": 1.0,
+          "context": "at Mr Fawcett was not in danger of being the next >>>one<<< in the river for running\naway. Indeed, Detective "
+        },
+        {
+          "text": "one",
+          "start_position": 113080,
+          "end_position": 113083,
+          "parsed_value": 1.0,
+          "context": "ink you know too much”, “they're pushing the shit >>>one<<<\nway … it's coming your way”, and “everyone's poin"
+        },
+        {
+          "text": "one",
+          "start_position": 113203,
+          "end_position": 113206,
+          "parsed_value": 1.0,
+          "context": " way”. While the police did have\na statement from >>>one<<< of the sex workers who had been told that either "
+        },
+        {
+          "text": "one",
+          "start_position": 116165,
+          "end_position": 116168,
+          "parsed_value": 1.0,
+          "context": "ey had already told him that he might be the next >>>one<<< in the river and he was\nbeing falsely blamed for "
+        },
+        {
+          "text": "three",
+          "start_position": 120758,
+          "end_position": 120763,
+          "parsed_value": 3.0,
+          "context": "ss”\nover the course of a number of days, spanning >>>three<<< years and some 30 hours in total, in small,\nwindo"
+        },
+        {
+          "text": "one",
+          "start_position": 121198,
+          "end_position": 121201,
+          "parsed_value": 1.0,
+          "context": "ges over time, most are well spaced out, and each >>>one<<<\ndiffers in character. For example, a large part o"
+        },
+        {
+          "text": "nine",
+          "start_position": 123719,
+          "end_position": 123723,
+          "parsed_value": 9.0,
+          "context": "last night”.\n[213]\nThat account, which lasts some >>>nine<<< and a half pages of typed text, is given with vir"
+        },
+        {
+          "text": "four",
+          "start_position": 125196,
+          "end_position": 125200,
+          "parsed_value": 4.0,
+          "context": "ich can be said to be oppressive.\n[216]\nThere are >>>four<<< further interviews, the first the following day w"
+        },
+        {
+          "text": "two",
+          "start_position": 125293,
+          "end_position": 125296,
+          "parsed_value": 2.0,
+          "context": "g day with Detective Senior Sergeant Archer,\nthen >>>two<<< more by Detective Inspector Tom Fitzgerald in Sep"
+        },
+        {
+          "text": "two",
+          "start_position": 135092,
+          "end_position": 135095,
+          "parsed_value": 2.0,
+          "context": "ng”.\n[230]\nUnder cross-examination Dr McGinn gave >>>two<<< specific examples of what she considered was\nsugg"
+        },
+        {
+          "text": "One",
+          "start_position": 135343,
+          "end_position": 135346,
+          "parsed_value": 1.0,
+          "context": "Mongrel Mob members on the evening of the\nmurder. >>>One<<< of the officers said there was a meeting and she "
+        },
+        {
+          "text": "two",
+          "start_position": 135959,
+          "end_position": 135962,
+          "parsed_value": 2.0,
+          "context": "ay be lies, some of which may be a mixture of the >>>two<<<, and some of\nwhich may be ‘gap filling’ confabula"
+        },
+        {
+          "text": "one",
+          "start_position": 140840,
+          "end_position": 140843,
+          "parsed_value": 1.0,
+          "context": ", 62\nthe present hearing had all the hallmarks of >>>one<<<. Mr Stevenson comprehensively detailed every\nasse"
+        },
+        {
+          "text": "one",
+          "start_position": 145224,
+          "end_position": 145227,
+          "parsed_value": 1.0,
+          "context": " pink towel that J identified subsequently as the >>>one<<< Mr Fawcett used when he visited her to\nclean the "
+        },
+        {
+          "text": "two",
+          "start_position": 148546,
+          "end_position": 148549,
+          "parsed_value": 2.0,
+          "context": "are exacerbated in the\npresent case because N has >>>two<<< previous convictions for perverting the course of"
+        },
+        {
+          "text": "three",
+          "start_position": 152904,
+          "end_position": 152909,
+          "parsed_value": 3.0,
+          "context": " is only in the 28 June 2009 interview, which was >>>three<<< months after the initial interview in March,\nthat"
+        },
+        {
+          "text": "two",
+          "start_position": 161595,
+          "end_position": 161598,
+          "parsed_value": 2.0,
+          "context": "lace where Ms\nManning died. However, the aberrant >>>two<<<-pored pollen from rip gut brome which was found a"
+        },
+        {
+          "text": "two",
+          "start_position": 163030,
+          "end_position": 163033,
+          "parsed_value": 2.0,
+          "context": " her former partner, so she was not confusing the >>>two<<< events.\nThe lack of blood on Mr Fawcett's shoes, "
+        },
+        {
+          "text": "one",
+          "start_position": 163623,
+          "end_position": 163626,
+          "parsed_value": 1.0,
+          "context": "to 18 December 2008 Mr Fawcett had said there was >>>one<<< girl on Manchester\nStreet who was refusing to pay"
+        },
+        {
+          "text": "two",
+          "start_position": 164504,
+          "end_position": 164507,
+          "parsed_value": 2.0,
+          "context": "\n(d)\nMr Fawcett was able to say that Ms Manning's >>>two<<< clients travelled east on\nPeterborough Street whi"
+        },
+        {
+          "text": "two",
+          "start_position": 166494,
+          "end_position": 166497,
+          "parsed_value": 2.0,
+          "context": "R v Jamieson,\nwhere the defence acknowledged that >>>two<<< statements made by the defendant contained lies: "
+        },
+        {
+          "text": "One",
+          "start_position": 168945,
+          "end_position": 168948,
+          "parsed_value": 1.0,
+          "context": "eptibility to suggestion identified\nby Dr McGinn. >>>One<<< example she gave in cross-examination was that Mr"
+        },
+        {
+          "text": "one",
+          "start_position": 172593,
+          "end_position": 172596,
+          "parsed_value": 1.0,
+          "context": "le, when they say “[a]re you going to be the next\n>>>one<<< in the river”, he readily adopts that suggestion "
+        },
+        {
+          "text": "one",
+          "start_position": 172687,
+          "end_position": 172690,
+          "parsed_value": 1.0,
+          "context": "ggestion saying “[y]eah I'll probably be the next >>>one<<< in the\nriver”. Similarly, in the 28 June 2009 int"
+        },
+        {
+          "text": "two",
+          "start_position": 174075,
+          "end_position": 174078,
+          "parsed_value": 2.0,
+          "context": "ys\nhe and M travelled to Lyttelton together about >>>two<<< weeks before the murder (31 March 2009) when\nin f"
+        },
+        {
+          "text": "one",
+          "start_position": 175776,
+          "end_position": 175779,
+          "parsed_value": 1.0,
+          "context": "nd the\nrecent diagnosis of his FASD leads to only >>>one<<< possible conclusion and that is that reliance on\n"
+        },
+        {
+          "text": "one",
+          "start_position": 176701,
+          "end_position": 176704,
+          "parsed_value": 1.0,
+          "context": " clearly not a reliable historian and, even where >>>one<<< might assume he is doing his\nbest to tell the tru"
+        },
+        {
+          "text": "one",
+          "start_position": 177357,
+          "end_position": 177360,
+          "parsed_value": 1.0,
+          "context": "to have passed it to Ms Manning as there was only\n>>>one<<< potentially relevant Telecom phone number being u"
+        },
+        {
+          "text": "one",
+          "start_position": 177543,
+          "end_position": 177546,
+          "parsed_value": 1.0,
+          "context": "the Galbraith Avenue area, and this cannot be the >>>one<<< being used\nby Mr Fawcett because he was texting f"
+        },
+        {
+          "text": "one",
+          "start_position": 177634,
+          "end_position": 177637,
+          "parsed_value": 1.0,
+          "context": "as texting from his own phone at the same time as >>>one<<< of the calls on the\nother Telecom phone. Furtherm"
+        },
+        {
+          "text": "two",
+          "start_position": 178131,
+          "end_position": 178134,
+          "parsed_value": 2.0,
+          "context": " no clear examples a phone call was made “between >>>two<<< points on the river\nor with the [Galbraith Avenue"
+        },
+        {
+          "text": "two",
+          "start_position": 180750,
+          "end_position": 180753,
+          "parsed_value": 2.0,
+          "context": " However, he maintained that\nthe discovery of the >>>two<<<-pored rip gut brome pollen grains was rare and it"
+        },
+        {
+          "text": "one",
+          "start_position": 182798,
+          "end_position": 182801,
+          "parsed_value": 1.0,
+          "context": "pons, and Mr Fawcett stabbing Ms Manning,\ndetails >>>one<<< would expect Mr Fawcett to have included in his 1"
+        },
+        {
+          "text": "two",
+          "start_position": 189303,
+          "end_position": 189306,
+          "parsed_value": 2.0,
+          "context": "ch do not\nwarrant exclusion under either of those >>>two<<< sections, “should be addressed by the Judge in th"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Roberts v R",
+    "year": 2024,
+    "citation": "[2024] NZSC 188",
+    "court": "NZSC",
+    "court_location": null,
+    "judge_name": "France J, Williams J, Kos J",
+    "counsel_prosecution": "P D Marshall and T Zhang; Te Tari Ture o te Karauna | Crown Law Office, Wellington",
+    "counsel_defence": "N P Chisnall KC"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of cannabis for supply",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Leave to appeal application dismissed. District Court found evidence improperly obtained but admissible under s 30. High Court and Court of Appeal concluded evidence was admissible (not improperly obtained)."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Over one kilogram of cannabis in plastic bags inside a bucket in the boot of the car, and fingerprints on one of the plastic bags",
+    "evidence_categories": [
+      "drugs_physical",
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "If police suspect that an offence has been committed and that searching a vehicle seized pursuant to s 96 will discover evidential material in respect of the offence, then they cannot use the s 96 seizure to justify the search. That is because they would no longer be responding, on an administrative basis, to being the bailee of the vehicle. They would be carrying out a criminal investigation and would have to meet the requirements of the [Search and Surveillance Act 2012], weighed against s 21 of the [ New Zealand Bill of Rights Act 1990]."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court of Appeal discussed s 21 in context of when police would be conducting a criminal investigation requiring compliance with Search and Surveillance Act safeguards"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "The District Court, High Court, and Court of Appeal all concluded the evidence was admissible, although the District Court did so on the basis that, while improperly obtained, the evidence was admissible under s 30 of the Evidence Act 2006.",
+    "extraction_confidence": 0.85
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Supreme Court judgment does not discuss this factor as it was a leave application focused on whether the search was improper in the first place"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed in this Supreme Court leave application judgment"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Supreme Court did not reach s 30 balancing as this was a leave application and the Court of Appeal had found the evidence was not improperly obtained"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Ngan [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "R v Ngan",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "The respondent argued that applicable principles are well settled by a line of Court of Appeal cases applying R v Ngan",
+    "specific_reasoning": "The Court of Appeal applied principles regarding police duties as bailee of impounded vehicles under s 96 of the Land Transport Act. The Court distinguished between administrative inventory searches (lawful) and criminal investigations (requiring Search and Surveillance Act compliance and s 21 NZBORA safeguards)."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Cannabis and fingerprint evidence found during inventory of impounded vehicle",
+        "admissible": true,
+        "reason": "Court of Appeal found police were entitled to conduct inventory search as bailees of the vehicle under s 96 Land Transport Act, acting in good faith and reasonably for administrative purposes, not as a criminal investigation",
+        "quote": "The police had searched the vehicle not because they suspected they might find evidence of criminal offending but simply in response to being in possession of the vehicle through the operation of s 96. The Court said they were entitled to do so."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "This was a leave to appeal application to the Supreme Court, not a full appeal hearing. The case involved the intersection of administrative vehicle impoundment powers under s 96 Land Transport Act and criminal search and seizure law. The Court of Appeal established that police as bailees of impounded vehicles may conduct inventory searches for administrative purposes (protecting property, identifying dangerous items) but cannot use s 96 seizure as a pretext for criminal investigation.",
+    "reasoning_summary": "Supreme Court dismissed leave application on basis that it was not necessary to hear the appeal before trial concluded. The Court noted that while the circumstances in which police may inventory impounded vehicles may raise issues of general or public importance, more evidence might emerge at trial (e.g., if Mr Roberts is cross-examined about whether he was asked about the inventory). Mr Roberts could pursue the matter in any post-conviction appeal. The Court of Appeal had found the search lawful as an administrative inventory by police acting as bailees, not as a criminal investigation."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_2a_impropriety_finding.improperly_obtained"
+    ],
+    "reviewer_notes": "This is a Supreme Court leave application, not a substantive s 30 analysis. The judgment notes that the District Court found evidence improperly obtained but admissible under s 30, while the High Court and Court of Appeal found it was not improperly obtained at all. The Supreme Court did not resolve this discrepancy but dismissed the leave application on procedural grounds. Most s 30(3) factors are not engaged because the Supreme Court did not conduct a full s 30 analysis. The impropriety finding is coded as 'no' based on the Court of Appeal's conclusion (which the Supreme Court did not disturb by dismissing the leave application), but there is complexity given the District Court's different view.",
+    "processed_date": "2026-07-30T20:10:22.879154",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.56,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:10:22.879787",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2125,
+          "end_position": 2128,
+          "parsed_value": 1.0,
+          "context": "iams and Kós JJ\nIntroduction\n[1]\nMr Roberts faces >>>one<<< charge of possession of cannabis for supply. He w"
+        },
+        {
+          "text": "one",
+          "start_position": 2363,
+          "end_position": 2366,
+          "parsed_value": 1.0,
+          "context": "ry of property left in the vehicle and found over >>>one<<< kilogram of cannabis in plastic bags\ninside a buc"
+        },
+        {
+          "text": "one",
+          "start_position": 2483,
+          "end_position": 2486,
+          "parsed_value": 1.0,
+          "context": "f the car. Mr Roberts' fingerprints were found on >>>one<<< of the plastic bags. He\nchallenged the admissibil"
+        },
+        {
+          "text": "two",
+          "start_position": 3923,
+          "end_position": 3926,
+          "parsed_value": 2.0,
+          "context": "r practice was to do an inventory to make sure of\n>>>two<<< things. First, to guard against allegations items"
+        },
+        {
+          "text": "one",
+          "start_position": 6040,
+          "end_position": 6043,
+          "parsed_value": 1.0,
+          "context": " its contents and, second that the context is not >>>one<<< of a criminal\ninvestigation. The Court also said "
+        },
+        {
+          "text": "one",
+          "start_position": 6815,
+          "end_position": 6818,
+          "parsed_value": 1.0,
+          "context": "d that protecting his property interests was only >>>one<<< of the duties imposed\non the police as bailee of "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

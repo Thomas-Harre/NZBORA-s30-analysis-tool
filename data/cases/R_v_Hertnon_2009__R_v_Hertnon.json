@@ -1,0 +1,328 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Hertnon",
+    "year": 2009,
+    "citation": "HC Palmerston North CRI-2007-031-536, 7 August 2009",
+    "court": "NZHC",
+    "court_location": "Palmerston North",
+    "judge_name": "MacKenzie J",
+    "counsel_prosecution": "E J McCaughan and S Johnston for the Crown; Crown Law Office, Palmerston North",
+    "counsel_defence": "N J Sainsbury, Barrister, Wellington"
+  },
+  "charges_context": {
+    "nature_of_charges": "One count of cultivating cannabis and one count of possession of cannabis for supply",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application in High Court following transfer from District Court under s 28J District Courts Act 1947"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Real evidence (cannabis plants) obtained during execution of search warrant; admissions made by accused to police officers",
+    "evidence_categories": [
+      "drugs_physical",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - alleged in relation to aerial reconnaissance flights",
+        "quote": "The question whether police aerial recognisance in the course of the police cannabis eradication programme was an unreasonable search in contravention of the rights assured by s 21 of the New Zealand Bill of Rights Act 1990 was addressed in R v Peita"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court considered whether aerial flights constituted unreasonable search under s 21 NZBORA but found no breach established on the evidence"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I consider that the defence has not demonstrated any evidential foundation for that proposition. There is therefore no issue to be decided... I consider that the evidence establishes, on the balance of probabilities, that the search warrant was validly issued, and that the evidence was not improperly obtained by reason of any circumstances relating to the issuing of the search warrant.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "Under (a), I would have held that, if any of the matters raised had constituted a breach of the right to be free from unreasonable search, then the seriousness of the intrusion on that right would be low.",
+      "note": "Court addressed this hypothetically in case primary finding was wrong"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "As to (b), there is no evidence from which I could conclude, on the balance of probabilities, that any impropriety was deliberate, reckless, or done in bad faith.",
+      "note": "Court found no evidence of deliberate, reckless or bad faith conduct"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As to (c), the evidence obtained is real evidence, in the sense that growing cannabis plants were located on the property searched. This is not a case where the circumstances in which the evidence was obtained may affect the reliability or credibility of the evidence.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As to (d), the offence with which the accused is charged is a serious one.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As to (e), I do not consider that there were other investigatory techniques available and not used. The investigatory techniques used did not involve any breach of the accused's rights.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": "action in trespass",
+      "quote": "As to (f), if there was a breach of civil aviation requirements in relation to the flights, then an action in trespass would be available.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "As to (g), there was no physical danger to police or others involved.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As to (h), there was urgency in obtaining the improperly obtained evidence in that the cannabis plantation was fully grown and near to harvesting.",
+      "note": "Court noted urgency even though no impropriety was found"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "not sufficiently serious",
+      "quote": "Under s 30(4), I would have determined that the exclusion or the evidence was not proportionate to the impropriety, in that any impropriety was not sufficiently serious to justify a conclusion that the evidence should not be admitted."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted full s 30 analysis hypothetically in case primary finding of no impropriety was wrong"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Peita (1999) 17 CRNZ 407",
+        "case_name": "R v Peita",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v McFarlane [1992] 1 NZLR 495",
+        "case_name": "R v McFarlane",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1992
+      }
+    ],
+    "precedent_application": "Court applied R v Peita to hold that flights complying with s 97(2) Civil Aviation Act 1990 cannot constitute illegal search. Applied R v McFarlane balancing test for public interest privilege regarding police methods and techniques.",
+    "specific_reasoning": "Following Peita, court held that lawful flight in navigable airspace under s 97(2) Civil Aviation Act does not constitute physical intrusion or unreasonable search. Court noted Peita held it unnecessary to finally determine whether overflight was a search where reasonableness test resolves the issue. Court applied McFarlane public interest balancing test to withhold aircraft and pilot identities, weighing risk to police methods against potential miscarriage of justice."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Real evidence (cannabis plants) seized under search warrant",
+        "admissible": true,
+        "reason": "Evidence not improperly obtained; search warrant validly issued; flights did not constitute unreasonable search; use of RNZAF helicopter lawful under s 9(1)(a) Defence Act 1990",
+        "quote": "The Crown's application under s 344A Crimes Act 1961, dated 12 June 2008, is granted so far as it relates to 'all real evidence seized in the execution of the search warrant'"
+      },
+      {
+        "evidence_category": "Admissions/statements of accused",
+        "admissible": null,
+        "reason": "Determination deferred pending further hearing to allow accused to give evidence",
+        "quote": "That application, so far as it relates to 'the admissibility of the statements of the accused' is listed for further hearing on 14 August 2009 at 10.30am."
+      }
+    ],
+    "case_level_disposition": "not_determined",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved multiple novel issues: lawfulness of aerial reconnaissance under Civil Aviation Act; use of covert aircraft registration numbers; use of RNZAF helicopter to execute civilian search warrant under Defence Act; public interest privilege over aircraft and pilot identities. Court also addressed constitutional separation of powers argument regarding military assistance to police.",
+    "reasoning_summary": "Court rejected all challenges to admissibility of real evidence. Found no evidential foundation for proposition that aerial flights were unlawful or constituted unreasonable search. Flights at 1000 feet complied with s 97(2) Civil Aviation Act and did not intrude on privacy. Use of covert registration authorised under Part 47 Civil Aviation Rules. Use of RNZAF helicopter fell within 'public service' under s 9(1)(a) Defence Act. Even if impropriety had been established, court would have found exclusion disproportionate given low seriousness of intrusion, absence of deliberate misconduct, reliability of real evidence, seriousness of offence, absence of alternative techniques, availability of trespass remedy, and urgency. Court granted public interest privilege over aircraft and pilot identities to protect police methods."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "outcome.proceeded_to_trial"
+    ],
+    "reviewer_notes": "Court conducted full s 30 analysis hypothetically (paragraphs 36-37) despite finding no impropriety. All s 30(3) factors coded from that hypothetical analysis. Admissibility of accused's statements deferred to further hearing so coded as null rather than true/false. Case primarily concerned lawfulness of investigative techniques rather than s 30 balancing.",
+    "processed_date": "2026-07-30T11:41:36.478593",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.91,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Palmerston North CRI-2007-031-536, 7 August 2009'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:41:36.479443",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 734,
+          "end_position": 738,
+          "parsed_value": 4.0,
+          "context": "nnabis plants; police officer noticed tee pee and >>>four<<< wheel drive\nvehicle on first pass; police officer"
+        },
+        {
+          "text": "two",
+          "start_position": 819,
+          "end_position": 822,
+          "parsed_value": 2.0,
+          "context": "ass; police officer observed what he believed was >>>two<<< substantial cannabis plots on second pass;\npolice"
+        },
+        {
+          "text": "three",
+          "start_position": 1557,
+          "end_position": 1562,
+          "parsed_value": 3.0,
+          "context": "ht disclosure of details of\nall people present on >>>three<<< flights including other related details and (b) c"
+        },
+        {
+          "text": "one",
+          "start_position": 4671,
+          "end_position": 4674,
+          "parsed_value": 1.0,
+          "context": "ie J\n[1]\nThe accused faces an indictment charging >>>one<<< count of cultivating cannabis and one count of po"
+        },
+        {
+          "text": "one",
+          "start_position": 4709,
+          "end_position": 4712,
+          "parsed_value": 1.0,
+          "context": "nt charging one count of cultivating cannabis and >>>one<<< count of possession\nof cannabis for supply. The p"
+        },
+        {
+          "text": "three",
+          "start_position": 5553,
+          "end_position": 5558,
+          "parsed_value": 3.0,
+          "context": "isclosure of the details of all people present in\n>>>three<<< flights conducted over the Accused's property on "
+        },
+        {
+          "text": "three",
+          "start_position": 7478,
+          "end_position": 7483,
+          "parsed_value": 3.0,
+          "context": "ertnon should not undergo any stress for the next >>>three<<< months and thus it would be reasonable for\nany Co"
+        },
+        {
+          "text": "one",
+          "start_position": 8275,
+          "end_position": 8278,
+          "parsed_value": 1.0,
+          "context": " it is reasonable for the case\nto be postponed is >>>one<<< for the Court to make, not the medical practition"
+        },
+        {
+          "text": "three",
+          "start_position": 9218,
+          "end_position": 9223,
+          "parsed_value": 3.0,
+          "context": "ential challenge in (g). These challenges involve >>>three<<< flights over the property carried out in\nthe cour"
+        },
+        {
+          "text": "two",
+          "start_position": 10342,
+          "end_position": 10345,
+          "parsed_value": 2.0,
+          "context": " at his request. He said that the helicopter\nmade >>>two<<< passes over the area at about 1,000 feet above gr"
+        },
+        {
+          "text": "four",
+          "start_position": 10826,
+          "end_position": 10830,
+          "parsed_value": 4.0,
+          "context": "vel. On the first pass he noticed a tee pee and a >>>four<<< wheel drive vehicle. He\ndirected the pilot to mak"
+        },
+        {
+          "text": "two",
+          "start_position": 11004,
+          "end_position": 11007,
+          "parsed_value": 2.0,
+          "context": "ond\npass observed what he believed to be at least >>>two<<< substantial cannabis plots. He advised Sergeant P"
+        },
+        {
+          "text": "one",
+          "start_position": 11985,
+          "end_position": 11988,
+          "parsed_value": 1.0,
+          "context": " about 8.15am and flew over the property. It made >>>one<<< pass at about 1,000 feet\nabove ground level. The "
+        },
+        {
+          "text": "two",
+          "start_position": 13852,
+          "end_position": 13855,
+          "parsed_value": 2.0,
+          "context": " the proposition that either or both of the first >>>two<<< flights, the helicopter\nflight on 29 March and th"
+        },
+        {
+          "text": "two",
+          "start_position": 14682,
+          "end_position": 14685,
+          "parsed_value": 2.0,
+          "context": "se of the flights.\n[13]\nI consider that there are >>>two<<< relevant questions, so far as disclosure are conc"
+        },
+        {
+          "text": "one",
+          "start_position": 20682,
+          "end_position": 20685,
+          "parsed_value": 1.0,
+          "context": "nt Nicholson's evidence is that the aircraft made >>>one<<< pass at about 1,000 feet above ground level\nin co"
+        },
+        {
+          "text": "three",
+          "start_position": 21696,
+          "end_position": 21701,
+          "parsed_value": 3.0,
+          "context": "tion for release of the details of persons on the >>>three<<< flights is\nrefused.\n[23]\nThat makes it necessary "
+        },
+        {
+          "text": "one",
+          "start_position": 28971,
+          "end_position": 28974,
+          "parsed_value": 1.0,
+          "context": "hat there is in New Zealand an emergency in which >>>one<<< or\nmore persons are threatening to kill or seriou"
+        },
+        {
+          "text": "one",
+          "start_position": 32984,
+          "end_position": 32987,
+          "parsed_value": 1.0,
+          "context": "ce with which the accused\nis charged is a serious >>>one<<<. As to (e), I do not consider that there were oth"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

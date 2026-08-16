@@ -1,0 +1,238 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Wichman v Police",
+    "year": 2009,
+    "citation": "HC Wellington CRI-2009-485-37",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Mallon J",
+    "counsel_prosecution": "Mr Murray (I Murray, Luke Cunningham Clere, Wellington)",
+    "counsel_defence": "Mr Bourke (N Bourke, Upper Hutt Law, Upper Hutt)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol under s 56(1) Land Transport Act 1998",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court conviction following defended hearing"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Breath test results and oral admissions made by defendant to police officer",
+    "evidence_categories": [
+      "statement_confession",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 24",
+        "description": "Right to be informed of reason for arrest or detention and to consult lawyer",
+        "quote": "There is authority to the effect that where the reason for an arrest changes or where there is a new and independent reason for an arrest and detention the person should be informed of this and readvised of his or her rights."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found that while there was authority requiring re-advisement of rights when reason for detention changes, the failure to do so was immaterial in this case"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "not_determined",
+    "basis": "unclear",
+    "quote": "It therefore becomes unnecessary to decide whether, if the admission had been improperly obtained, excluding that evidence would be a proportionate response to the impropriety.",
+    "extraction_confidence": 0.85
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Fairness to defendant - defendant knew what officer suspected, had just been informed of rights minutes earlier, and freely answered questions",
+        "direction": "favours_admission",
+        "quote": "Overall the failure to advise Mr Wichman of his rights between the first and second occasions on which he was made aware of them does not appear to have been unfair to Mr Wichman."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found it unnecessary to determine whether admission was improperly obtained or conduct s 30 balancing because officer had good cause to suspect offence before the admission was made"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Price v Davey HC WN M335/83 11 November 1983",
+        "case_name": "Price v Davey",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1983
+      },
+      {
+        "verbatim": "Sokolich v Ministry of Transport [1992] 2 NZLR 637",
+        "case_name": "Sokolich v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1992
+      },
+      {
+        "verbatim": "Wynn-Williams v New Zealand Police CA400/03 15 June 2004",
+        "case_name": "Wynn-Williams v New Zealand Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "Williams v New Zealand Police HC AK AP 135/97 8 August 1997",
+        "case_name": "Williams v New Zealand Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1997
+      }
+    ],
+    "precedent_application": "Court distinguished Wynn-Williams (which concerned s 68(1)(a) - driving or attempting to drive) from present case which concerned s 68(1)(b) - recent offence involving driving. Court distinguished Williams on basis that only short time had elapsed between drinking and driving, unlike four hours in Williams.",
+    "specific_reasoning": "Court applied principle from Price v Davey and Sokolich that what must be shown is that the officer had good cause to suspect, not whether amongst all circumstances there would have been good cause to suspect. Court found officer did have good cause based on structure of defendant's answers and implausibility of drinking only after getting stuck."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Breath test results and oral admissions",
+        "admissible": true,
+        "reason": "Officer had good cause to suspect recent driving offence before admission was made; failure to re-advise rights was immaterial; overall failure to advise between first and second occasions did not appear unfair",
+        "quote": "I have already found that the officer did have good cause to suspect a recent offence involving a motor vehicle before the admission made by Mr Wichman on the way to the station"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved two separate grounds of appeal: (1) whether officer had good cause to suspect under s 68(1)(b) Land Transport Act, and (2) whether defendant was adequately informed of NZBORA rights. Prosecution conceded on appeal that it would not be safe to find officer had re-advised defendant of rights when requiring him to accompany to station. Court found s 30 analysis unnecessary because officer had good cause to suspect before the disputed admission was made.",
+    "reasoning_summary": "Court dismissed appeal on both grounds. First, court found officer did have good cause to suspect recent driving offence based on defendant's admission to drinking 'tonight', admission to driving and reversing, structure of answers suggesting drinking before reversing, and implausibility of drinking only after getting stuck. Second, court found that even if failure to re-advise rights was improper, it was unnecessary to conduct s 30 analysis because officer already had good cause to suspect before the disputed admission. Court noted that overall the failure did not appear unfair given defendant knew what was suspected, had been advised of rights minutes earlier, and freely answered questions."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_2a_impropriety_finding.improperly_obtained"
+    ],
+    "reviewer_notes": "Court explicitly stated it was unnecessary to decide whether admission was improperly obtained or whether exclusion would be proportionate. The s 30 analysis was not reached because the court found the officer had good cause to suspect before the disputed admission was made. The only factor-like consideration discussed was fairness to the defendant, which I have recorded under 'other_factors_relied_on' though it was not part of a formal s 30(3) analysis.",
+    "processed_date": "2026-07-30T11:43:06.953218",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.57,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[1].court: 'unknown'",
+      "Citation format may be incorrect: 'HC Wellington CRI-2009-485-37'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:43:06.953871",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 10272,
+          "end_position": 10275,
+          "parsed_value": 2.0,
+          "context": "\nSo you say that he had good cause to suspect for >>>two<<< reasons, the first is that he\nadmitted it?\nA.\nYes"
+        },
+        {
+          "text": "one",
+          "start_position": 13855,
+          "end_position": 13858,
+          "parsed_value": 1.0,
+          "context": " trying to take the other vehicle to move his own >>>one<<<. Counsel is correct that Mr\nWichman did not say h"
+        },
+        {
+          "text": "four",
+          "start_position": 15564,
+          "end_position": 15568,
+          "parsed_value": 4.0,
+          "context": "97, relied on for Mr Wichman, because there about >>>four<<< hours had elapsed between\nthe evidence as to the "
+        },
+        {
+          "text": "one",
+          "start_position": 21031,
+          "end_position": 21034,
+          "parsed_value": 1.0,
+          "context": "ion of\n‘road’ in the Land Transport Act is a wide >>>one<<<. The evidence is that the vehicle was on the gras"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

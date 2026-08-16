@@ -1,0 +1,363 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Fauatea",
+    "year": 2018,
+    "citation": "[2018] NZDC 14035",
+    "court": "NZDC",
+    "court_location": "Hamilton",
+    "judge_name": "Judge P R Connell",
+    "counsel_prosecution": "S A Kennedy",
+    "counsel_defence": "R Nye-Wood"
+  },
+  "charges_context": {
+    "nature_of_charges": "Failing to comply with a prohibition as an unlicensed driver; Possession of an offensive weapon; Failing to answer District Court bail",
+    "offence_categories": [
+      "traffic",
+      "other"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility ruling"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Machete found under front driver's seat during vehicle search",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 18",
+        "description": "Freedom of movement",
+        "quote": "The defendant's rights to freedom of movement and to be free from arbitrary detention under ss 18 and 22 of the Bill of Rights Act 1990 would also be implicated."
+      },
+      {
+        "provision": "s 22",
+        "description": "Freedom from arbitrary detention",
+        "quote": "The defendant's rights to freedom of movement and to be free from arbitrary detention under ss 18 and 22 of the Bill of Rights Act 1990 would also be implicated."
+      },
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure",
+        "quote": "This would constitute a breach of s 21 of the Bill of Rights Act which states everyone has the right to be secure against unreasonable search and seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Hypothetical breaches considered in s 30 analysis; court found no actual breach occurred"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I have found that both the stop and the subsequent searches of the defendant's vehicle were lawful.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "While the charges are not of the most serious nature, the rights breached are important... The right in question is an important one that should not be trivialised",
+      "note": "Discussed in hypothetical s 30 analysis for both potential breaches"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "bad_faith",
+      "direction": "favours_exclusion",
+      "quote": "The use of a stop for non-traffic purposes would suggest police were not acting in the upmost good faith... An investigatory search in such circumstances may point to bad faith on the part of the police.",
+      "note": "Hypothetical characterisation if impropriety had been found"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "While the charges are not of the most serious nature... the charge is not of the most serious kind.",
+      "note": "Court noted charges were not serious, which in context of important rights breached favoured exclusion"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted hypothetical s 30 analysis and concluded exclusion would be proportionate if impropriety had been found"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Po v Ministry of Transport [1987] 2 NZLR 756 (CA)",
+        "case_name": "Po v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1987
+      },
+      {
+        "verbatim": "R v Jefferies [1994] 1 NZLR 290 (CA)",
+        "case_name": "R v Jefferies",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Bainbridge (1999) 5 HRNZ 317 (CA)",
+        "case_name": "R v Bainbridge",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Koroheke CA193/00, 7 September 2000",
+        "case_name": "R v Koroheke",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "R v Fletcher (2002) 19 CRNZ 399 (CA)",
+        "case_name": "R v Fletcher",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Jones v Attorney-General [2004] 1 NZLR 433 (PC)",
+        "case_name": "Jones v Attorney-General",
+        "neutral_citation": null,
+        "court": "UKPC",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Anderson HC Hamilton CRI-2007-019-9703, 20 October 2008",
+        "case_name": "R v Anderson",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Moreton [2009] NZCA 121",
+        "case_name": "R v Moreton",
+        "neutral_citation": "[2009] NZCA 121",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Pickery CA92/02, 26 June 2002",
+        "case_name": "R v Pickery",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Kha HC Auckland CRI-2006-004-2127, 13 June 2008",
+        "case_name": "R v Kha",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Holdem v R [2014] NZCA 546",
+        "case_name": "Holdem v R",
+        "neutral_citation": "[2014] NZCA 546",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Ngan [2007] NZSC 105",
+        "case_name": "R v Ngan",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Tuato v R [2011] NZCA 278",
+        "case_name": "Tuato v R",
+        "neutral_citation": "[2011] NZCA 278",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Bailey [2017] NZCA 211",
+        "case_name": "R v Bailey",
+        "neutral_citation": "[2017] NZCA 211",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Timutimu HC Auckland CRI-2004-092-14159",
+        "case_name": "R v Timutimu",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": null
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Drummond v Police DC Tauranga CIV-2003-070-1731, 24 November 2003",
+        "case_name": "Drummond v Police",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 2003
+      }
+    ],
+    "precedent_application": "Court applied Jones v Attorney-General and R v Pickery to establish that s 114 Land Transport Act permits random stops for traffic purposes without suspicion of breach. Applied Holdem v R to establish police entitlement to conduct inventory searches of impounded vehicles. Applied R v Bailey to endorse conducting separate s 30 analyses for each potential breach.",
+    "specific_reasoning": "Court found that random stops made in good faith for Land Transport Act purposes are lawful under s 114. Inventory searches of impounded vehicles to preserve property are lawful and do not breach s 21 NZBORA. If impropriety had been found, bad faith combined with important rights breached would favour exclusion despite less serious charges."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Machete (offensive weapon)",
+        "admissible": true,
+        "reason": "Stop and search were lawful; no impropriety found",
+        "quote": "I have found that the stop and the subsequent searches were lawful. The evidence is therefore admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Court conducted hypothetical s 30 analysis despite finding no impropriety, concluding that if either the stop or search had been unlawful, exclusion would be proportionate. Court distinguished between random traffic stops (lawful) and stops for ulterior purposes (unlawful). Inventory search of impounded vehicle distinguished from investigatory search.",
+    "reasoning_summary": "Court found vehicle stop was a lawful random check under s 114 Land Transport Act for traffic purposes, and inventory search of impounded vehicle was lawful under Holdem v R. However, court conducted alternative s 30 analysis finding that if stop had been for non-traffic purposes (bad faith) or search had been investigatory rather than inventory, exclusion would be proportionate given importance of rights breached (ss 18, 21, 22 NZBORA) despite less serious nature of charges."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case is unusual in that the court found no impropriety but conducted a detailed hypothetical s 30 analysis. The s 30(3) factors are all discussed in the hypothetical context - the court is saying what would favour exclusion IF impropriety had been found. All factors marked as engaged are from this hypothetical analysis at paragraphs 22-25.",
+    "processed_date": "2026-07-30T15:50:14.308412",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.67,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:50:14.308786",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 837,
+          "end_position": 842,
+          "parsed_value": 3.0,
+          "context": " P R Connell\n[1]\nThe defendant Toso Fauatea faces >>>three<<< charges arising from events on 12 November 2017. "
+        },
+        {
+          "text": "One",
+          "start_position": 2923,
+          "end_position": 2926,
+          "parsed_value": 1.0,
+          "context": "sted for possession of an offensive weapon.\nIssue >>>One<<<: Was the stop of the defendant's vehicle by polic"
+        },
+        {
+          "text": "one",
+          "start_position": 6075,
+          "end_position": 6078,
+          "parsed_value": 1.0,
+          "context": "he law. 2\n[10]\nIn R v Pickery a constable noticed >>>one<<< vehicle being towed by another. 3 The constable c"
+        },
+        {
+          "text": "one",
+          "start_position": 7195,
+          "end_position": 7198,
+          "parsed_value": 1.0,
+          "context": "in the power provided by s 114.\nFindings on issue >>>one<<<\n\nPolice v Fauatea, [2018] NZDC 14035 (2018)\n[2020"
+        },
+        {
+          "text": "Two",
+          "start_position": 8824,
+          "end_position": 8827,
+          "parsed_value": 2.0,
+          "context": "he powers provided in s 114 and was lawful.\nIssue >>>Two<<<: Were the searches of the defendant's vehicle fol"
+        },
+        {
+          "text": "two",
+          "start_position": 9895,
+          "end_position": 9898,
+          "parsed_value": 2.0,
+          "context": "of NZBORA.”\n(citations omitted)\nFindings on issue >>>two<<<\n[19]\nThe constable's formal statement records tha"
+        },
+        {
+          "text": "Three",
+          "start_position": 10816,
+          "end_position": 10821,
+          "parsed_value": 3.0,
+          "context": "affect the lawfulness of the impoundment. 6\nIssue >>>Three<<<: Should the evidence, if found to be improperly o"
+        },
+        {
+          "text": "one",
+          "start_position": 12873,
+          "end_position": 12876,
+          "parsed_value": 1.0,
+          "context": "the police. The right\nin question is an important >>>one<<< that should not be trivialised and the charge is "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

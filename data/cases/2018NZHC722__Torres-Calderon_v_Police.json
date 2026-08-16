@@ -1,0 +1,333 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Torres-Calderon v Police",
+    "year": 2018,
+    "citation": "[2018] NZHC 722",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Duffy J",
+    "counsel_prosecution": "M Mortimer for Respondent; Meredith Connell, Auckland",
+    "counsel_defence": "H Leabourn for Appellant; H Leabourn, Barrister, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal against conviction and refusal to grant discharge without conviction. High Court allowed appeal, set aside conviction."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Breath screening test and evidential breath test results",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Unlawful entry and trespass - common law right to privacy in the home",
+        "quote": "A citizen's fundamental right to privacy includes the preservation of the sanctity of his or her home"
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The case concerned common law principles of implied licence and trespass, not NZBORA rights"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I am satisfied that Constable Skelton was a trespasser when he entered the bedroom... the administration of the test was unlawful, which in turn undermines the legitimacy of the later steps of the breath testing regime. Accordingly, the breath tests results on which Mr Torres-Calderon's conviction rests were unlawfully obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "A citizen's fundamental right to privacy includes the preservation of the sanctity of his or her home... Entering private property for random checking of a driver whose driving or other prior behaviour has given no cause for suspicion is quite a different thing. It is a very considerable intrusion into privacy.",
+      "note": "District Court Judge considered this factor; High Court emphasized the importance of privacy in the home"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "The High Court did not characterize whether the impropriety was deliberate, reckless, or in bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "The High Court did not discuss seriousness of offence in the s 30 analysis, though it was discussed in the discharge without conviction context"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Time gap between driving and testing, with intervening innocent consumption of alcohol",
+        "direction": "favours_exclusion",
+        "quote": "the unchallenged evidence of the innocent consumption of a large glass of red wine in the home after the driving occasion is another factor that makes the application of the implied licence doctrine unreasonable in this case. This is particularly so because there is no evidence to suggest that even without the subsequent consumption of alcohol Mr Torres-Calderon would still have been over the legal adult limit."
+      },
+      {
+        "description": "Reliance on conclusive statutory presumption where probative value undermined by factual evidence",
+        "direction": "favours_exclusion",
+        "quote": "When the probative value of evidence obtained through reliance on implied consent can only be maintained by a conclusive statutory presumption, which could otherwise be met by unchallenged factual evidence to the contrary, this to me is one of the occasions for a limit to be imposed on the implied licence doctrine."
+      },
+      {
+        "description": "Power imbalance and citizen ignorance of legal rights",
+        "direction": "favours_exclusion",
+        "quote": "There is an implicit power dynamic that the case law does not directly address. Many ordinary citizens do not necessarily know the extent of their legal rights and obligations... the ability to achieve this end rests to a large extent on defendants' ignorance of their legal rights. This is contrary to the idea expressed by Cooke J in Payn on the need for powers exercisable against the citizen to be clear and easily understood."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The High Court held that s 30 could not be used to admit unlawfully obtained breath tests following Birchler v Police, so the balancing exercise was not conducted. The District Court Judge had conducted a s 30 analysis in the alternative, but the High Court found this was an error of law."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Birchler v Police [2010] NZSC 109, [2011] 1 NZLR 169",
+        "case_name": "Birchler v Police",
+        "neutral_citation": "[2010] NZSC 109",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Meyer [2010] NZAR 41 (CA)",
+        "case_name": "R v Meyer",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "King v Police [2010] NZAR 45 (HC)",
+        "case_name": "King v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Police v McDonald (2009) NZAR 59 (HC)",
+        "case_name": "Police v McDonald",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Howden v Ministry of Transport [1987] 2 NZLR 747 (CA)",
+        "case_name": "Howden v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1987
+      },
+      {
+        "verbatim": "Transport Ministry v Payn [1977] 2 NZLR 50 (CA)",
+        "case_name": "Transport Ministry v Payn",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1977
+      },
+      {
+        "verbatim": "R v Fraser [2005] 2 NZLR 109 (CA)",
+        "case_name": "R v Fraser",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Bradley (1997) 15 CRNZ 363 (CA)",
+        "case_name": "R v Bradley",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "Kelly v Lower Hutt City [1972] NZLR 126 (CA)",
+        "case_name": "Kelly v Lower Hutt City",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1972
+      }
+    ],
+    "precedent_application": "The High Court applied Birchler v Police to hold that s 30 of the Evidence Act cannot be used to admit unlawfully obtained breath tests where statutory preconditions have not been met. The Court distinguished King v Police and Police v McDonald on their facts, finding that unlike those cases, there was no implied consent here due to the time gap, intervening alcohol consumption, and circumstances of entry.",
+    "specific_reasoning": "The Court held that Birchler established that where the statutory process for breath testing has not been followed, and 'reasonable compliance' cannot be established, s 30 cannot cure the defect. The Court found the present case analogous to Birchler because in both cases the statutory precondition for an evidential breath test (a lawful breath screening test) was absent. The Court also applied the implied licence principles from R v Meyer but found they did not extend to justify entry into the bedroom in these circumstances."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Breath screening test and evidential breath test results",
+        "admissible": false,
+        "reason": "Tests were unlawfully obtained due to trespass and lack of implied consent; s 30 of Evidence Act cannot be used to admit unlawfully obtained breath tests where statutory preconditions not met per Birchler v Police",
+        "quote": "I have found the lawful basis for requiring Mr Torres-Calderon to undergo an evidential breath test is absent... Accordingly, the evidential breath test results do not comply with s 69 of the Land Transport Act. The judge was wrong to consider the application of s 30 of the Evidence Act. It follows that the conviction cannot be saved by admission of the test results via s 30."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved the intersection of implied licence doctrine, breath testing procedures, and the conclusive statutory presumption in s 77(1) of the Land Transport Act. The Court emphasized that where probative value depends entirely on a statutory presumption that is contradicted by unchallenged factual evidence (innocent post-driving alcohol consumption), this militates against extending the implied licence doctrine. The Court also highlighted the power imbalance inherent in relying on citizens' ignorance of their rights to justify police conduct on private property.",
+    "reasoning_summary": "The High Court held that Constable Skelton was a trespasser when he entered Mr Torres-Calderon's bedroom without express or implied consent. The ambulance officer who directed him there had no authority to consent. Mr Torres-Calderon did not impliedly consent to the officer's presence, particularly given: (1) the time gap of approximately 1.5 hours between the accident and police arrival; (2) the unchallenged evidence of innocent alcohol consumption after driving; (3) the circumstances of entry while receiving medical treatment; and (4) the fact that without the s 77(1) presumption, the test results would have no probative value. Following Birchler v Police, the Court held that s 30 of the Evidence Act cannot be used to admit unlawfully obtained breath tests where statutory preconditions have not been met. The conviction was set aside. The Court also held, in the alternative, that if the conviction had been lawful, a discharge without conviction should have been granted given the low gravity of offending (which materially depended on the statutory presumption) and the serious immigration consequences."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a High Court appeal decision that overturned the District Court's findings. The District Court Judge had found the evidence admissible both on the basis that entry was lawful and, in the alternative, under s 30. The High Court rejected both findings. The s 30(3) factors were discussed by the District Court Judge but the High Court held s 30 was inapplicable following Birchler, so did not conduct its own s 30 balancing. I have recorded the High Court's discussion of privacy and other factors under 'other_factors_relied_on' as these informed the Court's reasoning on implied licence, though technically the Court did not reach a s 30 analysis. The case is notable for its emphasis on the limits of implied licence doctrine and the inapplicability of s 30 to breath testing cases.",
+    "processed_date": "2026-07-30T16:04:10.307287",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.66,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:04:10.307696",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "six",
+          "start_position": 1428,
+          "end_position": 1431,
+          "parsed_value": 6.0,
+          "context": " from holding or obtaining a driver's licence for >>>six<<< months.\n[2]\nMr Torres-Calderon appeals against th"
+        },
+        {
+          "text": "one",
+          "start_position": 7792,
+          "end_position": 7795,
+          "parsed_value": 1.0,
+          "context": "en the accident and the\nrequest was approximately >>>one<<< hour and 46 minutes. The Judge referred to the un"
+        },
+        {
+          "text": "two",
+          "start_position": 23878,
+          "end_position": 23881,
+          "parsed_value": 2.0,
+          "context": "tual similarities with the present case. In King, >>>two<<< constables\nattended Mr King's home address follow"
+        },
+        {
+          "text": "one",
+          "start_position": 24193,
+          "end_position": 24196,
+          "parsed_value": 1.0,
+          "context": "the accident. After knocking on the entrance\ndoor >>>one<<< of the constables went through a side gate to a c"
+        },
+        {
+          "text": "one",
+          "start_position": 29153,
+          "end_position": 29156,
+          "parsed_value": 1.0,
+          "context": "econdly, the police officer arrived approximately >>>one<<< hour and a half after Mr Torres-Calderon arrived\n"
+        },
+        {
+          "text": "one",
+          "start_position": 29511,
+          "end_position": 29514,
+          "parsed_value": 1.0,
+          "context": "followed it would have no probative value because\n>>>one<<< could not otherwise be sure the excess breath alc"
+        },
+        {
+          "text": "one",
+          "start_position": 30103,
+          "end_position": 30106,
+          "parsed_value": 1.0,
+          "context": "s, the lapse of\ntime may be very material: 32\n“In >>>one<<< case the lapse of an hour or so following upon th"
+        },
+        {
+          "text": "one",
+          "start_position": 33104,
+          "end_position": 33107,
+          "parsed_value": 1.0,
+          "context": "d factual evidence to\nthe contrary, this to me is >>>one<<< of the occasions for a limit to be imposed on the"
+        },
+        {
+          "text": "two",
+          "start_position": 34124,
+          "end_position": 34127,
+          "parsed_value": 2.0,
+          "context": "den v\nMinistry of Transport Cooke P observed that >>>two<<< of the judgments in Payn had drawn the attention\n"
+        },
+        {
+          "text": "three",
+          "start_position": 40332,
+          "end_position": 40337,
+          "parsed_value": 3.0,
+          "context": "oportion to the gravity of the offence.”\n[63]\nThe >>>three<<<-step approach required by s 107 is well settled, "
+        },
+        {
+          "text": "one",
+          "start_position": 43855,
+          "end_position": 43858,
+          "parsed_value": 1.0,
+          "context": "was nothing to indicate to\nhim that approximately >>>one<<< and a half hours later a police officer would ent"
+        },
+        {
+          "text": "three",
+          "start_position": 45933,
+          "end_position": 45938,
+          "parsed_value": 3.0,
+          "context": ") and 56(3)(a); the maximum sentence for which is >>>three<<< months'\nimprisonment or a fine not exceeding $4,5"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

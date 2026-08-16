@@ -1,0 +1,254 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Lorigan v R",
+    "year": 2012,
+    "citation": "[2012] NZCA 264",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "O'Regan P, Arnold J, Randerson J",
+    "counsel_prosecution": "M F Laracy, Crown Law Office, Wellington",
+    "counsel_defence": "G N Bradford"
+  },
+  "charges_context": {
+    "nature_of_charges": "Manufacture and distribution of methamphetamine",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from High Court decision by Lang J ruling evidence admissible under s 344A Crimes Act 1961"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Covert video surveillance footage and still photographs showing appellant visiting property of associate linked to methamphetamine production",
+    "evidence_categories": [
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - covert video surveillance",
+        "quote": "the covert video surveillance operation conducted by the police in the present case amount to a search for the purposes of s 21 of the New Zealand Bill of Rights Act 1990"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court found surveillance using night-vision camera was a search but was both lawful and reasonable; surveillance without enhanced-vision equipment was not a search"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "the actions of the police were lawful... we conclude that the actions of the police were lawful. That is so even if enhanced-vision equipment is used... the surveillance was reasonable",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "no",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "if there had been any breach of the Bill of Rights, it would have been regarded as trivial or at least not very serious... The majority of the Supreme Court considered that there was no reasonable expectation of privacy on a public road, and Elias CJ considered that the expectation of privacy in that environment was at a low level.",
+      "note": "Court addressed this in hypothetical s 30 analysis at [50](a)"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "While the surveillance was prolonged in the present case, we do not think it could be said to have been done in bad faith. On the basis of the judgments in Hamed v R, the actions of the police were not unlawful, and even if the Chief Justice's view had prevailed, it could be said that it was reasonable for the police at the time of the present surveillance to have believed they were acting lawfully, in light of the decisions of this Court in R v Fraser and R v Gardiner.",
+      "note": "Court addressed this in hypothetical s 30 analysis at [50](b)"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence is important evidence establishing when individuals visited the home of Mr Van de Ven and apparently assists in identifying the voices of those recorded in intercepted communications.",
+      "note": "Court addressed this in hypothetical s 30 analysis at [50](c)"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The charges faced by the appellant are serious drugs charges.",
+      "note": "Court addressed this in hypothetical s 30 analysis at [50](d)"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The police could have collected this information by having an officer stationed where the camera was stationed and noting the cars and their registration numbers as they entered the driveway of Mr Van de Ven's house. However, this was not feasible for obvious practical and cost-related reasons.",
+      "note": "Court addressed this in hypothetical s 30 analysis at [50](e)"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There are no effective remedies available to the appellant other than exclusion of the evidence.",
+      "note": "Court addressed this in hypothetical s 30 analysis at [50](f)"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no physical danger, but on the other hand there was no other practical way of obtaining the evidence.",
+      "note": "Court addressed this in hypothetical s 30 analysis at [50](g)"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There did not appear to be any particular urgency, but on the other hand there was also no practical alternative method of obtaining the evidence.",
+      "note": "Court addressed this in hypothetical s 30 analysis at [50](h)"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Very low weight - breach at lowest end of scale",
+      "quote": "If any breach had occurred, it would have been at the very lowest end of the scale, given the public area that was subject to surveillance and the minimal expectation of privacy."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The police were undertaking an activity which, on the law at the time, appeared to be lawful. In doing so, they obtained relatively high quality evidence in relation to the charges of serious offending."
+    },
+    "note": "Court conducted full s 30 balancing exercise hypothetically at [46]-[51] even though it found no impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Fraser [1997] 2 NZLR 442 (CA)",
+        "case_name": "R v Fraser",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Gardiner (1997) 15 CRNZ 131 (CA)",
+        "case_name": "R v Gardiner",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Ngan [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "R v Ngan",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Malone v United Kingdom (1984) 7 EHRR 14 (ECHR)",
+        "case_name": "Malone v United Kingdom",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1984
+      },
+      {
+        "verbatim": "Malone v Metropolitan Police Commissioner [1979] Ch 344 (Ch)",
+        "case_name": "Malone v Metropolitan Police Commissioner",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1979
+      },
+      {
+        "verbatim": "Rogers v Television New Zealand [2007] NZSC 91, [2008] 2 NZLR 277",
+        "case_name": "Rogers v Television New Zealand",
+        "neutral_citation": "[2007] NZSC 91",
+        "court": "NZSC",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court extensively analysed Hamed v R to determine whether surveillance was a search, whether it was lawful and reasonable, and how s 30 would apply. Court followed R v Fraser and R v Gardiner on lawfulness, finding these remained good law despite Elias CJ's contrary view in Hamed. Court applied test from Blanchard J in Hamed that surveillance involves search only if it intrudes on reasonable expectations of privacy.",
+    "specific_reasoning": "Court found that majority position in Hamed v R supported test that surveillance of public place is a search only if it involves state intrusion into reasonable expectations of privacy. Court concluded surveillance without image-enhancement was not a search, but night-vision surveillance was. However, even the night-vision surveillance was lawful (following Fraser and Gardiner) and reasonable (following all judges' treatment of Reid Road surveillance in Hamed). Court's hypothetical s 30 analysis followed Elias CJ's approach to Reid Road evidence in Hamed."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Covert video surveillance footage and photographs",
+        "admissible": true,
+        "reason": "Surveillance was lawful and reasonable; even if it had been unreasonable, exclusion would be disproportionate given minimal privacy expectation in public place, seriousness of offending, and quality of evidence",
+        "quote": "the evidence obtained admissible under s 30 EA and would remain so even had breach occurred given seriousness of offending and public interest in its use"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved detailed analysis of competing approaches in Hamed v R Supreme Court decision where no clear majority emerged on key issues. Court had to determine which approach commanded majority support. Case also involved hypothetical s 30 analysis despite finding no impropriety, conducted 'for completeness'. Surveillance was of public street and driveway using cameras with night-vision capability placed on neighbouring property with owner's consent.",
+    "reasoning_summary": "Court of Appeal dismissed appeal, finding: (1) surveillance without image-enhancement was not a search; (2) night-vision surveillance was a search but was lawful following R v Fraser and R v Gardiner which remained good law; (3) search was reasonable given minimal privacy expectation in public place; (4) even if search had been unreasonable, evidence would be admissible under s 30 as exclusion would be disproportionate given trivial breach, serious offending, and high quality evidence. Court extensively analysed Hamed v R to extract majority positions on each issue."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case is unusual in that the court found no impropriety but nevertheless conducted a full hypothetical s 30 analysis 'for completeness' at [46]-[51]. All s 30(3) factors are therefore coded as engaged based on this hypothetical analysis. The court's actual holding was that the evidence was lawful and reasonable, so technically s 30 was not reached. The extraction reflects what the court actually said in its hypothetical analysis.",
+    "processed_date": "2026-07-30T12:31:04.890847",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 1.0,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:31:04.892120",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 2990,
+          "end_position": 2993,
+          "parsed_value": 2.0,
+          "context": "video\nsurveillance. The appellant, Mr Lorigan and >>>two<<< of his co-accused, Mr Hemi and Ms Subritzky,\nchal"
+        },
+        {
+          "text": "One",
+          "start_position": 5371,
+          "end_position": 5374,
+          "parsed_value": 1.0,
+          "context": "ollow a police\noperation known as Operation Hype. >>>One<<< of the principal persons initially targeted in th"
+        },
+        {
+          "text": "two",
+          "start_position": 9264,
+          "end_position": 9267,
+          "parsed_value": 2.0,
+          "context": "ent case met the criteria for search\nsuggested by >>>two<<< of the three Supreme Court Judges who considered "
+        },
+        {
+          "text": "three",
+          "start_position": 9275,
+          "end_position": 9280,
+          "parsed_value": 3.0,
+          "context": "t the criteria for search\nsuggested by two of the >>>three<<< Supreme Court Judges who considered the issue in "
+        },
+        {
+          "text": "one",
+          "start_position": 30254,
+          "end_position": 30257,
+          "parsed_value": 1.0,
+          "context": "ill of Rights in the present case (had there been >>>one<<<) would have been less serious than\nany possible b"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

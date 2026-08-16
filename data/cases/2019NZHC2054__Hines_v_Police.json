@@ -1,0 +1,318 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Hines v Police",
+    "year": 2019,
+    "citation": "[2019] NZHC 2054",
+    "court": "NZHC",
+    "court_location": "Palmerston North",
+    "judge_name": "Grice J",
+    "counsel_prosecution": "E R Pairman and D R Davies; Crown Law Office, Wellington",
+    "counsel_defence": "P A C Foster"
+  },
+  "charges_context": {
+    "nature_of_charges": "Unlawful possession of a firearm and unlawful possession of ammunition",
+    "offence_categories": [
+      "firearms"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court pre-trial ruling on admissibility under s 30 Evidence Act 2006"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Firearm and ammunition seized from vehicle",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure",
+        "quote": "Entering the defendant's car breached his right to privacy and to be secure against unreasonable search and seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The right breached is important but the intrusion was moderate"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "my finding that the initial entry into the boot was unlawful because the threshold for invoking the s 14 power was not met, means the evidence of the firearms case was improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The right breached is important but I cannot categorise the seriousness of the intrusion into it in this case as moderate.",
+      "note": "District Court Judge found the right important and intrusion moderate. High Court agreed with this assessment."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "Constable Watson did not act in bad faith or recklessly... I reject the suggestion he was acting in bad faith, nor do I consider he was acting recklessly when he decided to open the boot to make sure the defendant was not inside.",
+      "note": "Court found no bad faith or recklessness; officers acted on genuinely held but speculative concerns"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The prosecution relies entirely on the real evidence of the firearm and ammunition and cannot proceed without it.",
+      "note": "Real evidence with high reliability, critical to prosecution case"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Mr Foster submits that the charges the defendant faces are moderately serious. However, as Sergeant Anstis notes, Mr Hines's position is more serious because he was on bail in relation to other firearms offences at the time.",
+      "note": "Offending categorised as moderately serious, aggravated by bail status"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "it was reasonably practicable for the police to have obtained a warrant before the firearm was retrieved and the ammunition located... The police here could have and should have employed the other investigatory techniques open to them.",
+      "note": "Police could have contacted Mr Hines, obtained a warrant, or made appropriate calls"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "there are no remedies available to the defendant other than exclusion.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "While police claimed concerns for safety, this was found insufficient to ground the search under s 14"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There was urgency to the situation as far as Constable Watson was concerned... I agree with the Judge's overall assessment that the situation had an air of urgency about it.",
+      "note": "High Court disagreed with District Court's view that urgency justified not obtaining warrant, but agreed situation had urgency"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Important right breached but moderate intrusion",
+      "quote": "I consider that exclusion of the evidence would be a disproportionate response. The right breached is important but I cannot categorise the seriousness of the intrusion into it in this case as moderate."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the public interest in the evidence being admitted outweighed the impropriety",
+      "note": null
+    },
+    "note": "High Court affirmed District Court's balancing exercise finding exclusion disproportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Leonard [2007] NZCA 452, [2008] 2 NZLR 218",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Grayson [1997] 1 NZLR 399 (CA)",
+        "case_name": "R v Grayson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Bailey [2017] NZCA 211",
+        "case_name": "R v Bailey",
+        "neutral_citation": "[2017] NZCA 211",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "King v R [2017] NZCA 186",
+        "case_name": "King v R",
+        "neutral_citation": "[2017] NZCA 186",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Stevenson v R [2011] NZCA 220",
+        "case_name": "Stevenson v R",
+        "neutral_citation": "[2011] NZCA 220",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "GM v R [2011] NZCA 7",
+        "case_name": "GM v R",
+        "neutral_citation": "[2011] NZCA 7",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Herlund v Police [2015] NZHC 1767",
+        "case_name": "Herlund v Police",
+        "neutral_citation": "[2015] NZHC 1767",
+        "court": "NZHC",
+        "year": 2015
+      }
+    ],
+    "precedent_application": "Court applied King v R and Stevenson v R for the principle that allegations of bad faith or recklessness must be put to police officers and cannot be determined by inference without evidential foundation. Bailey and Grayson cited for lesser expectation of privacy in vehicles compared to homes.",
+    "specific_reasoning": "The Court relied on Court of Appeal authority that serious allegations against police officers should not be left to determination by inference, requiring them to be put directly to the officer in cross-examination. This prevented the appellant from raising recklessness on appeal when it had not been put to the constables at first instance."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Firearm and ammunition",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to the impropriety under s 30 Evidence Act 2006",
+        "quote": "I conclude that the Judge did not materially err in her assessment under s 30 of the Evidence Act... I am of the view that her assessment was correct."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved warrantless search of vehicle boot based on police officer's recollection of gang-related homicide in same area years earlier. Police claimed safety concerns under s 14 Search and Surveillance Act but failed to contact defendant or obtain warrant. Defendant was on bail for other firearms offences at time of search.",
+    "reasoning_summary": "High Court affirmed District Court's finding that evidence was improperly obtained but admissible under s 30. While the right to be free from unreasonable search was important, the intrusion was moderate given lesser privacy expectation in unlocked vehicle in remote location. Police did not act in bad faith or recklessly, though other investigatory techniques were available. The real evidence was critical to prosecution and there was urgency to the situation. Overall, exclusion would be disproportionate and contrary to public interest in effective justice system."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear High Court judgment affirming District Court s 30 ruling. All factors well articulated. Minor uncertainty around whether to code factor (g) as engaged given safety concerns were raised but found insufficient - coded as not engaged because court did not treat it as a factor favouring admission in the s 30 analysis.",
+    "processed_date": "2026-07-30T16:23:57.773859",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:23:57.774431",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2110,
+          "end_position": 2113,
+          "parsed_value": 1.0,
+          "context": "mpropriety.\nFactual background\n[5]\nMr Hines faces >>>one<<< charge of unlawful possession of a firearm 3 and "
+        },
+        {
+          "text": "one",
+          "start_position": 2163,
+          "end_position": 2166,
+          "parsed_value": 1.0,
+          "context": " charge of unlawful possession of a firearm 3 and >>>one<<< charge of unlawful possession\nof ammunition. 4 Th"
+        },
+        {
+          "text": "four",
+          "start_position": 2268,
+          "end_position": 2272,
+          "parsed_value": 4.0,
+          "context": "e charges respectively carry maximum penalties of >>>four<<< years' imprisonment or\n$5,000 fine and four years"
+        },
+        {
+          "text": "four",
+          "start_position": 2312,
+          "end_position": 2316,
+          "parsed_value": 4.0,
+          "context": "es of four years' imprisonment or\n$5,000 fine and >>>four<<< years' imprisonment or $5,000.\n[6]\nThese charges "
+        },
+        {
+          "text": "seven",
+          "start_position": 2603,
+          "end_position": 2608,
+          "parsed_value": 7.0,
+          "context": "o\ncheck on a vehicle parked on a rural road about >>>seven<<< kilometres west of the township\nof Shannon. On ro"
+        },
+        {
+          "text": "one",
+          "start_position": 10663,
+          "end_position": 10666,
+          "parsed_value": 1.0,
+          "context": "he admissibility of evidence that is important to >>>one<<< of the parties. Nevertheless, the court\ncautioned"
+        },
+        {
+          "text": "two",
+          "start_position": 11753,
+          "end_position": 11756,
+          "parsed_value": 2.0,
+          "context": " Act. As discussed above, this section\nprovides a >>>two<<<-step process to consider admissibility of imprope"
+        },
+        {
+          "text": "one",
+          "start_position": 14653,
+          "end_position": 14656,
+          "parsed_value": 1.0,
+          "context": "f unreasonable search and seizure is an important >>>one<<<. 19 The\nJudge expressly recognised this in her de"
+        },
+        {
+          "text": "one",
+          "start_position": 19395,
+          "end_position": 19398,
+          "parsed_value": 1.0,
+          "context": "looked in the boot was the earlier homicide which >>>one<<< of the constables was aware of. But while they\nwe"
+        },
+        {
+          "text": "one",
+          "start_position": 20021,
+          "end_position": 20024,
+          "parsed_value": 1.0,
+          "context": "w, it was dark and oddly parked, and there was no >>>one<<< around. In addition, Mr\nHines had strong gang con"
+        },
+        {
+          "text": "one",
+          "start_position": 24446,
+          "end_position": 24449,
+          "parsed_value": 1.0,
+          "context": "lable investigatory techniques, that only\naffects >>>one<<< consideration. In the circumstances, any change t"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

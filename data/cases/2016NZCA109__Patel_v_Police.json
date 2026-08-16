@@ -1,0 +1,251 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Patel v Police",
+    "year": 2016,
+    "citation": "[2016] NZCA 109",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Peters J (Randerson J, Collins J concurring)",
+    "counsel_prosecution": "Z R Johnston (Crown Law Office, Wellington)",
+    "counsel_defence": "A J Haskett (Legal Defence Service Ltd, Auckland)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for leave to bring second appeal to Court of Appeal; High Court had dismissed first appeal from District Court conviction"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood specimen test result showing excess blood alcohol",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "NZBORA (unspecified provision)",
+        "description": "Right to consult a lawyer",
+        "quote": "After advising Mr Patel of his rights under the New Zealand Bill of Rights Act 1990 (NZBORA), including his right to consult a lawyer"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court of Appeal found no breach; constable's duty to facilitate consultation with lawyer did not extend to continuing to enquire whether detainee had finished exercising the right"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "It is unnecessary for us to address this point because, as we have said, we do not consider there was any impropriety.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30 analysis"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30 analysis"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30 analysis"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30 analysis"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30 analysis"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30 analysis"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30 analysis"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30 analysis"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court of Appeal found no impropriety, so did not reach s 30(2)(b) balancing. High Court had conducted hypothetical s 30 analysis but Court of Appeal stated it was unnecessary to address that point."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Criminal Procedure Act 2011, s 237",
+        "case_name": "Criminal Procedure Act 2011",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2011
+      },
+      {
+        "verbatim": "McAllister v R [2014] NZCA 175, [2014] 2 NZLR 764",
+        "case_name": "McAllister v R",
+        "neutral_citation": "[2014] NZCA 175",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Land Transport Act 1988, s 70(1)",
+        "case_name": "Land Transport Act 1988",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1988
+      },
+      {
+        "verbatim": "Ministry of Transport v Noort [1992] 3 NZLR 260 (CA) at 279-280",
+        "case_name": "Ministry of Transport v Noort",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "Barrie v R [2012] NZCA 485, [2013] 1 NZLR 55 at [13]",
+        "case_name": "Barrie v R",
+        "neutral_citation": "[2012] NZCA 485",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Evidence Act 2006, s 30(2)",
+        "case_name": "Evidence Act 2006",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2006
+      }
+    ],
+    "precedent_application": "Court applied Ministry of Transport v Noort and Barrie v R to support proposition that detainee's right to consult counsel in drink/drive context must be balanced against purposes of legislation",
+    "specific_reasoning": "Court held that constable's duty to facilitate consultation with lawyer did not extend to continuing to enquire whether detainee had finished exercising the right. Court stated: 'Other authorities provide clear support for the Judge's view that a detainee's right to consult counsel in the \"drink/drive\" context must be balanced against the purposes of the legislation.' Court also held that constable acted reasonably in abandoning breath testing after three failed attempts and requiring blood specimen under s 70(1) discretion."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood specimen test result",
+        "admissible": true,
+        "reason": "No impropriety found; constable properly facilitated right to counsel and reasonably exercised discretion to require blood specimen after failed breath tests",
+        "quote": "It is unnecessary for us to address this point because, as we have said, we do not consider there was any impropriety."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved application for leave to bring second appeal. Court applied Criminal Procedure Act 2011 s 237 threshold requiring matter of general or public importance or risk of miscarriage of justice. Case concerned interaction between NZBORA right to counsel and drink-driving statutory regime, including scope of duty to facilitate consultation and exercise of discretion under Land Transport Act s 70(1) when breath test fails.",
+    "reasoning_summary": "Court of Appeal declined leave to appeal, finding no arguable error in High Court's conclusion that no impropriety occurred. Court held that duty to facilitate consultation with lawyer does not require officer to continue enquiring whether detainee has finished exercising right, as this would create open-ended opportunity and unacceptable burden inconsistent with legislative time limits. Court also held constable reasonably exercised discretion to require blood specimen after three failed breath test attempts, given circumstances including time (3:20 am) and appellant's dissatisfaction with breath testing. Because no impropriety found, s 30 balancing exercise was unnecessary."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a leave application decision, not a full appeal hearing. The Court of Appeal found no impropriety and therefore did not engage in s 30 analysis. The High Court had conducted a hypothetical s 30(2)(b) analysis (finding exclusion would be disproportionate even if evidence were improperly obtained), but the Court of Appeal stated it was unnecessary to address that point. The specific NZBORA provision at issue is not identified in the judgment, only described as 'right to consult a lawyer'.",
+    "processed_date": "2026-07-30T14:38:50.963242",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.64,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[0].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[2].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[5].court: 'unknown'"
+    ],
+    "quality_score": 0.95,
+    "validation_date": "2026-07-30T14:38:50.963993",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 831,
+          "end_position": 834,
+          "parsed_value": 2.0,
+          "context": "st; P\nsubmitted HC made errors in determining the >>>two<<< matters\nHeld, HC Judge was satisfied that the con"
+        },
+        {
+          "text": "three",
+          "start_position": 1086,
+          "end_position": 1091,
+          "parsed_value": 3.0,
+          "context": "reasonably arguable that Judge erred;\neach of P's >>>three<<< attempts to give a breath sample failed; given th"
+        },
+        {
+          "text": "two",
+          "start_position": 3287,
+          "end_position": 3290,
+          "parsed_value": 2.0,
+          "context": "el said he wished to\nspeak to a lawyer. The first >>>two<<< lawyers the constable telephoned did not respond "
+        },
+        {
+          "text": "two",
+          "start_position": 4936,
+          "end_position": 4939,
+          "parsed_value": 2.0,
+          "context": "bmits that Moore J made errors in determining the >>>two<<< matters we have mentioned.\n\nPatel v Police, [2016"
+        },
+        {
+          "text": "three",
+          "start_position": 9877,
+          "end_position": 9882,
+          "parsed_value": 3.0,
+          "context": "sonably open to argument.\n[25]\nEach of Mr Patel's >>>three<<< attempts to give a breath sample failed. That the"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

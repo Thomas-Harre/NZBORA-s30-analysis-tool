@@ -1,0 +1,257 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Nansen v Police",
+    "year": 2024,
+    "citation": "[2024] NZHC 1837",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Walker J",
+    "counsel_prosecution": "M Nash for the Respondent; Meredith Connell, Auckland",
+    "counsel_defence": "A Bloem for the Appellant; Bloem & Associates, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Unlawful possession of a firearm; unlawful possession of ammunition; possession of Gamma-Butyrolactone (GBL); breach of the Medicines Act 1981",
+    "offence_categories": [
+      "firearms",
+      "drugs",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from pre-trial ruling of Judge C H Bennett in the North Shore District Court"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence obtained from search warrant execution: Colt Mustang semi-automatic pistol loaded with five 380 Auto live rounds, bottle containing GBL, six vials of steroids",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search",
+        "quote": "An unlawful search of a dwellinghouse is a serious intrusion on the right to be secure against unreasonable search of property."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found that if the search had been unlawful, it would generally be unreasonable and in breach of s 21 of NZBORA, except where the error is minor or technical and not noticed before the search"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I am satisfied that the information in that annexure discloses sufficient details for the issuing officer to assess credibility and reliability of the information. I am satisfied that the assertions are solidly grounded and more than 'mere suspicion, rumour or gossip' and that there existed reasonable grounds for believing that new firearms and drug related offending was occurring at the property in question. The appeal therefore fails at the first hurdle.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "An unlawful search of a dwellinghouse is a serious intrusion on the right to be secure against unreasonable search of property.",
+      "note": "This was discussed hypothetically as the court found no impropriety"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "I reject the possibility in this case that there was any impropriety. An evaluative decision was made by the issuing officer. Even had I not been satisfied that the requirements of s 6 of the SSA were met, there is no material on which to suggest any deliberate or reckless error, or an error made in bad faith.",
+      "note": "Court found no impropriety, but hypothetically stated that even if there had been, it would not have been deliberate, reckless or in bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the evidence meets the threshold. Prima facie it establishes the offending. It is central to the Police case",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the offending is serious",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I am satisfied that this is not an instance where other investigative techniques were known to be available.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The court conducted the s 30 balancing exercise hypothetically, stating: 'Had it been necessary to carry out the balancing exercise under s 30 of the Act, I would have concluded that exclusion of the evidence would be a disproportionate response.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Leonard [2007] NZCA 452, [2008] 2 NZLR 218",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73, [2018] 2 NZLR 1",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Fox (2002) 19 CRNZ 652 (CA)",
+        "case_name": "R v Fox",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Collett v R [2013] NZCA 158",
+        "case_name": "Collett v R",
+        "neutral_citation": "[2013] NZCA 158",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      }
+    ],
+    "precedent_application": "The court applied R v Williams to set out the relevant legal principles for determining whether a search was unlawful and unreasonable, and to explain the difference between 'reasonable grounds to believe' and 'reasonable grounds to suspect'. The court also applied the common-sense approach from R v Fox and Collett v R in determining whether there was a sufficient linkage between the crime, suspect, property and things to be searched.",
+    "specific_reasoning": "The court applied the Williams framework to determine: (1) whether the search was unlawful; (2) whether it was unreasonable; and (3) whether evidence should be admitted under s 30. The court emphasized that belief requires 'an objective and credible basis for thinking that a search will turn up the item(s) named in the warrant' and that the issuing officer must hold the view that the state of affairs actually exists. The court applied the 'global picture' approach from Fox and Collett, considering all relevant factors collectively rather than individually."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from search warrant execution (firearm, ammunition, drugs, steroids)",
+        "admissible": true,
+        "reason": "Search warrant was lawfully obtained as there were reasonable grounds for the issuing officer to be satisfied that requirements of s 6 SSA were met. Even if evidence had been improperly obtained, exclusion would have been disproportionate under s 30.",
+        "quote": "I am satisfied that the information in that annexure discloses sufficient details for the issuing officer to assess credibility and reliability of the information... The appeal therefore fails at the first hurdle."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The court reviewed unredacted confidential informant information that was not available to counsel. The court conducted a hypothetical s 30 analysis despite finding no impropriety, to address submissions made by counsel. The appellant's prior offending and association with Hell's Angels were considered as part of the context for assessing whether there were reasonable grounds for the warrant.",
+    "reasoning_summary": "The High Court dismissed the appeal, finding that the search warrant was lawfully obtained because the informant information provided sufficient grounds for the issuing officer to believe that new firearms and drug offending was occurring at the property. The court found the information was solidly grounded and more than mere suspicion, rumour or gossip. The court also conducted a hypothetical s 30 analysis, finding that even if the evidence had been improperly obtained, exclusion would be disproportionate given: the absence of deliberate, reckless or bad faith conduct; the high quality and centrality of the evidence; the seriousness of the offending; and the absence of alternative investigatory techniques."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The s 30 analysis was conducted hypothetically after the court found no impropriety. All s 30(3) factors marked as 'engaged' reflect this hypothetical analysis at paragraphs 23-25. The court's primary finding was that the search was lawful, so the appeal failed before reaching the s 30 balancing exercise.",
+    "processed_date": "2026-07-30T19:59:09.348961",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.79,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:59:09.349907",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "five",
+          "start_position": 2635,
+          "end_position": 2639,
+          "parsed_value": 5.0,
+          "context": " a Colt Mustang semi-automatic\npistol loaded with >>>five<<< 380 Auto live rounds. Located in the coffee table"
+        },
+        {
+          "text": "six",
+          "start_position": 2806,
+          "end_position": 2809,
+          "parsed_value": 6.0,
+          "context": "drug Gamma-Butyrolactone (GBL). Police also found >>>six<<< vials of\nsteroids.\nThe Law\n[9]\nThe relevant legal"
+        },
+        {
+          "text": "four",
+          "start_position": 10875,
+          "end_position": 10879,
+          "parsed_value": 4.0,
+          "context": "44.\n2\nArms Act 1984, s 45(1) (b): maximum penalty >>>four<<< years' imprisonment or $5,000 fine.\n3\nArms Act 19"
+        },
+        {
+          "text": "four",
+          "start_position": 10961,
+          "end_position": 10965,
+          "parsed_value": 4.0,
+          "context": "ine.\n3\nArms Act 1984, s 45(1)(b): maximum penalty >>>four<<< years' imprisonment or $5,000 fine.\n4\nMisuse of D"
+        },
+        {
+          "text": "three",
+          "start_position": 11066,
+          "end_position": 11071,
+          "parsed_value": 3.0,
+          "context": "ugs Act 1975, s 7(1)(a) and 7(2): maximum penalty >>>three<<< months' imprisonment or $500 fine.\n5\nMedicines Ac"
+        },
+        {
+          "text": "three",
+          "start_position": 11161,
+          "end_position": 11166,
+          "parsed_value": 3.0,
+          "context": "dicines Act 1981 : s 43 and s 78: maximum penalty >>>three<<< months' imprisonment or $500 fine.\n6\nCriminal Pro"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

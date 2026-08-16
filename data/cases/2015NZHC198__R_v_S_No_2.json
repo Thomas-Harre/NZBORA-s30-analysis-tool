@@ -1,0 +1,422 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v S (No 2)",
+    "year": 2015,
+    "citation": "[2015] NZHC 198",
+    "court": "NZHC",
+    "court_location": "Palmerston North",
+    "judge_name": "Brown J",
+    "counsel_prosecution": "D R Davies and M J R Blaschke",
+    "counsel_defence": "O S Winter"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder of Whetu Hansen",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility hearing under s 344A Crimes Act 1961"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence from searches: Ford Falcon utility with dry blood and maggots, blanket, keys with blood",
+    "evidence_categories": [
+      "biological_forensic",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search",
+        "quote": "The right breached is the right to be free from unreasonable search pursuant to s 21 of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The right to be free from unreasonable search is of significant importance"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "My conclusion is that the totality of the information discussed above, analysed objectively, demonstrates by quite a wide margin that on 5 December 2013 there were reasonable grounds to believe that Mr Hansen (or his body) would be found at the defendant's property. Consequently, I reject the argument that the search on 5 December 2013 (or indeed on 4 December 2013) was unlawful.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "While the right to be free from unreasonable search is of significant importance, I consider that the Crown submission, that the severity of the intrusion in accessing the locked outbuilding was low to moderate, is sound. I do not agree with the defendant's categorisation of the severity of the intrusion as moderate to high.",
+      "note": "Court found right important but intrusion low to moderate, favouring admission"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_admission",
+      "quote": "Furthermore, while the intrusion was undertaken deliberately, I do not consider that it is appropriate to view it as reckless. The police had obtained a warrant for the arrest of Mr Hansen and they believed that they were acting within the terms of s 7 of the Search and Surveillance Act 2012. While there was plainly a significant degree of strategy in the approach adopted, the police considered that they were acting within the law and I do not consider that they were reckless in so doing.",
+      "note": "Deliberate but not reckless; police believed they were acting lawfully"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I accept Mr Winter's submission that the fact that the charge involved is one of murder is not of itself sufficient to tip the balance in the weighing exercise. However the evidence is, as Ms Davies submits, physical and real and its probative value is high, especially in the context where it appears that Mr Hansen's body has been disposed of. Similarly the evidence obtained by the execution of the search warrant, consequent upon the results of the discovery of the utility, also has high probative value. All these factors weigh heavily in favour of the evidence not being excluded.",
+      "note": "Physical and real evidence with high probative value"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "I accept Mr Winter's submission that the fact that the charge involved is one of murder is not of itself sufficient to tip the balance in the weighing exercise.",
+      "note": "Court acknowledged murder is serious but not sufficient alone to tip balance"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "As in Hamed there is no effective remedy for the impropriety other than exclusion of evidence and consequently this is a significant consideration in assessing whether exclusion is disproportionate to the impropriety. Furthermore an alternative investigatory technique in the form of an application for a search warrant was an available course, at least in theory. However that avenue has to be assessed in the context of the concern which the police had for the protection of the informant's identity.",
+      "note": "Search warrant was theoretically available but police had concerns about protecting informant"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "The parties were agreed that there were no alternative remedies to the exclusion of the evidence.",
+      "note": "No alternative remedies available"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The cumulative amount of information sourced from the informant together with the outcome of the enquiries in Wanganui caused the police to have genuine concerns for the safety of Mr Hansen and an apprehension that, if he had been killed, his body might be shortly disposed of.",
+      "note": "Concerns for safety of Mr Hansen and informant"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Crown's response was that the search was not to obtain evidence but rather was to locate Mr Hansen. There was a degree of urgency in doing so because he had been unable to be located in Wanganui and by 5 December 2013 the information which the informant had provided about his having been killed was somewhat dated. Had the police not searched the defendant's property until after 5 December, then the utility and the blanket may not have been found.",
+      "note": "Urgency to locate Mr Hansen and prevent disposal of evidence"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Protection of informant identity",
+        "direction": "favours_admission",
+        "quote": "There is a public interest in the protection of police informers and there was a potentially great risk for the informant had the police applied for a search warrant."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Low to moderate intrusion, deliberate but not reckless",
+      "quote": "Balancing all those considerations leads me to the clear view that the exclusion of the evidence would be disproportionate to the impropriety."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "it was submitted that it was not in the interests of justice for a jury not to hear about the real physical evidence located by the police in the course of their search of the defendant's property. To exclude such evidence would be out of proportion to any breach that might have occurred, particularly when considered alongside the seriousness of the charge against the defendant."
+    },
+    "note": "Court conducted balancing exercise assuming impropriety, found exclusion would be disproportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Pou [2002] 3 NZLR 637 (CA)",
+        "case_name": "R v Pou",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Swain v R [2014] NZCA 194",
+        "case_name": "Swain v R",
+        "neutral_citation": "[2014] NZCA 194",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Solicitor-General v Delbridge [2009] NZCA 301",
+        "case_name": "Solicitor-General v Delbridge",
+        "neutral_citation": "[2009] NZCA 301",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Bendall CA320/06, 26 October 2006 (CA)",
+        "case_name": "R v Bendall",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Grayson and Taylor [1997] 1 NZLR 399 (CA)",
+        "case_name": "R v Grayson and Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      }
+    ],
+    "precedent_application": "Court applied Pou and Swain on reasonable grounds for belief under s 7 Search and Surveillance Act. Applied Hamed framework for s 30 balancing exercise. Applied Williams and Grayson and Taylor on privacy expectations and seriousness of intrusion.",
+    "specific_reasoning": "Court found cumulative effect of informant information, connection between Hansen and property, Wanganui enquiries, and inactive bank accounts objectively constituted reasonable grounds to believe Hansen was at property. Applied Hamed's proportionality balancing framework, noting general rule of exclusion but requirement to balance impropriety against need for effective justice system."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from 5 December 2013 search and subsequent warrant",
+        "admissible": true,
+        "reason": "Search was lawful; alternatively, if unlawful, exclusion would be disproportionate to impropriety",
+        "quote": "For these reasons I conclude that, assuming that the evidence was improperly obtained, the application of the balancing exercise firmly favours the conclusion that the exclusion of the evidence would be disproportionate to that impropriety. Accordingly I rule that the evidence is admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved protection of police informant identity as significant factor. Police conducted three searches over several days. Court found search lawful but conducted alternative s 30 analysis assuming impropriety.",
+    "reasoning_summary": "Court found searches on 4 and 5 December 2013 were lawful under s 7 Search and Surveillance Act based on cumulative information from reliable informant, connection between Hansen and property, Wanganui enquiries showing Hansen missing, and inactive bank accounts. Alternatively, assuming impropriety, court found exclusion would be disproportionate given: low-moderate intrusion on privacy; deliberate but not reckless conduct by police acting in good faith belief of lawfulness; high probative value of physical evidence; concerns for safety of Hansen and informant; urgency to prevent disposal of evidence; and public interest in protecting informant identity."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court made primary finding that searches were lawful, then conducted alternative s 30 analysis assuming impropriety. All s 30(3) factors engaged in alternative analysis. Strong case for admission on both grounds.",
+    "processed_date": "2026-07-30T14:19:51.983263",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 1.0,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:19:51.984549",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 1007,
+          "end_position": 1012,
+          "parsed_value": 3.0,
+          "context": "endant's property at Linton, the police conducted >>>three<<< searches of the defendant's property on 2, 4\nand "
+        },
+        {
+          "text": "three",
+          "start_position": 3233,
+          "end_position": 3238,
+          "parsed_value": 3.0,
+          "context": " to review the sequence of events relating to all >>>three<<< searches.\nEvidence concerning the three searches\n"
+        },
+        {
+          "text": "three",
+          "start_position": 3273,
+          "end_position": 3278,
+          "parsed_value": 3.0,
+          "context": "ng to all three searches.\nEvidence concerning the >>>three<<< searches\n[6]\nAt the hearing seven police officers"
+        },
+        {
+          "text": "seven",
+          "start_position": 3307,
+          "end_position": 3312,
+          "parsed_value": 7.0,
+          "context": " concerning the three searches\n[6]\nAt the hearing >>>seven<<< police officers were called to provide evidence a"
+        },
+        {
+          "text": "three",
+          "start_position": 3425,
+          "end_position": 3430,
+          "parsed_value": 3.0,
+          "context": "rmation from the\ninformant and the conduct of the >>>three<<< searches. All seven were the subject of careful c"
+        },
+        {
+          "text": "seven",
+          "start_position": 3445,
+          "end_position": 3450,
+          "parsed_value": 7.0,
+          "context": "ormant and the conduct of the three searches. All >>>seven<<< were the subject of careful cross-examination\nby "
+        },
+        {
+          "text": "two",
+          "start_position": 5359,
+          "end_position": 5362,
+          "parsed_value": 2.0,
+          "context": "nt also said that the\ndefendant had possession of >>>two<<< gold rings and a watch belonging to Mr Hansen tha"
+        },
+        {
+          "text": "two",
+          "start_position": 7255,
+          "end_position": 7258,
+          "parsed_value": 2.0,
+          "context": "where Mr Hansen was allegedly living and spoke to >>>two<<< known associates of Mr Hansen, neither of\nwhom ha"
+        },
+        {
+          "text": "one",
+          "start_position": 7341,
+          "end_position": 7344,
+          "parsed_value": 1.0,
+          "context": "either of\nwhom had seen him for some days. Indeed >>>one<<< of them stated that he had not seen Mr Hansen for"
+        },
+        {
+          "text": "four",
+          "start_position": 8172,
+          "end_position": 8176,
+          "parsed_value": 4.0,
+          "context": "nsen's arrest,\nDetective Snr Sgt Harrison briefed >>>four<<< staff, Detective Sgt Joines, Detective Wilson, Sn"
+        },
+        {
+          "text": "two",
+          "start_position": 11802,
+          "end_position": 11805,
+          "parsed_value": 2.0,
+          "context": " in a methodical way. The officers first searched >>>two<<< buildings marked\nshed one and shed three in an ae"
+        },
+        {
+          "text": "one",
+          "start_position": 11828,
+          "end_position": 11831,
+          "parsed_value": 1.0,
+          "context": "officers first searched two buildings marked\nshed >>>one<<< and shed three in an aerial photograph of the pro"
+        },
+        {
+          "text": "three",
+          "start_position": 11841,
+          "end_position": 11846,
+          "parsed_value": 3.0,
+          "context": "t searched two buildings marked\nshed one and shed >>>three<<< in an aerial photograph of the property which was"
+        },
+        {
+          "text": "five",
+          "start_position": 11980,
+          "end_position": 11984,
+          "parsed_value": 5.0,
+          "context": "rney and Constable Harding then proceeded to shed >>>five<<< while other staff searched shed four.\nWhile walki"
+        },
+        {
+          "text": "four",
+          "start_position": 12017,
+          "end_position": 12021,
+          "parsed_value": 4.0,
+          "context": "eded to shed five while other staff searched shed >>>four<<<.\nWhile walking to shed five, Detective Snr Sgt Gu"
+        },
+        {
+          "text": "five",
+          "start_position": 12045,
+          "end_position": 12049,
+          "parsed_value": 5.0,
+          "context": "r staff searched shed four.\nWhile walking to shed >>>five<<<, Detective Snr Sgt Gurney received a telephone ca"
+        },
+        {
+          "text": "five",
+          "start_position": 12239,
+          "end_position": 12243,
+          "parsed_value": 5.0,
+          "context": " of Mr Hansen's utility vehicle. The\ndoor of shed >>>five<<< was locked and Constable Harding, who had buildin"
+        },
+        {
+          "text": "three",
+          "start_position": 14692,
+          "end_position": 14697,
+          "parsed_value": 3.0,
+          "context": " Reuters.\n6\n[29]\nThe Crown relied cumulatively on >>>three<<< categories of evidence. The first was that there "
+        },
+        {
+          "text": "one",
+          "start_position": 16534,
+          "end_position": 16537,
+          "parsed_value": 1.0,
+          "context": " Davies put it, it was not a static situation but >>>one<<< where the picture was\ndeveloped by numerous phone"
+        },
+        {
+          "text": "three",
+          "start_position": 16608,
+          "end_position": 16613,
+          "parsed_value": 3.0,
+          "context": "s\ndeveloped by numerous phone calls including the >>>three<<< calls in respect of which information reports\nwer"
+        },
+        {
+          "text": "two",
+          "start_position": 23294,
+          "end_position": 23297,
+          "parsed_value": 2.0,
+          "context": "dant had advised that he was\nin the possession of >>>two<<< gold rings and a watch that belonged to Mr Hansen"
+        },
+        {
+          "text": "one",
+          "start_position": 23879,
+          "end_position": 23882,
+          "parsed_value": 1.0,
+          "context": " could\nstore a couple of vehicles at his address, >>>one<<< of which was Mr Hansen's utility vehicle.\n[42]\nIt"
+        },
+        {
+          "text": "one",
+          "start_position": 24221,
+          "end_position": 24224,
+          "parsed_value": 1.0,
+          "context": " be applied in considering s 7(b) is an objective >>>one<<<. In my view the cumulative effect of\nthe informat"
+        },
+        {
+          "text": "two",
+          "start_position": 29391,
+          "end_position": 29394,
+          "parsed_value": 2.0,
+          "context": "order to reach the rear of the section there were >>>two<<< gates and in that part of the section a\nnumber of"
+        },
+        {
+          "text": "one",
+          "start_position": 33032,
+          "end_position": 33035,
+          "parsed_value": 1.0,
+          "context": " extremely high. Mr Hansen's utility was found in >>>one<<< of the defendant's sheds, a blanket\nbelonging to "
+        },
+        {
+          "text": "one",
+          "start_position": 34346,
+          "end_position": 34349,
+          "parsed_value": 1.0,
+          "context": "nt it was acknowledged that a charge of murder is >>>one<<< of the more serious criminal\nallegations possible"
+        },
+        {
+          "text": "one",
+          "start_position": 37852,
+          "end_position": 37855,
+          "parsed_value": 1.0,
+          "context": "as CJ in Hamed: 16\n(a)\nFirst, the general rule is >>>one<<< of exclusion. Once impropriety is found, if there"
+        },
+        {
+          "text": "one",
+          "start_position": 41350,
+          "end_position": 41353,
+          "parsed_value": 1.0,
+          "context": "mission that the fact that the charge involved is >>>one<<< of murder is not of itself\nsufficient to tip the "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,842 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Williams",
+    "year": 2007,
+    "citation": "[2007] NZCA 52",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "William Young P, Glazebrook J, Hammond J",
+    "counsel_prosecution": "J C Pike and M D Downs for Crown",
+    "counsel_defence": "C P Comeskey for Respondent C D Williams; L B Cordwell for Respondent S E Williams; R M Mansfield for Respondent S J Corless; C B Cato for Respondents J I Simeti and P Robarts; P J B Winter for Respondent J A Anae; P H H Tomlinson for Respondent K T Williams; G N Bradford for Respondents B S McLaughlin and J K Niblet; A G Speed for Respondent J M Te Moni"
+  },
+  "charges_context": {
+    "nature_of_charges": "Conspiracy to manufacture methamphetamine, manufacturing methamphetamine, conspiracy to supply methamphetamine",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "varied",
+    "note": "Appeal allowed in part - Patiki Road evidence exclusion confirmed, subsequent searches evidence admitted"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence from searches, interception warrant evidence, call data warrant evidence",
+    "evidence_categories": [
+      "drugs_physical",
+      "documentary",
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure",
+        "quote": "Everyone has the right to be secure against unreasonable search or seizure, whether of the person, property, or correspondence or otherwise."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The search of Patiki Road was unlawful and unreasonable in terms of s 21 of the New Zealand Bill of Rights Act 1990"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The application for the warrant was drafted by Detective Reardon, and sworn by him... We agree with Heath J that the reference to motor vehicles in the plural in [14] of the affidavit does suggest a car ring and that this was pure speculation... we agree with Heath J that the application was minimalist and fatally deficient.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The premises were to all outward appearances commercial rather than residential but they were used for residential purposes (at least by Mr Dale Williams). In those areas used for residential purposes, therefore, there was objectively a high expectation of privacy... The intrusion was, however, a major one, given the number of police involved, some of whom were armed. Further, the pat down search affected the personal bodily integrity of those searched.",
+      "note": "Court assessed privacy interest as high for residential areas, moderate overall given mixed use"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "While we have determined that the actions of the police were not irredeemably coloured by a 'bad faith' ulterior motive, there was still an element of exaggeration in the application for the warrant (with the suggestion of a car ring). This would raise the level of breach to serious.",
+      "note": "Court found exaggeration but not bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "On the other side of the ledger, the crime is serious (see R v Fatu [2006] 2 NZLR 72 (CA)) but the evidence, taken alone, was not central to the Crown case and not highly probative insofar as it relates to the offences with which the respondents are currently charged.",
+      "note": "Evidence not central or highly probative for Patiki Road, but highly probative for subsequent searches"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "On the other side of the ledger, the crime is serious (see R v Fatu [2006] 2 NZLR 72 (CA))",
+      "note": "Methamphetamine manufacturing treated as serious offence"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Strength of connection between person and property searched",
+        "direction": "favours_admission",
+        "quote": "On the other hand, it is a mitigating factor that the connection of all but Mr Dale Williams (and possibly Mr Christopher Williams) to the property was very weak. This lowers the level of breach back to moderately serious for all but Mr Dale (and possibly Mr Christopher) Williams."
+      },
+      {
+        "description": "Attenuation of causation for downstream evidence",
+        "direction": "favours_admission",
+        "quote": "The first issue in this regard is whether the cogency of the subsequent evidence is dependent on the Patiki Road breach... As we understand it, that is not the case and the subsequent evidence can be given without any reference to the Patiki Road search... As the Crown pointed out, police attention continued to be directed towards the respondents because of their ongoing offending and not merely because of the Patiki Road information."
+      },
+      {
+        "description": "Fresh illegalities attenuating link",
+        "direction": "favours_admission",
+        "quote": "This therefore is a neutral factor, except to the extent that there were fresh illegalities during the later period of investigation, which in our view seriously attenuate the link. As the Crown pointed out, police attention continued to be directed towards the respondents because of their ongoing offending and not merely because of the Patiki Road information."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Moderately serious breach for most respondents, serious for those with stronger connection to property",
+      "quote": "The combination of those factors in our view renders the breach moderately serious on the scale set out at [133]. As to aggravating factors, while we have determined that the actions of the police were not irredeemably coloured by a 'bad faith' ulterior motive, there was still an element of exaggeration in the application for the warrant (with the suggestion of a car ring). This would raise the level of breach to serious. On the other hand, it is a mitigating factor that the connection of all but Mr Dale Williams (and possibly Mr Christopher Williams) to the property was very weak. This lowers the level of breach back to moderately serious for all but Mr Dale (and possibly Mr Christopher) Williams."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In our view, the original breach with regard to Patiki Road is sufficiently vindicated by the exclusion of the Patiki Road evidence. Even giving the breaches of the Bill of Rights due weight, the exclusion of the subsequent evidence would not be proportionate to the breaches and our system of the administration of justice could be brought into disrepute if it were excluded.",
+      "note": "Applied to subsequent searches only"
+    },
+    "note": "Court applied different proportionality analysis to Patiki Road evidence (excluded) versus subsequent searches (admitted)"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Jefferies [1994] 1 NZLR 290",
+        "case_name": "R v Jefferies",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Grayson and Taylor [1997] 1 NZLR 399",
+        "case_name": "R v Grayson and Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Coveny CA351/05 11 April 2006 (CA)",
+        "case_name": "R v Coveny",
+        "neutral_citation": "CA351/05",
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Edwards [1996] 1 SCR 128",
+        "case_name": "R v Edwards",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1996
+      },
+      {
+        "verbatim": "R v Belnavis [1997] 3 SCR 341",
+        "case_name": "R v Belnavis",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Anderson (2005) 21 CRNZ 393 (CA)",
+        "case_name": "R v Anderson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Savelio CA234/96 5 August 2005",
+        "case_name": "R v Savelio",
+        "neutral_citation": "CA234/96",
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Te Kira [1993] 3 NZLR 257",
+        "case_name": "R v Te Kira",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "United States v Ceccolini 435 US 268(1978)",
+        "case_name": "United States v Ceccolini",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1978
+      },
+      {
+        "verbatim": "R v Hearne-Smith CA104/01 23 July 2001",
+        "case_name": "R v Hearne-Smith",
+        "neutral_citation": "CA104/01",
+        "court": "NZCA",
+        "year": 2001
+      }
+    ],
+    "precedent_application": "Court extensively reviewed and refined the Shaheed balancing test, clarifying the relationship between unlawfulness and unreasonableness, the effect of dual purpose searches, standing to claim breach, and the effect of breaches on downstream evidence. Court overruled aspects of Grayson and Taylor, transferring factors to the Shaheed balancing phase.",
+    "specific_reasoning": "The Court held that post-Shaheed, an unlawful search will normally be unreasonable, with limited exceptions for minor/technical breaches. The Court adopted Anderson over Savelio on standing, taking a broad view of privacy interests. The Court applied a 'but for' test for downstream evidence taint, subject to independence and attenuation exceptions. The Court provided detailed guidance on conducting the Shaheed balancing exercise systematically."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Patiki Road search evidence",
+        "admissible": false,
+        "reason": "Exclusion proportionate to moderately serious/serious breach given evidence not central to Crown case",
+        "quote": "Giving due weight to the quasi-constitutional character of the breach and its seriousness, the balancing test results in the exclusion of this evidence. We thus uphold Heath J's decision that the evidence obtained from the Patiki Road search should not be admitted under the Shaheed balancing test, although our reasoning differs from his."
+      },
+      {
+        "evidence_category": "Subsequent searches evidence (Blockhouse Bay and later)",
+        "admissible": true,
+        "reason": "Original breach sufficiently vindicated by exclusion of Patiki Road evidence; exclusion of subsequent evidence would be disproportionate given attenuation, fresh illegalities, and seriousness of offending",
+        "quote": "In our view, the original breach with regard to Patiki Road is sufficiently vindicated by the exclusion of the Patiki Road evidence. Even giving the breaches of the Bill of Rights due weight, the exclusion of the subsequent evidence would not be proportionate to the breaches and our system of the administration of justice could be brought into disrepute if it were excluded."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This is a major Court of Appeal decision providing comprehensive guidance on search and seizure law post-Shaheed. The Court addressed multiple areas of uncertainty including the link between unlawfulness and unreasonableness, dual purpose searches, standing, downstream evidence taint, and provided detailed guidance on conducting the Shaheed balancing test. The judgment includes extensive summaries of principles at paragraphs 226-253. Hammond J's concurring judgment emphasizes the importance of judicial pre-authorization and process over substantive law refinement.",
+    "reasoning_summary": "The Court found the Patiki Road warrant application minimalist and fatally deficient, with speculation about a car ring. While not finding bad faith, the Court identified exaggeration in the application. The breach was assessed as moderately serious for most respondents, serious for those with stronger property connections. For Patiki Road evidence, exclusion was proportionate given the evidence was not central to the Crown case. For subsequent searches, the Court found sufficient attenuation through time, fresh illegalities, and independent informant evidence. The original breach was sufficiently vindicated by excluding Patiki Road evidence; excluding subsequent evidence would be disproportionate given the seriousness of methamphetamine manufacturing offences and the highly probative nature of the subsequent evidence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "case_identification.court_location",
+      "outcome.proceeded_to_trial"
+    ],
+    "reviewer_notes": "This is a landmark decision with extensive obiter dicta providing guidance on search and seizure law. The judgment contains detailed summaries of principles at paragraphs 226-253 which should be consulted for complete understanding. Hammond J's concurring judgment adds important observations about process and police misconduct. The case involves multiple respondents with varying degrees of connection to the searched properties, affecting the seriousness assessment for each. The Court's treatment of downstream evidence and attenuation is particularly significant.",
+    "processed_date": "2026-07-30T10:24:16.073476",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.87,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:24:16.074199",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "Two",
+          "start_position": 6733,
+          "end_position": 6736,
+          "parsed_value": 2.0,
+          "context": "to found an application for a search warrant.\n[2]\n>>>Two<<< plain-clothed detectives made a preliminary recon"
+        },
+        {
+          "text": "One",
+          "start_position": 7121,
+          "end_position": 7124,
+          "parsed_value": 1.0,
+          "context": "ration numbers of vehicles parked in the carpark. >>>One<<< of the vehicles was\nsubsequently reported stolen "
+        },
+        {
+          "text": "ten",
+          "start_position": 7713,
+          "end_position": 7716,
+          "parsed_value": 10.0,
+          "context": "issued by a Judge of the High Court. As a result, >>>ten<<< of the respondents were\ncharged with conspiracy t"
+        },
+        {
+          "text": "One",
+          "start_position": 10221,
+          "end_position": 10224,
+          "parsed_value": 1.0,
+          "context": "\n[8]\nThe Bill of Rights is now over 15 years old. >>>One<<< might think that the principles that apply in sea"
+        },
+        {
+          "text": "seven",
+          "start_position": 10648,
+          "end_position": 10653,
+          "parsed_value": 7.0,
+          "context": "uld it be appropriate for us (given that it was a >>>seven<<< judge bench) to revisit the Shaheed test.\nIn any "
+        },
+        {
+          "text": "four",
+          "start_position": 12743,
+          "end_position": 12747,
+          "parsed_value": 4.0,
+          "context": "ile related, are distinct concepts. In Jefferies, >>>four<<< of the judges stated that an unlawful search coul"
+        },
+        {
+          "text": "one",
+          "start_position": 13376,
+          "end_position": 13379,
+          "parsed_value": 1.0,
+          "context": "nlawful search could nevertheless be a reasonable >>>one<<<. The Court in that case took into account factors"
+        },
+        {
+          "text": "One",
+          "start_position": 14519,
+          "end_position": 14522,
+          "parsed_value": 1.0,
+          "context": "rtionate\nresponse to the breach in question.\n[15]\n>>>One<<< of the reasons for the introduction of the new ba"
+        },
+        {
+          "text": "three",
+          "start_position": 15197,
+          "end_position": 15202,
+          "parsed_value": 3.0,
+          "context": "eless to be admitted — see at [141]. Of the other >>>three<<< concurring judges, two\nsaid that they agreed with"
+        },
+        {
+          "text": "two",
+          "start_position": 15222,
+          "end_position": 15225,
+          "parsed_value": 2.0,
+          "context": "e at [141]. Of the other three concurring judges, >>>two<<<\nsaid that they agreed with the reasons expressed "
+        },
+        {
+          "text": "two",
+          "start_position": 18106,
+          "end_position": 18109,
+          "parsed_value": 2.0,
+          "context": "reasonableness. This Court in Jefferies indicated >>>two<<< possible exceptions. The first was where\nthe sear"
+        },
+        {
+          "text": "one",
+          "start_position": 25056,
+          "end_position": 25059,
+          "parsed_value": 1.0,
+          "context": "ant to a valid warrant was not unreasonable where >>>one<<< of\nthe officers had another purpose in executing "
+        },
+        {
+          "text": "one",
+          "start_position": 25626,
+          "end_position": 25629,
+          "parsed_value": 1.0,
+          "context": "suspect\nin relation to a number of burglaries and >>>one<<< of the police officers executing the fines seizur"
+        },
+        {
+          "text": "one",
+          "start_position": 30338,
+          "end_position": 30341,
+          "parsed_value": 1.0,
+          "context": "applicant's car was\nunlawful for several reasons, >>>one<<< of which was the officer's dual motive. The offic"
+        },
+        {
+          "text": "one",
+          "start_position": 31006,
+          "end_position": 31009,
+          "parsed_value": 1.0,
+          "context": ":\n“[I]t may well be that the police had more than >>>one<<< motive for entering the vehicle. It does not\nmatt"
+        },
+        {
+          "text": "one",
+          "start_position": 31070,
+          "end_position": 31073,
+          "parsed_value": 1.0,
+          "context": " entering the vehicle. It does not\nmatter whether >>>one<<< reason was bad and the other good; so long as one"
+        },
+        {
+          "text": "one",
+          "start_position": 31120,
+          "end_position": 31123,
+          "parsed_value": 1.0,
+          "context": "one reason was bad and the other good; so long as >>>one<<< of the reasons was good\nand permitted lawful entr"
+        },
+        {
+          "text": "one",
+          "start_position": 32178,
+          "end_position": 32181,
+          "parsed_value": 1.0,
+          "context": "sufficient grounds for applying for a warrant for >>>one<<< of those purposes. It will not be uncommon, as\nth"
+        },
+        {
+          "text": "one",
+          "start_position": 39513,
+          "end_position": 39516,
+          "parsed_value": 1.0,
+          "context": " is a smaller country than the United States with\n>>>one<<< police force and so the difficulties which led th"
+        },
+        {
+          "text": "one",
+          "start_position": 46029,
+          "end_position": 46032,
+          "parsed_value": 1.0,
+          "context": "d over by police. While an officer was talking to >>>one<<< of the passengers, a Ms Lawrence,\nhe noticed some"
+        },
+        {
+          "text": "five",
+          "start_position": 46202,
+          "end_position": 46206,
+          "parsed_value": 5.0,
+          "context": "ging from them.\nA search of the car boot revealed >>>five<<< more such bags.\n[54]\nThe majority held that, apar"
+        },
+        {
+          "text": "one",
+          "start_position": 48656,
+          "end_position": 48659,
+          "parsed_value": 1.0,
+          "context": "he said (at [55] — [56]) that taking a drive with >>>one<<<'s spouse, friends or anyone else\npermitted to do "
+        },
+        {
+          "text": "two",
+          "start_position": 49350,
+          "end_position": 49353,
+          "parsed_value": 2.0,
+          "context": "ccount for the difference in remedies between the >>>two<<< jurisdictions — see Stuart“The\nUnfortunate Diluti"
+        },
+        {
+          "text": "one",
+          "start_position": 53767,
+          "end_position": 53770,
+          "parsed_value": 1.0,
+          "context": "substantial amounts\nof money, a black jersey with >>>one<<< sleeve missing (matching a balaclava found earlie"
+        },
+        {
+          "text": "one",
+          "start_position": 58601,
+          "end_position": 58604,
+          "parsed_value": 1.0,
+          "context": "tates, variously described\nas “wrongful” and not “>>>one<<< that society is prepared to recognize as ‘reasona"
+        },
+        {
+          "text": "one",
+          "start_position": 65598,
+          "end_position": 65601,
+          "parsed_value": 1.0,
+          "context": "plies with even greater force where the charge is >>>one<<<\nof conspiracy. We note that in Wilson the persons"
+        },
+        {
+          "text": "two",
+          "start_position": 68447,
+          "end_position": 68450,
+          "parsed_value": 2.0,
+          "context": "in this Court. In that case, the admissibility\nof >>>two<<< pieces of evidence was challenged: evidence obtai"
+        },
+        {
+          "text": "five",
+          "start_position": 69301,
+          "end_position": 69305,
+          "parsed_value": 5.0,
+          "context": "lgirl walking to the same school.\n[81]\nThere were >>>five<<< judgments in Shaheed. Four of these were individu"
+        },
+        {
+          "text": "Four",
+          "start_position": 69328,
+          "end_position": 69332,
+          "parsed_value": 4.0,
+          "context": "chool.\n[81]\nThere were five judgments in Shaheed. >>>Four<<< of these were individual judgments (Elias CJ, Gau"
+        },
+        {
+          "text": "one",
+          "start_position": 69415,
+          "end_position": 69418,
+          "parsed_value": 1.0,
+          "context": "ts (Elias CJ, Gault,\nMcGrath and Anderson JJ) and >>>one<<< a joint judgment of Richardson P, Blanchard and T"
+        },
+        {
+          "text": "one",
+          "start_position": 75830,
+          "end_position": 75833,
+          "parsed_value": 1.0,
+          "context": "o be suffered. In a criminal investigation, it is >>>one<<< thing to cause evidence to be obtained. It is ano"
+        },
+        {
+          "text": "one",
+          "start_position": 89142,
+          "end_position": 89145,
+          "parsed_value": 1.0,
+          "context": " where the nature of\nthe privacy interest will be >>>one<<< of the important factors influencing how seriousl"
+        },
+        {
+          "text": "one",
+          "start_position": 89721,
+          "end_position": 89724,
+          "parsed_value": 1.0,
+          "context": "s existed, would be regarded as less serious than >>>one<<< where the grounds clearly fell short. As\na furthe"
+        },
+        {
+          "text": "one",
+          "start_position": 90989,
+          "end_position": 90992,
+          "parsed_value": 1.0,
+          "context": " reasonable, a baseless search must be worse than >>>one<<< where there\nwere in fact sufficient grounds to ju"
+        },
+        {
+          "text": "one",
+          "start_position": 93220,
+          "end_position": 93223,
+          "parsed_value": 1.0,
+          "context": "as drawers and cupboards (particularly ones where >>>one<<<\nwould expect to find private correspondence or in"
+        },
+        {
+          "text": "one",
+          "start_position": 96506,
+          "end_position": 96509,
+          "parsed_value": 1.0,
+          "context": "e the breach is\nsubstantive and where the code is >>>one<<< in which Parliament has carefully, and in detail,"
+        },
+        {
+          "text": "one",
+          "start_position": 104560,
+          "end_position": 104563,
+          "parsed_value": 1.0,
+          "context": "be an aggravating\nfactor rather than a mitigating >>>one<<<.\n[128]\nAlthough we recognise that the inevitabili"
+        },
+        {
+          "text": "one",
+          "start_position": 105879,
+          "end_position": 105882,
+          "parsed_value": 1.0,
+          "context": " be used with caution. The\nconcept is a difficult >>>one<<< as it will always involve an element of speculati"
+        },
+        {
+          "text": "one",
+          "start_position": 109450,
+          "end_position": 109453,
+          "parsed_value": 1.0,
+          "context": "ficance in any balancing exercise rather than any >>>one<<< factor taken on its own. The aim is to assess\nwhe"
+        },
+        {
+          "text": "four",
+          "start_position": 110078,
+          "end_position": 110082,
+          "parsed_value": 4.0,
+          "context": "levant accused is likely to be in the\nvicinity of >>>four<<< years imprisonment and over. This would have to b"
+        },
+        {
+          "text": "One",
+          "start_position": 118815,
+          "end_position": 118818,
+          "parsed_value": 1.0,
+          "context": "tever motive,\nrisks losing moral authority.\n[147]\n>>>One<<< of the main criticisms levelled at the Shaheed ba"
+        },
+        {
+          "text": "one",
+          "start_position": 120042,
+          "end_position": 120045,
+          "parsed_value": 1.0,
+          "context": " each case and the decision remains an evaluative >>>one<<<\nfor the individual Judge.\nEvidence Act 2006\n[149]"
+        },
+        {
+          "text": "fifteen",
+          "start_position": 127739,
+          "end_position": 127746,
+          "parsed_value": 15.0,
+          "context": "ctive\nSergeant McHattie, a police officer of some >>>fifteen<<< years experience, who was at the time with the\nof"
+        },
+        {
+          "text": "two",
+          "start_position": 131105,
+          "end_position": 131108,
+          "parsed_value": 2.0,
+          "context": "e Brown, another of the drug\nsquad members, found >>>two<<< large jars with “dark brown stuff” in them in a c"
+        },
+        {
+          "text": "two",
+          "start_position": 131205,
+          "end_position": 131208,
+          "parsed_value": 2.0,
+          "context": "a corner under a tablecloth. Also\nfound were some >>>two<<<-layered liquids in a refrigerator and some glassw"
+        },
+        {
+          "text": "one",
+          "start_position": 132655,
+          "end_position": 132658,
+          "parsed_value": 1.0,
+          "context": "was consensual. Mr Christopher\nWilliams, the only >>>one<<< of the accused to give evidence, said that he tur"
+        },
+        {
+          "text": "eight",
+          "start_position": 138000,
+          "end_position": 138005,
+          "parsed_value": 8.0,
+          "context": "manner of execution of the\nwarrant. Approximately >>>eight<<< police officers attended the scene, two of them a"
+        },
+        {
+          "text": "two",
+          "start_position": 138042,
+          "end_position": 138045,
+          "parsed_value": 2.0,
+          "context": "imately eight police officers attended the scene, >>>two<<< of them armed. That was entirely\nconsistent with "
+        },
+        {
+          "text": "one",
+          "start_position": 142496,
+          "end_position": 142499,
+          "parsed_value": 1.0,
+          "context": "liams confirmed in his evidence that he was asked >>>one<<< question about the stolen car.\nDetective Brown, o"
+        },
+        {
+          "text": "one",
+          "start_position": 142548,
+          "end_position": 142551,
+          "parsed_value": 1.0,
+          "context": "e question about the stolen car.\nDetective Brown, >>>one<<< of the other drug squad detectives, said that she"
+        },
+        {
+          "text": "four",
+          "start_position": 143325,
+          "end_position": 143329,
+          "parsed_value": 4.0,
+          "context": "ry search of the vehicle where it was parked with\n>>>four<<< other cars in front of the unit. It was getting d"
+        },
+        {
+          "text": "two",
+          "start_position": 143624,
+          "end_position": 143627,
+          "parsed_value": 2.0,
+          "context": " search inside the unit did not reveal them. Some >>>two<<< or three\ndays later the vehicle was searched full"
+        },
+        {
+          "text": "three",
+          "start_position": 143631,
+          "end_position": 143636,
+          "parsed_value": 3.0,
+          "context": " inside the unit did not reveal them. Some two or >>>three<<<\ndays later the vehicle was searched fully and fin"
+        },
+        {
+          "text": "one",
+          "start_position": 145291,
+          "end_position": 145294,
+          "parsed_value": 1.0,
+          "context": "e factors into account, this is not, in our view, >>>one<<< of those rare cases where the search in\nrelation "
+        },
+        {
+          "text": "one",
+          "start_position": 146679,
+          "end_position": 146682,
+          "parsed_value": 1.0,
+          "context": "n about the Patiki Road breach\nas he was the only >>>one<<< of the respondents who (probably) lived in the un"
+        },
+        {
+          "text": "seven",
+          "start_position": 151012,
+          "end_position": 151017,
+          "parsed_value": 7.0,
+          "context": "tion for the Blockhouse Bay search was\nmade about >>>seven<<< months after the Patiki Road search, there was no"
+        },
+        {
+          "text": "one",
+          "start_position": 154379,
+          "end_position": 154382,
+          "parsed_value": 1.0,
+          "context": "torage areas. The intrusion was, however, a major >>>one<<<,\ngiven the number of police involved, some of who"
+        },
+        {
+          "text": "two",
+          "start_position": 156612,
+          "end_position": 156615,
+          "parsed_value": 2.0,
+          "context": "relation to Patiki Road to have been serious (for >>>two<<< of the respondents)\nand moderately serious for th"
+        },
+        {
+          "text": "One",
+          "start_position": 171863,
+          "end_position": 171866,
+          "parsed_value": 1.0,
+          "context": " should not apply for too wide a warrant.\nExample >>>One<<<: In Chapman, the applicant officer had received r"
+        },
+        {
+          "text": "hundred",
+          "start_position": 172033,
+          "end_position": 172040,
+          "parsed_value": 100.0,
+          "context": "c part of a large\nfarm, in an area of gorse a few >>>hundred<<< metres from the accused's house.\nOn its face, the"
+        },
+        {
+          "text": "Two",
+          "start_position": 172701,
+          "end_position": 172704,
+          "parsed_value": 2.0,
+          "context": " of this part of the search was excluded.\nExample >>>Two<<<: In Baptista, this Court criticised the warrant a"
+        },
+        {
+          "text": "two",
+          "start_position": 175472,
+          "end_position": 175475,
+          "parsed_value": 2.0,
+          "context": "ng officer that the information had\nbeen supplied >>>two<<< and a half months earlier. The Court found that t"
+        },
+        {
+          "text": "One",
+          "start_position": 175792,
+          "end_position": 175795,
+          "parsed_value": 1.0,
+          "context": "hould not leave out relevant information.\nExample >>>One<<<: In Tranz Rail Ltd, the applicant (the Commerce C"
+        },
+        {
+          "text": "Two",
+          "start_position": 176440,
+          "end_position": 176443,
+          "parsed_value": 2.0,
+          "context": "and should therefore have\nbeen disclosed.\nExample >>>Two<<<: In R v H CA340/00 27 September 2000, the applica"
+        },
+        {
+          "text": "Three",
+          "start_position": 177156,
+          "end_position": 177161,
+          "parsed_value": 3.0,
+          "context": "ver, upheld the warrant on other grounds.\nExample >>>Three<<<: Similarly, in R v Fountain and Ors CA176/05 10 A"
+        },
+        {
+          "text": "one",
+          "start_position": 177661,
+          "end_position": 177664,
+          "parsed_value": 1.0,
+          "context": "ify this). The applicant also did not record that >>>one<<< of the accused's associates\nhad claimed ownership"
+        },
+        {
+          "text": "One",
+          "start_position": 178900,
+          "end_position": 178903,
+          "parsed_value": 1.0,
+          "context": "licant believes an informant is reliable.\nExample >>>One<<<: In Kappely, the applicant police officer applied"
+        },
+        {
+          "text": "Two",
+          "start_position": 179196,
+          "end_position": 179199,
+          "parsed_value": 2.0,
+          "context": "eved. The warrant was held to be invalid.\nExample >>>Two<<<: In R v Cook CA70/99 6 May 1999, a bare, unsubsta"
+        },
+        {
+          "text": "one",
+          "start_position": 187652,
+          "end_position": 187655,
+          "parsed_value": 1.0,
+          "context": "in a residential property as\nagainst a commercial >>>one<<< — see at [74] above.\n[239]\nThe common law exclusi"
+        },
+        {
+          "text": "four",
+          "start_position": 192809,
+          "end_position": 192813,
+          "parsed_value": 4.0,
+          "context": "f any\nsentence is likely to be in the vicinity of >>>four<<< years or more or where there are elements\nof a th"
+        },
+        {
+          "text": "one",
+          "start_position": 204394,
+          "end_position": 204397,
+          "parsed_value": 1.0,
+          "context": "portionate loss of protection for society. On the >>>one<<< side is the\nsocial need that crime shall be repre"
+        },
+        {
+          "text": "one",
+          "start_position": 205479,
+          "end_position": 205482,
+          "parsed_value": 1.0,
+          "context": "by reducing the purpose of the rule to the single >>>one<<< of deterrence\nof future police misconduct (see El"
+        },
+        {
+          "text": "Ten",
+          "start_position": 207615,
+          "end_position": 207618,
+          "parsed_value": 10.0,
+          "context": "h to the exclusionary rule in the United States:\n“>>>Ten<<< years ago in United States v Calandra … I express"
+        },
+        {
+          "text": "three",
+          "start_position": 209388,
+          "end_position": 209393,
+          "parsed_value": 3.0,
+          "context": "by the New Zealand police indicated that at least >>>three<<<-quarters of search warrant\napplications are prese"
+        },
+        {
+          "text": "one",
+          "start_position": 210151,
+          "end_position": 210154,
+          "parsed_value": 1.0,
+          "context": "5).\nOf those, 1,023 were presented by the police, >>>one<<< was from the Department of Conservation, one from"
+        },
+        {
+          "text": "one",
+          "start_position": 210196,
+          "end_position": 210199,
+          "parsed_value": 1.0,
+          "context": "ice, one was from the Department of Conservation, >>>one<<< from\nMaritime, and six were presented by the Seri"
+        },
+        {
+          "text": "six",
+          "start_position": 210219,
+          "end_position": 210222,
+          "parsed_value": 6.0,
+          "context": "epartment of Conservation, one from\nMaritime, and >>>six<<< were presented by the Serious Fraud Office. There"
+        },
+        {
+          "text": "one",
+          "start_position": 213106,
+          "end_position": 213109,
+          "parsed_value": 1.0,
+          "context": "hat\nsaid, the present rule is not an exclusionary >>>one<<<. This Court went to considerable pains in Shaheed"
+        },
+        {
+          "text": "one",
+          "start_position": 214213,
+          "end_position": 214216,
+          "parsed_value": 1.0,
+          "context": "bstantive law in this subject area. For instance, >>>one<<< of the reasons that the procedure\nrelating to int"
+        },
+        {
+          "text": "one",
+          "start_position": 217100,
+          "end_position": 217103,
+          "parsed_value": 1.0,
+          "context": "ocured\ncynically for an ulterior purpose. This is >>>one<<< of those rare cases in which the credibility of t"
+        },
+        {
+          "text": "one",
+          "start_position": 217997,
+          "end_position": 218000,
+          "parsed_value": 1.0,
+          "context": "s capable in and of itself of turning\nthe outcome >>>one<<< way or the other. Police conduct must surely be e"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

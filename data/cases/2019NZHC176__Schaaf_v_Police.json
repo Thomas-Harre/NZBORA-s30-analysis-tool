@@ -1,0 +1,393 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Schaaf v Police",
+    "year": 2019,
+    "citation": "[2019] NZHC 176",
+    "court": "NZHC",
+    "court_location": "Dunedin",
+    "judge_name": "Mander J",
+    "counsel_prosecution": "C Ure for Crown; RPB Law, Dunedin",
+    "counsel_defence": "A Belcher for Appellant; Andrew Belcher, Barrister"
+  },
+  "charges_context": {
+    "nature_of_charges": "Cultivation of cannabis",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court ruling that search warrant was validly issued and evidence admissible"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence of cannabis cultivation including 42 cannabis plants, growing equipment, lighting, ventilation system",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search",
+        "quote": "The protection of a home against unreasonable entry counts against the exercise of discretion to admit the evidence."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The starting point for such an exercise is the individual's right to be secure against an unreasonable search and the high privacy value attaching to a private dwelling."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Having found the search unlawful and the evidence improperly obtained, I am required to make a determination under s 30(2)(b) of the Evidence Act 2006",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The starting point for such an exercise is the individual's right to be secure against an unreasonable search and the high privacy value attaching to a private dwelling. The protection of a home against unreasonable entry counts against the exercise of discretion to admit the evidence.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "the impropriety was not the product of bad faith, nor was it committed deliberately but, rather, as a result of the misapprehension of the weight that can attach to anonymous information",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Real evidence was obtained as a result of the search which is reliable and highly probative.",
+      "note": "Also referenced in final balancing: 'the quality of the evidence obtained'"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In terms of the seriousness of the offence with which Mr Schaaf is charged, cannabis cultivation carries a maximum penalty of seven years' imprisonment. The offending would likely fall within category two of R v Terewi, representing small scale cultivation of cannabis for a commercial purpose. The starting point for sentencing would generally be between two and four years' imprisonment, where if sales are infrequent a lower starting point may be justified. The offending therefore can be categorised as moderately serious and not inconsequential.",
+      "note": "Also referenced in final balancing: 'the semi-commercial nature of the offending'"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Societal interest in bringing offenders to justice",
+        "direction": "favours_admission",
+        "quote": "There is no presumption of exclusion of improperly obtained evidence and there is a societal interest in bringing offenders to justice."
+      },
+      {
+        "description": "Need to provide effective remedies for breaches of privacy rights in furtherance of the rule of law",
+        "direction": "favours_exclusion",
+        "quote": "However, police impropriety in gathering evidence is not to be readily condoned, and the need to provide effective remedies for breaches of privacy rights in furtherance of the rule of law is to be recognised."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Fundamental consideration but mitigated by lack of bad faith or deliberateness",
+      "quote": "The protection of a home against unreasonable entry counts against the exercise of discretion to admit the evidence. Against that fundamental consideration is my satisfaction that the impropriety was not the product of bad faith, nor was it committed deliberately but, rather, as a result of the misapprehension of the weight that can attach to anonymous information"
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There is no presumption of exclusion of improperly obtained evidence and there is a societal interest in bringing offenders to justice."
+    },
+    "note": "Court conducted balancing exercise required by s 30(2)(b) and concluded exclusion would not be proportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Bowman v R [2013] NZCA 459",
+        "case_name": "Bowman v R",
+        "neutral_citation": "[2013] NZCA 459",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Alsford [2015] NZCA 628",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2015] NZCA 628",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Harvey v Police [2017] NZHC 2283",
+        "case_name": "Harvey v Police",
+        "neutral_citation": "[2017] NZHC 2283",
+        "court": "NZHC",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Terewi [1999] 3 NZLR 62",
+        "case_name": "R v Terewi",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1999
+      },
+      {
+        "verbatim": "Hamed v R (SC 125/2010) [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Leonard [2007] NZCA 452, (2007) 23 CRNZ 624",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied Bowman and Alsford regarding sufficiency of Crimestoppers information for search warrants. Both cases indicated that without independent corroboration, anonymous tip-offs were insufficient. Court distinguished present case on basis of two apparently independent sources but ultimately found this insufficient without verification. Applied Williams on assessment of informant reliability. Applied Hamed on need for effective remedies for privacy breaches.",
+    "specific_reasoning": "Court found that while two Crimestoppers tip-offs from apparently independent sources provided some corroboration, the lack of any independent verification meant the information was insufficient to establish reasonable grounds for suspicion. The anonymity of Crimestoppers information was identified as both its key feature and its weakness, limiting the weight it could be afforded. Court emphasized that risks of relying on anonymous information must not be treated lightly when significant privacy rights are engaged."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence of cannabis cultivation",
+        "admissible": true,
+        "reason": "Although search was unlawful and evidence improperly obtained, exclusion would not be proportionate given circumstances of breach, quality of evidence, and semi-commercial nature of offending",
+        "quote": "On balance, because of the circumstances of the breach, the quality of the evidence obtained, and the semi-commercial nature of the offending, I do not consider that exclusion of the evidence would constitute a proportionate response in this case. I therefore find the evidence to be admissible at Mr Schaaf's trial."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved anonymous Crimestoppers tip-offs where police could not verify identity of informants. Court found two apparently independent tip-offs insufficient without independent corroboration. Detailed analysis of when anonymous information can provide reasonable grounds for search warrant. Court emphasized that anonymity of Crimestoppers scheme is both its key feature and its weakness.",
+    "reasoning_summary": "High Court found search warrant was unlawfully issued because anonymous Crimestoppers information, even from two apparently independent sources, was insufficient without independent verification to establish reasonable grounds for suspicion. However, applying s 30(2)(b) balancing test, court admitted evidence because: (1) impropriety was inadvertent misapprehension rather than deliberate or bad faith; (2) evidence was reliable and highly probative; (3) offending was moderately serious semi-commercial cultivation; (4) societal interest in bringing offenders to justice. Privacy breach counted against admission but was outweighed by other factors."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and detailed judgment with explicit s 30 analysis. All key factors identified and quoted. Court conducted full balancing exercise under s 30(2)(b) despite finding search unlawful.",
+    "processed_date": "2026-07-30T16:19:19.489317",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.85,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[4].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:19:19.490008",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 498,
+          "end_position": 501,
+          "parsed_value": 2.0,
+          "context": "ddress; application for warrant had been based on >>>two<<< tip-offs made to Crimestoppers website; Crimestop"
+        },
+        {
+          "text": "Forty-two",
+          "start_position": 3719,
+          "end_position": 3728,
+          "parsed_value": 42.0,
+          "context": "t was obtained by a key located within\nthe house. >>>Forty-two<<< healthy cannabis plants, growing in individual pl"
+        },
+        {
+          "text": "two",
+          "start_position": 3880,
+          "end_position": 3883,
+          "parsed_value": 2.0,
+          "context": "high, all of a similar age. Above the plants were >>>two<<< high density lamps\nsurrounded by lighting shields"
+        },
+        {
+          "text": "two",
+          "start_position": 4694,
+          "end_position": 4697,
+          "parsed_value": 2.0,
+          "context": "he warrant was based on information obtained from >>>two<<< tip-offs sourced\nfrom Crimestoppers. As set out i"
+        },
+        {
+          "text": "two",
+          "start_position": 5293,
+          "end_position": 5296,
+          "parsed_value": 2.0,
+          "context": "information passed to the police took the form of >>>two<<< reports\nprovided within six days of each other, m"
+        },
+        {
+          "text": "six",
+          "start_position": 5321,
+          "end_position": 5324,
+          "parsed_value": 6.0,
+          "context": "lice took the form of two reports\nprovided within >>>six<<< days of each other, made to the Crimestoppers web"
+        },
+        {
+          "text": "one",
+          "start_position": 6481,
+          "end_position": 6484,
+          "parsed_value": 1.0,
+          "context": "e redacted application as having been provided by >>>one<<< of the\nanonymous informants referred to the smell"
+        },
+        {
+          "text": "one",
+          "start_position": 7517,
+          "end_position": 7520,
+          "parsed_value": 1.0,
+          "context": "the clear view that the information was\nsupported >>>one<<< upon one and was easily verified. The provided in"
+        },
+        {
+          "text": "one",
+          "start_position": 7526,
+          "end_position": 7529,
+          "parsed_value": 1.0,
+          "context": " view that the information was\nsupported one upon >>>one<<< and was easily verified. The provided information"
+        },
+        {
+          "text": "two",
+          "start_position": 10071,
+          "end_position": 10074,
+          "parsed_value": 2.0,
+          "context": "ss. Ms Ure submitted that in the present case the\n>>>two<<< apparently independently sourced pieces of Crimes"
+        },
+        {
+          "text": "two",
+          "start_position": 18650,
+          "end_position": 18653,
+          "parsed_value": 2.0,
+          "context": "mation\nprovided will be sufficient. The fact that >>>two<<< pieces of anonymous Crimestoppers information hav"
+        },
+        {
+          "text": "two",
+          "start_position": 18724,
+          "end_position": 18727,
+          "parsed_value": 2.0,
+          "context": "Crimestoppers information have\nbeen received from >>>two<<< seemingly independent sources is a factor that ca"
+        },
+        {
+          "text": "two",
+          "start_position": 18864,
+          "end_position": 18867,
+          "parsed_value": 2.0,
+          "context": "ibility that a single person may have constructed >>>two<<< apparently separate tip-offs remains in the\nabsen"
+        },
+        {
+          "text": "two",
+          "start_position": 19049,
+          "end_position": 19052,
+          "parsed_value": 2.0,
+          "context": "s.\nDecision\n[22]\nIn the present case, each of the >>>two<<< pieces of Crimestoppers information appear to hav"
+        },
+        {
+          "text": "one",
+          "start_position": 19756,
+          "end_position": 19759,
+          "parsed_value": 1.0,
+          "context": "the information can be afforded. In this instance >>>one<<< of the informants was apparently prepared\nto effe"
+        },
+        {
+          "text": "one",
+          "start_position": 20440,
+          "end_position": 20443,
+          "parsed_value": 1.0,
+          "context": "es have been able to be made.\n[24]\nIn Bowman, the >>>one<<< Crimestoppers tip-off when combined with the sing"
+        },
+        {
+          "text": "two",
+          "start_position": 20715,
+          "end_position": 20718,
+          "parsed_value": 2.0,
+          "context": "sue. In the present case, the issuing officer had >>>two<<< apparently\nindependent, albeit anonymous, pieces "
+        },
+        {
+          "text": "One",
+          "start_position": 21650,
+          "end_position": 21653,
+          "parsed_value": 1.0,
+          "context": "ovided regarding the actual cannabis cultivation. >>>One<<< tip-off is limited to smelling cannabis\nbeing gro"
+        },
+        {
+          "text": "seven",
+          "start_position": 23349,
+          "end_position": 23354,
+          "parsed_value": 7.0,
+          "context": "cannabis cultivation carries\na maximum penalty of >>>seven<<< years' imprisonment. The offending would likely f"
+        },
+        {
+          "text": "two",
+          "start_position": 23424,
+          "end_position": 23427,
+          "parsed_value": 2.0,
+          "context": ". The offending would likely fall within category\n>>>two<<< of R v Terewi, representing small scale cultivati"
+        },
+        {
+          "text": "two",
+          "start_position": 23582,
+          "end_position": 23585,
+          "parsed_value": 2.0,
+          "context": "g point for sentencing would generally be between >>>two<<< and four years' imprisonment, where if\nsales are "
+        },
+        {
+          "text": "four",
+          "start_position": 23590,
+          "end_position": 23594,
+          "parsed_value": 4.0,
+          "context": "for sentencing would generally be between two and >>>four<<< years' imprisonment, where if\nsales are infrequen"
+        },
+        {
+          "text": "Seven",
+          "start_position": 25125,
+          "end_position": 25130,
+          "parsed_value": 7.0,
+          "context": "[1994] 3 NZLR 450, (1994) 12 CRNZ 12\n(CA) at 461; >>>Seven<<< Seas Publishing Pty Ltd v Sullivan [1968] NZLR 66"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

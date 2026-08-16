@@ -1,0 +1,361 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Carran v R",
+    "year": 2023,
+    "citation": "[2023] NZCA 287",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Churchman J (Courtney J, Hinton J, Churchman J)",
+    "counsel_prosecution": "B D Tantrum and H F Brown; Crown Solicitor, Auckland",
+    "counsel_defence": "M R Ridgley and M A Heffernan; Thomson Wilson, Whangārei"
+  },
+  "charges_context": {
+    "nature_of_charges": "26 charges of offering to supply methamphetamine, 3 of supplying methamphetamine, 2 of possession of methamphetamine for supply, 1 of possession of a pipe, and 1 of operating a motor vehicle in a race on a road",
+    "offence_categories": [
+      "drugs",
+      "traffic"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court ruling admitting evidence under s 30 of Evidence Act 2006"
+  },
+  "evidence_details": {
+    "type_of_evidence": "6.32 grams of methamphetamine, glass pipe, $7,650 cash found in vehicle boot, $1,450 cash in wallet, and cell phone records obtained via production order",
+    "evidence_categories": [
+      "drugs_physical",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "The right to be free from unreasonable search and seizure is a fundamental right under NZBORA."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Judge concluded that the police could not rely on a warrantless search and the evidence was therefore improperly obtained under s 30(1) of the Evidence Act."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The Judge concluded however, that the police could not rely on a warrantless search and the evidence was therefore improperly obtained under s 30(1) of the Evidence Act.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "On the issue of the importance of the right breached, although we accept that s 21 of NZBORA is a fundamental right, there is less of a privacy interest in respect of a vehicle and property within a vehicle, as compared to, for example, a person's body or a residential dwelling. This privacy interest is even lower when a motor vehicle is searched when it has been, or when it is in the course of being impounded. ... The seriousness of the intrusion was at the lower end in this case.",
+      "note": "Court acknowledged the right as fundamental but found the intrusion less serious in the context of a vehicle search during impoundment"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "The appellant accepts that the warrantless search was not executed in bad faith. We accept that, as the Judge concluded, the wrong decision was made in the context of time pressure.",
+      "note": "District Court Judge found: 'There was no bad faith on the part of the police who made the wrong decision under time pressure.'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the evidence is also important to the charges that have been laid against the appellant. Without this evidence there would be no charge for possession of a pipe and one of the charges of possession for supply would have to be dropped. This also weighs in favour of its admission.",
+      "note": "District Court Judge found: 'The evidence obtained was significant and essential to the prosecution.'"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We accept the Crown's submission the offending is serious. ... Although the amount of methamphetamine found was relatively small in terms of commercial sale, the amount was found alongside a considerable amount of cash and a pipe. As submitted on behalf of the Crown, methamphetamine offending causes great harm for individuals and communities, hence the high maximum penalty for offending and the presumption that this offending will attract a period of imprisonment. These factors aggravate the seriousness and operate in favour of admitting the evidence.",
+      "note": "District Court Judge found: 'The offence was a serious one carrying a maximum penalty of life imprisonment.'"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The only investigative technique available to police was searching the vehicle. A search warrant should have been sought. However, we do not accept the appellant's submission that no search warrant would have been forthcoming in the circumstances.",
+      "note": "District Court Judge found: 'No other investigation techniques could have been used.' Court of Appeal found a warrant should have been sought but would likely have been granted."
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There are no alternative remedies available",
+      "note": "District Court Judge found: 'There were no alternative remedies other than the exclusion of the evidence.'"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "there was no evidence of physical danger to police or others",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "there were no reasonable grounds to consider a warrantless search as urgent",
+      "note": "District Court Judge found: 'There was no particular urgency.'"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted balancing exercise but did not expressly invoke the language of 'weight given to impropriety' or 'effective and credible system of justice'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73, [2018] 2 NZLR 1",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Practice Note — R v Leonard [2007] NZCA 452, [2008] 2 NZLR 218",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Ngan v R [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "Ngan v R",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Casey v R [2021] NZCA 29",
+        "case_name": "Casey v R",
+        "neutral_citation": "[2021] NZCA 29",
+        "court": "NZCA",
+        "year": 2021
+      },
+      {
+        "verbatim": "Gardner v Police [2022] NZHC 1258",
+        "case_name": "Gardner v Police",
+        "neutral_citation": "[2022] NZHC 1258",
+        "court": "NZHC",
+        "year": 2022
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Reti [2020] NZSC 16, [2020] 1 NZLR 108",
+        "case_name": "R v Reti",
+        "neutral_citation": "[2020] NZSC 16",
+        "court": "NZSC",
+        "year": 2020
+      },
+      {
+        "verbatim": "R v Grayson and Taylor [1997] 1 NZLR 399 (CA)",
+        "case_name": "R v Grayson and Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "Mellas v R [2020] NZCA 418",
+        "case_name": "Mellas v R",
+        "neutral_citation": "[2020] NZCA 418",
+        "court": "NZCA",
+        "year": 2020
+      },
+      {
+        "verbatim": "Gardner v R [2021] NZCA 650",
+        "case_name": "Gardner v R",
+        "neutral_citation": "[2021] NZCA 650",
+        "court": "NZCA",
+        "year": 2021
+      },
+      {
+        "verbatim": "Tuato v R [2011] NZCA 278",
+        "case_name": "Tuato v R",
+        "neutral_citation": "[2011] NZCA 278",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Iwihora [2007] NZCA 2",
+        "case_name": "R v Iwihora",
+        "neutral_citation": "[2007] NZCA 2",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312, [2017] 2 NZLR 433",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Berkland v R [2022] NZSC 143, [2022] 1 NZLR 509",
+        "case_name": "Berkland v R",
+        "neutral_citation": "[2022] NZSC 143",
+        "court": "NZSC",
+        "year": 2022
+      }
+    ],
+    "precedent_application": "Court distinguished Gardner v Police on the basis that Gardner involved a string of unlawful warrantless searches with more serious breaches (vehicle already secure at police station, no explanation for failure to obtain warrant, 45-minute search). Court applied Underwood v R principles on assessing seriousness of offending. Court relied on cases establishing lower privacy interest in vehicles, especially during impoundment (Grayson and Taylor, Mellas, Gardner v R, Tuato, Iwihora).",
+    "specific_reasoning": "The Court distinguished Gardner v Police, which the appellant relied on heavily, noting that Gardner involved more serious breaches: the vehicle was already secure at the police station, there was no explanation by police for their failure to execute a search warrant, and police searched the car for at least 45 minutes. The Court found none of these aggravating factors were present in Carran. The Court applied Underwood v R's framework for assessing seriousness of offending, treating it as an evaluative consideration requiring a long-term perspective of the administration of justice."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Methamphetamine, pipe, and cash found in vehicle search",
+        "admissible": true,
+        "reason": "Although improperly obtained, exclusion would be disproportionate to the impropriety given the seriousness of the offending, importance of the evidence, lack of bad faith, and lower privacy interest in vehicle searches during impoundment",
+        "quote": "Overall, we conclude that the District Court Judge did not err in undertaking the balancing exercise and analysed in detail all the factors listed under s 30(3). We consider that he properly concluded that the evidence, although improperly obtained, was admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved inventory search of impounded vehicle following street racing arrest. Police discovered point bags during lawful inventory search, then conducted unlawful warrantless search. Vehicle was secured for 28 days under impoundment, giving police time to obtain warrant. Evidence from vehicle search led to production order for cell phone records, which generated additional charges spanning six months.",
+    "reasoning_summary": "Court of Appeal upheld District Court's admission of evidence despite improper warrantless search. Key factors: (1) lower privacy interest in vehicle searches, especially during impoundment; (2) no bad faith, wrong decision made under time pressure; (3) evidence important to prosecution; (4) serious methamphetamine offending despite relatively small quantity; (5) warrant likely would have been granted if sought. Factors favouring exclusion (no alternative remedies, no urgency, no danger) were outweighed. Court distinguished Gardner v Police on basis of less serious breach."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed analysis of all s 30(3) factors. Court did not expressly invoke the language of 'weight given to impropriety' or 'effective and credible system of justice' from s 30(2)(b), but conducted thorough balancing exercise. District Court judgment also cited and quoted throughout.",
+    "processed_date": "2026-07-30T19:24:56.033390",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.96,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:24:56.034454",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "Two",
+          "start_position": 1524,
+          "end_position": 1527,
+          "parsed_value": 2.0,
+          "context": "charges and a charge in respect of street racing. >>>Two<<< of the charges\nresulted from evidence obtained in"
+        },
+        {
+          "text": "three",
+          "start_position": 2730,
+          "end_position": 2735,
+          "parsed_value": 3.0,
+          "context": "26 charges of offering to supply methamphetamine, >>>three<<< of supplying\nmethamphetamine, two of possession o"
+        },
+        {
+          "text": "two",
+          "start_position": 2766,
+          "end_position": 2769,
+          "parsed_value": 2.0,
+          "context": "hamphetamine, three of supplying\nmethamphetamine, >>>two<<< of possession of methamphetamine for supply, one "
+        },
+        {
+          "text": "one",
+          "start_position": 2815,
+          "end_position": 2818,
+          "parsed_value": 1.0,
+          "context": " two of possession of methamphetamine for supply, >>>one<<< of possession of a pipe, and\none of operating a m"
+        },
+        {
+          "text": "one",
+          "start_position": 2848,
+          "end_position": 2851,
+          "parsed_value": 1.0,
+          "context": "mine for supply, one of possession of a pipe, and\n>>>one<<< of operating a motor vehicle in a race on a road."
+        },
+        {
+          "text": "one",
+          "start_position": 3265,
+          "end_position": 3268,
+          "parsed_value": 1.0,
+          "context": "following the cars, lost sight of the vehicles at >>>one<<< point, and then started following only\nthe black "
+        },
+        {
+          "text": "three",
+          "start_position": 4821,
+          "end_position": 4826,
+          "parsed_value": 3.0,
+          "context": "ges of offering to supply methamphetamine and the >>>three<<< charges\nof supplying methamphetamine. The charges"
+        },
+        {
+          "text": "six",
+          "start_position": 4899,
+          "end_position": 4902,
+          "parsed_value": 6.0,
+          "context": "ethamphetamine. The charges cover approximately a >>>six<<<-month period, spanning both\n\nCarran v R, [2023] N"
+        },
+        {
+          "text": "two",
+          "start_position": 6594,
+          "end_position": 6597,
+          "parsed_value": 2.0,
+          "context": "e Evidence Act. 7 The Judge agreed that the first\n>>>two<<< limbs of the warrantless search requirements were"
+        },
+        {
+          "text": "one",
+          "start_position": 8021,
+          "end_position": 8024,
+          "parsed_value": 1.0,
+          "context": "to the prosecution.\n(d)\nThe offence was a serious >>>one<<< carrying a maximum penalty of life imprisonment.\n"
+        },
+        {
+          "text": "one",
+          "start_position": 8653,
+          "end_position": 8656,
+          "parsed_value": 1.0,
+          "context": "nan, for the appellant, submits that this case is >>>one<<< where exclusion of the evidence is\nnot disproport"
+        },
+        {
+          "text": "one",
+          "start_position": 16236,
+          "end_position": 16239,
+          "parsed_value": 1.0,
+          "context": "e would be no charge for possession of a pipe and >>>one<<< of the charges\nof possession for supply would hav"
+        },
+        {
+          "text": "three",
+          "start_position": 16365,
+          "end_position": 16370,
+          "parsed_value": 3.0,
+          "context": " weighs in favour of its admission.\n[28]\nThe last >>>three<<< factors under s 30(3) weigh in favour of exclusio"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

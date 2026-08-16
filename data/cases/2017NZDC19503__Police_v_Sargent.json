@@ -1,0 +1,346 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Sargent",
+    "year": 2017,
+    "citation": "[2017] NZDC 19503",
+    "court": "NZDC",
+    "court_location": "Hastings",
+    "judge_name": "Judge M A Courtney",
+    "counsel_prosecution": "Sergeant A Thompson",
+    "counsel_defence": "A Willis"
+  },
+  "charges_context": {
+    "nature_of_charges": "Cultivation of cannabis",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "First instance application to exclude evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Cannabis plants discovered during warrantless entry and search of property, and subsequent admission by defendant",
+    "evidence_categories": [
+      "drugs_physical",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure",
+        "quote": "I find that the police have breached their revoked implied licence and, as a consequence s 21 NZBORA, when obtaining evidence against the defendant."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breach of s 21 NZBORA through unlawful entry onto property after implied licence was revoked by padlocked gate"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "S 30(5) defines when evidence is improperly obtained. This can include if it is obtained in consequence of a breach of any enactment or rule of law by a person to whom s 3 of the NZBORA applies. This includes the police. I find that the police have breached their revoked implied licence and, as a consequence s 21 NZBORA, when obtaining evidence against the defendant. I therefore find that the evidence regarding the cannabis was improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "I consider the right breached to be an extremely important one and consequently, the intrusion on it to be very serious.",
+      "note": "Court also noted: 'In Hamed v R the Court held that the exclusion of improperly obtained evidence would be more likely where there is a breach of the NZBORA, noting that s 21 is of considerable importance reflecting the values of property, personal freedom, privacy and dignity.' and 'Residential property has the highest expectation of privacy attached to it. Whilst the inside of a house will attract the highest expectation of privacy, an unlawful intrusion into a garden is still serious.'"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "Whilst [the Constable]'s attendance at the property was in good faith, his decision to enter the secure property was to deliberately ignore the obvious security. Once [the Constable] found the property secure with a chained and padlocked gate there was no reason in the circumstances of his attendance there for him to enter. However, I do not believe [the Constable] acted in bad faith in entering the property. It could probably best be described as 'misguided'. Given that [the Constable] was not even expecting to locate the person who he wished to serve the summons on at the property, I consider the nature of the impropriety to be moderate to serious.",
+      "note": "Court found deliberate entry but not bad faith; characterized as 'misguided' and 'moderate to serious'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence regarding the cannabis and subsequent admission by the defendant is reliable, probative and highly crucial to the prosecution's case. The Supreme Court in Hamed at [201] accepted that if improperly obtained evidence is reliable and probative evidence of guilt, then that favours admissibility.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In this case, whilst the charge carries a maximum penalty of seven years imprisonment, only a few cannabis plants were found and there was no evidence of commerciality or sophistication. The defendant acknowledged that he grew the plants from seeds he owned personally and that the cannabis was for his own personal use. I accept the submission of Mr Willis that the offending falls within category one of R v Terewi and would likely be dealt with by way of a non-custodial sentence. I assess the seriousness of the offending as being towards the low level.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "None were available.",
+      "note": "Court found no alternative techniques were available, though later discussed possibility of obtaining warrant"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "None are available.",
+      "remedy_identified": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "It was put to [the Constable] that he could have obtained a search warrant for the property. His response was that this would have involved one officer having to remain at the property whilst the second officer went to obtain a warrant. This would have involved potential risk for the officer who remained. However, a third officer was called to the scene to assist with the removal of the cannabis. It was therefore possible for two officers to remain. They could have remained parked outside in their police car without having to confront anyone at the property. The size of the plants would have made it difficult for anyone returning to the property to dispose of them before a warrant was obtained.",
+      "note": "Court rejected prosecution argument about urgency/risk, finding warrant could have been obtained"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant breach despite no bad faith",
+      "quote": "Whilst there was no bad faith involved in entering the property, the breach of s 21 was significant."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court balanced significant breach against low-level offending to find exclusion proportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Tararo v R [2010] NZSC 157; [2012] 1 NZLR 145",
+        "case_name": "Tararo v R",
+        "neutral_citation": "[2010] NZSC 157",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Ratima (1991) 17 CRNZ 227 (CA)",
+        "case_name": "R v Ratima",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1991
+      },
+      {
+        "verbatim": "Hawkes v Police [2015] NZCA 49",
+        "case_name": "Hawkes v Police",
+        "neutral_citation": "[2015] NZCA 49",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101; [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Underwood v R [2016] 312",
+        "case_name": "Underwood v R",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Terewi [1999] 3 NZLR 62",
+        "case_name": "R v Terewi",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      }
+    ],
+    "precedent_application": "Court applied Tararo on implied licence and its revocation; Ratima and Hawkes on padlocked gates revoking implied licence; Hamed on importance of s 21 rights and that reliable/probative evidence favours admission; Williams on residential property having highest expectation of privacy; Underwood on assessing seriousness of offence; Terewi on categorization of cannabis cultivation offending",
+    "specific_reasoning": "Court relied heavily on Hawkes v Police for proposition that padlocked gate (even if able to be circumvented) clearly revokes implied licence: 'The presence of two chains and locks, one at the gate across the pedestrian entranceway to the property and the other within the property at the roadway behind the shed are equivocal evidence that Mr Hawkes did not want third parties including police officers to enter his property or his shed.' Applied Underwood to reject use of penalty as sole measure of seriousness and assess offending as low-level despite 7-year maximum penalty."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Cannabis plants and defendant's admission",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety given significant s 21 breach and low-level offending",
+        "quote": "Whilst there was no bad faith involved in entering the property, the breach of s 21 was significant. Given that the level of offending alleged on the part of the defendant was at the lower end of the offence for which he was charged I consider the exclusion of the evidence is proportionate to the impropriety. Accordingly, the evidence of [the Constable] following his entry to the property, and the admission of the defendant as a result of [the Constable]'s search, is inadmissible."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved officer entering property to make enquiries about third party (not defendant), not to investigate defendant. Gate was padlocked but could be lifted off hinges at one end. Property was secured due to fire damage creating hazard. Officer's evidence about whether gate was on hinges when he arrived was uncertain and contradictory.",
+    "reasoning_summary": "Court found officer deliberately entered property after implied licence was revoked by padlocked gate, breaching s 21 NZBORA. Despite evidence being reliable and probative, court found exclusion proportionate given: (1) extremely important right breached with very serious intrusion; (2) moderate to serious impropriety (deliberate though not bad faith); (3) low-level offending; (4) no urgency justifying entry; (5) warrant could have been obtained. Charge dismissed as remaining evidence insufficient."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment with detailed findings on all key issues. Court explicitly addressed most s 30(3) factors. Only minor uncertainty is whether 'effective and credible justice' limb was implicitly considered in overall balancing even though not expressly mentioned.",
+    "processed_date": "2026-07-30T15:21:15.488759",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.9,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:21:15.490130",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "six",
+          "start_position": 1354,
+          "end_position": 1357,
+          "parsed_value": 6.0,
+          "context": "et frontage to the property was a mesh\nfence some >>>six<<< foot high extending across the width of the prope"
+        },
+        {
+          "text": "one",
+          "start_position": 2059,
+          "end_position": 2062,
+          "parsed_value": 1.0,
+          "context": "[the Constable] went to\nthe back of the house. No >>>one<<< responded to his knocking on the back door. There"
+        },
+        {
+          "text": "one",
+          "start_position": 2173,
+          "end_position": 2176,
+          "parsed_value": 1.0,
+          "context": " house bus\nparked at the rear of the property. No >>>one<<< was in the house bus.\n[5]\n[The Constable] and his"
+        },
+        {
+          "text": "two",
+          "start_position": 2241,
+          "end_position": 2244,
+          "parsed_value": 2.0,
+          "context": "se bus.\n[5]\n[The Constable] and his colleague saw >>>two<<< cannabis plants growing near the back door to the"
+        },
+        {
+          "text": "Three",
+          "start_position": 2453,
+          "end_position": 2458,
+          "parsed_value": 3.0,
+          "context": "ority\nunder the Search and Surveillance Act 2012. >>>Three<<< to four large plants were located growing along\nt"
+        },
+        {
+          "text": "four",
+          "start_position": 2462,
+          "end_position": 2466,
+          "parsed_value": 4.0,
+          "context": "er the Search and Surveillance Act 2012. Three to >>>four<<< large plants were located growing along\nthe back "
+        },
+        {
+          "text": "one",
+          "start_position": 4915,
+          "end_position": 4918,
+          "parsed_value": 1.0,
+          "context": "ate property,\nand not be a trespasser, as long as >>>one<<< of the purposes for which the entry is made is to"
+        },
+        {
+          "text": "two",
+          "start_position": 6970,
+          "end_position": 6973,
+          "parsed_value": 2.0,
+          "context": "tors could not have been clearer. The presence of >>>two<<< chains\nand locks, one at the gate across the pede"
+        },
+        {
+          "text": "one",
+          "start_position": 6992,
+          "end_position": 6995,
+          "parsed_value": 1.0,
+          "context": "en clearer. The presence of two chains\nand locks, >>>one<<< at the gate across the pedestrian entranceway to "
+        },
+        {
+          "text": "two",
+          "start_position": 10368,
+          "end_position": 10371,
+          "parsed_value": 2.0,
+          "context": "n Reuters.\n5\n[20]\nSection 30 therefore sets out a >>>two<<< stage test for the Court, namely:\n(a)\nThe Judge m"
+        },
+        {
+          "text": "one",
+          "start_position": 14939,
+          "end_position": 14942,
+          "parsed_value": 1.0,
+          "context": "m unreasonable search and seizure is an\nimportant >>>one<<<, related to the expectation of privacy. They also"
+        },
+        {
+          "text": "one",
+          "start_position": 16079,
+          "end_position": 16082,
+          "parsed_value": 1.0,
+          "context": " is still serious. The\nassessment is an objective >>>one<<< and may be influenced by other factors such as si"
+        },
+        {
+          "text": "one",
+          "start_position": 16238,
+          "end_position": 16241,
+          "parsed_value": 1.0,
+          "context": "r the right breached to be an extremely important >>>one<<< and consequently, the intrusion on it to\nbe very "
+        },
+        {
+          "text": "four",
+          "start_position": 17706,
+          "end_position": 17710,
+          "parsed_value": 4.0,
+          "context": "ous if it\nhas a starting point in the vicinity of >>>four<<< years or more imprisonment should no longer be us"
+        },
+        {
+          "text": "seven",
+          "start_position": 18749,
+          "end_position": 18754,
+          "parsed_value": 7.0,
+          "context": "e, whilst the charge carries a maximum penalty of >>>seven<<< years imprisonment, only a few\ncannabis plants we"
+        },
+        {
+          "text": "one",
+          "start_position": 19087,
+          "end_position": 19090,
+          "parsed_value": 1.0,
+          "context": "r Willis that the offending falls within category >>>one<<< of\nR v Terewi 10 and would likely be dealt with b"
+        },
+        {
+          "text": "one",
+          "start_position": 19790,
+          "end_position": 19793,
+          "parsed_value": 1.0,
+          "context": "y. His response\nwas that this would have involved >>>one<<< officer having to remain at the property whilst t"
+        },
+        {
+          "text": "two",
+          "start_position": 20080,
+          "end_position": 20083,
+          "parsed_value": 2.0,
+          "context": "al of the cannabis. It was therefore possible\nfor >>>two<<< officers to remain. They could have remained park"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

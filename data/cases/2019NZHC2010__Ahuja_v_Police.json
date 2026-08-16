@@ -1,0 +1,471 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Ahuja v Police",
+    "year": 2019,
+    "citation": "[2019] NZHC 2010",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Gordon J",
+    "counsel_prosecution": "T Mijatov for the Respondent; Crown Solicitor, Manukau",
+    "counsel_defence": "A Haskett for the Appellant; A Haskett, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol contrary to s 56(1) of the Land Transport Act 1998",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against conviction in District Court; District Court found evidence admissible and convicted; High Court dismissed appeal"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result showing 506 micrograms of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer",
+        "quote": "Mr Ahuja submits that there has been a miscarriage of justice in that the evidential breath test was improperly obtained in breach of his right to consult and instruct a lawyer under s 23(1)(b) of the New Zealand Bill of Rights Act 1990 (NZBORA)"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found no breach of s 23(1)(b) at any stage, holding that the officer reasonably facilitated Mr Ahuja's right to consult a lawyer both prior to and following the evidential breath test"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I therefore find that there was no breach of the s 23(1)(b) right at the box K and L stages. It follows that there was no breach of Mr Ahuja's right to consider a blood election under ss 70A and 77(3) of the LTA on an informed basis",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "As discussed at [31] above, the right to consult a lawyer is a fundamental right. But the intrusion on that right was minimal. This is not a case where Mr Ahuja was unable to consult a lawyer. At the box H stage, he consulted a duty lawyer. Therefore, whilst Mr Ahuja was not able to consult his named lawyer of choice, as the Judge noted, the appellant was not left unaided or helpless. Constable Shorn provided contact with a lawyer and left the room to allow for private communication. Therefore, the intrusion was not serious. This factor weighs against exclusion.",
+      "note": "Court considered this factor hypothetically in case it was wrong about finding no breach"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "Constable Shorn made genuine efforts to facilitate Mr Ahuja's exercise of his rights. The officer permitted Mr Ahuja to try to contact his brother a number of times. I do not consider that there was any recklessness or bad faith. Nor do I find that he was grossly careless, as submitted by Mr Haskett. This factor weighs against exclusion.",
+      "note": "Court considered this factor hypothetically in case it was wrong about finding no breach"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As to the nature and quality of the evidence, the evidential breath test was crucial in securing Mr Ahuja's conviction. Mr Haskett submits that the conclusive weight of the evidential breath test arises from the machinery of ss 64(4), 75A(2) and 77(1) of the LTA. He says it is a legal fiction. But that does not change the fact that, in law, the evidential breath test is conclusive evidence. This factor relates to the reliability and probative value of the evidence. This factor weighs against exclusion.",
+      "note": "Court considered this factor both in unfairness analysis and hypothetically for s 30"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "As to the seriousness of the offence, Mr Ahuja is charged with driving with excess breath alcohol contrary to s 56(1) of the LTA. The maximum penalty is imprisonment for a term not exceeding three months or a fine not exceeding $4,500, and the court must order the person to be disqualified from holding or obtaining a driver licence for six months or more. The offence is not a serious offence in the wider context. But this factor can 'cut both ways'. On the one hand, the courts should exercise caution and exclude improperly obtained evidence where the offence the defendant is charged with is serious, because there is a lot on the line (serious offences carrying more serious penalties). On the other hand, there may be a greater public interest in convicting serious crimes, which weighs in favour of not excluding the improperly obtained evidence. Ultimately, this is a neutral factor.",
+      "note": "Court considered this factor both in unfairness analysis and hypothetically for s 30"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "As to alternative remedies, I accept Mr Haskett's submission that there is no alternative remedy to exclusion of the evidence. This factor weighs in favour of exclusion.",
+      "note": "Court considered this factor in unfairness analysis"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Thirdly, there was some urgency in obtaining the evidential breath test. The procedure is time-sensitive. There was necessarily a limited time in which each stage of the alcohol testing procedure was required to be undertaken.",
+      "note": "Court considered this factor hypothetically in case it was wrong about finding no breach"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I do not consider that this result would undermine the effectiveness or credibility of the justice system."
+    },
+    "note": "Court conducted hypothetical s 30 balancing exercise in case it was wrong about finding no breach: 'On balance, and if the appeal were to be decided on this basis, I would find that the s 30(3) factors weigh against exclusion of the evidence.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Ministry of Transport v Noort [1992] 3 NZLR 260 (CA)",
+        "case_name": "Ministry of Transport v Noort",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "Rae v Police [2000] 3 NZLR 452 (CA)",
+        "case_name": "Rae v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "Brown v Police HC Hamilton CRI-419-87-4, 22 October 2004",
+        "case_name": "Brown v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2004
+      },
+      {
+        "verbatim": "Barry v Police HC Auckland CRI-2007-488-29, 3 April 2008",
+        "case_name": "Barry v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Tawhai v Police HC Auckland A109/02, 26 August 2002",
+        "case_name": "Tawhai v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2002
+      },
+      {
+        "verbatim": "McMillan v Police HC Christchurch A176/95, 17 August 1995",
+        "case_name": "McMillan v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1995
+      },
+      {
+        "verbatim": "MacMillan v Police HC Auckland CRI-2006-404-425, 14 May 2007",
+        "case_name": "MacMillan v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Barrie v R [2012] NZCA 485, [2013] 1 NZLR 55",
+        "case_name": "Barrie v R",
+        "neutral_citation": "[2012] NZCA 485",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Police v Hendy [2012] DCR 263",
+        "case_name": "Police v Hendy",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 2012
+      },
+      {
+        "verbatim": "Patel v Police [2015] NZHC 2361",
+        "case_name": "Patel v Police",
+        "neutral_citation": "[2015] NZHC 2361",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Pasene v Police HC Auckland CRI-2009-404-211, 14 September 2009",
+        "case_name": "Pasene v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Fan v R [2012] NZCA 114, [2012] 3 NZLR 29",
+        "case_name": "Fan v R",
+        "neutral_citation": "[2012] NZCA 114",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Sena v Police [2019] NZSC 55",
+        "case_name": "Sena v Police",
+        "neutral_citation": "[2019] NZSC 55",
+        "court": "NZSC",
+        "year": 2019
+      },
+      {
+        "verbatim": "Muggeridge v Police HC Tauranga CRI-2008-463-57, 2 December 2008",
+        "case_name": "Muggeridge v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Steel v Police (1994) 11 CRNZ 383",
+        "case_name": "Steel v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1994
+      },
+      {
+        "verbatim": "Clark v Registrar of the Manukau District Court [2012] NZCA 193",
+        "case_name": "Clark v Registrar of the Manukau District Court",
+        "neutral_citation": "[2012] NZCA 193",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Bignell v Police [2014] NZHC 2710",
+        "case_name": "Bignell v Police",
+        "neutral_citation": "[2014] NZHC 2710",
+        "court": "NZHC",
+        "year": 2014
+      }
+    ],
+    "precedent_application": "The court applied the principle from Ministry of Transport v Noort that the right to consult a lawyer is fundamental but must be balanced against operational requirements of breath-alcohol testing. The court followed Rae v Police on the continuing nature of the right throughout the testing process. The court applied Police v Hendy and Patel v Police to hold that there is no obligation to facilitate access to multiple lawyers where a detainee is dissatisfied with advice received. The court applied Brown v Police on the test of reasonable facilitation being a question of fact and common sense.",
+    "specific_reasoning": "The court distinguished cases like McMillan v Police and MacMillan v Police where police failed to facilitate contact with a named lawyer, finding that in this case the officer did reasonably facilitate by allowing multiple attempts to contact the brother and then providing access to duty lawyers. The court applied Hendy and Patel to reject the argument that dissatisfaction with duty lawyer advice required further facilitation."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": true,
+        "reason": "No breach of s 23(1)(b) NZBORA; officer reasonably facilitated right to lawyer; evidence not improperly obtained; not unfair to admit",
+        "quote": "The evidence was not improperly obtained under s 23(1)(b) of NZBORA nor was it unfair to admit the evidence of the evidential breath test. Even if the evidence was improperly obtained, the s 30(3) factors would weigh against exclusion of the evidence."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved the specific context of drink-driving procedures under the Land Transport Act 1998, with multiple stages (box H, K, L) at which the right to lawyer arose. The appellant wanted his own lawyer but could not obtain contact details, was provided duty lawyer, then later expressed dissatisfaction with duty lawyer advice. The court addressed both the initial facilitation and the continuing nature of the right through the testing process.",
+    "reasoning_summary": "The court held that reasonable facilitation was provided at box H stage by allowing multiple attempts to contact brother for lawyer's number and then providing access to duty lawyers. The court rejected the argument that dissatisfaction with duty lawyer advice required further facilitation to contact the named lawyer or another duty lawyer, applying Police v Hendy. The court found no breach at any stage and held that even if there had been a breach, the s 30(3) factors would weigh against exclusion given the minimal intrusion, lack of bad faith, importance of evidence, and time-sensitive nature of the procedures."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "The court conducted a hypothetical s 30 analysis ('in case I am wrong') at paragraphs 74-79, which I have recorded. The court also considered some s 30(3) factors in the context of the common law unfairness analysis at paragraphs 66-73. The ultimate finding was no impropriety, so the s 30 analysis was not strictly necessary but was included for completeness. Note that this decision was later reversed by the Court of Appeal according to the KeyCite note at the beginning.",
+    "processed_date": "2026-07-30T16:23:01.845624",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.92,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:23:01.846191",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1024,
+          "end_position": 1027,
+          "parsed_value": 1.0,
+          "context": "ction\n[1]\nThis is an appeal against conviction on >>>one<<< charge of driving with excess breath alcohol cont"
+        },
+        {
+          "text": "three",
+          "start_position": 3754,
+          "end_position": 3759,
+          "parsed_value": 3.0,
+          "context": "or Ms Reid. Mr Ahuja called his brother (he says) >>>three<<<\nor four times. Constable Shorn says it was four o"
+        },
+        {
+          "text": "four",
+          "start_position": 3763,
+          "end_position": 3767,
+          "parsed_value": 4.0,
+          "context": "d. Mr Ahuja called his brother (he says) three\nor >>>four<<< times. Constable Shorn says it was four or five t"
+        },
+        {
+          "text": "four",
+          "start_position": 3803,
+          "end_position": 3807,
+          "parsed_value": 4.0,
+          "context": " three\nor four times. Constable Shorn says it was >>>four<<< or five times. The Judge did not make a finding o"
+        },
+        {
+          "text": "five",
+          "start_position": 3811,
+          "end_position": 3815,
+          "parsed_value": 5.0,
+          "context": "r four times. Constable Shorn says it was four or >>>five<<< times. The Judge did not make a finding on the\nnu"
+        },
+        {
+          "text": "two",
+          "start_position": 7383,
+          "end_position": 7386,
+          "parsed_value": 2.0,
+          "context": "ispute at\ntrial as to what then occurred at these >>>two<<< stages. Mr Ahuja did not sign box K. He noted on "
+        },
+        {
+          "text": "six",
+          "start_position": 8705,
+          "end_position": 8708,
+          "parsed_value": 6.0,
+          "context": " from holding or obtaining a driver's licence\nfor >>>six<<< months.\nDistrict Court\n[20]\nThe Judge reserved he"
+        },
+        {
+          "text": "two",
+          "start_position": 13738,
+          "end_position": 13741,
+          "parsed_value": 2.0,
+          "context": "al with the alleged breaches of s 23(1)(b) at the >>>two<<< stages separately and in turn.\nAlleged breach of "
+        },
+        {
+          "text": "one",
+          "start_position": 15351,
+          "end_position": 15354,
+          "parsed_value": 1.0,
+          "context": "A is, in the first instance,\nthe right to consult >>>one<<<'s own lawyer. In Ministry of Transport v Noort, 1"
+        },
+        {
+          "text": "one",
+          "start_position": 15524,
+          "end_position": 15527,
+          "parsed_value": 1.0,
+          "context": " her own lawyer should normally be allowed to try >>>one<<<\nor two others.\n[34]\nThe question of facilitation "
+        },
+        {
+          "text": "two",
+          "start_position": 15531,
+          "end_position": 15534,
+          "parsed_value": 2.0,
+          "context": "n lawyer should normally be allowed to try one\nor >>>two<<< others.\n[34]\nThe question of facilitation in the "
+        },
+        {
+          "text": "three",
+          "start_position": 20837,
+          "end_position": 20842,
+          "parsed_value": 3.0,
+          "context": "sful attempts to telephone Mr Lloyd by trying the >>>three<<< numbers she had been\ngiven. Mr Tawhai again decli"
+        },
+        {
+          "text": "one",
+          "start_position": 21671,
+          "end_position": 21674,
+          "parsed_value": 1.0,
+          "context": "t be, in the first instance, the right to consult >>>one<<<'s own\nlawyer. The list has relevance where that l"
+        },
+        {
+          "text": "three",
+          "start_position": 25026,
+          "end_position": 25031,
+          "parsed_value": 3.0,
+          "context": " being made. Mr Ahuja used his own phone, he says >>>three<<< or four times, the\nofficer says four or five time"
+        },
+        {
+          "text": "four",
+          "start_position": 25035,
+          "end_position": 25039,
+          "parsed_value": 4.0,
+          "context": "de. Mr Ahuja used his own phone, he says three or >>>four<<< times, the\nofficer says four or five times in att"
+        },
+        {
+          "text": "four",
+          "start_position": 25064,
+          "end_position": 25068,
+          "parsed_value": 4.0,
+          "context": "ne, he says three or four times, the\nofficer says >>>four<<< or five times in attempts to reach his brother. W"
+        },
+        {
+          "text": "five",
+          "start_position": 25072,
+          "end_position": 25076,
+          "parsed_value": 5.0,
+          "context": "ays three or four times, the\nofficer says four or >>>five<<< times in attempts to reach his brother. When he c"
+        },
+        {
+          "text": "one",
+          "start_position": 25304,
+          "end_position": 25307,
+          "parsed_value": 1.0,
+          "context": "uty\nlawyers on the PDLA scheme. Mr Ahuja selected >>>one<<< of the lawyers. When that lawyer was unavailable,"
+        },
+        {
+          "text": "one",
+          "start_position": 26246,
+          "end_position": 26249,
+          "parsed_value": 1.0,
+          "context": "nternet capable). However, there may be more than >>>one<<< way of reasonably facilitating\n\nAhuja v Police, ["
+        },
+        {
+          "text": "three",
+          "start_position": 27524,
+          "end_position": 27529,
+          "parsed_value": 3.0,
+          "context": "the officer\nallowing Mr Ahuja to call his brother >>>three<<< or four times (accepting Mr Ahuja's evidence as t"
+        },
+        {
+          "text": "four",
+          "start_position": 27533,
+          "end_position": 27537,
+          "parsed_value": 4.0,
+          "context": "er\nallowing Mr Ahuja to call his brother three or >>>four<<< times (accepting Mr Ahuja's evidence as to the\nnu"
+        },
+        {
+          "text": "three",
+          "start_position": 38871,
+          "end_position": 38876,
+          "parsed_value": 3.0,
+          "context": " penalty is imprisonment for a term not exceeding >>>three<<<\nmonths or a fine not exceeding $4,500, and the co"
+        },
+        {
+          "text": "six",
+          "start_position": 39018,
+          "end_position": 39021,
+          "parsed_value": 6.0,
+          "context": "ed from\nholding or obtaining a driver licence for >>>six<<< months or more. 38 The offence is not a serious o"
+        },
+        {
+          "text": "one",
+          "start_position": 39150,
+          "end_position": 39153,
+          "parsed_value": 1.0,
+          "context": "39 But this factor can “cut both ways”. 40 On the >>>one<<< hand, the courts should exercise\ncaution and excl"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

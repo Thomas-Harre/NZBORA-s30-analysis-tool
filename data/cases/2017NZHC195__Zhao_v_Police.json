@@ -1,0 +1,380 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Zhao v Police",
+    "year": 2017,
+    "citation": "[2017] NZHC 195",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Lang J",
+    "counsel_prosecution": "D M A Wiseman; Crown Solicitor, Auckland",
+    "counsel_defence": "H Laubscher"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol and careless use of a motor vehicle",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal against conviction allowed; conviction quashed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result showing 560 micrograms of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Breach of s 70A Land Transport Act 1998 - right to uninterrupted 10 minute period to elect blood test",
+        "quote": "I consider it breached the requirements of s 70A."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The case concerned statutory rights under the Land Transport Act 1998, not NZBORA rights"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I consider it breached the requirements of s 70A. The manner in which events occurred also prevents the prosecution from relying upon the reasonable compliance exception contained in s 64(2).",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "neutral",
+      "quote": "Although the questioning arose through inadvertence on the part of Constable Takuira, nevertheless I consider it breached the requirements of s 70A.",
+      "note": "Court acknowledged inadvertence but did not use this to favour admission"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court held that breach of s 70A cannot be cured by s 30 balancing process, citing Birchler. No s 30(2)(b) balancing was undertaken."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "New Zealand Police v Zhao [2016] NZDC 21447",
+        "case_name": "New Zealand Police v Zhao",
+        "neutral_citation": "[2016] NZDC 21447",
+        "court": "NZDC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Hutchinson v Police High Court Rotorua CRI-2010-463-109, 3 September 2010",
+        "case_name": "Hutchinson v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Kaisuva v Police (1993) 11 CRNZ 151 (HC)",
+        "case_name": "Kaisuva v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1993
+      },
+      {
+        "verbatim": "Baxter v Ministry of Transport (1990) 6 CRNZ 445 (HC)",
+        "case_name": "Baxter v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1990
+      },
+      {
+        "verbatim": "Scown v Police [2015] NZHC 106",
+        "case_name": "Scown v Police",
+        "neutral_citation": "[2015] NZHC 106",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Stewart v Police [2014] NZHC 274",
+        "case_name": "Stewart v Police",
+        "neutral_citation": "[2014] NZHC 274",
+        "court": "NZHC",
+        "year": 2014
+      },
+      {
+        "verbatim": "Birchler v New Zealand Police [2010] NZSC 109, [2011] 1 NZLR 169",
+        "case_name": "Birchler v New Zealand Police",
+        "neutral_citation": "[2010] NZSC 109",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Austin Nicholls & Co Inc v Stichting Lodestar [2007] NZSC 103, [2008] 2 NZLR 141",
+        "case_name": "Austin Nicholls & Co Inc v Stichting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied Birchler v New Zealand Police for the proposition that a breach of s 70A cannot be cured by the s 30 Evidence Act balancing process. Court also applied authorities confirming that s 70A requires a liberal approach and some elasticity may be permitted, but distinguished those cases involving brief interruptions from the present case involving a three-minute interruption requiring Mr Zhao to divert his attention.",
+    "specific_reasoning": "The court distinguished cases involving brief casual conversation or bathroom breaks from the present case where Constable Takuira questioned Mr Zhao about the collision for approximately three minutes, requiring him to divert his attention from the decision he was required to make. The court held this effectively deprived Mr Zhao of the benefit of the ten minute period, particularly given he was still undecided (having recently contacted his father in China for advice)."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": false,
+        "reason": "Breach of s 70A Land Transport Act 1998 - appellant not given uninterrupted ten minute period to decide whether to provide blood sample; breach cannot be cured by s 30 Evidence Act balancing process",
+        "quote": "I consider it breached the requirements of s 70A. The manner in which events occurred also prevents the prosecution from relying upon the reasonable compliance exception contained in s 64(2). Furthermore, a breach of s 70A cannot be cured by the balancing process contained in s 30 of the Evidence Act 2006."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a statutory breach under the Land Transport Act 1998 rather than a NZBORA breach. The court held that such breaches cannot be remedied through the s 30 Evidence Act balancing process, citing Birchler. The case also raised issues about language comprehension (appellant's limited English), though the court did not need to determine this ground given its finding on the s 70A breach.",
+    "reasoning_summary": "The High Court allowed the appeal, finding that the three-minute interruption during which Constable Takuira questioned Mr Zhao about the collision breached s 70A of the Land Transport Act 1998 by depriving him of an uninterrupted ten-minute period to decide whether to provide a blood sample. The court distinguished brief interruptions (casual conversation, bathroom breaks) from this substantive interruption requiring Mr Zhao to divert his attention when he was still undecided. Following Birchler, the court held such breaches cannot be cured by s 30 Evidence Act balancing. The conviction was quashed."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case is unusual in that it involves a statutory breach under the Land Transport Act rather than a NZBORA breach, and the court explicitly held that s 30 balancing does not apply to such breaches per Birchler. Therefore, no s 30(2)(b) balancing was undertaken and most s 30(3) factors were not engaged. The only s 30(3) factor arguably engaged was the nature of impropriety (inadvertence), which the court noted but did not use to favour admission.",
+    "processed_date": "2026-07-30T15:30:57.749354",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.6,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:30:57.749762",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1043,
+          "end_position": 1046,
+          "parsed_value": 2.0,
+          "context": " defended hearing involving evidence that spanned\n>>>two<<< days, Judge P J Sinclair found Mr Zhao guilty of "
+        },
+        {
+          "text": "two",
+          "start_position": 1265,
+          "end_position": 1268,
+          "parsed_value": 2.0,
+          "context": "with excess breath alcohol.\n[2]\nThe appeal raises >>>two<<< issues. The first is that Mr Zhao's limited grasp"
+        },
+        {
+          "text": "ten",
+          "start_position": 1556,
+          "end_position": 1559,
+          "parsed_value": 10.0,
+          "context": "al is that Mr Zhao was not given an uninterrupted\n>>>ten<<< minute period within which to decide whether or n"
+        },
+        {
+          "text": "Two",
+          "start_position": 1994,
+          "end_position": 1997,
+          "parsed_value": 2.0,
+          "context": " © Thomson Reuters.\n2\nvehicle on East Coast Road. >>>Two<<< police officers, Constables Takuira and Chueh, we"
+        },
+        {
+          "text": "ten",
+          "start_position": 3211,
+          "end_position": 3214,
+          "parsed_value": 10.0,
+          "context": "sh the charge.\nWas Mr Zhao given an uninterrupted >>>ten<<< minute period within which to decide whether to\np"
+        },
+        {
+          "text": "ten",
+          "start_position": 6102,
+          "end_position": 6105,
+          "parsed_value": 10.0,
+          "context": "th. This meant that Mr Zhao had the right, within >>>ten<<< minutes of being advised of the matters\ncontained"
+        },
+        {
+          "text": "ten",
+          "start_position": 6611,
+          "end_position": 6614,
+          "parsed_value": 10.0,
+          "context": "ht\nto give blood at 1:47 am. He then gave Mr Zhao >>>ten<<< minutes within which to decide whether or not to\n"
+        },
+        {
+          "text": "ten",
+          "start_position": 6697,
+          "end_position": 6700,
+          "parsed_value": 10.0,
+          "context": "hether or not to\nprovide a blood sample.\n[13]\nThe >>>ten<<< minute period was interrupted when Mr Zhao asked "
+        },
+        {
+          "text": "ten",
+          "start_position": 7148,
+          "end_position": 7151,
+          "parsed_value": 10.0,
+          "context": "e bathroom Constable Chueh decided to restart the >>>ten<<< minute period\nwithin which Mr Zhao was required t"
+        },
+        {
+          "text": "ten",
+          "start_position": 7927,
+          "end_position": 7930,
+          "parsed_value": 10.0,
+          "context": "e station after Constable Chueh had restarted the >>>ten<<< minute period within\nwhich Mr Zhao was required t"
+        },
+        {
+          "text": "ten",
+          "start_position": 8914,
+          "end_position": 8917,
+          "parsed_value": 10.0,
+          "context": "ble Takuira that Mr Zhao was part way through the >>>ten<<< minute\nperiod within which he needed to decide wh"
+        },
+        {
+          "text": "three",
+          "start_position": 9191,
+          "end_position": 9196,
+          "parsed_value": 3.0,
+          "context": " Wyndom [sic] Street in Auckland city and I drank >>>three<<< bottles of beer\nover 3 hours. I was driving home "
+        },
+        {
+          "text": "ten",
+          "start_position": 10435,
+          "end_position": 10438,
+          "parsed_value": 10.0,
+          "context": "ere had been no breach of\nMr Zhao's right to have >>>ten<<< minutes within which to make his decision.\n[19]\nD"
+        },
+        {
+          "text": "three",
+          "start_position": 10802,
+          "end_position": 10807,
+          "parsed_value": 3.0,
+          "context": "es between Constable Takuira and Mr Zhao\ncaused a >>>three<<< minute interruption. This comprised approximately"
+        },
+        {
+          "text": "two",
+          "start_position": 10858,
+          "end_position": 10861,
+          "parsed_value": 2.0,
+          "context": "minute interruption. This comprised approximately >>>two<<< and a half minutes during which\nConstable Takuira"
+        },
+        {
+          "text": "four",
+          "start_position": 11142,
+          "end_position": 11146,
+          "parsed_value": 4.0,
+          "context": "at Mr Zhao had an initial period of approximately >>>four<<< minutes within which to consider\nwhether to give "
+        },
+        {
+          "text": "three",
+          "start_position": 11240,
+          "end_position": 11245,
+          "parsed_value": 3.0,
+          "context": " give a blood sample. He then spent approximately >>>three<<< minutes dealing with Constable\n\nZhao v Police, [2"
+        },
+        {
+          "text": "three",
+          "start_position": 11427,
+          "end_position": 11432,
+          "parsed_value": 3.0,
+          "context": "he Traffic Crash Report before spending a further >>>three<<< to four minutes considering\nwhether to give blood"
+        },
+        {
+          "text": "four",
+          "start_position": 11436,
+          "end_position": 11440,
+          "parsed_value": 4.0,
+          "context": "c Crash Report before spending a further three to >>>four<<< minutes considering\nwhether to give blood.\n[21]\nA"
+        },
+        {
+          "text": "ten",
+          "start_position": 11520,
+          "end_position": 11523,
+          "parsed_value": 10.0,
+          "context": "o give blood.\n[21]\nAs the Judge acknowledged, the >>>ten<<< minute period must be free from undue interruptio"
+        },
+        {
+          "text": "ten",
+          "start_position": 11922,
+          "end_position": 11925,
+          "parsed_value": 10.0,
+          "context": "ffectively\ndeprived Mr Zhao of the benefit of the >>>ten<<< minute period prescribed by s 70A(1). Constable T"
+        },
+        {
+          "text": "three",
+          "start_position": 12101,
+          "end_position": 12106,
+          "parsed_value": 3.0,
+          "context": "sue he was required to consider for\napproximately >>>three<<< minutes. Furthermore, Mr Zhao was clearly still u"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

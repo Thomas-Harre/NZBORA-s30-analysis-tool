@@ -1,0 +1,276 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Fraser",
+    "year": 2017,
+    "citation": "[2017] NZDC 7387",
+    "court": "NZDC",
+    "court_location": "Christchurch",
+    "judge_name": "Judge S J O'Driscoll",
+    "counsel_prosecution": "Sergeant A Trinder",
+    "counsel_defence": "N Hansen"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol level of 448 micrograms of alcohol per litre of breath",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Judge alone trial in District Court"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer",
+        "quote": "The issue that I am being asked to determine is in effect the admissibility of the evidential breath test. The reason why that is an issue is that the submission that has been placed before me is that there has been a breach of the defendant's rights to consult and instruct a lawyer. A right which is given to the defendant under the Bill of Rights Act 1990 and in particular, s 23(1)(b)."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breach of right to consult and instruct a lawyer after evidential breath test when defendant sought legal advice regarding blood test election"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The view that I have taken is that the police should have attempted to have made contact with at least one other lawyer in order for the defendant to get advice about that blood test... I do not think that it would have been unreasonable to have made one further attempt to have contacted one other lawyer. In those circumstances the Courts have said that if there is a breach of a defendant's rights then the prima facie rule of exclusion applies.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "After the positive evidential breath test there is a right to consider whether to have a blood test and that is clearly an important right. The defendant was given the right but there was no facilitation to speak to a lawyer at that stage and the defendant therefore could not have received legal advice about that matter. The right, as I have said, is important and with the defendant's level at 448 micrograms of alcohol per litre of breath, it was clearly an option that was open to the defendant to have a blood test.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court did not characterize whether the breach was deliberate, reckless, or in bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court stated that s 30 was considered but did not expressly engage with the balancing exercise or its components beyond finding exclusion appropriate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [],
+    "precedent_application": "No specific precedents cited",
+    "specific_reasoning": "Court applied general principle that breach of defendant's rights triggers prima facie rule of exclusion and applied s 30 Evidence Act 2006"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": false,
+        "reason": "Breach of s 23(1)(b) NZBORA right to consult and instruct a lawyer regarding blood test election; police should have made at least one further attempt to contact another lawyer",
+        "quote": "In those circumstances the Courts have said that if there is a breach of a defendant's rights then the prima facie rule of exclusion applies. In saying that, s 30 Evidence Act 2006 becomes relevant and when considering the matters set out in s 30 Evidence Act, my view is that the evidence in relation to the evidential breath test result should be excluded."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Court directed that a copy of the decision be provided to Canterbury District Law Society expressing concern that eight lawyers on the duty lawyer list were not accessible when police attempted contact, suggesting lawyers who are not readily accessible should not be on the list",
+    "reasoning_summary": "Police made eight attempts to contact lawyers before the evidential breath test, which the court found reasonable. However, after the positive breath test result, when the defendant again requested a lawyer to advise on the blood test election, police made no further attempts based on the earlier unsuccessful contacts. The court held that one further attempt to contact a different lawyer would have been reasonable and necessary to facilitate the defendant's s 23(1)(b) right. The breach led to exclusion of the breath test evidence and dismissal of the charge."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_2b_balance.proportionality_determination"
+    ],
+    "reviewer_notes": "Court stated it considered s 30 Evidence Act and decided to exclude, but did not expressly engage with the proportionality balancing test or discuss most s 30(3) factors. The only factor clearly engaged was s 30(3)(a) regarding importance of the right. The court's reasoning focused primarily on the NZBORA breach and the prima facie exclusion rule.",
+    "processed_date": "2026-07-30T15:24:35.780926",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.53,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:24:35.782219",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "Two",
+          "start_position": 1026,
+          "end_position": 1029,
+          "parsed_value": 2.0,
+          "context": " Judge alone trial in respect\nof this matter.\n[2]\n>>>Two<<< witnesses were called by the prosecution. They ar"
+        },
+        {
+          "text": "one",
+          "start_position": 1240,
+          "end_position": 1243,
+          "parsed_value": 1.0,
+          "context": "d of the case.\n[3]\nThe matter really came down to >>>one<<< issue. It is not disputed that the defendant was "
+        },
+        {
+          "text": "eight",
+          "start_position": 2478,
+          "end_position": 2483,
+          "parsed_value": 8.0,
+          "context": "EBA suite, another constable\nattempted to contact >>>eight<<< lawyers. The names of the eight lawyers have been"
+        },
+        {
+          "text": "eight",
+          "start_position": 2510,
+          "end_position": 2515,
+          "parsed_value": 8.0,
+          "context": "empted to contact eight lawyers. The names of the >>>eight<<< lawyers have been provided to me as an\nexhibit by"
+        },
+        {
+          "text": "eight",
+          "start_position": 2639,
+          "end_position": 2644,
+          "parsed_value": 8.0,
+          "context": "ce took the view that the attempts to contact the >>>eight<<< lawyers was\nsufficient in terms of the duty of th"
+        },
+        {
+          "text": "eight",
+          "start_position": 2795,
+          "end_position": 2800,
+          "parsed_value": 8.0,
+          "context": "ess a lawyer. I am\nclearly of the view that those >>>eight<<< attempts were reasonable. Some might say that the"
+        },
+        {
+          "text": "eight",
+          "start_position": 3395,
+          "end_position": 3400,
+          "parsed_value": 8.0,
+          "context": " contact a lawyer. I have no doubt because of\nthe >>>eight<<< previous attempts which were unsuccessful that th"
+        },
+        {
+          "text": "one",
+          "start_position": 3596,
+          "end_position": 3599,
+          "parsed_value": 1.0,
+          "context": "(a)\nThe right to consult and instruct a lawyer is >>>one<<< which can occur at a number of\nstages. The advice"
+        },
+        {
+          "text": "one",
+          "start_position": 4430,
+          "end_position": 4433,
+          "parsed_value": 1.0,
+          "context": "have attempted to have made contact with at least\n>>>one<<< other lawyer in order for the defendant to get ad"
+        },
+        {
+          "text": "eight",
+          "start_position": 4627,
+          "end_position": 4632,
+          "parsed_value": 8.0,
+          "context": "e made or any attempt to contact any of the other >>>eight<<< lawyers,\nbut I think that had the police attempte"
+        },
+        {
+          "text": "one",
+          "start_position": 4710,
+          "end_position": 4713,
+          "parsed_value": 1.0,
+          "context": "ad the police attempted to contact at that stage, >>>one<<< other and further lawyer, then the\nfacilitation w"
+        },
+        {
+          "text": "one",
+          "start_position": 5124,
+          "end_position": 5127,
+          "parsed_value": 1.0,
+          "context": "that it would have been unreasonable to have made >>>one<<< further attempt to have contacted\none other lawye"
+        },
+        {
+          "text": "one",
+          "start_position": 5162,
+          "end_position": 5165,
+          "parsed_value": 1.0,
+          "context": "o have made one further attempt to have contacted\n>>>one<<< other lawyer.\n[8]\nIn those circumstances the Cour"
+        },
+        {
+          "text": "eight",
+          "start_position": 6036,
+          "end_position": 6041,
+          "parsed_value": 8.0,
+          "context": "017 WL 2984293\n © Thomson Reuters.\n3\nnot know why >>>eight<<< lawyers who the police attempted to contact were "
+        },
+        {
+          "text": "eight",
+          "start_position": 6383,
+          "end_position": 6388,
+          "parsed_value": 8.0,
+          "context": "inference that when an attempt is made to contact >>>eight<<< lawyers that none of the lawyers\nare available. I"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

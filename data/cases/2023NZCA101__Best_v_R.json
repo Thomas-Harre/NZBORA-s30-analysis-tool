@@ -1,0 +1,309 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Best v R",
+    "year": 2023,
+    "citation": "[2023] NZCA 101",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Wylie J (Clifford J, Whata J concurring)",
+    "counsel_prosecution": "P D Marshall and Z Zhang; Crown Law Office | Te Tari Ture o te Karauna, Wellington",
+    "counsel_defence": "J N Olsen"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession for supply of Class A controlled drug methamphetamine; possession of a firearm; possession of explosives (ammunition)",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Leave to appeal granted; appeal dismissed; District Court ruling affirmed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "21 grams of methamphetamine found in vehicle and 14 grams found on person",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure",
+        "quote": "the Judge concluded that the pat down search and the searches of Mr Best and his vehicle were all unlawful and in breach of s 21 of the New Zealand Bill of Rights Act 1990"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The right not to be subject to unreasonable search, particularly of the person, is a fundamental right"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "the Judge concluded that the pat down search and the searches of Mr Best and his vehicle were all unlawful and in breach of s 21 of the New Zealand Bill of Rights Act 1990. He concluded that the evidence was improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "s 21 of the New Zealand Bill of Rights Act affirms the right to be secure against unreasonable search or seizure. A consent search carried out without fully informed consent is unlawful and unreasonable. A number of factors suggest that the evidence should be excluded. The initial search of Mr Best was a search of the person and as such, it was more intrusive than the subsequent search of his vehicle. The right breached by the police was serious.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "There is nothing to suggest that this failure was deliberate or that the search was conducted in bad faith... The error was unintentional.",
+      "note": "Court also noted: 'the impropriety was not, in our judgment, particularly egregious' and 'This was not a case however where the police knew they could make a lawful search using different powers but deliberately took a shortcut.'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the improperly obtained evidence favours its admission. The evidence is critical to the Crown case against Mr Best. Without it the charge will have to be withdrawn.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offence with which Mr Best is charged—possession of methamphetamine for supply—is serious, albeit that Mr Best's alleged offending appears to be not particularly serious offending of its kind. The focus of s 30(3)(d) is however on the offence with which the defendant is charged—not the defendant's culpability for that offence—and dealing in methamphetamine has been described by this Court as being a 'pernicious trade in human misery'. The offence carries a maximum sentence of life imprisonment.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As we concluded above, the police could have carried out a search for weapons, pursuant to s 27 of the Act, without Mr Best's consent. While the police did not at the time appreciate this, it appears that at least one of the officers may have been aware that there were alternative options open to the police. The officer said that if Mr Best had declined consent to the pat down search, they would have 'gone down a different path'. This was not a case however where the police knew they could make a lawful search using different powers but deliberately took a shortcut.",
+      "note": "Court found police could have used s 27 warrantless search power but did not appreciate this at the time"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There are no alternative remedies to the exclusion of the evidence which can provide any redress to Mr Best.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "while the pat down search was undertaken to avoid apprehended physical danger to the police, the impropriety was not necessitated by the desire to avoid that danger. Mr Best could still have been told that he could refuse consent.",
+      "note": "Court acknowledged the search was undertaken to avoid danger but the impropriety (failure to advise of right to refuse) was not necessitated by that concern"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was urgency in searching Mr Best but there was no urgency in obtaining the improperly obtained evidence.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Limited extent and non-intrusive manner of search",
+        "direction": "favours_admission",
+        "quote": "The pat down search was limited in its extent. It was not conducted in a particularly intrusive manner and no physical harm was caused to Mr Best. The police were entitled to investigate the alleged home invasion and to stop Mr Best's vehicle under the Land Transport Act 1998."
+      },
+      {
+        "description": "Police respected limits of consent given",
+        "direction": "favours_admission",
+        "quote": "the police did not initially go beyond the initial pat down search. They did not search Mr Best's bum bag because he had asked them not to."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "not particularly egregious; technical breach",
+      "quote": "the impropriety was not, in our judgment, particularly egregious. We agree with the Judge that the police searched Mr Best for genuine reasons, in circumstances where they asked for consent and consent was given, albeit that it was given due to the circumstances Mr Best found himself in and it was not fully informed. The impropriety was the failure to expressly advise Mr Best that he could refuse consent to the search."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Considered in the round, in our view, exclusion of the evidence would be disproportionate to the impropriety and would fail to take proper account of the need for an effective and credible system of justice.",
+      "note": null
+    },
+    "note": null
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Zhang v R [2019] NZCA 507, [2019] 3 NZLR 648",
+        "case_name": "Zhang v R",
+        "neutral_citation": "[2019] NZCA 507",
+        "court": "NZCA",
+        "year": 2019
+      },
+      {
+        "verbatim": "Grant v Police [2021] NZHC 2297",
+        "case_name": "Grant v Police",
+        "neutral_citation": "[2021] NZHC 2297",
+        "court": "NZHC",
+        "year": 2021
+      },
+      {
+        "verbatim": "Kueh v R [2013] NZCA 616",
+        "case_name": "Kueh v R",
+        "neutral_citation": "[2013] NZCA 616",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Rihia v R [2016] NZCA 200",
+        "case_name": "Rihia v R",
+        "neutral_citation": "[2016] NZCA 200",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Moore v R [2017] NZCA 577",
+        "case_name": "Moore v R",
+        "neutral_citation": "[2017] NZCA 577",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Shirtliff v R [2012] NZCA 336",
+        "case_name": "Shirtliff v R",
+        "neutral_citation": "[2012] NZCA 336",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Bailey [2017] NZCA 211",
+        "case_name": "R v Bailey",
+        "neutral_citation": "[2017] NZCA 211",
+        "court": "NZCA",
+        "year": 2017
+      }
+    ],
+    "precedent_application": "Court applied Hamed v R for the proposition that s 21 protects privacy. Court cited Zhang v R for categorisation of methamphetamine offending and description of dealing as 'pernicious trade in human misery'. Court cited Grant v Police for the proposition that failure to comply with s 93 requirements renders consent search unlawful. Court cited Kueh v R and Rihia v R regarding interpretation of s 30(3)(e) and availability of alternative investigative techniques. Court cited Moore v R, Shirtliff v R and R v Bailey as examples of similar cases where evidence was admitted despite impropriety.",
+    "specific_reasoning": "The Court concluded that its view was 'consistent with the approach taken in similar cases decided in this Court' and cited three Court of Appeal decisions (Moore, Shirtliff, Bailey) as supporting the admission of evidence in comparable circumstances."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Methamphetamine (21 grams in vehicle, 14 grams on person)",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to the impropriety and would fail to take proper account of the need for an effective and credible system of justice",
+        "quote": "Considered in the round, in our view, exclusion of the evidence would be disproportionate to the impropriety and would fail to take proper account of the need for an effective and credible system of justice."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved a home invasion investigation during COVID-19 lockdown in a rural area. Police had reasonable grounds to conduct a warrantless search under s 27 of the Search and Surveillance Act 2012 but instead conducted an unlawful consent search by failing to advise the defendant of his right to refuse. The Court found that the availability of the lawful alternative search power (though not appreciated by police at the time) was a significant factor favouring admission.",
+    "reasoning_summary": "The Court of Appeal affirmed the District Court's admission of evidence despite finding it was improperly obtained through an unlawful consent search. The impropriety was characterised as technical and unintentional - a failure to advise of the right to refuse consent. Key factors favouring admission included: (1) police could have lawfully searched under s 27 without consent; (2) the search was limited and not particularly intrusive; (3) the impropriety was not deliberate or in bad faith; (4) the evidence was critical to the prosecution; (5) the offence was serious. Factors favouring exclusion included the importance of the s 21 right and lack of alternative remedies. On balance, exclusion was found disproportionate to the impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "The judgment is comprehensive and clearly structured. All key s 30 factors are explicitly addressed. The Court's reasoning on the availability of s 27 warrantless search power is central to the analysis and is treated as relevant to both s 30(3)(e) and the overall characterisation of the impropriety as less egregious.",
+    "processed_date": "2026-07-30T19:20:33.066783",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.98,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:20:33.067651",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 3927,
+          "end_position": 3931,
+          "parsed_value": 4.0,
+          "context": "own\nand the isolated location.\n[8]\nThe police had >>>four<<< patrol vehicles at the [safe forward point] with "
+        },
+        {
+          "text": "seven",
+          "start_position": 3981,
+          "end_position": 3986,
+          "parsed_value": 7.0,
+          "context": " patrol vehicles at the [safe forward point] with >>>seven<<< staff in\ntotal. The police decided that they woul"
+        },
+        {
+          "text": "two",
+          "start_position": 4226,
+          "end_position": 4229,
+          "parsed_value": 2.0,
+          "context": "oad and the home invasion.\n[9]\nThe police stopped >>>two<<< cars at the [safe forward point]. As they were de"
+        },
+        {
+          "text": "three",
+          "start_position": 8733,
+          "end_position": 8738,
+          "parsed_value": 3.0,
+          "context": "earch request. He referred to the evidence of the >>>three<<< police officers, all of whom said that Mr Best\nha"
+        },
+        {
+          "text": "two",
+          "start_position": 11384,
+          "end_position": 11387,
+          "parsed_value": 2.0,
+          "context": " the Act was unlawful. The submissions\nfocused on >>>two<<< claims. Firstly, whether or not the police could "
+        },
+        {
+          "text": "one",
+          "start_position": 17996,
+          "end_position": 17999,
+          "parsed_value": 1.0,
+          "context": "ere was a home invasion in progress. According\nto >>>one<<< constable, there was mention of weapons and gang "
+        },
+        {
+          "text": "one",
+          "start_position": 19213,
+          "end_position": 19216,
+          "parsed_value": 1.0,
+          "context": " 101 (2023)\n2023 WL 2987758\n © Thomson Reuters.\n7\n>>>one<<< officer said: ‘[w]ell the fact that he'd already "
+        },
+        {
+          "text": "one",
+          "start_position": 19496,
+          "end_position": 19499,
+          "parsed_value": 1.0,
+          "context": " pretty big risk at\nthat stage’;\n(f)\nMr Best gave >>>one<<< of the officers his name. The officer had seen a "
+        },
+        {
+          "text": "one",
+          "start_position": 24608,
+          "end_position": 24611,
+          "parsed_value": 1.0,
+          "context": "he time appreciate this, it appears that at\nleast >>>one<<< of the officers may have been aware that there we"
+        },
+        {
+          "text": "one",
+          "start_position": 27524,
+          "end_position": 27527,
+          "parsed_value": 1.0,
+          "context": "ch as this, where an alternative provision to the >>>one<<< relied upon could have been used\nto undertake the"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

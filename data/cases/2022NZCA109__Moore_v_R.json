@@ -1,0 +1,415 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Moore v R",
+    "year": 2022,
+    "citation": "[2022] NZCA 109",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Brewer J (delivering judgment of Brown J, Brewer J, Cull J)",
+    "counsel_prosecution": "A J Ewing and A H N Forward-Taua; Crown Law, Wellington",
+    "counsel_defence": "M J English and K Petrie; Public Defence Service, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Intentionally making an intimate visual recording of another person",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Leave to appeal granted and appeal dismissed in same decision"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Recordings and photographs on SD card showing intimate visual recordings",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search",
+        "quote": "We conclude that Constable Meek's search of the SD card was unreasonable, although in the circumstances only by a fine margin."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Constable Meek's examination of the SD card was a 'search' within the meaning of s 21 of NZBORA and was unreasonable"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "In our view, even though Constable Meek's search was unreasonable, and the evidence improperly obtained as a result",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "Mr Moore's right to privacy in the contents of the SD card was marginal once it had been given to the police by the complainant as part of her complaint.",
+      "note": "Court acknowledged privacy right but found it marginal in the circumstances"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "The level of impropriety in Constable Meek's search, in circumstances where he did not turn his mind to obtaining a search warrant because of how he came to have the SD card, was low.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The images found on the SD card are evidence crucial to the bringing of the charge.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The charge is serious.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Because of the above, we do not consider the availability of a search warrant and the lack of urgency to be significant.",
+      "note": "Court acknowledged warrant was available but did not give this factor significant weight in the balancing exercise"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Because of the above, we do not consider the availability of a search warrant and the lack of urgency to be significant.",
+      "note": "Court acknowledged lack of urgency but did not give this factor significant weight in the balancing exercise"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "low weight given to impropriety",
+      "quote": "The level of impropriety in Constable Meek's search, in circumstances where he did not turn his mind to obtaining a search warrant because of how he came to have the SD card, was low."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted balancing exercise at [65]-[66] and concluded evidence admissible despite impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hall v R [2018] NZCA 279, [2019] 2 NZLR 325",
+        "case_name": "Hall v R",
+        "neutral_citation": "[2018] NZCA 279",
+        "court": "NZCA",
+        "year": 2018
+      },
+      {
+        "verbatim": "R v Reynolds [2017] NZCA 611",
+        "case_name": "R v Reynolds",
+        "neutral_citation": "[2017] NZCA 611",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Holford [2001] 1 NZLR 385 (CA)",
+        "case_name": "R v Holford",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "Dabous v R [2014] NZCA 7",
+        "case_name": "Dabous v R",
+        "neutral_citation": "[2014] NZCA 7",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Fraser [1997] 2 NZLR 442 (CA)",
+        "case_name": "R v Fraser",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Ngan [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "R v Ngan",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Wise [1992] 1 SCR 527",
+        "case_name": "R v Wise",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Alsford [2017] NZSC 42, [2017] 1 NZLR 710",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2017] NZSC 42",
+        "court": "NZSC",
+        "year": 2017
+      },
+      {
+        "verbatim": "Hoete v R [2013] NZCA 432, (2013) 26 CRNZ 429",
+        "case_name": "Hoete v R",
+        "neutral_citation": "[2013] NZCA 432",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "W (CA597/2016) v R [2017] NZCA 522",
+        "case_name": "W (CA597/2016) v R",
+        "neutral_citation": "[2017] NZCA 522",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Dotcom v Attorney-General [2014] NZSC 199, [2015] 1 NZLR 745",
+        "case_name": "Dotcom v Attorney-General",
+        "neutral_citation": "[2014] NZSC 199",
+        "court": "NZSC",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Swain v R [2015] NZCA 216",
+        "case_name": "Swain v R",
+        "neutral_citation": "[2015] NZCA 216",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Bradley (1997) 15 CRNZ 363 (CA)",
+        "case_name": "R v Bradley",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "Lorigan v R [2012] NZCA 264, (2012) 25 CRNZ 729",
+        "case_name": "Lorigan v R",
+        "neutral_citation": "[2012] NZCA 264",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Lorigan v R [2012] NZSC 67",
+        "case_name": "Lorigan v R",
+        "neutral_citation": "[2012] NZSC 67",
+        "court": "NZSC",
+        "year": 2012
+      },
+      {
+        "verbatim": "Ward v R [2016] NZCA 580",
+        "case_name": "Ward v R",
+        "neutral_citation": "[2016] NZCA 580",
+        "court": "NZCA",
+        "year": 2016
+      }
+    ],
+    "precedent_application": "Court applied Hoete v R and W (CA597/2016) v R regarding reasonable expectation of privacy in electronic devices and what constitutes a search. Distinguished Hoete on basis that officer there was searching generally for evidence whereas here officer had specific knowledge of what SD card contained. Applied Alsford regarding consent search provisions and reasonable expectation of privacy test. Applied Holford and Dabous regarding when private citizen actions constitute unfair obtaining of evidence.",
+    "specific_reasoning": "Court found that despite complainant's tortious taking of SD card, this did not constitute unfair obtaining under s 30(5)(c) applying Holford and Dabous principles. Court found police search was unreasonable applying Hoete and W (CA597/2016) v R regarding privacy expectations in electronic devices. Court distinguished circumstances from Hoete where officer was on general fishing expedition. Court applied Alsford consent search framework and found complainant lacked authority to consent as it was not her privacy interests at stake."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Recordings and photographs on SD card",
+        "admissible": true,
+        "reason": "Although evidence improperly obtained through unreasonable search, exclusion not proportionate to impropriety under s 30 balancing exercise given: marginal privacy right once SD card given to police, low level of impropriety, crucial nature of evidence, and seriousness of charge",
+        "quote": "In our view, even though Constable Meek's search was unreasonable, and the evidence improperly obtained as a result, there is no question that the evidence of the contents of the SD card is admissible under the balancing exercise in s 30 of the Evidence Act."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved private citizen (complainant) taking SD card and giving to police, raising issues about whether complainant's actions constituted unfair obtaining and whether complainant could consent to police search. Court addressed novel issue of whether complainant who was victim and had already viewed contents could provide valid consent for police search under Search and Surveillance Act consent provisions.",
+    "reasoning_summary": "Court found complainant's taking of SD card did not constitute unfair obtaining under s 30(5)(c) as her actions, while tortious, did not reach threshold of unfairness applying Holford and Dabous. Court found police search of SD card was a search within s 21 NZBORA applying reasonable expectation of privacy test from Hamed and Alsford. Search was unreasonable as warrant should have been obtained and no warrantless search power applied - complainant lacked authority to consent as it was not her privacy interests at stake. However, evidence admitted under s 30 balancing as impropriety was low level (officer did not turn mind to warrant requirement), privacy right marginal once SD card given to police, evidence crucial, and charge serious."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court's treatment of factors (e) and (h) at [66] is somewhat compressed - court acknowledged availability of warrant and lack of urgency but stated these were 'not significant' in the overall balancing. This has been coded as engaged with direction favours_exclusion but with note that court did not give them significant weight in final balance.",
+    "processed_date": "2026-07-30T17:21:08.753741",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.88,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:21:08.754333",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1965,
+          "end_position": 1968,
+          "parsed_value": 1.0,
+          "context": " which included consensual sexual intercourse. On\n>>>one<<< occasion, while she was visiting Mr Moore, the co"
+        },
+        {
+          "text": "one",
+          "start_position": 2202,
+          "end_position": 2205,
+          "parsed_value": 1.0,
+          "context": "to previous\n“odd behaviours” by Mr Moore. And, on >>>one<<< occasion when using Mr Moore's laptop computer, t"
+        },
+        {
+          "text": "Two",
+          "start_position": 2793,
+          "end_position": 2796,
+          "parsed_value": 2.0,
+          "context": "er knowledge over the course of the relationship. >>>Two<<< of the recordings were of Mr Moore\nand the compla"
+        },
+        {
+          "text": "one",
+          "start_position": 6808,
+          "end_position": 6811,
+          "parsed_value": 1.0,
+          "context": "s relevant to the issue. The actions of more than >>>one<<< person might have to be\nconsidered. The knowledge"
+        },
+        {
+          "text": "one",
+          "start_position": 8378,
+          "end_position": 8381,
+          "parsed_value": 1.0,
+          "context": ", photographed the tyres and removed\na label from >>>one<<<. Mr Holford challenged the admissibility of their"
+        },
+        {
+          "text": "one",
+          "start_position": 9928,
+          "end_position": 9931,
+          "parsed_value": 1.0,
+          "context": "Dabous was making or consuming illegal drugs. So, >>>one<<< day when Mr Dabous was absent, one of\nthe landlor"
+        },
+        {
+          "text": "one",
+          "start_position": 9963,
+          "end_position": 9966,
+          "parsed_value": 1.0,
+          "context": "gal drugs. So, one day when Mr Dabous was absent, >>>one<<< of\nthe landlords entered the flat with a camera a"
+        },
+        {
+          "text": "one",
+          "start_position": 18150,
+          "end_position": 18153,
+          "parsed_value": 1.0,
+          "context": "f the police activity and that the expectation\nis >>>one<<< which society is prepared to recognise as reasona"
+        },
+        {
+          "text": "two",
+          "start_position": 18315,
+          "end_position": 18318,
+          "parsed_value": 2.0,
+          "context": "ehicle parked outside a petrol station uncovering >>>two<<<\nplastics bags containing methamphetamine, a glass"
+        },
+        {
+          "text": "one",
+          "start_position": 19416,
+          "end_position": 19419,
+          "parsed_value": 1.0,
+          "context": "y in respect of the card and\nthat expectation was >>>one<<< which society recognised as reasonable. 34 There "
+        },
+        {
+          "text": "eight",
+          "start_position": 19607,
+          "end_position": 19612,
+          "parsed_value": 8.0,
+          "context": "CA597/2016) v R the appellant was facing trial on >>>eight<<< counts of making an intimate\nvisual recording. 36"
+        },
+        {
+          "text": "Two",
+          "start_position": 19663,
+          "end_position": 19666,
+          "parsed_value": 2.0,
+          "context": "counts of making an intimate\nvisual recording. 36 >>>Two<<< of the relevant images relied upon by the Crown w"
+        },
+        {
+          "text": "Two",
+          "start_position": 19988,
+          "end_position": 19991,
+          "parsed_value": 2.0,
+          "context": "nd\ndiscovered the illicit images in that process. >>>Two<<< police officers later viewed the contents of the "
+        },
+        {
+          "text": "one",
+          "start_position": 21309,
+          "end_position": 21312,
+          "parsed_value": 1.0,
+          "context": "vate. The question is whether that expectation is >>>one<<< that society recognises is reasonable in the\ncirc"
+        },
+        {
+          "text": "one",
+          "start_position": 22700,
+          "end_position": 22703,
+          "parsed_value": 1.0,
+          "context": "at context, Mr Moore's expectation of privacy was >>>one<<< which\nsociety is prepared to recognise as reasona"
+        },
+        {
+          "text": "two",
+          "start_position": 23878,
+          "end_position": 23881,
+          "parsed_value": 2.0,
+          "context": " it contained “dodgy data”. 46 Some months later, >>>two<<< police officers viewed the contents\nof the SD car"
+        },
+        {
+          "text": "one",
+          "start_position": 24946,
+          "end_position": 24949,
+          "parsed_value": 1.0,
+          "context": "mply because a warrant would have been issued had >>>one<<<\nbeen sought. 49\n[53]\nWe consider also that there "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Tye v R",
+    "year": 2012,
+    "citation": "[2012] NZCA 382",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Stevens J (with Heath J and Andrews J)",
+    "counsel_prosecution": "M D Downs; Crown Law Office, Wellington",
+    "counsel_defence": "D P H Jones QC and D M Cross; Norris Ward McKinnon, Hamilton"
+  },
+  "charges_context": {
+    "nature_of_charges": "Manufacturing Class A controlled drug methamphetamine; supply of methamphetamine; possession of methamphetamine for purpose of supply; possession of firearms and ammunition",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against District Court pre-trial ruling admitting video surveillance footage under s 30 Evidence Act 2006"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Video surveillance footage from covert cameras installed on appellant's property",
+    "evidence_categories": [
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure",
+        "quote": "Counsel for the parties both in the District Court and before us accepted that, based on the Supreme Court's decision in Hamed, the video surveillance footage was improperly obtained as it was unauthorised by the warrant and in breach of s 21 of NZBOR Act."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breach of s 21 NZBORA - unauthorised covert surveillance"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Counsel for the parties both in the District Court and before us accepted that, based on the Supreme Court's decision in Hamed, the video surveillance footage was improperly obtained as it was unauthorised by the warrant and in breach of s 21 of NZBOR Act.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "We agree with Dr Downs' submissions that no Judge in Hamed went so far as to suggest that unlawfully obtaining covert video footage would always render the evidence inadmissible... The seriousness of the breach of the s 21 right was moderate in this case.",
+      "note": "Court found privacy expectation in shed was lower than dwelling house due to distance from house, rural location, and storage rather than residential use. Court stated: 'the reasonable expectation of privacy in relation to the shed was not as high as that of the dwelling house' and 'the seriousness of the intrusion and breach of right could be characterised as 'moderate''"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "neutral",
+      "quote": "We are satisfied that the conduct of the police was, at most, reckless... Like McGrath J in Hamed we see it as a neutral factor in the balancing exercise.",
+      "note": "Court found police acted lawfully in entering property under warrant; recklessness consisted of taking risk that covert surveillance might be found unlawful. No bad faith found."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There is no doubt that the quality of the video footage of 10 May 2009 is high. It is real evidence which links the appellant to the activities that took place within the shed... We consider that Judge Tompkins was correct to conclude that the evidence has 'strong probative value'.",
+      "note": "Court distinguished between footage of 10 May (high quality, clear identification) and 14 May (lower quality, identification not possible). Court accepted centrality of evidence to prosecution case as relevant factor."
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There is no doubt that the charges faced by the appellant are serious. Whether the assessment of the seriousness of the offending is generic (by reference to the nature of the offence charged) or idiosyncratic to the particular facts, we are satisfied that the Judge was correct to regard the offending as serious. No other view is reasonably available.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "It is difficult to conceive of any other available investigatory techniques apart from covert surveillance that the police could have used to affirmatively link the appellant with the contents of the shed... In those circumstances this factor is neutral and cannot affect the result of the balancing exercise.",
+      "note": "Court noted police obtained significant other evidence through lawful search warrants, but covert surveillance was necessary to link appellant to shed contents"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": null,
+      "quote": "Counsel for the appellant submitted there is no other appropriate remedy proportionate to the breach than exclusion. Dr Downs argued that such a remedy would be disproportionate and would not strike the correct balance under s 30(2) of the Act.",
+      "note": "Court agreed with Crown that exclusion would be disproportionate; no alternative remedy identified"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Police entry pursuant to lawful search warrant and minimally disruptive approach",
+        "direction": "favours_admission",
+        "quote": "But the entry to the property was carried out pursuant to a search warrant lawfully obtained and acted upon. The conduct involved was the least disruptive approach the police could take in the circumstances."
+      },
+      {
+        "description": "Timing of conduct relative to Hamed decision",
+        "direction": "favours_admission",
+        "quote": "This of course occurred at a time well before the Supreme Court decision in Hamed."
+      },
+      {
+        "description": "Subjective expectation of privacy - appellant's use of camouflage and tripwire",
+        "direction": "favours_admission",
+        "quote": "The appellant seems to have anticipated that others may well visit the shed or be in the vicinity and observe it, further negating a finding that the reasonable expectation of privacy in the shed was 'high'."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "moderate breach warranting consideration but not exclusion",
+      "quote": "Having considered the various s 30(3) factors as discussed above, we agree with the Judge's conclusion that, balancing these considerations, exclusion of the evidence would be an outcome disproportionate to the impropriety involved. The seriousness of the breach of the s 21 right was moderate in this case."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The other factors relevant to the balancing process, including the need for an effective and credible system of justice are of limited assistance.",
+      "note": "Court mentioned this limb but found it of limited assistance in the analysis"
+    },
+    "note": "Court emphasized fact-specific nature of s 30 inquiry and distinguished Hamed on factual grounds"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Hodgkinson v R [2010] NZSC 145",
+        "case_name": "Hodgkinson v R",
+        "neutral_citation": "[2010] NZSC 145",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Hodgkinson v R [2010] NZCA 457",
+        "case_name": "Hodgkinson v R",
+        "neutral_citation": "[2010] NZCA 457",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Lorigan v R [2012] NZCA 264",
+        "case_name": "Lorigan v R",
+        "neutral_citation": "[2012] NZCA 264",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Stevenson v R [2011] NZCA 220",
+        "case_name": "Stevenson v R",
+        "neutral_citation": "[2011] NZCA 220",
+        "court": "NZCA",
+        "year": 2011
+      }
+    ],
+    "precedent_application": "Court distinguished Hamed on factual grounds, emphasizing that Hamed involved public land whereas this case involved private property but with reduced privacy expectation due to shed's location and characteristics. Court relied on Hodgkinson (involving remote rural property) as supporting fact-specific s 30 analysis. Court applied Williams principles on gradations of privacy interest within properties.",
+    "specific_reasoning": "Court emphasized that no judge in Hamed held covert video footage would always be inadmissible, and that Hamed confirmed the fact-specific nature of s 30 inquiry. Court noted Hodgkinson (decided before Hamed but leave to appeal declined by Supreme Court after Hamed) supported admission of evidence from covert surveillance on remote rural property. Court applied Williams framework on gradations of privacy expectations within properties to find shed had lower privacy expectation than dwelling house."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Video surveillance footage from 10 May 2009",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to moderate breach; high probative value linking appellant to serious drug offending; police acted at most recklessly without bad faith; lawful entry under warrant with minimally disruptive approach; reduced privacy expectation in shed compared to dwelling",
+        "quote": "Having considered the various s 30(3) factors as discussed above, we agree with the Judge's conclusion that, balancing these considerations, exclusion of the evidence would be an outcome disproportionate to the impropriety involved."
+      },
+      {
+        "evidence_category": "Video surveillance footage from 14 May 2009",
+        "admissible": true,
+        "reason": "Same analysis as 10 May footage, though court noted quality was lower and identification not possible",
+        "quote": "The quality of the footage on 14 May is less clear as identification of those present at the shed is not possible. We accept that the video footage of the 14 May activity is therefore of lower quality."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved covert surveillance on private rural property with shed located considerable distance from dwelling house. Appellant had installed camouflage and tripwire around shed, suggesting anticipation of observation. Police had lawfully entered property multiple times under search warrants and obtained significant other evidence. Conduct occurred before Hamed decision. Court emphasized gradations of privacy expectation within properties and distinguished between residential and storage uses.",
+    "reasoning_summary": "Court of Appeal dismissed appeal, finding District Court correctly admitted video surveillance evidence despite breach of s 21 NZBORA. Court characterized breach as moderate, finding privacy expectation in remote shed lower than dwelling house due to distance, location, storage use, and appellant's own security measures suggesting anticipation of observation. Police conduct was reckless but not in bad faith, entry was lawful under warrant, and approach was minimally disruptive. Evidence had strong probative value linking appellant to serious drug offending and could not have been obtained otherwise. Court emphasized fact-specific nature of s 30 analysis and distinguished Hamed, finding exclusion would be disproportionate to impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very clear judgment with explicit discussion of s 30 factors. Court expressly characterized breach as 'moderate', conduct as 'reckless', and found factor (b) 'neutral' following McGrath J in Hamed. Court clearly engaged with privacy expectation analysis and distinguished between different areas of property. All key factors have supporting quotes.",
+    "processed_date": "2026-07-30T12:33:49.833714",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.95,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:33:49.834538",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 4814,
+          "end_position": 4817,
+          "parsed_value": 2.0,
+          "context": "deo surveillance footage obtained by police after >>>two<<< motion-activated cameras were\ninstalled on the ap"
+        },
+        {
+          "text": "two",
+          "start_position": 7252,
+          "end_position": 7255,
+          "parsed_value": 2.0,
+          "context": " as they were. Before leaving, officers installed >>>two<<<\nmotion-capture cameras, one with a view of the do"
+        },
+        {
+          "text": "one",
+          "start_position": 7280,
+          "end_position": 7283,
+          "parsed_value": 1.0,
+          "context": "g, officers installed two\nmotion-capture cameras, >>>one<<< with a view of the doorway of the shed and a seco"
+        },
+        {
+          "text": "two",
+          "start_position": 7686,
+          "end_position": 7689,
+          "parsed_value": 2.0,
+          "context": " shed is not possible. The video footage of these >>>two<<< episodes\nconstitutes the evidence under challenge"
+        },
+        {
+          "text": "nine",
+          "start_position": 15019,
+          "end_position": 15023,
+          "parsed_value": 9.0,
+          "context": "dwelling on a farm.\nAlthough the case was decided >>>nine<<< months prior to Hamed, the Supreme Court (in dism"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

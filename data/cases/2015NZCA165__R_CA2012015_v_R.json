@@ -1,0 +1,283 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R (CA201/2015) v R",
+    "year": 2015,
+    "citation": "[2015] NZCA 165",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Dobson J (Wild J, Clifford J, Dobson J)",
+    "counsel_prosecution": "J C Pike QC; Crown Law Office, Wellington",
+    "counsel_defence": "C B Wilkinson-Smith"
+  },
+  "charges_context": {
+    "nature_of_charges": "murder and sexual violation",
+    "offence_categories": [
+      "violence",
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from pre-trial decision of Winkelmann J ruling GPS evidence admissible"
+  },
+  "evidence_details": {
+    "type_of_evidence": "GPS data detailing appellant's whereabouts at time of alleged offending, and evidence obtained from house search",
+    "evidence_categories": [
+      "digital_electronic",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "unreasonable search and seizure",
+        "quote": "In the High Court, the appellant argued the way that police obtained and used the GPS data breached his right under s 21 of BORA to be free from unreasonable search and seizure."
+      },
+      {
+        "provision": "s 27",
+        "description": "natural justice - legal representation and reasons",
+        "quote": "In the High Court, the appellant argued the Board had breached his rights to natural justice, first by failing to ensure he had legal representation at the hearing, and secondly in failing to provide adequate reasons for its decision."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court found no breach of s 21 as appellant had no reasonable expectation of privacy in GPS data; breach of natural justice found regarding absence of reasons but not regarding legal representation"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "We agree with the Judge that the Board's lack of reasons is appropriately treated as a breach of natural justice.",
+    "extraction_confidence": 0.9
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found breach of natural justice but did not expressly address importance of right or seriousness of intrusion under s 30(3)(a)"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "There was no bad faith in the Board's error: the Judge found it quite likely that the Board saw its decision as being made in the context of the broader processes surrounding the appellant, including the relevant report, and alongside its other decisions.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained was inherently reliable.",
+      "note": "Also noted: 'The evidence was critical in linking the appellant's movements to the location of Ms Gotingco's disappearance and the location where her body was found.'"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence was to be adduced in prosecuting the most serious of charges.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We also note the urgency in obtaining the GPS evidence in order to avoid danger to Ms Gotingco: s 30(3)(g)—(h).",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We also note the urgency in obtaining the GPS evidence in order to avoid danger to Ms Gotingco: s 30(3)(g)—(h).",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Lack of causative link between breach and prejudice to defence",
+        "direction": "favours_admission",
+        "quote": "To the extent it is not implicit in the factors cited by the Judge, we would add the lack of any causative link between the breach of the appellant's entitlement to reasons and the prejudice to his defence of the charges he now faces. As Mr Pike emphasised, any deficiency in the process by which the relevant condition came to be imposed cannot affect the validity or reliability of the evidence at issue."
+      },
+      {
+        "description": "Overwhelming case for imposition and duration of conditions",
+        "direction": "favours_admission",
+        "quote": "There was an overwhelming case for the imposition and duration of the conditions. This was supported by the fact an extended supervision order had subsequently been granted."
+      },
+      {
+        "description": "No prejudice from absence of reasons - fresh consideration would have resulted in same conditions",
+        "direction": "favours_admission",
+        "quote": "The appellant could not claim to have been prejudiced by the absence of reasons, in that any fresh consideration would inevitably have resulted in imposition of the same conditions."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "at the most benign end of the continuum of seriousness",
+      "quote": "On a continuum of seriousness of impropriety in obtaining evidence, this is at the most benign end."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The Judge found the balance fell heavily in favour of admission; Court of Appeal agreed"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Drew v Attorney-General [2002] 1 NZLR 58 (CA)",
+        "case_name": "Drew v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Secretary of State for the Home Office, ex parte Tarrant [1985] QB 251",
+        "case_name": "R v Secretary of State for the Home Office, ex parte Tarrant",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1985
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Wise [1992] 1 SCR 527",
+        "case_name": "R v Wise",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied Hamed v R definition of search as police activity that invades a reasonable expectation of privacy; applied Drew v Attorney-General on legal representation before Parole Board; cited R v Williams in relation to causative link analysis",
+    "specific_reasoning": "Court held that s 15A of Parole Act 2002 contemplated retention and use of GPS data for detection and evidence of offences generally, not just breaches of release conditions. Therefore appellant had no reasonable expectation of privacy in GPS data in context of prevention or detection of offences, and provision of data to police did not constitute a search."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "GPS data from 14-hour period between 5 pm on 24 May 2014 and 7 am on 25 May 2014",
+        "admissible": true,
+        "reason": "No search occurred as appellant had no reasonable expectation of privacy in GPS data; breach of natural justice in absence of reasons but balance heavily favoured admission",
+        "quote": "The Judge found the balance fell heavily in favour of the admission of the evidence. We agree."
+      },
+      {
+        "evidence_category": "Evidence obtained from house search",
+        "admissible": true,
+        "reason": "Not fruit of poisonous tree as GPS data lawfully obtained; balance favoured admission",
+        "quote": "The Judge found the balance fell heavily in favour of the admission of the evidence. We agree."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved GPS monitoring as special post-release condition after appellant served full sentence for serious sexual offending; victim went missing near where appellant was living; GPS data critical to locating victim's body and linking appellant to crime scene; urgency to protect victim's safety",
+    "reasoning_summary": "Court held that s 15A(2) of Parole Act 2002 authorised use of GPS monitoring data for detection and evidence of any offences, not just breaches of release conditions. Therefore appellant had no reasonable expectation of privacy and provision of data to police was not a search. While Parole Board's failure to provide reasons constituted breach of natural justice, there was no causative link to prejudice in criminal proceedings, impropriety was inadvertent and at benign end of spectrum, evidence was reliable and critical, offences were most serious, and there was urgency to protect victim. Balance heavily favoured admission."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court found impropriety (breach of natural justice in absence of reasons) but also found no search occurred under s 21 NZBORA. The s 30 analysis proceeded on basis of the natural justice breach. Court expressly noted urgency and danger factors under s 30(3)(g)-(h). Several other factors were engaged and weighed in favour of admission.",
+    "processed_date": "2026-07-30T13:57:56.806089",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.81,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:57:56.806470",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "eight",
+          "start_position": 4748,
+          "end_position": 4753,
+          "parsed_value": 8.0,
+          "context": " December 2013, having served the full term of an >>>eight<<<-year\nsentence for the abduction of, and serious s"
+        },
+        {
+          "text": "One",
+          "start_position": 4961,
+          "end_position": 4964,
+          "parsed_value": 1.0,
+          "context": "d 13 special release conditions on the appellant.\n>>>One<<< condition required electronic monitoring, in the "
+        },
+        {
+          "text": "six",
+          "start_position": 5117,
+          "end_position": 5120,
+          "parsed_value": 6.0,
+          "context": "e release conditions were to expire in June 2014, >>>six<<< months after his release date: s 18(2)(b) of\nthe "
+        },
+        {
+          "text": "one",
+          "start_position": 12525,
+          "end_position": 12528,
+          "parsed_value": 1.0,
+          "context": "tuted a\nbreach of natural justice as a “generous” >>>one<<<. Mr Pike did not dispute the requirement for reas"
+        },
+        {
+          "text": "two",
+          "start_position": 14363,
+          "end_position": 14366,
+          "parsed_value": 2.0,
+          "context": "e thought of the appellant as a potential suspect >>>two<<< days\nafter her disappearance. Detective Constable"
+        },
+        {
+          "text": "nine",
+          "start_position": 14923,
+          "end_position": 14927,
+          "parsed_value": 9.0,
+          "context": " on the information to which he had access.\n•\nThe >>>nine<<< locations that inquiry provided could not exclude"
+        },
+        {
+          "text": "one",
+          "start_position": 20063,
+          "end_position": 20066,
+          "parsed_value": 1.0,
+          "context": "consequences for parolees liable to recall on the >>>one<<< hand, and prisoners who were subject to release\nc"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

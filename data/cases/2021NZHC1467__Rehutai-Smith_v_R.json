@@ -1,0 +1,284 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Rehutai-Smith v R",
+    "year": 2021,
+    "citation": "[2021] NZHC 1467",
+    "court": "NZHC",
+    "court_location": "Rotorua",
+    "judge_name": "Powell J",
+    "counsel_prosecution": "S J Revell",
+    "counsel_defence": "N M Dutch"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of a firearm without a lawful, proper or sufficient purpose",
+    "offence_categories": [
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court decision admitting evidence; High Court dismissed appeal and confirmed admission"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Rifle found during warrantless search of residential property",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - warrantless search of residential property",
+        "quote": "the issue is whether the 'warrant preference rule' has the effect of rendering a lawful search unreasonable in terms of the New Zealand Bill of Rights Act 1990 so as to exclude the results of the search"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court considered whether lawful warrantless search was nonetheless unreasonable under NZBORA due to warrant preference rule, but ultimately found search was both lawful and reasonable"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I am nonetheless satisfied like Judge Cameron that the circumstances at the time the warrantless search was authorised did give rise to urgency and search was therefore not only lawful but reasonable.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "the breach was serious: it was a search of residential property which the cases are clear attracts a high expectation of privacy",
+      "note": "Court assessed this factor hypothetically in case it had found the search unreasonable"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "it is clear that the Police decision was not made in bad faith, or deliberate or reckless, but appears to have been made in ignorance of the warrant preference rule, in considering that because the elements of s 18 had been met, the warrantless search could be executed",
+      "note": "Court assessed this factor hypothetically in case it had found the search unreasonable"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the evidence is not highly probative in relation to the alleged gang offending on 24 May 2020 which underpinned the original warrant, but is highly probative of firearms offending by Mr Rehutai-Smith and forms the basis of the charge he now faces",
+      "note": "Court assessed this factor hypothetically in case it had found the search unreasonable"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the offence is punishable by imprisonment and poses a potential risk to public safety",
+      "note": "Court assessed this factor hypothetically in case it had found the search unreasonable"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "as Mr Dutch pointed out, the Police could have obtained a warrant",
+      "note": "Court assessed this factor hypothetically in case it had found the search unreasonable"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": null,
+      "quote": "Alternative remedies to exclusion of evidence: there are none",
+      "note": "Court assessed this factor hypothetically in case it had found the search unreasonable"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "as noted above, there was a genuine risk evidenced by the presence of the Armed Offenders Squad to secure the Te Mete address",
+      "note": "Court assessed this factor hypothetically in case it had found the search unreasonable"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "as noted, I am satisfied there was urgency given the outcome of the Te Mete address search and the information received by Police at that address",
+      "note": "Court assessed this factor hypothetically in case it had found the search unreasonable"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Public safety interests in admitting evidence of unlawfully possessed firearms",
+        "direction": "favours_admission",
+        "quote": "it is in the interests of public safety that evidence of unlawfully possessed firearms in breach of the Arms Act 1983 is admissible"
+      },
+      {
+        "description": "Proximity of addresses and risk of alerting occupants",
+        "direction": "favours_admission",
+        "quote": "there is no dispute that both the Te Mete address and Wairoa Road address were close together and Police were rightly concerned that the search of the Te Mete address could have been observed or that the occupants of the Wairoa Road address could have been otherwise alerted to the search of the Te Mete address then underway"
+      },
+      {
+        "description": "Complexity of Armed Offenders Squad deployment",
+        "direction": "favours_admission",
+        "quote": "the Armed Offenders Squad involvement was clearly also necessary for any subsequent search of the Wairoa Road address and would have significantly complicated the necessary preparation required in order to ensure the search was undertaken safely, not just for the Police, but those at the address subject to the search and those in the wider neighbourhood"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Whether improperly obtained evidence should be excluded depends on whether exclusion would be proportionate to the impropriety, determined through a balancing process that affords appropriate weight to the impropriety and takes account of the need for an effective and credible system of justice"
+    },
+    "note": "Court conducted hypothetical s 30 analysis stating that even if search had been unreasonable, exclusion would not have been proportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350, 1 HRNZ 466 (CA)",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLE 207, (2007) 23 CRNZ 1",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Lethbridge v Police [2018] NZHC 2240",
+        "case_name": "Lethbridge v Police",
+        "neutral_citation": "[2018] NZHC 2240",
+        "court": "NZHC",
+        "year": 2018
+      },
+      {
+        "verbatim": "Smith v Police [2019] NZHC 2371",
+        "case_name": "Smith v Police",
+        "neutral_citation": "[2019] NZHC 2371",
+        "court": "NZHC",
+        "year": 2019
+      },
+      {
+        "verbatim": "R v Dobson [2008] NZCA 359",
+        "case_name": "R v Dobson",
+        "neutral_citation": "[2008] NZCA 359",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Practice Note — R v Leonard [2007] NZCA 452, [2008] 2 NZLR 218",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Austin, Nichols & Co Inc v Stichting Lodestar [2007] NZSC 103",
+        "case_name": "Austin, Nichols & Co Inc v Stichting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Rehutai-Smith [2021] NZDC 4003",
+        "case_name": "R v Rehutai-Smith",
+        "neutral_citation": "[2021] NZDC 4003",
+        "court": "NZDC",
+        "year": 2021
+      }
+    ],
+    "precedent_application": "Court applied warrant preference rule from Laugalis and Williams but distinguished Lethbridge and Smith on the basis that urgency existed in this case. Court followed Smith's approach to s 30 balancing, noting that even where warrant could have been obtained, this may still favour admission when balanced against other factors including public safety",
+    "specific_reasoning": "Court relied on Dobson for proposition that practicability of obtaining warrant must take into account realities of policing. Applied Smith's framework that circumstances making search unreasonable (ease of obtaining warrant) may also weigh in favour of admission when firearms and public safety involved"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Rifle seized during warrantless search",
+        "admissible": true,
+        "reason": "Search was both lawful and reasonable; even if unreasonable, exclusion would not be proportionate to impropriety",
+        "quote": "I am satisfied that the exclusion of the results of the search would have been a disproportionate response. Thus even if the warrantless search had been unreasonable the evidence would have been admissible, noting it is in the interests of public safety that evidence of unlawfully possessed firearms in breach of the Arms Act 1983 is admissible"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Court conducted hypothetical s 30 analysis despite finding search was lawful and reasonable. Case involved warrant preference rule where police had obtained warrant for one address but defendant was found at nearby address. Armed Offenders Squad deployment was significant factor in urgency finding",
+    "reasoning_summary": "Court found warrantless search of second address was both lawful under s 18 SSA and reasonable under NZBORA due to urgency created by proximity of addresses, risk of alerting occupants, and complexity of Armed Offenders Squad deployment. Court went on to conduct hypothetical s 30 balancing analysis, concluding that even if search had been unreasonable, evidence would still be admissible as exclusion would be disproportionate given public safety concerns with firearms offending, inadvertent nature of any breach, and lack of alternative remedies"
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case is unusual in that the court found no impropriety but nonetheless conducted a full hypothetical s 30 analysis. All s 30(3) factors were assessed hypothetically ('Even if I had concluded that the search was unreasonable...'). The factors are coded as engaged because the court expressly discussed them, though in a hypothetical framework",
+    "processed_date": "2026-07-30T17:04:08.114805",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 1.0,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:04:08.115829",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2801,
+          "end_position": 2804,
+          "parsed_value": 1.0,
+          "context": "e clear that whether the evidence is\nimportant to >>>one<<< of the parties is a significant factor in whether"
+        },
+        {
+          "text": "three",
+          "start_position": 5611,
+          "end_position": 5616,
+          "parsed_value": 3.0,
+          "context": "use Mr Rehutai-Smith himself had told Police only >>>three<<< months before that he lived\nthere, after being st"
+        },
+        {
+          "text": "one",
+          "start_position": 11422,
+          "end_position": 11425,
+          "parsed_value": 1.0,
+          "context": "ease of obtaining a\nwarrant had the Police sought >>>one<<< given firearms were involved, also then weighed h"
+        },
+        {
+          "text": "four",
+          "start_position": 14793,
+          "end_position": 14797,
+          "parsed_value": 4.0,
+          "context": "otnotes\n1\nArms Act 1983, s 45(1). Maximum penalty >>>four<<< years' imprisonment or $5,000 fine.\n2\nR v Rehutai"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

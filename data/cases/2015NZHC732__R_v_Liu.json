@@ -1,0 +1,966 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Liu",
+    "year": 2015,
+    "citation": "[2015] NZHC 732",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Moore J",
+    "counsel_prosecution": "Kieran Raftery and Fiona Culliney for the Crown; Crown Solicitor, Auckland",
+    "counsel_defence": "Michael Kan and Frank Pereira for the Defendant; Mr Kan, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Hearsay statements of deceased victim and recorded conversations between defendant and victim's brothers",
+    "evidence_categories": [
+      "statement_confession",
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - participant recording",
+        "quote": "Section 21 of NZBORA provides: 'Everyone has the right to be secure against unreasonable search or seizure, whether of a person, property, correspondence or otherwise.'"
+      },
+      {
+        "provision": "s 23",
+        "description": "Right to silence",
+        "quote": "Mr Pereira accepted that because the defendant had not been arrested or detained by the Police at the time Philip obtained the evidence the right under s 23(4) of NZBORA was not triggered."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court found NZBORA did not apply because Philip Chen was not a Police agent; even if he were, no breach occurred"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "For the reasons set out above, I am satisfied that the evidence was not improperly obtained as that expression is used in ss 30(5) and (6).",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "Plainly, the right to silence and the right to consult and instruct a lawyer are significant and important rights. I do, however, accept that the importance of this right is tempered somewhat when the evidence is obtained from a person who was not in Police custody.",
+      "note": "Court acknowledged importance but tempered by lack of custody"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "For the reasons more fully discussed above, the Police's actions could not be characterised as reckless or undertaken in bad faith... There is no basis upon which it can be claimed that the Police were acting in bad faith.",
+      "note": "Court found no bad faith, recklessness or deliberate impropriety"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The quality of the evidence is strong. It was tape recorded. It is also important to assess the value of the evidence to the prosecution's case. When the defendant told the Chen brothers that he was not responsible for the 7:15 pm telephone call, he was simply confirming the explanation he had already provided to the Police in his witness statement of 6 November 2012.",
+      "note": "High quality recorded evidence, though some duplication"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Plainly the crime of murder is very serious.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Causative link between impropriety and evidence",
+        "direction": "favours_exclusion",
+        "quote": "There can be no doubt that the evidence was obtained as a direct result of the Chen brothers' questioning. If that conduct means the evidence was improperly or unfairly obtained then the disputed evidence is inextricably connected to the impropriety. As the Court of Appeal observed in R v Horsfall the relative strength of the causative link is a factor which may be weighed in the s 30(2) balancing exercise. This is a factor which operates in favour of exclusion."
+      },
+      {
+        "description": "Absence of trickery or exploitation of trust",
+        "direction": "favours_admission",
+        "quote": "This is not a case where the defendant was tricked or duped. Neither is it a case where, because of a special relationship of friendship or trust the defendant was lured into a false sense of complacency or misplaced trust. At all times he knew who he was dealing with and, given the brothers' close relationship with Ms Chen, the defendant must have apprehended that anything he said was likely to be conveyed to the Police."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Limited weight given absence of bad faith and nature of relationship",
+      "quote": "Accordingly, I am satisfied that having regard to the nature of the evidence and its importance to the Crown case and, more particularly, the absence of bad faith on the part of the Police, exclusion would amount to a disproportionate response to any impropriety."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Weight is to be given to the seriousness of the crime not because the infringed right is less valuable to a person accused of a serious crime but in recognition of the enhanced public interest in convicting and confining those who have committed serious crimes, particularly if they constitute a danger to public safety.",
+      "note": "Court cited R v Williams on public interest in serious crime prosecution"
+    },
+    "note": "Court conducted full s 30(2)(b) balancing exercise hypothetically, even though it found no impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Adams v R [2012] NZCA 386",
+        "case_name": "Adams v R",
+        "neutral_citation": "[2012] NZCA 386",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "TK v R [2012] NZCA 185",
+        "case_name": "TK v R",
+        "neutral_citation": "[2012] NZCA 185",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, (2010) 24 CRNZ 702",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Barlow (1995) 14 CRNZ 9 (CA)",
+        "case_name": "R v Barlow",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Broyles [1991] 3 SCR 595",
+        "case_name": "R v Broyles",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1991
+      },
+      {
+        "verbatim": "Kumar v R [2014] NZCA 489",
+        "case_name": "Kumar v R",
+        "neutral_citation": "[2014] NZCA 489",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v A [1994] 1 NZLR 429",
+        "case_name": "R v A",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Hamed v R [2012] 2 NZLR 305; (2011) 25 CRNZ 326 (SC)",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Jefferies [1994] 1 NZLR 290 (CA)",
+        "case_name": "R v Jefferies",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Horsfall [2008] NZCA 449, (2008) 24 CRNZ 402",
+        "case_name": "R v Horsfall",
+        "neutral_citation": "[2008] NZCA 449",
+        "court": "NZCA",
+        "year": 2008
+      }
+    ],
+    "precedent_application": "Court applied Barlow test for agency: 'Would the exchange between the accused and the informer have taken place, in the form and manner in which it did take place, but for the intervention of the State or its agent?' Court distinguished Kumar where undercover officers posed as prisoners, finding present case involved natural family inquiry not Police-directed questioning.",
+    "specific_reasoning": "Court found Philip Chen was not a Police agent because: (1) he operated independently on his own initiative; (2) Police did not ask him to orchestrate meetings; (3) Police did not direct his questioning; (4) Police tried to dissuade brothers from meeting defendant; (5) questioning was not elicitory but natural family discussion; (6) Police would have given more detailed instructions if brothers were agents; (7) brothers knew defendant and would naturally discuss sister's disappearance regardless of Police involvement."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Hearsay statements of deceased to brothers and friend",
+        "admissible": true,
+        "reason": "Circumstances relating to statements provide reasonable assurance of reliability under s 18(1)(a) Evidence Act 2006",
+        "quote": "I am satisfied that there are sufficient indicia of reliability to justify admitting the statements. The statements are consistent with the relationships which the witnesses claim to have had with Cissy before her death and I consider that their descriptions of those relationships are accurate. The various statements also form a consistent narrative that corroborates across the different witnesses."
+      },
+      {
+        "evidence_category": "Recorded conversations between defendant and victim's brothers",
+        "admissible": true,
+        "reason": "Not improperly obtained; brothers were not Police agents; no breach of right to silence or unreasonable search",
+        "quote": "I am satisfied that the disputed evidence is admissible. It was not obtained in breach of the defendant's right to be free from unreasonable search and seizure. Neither was it obtained in breach of the defendant's right to silence."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved participant recording by family members of deceased victim who independently questioned defendant about her disappearance. Police had obtained separate surveillance warrant for defendant's home. Brothers brought recording device from China before Police knew of their intention to record. Court emphasized natural family relationship and independent motivation distinguished this from typical Police agent cases.",
+    "reasoning_summary": "Court admitted all challenged evidence. For hearsay statements, court found sufficient reliability under s 18 based on family relationships, consistency across witnesses, and corroboration. For recorded conversations, court found brothers were not Police agents applying Barlow/Broyles test - exchanges would have occurred regardless of Police involvement. Even assuming impropriety, court found exclusion would be disproportionate given: absence of bad faith, high quality of evidence, seriousness of murder charge, and lack of exploitation of trust relationship. Court emphasized defendant knew he was speaking to victim's brothers and would expect information to reach Police."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "s30_2b_balance.effective_credible_justice.quote"
+    ],
+    "reviewer_notes": "Court conducted extensive s 30 analysis hypothetically despite finding no impropriety. The quote for effective_credible_justice is from R v Williams cited by the court rather than court's own words directly invoking that limb of s 30(2)(b). One hearsay statement ('If I die one day...') was left for trial judge to determine admissibility - not included in rulings as not finally determined in this judgment.",
+    "processed_date": "2026-07-30T14:30:56.705119",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.8,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:30:56.705822",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1467,
+          "end_position": 1470,
+          "parsed_value": 2.0,
+          "context": "This judgment deals with\napplications relating to >>>two<<< aspects of the evidence.\n\nR v Liu, [2015] NZHC 73"
+        },
+        {
+          "text": "three",
+          "start_position": 1762,
+          "end_position": 1767,
+          "parsed_value": 3.0,
+          "context": "mit various hearsay statements made\nby Ms Chen to >>>three<<< witnesses. The challenged statements were made by"
+        },
+        {
+          "text": "two",
+          "start_position": 1833,
+          "end_position": 1836,
+          "parsed_value": 2.0,
+          "context": "challenged statements were made by Ms Chen to her\n>>>two<<< brothers and a friend, Ms Yen Chin. The defence o"
+        },
+        {
+          "text": "three",
+          "start_position": 3640,
+          "end_position": 3645,
+          "parsed_value": 3.0,
+          "context": "]\nThey lived together in Tetrarch Place for about >>>three<<< years. It was a regular practice of theirs to wal"
+        },
+        {
+          "text": "two",
+          "start_position": 4112,
+          "end_position": 4115,
+          "parsed_value": 2.0,
+          "context": "though Ms Chen had lived in New Zealand for about >>>two<<< decades she maintained relatively close,\nalbeit i"
+        },
+        {
+          "text": "three",
+          "start_position": 4298,
+          "end_position": 4303,
+          "parsed_value": 3.0,
+          "context": "8 or 9 leaving\nher widower father to bring up the >>>three<<< children: Ms Chen and her two brothers. Ms Chen w"
+        },
+        {
+          "text": "two",
+          "start_position": 4330,
+          "end_position": 4333,
+          "parsed_value": 2.0,
+          "context": "r to bring up the three children: Ms Chen and her >>>two<<< brothers. Ms Chen was the\nmiddle child of the thr"
+        },
+        {
+          "text": "three",
+          "start_position": 4380,
+          "end_position": 4385,
+          "parsed_value": 3.0,
+          "context": "two brothers. Ms Chen was the\nmiddle child of the >>>three<<<, all of whom were close in age. The family lived "
+        },
+        {
+          "text": "two",
+          "start_position": 5158,
+          "end_position": 5161,
+          "parsed_value": 2.0,
+          "context": " Chen's younger brother, Peter, who described the >>>two<<< as being very\nclose. He said his sister called hi"
+        },
+        {
+          "text": "three",
+          "start_position": 7919,
+          "end_position": 7924,
+          "parsed_value": 3.0,
+          "context": "r\nover this time.\n[16]\nOn Friday 2 November 2012, >>>three<<< days before Ms Chen's disappearance, Peter receiv"
+        },
+        {
+          "text": "Two",
+          "start_position": 8157,
+          "end_position": 8160,
+          "parsed_value": 2.0,
+          "context": "enting in this way, he thought little of it.\n[17]\n>>>Two<<< days later, on 4 November 2012, he received anoth"
+        },
+        {
+          "text": "two",
+          "start_position": 8610,
+          "end_position": 8613,
+          "parsed_value": 2.0,
+          "context": "st\nbeneficiary, Philip as the second and Philip's >>>two<<< sons, as third. According to Peter, she did not e"
+        },
+        {
+          "text": "four",
+          "start_position": 9027,
+          "end_position": 9031,
+          "parsed_value": 4.0,
+          "context": "\nMs Chen asked her brother to send details of the >>>four<<< potential beneficiaries and indicated there was\ns"
+        },
+        {
+          "text": "two",
+          "start_position": 9430,
+          "end_position": 9433,
+          "parsed_value": 2.0,
+          "context": "ly later in this judgment. According to Cindy the\n>>>two<<< had known each other for a long time and were clo"
+        },
+        {
+          "text": "one",
+          "start_position": 11123,
+          "end_position": 11126,
+          "parsed_value": 1.0,
+          "context": "r\npart. In response, Ms Chen commented:\n“If I die >>>one<<< day, quickly ring the police, he's (Jack's) the o"
+        },
+        {
+          "text": "one",
+          "start_position": 11175,
+          "end_position": 11178,
+          "parsed_value": 1.0,
+          "context": "e day, quickly ring the police, he's (Jack's) the >>>one<<< who kill me.”\n[23]\nCindy described the conversati"
+        },
+        {
+          "text": "one",
+          "start_position": 12586,
+          "end_position": 12589,
+          "parsed_value": 1.0,
+          "context": "He only noticed Ms Chen\nhad not arrived home when >>>one<<< of her friends telephoned and asked to speak to h"
+        },
+        {
+          "text": "Twenty",
+          "start_position": 13072,
+          "end_position": 13078,
+          "parsed_value": 20.0,
+          "context": "nnecessarily\nalarm them at that early stage.\n[29]\n>>>Twenty<<< three minutes after he spoke to the friend he tel"
+        },
+        {
+          "text": "three",
+          "start_position": 13079,
+          "end_position": 13084,
+          "parsed_value": 3.0,
+          "context": "arily\nalarm them at that early stage.\n[29]\nTwenty >>>three<<< minutes after he spoke to the friend he telephone"
+        },
+        {
+          "text": "three",
+          "start_position": 16108,
+          "end_position": 16113,
+          "parsed_value": 3.0,
+          "context": " to Ms Chen contained in the formal statements of >>>three<<< witnesses\nwhich lie at the heart of Mr Kan's conc"
+        },
+        {
+          "text": "One",
+          "start_position": 21095,
+          "end_position": 21098,
+          "parsed_value": 1.0,
+          "context": "ances, hearsay evidence is not admissible. 6\n[50]\n>>>One<<< exception to the hearsay rule is where the person"
+        },
+        {
+          "text": "four",
+          "start_position": 34167,
+          "end_position": 34171,
+          "parsed_value": 4.0,
+          "context": "act that Philip visited his sister in New\nZealand >>>four<<< times. All three siblings were close in age. They"
+        },
+        {
+          "text": "three",
+          "start_position": 34183,
+          "end_position": 34188,
+          "parsed_value": 3.0,
+          "context": "visited his sister in New\nZealand four times. All >>>three<<< siblings were close in age. They were brought up "
+        },
+        {
+          "text": "one",
+          "start_position": 39939,
+          "end_position": 39942,
+          "parsed_value": 1.0,
+          "context": "ntirely consistent with the sort of communication >>>one<<< might expect\nbetween close siblings who live in d"
+        },
+        {
+          "text": "one",
+          "start_position": 41438,
+          "end_position": 41441,
+          "parsed_value": 1.0,
+          "context": "telling her not to sell it as the first house was >>>one<<< hundred per cent\nowned by her and no-one could ta"
+        },
+        {
+          "text": "hundred",
+          "start_position": 41442,
+          "end_position": 41449,
+          "parsed_value": 100.0,
+          "context": "ing her not to sell it as the first house was one >>>hundred<<< per cent\nowned by her and no-one could take it aw"
+        },
+        {
+          "text": "one",
+          "start_position": 41479,
+          "end_position": 41482,
+          "parsed_value": 1.0,
+          "context": "ouse was one hundred per cent\nowned by her and no->>>one<<< could take it away from her.\nI still have the pho"
+        },
+        {
+          "text": "fifty",
+          "start_position": 42590,
+          "end_position": 42595,
+          "parsed_value": 50.0,
+          "context": " property was paid by Cissy.\nJack only had around >>>fifty<<< or sixty thousand dollars to invest.\nI can not sa"
+        },
+        {
+          "text": "sixty",
+          "start_position": 42599,
+          "end_position": 42604,
+          "parsed_value": 60.0,
+          "context": " was paid by Cissy.\nJack only had around fifty or >>>sixty<<< thousand dollars to invest.\nI can not say whether"
+        },
+        {
+          "text": "thousand",
+          "start_position": 42605,
+          "end_position": 42613,
+          "parsed_value": 1000.0,
+          "context": "aid by Cissy.\nJack only had around fifty or sixty >>>thousand<<< dollars to invest.\nI can not say whether the fift"
+        },
+        {
+          "text": "fifty",
+          "start_position": 42659,
+          "end_position": 42664,
+          "parsed_value": 50.0,
+          "context": "sand dollars to invest.\nI can not say whether the >>>fifty<<< or sixty thousand was invested in the St Lukes\npr"
+        },
+        {
+          "text": "sixty",
+          "start_position": 42668,
+          "end_position": 42673,
+          "parsed_value": 60.0,
+          "context": "ars to invest.\nI can not say whether the fifty or >>>sixty<<< thousand was invested in the St Lukes\nproperty or"
+        },
+        {
+          "text": "thousand",
+          "start_position": 42674,
+          "end_position": 42682,
+          "parsed_value": 1000.0,
+          "context": " invest.\nI can not say whether the fifty or sixty >>>thousand<<< was invested in the St Lukes\nproperty or the seco"
+        },
+        {
+          "text": "three",
+          "start_position": 54974,
+          "end_position": 54979,
+          "parsed_value": 3.0,
+          "context": "ace when we stayed at their house for\na week.\nAll >>>three<<< of us had bad impressions of Jack and the way he "
+        },
+        {
+          "text": "two",
+          "start_position": 55877,
+          "end_position": 55880,
+          "parsed_value": 2.0,
+          "context": "ed me, my father, my brother and\neven my wife and >>>two<<< sons to return for visits.\nOver the next few mont"
+        },
+        {
+          "text": "two",
+          "start_position": 58363,
+          "end_position": 58366,
+          "parsed_value": 2.0,
+          "context": "to copy his identification along with mine and\nmy >>>two<<< sons for making a will.\nOn Monday the 5 th Novemb"
+        },
+        {
+          "text": "two",
+          "start_position": 58939,
+          "end_position": 58942,
+          "parsed_value": 2.0,
+          "context": "his judgment.\n(p)\nPage 18\n“In Mandarin ‘will’ has >>>two<<< meanings, one is an actual legal document and the"
+        },
+        {
+          "text": "one",
+          "start_position": 58953,
+          "end_position": 58956,
+          "parsed_value": 1.0,
+          "context": "(p)\nPage 18\n“In Mandarin ‘will’ has two meanings, >>>one<<< is an actual legal document and the\nother is like"
+        },
+        {
+          "text": "two",
+          "start_position": 59432,
+          "end_position": 59435,
+          "parsed_value": 2.0,
+          "context": "r explaining that\nin Mandarin the word “will” has >>>two<<< meanings. Mr Kan's objection is\nthat Philip is no"
+        },
+        {
+          "text": "seven",
+          "start_position": 64617,
+          "end_position": 64622,
+          "parsed_value": 7.0,
+          "context": " assets.”\n(i)\nThe evidence contained in the first >>>seven<<< paragraphs of this passage is not\nhearsay. Those "
+        },
+        {
+          "text": "one",
+          "start_position": 65149,
+          "end_position": 65152,
+          "parsed_value": 1.0,
+          "context": "entirely consistent with the sort of\nconversation >>>one<<< might reasonably expect between two brothers and "
+        },
+        {
+          "text": "two",
+          "start_position": 65185,
+          "end_position": 65188,
+          "parsed_value": 2.0,
+          "context": "\nconversation one might reasonably expect between >>>two<<< brothers and their\nsister. Furthermore, it is fac"
+        },
+        {
+          "text": "two",
+          "start_position": 65967,
+          "end_position": 65970,
+          "parsed_value": 2.0,
+          "context": " share this\nview.”\nWith the exception of the last >>>two<<< lines which Mr Raftery undertook the Crown would\n"
+        },
+        {
+          "text": "two",
+          "start_position": 67069,
+          "end_position": 67072,
+          "parsed_value": 2.0,
+          "context": "econd beneficiary.\nShe then told me that Philip's >>>two<<< sons, Jacky and Jackson will be the third\nbenefic"
+        },
+        {
+          "text": "two",
+          "start_position": 69778,
+          "end_position": 69781,
+          "parsed_value": 2.0,
+          "context": "hat after she left the travel company in 1997 the >>>two<<< maintained contact, describing it in these\nterms:"
+        },
+        {
+          "text": "two",
+          "start_position": 69878,
+          "end_position": 69881,
+          "parsed_value": 2.0,
+          "context": "ms:\n“Sometimes we talk once a month or once every >>>two<<< weeks.”\n[98]\nShe said that Ms Chen told her every"
+        },
+        {
+          "text": "one",
+          "start_position": 71311,
+          "end_position": 71314,
+          "parsed_value": 1.0,
+          "context": " serious falling out in 2012 and did not speak to >>>one<<< another for some months.\nAnother feature supporti"
+        },
+        {
+          "text": "one",
+          "start_position": 71502,
+          "end_position": 71505,
+          "parsed_value": 1.0,
+          "context": "e which can be drawn from the fact that Cindy was >>>one<<< of the last people who the defendant\ntold about M"
+        },
+        {
+          "text": "two",
+          "start_position": 71803,
+          "end_position": 71806,
+          "parsed_value": 2.0,
+          "context": "evidence that there was a falling out between the >>>two<<< for about\nthree months. But they reconciled and, "
+        },
+        {
+          "text": "three",
+          "start_position": 71817,
+          "end_position": 71822,
+          "parsed_value": 3.0,
+          "context": "there was a falling out between the two for about\n>>>three<<< months. But they reconciled and, according to Can"
+        },
+        {
+          "text": "five",
+          "start_position": 75077,
+          "end_position": 75081,
+          "parsed_value": 5.0,
+          "context": "nd when Jack's son or relatives were there.\nAbout >>>five<<< to six years ago I went away with my husband, [ch"
+        },
+        {
+          "text": "six",
+          "start_position": 75085,
+          "end_position": 75088,
+          "parsed_value": 6.0,
+          "context": "Jack's son or relatives were there.\nAbout five to >>>six<<< years ago I went away with my husband, [children]"
+        },
+        {
+          "text": "four",
+          "start_position": 75172,
+          "end_position": 75176,
+          "parsed_value": 4.0,
+          "context": "band, [children] and Jack\nand Cissy.\nWe went on a >>>four<<< day trip.\nCissy and Jack didn't want to spend mon"
+        },
+        {
+          "text": "four",
+          "start_position": 77962,
+          "end_position": 77966,
+          "parsed_value": 4.0,
+          "context": "uld be admitted.\n(e)\nPage 6\n“Fong [Candy] told me >>>four<<< months ago that Cissy had a family dinner about s"
+        },
+        {
+          "text": "six",
+          "start_position": 78015,
+          "end_position": 78018,
+          "parsed_value": 6.0,
+          "context": "r months ago that Cissy had a family dinner about >>>six<<<\nmonths ago with her brothers who were visiting fr"
+        },
+        {
+          "text": "one",
+          "start_position": 78931,
+          "end_position": 78934,
+          "parsed_value": 1.0,
+          "context": "she wanted to sign\nthe will because when she dies >>>one<<< day, she didn't want her money to go to Jack\nand "
+        },
+        {
+          "text": "two",
+          "start_position": 79473,
+          "end_position": 79476,
+          "parsed_value": 2.0,
+          "context": "t is\nyour own family.\nGood to do that.\nI gave her >>>two<<< examples.\nI said you never know what will happen."
+        },
+        {
+          "text": "one",
+          "start_position": 79530,
+          "end_position": 79533,
+          "parsed_value": 1.0,
+          "context": "mples.\nI said you never know what will happen.\nIf >>>one<<< day you die suddenly, you can put everything to y"
+        },
+        {
+          "text": "one",
+          "start_position": 79626,
+          "end_position": 79629,
+          "parsed_value": 1.0,
+          "context": "ng to your brother if you have\na will.\nThe second >>>one<<< was if you are having dinner and he put something"
+        },
+        {
+          "text": "one",
+          "start_position": 79735,
+          "end_position": 79738,
+          "parsed_value": 1.0,
+          "context": "od, then\nwhat happen? Cissy said, ‘Cindy if I die >>>one<<< day, quickly ring the police, he's\n[Jack's] the o"
+        },
+        {
+          "text": "one",
+          "start_position": 79787,
+          "end_position": 79790,
+          "parsed_value": 1.0,
+          "context": "e day, quickly ring the police, he's\n[Jack's] the >>>one<<< who kill me.’\nI was very surprised and I ask her,"
+        },
+        {
+          "text": "three",
+          "start_position": 82266,
+          "end_position": 82271,
+          "parsed_value": 3.0,
+          "context": "Cindy made to the Police on 8 November 2012, just >>>three<<< days later.\n(iii)\nThe position with regard to Ms "
+        },
+        {
+          "text": "one",
+          "start_position": 82359,
+          "end_position": 82362,
+          "parsed_value": 1.0,
+          "context": "egard to Ms Chen's comment that if she was to die\n>>>one<<< day Cindy should quickly call the Police because "
+        },
+        {
+          "text": "one",
+          "start_position": 82430,
+          "end_position": 82433,
+          "parsed_value": 1.0,
+          "context": "quickly call the Police because Jack would be the\n>>>one<<< who had killed her is more vexed. In short I do n"
+        },
+        {
+          "text": "one",
+          "start_position": 84536,
+          "end_position": 84539,
+          "parsed_value": 1.0,
+          "context": "he comment made by Ms\nChen that if she was to die >>>one<<< day Cindy should quickly call the Police\nbecause "
+        },
+        {
+          "text": "one",
+          "start_position": 84607,
+          "end_position": 84610,
+          "parsed_value": 1.0,
+          "context": "quickly call the Police\nbecause Jack would be the >>>one<<< who had killed her demonstrates the\nlevel of dish"
+        },
+        {
+          "text": "one",
+          "start_position": 85963,
+          "end_position": 85966,
+          "parsed_value": 1.0,
+          "context": "rmally, I don't think they walk so long, normally >>>one<<< hour walk.\nWhat people go for a walk alone for tw"
+        },
+        {
+          "text": "two",
+          "start_position": 86014,
+          "end_position": 86017,
+          "parsed_value": 2.0,
+          "context": "ne hour walk.\nWhat people go for a walk alone for >>>two<<< hours?\nToo long.”\nMr Raftery undertook that the C"
+        },
+        {
+          "text": "one",
+          "start_position": 87016,
+          "end_position": 87019,
+          "parsed_value": 1.0,
+          "context": "will.\nI am Cissy's best friend and I was the last >>>one<<< that Jack called to tell Cissy is\nmissing.\nEveryo"
+        },
+        {
+          "text": "one",
+          "start_position": 88248,
+          "end_position": 88251,
+          "parsed_value": 1.0,
+          "context": "liability on this application is a relatively low >>>one<<<. It is not my\nrole to determine what weight shoul"
+        },
+        {
+          "text": "one",
+          "start_position": 95441,
+          "end_position": 95444,
+          "parsed_value": 1.0,
+          "context": "on the morning she disappeared, namely:\n“If I die >>>one<<< day, quickly ring the police, he's [Jack's] the o"
+        },
+        {
+          "text": "one",
+          "start_position": 95493,
+          "end_position": 95496,
+          "parsed_value": 1.0,
+          "context": "e day, quickly ring the police, he's [Jack's] the >>>one<<< who kill me.”\n[124]\nNaturally, this disclosure el"
+        },
+        {
+          "text": "two",
+          "start_position": 96936,
+          "end_position": 96939,
+          "parsed_value": 2.0,
+          "context": "ly interviewed by the Police.\n[128]\nOver the next >>>two<<< days, both brothers were interviewed. Neither men"
+        },
+        {
+          "text": "One",
+          "start_position": 99438,
+          "end_position": 99441,
+          "parsed_value": 1.0,
+          "context": "at he\ncould to get his sister's body back.”\n[133]\n>>>One<<< of the matters the brothers said they wished to r"
+        },
+        {
+          "text": "three",
+          "start_position": 100733,
+          "end_position": 100738,
+          "parsed_value": 3.0,
+          "context": " brothers and the\ndefendant was wide ranging. The >>>three<<< men discussed what might have happened to Ms Chen"
+        },
+        {
+          "text": "seven",
+          "start_position": 101514,
+          "end_position": 101519,
+          "parsed_value": 7.0,
+          "context": "that … why Cissy … on 5 th of November,\nat around >>>seven<<< fifteen in the evening your local time … in the e"
+        },
+        {
+          "text": "fifteen",
+          "start_position": 101520,
+          "end_position": 101527,
+          "parsed_value": 15.0,
+          "context": " why Cissy … on 5 th of November,\nat around seven >>>fifteen<<< in the evening your local time … in the evening …"
+        },
+        {
+          "text": "seven",
+          "start_position": 101578,
+          "end_position": 101583,
+          "parsed_value": 7.0,
+          "context": "in the evening your local time … in the evening … >>>seven<<<\nfifteen … rang my mobile.\nJack:\nThat's odd.\nPhili"
+        },
+        {
+          "text": "fifteen",
+          "start_position": 101584,
+          "end_position": 101591,
+          "parsed_value": 15.0,
+          "context": " evening your local time … in the evening … seven\n>>>fifteen<<< … rang my mobile.\nJack:\nThat's odd.\nPhilip: But w"
+        },
+        {
+          "text": "two",
+          "start_position": 102241,
+          "end_position": 102244,
+          "parsed_value": 2.0,
+          "context": " gave you my number when you asked me. Usually we >>>two<<<\nhardly communicate.\nJack:\nThat's right.\nPhilip: U"
+        },
+        {
+          "text": "one",
+          "start_position": 102642,
+          "end_position": 102645,
+          "parsed_value": 1.0,
+          "context": "im a recording device from\nChina. It was the same >>>one<<< he had used to record the earlier telephone conve"
+        },
+        {
+          "text": "seven",
+          "start_position": 104464,
+          "end_position": 104469,
+          "parsed_value": 7.0,
+          "context": "date was described by Philip as the fourth of the >>>seven<<< day cycles after 5 November\n2012. 35 Prayers, fru"
+        },
+        {
+          "text": "One",
+          "start_position": 105005,
+          "end_position": 105008,
+          "parsed_value": 1.0,
+          "context": "sure, the better. You've done a great job so far. >>>One<<< more week of pressure\nmay be enough for Jack to g"
+        },
+        {
+          "text": "two",
+          "start_position": 105888,
+          "end_position": 105891,
+          "parsed_value": 2.0,
+          "context": "or that reason, it might be worthwhile having\nthe >>>two<<< brothers remain in New Zealand. The brothers exte"
+        },
+        {
+          "text": "two",
+          "start_position": 108894,
+          "end_position": 108897,
+          "parsed_value": 2.0,
+          "context": "at case, Mr Barlow was charged with the murder of >>>two<<< businessmen. The case against\nhim was largely cir"
+        },
+        {
+          "text": "two",
+          "start_position": 108975,
+          "end_position": 108978,
+          "parsed_value": 2.0,
+          "context": "st\nhim was largely circumstantial but he had made >>>two<<< different statements to the Police and was later\n"
+        },
+        {
+          "text": "two",
+          "start_position": 113050,
+          "end_position": 113053,
+          "parsed_value": 2.0,
+          "context": "\nvarious members of the Police over approximately >>>two<<< months, the amount of material supplied to the\nPo"
+        },
+        {
+          "text": "one",
+          "start_position": 115472,
+          "end_position": 115475,
+          "parsed_value": 1.0,
+          "context": "he fact that the brothers were in the country for\n>>>one<<< more week. Irrespective of the plausibility of th"
+        },
+        {
+          "text": "two",
+          "start_position": 116378,
+          "end_position": 116381,
+          "parsed_value": 2.0,
+          "context": "ions, Mr Kan provided, by consent, transcripts\nof >>>two<<< conversations which took place on 21 November 201"
+        },
+        {
+          "text": "One",
+          "start_position": 116434,
+          "end_position": 116437,
+          "parsed_value": 1.0,
+          "context": "nversations which took place on 21 November 2012. >>>One<<< is a conversation\nbetween the two brothers which,"
+        },
+        {
+          "text": "two",
+          "start_position": 116468,
+          "end_position": 116471,
+          "parsed_value": 2.0,
+          "context": " November 2012. One is a conversation\nbetween the >>>two<<< brothers which, from its contents, must have take"
+        },
+        {
+          "text": "one",
+          "start_position": 122358,
+          "end_position": 122361,
+          "parsed_value": 1.0,
+          "context": ", viewed in their entirety, reflect\nthe qualities >>>one<<< might expect in the circumstances; that is of con"
+        },
+        {
+          "text": "two",
+          "start_position": 123487,
+          "end_position": 123490,
+          "parsed_value": 2.0,
+          "context": " 40 Mr Kumar was in custody and was questioned by >>>two<<< undercover Police officers posing\nas prisoners. T"
+        },
+        {
+          "text": "two",
+          "start_position": 125720,
+          "end_position": 125723,
+          "parsed_value": 2.0,
+          "context": "Blanchard J in Hamed v R, this inquiry requires a >>>two<<< step process namely: 43\n(a)\nWas what occurred a s"
+        },
+        {
+          "text": "one",
+          "start_position": 129778,
+          "end_position": 129781,
+          "parsed_value": 1.0,
+          "context": " unreasonable. It is\nthis framework for balancing >>>one<<< set of values and interests against another which"
+        },
+        {
+          "text": "two",
+          "start_position": 133758,
+          "end_position": 133761,
+          "parsed_value": 2.0,
+          "context": "This conclusion is reinforced by reference to the >>>two<<< rationales commonly identified as forming the\nbas"
+        },
+        {
+          "text": "two",
+          "start_position": 134256,
+          "end_position": 134259,
+          "parsed_value": 2.0,
+          "context": "terviewer. The second\nprinciple, the older of the >>>two<<<, emphasises the need for care when examining admi"
+        },
+        {
+          "text": "seven",
+          "start_position": 143140,
+          "end_position": 143145,
+          "parsed_value": 7.0,
+          "context": "of inquiry.\n34\nOfferings and prayers are given in >>>seven<<< day cycles from the date of death. 19 November 20"
+        },
+        {
+          "text": "seven",
+          "start_position": 143256,
+          "end_position": 143261,
+          "parsed_value": 7.0,
+          "context": "days\nafter Ms Chen's disappearance.\n35\nThe fourth >>>seven<<< day cycle after 5 November 2012 actually fell on "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

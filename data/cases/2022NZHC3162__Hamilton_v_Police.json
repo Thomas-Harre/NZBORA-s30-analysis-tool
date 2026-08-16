@@ -1,0 +1,349 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Hamilton v Police",
+    "year": 2022,
+    "citation": "[2022] NZHC 3162",
+    "court": "NZHC",
+    "court_location": "Nelson",
+    "judge_name": "McQueen J",
+    "counsel_prosecution": "J Webber; Crown Solicitor, Nelson",
+    "counsel_defence": "M J Vesty"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of an offensive weapon, unlawful possession of a firearm, and unlawful possession of ammunition",
+    "offence_categories": [
+      "firearms",
+      "violence"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal from District Court pre-trial ruling; High Court reversed and excluded evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical items seized during warrantless vehicle search: 30 cm knife, .223 calibre hunting rifle, .223 calibre magazine and 120 rounds of .223 calibre ammunition, and 100 rounds of 9 mm ammunition",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 18(1)",
+        "description": "Freedom of movement",
+        "quote": "The unlawful stopping amounted to a breach of the rights affirmed by ss 18 and 22 of the NZBORA to freedom of movement and not be arbitrarily arrested or detained."
+      },
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure",
+        "quote": "In addition, while the illegality was antecedent to an otherwise lawful search, the right to be secure against unreasonable search and seizure affirmed by s 21 was nevertheless infringed"
+      },
+      {
+        "provision": "s 22",
+        "description": "Right not to be arbitrarily detained",
+        "quote": "The unlawful stopping amounted to a breach of the rights affirmed by ss 18 and 22 of the NZBORA to freedom of movement and not be arbitrarily arrested or detained."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "I consider there has been a serious breach of the rights as affirmed under ss 18, 21 and 22 of NZBORA."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I accept that once the cannabis was smelt by the Constable there was a proper and reasonable basis to search the car pursuant to s 20 of the SSA. Nevertheless, I consider the evidence was improperly obtained given the unlawful stopping of Mr Hamilton's vehicle.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "I consider there has been a serious breach of the rights as affirmed under ss 18, 21 and 22 of NZBORA.",
+      "note": "High Court adopted reasoning from Carr v Police and found serious breach, contrasting with District Court which found intrusion relatively minor"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_exclusion",
+      "quote": "In any case, I consider the impropriety to be serious, at best reckless and at worst deliberate.",
+      "note": "High Court found impropriety more serious than District Court, which had characterized it as reckless. High Court noted it was likely a targeted stop of Mr Hamilton and that the Constable lied about the purpose of the stop."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As I have noted, the evidence is central to the Police case. Without it, the Police case will fail.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I consider the Judge was correct to conclude that this offending was in fact serious. As the Police submits, the Judge specifically considered the circumstances in which Mr Hamilton was in possession of the firearm, namely that the weapon, gun and ammunition were being carried in a motor vehicle in close proximity to each other, that at least two members travelling in the car (including Mr Hamilton) had gang associations, that it was night-time, and the ammunition was available making the firearm ready to use. While these circumstances are concerning and there is no excuse for the offending, I observe nonetheless that the offending is not at the most serious end of unlawful possession of firearms.",
+      "note": "Court found offending serious but not at the most serious end"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "No other investigatory technique was available to the officers.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There is no available alternative remedy.",
+      "remedy_identified": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no danger or immediate urgency in terms of the safety of another person.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no danger or immediate urgency in terms of the safety of another person.",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious impropriety that outweighed seriousness of offending",
+      "quote": "While the offending is serious, so were the impropriety and the rights breached by the unlawful stopping of Mr Hamilton's vehicle."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "I consider that allowing such evidence to be admissible undermines the credibility and integrity of the Police process and the justice system as a whole. It would, in my view, send the wrong message to the community about the commitment of the Courts to protecting the rights guaranteed by the NZBORA."
+    },
+    "note": "High Court explicitly balanced the seriousness of offending against the impropriety and rights breached, concluding that exclusion was proportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Carr v Police [2021] NZHC 2208",
+        "case_name": "Carr v Police",
+        "neutral_citation": "[2021] NZHC 2208",
+        "court": "NZHC",
+        "year": 2021
+      },
+      {
+        "verbatim": "Gardner v Police [2022] NZHC 1258",
+        "case_name": "Gardner v Police",
+        "neutral_citation": "[2022] NZHC 1258",
+        "court": "NZHC",
+        "year": 2022
+      },
+      {
+        "verbatim": "Practice Note—R v Leonard [2007] NZCA 452, [2008] 2 NZLR 218",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73, [2018] 2 NZLR 1",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, [2010] 3 NZLR 734",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Austin, Nichols & Co Inc v Stichting Lodestar [2007] NZSC 103, [2008] NZLR 141",
+        "case_name": "Austin, Nichols & Co Inc v Stichting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court adopted reasoning from Carr v Police regarding the seriousness of rights breaches arising from unlawful vehicle stops. Court applied Gardner v Police framework requiring factual assessment of seriousness of firearms offending rather than treating it as inherently serious.",
+    "specific_reasoning": "The Court found Carr v Police particularly informative, adopting Whata J's comments that unlawful stopping breaches ss 18, 21 and 22 NZBORA and that the critical breach is the unlawful stopping itself. The Court applied Gardner v Police to assess whether firearms offending was serious, requiring consideration of type and nature of firearm, circumstances of possession, and reasons for possession."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical items seized during vehicle search (knife, rifle, ammunition)",
+        "admissible": false,
+        "reason": "Evidence improperly obtained through unlawful vehicle stop; exclusion proportionate to impropriety given serious rights breaches and serious nature of impropriety",
+        "quote": "I consider that exclusion of the evidence of the search is proportionate to the nature of the impropriety, taking into account the need for an effective and credible system of justice."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved significant inconsistencies and implausibilities in police evidence about the reason for the vehicle stop. Police initially claimed it was a random stop, then claimed it was to execute a warrant (which turned out not to exist), and the Constable lied to the defendant about the reason for the stop. High Court found it more likely the stop was a targeted stop of the defendant based on his gang membership. Court addressed the appropriate standard of proof for assessing police impropriety in the s 30 balancing exercise, rejecting the need for proof beyond reasonable doubt.",
+    "reasoning_summary": "High Court reversed District Court ruling, finding the impropriety more serious than the lower court had assessed. While both courts found the vehicle stop unlawful and the offending serious, the High Court gave greater weight to the seriousness of the rights breaches (ss 18, 21, 22 NZBORA) and the nature of the impropriety (at best reckless, at worst deliberate, compounded by police lying about the reason for the stop). The Court concluded that admitting the evidence would undermine the credibility and integrity of the justice system and send the wrong message about the Courts' commitment to protecting NZBORA rights."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed reasoning on all key factors. High Court explicitly addressed and disagreed with District Court's assessment of several s 30(3) factors. The Court's discussion of the appropriate standard of proof for assessing police impropriety in the balancing exercise is noteworthy.",
+    "processed_date": "2026-07-30T19:16:51.303746",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:16:51.304851",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1699,
+          "end_position": 1702,
+          "parsed_value": 2.0,
+          "context": "ters.\n2\nBackground\n[3]\nThe search was executed by >>>two<<< police officers, Sergeant Kane and Constable McFa"
+        },
+        {
+          "text": "one",
+          "start_position": 5106,
+          "end_position": 5109,
+          "parsed_value": 1.0,
+          "context": "onstable thought he had recognised the vehicle as >>>one<<< driven by a person\nhe believed had an active warr"
+        },
+        {
+          "text": "one",
+          "start_position": 5217,
+          "end_position": 5220,
+          "parsed_value": 1.0,
+          "context": "rrest, but did not recognise that the vehicle was\n>>>one<<< he had stopped with Mr Hamilton driving only 11 d"
+        },
+        {
+          "text": "one",
+          "start_position": 7744,
+          "end_position": 7747,
+          "parsed_value": 1.0,
+          "context": " about his suspicions that the vehicle may be the >>>one<<< he had earlier\nseen that he linked with the perso"
+        },
+        {
+          "text": "one",
+          "start_position": 8812,
+          "end_position": 8815,
+          "parsed_value": 1.0,
+          "context": "ave a\nsuspicion that he recognised the vehicle as >>>one<<< Mr Hamilton was driving 11 days earlier and\nthat "
+        },
+        {
+          "text": "two",
+          "start_position": 9205,
+          "end_position": 9208,
+          "parsed_value": 2.0,
+          "context": "positioned in the car in the presence of at least >>>two<<<\npeople with known associations with a gang, at ni"
+        },
+        {
+          "text": "three",
+          "start_position": 10431,
+          "end_position": 10436,
+          "parsed_value": 3.0,
+          "context": "ppropriate. 20\nAppeal\n[17]\nThe appellant contests >>>three<<< aspects of the balancing test, being the Judge's "
+        },
+        {
+          "text": "three",
+          "start_position": 11629,
+          "end_position": 11634,
+          "parsed_value": 3.0,
+          "context": "dge's\nassessment is contested only in relation to >>>three<<< of the factors. However, given this is a general "
+        },
+        {
+          "text": "two",
+          "start_position": 15399,
+          "end_position": 15402,
+          "parsed_value": 2.0,
+          "context": "the Constable had relied on; it\nhad been executed >>>two<<< weeks prior. It is submitted that this was a basi"
+        },
+        {
+          "text": "one",
+          "start_position": 15949,
+          "end_position": 15952,
+          "parsed_value": 1.0,
+          "context": "submission relies entirely on the Court accepting >>>one<<< of the\nofficers recognised him or the vehicle he "
+        },
+        {
+          "text": "one",
+          "start_position": 16854,
+          "end_position": 16857,
+          "parsed_value": 1.0,
+          "context": "ilton.\nMr Hamilton had been spotted driving it on >>>one<<< previous occasion. It was advanced by the Police "
+        },
+        {
+          "text": "two",
+          "start_position": 17659,
+          "end_position": 17662,
+          "parsed_value": 2.0,
+          "context": " who the driver may be. 24\nAccordingly, there are >>>two<<< possible explanations:\n\nHamilton v Police, [2022]"
+        },
+        {
+          "text": "one",
+          "start_position": 17967,
+          "end_position": 17970,
+          "parsed_value": 1.0,
+          "context": "ver was Mr Hamilton and recognised the vehicle\nas >>>one<<< he had stopped 11 days earlier.”\n[30]\nIt becomes "
+        },
+        {
+          "text": "three",
+          "start_position": 22857,
+          "end_position": 22862,
+          "parsed_value": 3.0,
+          "context": "al to treat the rifle, magazine and ammunition as >>>three<<< separate\ncomponents that decrease the seriousness"
+        },
+        {
+          "text": "two",
+          "start_position": 23673,
+          "end_position": 23676,
+          "parsed_value": 2.0,
+          "context": "e in close\nproximity to each other, that at least >>>two<<< members travelling in the car (including Mr Hamil"
+        },
+        {
+          "text": "three",
+          "start_position": 25783,
+          "end_position": 25788,
+          "parsed_value": 3.0,
+          "context": "\n1\nCrimes Act 1961, s 202A(4)(a); maximum penalty >>>three<<< years' imprisonment.\n2\nArms Act 1983, s 45(1); ma"
+        },
+        {
+          "text": "four",
+          "start_position": 25852,
+          "end_position": 25856,
+          "parsed_value": 4.0,
+          "context": "onment.\n2\nArms Act 1983, s 45(1); maximum penalty >>>four<<< years' imprisonment.\n3\nSection 51; maximum penalt"
+        },
+        {
+          "text": "three",
+          "start_position": 25908,
+          "end_position": 25913,
+          "parsed_value": 3.0,
+          "context": "ears' imprisonment.\n3\nSection 51; maximum penalty >>>three<<< years' imprisonment.\n4\nPolice v Hamilton [2022] N"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

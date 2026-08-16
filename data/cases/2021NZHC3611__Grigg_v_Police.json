@@ -1,0 +1,299 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Grigg v Police",
+    "year": 2021,
+    "citation": "[2021] NZHC 3611",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Isac J",
+    "counsel_prosecution": "A McCluskey (Luke Cunningham Clere, Wellington)",
+    "counsel_defence": "B Dawson (Saint Ivo Chambers, Wellington)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of methamphetamine and possession of utensils for the consumption of methamphetamine",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court pre-trial ruling on admissibility; High Court found unlawful detention but upheld admission of evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence from warrantless search: 0.2 grams of methamphetamine and a methamphetamine pipe",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23",
+        "description": "Right to be free from arbitrary detention",
+        "quote": "I have found that Mr Grigg was arbitrarily detained but that the evidence should not be excluded under s 30 of the Evidence Act."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Unlawful and arbitrary detention between completion of breath test and commencement of warrantless search"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I therefore find there was an unlawful detention of Mr Grigg after the breath test and before the warrantless search. Without a lawful basis to detain Mr Grigg, that detention was also arbitrary. The questioning that followed the unlawful detention elicited answers to questions that were necessary to meet the requirements for the warrantless search that followed.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "While the right to be free of unlawful detention is fundamental, the intrusion here was minor.",
+      "note": "Court acknowledged fundamental nature of right but characterized intrusion as minor"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "There was no bad faith on the part of Police, and nor were their actions reckless. As Sergeant Burger's evidence indicates, their request for Mr Grigg to leave the car — marking the start of the unlawful detention — was due to safety concerns given the indications Mr Grigg was in charge of a vehicle while under the influence of drugs.",
+      "note": "Court found no bad faith or recklessness; actions motivated by safety concerns"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The evidence obtained is fundamental to the prosecution",
+      "note": "Evidence was fundamental to prosecution case, which typically favours exclusion when weighed against impropriety"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "while the charges are relatively minor, that can cut both ways",
+      "note": "Court acknowledged charges were relatively minor but treated this as neutral factor"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Duration of unlawful detention",
+        "direction": "favours_admission",
+        "quote": "The period of detention was the short span of time between completion of the LTA procedures, and the commencement of the warrantless search."
+      },
+      {
+        "description": "Counterfactual analysis - lawful alternative available",
+        "direction": "favours_admission",
+        "quote": "It seems highly likely that had officers wished to detain Mr Grigg for the purpose of an impairment test, they could have done so, and I did not take Mr Dawson to suggest that would have been impermissible... And in assessing the significance of that period I have regard to the fact that detention for an impairment test is the relevant counterfactual."
+      },
+      {
+        "description": "Appellant's conduct drawing police attention",
+        "direction": "favours_admission",
+        "quote": "Mr Grigg appears to have drawn himself to the attention of Police as a result of his driving. Once pulled over, he was observed to behave in a manner assessed by a senior police officer as consistent with the recent use of methamphetamine, for which he had previously been convicted."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Exclusion of the evidence would be disproportionate to the impropriety, taking into account the need for an effective and credible system of justice.",
+      "note": null
+    },
+    "note": "Court concluded exclusion would be disproportionate after weighing factors"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Tahapehi v Police [2018] NZHC 2666",
+        "case_name": "Tahapehi v Police",
+        "neutral_citation": "[2018] NZHC 2666",
+        "court": "NZHC",
+        "year": 2018
+      },
+      {
+        "verbatim": "R v Jeffries [1994] 1 NZLR 290 (CA)",
+        "case_name": "R v Jeffries",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "McGarrett v R [2017] NZCA 204",
+        "case_name": "McGarrett v R",
+        "neutral_citation": "[2017] NZCA 204",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Roper v Police [1984] 1 NZLR 48, (1983) 1 CRNZ 91",
+        "case_name": "Roper v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1984
+      },
+      {
+        "verbatim": "R v Goodwin (No 2) [1993] 2 NZLR 390, (1993) 9 CRNZ 394 (CA)",
+        "case_name": "R v Goodwin (No 2)",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Everitt v Attorney-General [2002] 1 NZLR 82 (CA)",
+        "case_name": "Everitt v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v M [1995] 1 NZLR 242",
+        "case_name": "R v M",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, [2010] 3 NZLR 734",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Austin, Nicholls & Co Inc v Stichting Lodestar [2007] NZSC 103, [2008] NZLR 141",
+        "case_name": "Austin, Nicholls & Co Inc v Stichting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court relied heavily on Tahapehi v Police for principles regarding detention after completion of Land Transport Act procedures. Applied Roper v Police on exhaustion of s 114 LTA power. Used Goodwin, Everitt and R v M for test of whether person reasonably believed they were detained.",
+    "specific_reasoning": "Court distinguished the case from Tahapehi on outcome despite similar facts regarding unlawful detention. In Tahapehi, Davidson J also found brief arbitrary detention but concluded exclusion would be disproportionate. Court applied same reasoning here, finding that despite unlawful detention, the brief duration and availability of lawful alternatives (impairment test) meant exclusion was disproportionate."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from warrantless search (methamphetamine and pipe)",
+        "admissible": true,
+        "reason": "Although evidence was improperly obtained through arbitrary detention, exclusion would be disproportionate to the impropriety taking into account need for effective and credible system of justice",
+        "quote": "For these reasons, while I consider the Judge was wrong to conclude that there was no arbitrary detention, I agree with his assessment that exclusion of the evidence would be disproportionate."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved brief period of unlawful detention between completion of lawful Land Transport Act procedures and commencement of warrantless search. Court placed significant weight on counterfactual that police could have lawfully detained for impairment test. Appellant's conduct (stopping short of traffic light, previous drug convictions, observed symptoms, evasive behavior) contributed to overall assessment.",
+    "reasoning_summary": "High Court found District Court erred in concluding there was no arbitrary detention, but upheld admission of evidence. Court acknowledged fundamental nature of right to be free from arbitrary detention but characterized intrusion as minor given brief duration, absence of bad faith, and availability of lawful alternative (impairment test). Despite evidence being fundamental to prosecution and charges being relatively minor, court concluded exclusion would be disproportionate to impropriety when balanced against need for effective and credible system of justice."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with explicit findings on both impropriety and proportionality. Court engaged with multiple s 30(3) factors and several non-statutory considerations. Counterfactual reasoning (availability of impairment test) was significant factor not listed in s 30(3).",
+    "processed_date": "2026-07-30T17:18:25.180646",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.83,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:18:25.182156",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "One",
+          "start_position": 900,
+          "end_position": 903,
+          "parsed_value": 1.0,
+          "context": "dgment\nJUDGMENT OF ISAC J\nIsac J\nIntroduction\n[1]\n>>>One<<< evening Mr Grigg was driving his motor vehicle on"
+        },
+        {
+          "text": "two",
+          "start_position": 1029,
+          "end_position": 1032,
+          "parsed_value": 2.0,
+          "context": " There is no doubt\nhe was lawfully pulled over by >>>two<<< police officers pursuant to s 114 of the Land Tra"
+        },
+        {
+          "text": "two",
+          "start_position": 2255,
+          "end_position": 2258,
+          "parsed_value": 2.0,
+          "context": "ent Terrace in\nWellington.\n[7]\nHe was observed by >>>two<<< police officers in a patrol car, Police Constable"
+        },
+        {
+          "text": "two",
+          "start_position": 2573,
+          "end_position": 2576,
+          "parsed_value": 2.0,
+          "context": "he Police Identification\nSystem, which identified >>>two<<< alerts in relation to Mr Grigg:\n“(a)\nAn alert for"
+        },
+        {
+          "text": "one",
+          "start_position": 11550,
+          "end_position": 11553,
+          "parsed_value": 1.0,
+          "context": "lief that\nthey are being detained is a reasonable >>>one<<<.\n[45]\nThe Police did not disabuse the occupants o"
+        },
+        {
+          "text": "two",
+          "start_position": 14517,
+          "end_position": 14520,
+          "parsed_value": 2.0,
+          "context": "here\nappropriate. 14\nConsideration\n[38]\nThere are >>>two<<< issues I need to determine:\n“(a)\nFirst, whether M"
+        },
+        {
+          "text": "two",
+          "start_position": 14673,
+          "end_position": 14676,
+          "parsed_value": 2.0,
+          "context": " the New Zealand\nBill of Rights Act 1990?\n(b)\nAnd >>>two<<<, if so, should the evidence of the warrantless se"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

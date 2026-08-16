@@ -1,0 +1,274 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Topia",
+    "year": 2018,
+    "citation": "[2018] NZDC 20607",
+    "court": "NZDC",
+    "court_location": "Waitakere",
+    "judge_name": "Judge J Jelas",
+    "counsel_prosecution": "Mr King",
+    "counsel_defence": "C Sigamoney assisted by Ms Findlayson-Davis"
+  },
+  "charges_context": {
+    "nature_of_charges": "Offering to supply methamphetamine (representative) and receiving three drills valued at $1500",
+    "offence_categories": [
+      "drugs",
+      "property"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "First instance admissibility ruling"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Facebook messages from laptop showing methamphetamine supply and drill sales; defendant's subsequent statements to police",
+    "evidence_categories": [
+      "digital_electronic",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - unlawful seizure and search of laptop",
+        "quote": "There is nothing about the facts of this case that would characterise the unlawful search as nonetheless reasonable. The seizure of the laptop was neither lawful nor reasonable."
+      },
+      {
+        "provision": "Bill of Rights",
+        "description": "Rights not re-administered before second interview",
+        "quote": "I accept the defence submissions that Mr [Topia]'s statement to the police was obtained in breach of his Bill of Rights. Given the passage of time, his age and meaningful change in the nature of the investigation, Mr [Topia] should have had his rights re-administered before being spoken to again."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The seizure of the laptop was neither lawful nor reasonable. Breach of Bill of Rights regarding re-administration of rights."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "There was no lawful power to seize the laptop and no lawful power to search it.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "There is a high privacy interest and expectation in respect of information held on electronic devices. This principle has been emphasised by higher courts on numerous prior occasions. Examination of the laptop was a serious breach of Mr [Topia]'s high privacy interest in its content. The examination of the laptop was a significant breach of Mr [Topia]'s privacy interests.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_exclusion",
+      "quote": "The impropriety was the unlawful search undertaken, which, in my view, was reckless and deliberate. [...] These circumstances, in my view, evidence a high degree of reckless and deliberateness in [Constable 1]'s actions.",
+      "note": "Court noted in footnote 6: 'But falls well short of bad faith.'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "It is accepted that some of the messages have been clearly recorded and an inference is available that those messages support the allegations upon which each of the charges are based.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Dealing methamphetamine is a serious offence given its maximum penalty of life imprisonment. However, the maximum penalty is not of itself determinative of the seriousness of an offence when undertaking the evaluative exercise required under s 30. The allegation against Mr [Topia] is an offer of supply of approximately one gram of methamphetamine. Supply of one gram is at the lower end of the spectrum for methamphetamine dealing.",
+      "note": "Court acknowledged seriousness in abstract but found this particular offending at lower end of spectrum"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The laptop could have been searchable under a search warrant although obtaining a search warrant was unlikely given the paucity of reasonable grounds.",
+      "note": "Court found warrant could have been sought but unlikely to be granted"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "I accept the defence submission that no other alternative remedy is available to Mr [Topia]. Admission of the evidence will enable the prosecution. There was no remedy that could mitigate that effect.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "High weight given to reckless and deliberate breach of significant privacy interests",
+      "quote": "I have concluded that the exclusion of the evidence obtained from the laptop is not a disproportionate response, given the reckless and deliberate way the evidence was obtained and the relevant needs of the justice system."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Regard must always be had for the need for an effective and credible justice system. [...] I have concluded that the exclusion of the evidence obtained from the laptop is not a disproportionate response, given the reckless and deliberate way the evidence was obtained and the relevant needs of the justice system.",
+      "note": "Court acknowledged the need but still found exclusion proportionate"
+    },
+    "note": null
+  },
+  "precedent_analysis": {
+    "precedents_cited": [],
+    "precedent_application": "No precedents cited in the judgment",
+    "specific_reasoning": "Court relied on general principles regarding high privacy interests in electronic devices as emphasised by higher courts on numerous prior occasions, but did not cite specific cases"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Facebook messages from laptop",
+        "admissible": false,
+        "reason": "Exclusion not disproportionate given reckless and deliberate breach of significant privacy interests, unlikely evidence could have been obtained lawfully, and no alternative remedy available",
+        "quote": "The evidence of the messages obtained from the laptop are inadmissible."
+      },
+      {
+        "evidence_category": "Defendant's statements to police",
+        "admissible": false,
+        "reason": "Obtained in breach of Bill of Rights (failure to re-administer rights); exclusion not disproportionate given significance of rights breached",
+        "quote": "I have also concluded under s 30 of the Evidence Act that exclusion of his statements is not disproportionate given the significance of his rights breached."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Court found laptop seizure unlawful under both s 112 (items of uncertain status) and s 123 (plain view) of Search and Surveillance Act 2012. Constable's reasons for seizure characterized as convenience rather than statutory necessity. Court noted prosecution likely unsustainable without excluded evidence.",
+    "reasoning_summary": "Court excluded all evidence from laptop search and subsequent statements. Found no lawful power to seize or search laptop. Characterized impropriety as reckless and deliberate breach of high privacy interests in electronic devices. While acknowledging quality of evidence and seriousness of methamphetamine dealing in abstract, found this particular offending at lower end of spectrum. No alternative remedies available and warrant unlikely to have been granted. Exclusion proportionate to impropriety despite needs of justice system."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment with explicit findings on all key issues. Court addressed both laptop evidence and subsequent statements separately under s 30. Footnote 6 clarifies that while impropriety was reckless and deliberate, it fell well short of bad faith.",
+    "processed_date": "2026-07-30T15:51:04.350034",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.8,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:51:04.350692",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 762,
+          "end_position": 766,
+          "parsed_value": 4.0,
+          "context": "GE J JELAS\nJudge J Jelas\n[1]\nOn 21 November 2017, >>>four<<< police officers executed a search warrant at a [l"
+        },
+        {
+          "text": "two",
+          "start_position": 1442,
+          "end_position": 1445,
+          "parsed_value": 2.0,
+          "context": "opia] was read his Bill of Rights and placed with >>>two<<< other adult occupants in the lounge.\n[3]\nFifty-fo"
+        },
+        {
+          "text": "Fifty-four",
+          "start_position": 1487,
+          "end_position": 1497,
+          "parsed_value": 54.0,
+          "context": "with two other adult occupants in the lounge.\n[3]\n>>>Fifty-four<<< minutes after the police arrived at the address, "
+        },
+        {
+          "text": "three",
+          "start_position": 3297,
+          "end_position": 3302,
+          "parsed_value": 3.0,
+          "context": " offering to supply methamphetamine and receiving >>>three<<<\ndrills valued at $1500.\n[10]\nThe defendant challe"
+        },
+        {
+          "text": "four",
+          "start_position": 5054,
+          "end_position": 5058,
+          "parsed_value": 4.0,
+          "context": " for the lawful removal of the laptop. There were\n>>>four<<< police officers at the address and three adults. "
+        },
+        {
+          "text": "three",
+          "start_position": 5094,
+          "end_position": 5099,
+          "parsed_value": 3.0,
+          "context": "here were\nfour police officers at the address and >>>three<<< adults. There was no suggestion that any of the a"
+        },
+        {
+          "text": "Three",
+          "start_position": 8185,
+          "end_position": 8190,
+          "parsed_value": 3.0,
+          "context": "p would not be present in a low-income household. >>>Three<<< cell\nphones were seized from the address, one of "
+        },
+        {
+          "text": "one",
+          "start_position": 8233,
+          "end_position": 8236,
+          "parsed_value": 1.0,
+          "context": ". Three cell\nphones were seized from the address, >>>one<<< of which was a smartphone. A laptop is a common h"
+        },
+        {
+          "text": "one",
+          "start_position": 12216,
+          "end_position": 12219,
+          "parsed_value": 1.0,
+          "context": " prosecution. The charges the\ndefendant faces are >>>one<<< charge of supplying methamphetamine (representati"
+        },
+        {
+          "text": "two",
+          "start_position": 12532,
+          "end_position": 12535,
+          "parsed_value": 2.0,
+          "context": "he charges are\nbased. 7 Without the messages, the >>>two<<< charges will be unsustainable.\n[27]\nDealing metha"
+        },
+        {
+          "text": "one",
+          "start_position": 12893,
+          "end_position": 12896,
+          "parsed_value": 1.0,
+          "context": "Mr [Topia] is an offer\nof supply of approximately >>>one<<< gram of methamphetamine. Supply of one gram is at"
+        },
+        {
+          "text": "one",
+          "start_position": 12932,
+          "end_position": 12935,
+          "parsed_value": 1.0,
+          "context": "roximately one gram of methamphetamine. Supply of >>>one<<< gram is at the lower end of\nthe spectrum for meth"
+        },
+        {
+          "text": "one",
+          "start_position": 13030,
+          "end_position": 13033,
+          "parsed_value": 1.0,
+          "context": " methamphetamine dealing. Dealers in the range of >>>one<<< gram are frequently dealing to\nsupport personal h"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

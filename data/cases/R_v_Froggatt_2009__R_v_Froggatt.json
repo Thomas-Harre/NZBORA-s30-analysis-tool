@@ -1,0 +1,300 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Froggatt",
+    "year": 2009,
+    "citation": "DC Kaikohe CRI-2007-029-1140, 13 March 2009",
+    "court": "NZDC",
+    "court_location": "Kaikohe",
+    "judge_name": "Judge K B de Ridder",
+    "counsel_prosecution": "B O'Connor and A Hyndman for the Crown; M B Smith, Crown Solicitor, Whangarei",
+    "counsel_defence": "K Bailey"
+  },
+  "charges_context": {
+    "nature_of_charges": "Causing grievous bodily harm with intent to cause grievous bodily harm or alternatively causing grievous bodily harm with intent to injure (first complainant); wounding with intent to cause grievous bodily harm or alternatively wounding with intent to injure (second complainant)",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application by Crown"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Statement made by defendant to Detective Beatson during car journey to police station",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "unclear"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23",
+        "description": "Right to consult lawyer before making statement",
+        "quote": "With respect to s 30(5)(a) he submitted that there was a clear breach of s 23 of the BOR Act."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found that while the accused had expressed a wish to speak with his lawyer, there was no general prohibition on continued questioning, and the accused had waived his right by voluntarily answering questions"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "unclear",
+    "quote": "Given the overall circumstances and the clear understanding of the accused as to why he was arrested and what it was about, the only logical inference to be drawn is that he made a conscious choice to explain his conduct that morning. That is sufficient to amount to a waiver.",
+    "extraction_confidence": 0.85
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": null,
+      "direction": "favours_exclusion",
+      "quote": "As to the balancing process, he stressed the importance of the right to obtain legal advice and to make a fully informed decision as to whether to make a statement after receiving such advice.",
+      "note": "Defence counsel stressed importance; court acknowledged the right but found it had been waived"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "He submitted that Detective Beatson acted quite properly in his dealings with the accused apart from engaging in the conversation with the accused. He submitted that it was a deliberate question.",
+      "note": "Defence characterised the question as deliberate; court found no impropriety due to waiver. In alternative balancing analysis, court found 'there was no duress or undue pressure' and 'the breach is at the very lower end'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As to the quality of the evidence, it amounted to an admission on the part of the accused and therefore was highly probative and significant.",
+      "note": "Also stated: 'the charges are serious and the evidence is highly relevant'"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "She noted that the charges were very serious",
+      "note": "Also stated in balancing analysis: 'The charges are serious and the evidence is highly relevant' and 'Balanced against that is the serious nature of the charges'"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "As to other techniques available to the officer, Mr Bailey submitted that the Detective could have simply waited until the accused had spoken with his lawyer.",
+      "note": "Defence submission only; court did not expressly address this in its reasoning"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Absence of duress or undue pressure",
+        "direction": "favours_admission",
+        "quote": "There was no pressure exerted or any threat made to the accused. Indeed, Mr Bailey expressly accepted that there was no duress or lack of voluntariness involved."
+      },
+      {
+        "description": "Accused's clear understanding of his rights",
+        "direction": "favours_admission",
+        "quote": "having been given his rights clearly, including advice that anything he said would be recorded, and that he was not required to say anything, the accused nevertheless chose to answer Detective Beatson's questions"
+      },
+      {
+        "description": "Simplicity and brevity of the statement",
+        "direction": "favours_admission",
+        "quote": "Given the very short detail of the comments and their simplicity, together with the fact they were recorded immediately after being made almost, there is little chance that they have been wrongly recorded."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Lower end breach",
+      "quote": "The breach is at the very lower end."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "to exclude the evidence would be a disproportionate response to the impropriety",
+      "note": "Also stated: 'on the balancing exercise that is required by s 30(2) of the Evidence Act to rule the evidence inadmissible would be a disproportionate response to the impropriety' and 'on the balancing exercise it would be a disproportionate response to rule the evidence inadmissible for this failure'"
+    },
+    "note": "Court conducted balancing exercise in the alternative, assuming impropriety had been found"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Wallace",
+        "case_name": "R v Wallace",
+        "neutral_citation": "2007 NZCA 265",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Ormsby",
+        "case_name": "R v Ormsby",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      },
+      {
+        "verbatim": "R v Taylor",
+        "case_name": "R v Taylor",
+        "neutral_citation": "[1993] 1 NZLR",
+        "court": "unknown",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Harder",
+        "case_name": "R v Harder",
+        "neutral_citation": "(2004) 21 CRNZ 255",
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "Williams",
+        "case_name": "Williams",
+        "neutral_citation": "(2007) 23 CRNZ 1",
+        "court": "unknown",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied R v Wallace for proposition that there is no general prohibition on continued questioning after assertion of right to silence. Applied R v Taylor for principle that police must refrain from attempting to elicit evidence until accused has had reasonable opportunity to consult counsel, but that accused can waive this right. Distinguished R v Harder on facts - in Harder police deliberately engaged accused in conversation knowing voice identification was an issue, whereas here accused knew what detective wished to discuss and had been clearly given his rights shortly before choosing to respond.",
+    "specific_reasoning": "Court found that unlike Harder, where police deliberately sought voice identification evidence, here the accused made a conscious choice to explain his conduct after being clearly advised of his rights twice, including that anything said would be recorded. The waiver was found to be voluntary and unequivocal in the circumstances."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Statement to Detective Beatson in patrol car",
+        "admissible": true,
+        "reason": "Accused voluntarily waived right to speak to lawyer first by choosing to answer questions after being clearly advised of rights; alternatively, even if improperly obtained, exclusion would be disproportionate given serious charges, high probative value of evidence, and lower end nature of any breach",
+        "quote": "For the above reasons, the Crown's application is granted and the evidence of the accused's statement to Detective Beatson is admissible at his trial."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved two separate potential breaches: (1) questioning after accused indicated wish to speak to lawyer, and (2) failure to show accused the notebook entries as required by Practice Note paragraph 5. Court found no impropriety on first issue due to waiver, and no unfairness on second issue given brevity and simplicity of statement and immediate recording. Court conducted alternative balancing analysis assuming impropriety had been found.",
+    "reasoning_summary": "Court found accused voluntarily waived right to consult lawyer by choosing to answer detective's questions in patrol car after being clearly advised of rights twice, including that anything said would be recorded. Distinguished from R v Harder where police deliberately sought voice identification evidence. Alternatively, even if evidence improperly obtained, exclusion would be disproportionate given serious charges, highly probative nature of admission, lower end breach with no duress or pressure, and accused's clear understanding of rights. Failure to show notebook entries did not render evidence unfair given simplicity of brief statement and immediate recording."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_2a_impropriety_finding.improperly_obtained",
+      "s30_3_factors.e_other_investigatory_techniques.direction"
+    ],
+    "reviewer_notes": "Court's primary finding was that evidence was NOT improperly obtained due to voluntary waiver. However, court conducted extensive alternative balancing analysis assuming impropriety. The s30(3) factors analysis reflects both the submissions and the court's alternative balancing reasoning. Defence submission on alternative investigatory techniques was not expressly addressed by court in its reasoning, so marked as engaged based on submission but direction reflects defence position only.",
+    "processed_date": "2026-07-30T11:36:00.417780",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.87,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[1].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[2].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[4].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Kaikohe CRI-2007-029-1140, 13 March 2009'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:36:00.418416",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 807,
+          "end_position": 811,
+          "parsed_value": 4.0,
+          "context": " K B de Ridder\nIntroduction\n[1]\nThe accused faces >>>four<<< charges. Firstly, in respect of the first complai"
+        },
+        {
+          "text": "two",
+          "start_position": 1568,
+          "end_position": 1571,
+          "parsed_value": 2.0,
+          "context": "ift he became involved in an\naltercation with the >>>two<<< complainants. He subsequently went home, but the "
+        },
+        {
+          "text": "one",
+          "start_position": 4004,
+          "end_position": 4007,
+          "parsed_value": 1.0,
+          "context": "arrested him on a charge of assault in respect of >>>one<<< of the two complainants. He promptly advised him\n"
+        },
+        {
+          "text": "two",
+          "start_position": 4015,
+          "end_position": 4018,
+          "parsed_value": 2.0,
+          "context": "m on a charge of assault in respect of one of the >>>two<<< complainants. He promptly advised him\nagain of hi"
+        },
+        {
+          "text": "two",
+          "start_position": 5292,
+          "end_position": 5295,
+          "parsed_value": 2.0,
+          "context": "ve Beatson described the conversation between the >>>two<<< of them as friendly and that the accused\n\nR v Fro"
+        },
+        {
+          "text": "two",
+          "start_position": 5835,
+          "end_position": 5838,
+          "parsed_value": 2.0,
+          "context": "all, he wrote the notes in his notebook while the >>>two<<< of them were still seated in the police car\nand o"
+        },
+        {
+          "text": "two",
+          "start_position": 8665,
+          "end_position": 8668,
+          "parsed_value": 2.0,
+          "context": "eally thinking at the time. He confirmed that\nthe >>>two<<< of them spoke about other things apart from what "
+        },
+        {
+          "text": "two",
+          "start_position": 11068,
+          "end_position": 11071,
+          "parsed_value": 2.0,
+          "context": "operly obtained requires in turn consideration of >>>two<<<\nissues. Firstly, was Detective Beatson entitled t"
+        },
+        {
+          "text": "one",
+          "start_position": 13473,
+          "end_position": 13476,
+          "parsed_value": 1.0,
+          "context": "rther than the BOR Act in\nthat it emphasises that >>>one<<< of the purposes of advising a person of his right"
+        },
+        {
+          "text": "one",
+          "start_position": 20584,
+          "end_position": 20587,
+          "parsed_value": 1.0,
+          "context": "uishable from this case. In Harder, the\nissue was >>>one<<< of voice identification, and the Police Officers "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Wheki v Ministry of Social Development",
+    "year": 2020,
+    "citation": "[2020] NZHC 412",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Churchman J",
+    "counsel_prosecution": "S Mallett and E F Sharpe-Davidson for Respondent; Crown Solicitor's Office, Christchurch",
+    "counsel_defence": "N R Wham for Appellant"
+  },
+  "charges_context": {
+    "nature_of_charges": "17 charges of using a document under s 228 Crimes Act 1961, and one charge of obtaining by deception under s 240 Crimes Act 1961, relating to benefit fraud",
+    "offence_categories": [
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court pre-trial decision on admissibility of evidence obtained under s 11 Social Security Act 1964"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Information and documents obtained from third parties pursuant to s 11 notices under Social Security Act 1964, including bank records, employment records, tenancy documents, and information from various entities",
+    "evidence_categories": [
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Privacy rights - intrusion into privacy through obtaining personal information from third parties",
+        "quote": "counsel for the appellant rightly observed in submissions that the exercise of powers under s 11 is an intrusion into the privacy of the person who is being investigated"
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The case concerned privacy rights and compliance with the Code of Conduct under the Social Security Act 1964, rather than NZBORA rights"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "this does not appear to be a case where the evidence was improperly obtained",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "With regard to s 30(3)(a), while the right to privacy is undoubtedly an important one as observed in Makaea v R, the intrusion by the respondent is not as serious as in that case, which involved a significant foray into the user's personal communications through their phone.",
+      "note": "Court found privacy right important but intrusion not serious in this context"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "With regard to s 30(3)(b), the District Court Judge was correct in finding that the alleged impropriety in this case was not deliberate recklessness, or done in bad faith.",
+      "note": "Court found no deliberate, reckless or bad faith conduct"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "With regard to s 30(3)(c), both parties acknowledged the reliability of the s 11 evidence.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "With regard to s 30(3)(d), the offence was relatively serious, particularly given the persistence of the offending and the number of charges.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "As noted by the District Court Judge, it is accepted that the respondent could have used other investigatory techniques not involving any breach of the appellant's rights, through simply requesting the information directly from the appellant. However, it has already been stated that the respondent did not act unlawfully in choosing not do this, because of the concern that compliance with the Code of Conduct may have prejudiced the maintenance of the law in this case.",
+      "note": "Court acknowledged alternative techniques existed but found their non-use justified"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Appellant's history of previous dishonesty with MSD and propensity for significant dishonesty",
+        "direction": "favours_admission",
+        "quote": "This demonstrates that she is someone with a propensity for significant dishonesty in relation to her dealings with the respondent. An approach to her directly to obtain information may well have prompted her to attempt to conceal or alter information based on her prior established pattern of dishonesty."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "even if the evidence was improperly obtained, the appellant would fail under the s 30(2)(b) balancing test",
+      "note": "Court found s 30(3)(a)-(d) all fell in favour of the respondent"
+    },
+    "note": "Court conducted balancing test hypothetically, finding that even if evidence was improperly obtained, exclusion would not be proportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Alsford [2017] NZSC 40",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2017] NZSC 40",
+        "court": "NZSC",
+        "year": 2017
+      },
+      {
+        "verbatim": "Makaea v R [2018] NZCA 284",
+        "case_name": "Makaea v R",
+        "neutral_citation": "[2018] NZCA 284",
+        "court": "NZCA",
+        "year": 2018
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied R v Chetty on causative link for unfairness; R v Alsford on privacy principles and s 30 analysis; Makaea v R on privacy intrusion and s 30(3)(a); Hamed v R on reliability of evidence favouring admissibility under s 30(3)(c); Underwood v R on evaluating seriousness of offence under s 30(3)(d)",
+    "specific_reasoning": "Court distinguished Makaea v R, finding the intrusion in this case less serious than the significant foray into personal phone communications in that case. Court applied Underwood v R's framework for assessing seriousness, finding the offence relatively serious given persistence and number of charges."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Information and documents obtained from third parties under s 11 Social Security Act 1964",
+        "admissible": true,
+        "reason": "Evidence not improperly obtained as MSD had reasonable grounds to believe compliance with Code of Conduct would prejudice maintenance of law; even if improperly obtained, s 30(2)(b) balancing test favoured admission",
+        "quote": "the respondent did not apply a blanket policy of issuing s 11 notices in this case... they had reasonable grounds to believe that compliance with the Code of Conduct by first seeking the information from the appellant would have prejudiced the maintenance of the law in this case. Consequently, they were entitled to invoke the exception, and hence the s 11 evidence cannot be considered to have been obtained unfairly or improperly."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved regulatory investigation powers under Social Security Act 1964 rather than police powers. Privacy Commissioner had found MSD wrongfully applied blanket policy in other cases, but court distinguished this case. Appellant had history of two previous investigations showing pattern of dishonesty with MSD.",
+    "reasoning_summary": "High Court dismissed appeal, finding District Court correctly determined evidence was not improperly obtained. MSD had reasonable grounds to invoke 'prejudice to maintenance of law' exception based on appellant's high-risk categorization and history of dishonesty. Court held that even if evidence was improperly obtained, s 30(2)(b) balancing test favoured admission given: limited privacy intrusion compared to other cases; no deliberate/reckless/bad faith conduct; reliable evidence; relatively serious offending; and appellant's propensity for dishonesty justified not approaching her directly."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court's analysis was primarily focused on whether evidence was improperly obtained (finding it was not), with s 30 balancing test conducted hypothetically. The s 30(3) factors were all engaged in the hypothetical analysis and all pointed toward admission.",
+    "processed_date": "2026-07-30T16:52:37.720997",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.84,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:52:37.721962",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 539,
+          "end_position": 542,
+          "parsed_value": 1.0,
+          "context": "ing document under s 228 Crimes Act 1961 (CA) and >>>one<<< charge of obtaining by deception under s 240 CA; "
+        },
+        {
+          "text": "two",
+          "start_position": 1502,
+          "end_position": 1505,
+          "parsed_value": 2.0,
+          "context": "nvestigation;\nMSD submitted W had been subject to >>>two<<< previous investigations of similar circumstances\n"
+        },
+        {
+          "text": "one",
+          "start_position": 3168,
+          "end_position": 3171,
+          "parsed_value": 1.0,
+          "context": " document under s 228 of the Crimes\nAct 1961, and >>>one<<< charge of obtaining by deception under s 240 of t"
+        },
+        {
+          "text": "one",
+          "start_position": 11190,
+          "end_position": 11193,
+          "parsed_value": 1.0,
+          "context": "land Land Transport Agency, and Vodafone. All but >>>one<<< of these entities\nprovided information. 12\n[15]\nM"
+        },
+        {
+          "text": "one",
+          "start_position": 11683,
+          "end_position": 11686,
+          "parsed_value": 1.0,
+          "context": "\ndocument under s 228 of the Crimes Act 1961, and >>>one<<< charge of obtaining by deception under s 240\non 7"
+        },
+        {
+          "text": "three",
+          "start_position": 14995,
+          "end_position": 15000,
+          "parsed_value": 3.0,
+          "context": "s)\ninvolve allegations of offending for more than >>>three<<< years, as the evidence indicated\nthat there were "
+        },
+        {
+          "text": "three",
+          "start_position": 18517,
+          "end_position": 18522,
+          "parsed_value": 3.0,
+          "context": "e Judge was not suggesting that only offending of >>>three<<< years or more could be assigned to the\nhigh work "
+        },
+        {
+          "text": "one",
+          "start_position": 18597,
+          "end_position": 18600,
+          "parsed_value": 1.0,
+          "context": "ssigned to the\nhigh work queue, but that this was >>>one<<< type of allegation that did get assigned to the h"
+        },
+        {
+          "text": "two",
+          "start_position": 19630,
+          "end_position": 19633,
+          "parsed_value": 2.0,
+          "context": "icated that the appellant had been the subject of >>>two<<< previous investigations\nwhere it was found that s"
+        },
+        {
+          "text": "two",
+          "start_position": 24722,
+          "end_position": 24725,
+          "parsed_value": 2.0,
+          "context": "[34]\nSection 30(2) requires this Court to apply a >>>two<<<-step test in considering the admissibility of s 1"
+        },
+        {
+          "text": "seven",
+          "start_position": 26755,
+          "end_position": 26760,
+          "parsed_value": 7.0,
+          "context": "the\norder was based on. 27 The Court found that a >>>seven<<< day period was appropriate, and that evidence\nobt"
+        },
+        {
+          "text": "seven",
+          "start_position": 26829,
+          "end_position": 26834,
+          "parsed_value": 7.0,
+          "context": "ropriate, and that evidence\nobtained outside that >>>seven<<< day period was improperly obtained. 28 The Court "
+        },
+        {
+          "text": "seven",
+          "start_position": 27136,
+          "end_position": 27141,
+          "parsed_value": 7.0,
+          "context": " respondents had obtained the\nevidence within the >>>seven<<< day period, it could be admitted.\n[39]\nWith regar"
+        },
+        {
+          "text": "one",
+          "start_position": 30591,
+          "end_position": 30594,
+          "parsed_value": 1.0,
+          "context": " the right to\nprivacy is undoubtedly an important >>>one<<< as observed in Makaea v R, the intrusion by the r"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Pasene v Police",
+    "year": 2009,
+    "citation": "HC Auckland CRI-2009-404-211",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Courtney J",
+    "counsel_prosecution": "P Singh",
+    "counsel_defence": "T M Saseve"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol (third and subsequent)",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court conviction following defended hearing"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result showing 442 micrograms of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to legal counsel - alleged failure to facilitate access to Samoan-speaking lawyer",
+        "quote": "I find that the Judge did not make an error in finding that there was no breach of Mr Pasene's right undere s 23(1)(b) BoRA."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found no breach occurred, holding that the officer took reasonable steps to facilitate the right to counsel and that Mr Pasene spoke and understood English to a good standard"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I find that the Judge did not make an error in finding that there was no breach of Mr Pasene's right undere s 23(1)(b) BoRA.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach occurred, so did not assess this factor"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "there was never any suggestion and nor could there have been on the evidence that Constable Petrey acted deliberately, recklessly or in bad faith so as to impede Mr Pasene's right to legal counsel. To the contrary, the evidence shows that Constable Petrey was happy to accommodate Mr Pasene's desire for particular counsel and, had another alternative name been given, would have pursued that enquiry as well.",
+      "note": "Discussed in context of hypothetical s 30 analysis"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence, which was crucial to the prosecution case, is of high quality and reliable. There has been no challenge to any aspect of the evidence itself.",
+      "note": "Discussed in context of hypothetical s 30 analysis"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offence, driving with excess breath alcohol by a person with previous similar convictions, is a moderately serious matter.",
+      "note": "Discussed in context of hypothetical s 30 analysis"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Speculative nature of potential benefit from legal advice",
+        "direction": "favours_admission",
+        "quote": "Mr Saseve's admission that Mr Pasene was only slightly over the breath/alcohol limit and, had he received legal advice, may have opted for a blood test which may, in turn, have produced a different result. Whilst this is possible, it truly is speculative. Mr Pasene fully understood his right to have counsel, he was advised of it again before he elected to refuse the blood test. In these circumstances, Mr Saseve's submission could carry little weight against the factors I have already identified."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted hypothetical s 30 analysis but found no breach occurred. Stated: 'even if I am wrong in my conclusion that there was no breach, I would have not found that exclusion of the evidence was proportionate to a breach in this case.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Rae v Police [2000] NZLR 452 at [57]",
+        "case_name": "Rae v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "Steel v Police (1994) 11 CRNZ 383 at p391",
+        "case_name": "Steel v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1994
+      }
+    ],
+    "precedent_application": "Court applied Rae v Police principle that the obligation to facilitate right to counsel matches the circumstances and depends on what is required at any particular point during procedures",
+    "specific_reasoning": "Court cited Rae v Police for the proposition that facilitation requires affording the motorist 'the facility to exercise the right in a real and practicable way once there has been an indication that he or she wishes to do so' (quoting Neazor J in Steel v Police)"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": true,
+        "reason": "No breach of s 23(1)(b) NZBORA found; officer took reasonable steps to facilitate right to counsel; appellant spoke and understood English to good standard",
+        "quote": "I find that the Judge did not make an error in finding that there was no breach of Mr Pasene's right undere s 23(1)(b) BoRA. Mr Pasene's appeal is dismissed."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved question of whether police must locate lawyer who speaks defendant's preferred language when defendant is fluent in English. Court found officer acted reasonably in offering duty solicitor list when no specific Samoan-speaking lawyer was named and appellant was fluent in English.",
+    "reasoning_summary": "Court held officer took reasonable steps by attempting to contact appellant's own lawyer and offering duty solicitor list. While degree of comfort would come from speaking in own language, appellant's fluency in English meant he could converse adequately with English-speaking lawyer. Court conducted hypothetical s 30 analysis and found that even if breach had occurred, evidence would not be excluded given officer's good faith efforts, high quality of evidence, and moderate seriousness of offence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court's s 30 analysis was explicitly hypothetical ('strictly, unnecessary to go on and consider') as no breach was found. All s 30(3) factors discussed were in this hypothetical context. The typo 'undere' in the quote appears in the original judgment.",
+    "processed_date": "2026-07-30T11:40:05.982394",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.74,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Auckland CRI-2009-404-211'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:40:05.986148",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "ten",
+          "start_position": 6756,
+          "end_position": 6759,
+          "parsed_value": 10.0,
+          "context": "sh to speak\nto a lawyer. Constable Petrey allowed >>>ten<<< minutes for Mr Pasene to decide whether or not he"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

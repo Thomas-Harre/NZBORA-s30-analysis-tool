@@ -1,0 +1,581 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Watson v R",
+    "year": 2024,
+    "citation": "[2024] NZCA 28",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Ellis J (giving reasons of the Court, with Miller J and van Bohemen J)",
+    "counsel_prosecution": "R D Smith for Respondent; Crown Law Office | Te Tari Ture o te Karauna, Wellington for Respondent",
+    "counsel_defence": "A S P Tobeck for Appellant in CA356/2023 (Watson); T D Clee for Appellant in CA360/2023 (Sigmund); Menzies Marshall Law, Winton for Appellant in CA356/2023; KooTelle Lawyers, Auckland for Appellant in CA360/2023"
+  },
+  "charges_context": {
+    "nature_of_charges": "Cannabis cultivation, possession of class A, B and C controlled drugs",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal from District Court pre-trial ruling on admissibility; Court of Appeal reversed and excluded evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence of cannabis cultivation operations, cannabis plants and material, and other controlled drugs found during searches of two properties",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "The right to be free from unreasonable/unlawful search and seizure, confirmed by s 21 of the New Zealand Bill of Rights Act 1990 was not referred to expressly by the District Court Judge. The right is an important one, and its breach here was exacerbated by the fact that the searches were of private dwellings."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Important right breached by searches of private dwellings involving significant intrusion on privacy rights"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Judge Robinson agreed that the evidence found as a result of the searches was improperly obtained; he found the Tahakopa warrant invalid and the Wanaka warrant a nullity.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The right to be free from unreasonable/unlawful search and seizure, confirmed by s 21 of the New Zealand Bill of Rights Act 1990 was not referred to expressly by the District Court Judge. The right is an important one, and its breach here was exacerbated by the fact that the searches were of private dwellings. The Crown rightly accepts the searches here involved a significant intrusion on the appellants' privacy rights.",
+      "note": "Court of Appeal found this factor favours exclusion, albeit not as strongly as in a case involving a more intimate search"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "We do not, therefore, consider police were in possession of sufficient information at the time the application was made to justify issuing a warrant. Moreover, we consider the inadequacies around the electricity usage information (and therefore the application for a warrant as a whole) were such that the only available inference is one of gross carelessness. This cannot be minimised as a matter of oversight or poor presentation — there is an inference of indifference to be drawn. The multiplicity of careless errors suggests to us that preparation of the application for the search warrant 'significantly strayed from the dictates of prudent police action'. This counts against admission of the evidence in question.",
+      "note": "Court of Appeal characterized impropriety as gross carelessness, rejecting District Court's finding of low-level impropriety. For Wanaka warrant, Court found 'gross carelessness' given officer's seniority and awareness of SSA requirements"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the evidence obtained as a result of the searches was undoubtedly reliable and probative. It pre-existed (and was not the product of) the illegality. This favours admission.",
+      "note": "Crown described evidence as 'pivotal' and Court accepted its exclusion would likely see charges withdrawn or dismissed"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "While on one analysis, any drug offending might be described as 'serious', the term undoubtedly encompasses a very wide range. And the alleged offending here (cannabis cultivation which appears to have been on a commercial, but hardly industrial, scale) is not offending of a kind where the exclusion of improperly obtained evidence might be seen as calling the administration of justice into disrepute or which is likely to yield a 'clamour for conviction'. At its highest, we regard the seriousness of the cultivation offences as a neutral factor here.",
+      "note": "Court of Appeal disagreed with District Court's characterization of offending as 'at least moderately serious' warranting starting point over two years' imprisonment"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "We agree with the District Court Judge that, in circumstances where police could have made a lawful application for the search warrants (either by seeking and obtaining further information or following the correct statutory processes) the existence of other investigatory techniques not involving a breach of rights is an irrelevant (and so neutral) factor.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There are no remedies other than exclusion that would provide redress to the appellants for the breach of their rights.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no apprehended physical danger that would excuse the defects and improprieties here.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no urgency in relation to the Tahakopa warrant. Indeed, it seems clear that police had been considering the matter for so long that the information first obtained by them had become stale. Urgency is not, therefore, a mitigating factor here... But there is in our view a difficulty in regarding urgency as a meaningful mitigating factor in relation to the impropriety around the Wanaka warrant. Put simply, the SSA specifically provides for abbreviated (oral application) process in such cases, and that process was not followed — or not followed properly — here.",
+      "note": "Court acknowledged some urgency for Wanaka warrant but found it did not meaningfully mitigate impropriety given SSA oral application process was available but not properly followed"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Fruit of the poisonous tree - tainting effect of unlawful Tahakopa search on subsequent Wanaka search",
+        "direction": "favours_exclusion",
+        "quote": "The clear causal ('but for') connection between the unlawful Tahakopa search and the Wanaka search is, by itself, problematic. The impropriety is, however, significantly exacerbated by the fresh and independent illegalities associated with the latter."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Gross carelessness involving multiple defects and indifference to proper procedures",
+      "quote": "The Tahakopa warrant was issued in circumstances where police did not only fail to articulate sufficient grounds in their application for the warrant but were also not, in fact, in possession of enough information to justify a warrant. The Wanaka warrant was issued on the back of the search conducted pursuant to the unlawful Tahakopa search and in circumstances of quite significant non-compliance with the oral warrant requirements in the SSA which cannot, in our view, be justified by any urgency. The right breached in each case (the right to be free from unreasonable search and seizure in the context of private dwellings) is an important one and we would term the seriousness of the intrusions on it as grossly careless."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In our view the need for an effective and credible system of justice means that exclusion is the right outcome here. Exclusion would be proportionate to the impropriety."
+    },
+    "note": "Court concluded that this was not a case where seriousness of offences was such that public would regard exclusion as affront to administration of justice"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Schaaf v Police [2019] NZHC 176 at [17]",
+        "case_name": "Schaaf v Police",
+        "neutral_citation": "[2019] NZHC 176",
+        "court": "NZHC",
+        "year": 2019
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207 at [215] and [223(h)]",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Dotcom v Attorney-General [2014] NZSC 199, [2015] 1 NZLR 745 at [9]",
+        "case_name": "Dotcom v Attorney-General",
+        "neutral_citation": "[2014] NZSC 199",
+        "court": "NZSC",
+        "year": 2014
+      },
+      {
+        "verbatim": "Bowman v R [2013] NZCA 459",
+        "case_name": "Bowman v R",
+        "neutral_citation": "[2013] NZCA 459",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312, [2017] 2 NZLR 433",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, [2010] 3 NZLR 734 at [49]—[53]",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Austin, Nichols & Co Inc v Stitching Lodestar [2007] NZSC 103, [2008] 2 NZLR 141 at [4]—[5]",
+        "case_name": "Austin, Nichols & Co Inc v Stitching Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Attorney-General v Van Essen [2015] NZCA 22",
+        "case_name": "Attorney-General v Van Essen",
+        "neutral_citation": "[2015] NZCA 22",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Rodgers HC Auckland CRI-2006-044-4426, 9 August 2008",
+        "case_name": "R v Rodgers",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Terewi [1999] 3 NZLR 62 (CA)",
+        "case_name": "R v Terewi",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      }
+    ],
+    "precedent_application": "Court applied Dotcom principle that search warrants are judicial authority requiring advance authorization rather than after-the-fact justification. Distinguished Bowman v R where Crime Stoppers report plus high electricity usage was sufficient. Applied Williams on fruit of poisonous tree analysis and causal connection. Applied Underwood on assessing seriousness of offence from systemic perspective.",
+    "specific_reasoning": "Court rejected Crown's reliance on Bowman, finding that unlike Bowman there was no cogent electricity usage information at time of application. Applied Williams factors to find strong causal connection between unlawful Tahakopa search and Wanaka search. Applied Underwood to reject District Court's characterization of offending as moderately serious, finding cannabis cultivation on commercial but not industrial scale did not warrant treating seriousness as favouring admission."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence obtained from Tahakopa search warrant",
+        "admissible": false,
+        "reason": "Warrant invalid due to insufficient grounds; police not in possession of enough information to justify warrant; gross carelessness in preparation; exclusion proportionate to impropriety",
+        "quote": "The appeal is allowed. The evidence obtained pursuant to the Tahakopa search warrant and the Wanaka search warrant is inadmissible at the appellants' trial."
+      },
+      {
+        "evidence_category": "Evidence obtained from Wanaka search warrant",
+        "admissible": false,
+        "reason": "Warrant a nullity due to non-compliance with oral application requirements; tainted by unlawful Tahakopa search; gross carelessness; exclusion proportionate to impropriety",
+        "quote": "The appeal is allowed. The evidence obtained pursuant to the Tahakopa search warrant and the Wanaka search warrant is inadmissible at the appellants' trial."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved two separate search warrants with different defects - first warrant invalid due to insufficient grounds and misleading information about electricity usage; second warrant a nullity due to non-compliance with oral application procedures under SSA. Fruit of poisonous tree doctrine applied to link the two searches. District Court had admitted evidence despite finding warrants invalid/nullity, but Court of Appeal reversed on s 30 balancing exercise.",
+    "reasoning_summary": "Court of Appeal found District Court understated nature of impropriety and overstated seriousness of offending. Police lacked sufficient information to justify Tahakopa warrant and failed to follow proper oral application procedures for Wanaka warrant. Gross carelessness in both cases. Important privacy rights breached in searches of private dwellings. Although evidence was reliable and probative, and offending involved commercial cannabis cultivation, this was not case where exclusion would bring administration of justice into disrepute. Need for effective and credible system of justice required exclusion as proportionate response to impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and detailed judgment with explicit findings on all key s 30 factors. Court of Appeal comprehensively addressed District Court's analysis and explained basis for disagreement. Only minor uncertainty relates to whether 'gross carelessness' should be coded as 'reckless' or 'negligent' - coded as negligent given Court's rejection of bad faith and recklessness allegations, but characterized the carelessness as 'gross' with inference of indifference.",
+    "processed_date": "2026-07-30T19:45:09.636617",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:45:09.637049",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 3372,
+          "end_position": 3375,
+          "parsed_value": 1.0,
+          "context": "perty to Mr Sigmund). 1\n(b)\nMr Sigmund faces:\n(i)\n>>>one<<< charge of cultivating cannabis between 7 December"
+        },
+        {
+          "text": "two",
+          "start_position": 3458,
+          "end_position": 3461,
+          "parsed_value": 2.0,
+          "context": "etween 7 December 2020 and 18\nDecember 2020;\n(ii)\n>>>two<<< charges of possession of a class C controlled dru"
+        },
+        {
+          "text": "one",
+          "start_position": 3546,
+          "end_position": 3549,
+          "parsed_value": 1.0,
+          "context": " controlled drug (ketamine and\ncannabis); 2\n(iii)\n>>>one<<< charge of possession of a class A controlled drug"
+        },
+        {
+          "text": "one",
+          "start_position": 3622,
+          "end_position": 3625,
+          "parsed_value": 1.0,
+          "context": "f a class A controlled drug (cocaine); 3 and\n(iv)\n>>>one<<< charge of possession of ecstasy. 4 ”\n[6]\nAs a res"
+        },
+        {
+          "text": "one",
+          "start_position": 3745,
+          "end_position": 3748,
+          "parsed_value": 1.0,
+          "context": " the Wanaka property, Mr Sigmund also faces:\n“(a)\n>>>one<<< charge of cultivating cannabis between 1 January "
+        },
+        {
+          "text": "one",
+          "start_position": 3835,
+          "end_position": 3838,
+          "parsed_value": 1.0,
+          "context": "en 1 January 2020 and 18 December 2020; 5\nand\n(b)\n>>>one<<< charge of possession of cannabis for supply. 6 ”\n"
+        },
+        {
+          "text": "two",
+          "start_position": 4207,
+          "end_position": 4210,
+          "parsed_value": 2.0,
+          "context": "grown at the\nproperty. Mr Smith pleaded guilty to >>>two<<< charges of cultivating cannabis at an early stage"
+        },
+        {
+          "text": "two",
+          "start_position": 4430,
+          "end_position": 4433,
+          "parsed_value": 2.0,
+          "context": "ility of all evidence obtained\nas a result of the >>>two<<< searches. They said the relevant search warrants "
+        },
+        {
+          "text": "two",
+          "start_position": 6831,
+          "end_position": 6834,
+          "parsed_value": 2.0,
+          "context": "ct to provide electricity\nrecords relating to the >>>two<<< power accounts for the Tahakopa property — descri"
+        },
+        {
+          "text": "two",
+          "start_position": 10035,
+          "end_position": 10038,
+          "parsed_value": 2.0,
+          "context": "ers.\n5\n(i)\nenquiries with Contact Energy revealed >>>two<<< connections, one for the house and the\nother for "
+        },
+        {
+          "text": "one",
+          "start_position": 10052,
+          "end_position": 10055,
+          "parsed_value": 1.0,
+          "context": "ies with Contact Energy revealed two connections, >>>one<<< for the house and the\nother for the farm. Informa"
+        },
+        {
+          "text": "three",
+          "start_position": 10215,
+          "end_position": 10220,
+          "parsed_value": 3.0,
+          "context": "sumption had gone up at the address over the last >>>three<<< years that Mr Watson had\nowned it; and\n(j)\nthe ho"
+        },
+        {
+          "text": "two",
+          "start_position": 10852,
+          "end_position": 10855,
+          "parsed_value": 2.0,
+          "context": "were present at the Tahakopa property (along with >>>two<<< other people) but Mr Watson was not. Mr\nSigmund g"
+        },
+        {
+          "text": "three",
+          "start_position": 11359,
+          "end_position": 11364,
+          "parsed_value": 3.0,
+          "context": "edroom);\n(f)\na pill tube that appeared to contain >>>three<<< tabs of LSD and some small balls of cannabis\nhash"
+        },
+        {
+          "text": "three",
+          "start_position": 11470,
+          "end_position": 11475,
+          "parsed_value": 3.0,
+          "context": "d in Mr Smith's bedroom);\n(g)\na crossbow; and\n(h)\n>>>three<<< cell phones.”\n[21]\nWithin a locked shed structure"
+        },
+        {
+          "text": "three",
+          "start_position": 11655,
+          "end_position": 11660,
+          "parsed_value": 3.0,
+          "context": "ey found 26 cannabis plants. Police also searched >>>three<<< tunnel houses near the main house. The second\nof "
+        },
+        {
+          "text": "two",
+          "start_position": 12726,
+          "end_position": 12729,
+          "parsed_value": 2.0,
+          "context": " earlier, Mr Smith subsequently pleaded guilty to >>>two<<< charges of cultivating cannabis.\nThe Wanaka warra"
+        },
+        {
+          "text": "one",
+          "start_position": 14123,
+          "end_position": 14126,
+          "parsed_value": 1.0,
+          "context": " Wanaka warrant was executed at about 5.35 pm. No >>>one<<< was present at the property. Police entered\nthrou"
+        },
+        {
+          "text": "two",
+          "start_position": 14273,
+          "end_position": 14276,
+          "parsed_value": 2.0,
+          "context": "ll-established cannabis grow in the basement with\n>>>two<<< tents, lights, extractor fans and a watering syst"
+        },
+        {
+          "text": "eight",
+          "start_position": 14409,
+          "end_position": 14414,
+          "parsed_value": 8.0,
+          "context": "nd in a sleep-out.\nIn total, the police recovered >>>eight<<< mature and 15 immature cannabis plants. Approxima"
+        },
+        {
+          "text": "Three",
+          "start_position": 14616,
+          "end_position": 14621,
+          "parsed_value": 3.0,
+          "context": "ntified sum\nof money from Mr Sigmund's room.\n[29]\n>>>Three<<< days later, the Senior Constable completed a writ"
+        },
+        {
+          "text": "one",
+          "start_position": 20295,
+          "end_position": 20298,
+          "parsed_value": 1.0,
+          "context": "en satisfied to\nthe requisite standard.\n[90]\nWhen >>>one<<< considers the application without the aspects I h"
+        },
+        {
+          "text": "two",
+          "start_position": 23313,
+          "end_position": 23316,
+          "parsed_value": 2.0,
+          "context": " serious. On its own, a starting point of at\nover >>>two<<< years' imprisonment would be warranted on the Ter"
+        },
+        {
+          "text": "two",
+          "start_position": 29632,
+          "end_position": 29635,
+          "parsed_value": 2.0,
+          "context": "rious. On its own, a starting point\nof at or over >>>two<<< years' imprisonment would be warranted on the Ter"
+        },
+        {
+          "text": "one",
+          "start_position": 29975,
+          "end_position": 29978,
+          "parsed_value": 1.0,
+          "context": " application for a search warrant. Police knew no->>>one<<< was at\nthe property at about 1:00 PM. Section 117"
+        },
+        {
+          "text": "six",
+          "start_position": 30056,
+          "end_position": 30059,
+          "parsed_value": 6.0,
+          "context": "t 1:00 PM. Section 117 would have afforded police >>>six<<<\nhours in which to make a written application and "
+        },
+        {
+          "text": "two",
+          "start_position": 30320,
+          "end_position": 30323,
+          "parsed_value": 2.0,
+          "context": "pt in perspective.\nIn my judgment, the police had >>>two<<< options. They could move to secure the\nproperty u"
+        },
+        {
+          "text": "two",
+          "start_position": 32107,
+          "end_position": 32110,
+          "parsed_value": 2.0,
+          "context": "by the Crown) is that the evidence yielded by the >>>two<<<\nsearches was improperly obtained. The focus on ap"
+        },
+        {
+          "text": "four",
+          "start_position": 38225,
+          "end_position": 38229,
+          "parsed_value": 4.0,
+          "context": "v)\nthe information obtained by Contact was around >>>four<<< months old and,\nin fact, the Tahakopa property ha"
+        },
+        {
+          "text": "one",
+          "start_position": 39747,
+          "end_position": 39750,
+          "parsed_value": 1.0,
+          "context": "e) were such that the\nonly available inference is >>>one<<< of gross carelessness. This cannot be minimised a"
+        },
+        {
+          "text": "one",
+          "start_position": 43588,
+          "end_position": 43591,
+          "parsed_value": 1.0,
+          "context": "pplication or soon thereafter we see as a serious >>>one<<<. The fact that there is now a dispute arising fro"
+        },
+        {
+          "text": "one",
+          "start_position": 43679,
+          "end_position": 43682,
+          "parsed_value": 1.0,
+          "context": " arising from\nhow the officer (later) represented >>>one<<< aspect of his interview with Mr Smith shows the i"
+        },
+        {
+          "text": "two",
+          "start_position": 46235,
+          "end_position": 46238,
+          "parsed_value": 2.0,
+          "context": " on Terewi“[o]n its own, a starting point of over >>>two<<< years'\nimprisonment would be warranted … ”. 54\n[7"
+        },
+        {
+          "text": "one",
+          "start_position": 47346,
+          "end_position": 47349,
+          "parsed_value": 1.0,
+          "context": "riousness is an evaluative exercise, involving no >>>one<<< rule or formula; the\nlikely sentencing starting p"
+        },
+        {
+          "text": "one",
+          "start_position": 48338,
+          "end_position": 48341,
+          "parsed_value": 1.0,
+          "context": "may be an something of an overstatement. While on >>>one<<< analysis,\nany drug offending might be described a"
+        },
+        {
+          "text": "one",
+          "start_position": 49620,
+          "end_position": 49623,
+          "parsed_value": 1.0,
+          "context": "e District Court Judge. The right\nis an important >>>one<<<, and its breach here was exacerbated by the fact "
+        },
+        {
+          "text": "one",
+          "start_position": 52603,
+          "end_position": 52606,
+          "parsed_value": 1.0,
+          "context": "the context of private dwellings) is an important >>>one<<< and we would term\nthe seriousness of the intrusio"
+        },
+        {
+          "text": "seven",
+          "start_position": 53988,
+          "end_position": 53993,
+          "parsed_value": 7.0,
+          "context": "rugs Act 1975, s 9(1) and (2) (maximum penalty of >>>seven<<< years' imprisonment).\n2\nSection 7(1)(a) and (2)(b"
+        },
+        {
+          "text": "three",
+          "start_position": 54065,
+          "end_position": 54070,
+          "parsed_value": 3.0,
+          "context": "\n2\nSection 7(1)(a) and (2)(b) (maximum penalty of >>>three<<< months' imprisonment or fine not exceeding $500\no"
+        },
+        {
+          "text": "six",
+          "start_position": 54178,
+          "end_position": 54181,
+          "parsed_value": 6.0,
+          "context": "\n3\nSection 7(1)(a) and (2)(a) (maximum penalty of >>>six<<< months' imprisonment or fine not exceeding $1000\n"
+        },
+        {
+          "text": "three",
+          "start_position": 54290,
+          "end_position": 54295,
+          "parsed_value": 3.0,
+          "context": "\n4\nSection 7(1)(a) and (2)(b) (maximum penalty of >>>three<<< months' imprisonment or fine not exceeding $500\no"
+        },
+        {
+          "text": "seven",
+          "start_position": 54464,
+          "end_position": 54469,
+          "parsed_value": 7.0,
+          "context": "; Misuse of Drugs Act, s 9(1) (maximum penalty\nof >>>seven<<< years' imprisonment).\n6\nMisuse of Drugs Act, s 6("
+        },
+        {
+          "text": "eight",
+          "start_position": 54545,
+          "end_position": 54550,
+          "parsed_value": 8.0,
+          "context": "isuse of Drugs Act, s 6(1)(f) (maximum penalty of >>>eight<<< years' imprisonment).\n7\nSee Police v Smith [2021]"
+        },
+        {
+          "text": "six",
+          "start_position": 54626,
+          "end_position": 54629,
+          "parsed_value": 6.0,
+          "context": "ee Police v Smith [2021] NZDC 16366 (sentenced to >>>six<<< months' community detention, nine months'\nsupervi"
+        },
+        {
+          "text": "nine",
+          "start_position": 54659,
+          "end_position": 54663,
+          "parsed_value": 9.0,
+          "context": "66 (sentenced to six months' community detention, >>>nine<<< months'\nsupervision and 200 hours' community work"
+        },
+        {
+          "text": "three",
+          "start_position": 58735,
+          "end_position": 58740,
+          "parsed_value": 3.0,
+          "context": "he Misuse of Drugs Act 1975 carrying a penalty of >>>three<<<, rather than seven,\nyears' imprisonment.\n59\nUnder"
+        },
+        {
+          "text": "seven",
+          "start_position": 58754,
+          "end_position": 58759,
+          "parsed_value": 7.0,
+          "context": "Act 1975 carrying a penalty of three, rather than >>>seven<<<,\nyears' imprisonment.\n59\nUnderwood v R, above n 5"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

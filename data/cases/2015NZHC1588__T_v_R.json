@@ -1,0 +1,512 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "T v R",
+    "year": 2015,
+    "citation": "[2015] NZHC 1588",
+    "court": "NZHC",
+    "court_location": "Dunedin",
+    "judge_name": "Gendall J",
+    "counsel_prosecution": "C A Brooke for Respondent; Crown Law, Wellington",
+    "counsel_defence": "A Dawson for Appellant T; A Stevens for Appellant N; Public Defence Service, Dunedin; Anne Stevens, Dunedin"
+  },
+  "charges_context": {
+    "nature_of_charges": "Incest",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against District Court pre-trial decision ruling DNA evidence admissible. High Court dismissed appeal but on different grounds than District Court."
+  },
+  "evidence_details": {
+    "type_of_evidence": "DNA evidence from blood sample taken from deceased infant during post-mortem",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unlawful search and seizure",
+        "quote": "Judge Crosbie considered whether the appellants' right to be free from unlawful search and seizure, as affirmed by s 21 of the New Zealand Bill of Rights Act 1990 (NZBORA), was breached. He found that NZBORA protects only living people and, therefore, this right was not breached as O was deceased at the time the sample was taken."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The High Court found the evidence was improperly obtained under s 30(5)(a) as a breach of the Human Tissue Act 2008, though the District Court had found NZBORA did not apply to the deceased."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I have found there was no lawful basis under either the CA or the HTA for the taking of O's blood sample. It was therefore taken in breach of the HTA.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "In the context of a human tissue regime which is tightly regulated, with consent and spiritual and cultural values and beliefs at the fore, in my view any interference with a human corpse which is not justified by law is inherently serious. This is so even where the corpse is subject to a post-mortem examination which of itself is inherently invasive. That said, the factual reality in the circumstances of this case (like any post-mortem) is that O's body was far from inviolate but for the taking of the blood sample.",
+      "note": "Court acknowledged seriousness but also noted body was already subject to invasive post-mortem"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "There has been no suggestion here of bad faith by the Police, the Coroner or the pathologist. It seems that at the time the sample was taken, and then subsequently used, all official parties considered the course adopted to be open to them. I agree with Judge Crosbie's conclusion that the evidence does not indicate any bad faith on the part of the Police, the Coroner or the pathologist. However, it is perhaps relevant here that Detective Durant did not turn his mind to alternative methods of collecting such samples.",
+      "note": "No bad faith but failure to consider alternatives"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Largely I have addressed this issue already. It is sufficient to record that the evidence in question is highly probative and relevant. Indeed, it is central to the prosecution case.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Both appellants are charged with incest. This carries a maximum penalty of 10 years' imprisonment. It is a serious crime.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As I have noted above, concerns remain as to whether a warrant under s 6 of the SSA can specify a human corpse as a 'thing' to be searched to obtain evidential material. However, on the facts of this case, that issue does not require resolution. Because the post-mortem examination would have, and did in fact, yield human tissue which could have been used to obtain a DNA sample (i.e. the spleen sample retained by Dr Hung for this express purpose), the Police would have been able to obtain a search warrant to search the pathology department (or other area where the sample was stored), specifying the spleen sample as the relevant evidential material.",
+      "note": "Court found alternative technique was available - search warrant for spleen sample already lawfully taken"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "In the circumstances of this case in my judgment there are no realistic alternatives to exclusion of the evidence.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "This is plainly not a factor which has application to the current proceeding.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Judge Crosbie makes some suggestion in his judgment that there may have been some urgency in obtaining the evidence. However, even on His Honour's analysis, this argument may not be a strong one. The reality is that release of the body of O could have been delayed. However, it is not clear this would have helped because of the potential issues with obtaining evidence from a human corpse. In any event, the case for urgency is even further diminished when the alternative investigatory technique I have identified to obtain a lawfully obtained DNA sample (the spleen sample) which, on the case presented, does not appear to have been at immediate risk of destruction.",
+      "note": "Court found urgency argument weak"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Importance of evidence for the prosecution (Shaheed factor)",
+        "direction": "favours_admission",
+        "quote": "In a case such as incest, DNA evidence will often go to the heart of a prosecution case. To exclude such evidence would either inflict substantial damage upon, or mark the death knell of, the prosecution case. The importance of the evidence might be summarised in the following expert evidence of one of the prosecution witnesses, Ms Veth, a forensic biologist with ESR: 'A statistical assessment of these [DNA] results has been undertaken and it has been determined that the likelihood of obtaining these DNA results is at least six hundred thousand times more likely if Mr T is O's biological father rather than if another male, unrelated to Mr T and chosen at random from the general New Zealand population was the biological father. This statistic can be expressed in words to mean that the DNA evidence provides very strong scientific support for the proposition that Mr T is O's biological father.'"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted balancing exercise but did not expressly invoke either limb of s 30(2)(b) in those terms"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, [2010] 3 NZLR 734",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Takamore v Clarke [2012] NZSC 116, [2013] 2 NZLR 733",
+        "case_name": "Takamore v Clarke",
+        "neutral_citation": "[2012] NZSC 116",
+        "court": "NZSC",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v D(B) 2011 ONCA 51, [2011] OJ No 198, (2011) 273 OAC 241",
+        "case_name": "R v D(B)",
+        "neutral_citation": "2011 ONCA 51",
+        "court": "other_jurisdiction",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Coleman [1996] 2 NZLR 525 (CA)",
+        "case_name": "R v Coleman",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1996
+      },
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Practice Note — R v Leonard [2007] NZCA 452, [2008] 2 NZLR 218",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Lethborg [2008] NZCA 236",
+        "case_name": "R v Lethborg",
+        "neutral_citation": "[2008] NZCA 236",
+        "court": "NZCA",
+        "year": 2008
+      }
+    ],
+    "precedent_application": "Court applied R v Gwaze for the proposition that s 30 requires a legal assessment, not discretion. Applied Hamed v R and R v Williams on standing. Considered R v Shaheed on importance of evidence as a factor. Distinguished Canadian case R v D(B) on basis that Canadian Criminal Code expressly provided for bodily samples 'on or within' body, unlike New Zealand's Search and Surveillance Act.",
+    "specific_reasoning": "The court engaged in detailed statutory interpretation of the Coroners Act 2006, Human Tissue Act 2008, and Search and Surveillance Act 2012. Found that the blood sample was taken solely for police purposes, not for the post-mortem, and therefore exceeded the scope of the Coroners Act. Found that s 20(a) of the Human Tissue Act did not provide lawful authority merely because police were investigating a crime. Concluded that while the evidence was improperly obtained, exclusion would be disproportionate given the seriousness of the offence, the high probative value of the evidence, the absence of bad faith, and the availability of alternative investigatory techniques that could have been used."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "DNA evidence from blood sample",
+        "admissible": true,
+        "reason": "Although improperly obtained, exclusion would be disproportionate to the impropriety",
+        "quote": "Weighing all of the matters, and stepping back to take a holistic assessment of the impropriety and the consequence of excluding the evidence, I have reached the clear conclusion that to exclude the evidence would be disproportionate to the impropriety."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved novel issues regarding the intersection of the Coroners Act 2006, Human Tissue Act 2008, and Search and Surveillance Act 2012. The court left open complex questions about whether a human body can be a 'thing' searchable under s 6 of the SSA, finding it unnecessary to resolve those issues because a search warrant could have been obtained for the lawfully-taken spleen sample stored in the pathology department. The case also involved cultural and spiritual considerations regarding Māori beliefs about the sanctity of human remains and the circle of life requiring bodies to be returned whole to Papatuanuku.",
+    "reasoning_summary": "The High Court found the blood sample was improperly obtained because: (1) it was not necessary for the post-mortem (Dr Hung had already taken a spleen sample for DNA testing); (2) it was taken solely to provide to police; (3) this exceeded the scope of the Coroners Act; and (4) the Human Tissue Act did not authorize it merely because police were investigating a crime. However, the court found exclusion disproportionate because: (1) the offence was serious (10 years maximum); (2) the evidence was highly probative and central to the prosecution case; (3) there was no bad faith; (4) alternative investigatory techniques were available (search warrant for the lawfully-taken spleen sample); and (5) no alternative remedies to exclusion existed. The appeal was dismissed, upholding admission on different grounds than the District Court."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a comprehensive judgment with detailed analysis of multiple statutory regimes. The court's finding that the evidence was improperly obtained differs from the District Court's reasoning, but the ultimate outcome (admission) is the same. The court expressly noted that its views on whether a human body can be a 'thing' under the Search and Surveillance Act were obiter and tentative, as those issues did not require resolution. The s 30(2)(b) balancing exercise was conducted but the court did not expressly invoke the language of 'weight given to impropriety' or 'effective and credible system of justice' in those specific terms.",
+    "processed_date": "2026-07-30T14:15:35.266565",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.95,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:15:35.268019",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 2844,
+          "end_position": 2848,
+          "parsed_value": 4.0,
+          "context": "his appeal requires me to determine the following >>>four<<< issues:\n(a)\nwhether the appellants should be gran"
+        },
+        {
+          "text": "one",
+          "start_position": 7454,
+          "end_position": 7457,
+          "parsed_value": 1.0,
+          "context": "arrived, Ms N\ninformed them that she was the only >>>one<<< home and the noise had emanated from a phone call"
+        },
+        {
+          "text": "two",
+          "start_position": 7654,
+          "end_position": 7657,
+          "parsed_value": 2.0,
+          "context": "ked whether\nhe had any children. He stated he had >>>two<<< children, S, a daughter born on 2 August 2011 and"
+        },
+        {
+          "text": "One",
+          "start_position": 8303,
+          "end_position": 8306,
+          "parsed_value": 1.0,
+          "context": "because their relationship would become apparent. >>>One<<< of the Police officers, Constable Pearce, saw\nthe"
+        },
+        {
+          "text": "one",
+          "start_position": 9830,
+          "end_position": 9833,
+          "parsed_value": 1.0,
+          "context": "e against the appellants alleging incest a\nstrong >>>one<<<.\nDistrict Court decision\n[16]\nAt the hearing in t"
+        },
+        {
+          "text": "one",
+          "start_position": 10690,
+          "end_position": 10693,
+          "parsed_value": 1.0,
+          "context": "n of that person's powers under any law.’\n[35]\nOn >>>one<<< reading, the intent of the section is to authoris"
+        },
+        {
+          "text": "two",
+          "start_position": 17525,
+          "end_position": 17528,
+          "parsed_value": 2.0,
+          "context": "l case. This\nreflects the different nature of the >>>two<<< forms of trial and the view that, in a judge-alon"
+        },
+        {
+          "text": "three",
+          "start_position": 19669,
+          "end_position": 19674,
+          "parsed_value": 3.0,
+          "context": "iteria do not require elaboration, but we do make >>>three<<< points. First, expediency\nhas always been an impo"
+        },
+        {
+          "text": "one",
+          "start_position": 21234,
+          "end_position": 21237,
+          "parsed_value": 1.0,
+          "context": "he admissibility of evidence that is important to\n>>>one<<< of the parties;\n(f)\nthe matter cannot be dealt wi"
+        },
+        {
+          "text": "one",
+          "start_position": 25075,
+          "end_position": 25078,
+          "parsed_value": 1.0,
+          "context": "to decide whether to direct a post-mortem and, if >>>one<<< is\ndirected, to determine whether to authorise ce"
+        },
+        {
+          "text": "one",
+          "start_position": 25458,
+          "end_position": 25461,
+          "parsed_value": 1.0,
+          "context": "(d)\nto decide whether to open an inquiry (and, if >>>one<<< is to be\nconducted, whether an inquest should be "
+        },
+        {
+          "text": "one",
+          "start_position": 29439,
+          "end_position": 29442,
+          "parsed_value": 1.0,
+          "context": "\n[34]\nFrom the time the Police suspect a death is >>>one<<< which must be reported to the Coroner, they have\n"
+        },
+        {
+          "text": "one",
+          "start_position": 32561,
+          "end_position": 32564,
+          "parsed_value": 1.0,
+          "context": ", but only if—\n(a)\nthe part or sample is a minute >>>one<<< received, removed, or taken\nfor microscopic analy"
+        },
+        {
+          "text": "one",
+          "start_position": 49743,
+          "end_position": 49746,
+          "parsed_value": 1.0,
+          "context": ")\nthe performance of a post-mortem of a body that >>>one<<< of the following\ncompetent legal authorities has,"
+        },
+        {
+          "text": "one",
+          "start_position": 49803,
+          "end_position": 49806,
+          "parsed_value": 1.0,
+          "context": " following\ncompetent legal authorities has, under >>>one<<< of the following enactments,\ndirected or ordered "
+        },
+        {
+          "text": "One",
+          "start_position": 55071,
+          "end_position": 55074,
+          "parsed_value": 1.0,
+          "context": "ng\ninformed consent, save for limited exceptions. >>>One<<< of those limited exceptions is for “criminal just"
+        },
+        {
+          "text": "one",
+          "start_position": 55306,
+          "end_position": 55309,
+          "parsed_value": 1.0,
+          "context": "ssue: 33\n“ … the concept of the circle of life is >>>one<<< that has universal application, but special recog"
+        },
+        {
+          "text": "one",
+          "start_position": 58031,
+          "end_position": 58034,
+          "parsed_value": 1.0,
+          "context": "ee with\nJudge Crosbie's contention that: 37\n“[o]n >>>one<<< reading, the intent of the section is to authoris"
+        },
+        {
+          "text": "one",
+          "start_position": 59399,
+          "end_position": 59402,
+          "parsed_value": 1.0,
+          "context": "warrantless\nsearches are permissible. This is not >>>one<<< of them, nor has counsel for the respondent befor"
+        },
+        {
+          "text": "One",
+          "start_position": 59695,
+          "end_position": 59698,
+          "parsed_value": 1.0,
+          "context": "g of an act which would otherwise\nbe illegal”. 39 >>>One<<< might wonder why the Police would ever need a war"
+        },
+        {
+          "text": "one",
+          "start_position": 60711,
+          "end_position": 60714,
+          "parsed_value": 1.0,
+          "context": ")\nthe performance of a post-mortem of a body that >>>one<<< of the following competent\nlegal authorities has,"
+        },
+        {
+          "text": "one",
+          "start_position": 60771,
+          "end_position": 60774,
+          "parsed_value": 1.0,
+          "context": " following competent\nlegal authorities has, under >>>one<<< of the following enactments, directed or ordered "
+        },
+        {
+          "text": "two",
+          "start_position": 64838,
+          "end_position": 64841,
+          "parsed_value": 2.0,
+          "context": " human body, or the blood of a human. This raises >>>two<<< main questions.\nFirst, whether Parliament intende"
+        },
+        {
+          "text": "two",
+          "start_position": 65292,
+          "end_position": 65295,
+          "parsed_value": 2.0,
+          "context": "eeding, I have concluded that resolution of these >>>two<<< broader issues, strictly speaking, is not\nnecessa"
+        },
+        {
+          "text": "one",
+          "start_position": 65538,
+          "end_position": 65541,
+          "parsed_value": 1.0,
+          "context": "until a later date. In this case, the warrant (if >>>one<<< had\nbeen sought) could have specified the relevan"
+        },
+        {
+          "text": "one",
+          "start_position": 65914,
+          "end_position": 65917,
+          "parsed_value": 1.0,
+          "context": "techniques to obtain a DNA sample, albeit not the >>>one<<< advocated for by the Crown.\n[83]\nIf I had been re"
+        },
+        {
+          "text": "two",
+          "start_position": 66524,
+          "end_position": 66527,
+          "parsed_value": 2.0,
+          "context": "would require comprehensive argument.\n[85]\nOf the >>>two<<< issues noted at [81] above, the statutory interpr"
+        },
+        {
+          "text": "one",
+          "start_position": 67544,
+          "end_position": 67547,
+          "parsed_value": 1.0,
+          "context": " the Summary Proceedings Act 1957] be\nreplaced by >>>one<<< that requires that there be reasonable grounds to"
+        },
+        {
+          "text": "one",
+          "start_position": 69411,
+          "end_position": 69414,
+          "parsed_value": 1.0,
+          "context": "aps may not readily\nencompass a body. Further, if >>>one<<< accepts that the phrase “place, vehicle, or other"
+        },
+        {
+          "text": "three",
+          "start_position": 72339,
+          "end_position": 72344,
+          "parsed_value": 3.0,
+          "context": "laimed to be her husband, and not\nher son), sired >>>three<<< incestuous children together. One of the children"
+        },
+        {
+          "text": "One",
+          "start_position": 72375,
+          "end_position": 72378,
+          "parsed_value": 1.0,
+          "context": "r son), sired three incestuous children together. >>>One<<< of the children, Wafu, died. The son took the\n“li"
+        },
+        {
+          "text": "two",
+          "start_position": 72698,
+          "end_position": 72701,
+          "parsed_value": 2.0,
+          "context": "ting. Samples were also taken\nby warrant from the >>>two<<< suspects. No warrant was obtained, however, for t"
+        },
+        {
+          "text": "one",
+          "start_position": 74342,
+          "end_position": 74345,
+          "parsed_value": 1.0,
+          "context": "orensic DNA analysis, of any number of samples of >>>one<<< or more bodily\nsubstances that is reasonably requ"
+        },
+        {
+          "text": "one",
+          "start_position": 84704,
+          "end_position": 84707,
+          "parsed_value": 1.0,
+          "context": "be summarised in the following expert evidence of >>>one<<< of the\nprosecution witnesses, Ms Veth, a forensic"
+        },
+        {
+          "text": "six",
+          "start_position": 84937,
+          "end_position": 84940,
+          "parsed_value": 6.0,
+          "context": "lihood of obtaining these DNA results is at least >>>six<<< hundred thousand times more\nlikely if Mr T is O's"
+        },
+        {
+          "text": "hundred",
+          "start_position": 84941,
+          "end_position": 84948,
+          "parsed_value": 100.0,
+          "context": "od of obtaining these DNA results is at least six >>>hundred<<< thousand times more\nlikely if Mr T is O's biologi"
+        },
+        {
+          "text": "thousand times",
+          "start_position": 84949,
+          "end_position": 84963,
+          "parsed_value": 1000.0,
+          "context": "taining these DNA results is at least six hundred >>>thousand times<<< more\nlikely if Mr T is O's biological father rath"
+        },
+        {
+          "text": "one",
+          "start_position": 89005,
+          "end_position": 89008,
+          "parsed_value": 1.0,
+          "context": "our's analysis, this argument may not be a strong\n>>>one<<<. The reality is that release of the body of O cou"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

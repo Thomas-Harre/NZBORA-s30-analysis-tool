@@ -1,0 +1,233 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Ely v Wellington City Council",
+    "year": 2012,
+    "citation": "[2012] NZHC 477",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Collins J",
+    "counsel_prosecution": "B J Lupton for Respondent; DLA Phillips Fox, Wellington for Respondent",
+    "counsel_defence": "self-represented"
+  },
+  "charges_context": {
+    "nature_of_charges": "Breach of Land Transport (Road User) Rule 2004, cl 6.14(1) - parking on footpath",
+    "offence_categories": [
+      "traffic",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from Justices of the Peace decision upholding infringement notice"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Photographs taken by enforcement officer using mobile phone while driving, and witness testimony",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "no"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 18",
+        "description": "Freedom of movement - appellant argued Rules preclude taxi drivers from conducting duties safely",
+        "quote": "I have given careful consideration to this issue. In particular I have focused upon the question of whether or not the right to freedom of movement provisions in s 18 of the New Zealand Bill of Rights Act may be engaged. In the end I have concluded that provision has not been breached."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court considered whether s 18 freedom of movement was engaged but concluded it was not breached"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Mr Ely is correct when he submits that Mr Visser took the two photographs presented in evidence in breach of cl 7.3A(1)(f) of the Rules. That is to say, Mr Visser used 'a mobile phone in a way other than a way described in paragraphs (a) to (e)' of cl 7.3A(1) of the Rules.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "No NZBORA right was found to be breached in relation to the evidence gathering"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found impropriety but did not characterize its nature in terms of deliberateness, recklessness or bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "While it was no doubt helpful and convenient for Mr Visser to photograph what he saw, it was not necessary for him to do so. It would have been quite sufficient for Mr Visser to have made a note of what he saw and then given evidence of what he had observed.",
+      "note": "Court noted alternative technique was available and sufficient - witness testimony without photographs"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court explicitly declined to undertake s 30(2)(b) balancing: 'Having concluded that the photographic evidence was improperly obtained I put to one side whether or not that evidence could nevertheless had been admitted pursuant to s 30(2)(b) of the Evidence Act 2006. It is unnecessary to undertake that assessment in the circumstances of this case because the respondent's case was not dependent on the photographs.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Andrew Butler and Petra Butler The New Zealand Bill of Rights Act: A Commentary (LexisNexis NZ Limited, Wellington, 2005)",
+        "case_name": "Butler and Butler - The New Zealand Bill of Rights Act: A Commentary",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2005
+      }
+    ],
+    "precedent_application": "Court cited Butler and Butler commentary on s 18 freedom of movement to determine scope of that right",
+    "specific_reasoning": "Court found no authority in New Zealand or cognate jurisdictions supporting appellant's submission that the Rules are incompatible with NZBORA provisions"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Photographs taken in breach of mobile phone rule",
+        "admissible": false,
+        "reason": "Improperly obtained in breach of cl 7.3A(1)(f) of Land Transport (Road User) Rule 2004; general exception in cl 1.8(3) did not apply as photographing was not necessary in execution of duty",
+        "quote": "Mr Ely is correct when he submits that Mr Visser took the two photographs presented in evidence in breach of cl 7.3A(1)(f) of the Rules... I do not agree with the respondent on this point. While it was no doubt helpful and convenient for Mr Visser to photograph what he saw, it was not necessary for him to do so."
+      },
+      {
+        "evidence_category": "Witness testimony of enforcement officer",
+        "admissible": true,
+        "reason": "Prosecution case not dependent on photographs; witness testimony alone was sufficient",
+        "quote": "It is unnecessary to undertake that assessment in the circumstances of this case because the respondent's case was not dependent on the photographs. Mr Visser's evidence was: 'At the time traffic was very … busy. It was, … , peak hour commuter traffic. … , I was stationary in the left lane and I observed a car parked on the footpath on the western side of the road, approximately adjacent to number 15.'"
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Unusual case where court found evidence improperly obtained but explicitly declined to conduct s 30(2)(b) balancing because prosecution case did not depend on the improperly obtained evidence. Court could rely on properly obtained witness testimony alone.",
+    "reasoning_summary": "Court found photographs were improperly obtained through breach of mobile phone driving rule. Enforcement officer's use of phone to photograph was not 'necessary' for execution of duty, so general exception did not apply. However, court did not need to determine whether exclusion would be proportionate under s 30(2)(b) because prosecution had sufficient evidence from witness testimony alone. Appeal dismissed on substantive grounds - no exception to parking rule applied to taxi driver's conduct."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is an unusual s 30 case because the court explicitly found impropriety but declined to undertake the s 30(2)(b) balancing exercise. The photographs were effectively excluded (or at least their admissibility was not determined) but the case proceeded on other evidence. The court's approach suggests that where improperly obtained evidence is not necessary to the prosecution case, the balancing exercise may be bypassed.",
+    "processed_date": "2026-07-30T12:46:35.688646",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.62,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:46:35.689346",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "Two",
+          "start_position": 2980,
+          "end_position": 2983,
+          "parsed_value": 2.0,
+          "context": "Land Transport (Road User) Rule\n2004 (the Rules). >>>Two<<< Justices of the Peace heard the charge and determ"
+        },
+        {
+          "text": "two",
+          "start_position": 4484,
+          "end_position": 4487,
+          "parsed_value": 2.0,
+          "context": "y Street. Mr Visser used his mobile phone to take >>>two<<< photographs of what he saw. The\nphotographs show "
+        },
+        {
+          "text": "five",
+          "start_position": 4649,
+          "end_position": 4653,
+          "parsed_value": 5.0,
+          "context": "e at the place where he had parked.\n(2)\nThere are >>>five<<< pedestrians in the photographs. They would have b"
+        },
+        {
+          "text": "two",
+          "start_position": 9721,
+          "end_position": 9724,
+          "parsed_value": 2.0,
+          "context": ") to (e).”\nJudgment appealed from\n[13]\nIn a brief >>>two<<<-page judgment the Justices of the Peace said inte"
+        },
+        {
+          "text": "two",
+          "start_position": 12092,
+          "end_position": 12095,
+          "parsed_value": 2.0,
+          "context": "s correct when he submits that Mr Visser took the >>>two<<< photographs presented in evidence in\nbreach of cl"
+        },
+        {
+          "text": "one",
+          "start_position": 13100,
+          "end_position": 13103,
+          "parsed_value": 1.0,
+          "context": "graphic evidence was improperly obtained I put to >>>one<<< side whether or\nnot that evidence could neverthel"
+        },
+        {
+          "text": "One",
+          "start_position": 15413,
+          "end_position": 15416,
+          "parsed_value": 1.0,
+          "context": "e concluded that provision has not been breached. >>>One<<< of the purposes of s\n18 is to allow people to mov"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

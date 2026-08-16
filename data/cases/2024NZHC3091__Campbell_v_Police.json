@@ -1,0 +1,289 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Campbell v Police",
+    "year": 2024,
+    "citation": "[2024] NZHC 3091",
+    "court": "NZHC",
+    "court_location": "Rotorua",
+    "judge_name": "Moore J",
+    "counsel_prosecution": "H Speight",
+    "counsel_defence": "R Jones"
+  },
+  "charges_context": {
+    "nature_of_charges": "Unlawful possession of a firearm and ammunition",
+    "offence_categories": [
+      "firearms"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal against pre-trial decision of Judge Bidois in District Court. Leave to appeal was granted."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Firearm and ammunition found in vehicle search",
+    "evidence_categories": [
+      "firearms_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "freedom of movement",
+        "description": "Unlawful stopping of vehicle breached freedom of movement",
+        "quote": "The unlawful stopping amounted to a breach of Mr Campbell's rights to freedom of movement and liberty of the person."
+      },
+      {
+        "provision": "liberty of the person",
+        "description": "Unlawful stopping breached liberty of the person",
+        "quote": "The unlawful stopping amounted to a breach of Mr Campbell's rights to freedom of movement and liberty of the person."
+      },
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure was infringed",
+        "quote": "Mr Campbell's right to be secure against unreasonable search and seizure was also infringed given it arose only because of those earlier rights infringements."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Fundamental rights were breached through unlawful stopping under s 114 of the Land Transport Act, which had no reasonable road transport purpose"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The stop here was unlawful. And given that the resultant search could not have happened without that illegality, it follows that the evidence that a firearm and ammunition were found was thus improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The unlawful stopping amounted to a breach of Mr Campbell's rights to freedom of movement and liberty of the person. Those are fundamental rights... the breaches here were nevertheless significant. I must thus proceed — as this Court did in Carr and Hamilton — on the basis that there were serious breaches of Mr Campbell's rights.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_exclusion",
+      "quote": "While Senior Constable Fillery's motivations were understandable and no doubt formulated in good faith, I agree with Mr Jones that the nature of the impropriety here was reckless.",
+      "note": "Court noted officer was highly experienced with over two decades of service and understood the parameters of s 114"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As Mr Jones properly accepted, these factors weigh in favour of admission.",
+      "note": "Considered together with seriousness of offence"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offending was serious, and the Judge was right to view that seriousness in light of the broader context in which the offending occurred — the aftermath of a major gang leader's death, with legitimate concerns over possible rival gang retribution and retaliation. But as Mr Jones submitted, the offending here was only moderately serious when viewed against the panoply of offending that comes before the Courts.",
+      "note": "Court characterized as moderately serious overall, noting unlikely imprisonment given lack of relevant previous convictions"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "As Mr Jones submitted, there were no other available techniques: a search warrant could not have been obtained and it would have been impractical to seek one in any event... In my view, the lack of other investigatory techniques must favour exclusion in this case. After all, the Court must be mindful that when it admits improperly obtained evidence, it is — in effect — granting powers to the state that it otherwise did not have.",
+      "note": "Court emphasized this weighs in favour of exclusion particularly where impropriety was not necessary to avoid danger and offending was not of the most serious kind"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "Finally, I turn to the availability of alternative remedies. It is accepted that there are none. In these circumstances, the only proper vindication of Mr Campbell's rights would be to restore him to the position he would have been in had those rights not been breached — thus, to exclude the evidence. I consider this to be yet another factor weighing in favour of exclusion.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "That is even more so when the impropriety was not necessary to avoid danger to any person",
+      "note": "Court noted impropriety was not necessary to avoid danger"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Absence of any basis for suspicion of offending at time of stop",
+        "direction": "favours_exclusion",
+        "quote": "And, unlike those cases, there was nothing at all that put the Police on notice to any potential offending (making the unavailability of other investigatory methods a factor weighing in favour of admission)."
+      },
+      {
+        "description": "Proper use of s 114 powers and public confidence",
+        "direction": "favours_exclusion",
+        "quote": "Section 114 is frequently invoked by the Police and forms part of the core powers that the Police possess to ensure the safety of our roads. The public has a right to expect that it will be properly invoked."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious improprieties that must be weighed against reasonably serious offending",
+      "quote": "For these reasons, I consider the evidence should be excluded. While the offending is reasonably serious, so too were the improprieties that uncovered it."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "I thus consider that allowing the evidence to be admissible would be to undermine the credibility and integrity of Police stoppings under s 114 and thus to undermine confidence in the Police and Courts as a whole."
+    },
+    "note": "Court emphasized public interest in ensuring Police powers are used for proper purposes"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamilton v Police [2022] NZHC 3162",
+        "case_name": "Hamilton v Police",
+        "neutral_citation": "[2022] NZHC 3162",
+        "court": "NZHC",
+        "year": 2022
+      },
+      {
+        "verbatim": "Carr v Police [2021] NZHC 2208",
+        "case_name": "Carr v Police",
+        "neutral_citation": "[2021] NZHC 2208",
+        "court": "NZHC",
+        "year": 2021
+      },
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, [2010] 3 NZLR 734",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Austin, Nichols & Co Inc v Stichting Lodestar [2007] NZSC 103, [2008] 2 NZLR 141",
+        "case_name": "Austin, Nichols & Co Inc v Stichting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Terrill v R [2022] NZCA 514",
+        "case_name": "Terrill v R",
+        "neutral_citation": "[2022] NZCA 514",
+        "court": "NZCA",
+        "year": 2022
+      },
+      {
+        "verbatim": "Police v Tapara [1990] 3 NZLR 199 (HC)",
+        "case_name": "Police v Tapara",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1990
+      },
+      {
+        "verbatim": "Po v Ministry of Transport [1987] 2 NZLR 756 (CA)",
+        "case_name": "Po v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1987
+      },
+      {
+        "verbatim": "R v Ngawaka HC Rotorua T 26-95, 7 November 1995",
+        "case_name": "R v Ngawaka",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1995
+      },
+      {
+        "verbatim": "Attorney-General v Jones (2001) 15 PRNZ 347 (CA)",
+        "case_name": "Attorney-General v Jones",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "M (CA84/2019) v R [2019] NZCA 203",
+        "case_name": "M v R",
+        "neutral_citation": "[2019] NZCA 203",
+        "court": "NZCA",
+        "year": 2019
+      }
+    ],
+    "precedent_application": "Court distinguished Hamilton and Carr from the present case, finding them applicable rather than distinguishable as the District Court had found. Court applied Terrill v R to establish that s 114 requires a reasonable road transport purpose, not merely obtaining driver details. Court applied Carr regarding antecedent illegality infecting subsequent search.",
+    "specific_reasoning": "Court rejected District Court's distinction of Hamilton and Carr, finding this case more similar to those precedents. Unlike Terrill where officer had experience-based reason to suspect licensing issue, here there was no reasonable basis for the stop. Court emphasized that unlike Carr where there was suspected illegal activity, here there was nothing at all to put Police on notice of potential offending, making this case even stronger for exclusion."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Firearm and ammunition",
+        "admissible": false,
+        "reason": "Evidence excluded under s 30 as exclusion proportionate to impropriety - serious breaches of fundamental rights through reckless unlawful stopping with no reasonable basis, no alternative investigatory techniques or remedies available, and admission would undermine credibility and integrity of s 114 powers",
+        "quote": "The evidence obtained as a consequence of Senior Constable Fillery's unlawful stopping is inadmissible."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case arose in context of gang funeral following homicide, with heightened tensions between rival gangs. Vehicle occupants were gang-affiliated and turned down a no-exit road, which officer found suspicious. However, nothing about the driving or vehicle itself was unlawful or gave reasonable cause for concern. Officer was highly experienced (over 20 years service) and understood s 114 parameters but stopped vehicle primarily for intelligence-gathering purposes given gang tensions.",
+    "reasoning_summary": "High Court reversed District Court, finding stop unlawful as it lacked reasonable road transport purpose - officer's primary objective was intelligence-gathering about gang members, not road safety. Court found serious breaches of fundamental rights (freedom of movement, liberty, s 21) through reckless impropriety by experienced officer. Despite moderately serious offending in concerning context, exclusion was proportionate given: no reasonable basis for stop, no alternative investigatory techniques or remedies, impropriety not necessary to avoid danger, and need to maintain integrity of frequently-used s 114 powers. Court emphasized that gang affiliation does not diminish NZBORA protections and that admission would effectively grant state powers it does not have."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment with detailed s 30 analysis. All key factors explicitly addressed. Minor uncertainty only around whether 'firearms_physical' is the best evidence category label, but substance is clear.",
+    "processed_date": "2026-07-30T20:07:51.569855",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:07:51.570310",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2982,
+          "end_position": 2985,
+          "parsed_value": 1.0,
+          "context": "he intersection.\n[9]\nSenior Constable Fillery was >>>one<<< of the Police team stationed at the intersection."
+        },
+        {
+          "text": "two",
+          "start_position": 15153,
+          "end_position": 15156,
+          "parsed_value": 2.0,
+          "context": " from the Senior Constable's evidence that he had >>>two<<< ostensible reasons for doing so.\nFirst, in case “"
+        },
+        {
+          "text": "two",
+          "start_position": 23839,
+          "end_position": 23842,
+          "parsed_value": 2.0,
+          "context": "stable was a highly experienced officer with over\n>>>two<<< decades of service at the time of this incident. "
+        },
+        {
+          "text": "one",
+          "start_position": 26343,
+          "end_position": 26346,
+          "parsed_value": 1.0,
+          "context": "tained\nand it would have been impractical to seek >>>one<<< in any event.\n[54]\nIn my view, the lack of other "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

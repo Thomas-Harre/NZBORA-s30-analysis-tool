@@ -1,0 +1,363 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Nunan",
+    "year": 2008,
+    "citation": "HC Auckland CRI-2007-092-773, 18 March 2008",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Harrison J",
+    "counsel_prosecution": "Peter Dean (Meredith Connell, Auckland)",
+    "counsel_defence": "Matthew Goodwin and Elizabeth Turner (Matthew Goodwin, Auckland)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possessing methamphetamine for supply and unlawful possession of a pistol",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application by Crown"
+  },
+  "evidence_details": {
+    "type_of_evidence": "21 grams of methamphetamine and a pistol seized from warrantless search of vehicle",
+    "evidence_categories": [
+      "drugs_physical",
+      "firearms"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Protection against unreasonable search and seizure",
+        "quote": "if I am wrong in that conclusion and the evidence was improperly obtained as a result of an unlawful and thus unreasonable search (s 21 New Zealand Bill of Rights Act 1990)"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court considered whether the warrantless search was unreasonable under s 21 NZBORA, but found the police were not conducting a search when they observed the bag in plain view"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "in my judgment the police officers were acting lawfully and were not conducting an unauthorised search when they saw the bag containing methamphetamine in the car. Given that its discovery obviously constituted reasonable grounds for invoking statutory powers, I am satisfied the search was lawful.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "I accept that the right of protection against unreasonable search cannot be underestimated. However, in the hierarchy of rights, citizens have less expectation of privacy when driving a motor vehicle on a public road than when they are inside their homes",
+      "note": "Court acknowledged importance of right but found lower expectation of privacy in vehicle context"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "There was no gross impropriety. A suggestion of bad faith heralded in Mr Goodwin's written synopsis was not pursued in cross-examination",
+      "note": "Court found no gross impropriety and rejected bad faith suggestion"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the improperly obtained evidence is high. On its face it is obviously reliable and points compellingly to guilt",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offending is serious. It establishes drug dealing and unlawful possession of firearms. A term of imprisonment is inevitable upon conviction",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Other investigatory techniques would inevitably have disclosed the offending. Mr Nunan admitted that he was a forbidden driver. The police were bound to impound the vehicle: s 96(1)(c) Land Transport Act 1998. The bag would inevitably have been seen in this process and a warrant readily obtained. Also, as Mr Dean submits, the police officers were empowered to search Mr Nunan either in person or take from him any property found 'in his possession' once he was in custody: s 57A Police Act 1958. The motor vehicle and its contents were plainly in his possession",
+      "note": "Court found evidence would inevitably have been discovered through lawful means"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "I accept there are no alternative remedies to exclusion which could adequately redress Mr Nunan if there was a breach",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Any impropriety was not necessary to avoid imminent danger",
+      "note": "Court characterized this factor as neutral"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no real danger",
+      "note": "Court characterized this factor as neutral (appears to be addressing urgency in context of danger)"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Inevitable discovery through vehicle impoundment inventory",
+        "direction": "favours_admission",
+        "quote": "it may have been lawful for the police to search the car in order to make an inventory of the property in it which was to be impounded: R v Ngan CA220/06 1 December 2006"
+      },
+      {
+        "description": "Property interest at lowest end of scale",
+        "direction": "favours_admission",
+        "quote": "the property interest was at the lowest end of the scale"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I am satisfied that exclusion would undermine the credibility and effectiveness of our system of justice: s 30(2)(b)",
+      "note": null
+    },
+    "note": "Court found that even if evidence was improperly obtained, exclusion would be disproportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Fraser (1997) 15 CRNZ 44 (CA)",
+        "case_name": "R v Fraser",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Jefferies [1994] 1 NZLR 290",
+        "case_name": "R v Jefferies",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Dodgson (1995) 2 HRNZ 300 (CA)",
+        "case_name": "R v Dodgson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Maihi (2002) 19 CRNZ 453 (CA)",
+        "case_name": "R v Maihi",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Iwihora CA463/06 5 February 2007",
+        "case_name": "R v Iwihora",
+        "neutral_citation": "CA463/06",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Ngan CA220/06 1 December 2006",
+        "case_name": "R v Ngan",
+        "neutral_citation": "CA220/06",
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Wise (1992) 70 CCC(3d) 193",
+        "case_name": "R v Wise",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1992
+      }
+    ],
+    "precedent_application": "The court applied the plain view doctrine from Fraser and Dodgson, finding that visual observation of items in plain view does not constitute a search. The court distinguished the case from situations involving intrusion into hidden places or reasonable expectations of privacy.",
+    "specific_reasoning": "The court relied on Fraser's statement that 'it is not a search to observe that which is open to view' and Dodgson's principle that 'what was seen was visible from an external inspection. No intrusion occurred or was required.' The court found the officers were not 'probing or exploring hidden places' but merely observing what was 'sitting on the floor of the vehicle's interior, plainly visible to any onlooker.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All evidence obtained from warrantless search (methamphetamine and pistol)",
+        "admissible": true,
+        "reason": "Search was lawful as police observed contraband in plain view before invoking search powers; alternatively, even if improperly obtained, exclusion would be disproportionate under s 30(2)(b)",
+        "quote": "I am satisfied that all the evidence obtained by the police from their search of Mr Nunan's vehicle at Manurewa on 17 January 2007 is admissible at this trial"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved contemporaneous sighting of contraband by three officers, two with torch and one without. The court made detailed credibility findings about the officers' observations. The defendant had given a false name and was a forbidden driver, leading to inevitable vehicle impoundment.",
+    "reasoning_summary": "The court found the police were not conducting a search when they observed a bag of methamphetamine in plain view in the footwell of the vehicle. The observation was lawful and provided reasonable grounds for invoking statutory search powers. In the alternative, even if the evidence was improperly obtained, all s 30(3) factors except alternative remedies favoured admission, and exclusion would undermine the credibility and effectiveness of the justice system. The evidence would inevitably have been discovered through lawful vehicle impoundment procedures."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "s30_3_factors.h_urgency.quote"
+    ],
+    "reviewer_notes": "The court's discussion of factor (h) urgency appears brief and possibly conflated with factor (g) danger. The quote 'There was no real danger' may relate to both factors. The court characterized factors (6), (7), and (8) as 'neutral' and stated 'The last three factors are neutral' but the numbering suggests these are factors (f), (g), and (h). However, the court's analysis of factor (f) alternative remedies appears to favour exclusion rather than being neutral, creating some ambiguity in the characterization.",
+    "processed_date": "2026-07-30T11:07:29.105390",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.93,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Auckland CRI-2007-092-773, 18 March 2008'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:07:29.107423",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 454,
+          "end_position": 457,
+          "parsed_value": 2.0,
+          "context": "f traffic offences; while interviewing occupants, >>>two<<< officers contemporaneously\nsaw snaplock bag of me"
+        },
+        {
+          "text": "two",
+          "start_position": 2518,
+          "end_position": 2521,
+          "parsed_value": 2.0,
+          "context": "ulness of the search. Accordingly I must follow a >>>two<<<-stage process of,\nfirst, deciding whether or not "
+        },
+        {
+          "text": "three",
+          "start_position": 2783,
+          "end_position": 2788,
+          "parsed_value": 3.0,
+          "context": "s 30 Evidence\nAct 2006.\n[4]\nI heard evidence from >>>three<<< police officers yesterday. The driver, Mr Nunan, "
+        },
+        {
+          "text": "two",
+          "start_position": 4467,
+          "end_position": 4470,
+          "parsed_value": 2.0,
+          "context": "mained seated within his car. There were\nat least >>>two<<< passengers. The driver said he did not have his l"
+        },
+        {
+          "text": "two",
+          "start_position": 5292,
+          "end_position": 5295,
+          "parsed_value": 2.0,
+          "context": "o Constable Homan's earlier call. He directed the >>>two<<< other officers to speak with the\nfemale passenger"
+        },
+        {
+          "text": "three",
+          "start_position": 5575,
+          "end_position": 5580,
+          "parsed_value": 3.0,
+          "context": "nts given of immediately subsequent events by the >>>three<<< officers diverge. Mr Goodwin\nemphasises the natur"
+        },
+        {
+          "text": "four",
+          "start_position": 6293,
+          "end_position": 6297,
+          "parsed_value": 4.0,
+          "context": "aduated from police college in October 2006, some >>>four<<< months\npreviously. Constable Lamb, who has since "
+        },
+        {
+          "text": "three",
+          "start_position": 6440,
+          "end_position": 6445,
+          "parsed_value": 3.0,
+          "context": " field training\nofficer.\n[11]\nIt appears that the >>>three<<< officers were occupied for about 10 or 15 minutes"
+        },
+        {
+          "text": "three",
+          "start_position": 6516,
+          "end_position": 6521,
+          "parsed_value": 3.0,
+          "context": "ed for about 10 or 15 minutes in interviewing the >>>three<<<\npassengers. One of either Constable Stenson or La"
+        },
+        {
+          "text": "One",
+          "start_position": 6534,
+          "end_position": 6537,
+          "parsed_value": 1.0,
+          "context": " 15 minutes in interviewing the three\npassengers. >>>One<<< of either Constable Stenson or Lamb may or may no"
+        },
+        {
+          "text": "two",
+          "start_position": 8585,
+          "end_position": 8588,
+          "parsed_value": 2.0,
+          "context": " conferring for a second time with both\nthe other >>>two<<< officers and deciding to exercise his powers of s"
+        },
+        {
+          "text": "two",
+          "start_position": 8715,
+          "end_position": 8718,
+          "parsed_value": 2.0,
+          "context": "dwin cross-examined each officer with great care, >>>two<<< critical factors are not in\ndispute. One is that "
+        },
+        {
+          "text": "One",
+          "start_position": 8756,
+          "end_position": 8759,
+          "parsed_value": 1.0,
+          "context": "at care, two critical factors are not in\ndispute. >>>One<<< is that all three constables saw the plastic bag "
+        },
+        {
+          "text": "three",
+          "start_position": 8772,
+          "end_position": 8777,
+          "parsed_value": 3.0,
+          "context": "tical factors are not in\ndispute. One is that all >>>three<<< constables saw the plastic bag in open view in th"
+        },
+        {
+          "text": "one",
+          "start_position": 13298,
+          "end_position": 13301,
+          "parsed_value": 1.0,
+          "context": "al rights, individual freedom and dignity, on the >>>one<<< hand, and\ncommunity rights, the investigation and"
+        },
+        {
+          "text": "one",
+          "start_position": 13798,
+          "end_position": 13801,
+          "parsed_value": 1.0,
+          "context": "equired. That\nthe constable had to crouch down is >>>one<<< aspect to be taken into account. Another, more ge"
+        },
+        {
+          "text": "two",
+          "start_position": 14721,
+          "end_position": 14724,
+          "parsed_value": 2.0,
+          "context": "onstable Stenson's actions and those of the other >>>two<<< officers contemporaneously\nor immediately thereaf"
+        },
+        {
+          "text": "three",
+          "start_position": 19462,
+          "end_position": 19467,
+          "parsed_value": 3.0,
+          "context": "nger;\n(8)\nThere was no real danger.\n[28]\nThe last >>>three<<< factors are neutral. All the others tip the balan"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

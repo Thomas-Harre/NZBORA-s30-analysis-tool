@@ -1,0 +1,579 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Sullivan v R",
+    "year": 2021,
+    "citation": "[2021] NZHC 3381",
+    "court": "NZHC",
+    "court_location": "Timaru",
+    "judge_name": "Nation J",
+    "counsel_prosecution": "R McDonald for the Respondent; Crown Solicitor, Timaru",
+    "counsel_defence": "P J Norcross and D I Brown for the Appellant; P J Norcross, Barrister, Christchurch"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of methamphetamine for supply, possession of ecstasy, possession of cannabis, possession of offensive weapons, possession of ammunition",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "High Court appeal from District Court ruling on s 30 balancing exercise. High Court found searches were lawful (reversing District Court finding of unlawfulness) but also upheld admission ruling on alternative s 30 balancing grounds."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Cash ($5,475), case containing drugs and utensils, machete, ammunition, bag with drugs, cell phones, small plastic bags and scales, tick list, multi-tool. Drugs comprised 61.52 grams of methamphetamine, 0.3 grams of ecstasy and 3.17 grams of cannabis. Also admissions by Sullivan as to ownership of items.",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - District Court found searches unlawful; High Court reversed this finding",
+        "quote": "The Judge found there were four searches after that point... She held there was no lawful basis for that search and consent for it had neither been sought nor freely given, so it was an unlawful search."
+      },
+      {
+        "provision": "s 23",
+        "description": "Right to be informed of rights - District Court found breach; High Court reversed this finding",
+        "quote": "That is a breach of s 23 of the NZBORA, separate from the right to be free from unreasonable search and seizure (s 21 NZBORA)."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "High Court found no NZBORA breaches occurred; District Court had found breaches of ss 21 and 23"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Accordingly, on the judgment I have reached as to these matters, on that basis, all evidence as to the items obtained from the searches is admissible.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The breaches of rights (both of freedom from unreasonable search and seizure and of entitlement to information) are breaches of significant rights. There were high expectations of privacy and the right to be secure against unlawful unreasonable search and arbitrary state intrusion is a very significant one (Hamed).",
+      "note": "This was the District Court's finding. The High Court reversed the finding of unlawfulness but would have upheld the s 30 balancing exercise had the searches been unlawful."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_admission",
+      "quote": "Aside of the detention and breaches of rights inherent in searches two, three and four, [the constable] appears to have acted consistently with a belief his searches were lawful. He was not gratuitously forceful or aggressive in carrying out the searches. He attempted to comply with s 131 of the Act. I cannot conclude this was acting in bad faith or recklessly. The motivation in following and stopping behind the parked Holden was undoubtedly deliberately to pry, and to breach Mr Sullivan's privacy. That is not however active bad faith. It is in itself the impropriety in the first search, which then carried through as purported support for the remaining searches, and it was a deliberate tactic the effect of which was a breach of the NZBORA, but the circumstances do not support any conclusion of bad faith or cavalier recklessness.",
+      "note": "District Court finding. High Court agreed: 'I do not consider the Judge erred in concluding the Police had not acted in bad faith or recklessly.'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The improperly obtained evidence is in itself likely to be reliable and probative; it is crucial to the charges as laid. Reliability and high probative value can weigh in favour of admission.",
+      "note": "District Court finding, not challenged on appeal"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "If the Crown succeeds on the possession of methamphetamine for supply charge, it seems likely the penalty would exceed a short term of imprisonment. The quantity of methamphetamine allegedly in Mr Sullivan's possession and the surrounding circumstances revealed in the searches put this beyond band 1 of Zhang (if proven). The lead charge in the alleged offending is therefore serious.",
+      "note": "District Court finding. High Court noted: 'The sentence indication given for Mr Sullivan's alleged offending was consistent with the Judge finding that the alleged offending, as to which the evidence obtained from the searches is essential, was serious.'"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "In practical terms there were no other investigatory techniques available because, on the available evidence, no reasonable grounds existed for any search, whether with or without a warrant. This was a simple fishing expedition.",
+      "note": "District Court finding. The High Court disagreed with the characterization but did not expressly re-weigh this factor."
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There is no other remedy for the breaches and there was no urgency.",
+      "note": "District Court finding, not challenged on appeal"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no apparent apprehension of danger and no urgency.",
+      "note": "District Court finding, not challenged on appeal"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no apparent apprehension of danger and no urgency.",
+      "note": "District Court finding, not challenged on appeal"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Police belief in lawfulness of searches",
+        "direction": "favours_admission",
+        "quote": "The Police carried out those searches because the constable considered he had found particular evidence that provided grounds for him to reasonably suspect that certain specified criminal offending had occurred or would occur... This was not a situation where the constable acted in a high-handed or cavalier manner in proceeding as he did."
+      },
+      {
+        "description": "Police role in investigating and preventing criminal offending",
+        "direction": "favours_admission",
+        "quote": "the constable was carrying out his role in investigating and/or preventing suspected criminal offending. The Police carried out those searches because the constable considered he had found particular evidence that provided grounds for him to reasonably suspect that certain specified criminal offending had occurred or would occur."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Deliberate but not in bad faith or reckless; not aggravated",
+      "quote": "The circumstances in which the breaches occurred do not disclose aggravation by bad faith, additional aggression or recklessness."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "on balance the seriousness of the lead charge is such that to rule the evidence inadmissible would fail to take account of the need for an effective and credible system of justice."
+    },
+    "note": "District Court conducted s 30 balancing exercise and admitted evidence despite finding impropriety. High Court found no impropriety but upheld admission ruling on alternative s 30 balancing grounds."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed [2011] NZSC 27",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 27",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Dodgson (1995) 2 HRNZ 300 (CA)",
+        "case_name": "R v Dodgson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Fraser [1997] 2 NZLR 442 (CA)",
+        "case_name": "R v Fraser",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Nunan HC Auckland CRI-2007-092-773, 18 March 2008",
+        "case_name": "R v Nunan",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Grant v Police [2021] NZHC 2297",
+        "case_name": "Grant v Police",
+        "neutral_citation": "[2021] NZHC 2297",
+        "court": "NZHC",
+        "year": 2021
+      },
+      {
+        "verbatim": "R v Alsford [2017] NZSC 42, [2017] 1 NZLR 710",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2017] NZSC 42",
+        "court": "NZSC",
+        "year": 2017
+      },
+      {
+        "verbatim": "Lorigan v R [2012] NZCA 264, (2012) 25 CRNZ 729",
+        "case_name": "Lorigan v R",
+        "neutral_citation": "[2012] NZCA 264",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Ward v R [2016] NZCA 580",
+        "case_name": "Ward v R",
+        "neutral_citation": "[2016] NZCA 580",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Wright v Bhosale [2016] NZCA 593, [2017] NZAR 203",
+        "case_name": "Wright v Bhosale",
+        "neutral_citation": "[2016] NZCA 593",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Jefferies [1994] 1 NZLR 290",
+        "case_name": "R v Jefferies",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Anderson v R [2019] NZCA 391",
+        "case_name": "Anderson v R",
+        "neutral_citation": "[2019] NZCA 391",
+        "court": "NZCA",
+        "year": 2019
+      },
+      {
+        "verbatim": "Hoete v R [2013] NZCA 432",
+        "case_name": "Hoete v R",
+        "neutral_citation": "[2013] NZCA 432",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Police v Anderson [1972] NZLR 233 (CA)",
+        "case_name": "Police v Anderson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1972
+      },
+      {
+        "verbatim": "Rimene v R [2021] NZCA 42",
+        "case_name": "Rimene v R",
+        "neutral_citation": "[2021] NZCA 42",
+        "court": "NZCA",
+        "year": 2021
+      },
+      {
+        "verbatim": "R v Goodwin [1993] 2 NZLR 153 (CA)",
+        "case_name": "R v Goodwin",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Bloomfield v R [2010] NZCA 222",
+        "case_name": "Bloomfield v R",
+        "neutral_citation": "[2010] NZCA 222",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Grainger v R [2017] NZCA 621",
+        "case_name": "Grainger v R",
+        "neutral_citation": "[2017] NZCA 621",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      }
+    ],
+    "precedent_application": "High Court applied Dodgson, Fraser and Nunan to determine what constitutes a 'search'. Applied Hamed on reasonable expectation of privacy. Applied Anderson and Hoete on s 20 search requirements. Applied Bloomfield and Grainger on caution requirements.",
+    "specific_reasoning": "Court held that visual observation from outside vehicle without intrusion does not constitute a search, following Dodgson and Fraser. Court applied Anderson's objective test for reasonable grounds to believe controlled drugs would be found. Court held that failure to give further caution after initial proper caution does not automatically render evidence unfairly obtained, following Bloomfield and Grainger."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from searches (drugs, weapons, cash, paraphernalia)",
+        "admissible": true,
+        "reason": "High Court found searches were lawful, therefore evidence not improperly obtained. Alternatively, if searches had been unlawful, evidence would still be admissible under s 30 balancing exercise.",
+        "quote": "Accordingly, on the judgment I have reached as to these matters, on that basis, all evidence as to the items obtained from the searches is admissible."
+      },
+      {
+        "evidence_category": "Admissions by Sullivan as to ownership of items",
+        "admissible": true,
+        "reason": "Sullivan had been properly cautioned before making admissions. No breach of s 23 NZBORA. Even if improperly obtained, would be admissible under s 30.",
+        "quote": "I accordingly find that the Judge was in error in saying the Police had accepted that Mr Sullivan had not been cautioned as to his rights during the various searches... I also rule the evidence as to Mr Sullivan's admission as to ownership of the cannabis grinder and the other items found is also admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved an appeal where the High Court reversed the District Court's finding that searches were unlawful, but also held that even if the searches had been unlawful, the District Court's s 30 balancing exercise admitting the evidence was correct. The case involved multiple sequential searches (s 28 weapons search, then s 20 drugs search) each triggered by discoveries during the previous search.",
+    "reasoning_summary": "High Court held that constable looking into vehicle from outside did not constitute a search as it was external observation of items in plain view without intrusion. Discovery of knife under driver's seat with inadequate explanation provided reasonable grounds for s 28 weapons search. Discovery of cannabis grinder during lawful s 28 search provided reasonable grounds for s 20 drugs search. Sullivan had been properly cautioned before making admissions. Even if searches had been unlawful, seriousness of methamphetamine supply charge and lack of bad faith by police meant exclusion would not be proportionate to impropriety and would fail to account for need for effective and credible system of justice."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a complex case involving both a finding that evidence was lawfully obtained (no s 30 analysis required) AND an alternative holding that even if unlawfully obtained, the District Court's s 30 balancing exercise was correct. The s 30 factors extracted are from the District Court judgment which the High Court upheld on appeal. The High Court's own view was that no impropriety occurred, but it expressly endorsed the District Court's s 30 analysis as an alternative basis for admission.",
+    "processed_date": "2026-07-30T17:16:02.551838",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 1.0,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:16:02.552519",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "Three",
+          "start_position": 2266,
+          "end_position": 2271,
+          "parsed_value": 3.0,
+          "context": " he came to a point where the vehicle was parked. >>>Three<<< men\nwere standing beside the vehicle. The Judge f"
+        },
+        {
+          "text": "four",
+          "start_position": 2337,
+          "end_position": 2341,
+          "parsed_value": 4.0,
+          "context": "ng beside the vehicle. The Judge found there were >>>four<<< searches after that point.\n[6]\nThe Judge found th"
+        },
+        {
+          "text": "three",
+          "start_position": 2694,
+          "end_position": 2699,
+          "parsed_value": 3.0,
+          "context": ", he was not merely observing\nthe vehicle and the >>>three<<< men. She determined he was then engaged in a sear"
+        },
+        {
+          "text": "three",
+          "start_position": 5291,
+          "end_position": 5296,
+          "parsed_value": 3.0,
+          "context": "ssibility of the evidence obtained from the first >>>three<<<\n\nSullivan v R, [2021] NZHC 3381 (2021)\n2021 WL 58"
+        },
+        {
+          "text": "three",
+          "start_position": 5412,
+          "end_position": 5417,
+          "parsed_value": 3.0,
+          "context": " Reuters.\n3\nsearches. Having found that the first >>>three<<< searches were unlawful, the Judge concluded that "
+        },
+        {
+          "text": "Three",
+          "start_position": 7036,
+          "end_position": 7041,
+          "parsed_value": 3.0,
+          "context": "He came across it when it was\nalready stationary. >>>Three<<< males who had been inside were outside the vehicl"
+        },
+        {
+          "text": "three",
+          "start_position": 7265,
+          "end_position": 7270,
+          "parsed_value": 3.0,
+          "context": "y. He asked\nwho had been driving the vehicle. All >>>three<<< men claimed that none of them were driving.\n[18]\n"
+        },
+        {
+          "text": "three",
+          "start_position": 7407,
+          "end_position": 7412,
+          "parsed_value": 3.0,
+          "context": "ts because he knew he was going to be speaking to >>>three<<< people\nand there was potential for the vehicle to"
+        },
+        {
+          "text": "three",
+          "start_position": 9656,
+          "end_position": 9661,
+          "parsed_value": 3.0,
+          "context": "icle.\n[24]\nAt that point, the constable moved the >>>three<<< men to an area on the side of the road, read the "
+        },
+        {
+          "text": "three",
+          "start_position": 9771,
+          "end_position": 9776,
+          "parsed_value": 3.0,
+          "context": "d\nBill of Rights Act 1990 (NZBORA) caution to all >>>three<<< of them and established that they understood\nwhat"
+        },
+        {
+          "text": "one",
+          "start_position": 10662,
+          "end_position": 10665,
+          "parsed_value": 1.0,
+          "context": "nt's vehicle was able to see a plastic\nbag behind >>>one<<< of the headlights. Another Police office asked th"
+        },
+        {
+          "text": "one",
+          "start_position": 11564,
+          "end_position": 11567,
+          "parsed_value": 1.0,
+          "context": "al rights,\nindividual freedom and dignity, on the >>>one<<< hand, and community rights, the investigation and"
+        },
+        {
+          "text": "one",
+          "start_position": 12063,
+          "end_position": 12066,
+          "parsed_value": 1.0,
+          "context": "equired. That the constable had to crouch down is >>>one<<< aspect to be taken into\naccount. Another, more ge"
+        },
+        {
+          "text": "two",
+          "start_position": 15717,
+          "end_position": 15720,
+          "parsed_value": 2.0,
+          "context": "e activity is a search’. 8 Blanchard J identified >>>two<<<\nelements to the inquiry, for which there appeared"
+        },
+        {
+          "text": "one",
+          "start_position": 15887,
+          "end_position": 15890,
+          "parsed_value": 1.0,
+          "context": "pectation in fact and whether the expectation was >>>one<<<\nthat society is prepared to regard as reasonable."
+        },
+        {
+          "text": "one",
+          "start_position": 18300,
+          "end_position": 18303,
+          "parsed_value": 1.0,
+          "context": "having it with him or her for such use.\n(4)\nEvery >>>one<<< is liable to imprisonment for a term not exceedin"
+        },
+        {
+          "text": "two",
+          "start_position": 20658,
+          "end_position": 20661,
+          "parsed_value": 2.0,
+          "context": "ace.\n[42]\nAfter telling Mr Sullivan and the other >>>two<<< men that he was detaining them to search for furt"
+        },
+        {
+          "text": "three",
+          "start_position": 20754,
+          "end_position": 20759,
+          "parsed_value": 3.0,
+          "context": "or further weapons\nand reading the caution to all >>>three<<< of them, the constable instructed other police of"
+        },
+        {
+          "text": "three",
+          "start_position": 20918,
+          "end_position": 20923,
+          "parsed_value": 3.0,
+          "context": " Act to search for offensive weapons. He told the >>>three<<< men they\nwere searching for offensive weapons onl"
+        },
+        {
+          "text": "three",
+          "start_position": 23070,
+          "end_position": 23075,
+          "parsed_value": 3.0,
+          "context": "constable invoked s 20 of the Act and advised the >>>three<<< males that the Police\nwere now searching for cann"
+        },
+        {
+          "text": "six",
+          "start_position": 28732,
+          "end_position": 28735,
+          "parsed_value": 6.0,
+          "context": "h what the constable said were normal procedures, >>>six<<< police officers were present at the scene. They\nw"
+        },
+        {
+          "text": "three",
+          "start_position": 28802,
+          "end_position": 28807,
+          "parsed_value": 3.0,
+          "context": "were present at the scene. They\nwere engaged with >>>three<<< men who had been in a vehicle which they had firs"
+        },
+        {
+          "text": "three",
+          "start_position": 29138,
+          "end_position": 29143,
+          "parsed_value": 3.0,
+          "context": "have been necessary to detain the vehicle and the >>>three<<< men associated with it. That could not have\nbeen "
+        },
+        {
+          "text": "two",
+          "start_position": 29352,
+          "end_position": 29355,
+          "parsed_value": 2.0,
+          "context": "t could have been accessed by Mr Sullivan and his >>>two<<< associates, or other associates who\nmight have co"
+        },
+        {
+          "text": "three",
+          "start_position": 29825,
+          "end_position": 29830,
+          "parsed_value": 3.0,
+          "context": " District Court Judge was in error in finding all >>>three<<< initial\nsearches unlawful. Evidence from the four"
+        },
+        {
+          "text": "three",
+          "start_position": 30076,
+          "end_position": 30081,
+          "parsed_value": 3.0,
+          "context": "determination as to\nthe unlawfulness of the first >>>three<<< searches, a determination which I have found was "
+        },
+        {
+          "text": "two",
+          "start_position": 34137,
+          "end_position": 34140,
+          "parsed_value": 2.0,
+          "context": " that time, he detained Mr Sullivan\nand the other >>>two<<< males for the purpose of searching for further we"
+        },
+        {
+          "text": "three",
+          "start_position": 34290,
+          "end_position": 34295,
+          "parsed_value": 3.0,
+          "context": "de of the road and read the caution rights to all >>>three<<< of them. They confirmed they\nunderstood those rig"
+        },
+        {
+          "text": "two",
+          "start_position": 34649,
+          "end_position": 34652,
+          "parsed_value": 2.0,
+          "context": "grinder was found after Mr Sullivan and the other >>>two<<< men who had been in the car had\nbeen detained and"
+        },
+        {
+          "text": "one",
+          "start_position": 38471,
+          "end_position": 38474,
+          "parsed_value": 1.0,
+          "context": "d arbitrary state intrusion is a very significant >>>one<<< (Hamed).\n[32]\nAside of the detention and breaches"
+        },
+        {
+          "text": "two",
+          "start_position": 38556,
+          "end_position": 38559,
+          "parsed_value": 2.0,
+          "context": "ntion and breaches of rights inherent in searches >>>two<<<, three and four,\n[the constable] appears to have "
+        },
+        {
+          "text": "three",
+          "start_position": 38561,
+          "end_position": 38566,
+          "parsed_value": 3.0,
+          "context": " and breaches of rights inherent in searches two, >>>three<<< and four,\n[the constable] appears to have acted c"
+        },
+        {
+          "text": "four",
+          "start_position": 38571,
+          "end_position": 38575,
+          "parsed_value": 4.0,
+          "context": "hes of rights inherent in searches two, three and >>>four<<<,\n[the constable] appears to have acted consistent"
+        },
+        {
+          "text": "three",
+          "start_position": 42660,
+          "end_position": 42665,
+          "parsed_value": 3.0,
+          "context": "Sullivan having received a sentence indication of >>>three<<<\nyears and six months' imprisonment as a starting "
+        },
+        {
+          "text": "six",
+          "start_position": 42676,
+          "end_position": 42679,
+          "parsed_value": 6.0,
+          "context": "received a sentence indication of three\nyears and >>>six<<< months' imprisonment as a starting point for the "
+        },
+        {
+          "text": "one",
+          "start_position": 43891,
+          "end_position": 43894,
+          "parsed_value": 1.0,
+          "context": "lice present, the whole situation\nwas in hand. No >>>one<<< was in immediate danger.\n[91]\nMr Brown argued the"
+        },
+        {
+          "text": "three",
+          "start_position": 45698,
+          "end_position": 45703,
+          "parsed_value": 3.0,
+          "context": "1 WL 5834398\n © Thomson Reuters.\n15\n[97]\nOnce all >>>three<<< occupants of the car had denied they were driving"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

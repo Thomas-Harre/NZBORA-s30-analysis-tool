@@ -1,0 +1,500 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v R",
+    "year": 2021,
+    "citation": "[2021] NZHC 1568",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Simon France J",
+    "counsel_prosecution": "G J Burston and A C R M Jeffares for Crown; Crown Solicitor, Wellington",
+    "counsel_defence": "N C Wintour for Mr Rangi"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder",
+    "offence_categories": [
+      "violence",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility challenge"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Multiple categories: firearms evidence, hearsay statements, police interviews",
+    "evidence_categories": [
+      "statement_confession",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Alleged breach of Chief Justice's Practice Note on Police Questioning (first interview not under caution)",
+        "quote": "It is not suggested he was arrested or detained so as to engage any obligations under the New Zealand Bill of Rights Act 1990."
+      },
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Alleged failure to facilitate access to lawyer during third interview",
+        "quote": "On its face, the ignoring of a request for a lawyer is a breach of the New Zealand Bill of Rights Act and calls into question the admissibility of the interview from that point."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found no actual breach of NZBORA rights despite initial appearance of breach regarding right to counsel"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I have formed the view it was not actually a request... the clear impression is it is something he utters but does not mean.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach occurred, so did not engage in s 30 analysis"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety, so s 30 balancing exercise was not required"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "K (CA106/2013) v R [2013] NZCA 430 at [19]",
+        "case_name": "K v R",
+        "neutral_citation": "[2013] NZCA 430",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Harper (2004) 21 CRNZ 255 (CA)",
+        "case_name": "R v Harper",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Collins [2009] NZCA 388",
+        "case_name": "R v Collins",
+        "neutral_citation": "[2009] NZCA 388",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Chahil v R [2010] NZCA 244 at [17]",
+        "case_name": "Chahil v R",
+        "neutral_citation": "[2010] NZCA 244",
+        "court": "NZCA",
+        "year": 2010
+      }
+    ],
+    "precedent_application": "K v R applied to determine when Practice Note is engaged (prima facie case test). Harper and Collins cited for importance of right to counsel. Chahil applied regarding editing co-defendant statements.",
+    "specific_reasoning": "Court applied K v R test that Practice Note is engaged when there is sufficient information, objectively assessed, to support a prima facie case. Found that early in investigation, despite some motive evidence, there was insufficient evidence to constitute prima facie case. Applied Chahil principle that editing co-defendant statements is 'rarely appropriate'."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Carnival gun found in apartment",
+        "admissible": false,
+        "reason": "Insufficient probative value - gun found in common area where several lived, non-lethal firearm, connection too tenuous",
+        "quote": "The gun was found in a common area of a house where several had lived. It is what would generally be seen as a non-lethal firearm... this is not a connection by Mr Rangi with a firearm that legitimately strengthens the prosecution case for involvement in the charged event."
+      },
+      {
+        "evidence_category": "Evidence of gun purchase facilitated by Mr Rangi",
+        "admissible": true,
+        "reason": "Probative value justified risk - nature of weapon, proximity to offence, direct involvement in illegal possession",
+        "quote": "In favour of it being relevant is the nature of the weapon, the close proximity to the offence, and Mr Rangi's direct involvement in illegal possession. It supports the proposition that Mr Rangi was comfortable being associated with illegal possession of firearms."
+      },
+      {
+        "evidence_category": "Statements made by Ms Tolley (hearsay challenge)",
+        "admissible": true,
+        "reason": "Not hearsay - statements offered to prove they were made, not truth of contents; no unfairly prejudicial effect under s 8",
+        "quote": "They are not hearsay at all. They are offered to establish the first of two related propositions: (a) Ms Tolley was warning people about the apartment and telling Mr Van Den Borst to evict Mr Rangi; and (b) Mr Rangi knew this."
+      },
+      {
+        "evidence_category": "First interview (9 March 2017) - not under caution",
+        "admissible": true,
+        "reason": "No breach of Practice Note - objectively no prima facie case at time of interview",
+        "quote": "Objectively it was clear Mr Rangi was sufficiently connected to the relevant drug scene that he might know something... but at this point it could not be put higher than that... I accordingly consider there is no breach of the Practice Note."
+      },
+      {
+        "evidence_category": "Second interview - reference to rape allegation",
+        "admissible": false,
+        "reason": "Prejudicial and should be edited out unless relevance changes at trial",
+        "quote": "The Crown accept the material is prejudicial and should be excised other than a perception that at trial the witness' credibility may be impugned by an allegation she had a motive to give false evidence about Mr Rangi... As matters stand, the evidence is prejudicial and should be edited out."
+      },
+      {
+        "evidence_category": "Third interview - alleged failure to facilitate lawyer",
+        "admissible": true,
+        "reason": "No actual request for lawyer made; waiver of right to counsel valid",
+        "quote": "I have formed the view it was not actually a request... When viewing the actual recording, the clear impression is it is something he utters but does not mean... Mr Rangi is well aware of his right to a lawyer and well aware he is exposing himself by choosing to waive it."
+      },
+      {
+        "evidence_category": "Co-defendant statements implicating Mr Rangi",
+        "admissible": true,
+        "reason": "Standard warnings and directions will suffice; editing rarely appropriate",
+        "quote": "Other than the fact that the statement implicates Mr Rangi, there is nothing particularly prejudicial in the alleged conduct (driving). In my view, there is no reason to conclude that there is some prejudicial component here beyond that commonly encountered in trials involving multiple defendants. Judicial directions will suffice."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved multiple categories of evidence challenges in pre-trial ruling. Court distinguished between actual request for lawyer versus frustrated utterance. Applied s 8 Evidence Act analysis to hearsay challenge. Addressed editing of co-defendant statements.",
+    "reasoning_summary": "Court conducted detailed analysis of multiple evidence categories. Found no NZBORA breach regarding interviews despite initial appearance. Applied probative value test to firearms evidence, admitting one category and excluding another. Held Ms Tolley's statements were not hearsay. Required editing of prejudicial rape allegation reference. Declined to edit co-defendant statements on basis judicial directions would suffice."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a pre-trial ruling addressing multiple evidence categories. The court found no impropriety, so s 30 balancing was not engaged. Most admissibility decisions were made under s 8 Evidence Act (probative value vs prejudicial effect) rather than s 30. The NZBORA analysis relates to alleged breaches that the court ultimately found did not occur.",
+    "processed_date": "2026-07-30T17:05:06.789355",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.51,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:05:06.791240",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "Four",
+          "start_position": 858,
+          "end_position": 862,
+          "parsed_value": 4.0,
+          "context": "ed in her home on the evening of 9 December 2016. >>>Four<<< men broke\ninto her home, armed with some form of "
+        },
+        {
+          "text": "three",
+          "start_position": 1386,
+          "end_position": 1391,
+          "parsed_value": 3.0,
+          "context": "n circumstances that amount to murder.\n[3]\nOf the >>>three<<< men charged, it is alleged that two of the defend"
+        },
+        {
+          "text": "two",
+          "start_position": 1424,
+          "end_position": 1427,
+          "parsed_value": 2.0,
+          "context": "\n[3]\nOf the three men charged, it is alleged that >>>two<<< of the defendants, Mr Neho-Watts and Mr Rangi, we"
+        },
+        {
+          "text": "three",
+          "start_position": 1569,
+          "end_position": 1574,
+          "parsed_value": 3.0,
+          "context": "s present at the scene but outside. Obviously all >>>three<<< are alleged\nto be party to the common plan along "
+        },
+        {
+          "text": "two",
+          "start_position": 1670,
+          "end_position": 1673,
+          "parsed_value": 2.0,
+          "context": "ong with unnamed others (being at least the other >>>two<<< persons who\nentered the house).\n\nR v R, [2021] NZ"
+        },
+        {
+          "text": "three",
+          "start_position": 1862,
+          "end_position": 1867,
+          "parsed_value": 3.0,
+          "context": " with the first arrest not occurring until almost >>>three<<< years after Ms\nTolley's death. All three defendan"
+        },
+        {
+          "text": "three",
+          "start_position": 1903,
+          "end_position": 1908,
+          "parsed_value": 3.0,
+          "context": "l almost three years after Ms\nTolley's death. All >>>three<<< defendants have made statements. The trial issue "
+        },
+        {
+          "text": "three",
+          "start_position": 1978,
+          "end_position": 1983,
+          "parsed_value": 3.0,
+          "context": "e statements. The trial issue will be whether the >>>three<<<\ndefendants have been proven to be involved. There"
+        },
+        {
+          "text": "one",
+          "start_position": 2142,
+          "end_position": 2145,
+          "parsed_value": 1.0,
+          "context": " on statements and circumstantial evidence.\nIssue >>>one<<< — Evidence relating to Mr Rangi's drug use and co"
+        },
+        {
+          "text": "two",
+          "start_position": 2679,
+          "end_position": 2682,
+          "parsed_value": 2.0,
+          "context": "judice is able to be managed by directions.\nIssue >>>two<<< — Connection to firearms\n[6]\nTwo items of evidenc"
+        },
+        {
+          "text": "Two",
+          "start_position": 2712,
+          "end_position": 2715,
+          "parsed_value": 2.0,
+          "context": "irections.\nIssue two — Connection to firearms\n[6]\n>>>Two<<< items of evidence concerning firearms not said to"
+        },
+        {
+          "text": "three",
+          "start_position": 6339,
+          "end_position": 6344,
+          "parsed_value": 3.0,
+          "context": "o revise my assessment of the carnival\ngun.\nIssue >>>three<<< — Statements made by Ms Tolley\n[14]\nMr Rangi occu"
+        },
+        {
+          "text": "One",
+          "start_position": 6615,
+          "end_position": 6618,
+          "parsed_value": 1.0,
+          "context": "ings, including\nMr Rangi allegedly dealing drugs. >>>One<<< of the other contributors to Mr Van Den Borst's d"
+        },
+        {
+          "text": "two",
+          "start_position": 8114,
+          "end_position": 8117,
+          "parsed_value": 2.0,
+          "context": "the apartment to move out.\nVDB\n7.\nAbout a week or >>>two<<< before Lois died she rang me when I was in Christ"
+        },
+        {
+          "text": "two",
+          "start_position": 9318,
+          "end_position": 9321,
+          "parsed_value": 2.0,
+          "context": "t\nall. They are offered to establish the first of >>>two<<< related propositions:\n(a)\nMs Tolley was warning p"
+        },
+        {
+          "text": "four",
+          "start_position": 11047,
+          "end_position": 11051,
+          "parsed_value": 4.0,
+          "context": "ct on the trial. The\nstatements may be led.\nIssue >>>four<<< — Mr Rangi's interviews\n[22]\nMr Rangi made three "
+        },
+        {
+          "text": "three",
+          "start_position": 11095,
+          "end_position": 11100,
+          "parsed_value": 3.0,
+          "context": "e four — Mr Rangi's interviews\n[22]\nMr Rangi made >>>three<<< videoed statements.\n[23]\nThe first statement was "
+        },
+        {
+          "text": "one",
+          "start_position": 11510,
+          "end_position": 11513,
+          "parsed_value": 1.0,
+          "context": "s thought might have information\nand Mr Rangi was >>>one<<< of them. Sergeant Gibson left a message on Mr Ran"
+        },
+        {
+          "text": "six",
+          "start_position": 11924,
+          "end_position": 11927,
+          "parsed_value": 6.0,
+          "context": "out\nit. Sergeant Gibson texted Mr Rangi and about >>>six<<< hours later he replied. There followed a phone ca"
+        },
+        {
+          "text": "one",
+          "start_position": 14711,
+          "end_position": 14714,
+          "parsed_value": 1.0,
+          "context": "ights.\n[32]\nConcerning the second interview, only >>>one<<< aspect is challenged. There is a reference, by Mr"
+        },
+        {
+          "text": "four",
+          "start_position": 16130,
+          "end_position": 16134,
+          "parsed_value": 4.0,
+          "context": "um …\nBR … be honest with me who, who, who are the >>>four<<< or well ya know who are the four people\nthat were"
+        },
+        {
+          "text": "four",
+          "start_position": 16163,
+          "end_position": 16167,
+          "parsed_value": 4.0,
+          "context": "who, who are the four or well ya know who are the >>>four<<< people\nthat were there that you be that you guys "
+        },
+        {
+          "text": "Two",
+          "start_position": 17633,
+          "end_position": 17636,
+          "parsed_value": 2.0,
+          "context": "erything from this point should be excluded.\n[36]\n>>>Two<<< to three minutes later the following occurs:\n“TA "
+        },
+        {
+          "text": "three",
+          "start_position": 17640,
+          "end_position": 17645,
+          "parsed_value": 3.0,
+          "context": "g from this point should be excluded.\n[36]\nTwo to >>>three<<< minutes later the following occurs:\n“TA Look we w"
+        },
+        {
+          "text": "one",
+          "start_position": 17858,
+          "end_position": 17861,
+          "parsed_value": 1.0,
+          "context": "o have a break or anything like that?\nBR I'd love >>>one<<< a your cigarettes, I'm fucken hanging for one.\nTA"
+        },
+        {
+          "text": "one",
+          "start_position": 17904,
+          "end_position": 17907,
+          "parsed_value": 1.0,
+          "context": "ove one a your cigarettes, I'm fucken hanging for >>>one<<<.\nTA Yeah?\nBR (Shakes head) Mate I I haven't …\nTA "
+        },
+        {
+          "text": "one",
+          "start_position": 17975,
+          "end_position": 17978,
+          "parsed_value": 1.0,
+          "context": "kes head) Mate I I haven't …\nTA Do you wanna have >>>one<<< now?\nBR … had one all day. (Nods head) Yeah.\nTA O"
+        },
+        {
+          "text": "one",
+          "start_position": 17993,
+          "end_position": 17996,
+          "parsed_value": 1.0,
+          "context": " haven't …\nTA Do you wanna have one now?\nBR … had >>>one<<< all day. (Nods head) Yeah.\nTA Okay mate. Come on "
+        },
+        {
+          "text": "two",
+          "start_position": 21213,
+          "end_position": 21216,
+          "parsed_value": 2.0,
+          "context": " fact that the interview thereafter breaks within >>>two<<< to three minutes\nand when it resumes Mr Rangi aga"
+        },
+        {
+          "text": "three",
+          "start_position": 21220,
+          "end_position": 21225,
+          "parsed_value": 3.0,
+          "context": "hat the interview thereafter breaks within two to >>>three<<< minutes\nand when it resumes Mr Rangi again clearl"
+        },
+        {
+          "text": "one",
+          "start_position": 21543,
+          "end_position": 21546,
+          "parsed_value": 1.0,
+          "context": "questing a lawyer. He full well knows he can have\n>>>one<<<, but has chosen not to.\n[40]\nAs for the final exc"
+        },
+        {
+          "text": "two",
+          "start_position": 21612,
+          "end_position": 21615,
+          "parsed_value": 2.0,
+          "context": " not to.\n[40]\nAs for the final exchange there are >>>two<<< aspects. It again makes it clear Mr Rangi is awar"
+        },
+        {
+          "text": "one",
+          "start_position": 22089,
+          "end_position": 22092,
+          "parsed_value": 1.0,
+          "context": "assified as a breach.\n[41]\nIf a breach, it is not >>>one<<< that requires exclusion in this case for the reas"
+        },
+        {
+          "text": "five",
+          "start_position": 22983,
+          "end_position": 22987,
+          "parsed_value": 5.0,
+          "context": "e defendant's right to counsel\nis declined.\nIssue >>>five<<< — Statements of co-defendants implicating Mr Rang"
+        },
+        {
+          "text": "two",
+          "start_position": 24750,
+          "end_position": 24753,
+          "parsed_value": 2.0,
+          "context": " Detective Andrew Morgan. The timing is\nmore than >>>two<<< years after the previously considered statement w"
+        },
+        {
+          "text": "Two",
+          "start_position": 27202,
+          "end_position": 27205,
+          "parsed_value": 2.0,
+          "context": "gun, the Crown could seek to\nrevisit the issue.\n2\n>>>Two<<< others — the lawyer and Mr Rangi's father — had a"
+        },
+        {
+          "text": "one",
+          "start_position": 27529,
+          "end_position": 27532,
+          "parsed_value": 1.0,
+          "context": "CA 244 at [17].\n6\nAt the time of arrests in 2020, >>>one<<< headline stated “Another arrest in Upper Hutt Exe"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

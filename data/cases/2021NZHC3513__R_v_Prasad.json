@@ -1,0 +1,459 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Prasad",
+    "year": 2021,
+    "citation": "[2021] NZHC 3513",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Doogue J",
+    "counsel_prosecution": "B Hawes",
+    "counsel_defence": "J R Rapley QC and B Walker"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility ruling"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Multiple categories: prior conviction evidence, roadside statements, vehicle search evidence, police interview, hearsay statements",
+    "evidence_categories": [
+      "statement_confession",
+      "documentary",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(4)",
+        "description": "Right to be informed of right to silence upon arrest - roadside questioning without caution",
+        "quote": "This was a breach of s 23(4) of the New Zealand Bill of Rights Act 1990 (NZBORA), which states a person who is arrested has the right not to make a statement and that they must be informed of that right."
+      },
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult lawyer - alleged inadequate caution in police interview",
+        "quote": "Mr Rapley QC also identified that the Detective states 'if this can be used as evidence in court' rather than the affirmative, and required, statement that anything Mr Prasad says may be given in evidence. Similarly, the Detective did not accurately give the required advice, which he had in front of him on a card, that Mr Prasad had the right to consult and instruct a lawyer without delay and in private before deciding whether to answer questions and that such right may be exercised without charge."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Fundamental constitutional rights breached in roadside questioning; adequate caution given in police interview despite technical deficiencies"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "multiple",
+    "quote": "I consider this to be improperly obtained evidence under s 30(5) of the Act, involving a blatant breach of s 23(4) and r 2 of the Practice Note.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "First, s 30(3)(a); the right of all arrested persons to be informed of their right to silence and to have access to a lawyer is a fundamental and essential right in our criminal justice system. It is a fundamental constitutional right to protect any individual from incriminating themselves. There was a significant intrusion on that right in this case and this factor weighs heavily in favour of the exclusion of the evidence.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "Section 30(3)(b) requires consideration of the nature of the impropriety, in particular whether it was deliberate, reckless, or done in bad faith. Here, Mr Prasad is not alleging it was deliberate or done in bad faith but rather that it was careless. I agree with that characterisation.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Section 30(3)(c) states the Court must have regard in this balancing exercise to the nature and quality of the improperly obtained evidence. The statement was not read back to Mr Prasad. He did not sign the notebook. The roadside statement is plainly an admission of an assault and the reason for it. It is important to the Crown's case but not such that the Crown could not proceed without it. The failure by Constable Campbell to read the admission back to Mr Prasad and have him agree it accurately records what was said affects its reliability. As a result, the nature and quality of the evidence is compromised.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Murder is the most serious of charges. In R v Hamed the Blanchard J cited with approval the majority judgment of the Supreme Court of Canada in R v Grant: '… while the public has a heightened interest in seeing a determination on the merits where the offence charged is serious, it also has a vital interest in having a justice system that is above reproach, particularly where the penal stakes for the accused are high.' This reasoning supports the exclusion of this evidence (s 30(3)(d)).",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Having regard to s 30(3)(e), I observe that had Constable Campbell been genuinely worried about the location of the victim he could have called his colleagues who were at the Armagh Street scene. He did not take that precaution.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "I find there are no alternative remedies available to Mr Prasad other than exclusion of the evidence that can provide redress to him (s 30(3)(f)).",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There is no evidence the impropriety was necessary to avoid apprehended danger to the police or others (s 30(3)(g)).",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Having regard to s 30(3)(h), I find there was nothing so urgent as to require the Constable to make the improper enquiry of Mr Prasad. Mr Prasad could have been detained whilst Constable Campbell made appropriate enquiries of the officers at the Armagh Street scene.",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Breach of fundamental constitutional right warranting exclusion",
+      "quote": "Having undertaken the balancing exercise, I find this evidence should be excluded because this was a breach of a fundamental constitutional right. The circumstances did not warrant the impropriety. Further, the prejudice to the Crown is limited given they have other evidence they can offer to invite similar inferences to the excluded statement (that of the witnesses to whom Mr Prasad spoke immediately after the killing)."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The court undertook the balancing process required by s 30(2)(b) and determined exclusion was proportionate to the impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Wi v R [2009] NZSC 121, [2010] 2 NZLR 11",
+        "case_name": "Wi v R",
+        "neutral_citation": "[2009] NZSC 121",
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "K (CA332/2014) v R [2014] NZCA 393",
+        "case_name": "K v R",
+        "neutral_citation": "[2014] NZCA 393",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Perkins v R [2011] NZCA 665",
+        "case_name": "Perkins v R",
+        "neutral_citation": "[2011] NZCA 665",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377, (2002) 19 CRNZ 165 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Hamed [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "R v Hamed",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Grant 2009 SCC 32, [2009] 2 SCR 353",
+        "case_name": "R v Grant",
+        "neutral_citation": "2009 SCC 32",
+        "court": "other_jurisdiction",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528 (CA)",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Tawhiti [1993] 3 NZLR 594",
+        "case_name": "R v Tawhiti",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Caie v Attorney-General [2005] NZAR 703 (HC)",
+        "case_name": "Caie v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, [2010] 3 NZLR 734",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Adams v R [2012] NZCA 386",
+        "case_name": "Adams v R",
+        "neutral_citation": "[2012] NZCA 386",
+        "court": "NZCA",
+        "year": 2012
+      }
+    ],
+    "precedent_application": "The court applied R v Chetty on causation, rejecting the Crown's argument that lack of causation defeated the impropriety claim. The court applied R v Hamed and R v Grant on the seriousness of offence factor, finding it supported exclusion. The court applied R v Mallinson and R v Tawhiti on adequacy of rights caution, finding the police interview caution was adequate despite technical deficiencies.",
+    "specific_reasoning": "The court distinguished R v Shaheed's 'grossly careless' standard, finding it was not met. The court applied R v Tawhiti's approach that what matters is whether the defendant was accorded the substance of his rights, not an overly analytical approach. The court rejected the Crown's reliance on R v Chetty regarding causation, finding Mr Prasad was in fact prompted by the Constable to make a statement."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Prior assault conviction and evidence of assault on Ms Roy",
+        "admissible": false,
+        "reason": "Not relevant under s 7; probative value outweighed by prejudicial effect under s 8",
+        "quote": "I agree with Mr Rapley QC's submission that evidence of the assault and conviction are not relevant, even allowing for the low threshold in s 7. The assault occurred in August 2020 and the killing occurred six months later. The salient evidence here is the grievance Mr Prasad had about Ms Roy and Mr Ali's relationship and the body of evidence about his harassment of her/them after the breakdown of the relationship."
+      },
+      {
+        "evidence_category": "Roadside statements to Constable Campbell",
+        "admissible": false,
+        "reason": "Improperly obtained under s 30(5) - breach of s 23(4) NZBORA and Practice Note; exclusion proportionate to impropriety",
+        "quote": "Having undertaken the balancing exercise, I find this evidence should be excluded because this was a breach of a fundamental constitutional right. The circumstances did not warrant the impropriety."
+      },
+      {
+        "evidence_category": "Vehicle search - hammer and machete",
+        "admissible": true,
+        "reason": "Lawful search under ss 28, 119 and 123 of Search and Surveillance Act 2012; hammer in plain view; reasonable grounds to search",
+        "quote": "However, the hammer was in plain view and the officers obviously had reasonable grounds to search the vehicle under ss 28 and 123. By the time they opened the boot Mr Prasad had been given his NZBORA caution and had advised them there was a further weapon in there, providing reasonable grounds for the search."
+      },
+      {
+        "evidence_category": "Police interview with Detective Kneebone",
+        "admissible": true,
+        "reason": "Adequate caution given; Mr Prasad understood his rights and the jeopardy he faced; waived rights to silence and lawyer",
+        "quote": "In all of these circumstances, I am satisfied Detective Kneebone did give an adequate caution to Mr Prasad and Mr Prasad understood it, understood the jeopardy he was in and waived his rights to silence and to speaking to a lawyer. Further, Mr Prasad was unequivocally told that he was being interviewed in relation to a 'homicide'."
+      },
+      {
+        "evidence_category": "Hearsay statements of Mr Ali to Officer Warren",
+        "admissible": true,
+        "reason": "Circumstances provide reasonable assurance of reliability under s 18; some statements not hearsay as not offered for truth of contents; opinion evidence excluded under s 23",
+        "quote": "I consider these circumstances provide assurance the statements '[h]e then said that he wanted some trespass notices to serve on PRASAD', '[h]e wanted them for his address' and '[he] told me he would get her to come and see me after Church' are reliable."
+      },
+      {
+        "evidence_category": "Hearsay statements of Mr Ali to Mr Siddhanth Prasad",
+        "admissible": false,
+        "reason": "Insufficient detail about circumstances to satisfy s 18 reliability requirement",
+        "quote": "There is nothing in the circumstances surrounding these statements that provides assurance they are reliable. Indeed, the Court does not have evidence of what the circumstances were, where the statements were made, whether Mr Ali was in possession of his faculties at the time nor the context they were made in because Mr Siddhanth Prasad cannot recall the exact date Mr Ali made the statements."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved multiple categories of challenged evidence requiring different legal analyses. Court distinguished between roadside questioning (excluded) and later police interview (admitted) based on adequacy of caution. Court applied both s 30 impropriety analysis and s 8 prejudice analysis to different categories of evidence. English as second language issue raised but rejected on the facts.",
+    "reasoning_summary": "The court excluded the roadside statements due to blatant breach of fundamental constitutional rights without adequate justification, finding all s 30(3) factors favoured exclusion. The court admitted the police interview despite technical deficiencies in the caution, applying R v Tawhiti's substance-over-form approach and finding Mr Prasad understood his rights and the seriousness of the charge. The court excluded prior conviction evidence as not relevant and unfairly prejudicial. Vehicle search evidence was admitted as lawful. Hearsay evidence was assessed under s 18 reliability test with mixed results."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a comprehensive judgment addressing multiple categories of evidence with detailed s 30 analysis for the roadside statements. The court's treatment of the police interview is notable for finding the caution adequate despite technical deficiencies, relying heavily on contextual factors and the defendant's demonstrated understanding. All s 30(3) factors were engaged and all pointed toward exclusion for the roadside statements.",
+    "processed_date": "2026-07-30T17:17:26.114799",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.88,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:17:26.115442",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 1290,
+          "end_position": 1294,
+          "parsed_value": 4.0,
+          "context": "urt is required to determine the admissibility of >>>four<<< main categories and also some individual\npoints o"
+        },
+        {
+          "text": "two",
+          "start_position": 1742,
+          "end_position": 1745,
+          "parsed_value": 2.0,
+          "context": "ehicle was stopped by\nPolice. This evidence is in >>>two<<< parts:\n(i)\nMr Prasad's replies to questions from "
+        },
+        {
+          "text": "two",
+          "start_position": 2013,
+          "end_position": 2016,
+          "parsed_value": 2.0,
+          "context": "the police station; and\n(d)\nhearsay statements of >>>two<<< witnesses.”\nBackground\n[5]\nMr Prasad was previous"
+        },
+        {
+          "text": "one",
+          "start_position": 3212,
+          "end_position": 3215,
+          "parsed_value": 1.0,
+          "context": " Ms Roy describes the relationship as a\ncommitted >>>one<<< and that they intended to marry. However, the bre"
+        },
+        {
+          "text": "seven",
+          "start_position": 6529,
+          "end_position": 6534,
+          "parsed_value": 7.0,
+          "context": "imes in the head with the hammer and stabbed some >>>seven<<< times.\n[25]\nAs the attack was occurring, Ms Roy h"
+        },
+        {
+          "text": "two",
+          "start_position": 8991,
+          "end_position": 8994,
+          "parsed_value": 2.0,
+          "context": "\nThere is considerable evidence surrounding those >>>two<<< facts, including that a protection order was issu"
+        },
+        {
+          "text": "two",
+          "start_position": 9457,
+          "end_position": 9460,
+          "parsed_value": 2.0,
+          "context": "eing admitted, but they seek the exclusion of\nthe >>>two<<< facts in [34].\nCrown submissions\n[36]\nThe Crown s"
+        },
+        {
+          "text": "six",
+          "start_position": 17576,
+          "end_position": 17579,
+          "parsed_value": 6.0,
+          "context": " occurred in August 2020 and the killing occurred\n>>>six<<< months later. The salient evidence here is the gr"
+        },
+        {
+          "text": "one",
+          "start_position": 27416,
+          "end_position": 27419,
+          "parsed_value": 1.0,
+          "context": " They also acknowledged that cl 2 is an important >>>one<<<, as\nit aligns in part with s 23 of NZBORA.\n[75]\nH"
+        },
+        {
+          "text": "two",
+          "start_position": 27948,
+          "end_position": 27951,
+          "parsed_value": 2.0,
+          "context": "ere because Mr Prasad had just made statements to >>>two<<< bystanders\nunprompted and later spoke openly to D"
+        },
+        {
+          "text": "two",
+          "start_position": 28467,
+          "end_position": 28470,
+          "parsed_value": 2.0,
+          "context": "t as such from Mr Prasad at the time he asked the >>>two<<< questions. He did not know\nat that point Mr Ali w"
+        },
+        {
+          "text": "one",
+          "start_position": 41789,
+          "end_position": 41792,
+          "parsed_value": 1.0,
+          "context": "king into the house at around\n5.00 pm, leaving at >>>one<<< point to put fuel in his car and then coming back"
+        },
+        {
+          "text": "eight",
+          "start_position": 42771,
+          "end_position": 42776,
+          "parsed_value": 8.0,
+          "context": "rview that if a person was hit with a hammer\nsome >>>eight<<< times “he will die”. However, Mr Prasad told Dete"
+        },
+        {
+          "text": "one",
+          "start_position": 43698,
+          "end_position": 43701,
+          "parsed_value": 1.0,
+          "context": "said in interview, “[i]f I can't\nhave her then no >>>one<<< can or something similar”.\nDefence submissions\n[1"
+        },
+        {
+          "text": "one",
+          "start_position": 47485,
+          "end_position": 47488,
+          "parsed_value": 1.0,
+          "context": "n Caie v Attoney-General the Court stated: 21\n“By >>>one<<< means or another the suspect needs to know both t"
+        },
+        {
+          "text": "three",
+          "start_position": 48196,
+          "end_position": 48201,
+          "parsed_value": 3.0,
+          "context": " had been advised of his rights\nfully on at least >>>three<<< occasions; three and a half hours earlier when Co"
+        },
+        {
+          "text": "three",
+          "start_position": 48213,
+          "end_position": 48218,
+          "parsed_value": 3.0,
+          "context": " of his rights\nfully on at least three occasions; >>>three<<< and a half hours earlier when Constable Henderson"
+        },
+        {
+          "text": "two",
+          "start_position": 54396,
+          "end_position": 54399,
+          "parsed_value": 2.0,
+          "context": "alleged difficulties\nin understanding between the >>>two<<<.\n[143]\nThe fifth factor is that Mr Prasad display"
+        },
+        {
+          "text": "three",
+          "start_position": 55679,
+          "end_position": 55684,
+          "parsed_value": 3.0,
+          "context": "e statement “you do not have to talk” is repeated >>>three<<< times by Detective Kneebone. Put\nin the overarchi"
+        },
+        {
+          "text": "one",
+          "start_position": 56962,
+          "end_position": 56965,
+          "parsed_value": 1.0,
+          "context": "d not necessarily used in evidence.\nWhile that is >>>one<<< interpretation available on a highly-grained focu"
+        },
+        {
+          "text": "Nineteen",
+          "start_position": 57637,
+          "end_position": 57645,
+          "parsed_value": 19.0,
+          "context": "eebone told him that was because Mr Ali was dead. >>>Nineteen<<< minutes into the interview\nDetective Kneebone say"
+        },
+        {
+          "text": "Two",
+          "start_position": 67921,
+          "end_position": 67924,
+          "parsed_value": 2.0,
+          "context": " did\nnot seem scared or anything like that.\n…\n15.\n>>>Two<<< or three weeks before [Mr Ali] died (I cannot rem"
+        },
+        {
+          "text": "three",
+          "start_position": 67928,
+          "end_position": 67933,
+          "parsed_value": 3.0,
+          "context": "t seem scared or anything like that.\n…\n15.\nTwo or >>>three<<< weeks before [Mr Ali] died (I cannot remember the"
+        },
+        {
+          "text": "One",
+          "start_position": 69286,
+          "end_position": 69289,
+          "parsed_value": 1.0,
+          "context": "74]\nAccordingly, the statements are inadmissible.\n>>>One<<< final matter\n[175]\nIt is apparent that at some st"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

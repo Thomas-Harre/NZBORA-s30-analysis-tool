@@ -1,0 +1,370 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Tweeddale v Police",
+    "year": 2015,
+    "citation": "[2015] NZHC 1298",
+    "court": "NZHC",
+    "court_location": "Whanganui",
+    "judge_name": "Kós J",
+    "counsel_prosecution": "H C Mallalieu; Crown Solicitor, Wanganui",
+    "counsel_defence": "S W Rollo"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of cannabis",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal from District Court decision admitting evidence; High Court reversed and excluded evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Cannabis found during warrantless search of vehicle",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "Mr Tweeddale's right to be free from unreasonable search is fundamental. An unlawful search does not necessarily breach that right but, as Tipping J put it in Hamed, it is likely to be well on the way towards such a breach."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found the unlawful search was likely well on the way towards a breach of s 21 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "For the purposes of s 30 of the Evidence Act 2006, I am satisfied on the balance of probabilities that the search of Mr Tweeddale's vehicle on 5 January 2014 was unlawful.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Mr Tweeddale's right to be free from unreasonable search is fundamental. An unlawful search does not necessarily breach that right but, as Tipping J put it in Hamed, it is likely to be well on the way towards such a breach.",
+      "note": "Court rejected prosecution submission that privacy expectation in vehicle is weaker than in home, citing Rimine"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "I accept that the search was not undertaken in bad faith. The circumstances were, or had been, charged with emotion and anxiety. There had been apparent violence used, and there had been a threat. There was potentially a question of safety. But the precautions already taken meant it was not an 'emergency' for the purposes of s 14. A context-specific assessment, as opposed to the application of standard 'best practice', would have reached that recognition.",
+      "note": "Court found no bad faith but noted failure to make proper context-specific assessment"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Secondly, the evidential product of the search is valuable. It is real evidence, i.e. cannabis. If admitted, and absent a defence, it will likely secure a conviction.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Secondly, the alleged offending disclosed is of a relatively low level of seriousness, judged by the maximum penalty that may be imposed. Possession of cannabis commands a maximum sentence of three months' imprisonment or a fine not exceeding $500, or both. While all offending punishable by imprisonment is to be regarded as serious, it is plainly at the lower end of the punitive spectrum defined by Parliament.",
+      "note": "Court cited Hawkes v R as consistent with this conclusion"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Thirdly, alternative investigatory techniques were available. If the police had serious reason to be concerned that Mr Tweeddale might assault Ms Corlette further, he should have been arrested. If they had reason to suspect possession of firearms, then in the circumstances a warrantless search for them under s 18(2)(c) could have been undertaken. And if they had serious reason to suspect the possession of drugs in his vehicle, then a warrantless search might then be undertaken if the requirements of s 20 of the Act were met.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "Fourthly, it is not suggested any alternative remedies are appropriate to restore Mr Tweeddale's rights after the unlawful search. The only appropriate remedy concerns the admission or not of this evidence.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "As Mr Mallalieu rightly observed, the consideration in s 30(3)(g) relating to safety is simply circular in this context.",
+      "note": "Court found this factor circular given the nature of the impropriety"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The same may be said of urgency.",
+      "note": "Court found urgency consideration circular in this context"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Adventitious nature of discovery - evidence found during search for lawfully possessed objects, not for drugs",
+        "direction": "favours_exclusion",
+        "quote": "The discovery of the evidence was wholly adventitious, with the unlawful substance being found in the course of a search of the vehicle for objects still lawfully possessed."
+      },
+      {
+        "description": "Purpose of search was to secure detention scene, not to detect offending",
+        "direction": "favours_exclusion",
+        "quote": "The purpose of the search was not to detect further offending, although that was its outcome. The purpose of the search was simply to render a detention scene secure, when (as I have found) that scene had already been secured."
+      },
+      {
+        "description": "No arrest for the assault that precipitated the police response",
+        "direction": "favours_exclusion",
+        "quote": "No arrest was effected for the evident assault on Ms Corlette."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Unacceptable and needless intrusion upon civil rights",
+      "quote": "The search was an unacceptable and needless intrusion upon Mr Tweeddale's civil rights, and its slender product should not in those circumstances be received in evidence."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court emphasized the combination of factors: low-level offending, adventitious discovery, search for lawfully possessed items, scene already secured, and no arrest for the assault"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Ashby v R [2013] NZCA 631, [2014] 2 NZLR 453",
+        "case_name": "Ashby v R",
+        "neutral_citation": "[2013] NZCA 631",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Rimine v R [2010] NZCA 462",
+        "case_name": "Rimine v R",
+        "neutral_citation": "[2010] NZCA 462",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Hawkes v R [2015] NZCA 49",
+        "case_name": "Hawkes v R",
+        "neutral_citation": "[2015] NZCA 49",
+        "court": "NZCA",
+        "year": 2015
+      }
+    ],
+    "precedent_application": "Court applied Ashby v R on the scope of s 14 Search and Surveillance Act, finding it is a power to enter to prevent offending or avert risk, not a general search power. Applied Hamed on the fundamental nature of the right to be free from unreasonable search. Applied Rimine on privacy expectations in vehicles and on what constitutes reasonable suspicion. Applied Hawkes on seriousness of cannabis possession offending.",
+    "specific_reasoning": "The court distinguished this case from Ashby, where the emergency was ongoing and the search was to ensure no one else was at risk in the house. Here, the court found the scene was already secured by the presence of seven officers (five armed) and a police dog, Mr Tweeddale was behaving calmly and complying, and he could have been arrested. The court emphasized that what is needed is a context-specific assessment of risk, not automatic application of armed offenders squad 'best practice'."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Cannabis found in vehicle search",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety - unacceptable and needless intrusion on civil rights for low-level offending where evidence discovered adventitiously during search for lawfully possessed items when scene already secured",
+        "quote": "I find that the exclusion of this evidence is proportionate to the impropriety of its acquisition."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved application of armed offenders squad 'best practice' of 'making the scene safe' which the court found did not satisfy the statutory requirement for a context-specific assessment of whether there was a current and continuing emergency. The court emphasized that operating procedure must bend to statutory limits. The search was for weapons (lawfully possessed items) not drugs, making the discovery of cannabis wholly adventitious. No arrest was made for the assault that precipitated the entire police response.",
+    "reasoning_summary": "The High Court found the search unlawful because, despite Mr Tweeddale's violent history and the earlier assault, the scene was already secured by overwhelming police presence (seven officers, five armed, plus dog) and Mr Tweeddale was complying. The police failed to make a proper context-specific assessment and instead applied standard armed offenders squad practice. On the s 30 balancing exercise, the court found exclusion proportionate given: (1) fundamental nature of search rights; (2) low seriousness of cannabis possession; (3) availability of alternative investigatory techniques (arrest for assault, s 18 search for firearms, s 20 search for drugs); (4) no alternative remedies; (5) adventitious discovery during search for lawfully possessed items; (6) purpose was to secure already-secured scene, not detect offending; (7) no arrest for the assault. The court rejected the prosecution's argument that privacy expectations are lower in vehicles."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [
+      "procedural_posture.lower_court_ruling_on_admissibility"
+    ],
+    "reviewer_notes": "The District Court judgment is referenced but the exact reasoning for admission is not detailed in this High Court judgment. The timing of service of the police safety order is noted as uncertain by the judge himself. The court's treatment of s 30(3)(g) and (h) as 'circular' is unusual and recorded as neutral/engaged.",
+    "processed_date": "2026-07-30T14:14:09.457661",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:14:09.458195",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 3360,
+          "end_position": 3363,
+          "parsed_value": 1.0,
+          "context": "called out. They searched the Mangamahu house. No >>>one<<<\nwas there. Mr Tweeddale's utility vehicle was the"
+        },
+        {
+          "text": "one",
+          "start_position": 3515,
+          "end_position": 3518,
+          "parsed_value": 1.0,
+          "context": "angamahu. A police roadblock was established at a >>>one<<<-way bridge. Mr Tweeddale was stopped. Also\nin his"
+        },
+        {
+          "text": "two",
+          "start_position": 3582,
+          "end_position": 3585,
+          "parsed_value": 2.0,
+          "context": "r Tweeddale was stopped. Also\nin his vehicle were >>>two<<< male teenagers.\n[8]\nBehind his vehicle was a seda"
+        },
+        {
+          "text": "six",
+          "start_position": 3769,
+          "end_position": 3772,
+          "parsed_value": 6.0,
+          "context": "umber is uncertain, but she and Mr Tweeddale have >>>six<<< children aged between 5 and 15\nyears. As Sgt Evan"
+        },
+        {
+          "text": "two",
+          "start_position": 4006,
+          "end_position": 4009,
+          "parsed_value": 2.0,
+          "context": "though the roadblock was manned initially by just >>>two<<< police officers, numbers quickly grew. Within\na f"
+        },
+        {
+          "text": "seven",
+          "start_position": 4081,
+          "end_position": 4086,
+          "parsed_value": 7.0,
+          "context": "ers quickly grew. Within\na few minutes there were >>>seven<<< officers and a police dog in attendance. Five wer"
+        },
+        {
+          "text": "Five",
+          "start_position": 4128,
+          "end_position": 4132,
+          "parsed_value": 5.0,
+          "context": "re seven officers and a police dog in attendance. >>>Five<<< were armed offenders squad\nofficers. All armed. T"
+        },
+        {
+          "text": "Two",
+          "start_position": 4181,
+          "end_position": 4184,
+          "parsed_value": 2.0,
+          "context": "e were armed offenders squad\nofficers. All armed. >>>Two<<< other officers were there, unarmed. One was Sgt E"
+        },
+        {
+          "text": "One",
+          "start_position": 4221,
+          "end_position": 4224,
+          "parsed_value": 1.0,
+          "context": "ll armed. Two other officers were there, unarmed. >>>One<<< was Sgt Evans. He took charge.\n[10]\nSenior Consta"
+        },
+        {
+          "text": "one",
+          "start_position": 4288,
+          "end_position": 4291,
+          "parsed_value": 1.0,
+          "context": ". He took charge.\n[10]\nSenior Constable Hogan was >>>one<<< of the officers initially manning the roadblock. "
+        },
+        {
+          "text": "seven",
+          "start_position": 9062,
+          "end_position": 9067,
+          "parsed_value": 7.0,
+          "context": "n noted the defence position that the presence of >>>seven<<<\npolice officers, five armed, meant the scene coul"
+        },
+        {
+          "text": "five",
+          "start_position": 9085,
+          "end_position": 9089,
+          "parsed_value": 5.0,
+          "context": "ition that the presence of seven\npolice officers, >>>five<<< armed, meant the scene could be rendered safe wit"
+        },
+        {
+          "text": "two",
+          "start_position": 10030,
+          "end_position": 10033,
+          "parsed_value": 2.0,
+          "context": "”\nIssues on appeal\n[22]\nThis appeal gives rise to >>>two<<< issues:\n(a)\nWas the search of the vehicle lawful?"
+        },
+        {
+          "text": "two",
+          "start_position": 12704,
+          "end_position": 12707,
+          "parsed_value": 2.0,
+          "context": "ce here rely on none of these. Plainly the latter >>>two<<< are of no assistance. But ss 18 and 28 call\nfor f"
+        },
+        {
+          "text": "two",
+          "start_position": 12892,
+          "end_position": 12895,
+          "parsed_value": 2.0,
+          "context": "thin s 18(2) the police would have needed to show >>>two<<< things. First, that a police\nsafety order was “in"
+        },
+        {
+          "text": "one",
+          "start_position": 16544,
+          "end_position": 16547,
+          "parsed_value": 1.0,
+          "context": "d [the police] in checking to ensure there was no >>>one<<< else in\nthe house at risk. The search resulted in"
+        },
+        {
+          "text": "one",
+          "start_position": 17255,
+          "end_position": 17258,
+          "parsed_value": 1.0,
+          "context": "34]\nI turn to the facts of this case.\n[35]\nOn the >>>one<<< hand there was Mr Tweeddale's history of violent "
+        },
+        {
+          "text": "seven",
+          "start_position": 17837,
+          "end_position": 17842,
+          "parsed_value": 7.0,
+          "context": "s standing away from the cab area.\n(c)\nThere were >>>seven<<< police officers present.\n(d)\nFive of them were ar"
+        },
+        {
+          "text": "Five",
+          "start_position": 17872,
+          "end_position": 17876,
+          "parsed_value": 5.0,
+          "context": "(c)\nThere were seven police officers present.\n(d)\n>>>Five<<< of them were armed.\n(e)\nThere was also a police d"
+        },
+        {
+          "text": "one",
+          "start_position": 19387,
+          "end_position": 19390,
+          "parsed_value": 1.0,
+          "context": "at.\n[40]\nThe question that needed to be asked was >>>one<<< essentially fitting the terms of s 14(2)(b): are "
+        },
+        {
+          "text": "one",
+          "start_position": 23396,
+          "end_position": 23399,
+          "parsed_value": 1.0,
+          "context": "e in a public place, in contrast to the search of >>>one<<<'s home or person. I\ndo not find the distinction p"
+        },
+        {
+          "text": "three",
+          "start_position": 24432,
+          "end_position": 24437,
+          "parsed_value": 3.0,
+          "context": "ession of cannabis commands a maximum sentence of\n>>>three<<< months' imprisonment or a fine not exceeding $500"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

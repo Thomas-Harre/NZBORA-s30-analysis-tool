@@ -1,0 +1,764 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Kumar v R",
+    "year": 2014,
+    "citation": "[2014] NZCA 489",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Harrison J (delivering judgment of the Court), Courtney J, Clifford J",
+    "counsel_prosecution": "M D Downs and Z R Johnston for Respondent; Crown Law Office, Wellington for Respondent",
+    "counsel_defence": "R M Mansfield for Appellant"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "High Court (Venning J) ruled statements admissible; Court of Appeal reversed and excluded the evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Statements made by defendant to two undercover police officers while detained in police custody",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(4)",
+        "description": "Right to refrain from making a statement",
+        "quote": "The police abused their responsibility to respect Mr Kumar's decision to invoke his right to silence. In that way they deprived him of that right. The police used subterfuge to elicit from Mr Kumar a confession to the crime of murdering Mr Prasad after he had advised them, based on what they knew was legal advice, that he did not wish to speak further"
+      },
+      {
+        "provision": "s 24(c)",
+        "description": "Right to consult and instruct a lawyer",
+        "quote": "the conduct of the cell mate, acting as the state's agent, undermined the prisoner's right to counsel (and with it the right to silence) in order to improperly extract a confession"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The police acted unlawfully by breaching Mr Kumar's right to silence under s 23(4) of the NZBORA and improperly obtained his statement"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The police acted unlawfully by breaching Mr Kumar's right to silence under s 23(4) of the NZBORA and improperly obtained his statement.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Mr Kumar's right was of fundamental importance and the state's intrusion upon it was very serious.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "the nature of the impropriety was deliberate and sustained and had the purpose of circumventing the requirements of the formal interview process. Of particular concern is the advice given by a police officer to Mr Kumar's lawyer, after he was arrested and had exercised his right to silence, that the police did not intend to speak further with his client. Arguably that amounts to bad faith and undermines public confidence in a system where all are entitled to expect that the police will honour their word.",
+      "note": "Court also noted the impropriety 'arguably amounts to bad faith'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "we accept that the nature and quality of the evidence is powerful given Mr Kumar's express confession that he punched Mr Prasad with sufficient force to cause serious and debilitating injury, and then participated in burning him alive.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "it is common ground that murder is the most serious of all criminal offences. And, as Venning J noted, it is in the public interest that people who kill others are apprehended and convicted. However, these two statutory considerations do not justify admission of evidence where the circumstances in which it was obtained show a high degree of police impropriety. The end does not justify the means.",
+      "note": "Court acknowledged the factor but held it did not outweigh the impropriety"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In this respect we note that the Crown has other circumstantial evidence which tends to prove Mr Kumar's participation in Mr Prasad's murder. Significantly, this may well be a case where it is entitled to place weight upon lies apparently told by Mr Kumar to the investigating detectives, to the effect that he last saw Mr Prasad when they met in the morning on 30 January 2013. The police have independent evidence that the two men were in contact by text messages later that day and, in particular, that at about 9.19 pm Mr Prasad got into Mr Kumar's vehicle. Also, they have evidence that Messrs Kumar and Permal purchased petrol shortly afterwards; and that some of the cash withdrawn by Mr Prasad was paid to Mr Kumar or his father.",
+      "note": "Court noted availability of other evidence supporting prosecution case"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Police deception of defence counsel",
+        "direction": "favours_exclusion",
+        "quote": "the police advised Mr Kumar's counsel, Mr Davey, when he attended the police station that they did not intend to speak further with Mr Kumar after his formal interview had ended. But they must have known that this statement was untrue; and they must have known that, if they had disclosed their true intention (to place undercover officers posing as prisoners in the cell with Mr Kumar to encourage him to make a confession), Mr Davey would have objected. It is unacceptable for an agent of the state to treat a defendant's lawyer in this way, especially in circumstances where the lawyer must trust the police and take them at their word."
+      },
+      {
+        "description": "Defendant's age and vulnerability",
+        "direction": "favours_exclusion",
+        "quote": "He was an 18 year old man who had just been arrested and detained in custody on a charge of murder. He had not previously been in police custody. He may have been vulnerable to speaking to the first people he met after his arrest other than his lawyer."
+      },
+      {
+        "description": "Exploitation of defendant's ethnicity",
+        "direction": "favours_exclusion",
+        "quote": "one of the two police officers, 'Ronnie', was of Indian ethnicity. Mr Kumar is a Fijian Indian who now resides permanently in New Zealand. 'Ronnie's' engagement cannot have been a coincidence. The inference we draw from his presence is that the police expected his ethnicity would give Mr Kumar comfort and security, and encourage him to confide with 'Ronnie'."
+      },
+      {
+        "description": "Staged nature of the encounter",
+        "direction": "favours_exclusion",
+        "quote": "the situation was staged to force the three men into closer physical proximity"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "High degree of impropriety warranting exclusion despite seriousness of offence",
+      "quote": "the first two statutory considerations weigh decisively in favour of exclusion. Mr Kumar's right was of fundamental importance and the state's intrusion upon it was very serious. Moreover, the nature of the impropriety was deliberate and sustained and had the purpose of circumventing the requirements of the formal interview process."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "in our judgment, in common with Panckhurst J in R v Cummings and more generally following the Supreme Court's decision in Hamed v R, we are satisfied the use of Mr Kumar's statement in evidence would call into question the credibility of our system of justice. It is not in the public interest that the state should be allowed to lead evidence secured by the misconduct of one of its agents in deliberate breach of an individual's legal rights.",
+      "note": null
+    },
+    "note": "Court concluded: 'In our judgment exclusion of Mr Kumar's statement from evidence at his trial would not be disproportionate to the nature of the police impropriety.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Barlow (1995) 14 CRNZ 9 (CA)",
+        "case_name": "R v Barlow",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Hartley CA6/02, 9 May 2002",
+        "case_name": "R v Hartley",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Szeto CA240/98, 30 September 1998",
+        "case_name": "R v Szeto",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1998
+      },
+      {
+        "verbatim": "R v Hebert [1990] 2 SCR 151",
+        "case_name": "R v Hebert",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1990
+      },
+      {
+        "verbatim": "R v Broyles [1991] 3 SCR 595",
+        "case_name": "R v Broyles",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1991
+      },
+      {
+        "verbatim": "R v Liew [1999] 3 SCR 227",
+        "case_name": "R v Liew",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Christou [1992] QB 979 (CA)",
+        "case_name": "R v Christou",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Allan [2004] EWCA Crim 2236",
+        "case_name": "R v Allan",
+        "neutral_citation": "[2004] EWCA Crim 2236",
+        "court": "other_jurisdiction",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Roper [2012] NZHC 1855",
+        "case_name": "R v Roper",
+        "neutral_citation": "[2012] NZHC 1855",
+        "court": "NZHC",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Cummings [2014] NZHC 105",
+        "case_name": "R v Cummings",
+        "neutral_citation": "[2014] NZHC 105",
+        "court": "NZHC",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Harrison [2014] NZHC 2246",
+        "case_name": "R v Harrison",
+        "neutral_citation": "[2014] NZHC 2246",
+        "court": "NZHC",
+        "year": 2014
+      },
+      {
+        "verbatim": "Wichman v R [2014] NZCA 339",
+        "case_name": "Wichman v R",
+        "neutral_citation": "[2014] NZCA 339",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Hart 2014 SCC 52",
+        "case_name": "R v Hart",
+        "neutral_citation": "2014 SCC 52",
+        "court": "other_jurisdiction",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Cameron [2007] NZCA 564",
+        "case_name": "R v Cameron",
+        "neutral_citation": "[2007] NZCA 564",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      }
+    ],
+    "precedent_application": "The Court applied the 'active elicitation' test developed in Canadian jurisprudence (R v Hebert, R v Broyles) and adopted in New Zealand cases (R v Barlow, R v Hartley, R v Szeto). The Court distinguished earlier New Zealand cases where statements were made to trusted confidants or co-offenders, noting that no New Zealand decision had endorsed the degree of subterfuge used here. The Court aligned itself with recent High Court decisions (R v Cummings, R v Harrison) that excluded similar cell-block confessions.",
+    "specific_reasoning": "The Court adopted the R v Broyles approach requiring examination of both (1) the lawfulness of police conduct in creating the situation where the defendant spoke, and (2) the nature and extent of officer participation in bringing about the statement. The Court found the High Court Judge's test ('whether the officers actively elicited admissions or whether Mr Kumar voluntarily engaged') was unduly narrow. The Court emphasized that the focus must be on whether the officers conducted 'the functional equivalent of an interrogation', not on whether the defendant chose to speak. The Court held that the staged nature of the encounter, combined with the officers' deliberate direction of the conversation, constituted active elicitation and breached the right to silence."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Statements to undercover officers",
+        "admissible": false,
+        "reason": "Evidence improperly obtained through breach of s 23(4) NZBORA right to silence; exclusion proportionate to the impropriety",
+        "quote": "In our judgment exclusion of Mr Kumar's statement from evidence at his trial would not be disproportionate to the nature of the police impropriety. Accordingly we are satisfied that the evidence, having been improperly obtained, is inadmissible."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a sophisticated undercover operation ('Operation Heath') where police placed two undercover officers in a cell with an 18-year-old defendant who had just exercised his right to silence on legal advice. The police deliberately misled the defendant's lawyer by stating they did not intend to speak further with the defendant. One undercover officer was selected based on shared ethnicity with the defendant. The officers were extensively briefed on the defendant's personal circumstances and directed the conversation through subtle questioning to elicit a confession. The Court found this degree of state subterfuge in a custodial setting crossed the line into unlawfulness.",
+    "reasoning_summary": "The Court of Appeal reversed the High Court's admission of the evidence, holding that the police conduct breached the defendant's s 23(4) NZBORA right to silence. The Court found the High Court Judge applied an unduly narrow test focused on whether the defendant voluntarily engaged rather than whether the officers conducted the functional equivalent of an interrogation. The Court emphasized that the police staged the encounter after the defendant had exercised his right to silence, misled his lawyer, exploited the defendant's youth and ethnicity, and deliberately directed the conversation to elicit incriminating statements. Applying the s 30(2)(b) balancing test, the Court found the impropriety was deliberate and sustained, the intrusion on fundamental rights was very serious, and despite the seriousness of the murder charge and the powerful nature of the confession, exclusion was proportionate and necessary to maintain public confidence in the justice system. The Court noted other circumstantial evidence was available to the prosecution."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a leading Court of Appeal decision on undercover cell-block confessions. The judgment provides extensive analysis of the active elicitation test and the circumstances in which police use of undercover officers in custody breaches the right to silence. The Court's detailed review of the conversation transcript and its finding that the officers deliberately directed the conversation to elicit admissions is particularly significant. The case represents a clear rejection of this investigative technique in the custodial context where the defendant has exercised the right to silence.",
+    "processed_date": "2026-07-30T13:35:20.213136",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.88,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:35:20.213548",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 408,
+          "end_position": 411,
+          "parsed_value": 2.0,
+          "context": "t High Court (‘HC’) ruling that his statements to >>>two<<< undercover police officers,\nBen (‘B’) and Ronnie("
+        },
+        {
+          "text": "two",
+          "start_position": 6317,
+          "end_position": 6320,
+          "parsed_value": 2.0,
+          "context": "ned in police custody Mr\nKumar made admissions to >>>two<<< undercover police officers of his participation i"
+        },
+        {
+          "text": "two",
+          "start_position": 9074,
+          "end_position": 9077,
+          "parsed_value": 2.0,
+          "context": "ation in Papakura.\nMr Permal purchased and filled >>>two<<< plastic containers with petrol. At 11.32 pm Mr\nPe"
+        },
+        {
+          "text": "two",
+          "start_position": 9899,
+          "end_position": 9902,
+          "parsed_value": 2.0,
+          "context": "332\n © Thomson Reuters.\n4\n[5]\nOn 14 February 2013 >>>two<<< detectives visited Mr Kumar at his home and advis"
+        },
+        {
+          "text": "two",
+          "start_position": 10297,
+          "end_position": 10300,
+          "parsed_value": 2.0,
+          "context": " the\nmorning of 30 January 2013. He said that the >>>two<<< of them had then gone to the New World supermarke"
+        },
+        {
+          "text": "two",
+          "start_position": 10515,
+          "end_position": 10518,
+          "parsed_value": 2.0,
+          "context": " the course of an interview which lasted for over >>>two<<< hours Mr Kumar said that:\n(1)\nAt about 10.30 am o"
+        },
+        {
+          "text": "two",
+          "start_position": 10916,
+          "end_position": 10919,
+          "parsed_value": 2.0,
+          "context": "pm\nthey travelled together into the city to visit >>>two<<< clubs. They left Auckland city about 3.30\nam the "
+        },
+        {
+          "text": "one",
+          "start_position": 12275,
+          "end_position": 12278,
+          "parsed_value": 1.0,
+          "context": "ights. After Mr Kumar had consulted with Mr Davey >>>one<<< of the interviewing officers, Detective\nBatey, ad"
+        },
+        {
+          "text": "two",
+          "start_position": 12869,
+          "end_position": 12872,
+          "parsed_value": 2.0,
+          "context": "ken. He was transferred to the day room cell with >>>two<<< undercover police officers, known as “Ben”\nand “R"
+        },
+        {
+          "text": "three",
+          "start_position": 12940,
+          "end_position": 12945,
+          "parsed_value": 3.0,
+          "context": " officers, known as “Ben”\nand “Ronnie”. There the >>>three<<< men immediately struck up a conversation. Mr Kuma"
+        },
+        {
+          "text": "one",
+          "start_position": 15130,
+          "end_position": 15133,
+          "parsed_value": 1.0,
+          "context": "verywhere.\n“Mr Kumar then moved and stood towards >>>one<<< wall. Conversation between the three\nthen commenc"
+        },
+        {
+          "text": "three",
+          "start_position": 15165,
+          "end_position": 15170,
+          "parsed_value": 3.0,
+          "context": " stood towards one wall. Conversation between the >>>three<<<\nthen commenced and continued freely until the und"
+        },
+        {
+          "text": "one",
+          "start_position": 15713,
+          "end_position": 15716,
+          "parsed_value": 1.0,
+          "context": "d to his\nnose. He said he had killed him with the >>>one<<< punch and had then burnt the body in\nan attempt t"
+        },
+        {
+          "text": "two",
+          "start_position": 16627,
+          "end_position": 16630,
+          "parsed_value": 2.0,
+          "context": "he real issue as whether in the circumstances\nthe >>>two<<< undercover officers actively elicited the admissi"
+        },
+        {
+          "text": "three",
+          "start_position": 16873,
+          "end_position": 16878,
+          "parsed_value": 3.0,
+          "context": " in addition he had viewed a\nDVD recording of the >>>three<<< men together in the cell. 8 He was satisfied that"
+        },
+        {
+          "text": "two",
+          "start_position": 18382,
+          "end_position": 18385,
+          "parsed_value": 2.0,
+          "context": "respects in order to present a tough image to the >>>two<<< officers. In this\nCourt, however, Mr Mansfield ac"
+        },
+        {
+          "text": "two",
+          "start_position": 23045,
+          "end_position": 23048,
+          "parsed_value": 2.0,
+          "context": "cenario technique. The phrase is used to describe >>>two<<< different factual situations.\nOne is where police"
+        },
+        {
+          "text": "One",
+          "start_position": 23079,
+          "end_position": 23082,
+          "parsed_value": 1.0,
+          "context": "sed to describe two different factual situations.\n>>>One<<< is where police invite a person suspected of a cr"
+        },
+        {
+          "text": "Three",
+          "start_position": 23653,
+          "end_position": 23658,
+          "parsed_value": 3.0,
+          "context": "'s appeal is concerned with the second situation. >>>Three<<< decisions of this Court are directly\nrelevant. In"
+        },
+        {
+          "text": "one",
+          "start_position": 24863,
+          "end_position": 24866,
+          "parsed_value": 1.0,
+          "context": "ilence is a right not to incriminate oneself with >>>one<<<'s own words or the right to choose whether to mak"
+        },
+        {
+          "text": "one",
+          "start_position": 27459,
+          "end_position": 27462,
+          "parsed_value": 1.0,
+          "context": "fendant.\nMoreover, the conversation was a natural >>>one<<< conducted only in accordance with the police's ge"
+        },
+        {
+          "text": "three",
+          "start_position": 27756,
+          "end_position": 27761,
+          "parsed_value": 3.0,
+          "context": "Court of Canada\n[27]\nAt this juncture we refer to >>>three<<< Canadian authorities which have influenced this C"
+        },
+        {
+          "text": "two",
+          "start_position": 28198,
+          "end_position": 28201,
+          "parsed_value": 2.0,
+          "context": " J, who delivered the majority judgment, reviewed >>>two<<< lines of common law\nrules (respectively treating "
+        },
+        {
+          "text": "four",
+          "start_position": 29713,
+          "end_position": 29717,
+          "parsed_value": 4.0,
+          "context": "]\nIn adopting this approach, the Court identified >>>four<<< limiting factors on a defendant's right to challe"
+        },
+        {
+          "text": "one",
+          "start_position": 31289,
+          "end_position": 31292,
+          "parsed_value": 1.0,
+          "context": "ort and precise meaning of elicitation but rather >>>one<<< should look\nto a series of factors to decide the "
+        },
+        {
+          "text": "two",
+          "start_position": 31703,
+          "end_position": 31706,
+          "parsed_value": 2.0,
+          "context": "ed? For convenience, I arrange\nthese factors into >>>two<<< groups. This list of factors is not exhaustive, n"
+        },
+        {
+          "text": "one",
+          "start_position": 31782,
+          "end_position": 31785,
+          "parsed_value": 1.0,
+          "context": "ors is not exhaustive, nor will the answer to any\n>>>one<<< question necessarily be dispositive.\nThe first se"
+        },
+        {
+          "text": "two",
+          "start_position": 33222,
+          "end_position": 33225,
+          "parsed_value": 2.0,
+          "context": "Court was satisfied that the exchange between the >>>two<<< did not flow\nnaturally. Instead it was directed b"
+        },
+        {
+          "text": "two",
+          "start_position": 33927,
+          "end_position": 33930,
+          "parsed_value": 2.0,
+          "context": "r officer who had negotiated the transaction. The >>>two<<< were placed in an interview\nroom together and bri"
+        },
+        {
+          "text": "two",
+          "start_position": 34075,
+          "end_position": 34078,
+          "parsed_value": 2.0,
+          "context": "t made admissions.\n[33]\nMr Downs emphasised these >>>two<<< statements from the majority's judgment in R v Li"
+        },
+        {
+          "text": "one",
+          "start_position": 35809,
+          "end_position": 35812,
+          "parsed_value": 1.0,
+          "context": "ded that the undercover\nofficer sought to exploit >>>one<<< of his particular characteristics. Apart from rej"
+        },
+        {
+          "text": "two",
+          "start_position": 36186,
+          "end_position": 36189,
+          "parsed_value": 2.0,
+          "context": "ommunications would remain confidential. Here the >>>two<<< men\ndid not know each other before the arrest.\n\nK"
+        },
+        {
+          "text": "one",
+          "start_position": 36481,
+          "end_position": 36484,
+          "parsed_value": 1.0,
+          "context": "adian approach and so it suffices\nto mention only >>>one<<< decision, R v Allan. 31 In that case the alleged "
+        },
+        {
+          "text": "twenty",
+          "start_position": 37373,
+          "end_position": 37379,
+          "parsed_value": 20.0,
+          "context": "any necessary protections developed over the last >>>twenty<<< years.”\n(d)\nNew Zealand High Court\n[37]\nOther tha"
+        },
+        {
+          "text": "three",
+          "start_position": 37497,
+          "end_position": 37502,
+          "parsed_value": 3.0,
+          "context": "ment presently under appeal, we are aware of only >>>three<<< New Zealand High\nCourt decisions on the admissibi"
+        },
+        {
+          "text": "two",
+          "start_position": 38286,
+          "end_position": 38289,
+          "parsed_value": 2.0,
+          "context": "ummings, Panckhurst J excluded statements made by >>>two<<< defendants\ncharged with murder in police cells to"
+        },
+        {
+          "text": "One",
+          "start_position": 40094,
+          "end_position": 40097,
+          "parsed_value": 1.0,
+          "context": "those considered by Panckhurst J in R v Cummings. >>>One<<< of the defendants, who\nwas facing a charge of mur"
+        },
+        {
+          "text": "two",
+          "start_position": 40190,
+          "end_position": 40193,
+          "parsed_value": 2.0,
+          "context": " of murder, made self incriminatory statements to >>>two<<< undercover police officers\nwho were placed in Dis"
+        },
+        {
+          "text": "Two",
+          "start_position": 40529,
+          "end_position": 40532,
+          "parsed_value": 2.0,
+          "context": "he NZBORA. 39\n(e)\nRecent appellate decisions\n[41]\n>>>Two<<< other important judgments have been delivered sin"
+        },
+        {
+          "text": "five",
+          "start_position": 41032,
+          "end_position": 41036,
+          "parsed_value": 5.0,
+          "context": "[Mr Wichman] to confess” by initiating him over a\n>>>five<<< month period into what he understood was an organ"
+        },
+        {
+          "text": "two",
+          "start_position": 44027,
+          "end_position": 44030,
+          "parsed_value": 2.0,
+          "context": "nce for the state's deception in the first of\nthe >>>two<<< relevant situations, where the police employ an u"
+        },
+        {
+          "text": "one",
+          "start_position": 45278,
+          "end_position": 45281,
+          "parsed_value": 1.0,
+          "context": "f the statements. The conversation is in fact not >>>one<<<\nbetween two fellow prisoners. There may be all so"
+        },
+        {
+          "text": "two",
+          "start_position": 45290,
+          "end_position": 45293,
+          "parsed_value": 2.0,
+          "context": "ents. The conversation is in fact not one\nbetween >>>two<<< fellow prisoners. There may be all sorts of diffe"
+        },
+        {
+          "text": "two",
+          "start_position": 50187,
+          "end_position": 50190,
+          "parsed_value": 2.0,
+          "context": "on is that Venning J erred in concluding that the >>>two<<< officers acted\nlawfully. In support he canvassed "
+        },
+        {
+          "text": "three",
+          "start_position": 54191,
+          "end_position": 54196,
+          "parsed_value": 3.0,
+          "context": "gotten that the situation was staged to\nforce the >>>three<<< men into closer physical proximity.\n[59]\nFourth, "
+        },
+        {
+          "text": "one",
+          "start_position": 54246,
+          "end_position": 54249,
+          "parsed_value": 1.0,
+          "context": " men into closer physical proximity.\n[59]\nFourth, >>>one<<< of the two police officers, “Ronnie”, was of Indi"
+        },
+        {
+          "text": "two",
+          "start_position": 54257,
+          "end_position": 54260,
+          "parsed_value": 2.0,
+          "context": "loser physical proximity.\n[59]\nFourth, one of the >>>two<<< police officers, “Ronnie”, was of Indian ethnicit"
+        },
+        {
+          "text": "one",
+          "start_position": 54965,
+          "end_position": 54968,
+          "parsed_value": 1.0,
+          "context": "thing more than\nstandard investigative techniques >>>one<<< would expect the Police to employ. Nor was\nthe li"
+        },
+        {
+          "text": "two",
+          "start_position": 56460,
+          "end_position": 56463,
+          "parsed_value": 2.0,
+          "context": " critical importance against that\nbackground. The >>>two<<< undercover officers were in the cell when Mr Kuma"
+        },
+        {
+          "text": "two",
+          "start_position": 56969,
+          "end_position": 56972,
+          "parsed_value": 2.0,
+          "context": "tting to Mr Prasad's murder. He\nadmitted that the >>>two<<< men had been together in Mr Kumar's car in the ev"
+        },
+        {
+          "text": "two",
+          "start_position": 60980,
+          "end_position": 60983,
+          "parsed_value": 2.0,
+          "context": "dy. Mr Kumar shared that sense of unease with his >>>two<<< companions.\n[70]\n“Ben” redirected the discussion "
+        },
+        {
+          "text": "four",
+          "start_position": 65639,
+          "end_position": 65643,
+          "parsed_value": 4.0,
+          "context": "nclear)\nR It's hard to leave the country in these >>>four<<< walls bro.\nSK You know what the most shittiest th"
+        },
+        {
+          "text": "six",
+          "start_position": 65815,
+          "end_position": 65818,
+          "parsed_value": 6.0,
+          "context": "oung, my partner's young and I've got a son whose >>>six<<< months old. If I let them\nslip it on and I go in "
+        },
+        {
+          "text": "ten",
+          "start_position": 65872,
+          "end_position": 65875,
+          "parsed_value": 10.0,
+          "context": "ths old. If I let them\nslip it on and I go in for >>>ten<<< years, after ten years what's the guarantee I'm s"
+        },
+        {
+          "text": "ten",
+          "start_position": 65889,
+          "end_position": 65892,
+          "parsed_value": 10.0,
+          "context": " them\nslip it on and I go in for ten years, after >>>ten<<< years what's the guarantee I'm still going to hav"
+        },
+        {
+          "text": "six",
+          "start_position": 66970,
+          "end_position": 66973,
+          "parsed_value": 6.0,
+          "context": "finite detention — even observing that Mr Kumar's >>>six<<< month old son\nwill “be calling someone else Dad”."
+        },
+        {
+          "text": "five",
+          "start_position": 68752,
+          "end_position": 68756,
+          "parsed_value": 5.0,
+          "context": "assenger's\nseat we just sat in his car talked for >>>five<<<, ten like six minutes, came back in my car. The r"
+        },
+        {
+          "text": "ten",
+          "start_position": 68758,
+          "end_position": 68761,
+          "parsed_value": 10.0,
+          "context": "er's\nseat we just sat in his car talked for five, >>>ten<<< like six minutes, came back in my car. The reason"
+        },
+        {
+          "text": "six",
+          "start_position": 68767,
+          "end_position": 68770,
+          "parsed_value": 6.0,
+          "context": " we just sat in his car talked for five, ten like >>>six<<< minutes, came back in my car. The reason\nbeing is"
+        },
+        {
+          "text": "eighteen",
+          "start_position": 69210,
+          "end_position": 69218,
+          "parsed_value": 18.0,
+          "context": "'re smart bro for someone that young, man.\nSK I'm >>>eighteen<<< years old bro.\nB What fucking for a, don't be rud"
+        },
+        {
+          "text": "million",
+          "start_position": 69456,
+          "end_position": 69463,
+          "parsed_value": 1000000.0,
+          "context": "o my ran, my mind ran\naround the world bro, ran a >>>million<<< miles per second, the only thing I could think of"
+        },
+        {
+          "text": "one",
+          "start_position": 71045,
+          "end_position": 71048,
+          "parsed_value": 1.0,
+          "context": "r it is described as the right\nnot to incriminate >>>one<<<'s self or as the right to choose whether to make "
+        },
+        {
+          "text": "two",
+          "start_position": 74126,
+          "end_position": 74129,
+          "parsed_value": 2.0,
+          "context": "along with\nany others. In our judgment, the first >>>two<<< statutory considerations weigh decisively in favo"
+        },
+        {
+          "text": "two",
+          "start_position": 75390,
+          "end_position": 75393,
+          "parsed_value": 2.0,
+          "context": " are apprehended and convicted. 52 However, these >>>two<<< statutory considerations do not\njustify admission"
+        },
+        {
+          "text": "two",
+          "start_position": 76013,
+          "end_position": 76016,
+          "parsed_value": 2.0,
+          "context": "13. The police have independent\nevidence that the >>>two<<< men were in contact by text messages later that d"
+        },
+        {
+          "text": "one",
+          "start_position": 76807,
+          "end_position": 76810,
+          "parsed_value": 1.0,
+          "context": "wed to lead evidence secured by the misconduct of >>>one<<< of its agents in deliberate\nbreach of an individu"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

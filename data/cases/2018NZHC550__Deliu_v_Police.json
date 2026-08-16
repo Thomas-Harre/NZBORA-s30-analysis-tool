@@ -1,0 +1,282 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Deliu v Police",
+    "year": 2018,
+    "citation": "[2018] NZHC 550",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Lang J",
+    "counsel_prosecution": "F M T Culliney; Crown Solicitor, Auckland",
+    "counsel_defence": "self-represented"
+  },
+  "charges_context": {
+    "nature_of_charges": "Infringement offence - driving a motor vehicle on a road at a speed in excess of 100 kilometres per hour",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Second appeal against conviction following District Court conviction and Judge Jelas striking out first appeal application"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Laser speed detection device reading showing vehicle travelling at 125 kilometres per hour",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure - alleged breach through use of speed detection equipment",
+        "quote": "Mr Deliu submits the use of the speed detection equipment to measure the speed of his vehicle amounted to a breach of his right under s 21 of the New Zealand Bill of Rights Act 1990 (NZBORA) to be free from unreasonable search and seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found no breach of s 21, holding that use of speed detection equipment did not amount to a search because motorists have no reasonable expectation of privacy when using public roads"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "I see nothing unfair about the way in which the constable used the device in the present case... Those factors do not make the constable's actions unfair. Rather, such techniques deter drivers from speeding or otherwise endangering other road users because they increase the risk of detection.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no NZBORA breach occurred, so did not assess importance of right or seriousness of intrusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not characterise nature of impropriety"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety, so did not reach the s 30(2)(b) balancing exercise"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 1 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Lorigan v R [2012] NZCA 264, (2012) 25 CRNZ 729",
+        "case_name": "Lorigan v R",
+        "neutral_citation": "[2012] NZCA 264",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Wells v Police HC New Plymouth AP27/02, 2 August 2002",
+        "case_name": "Wells v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2002
+      },
+      {
+        "verbatim": "Ngan v R",
+        "case_name": "Ngan v R",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      }
+    ],
+    "precedent_application": "Court applied Hamed v R and Lorigan v R to determine whether use of speed detection equipment constituted a search under s 21 NZBORA. Court adopted the test from Blanchard J in Hamed (as endorsed in Lorigan) that surveillance constitutes a search only if it involves state intrusion into reasonable expectations of privacy. Court distinguished Hamed on basis that Reid Road surveillance involved trespass and rural setting, whereas motorway users have no expectation of privacy. Court applied Wells v Police regarding discrepancies in serial numbers on certificates of accuracy.",
+    "specific_reasoning": "Court held that the test for whether surveillance constitutes a search is whether it involves state intrusion into reasonable expectations of privacy. Applied to motorway context, court found motorists have no expectation of privacy from surveillance: 'Users of the Auckland motorway network know they will be subject to regular surveillance by both cameras (either fixed or mobile) and police officers in marked and unmarked patrol vehicles. They are also aware police officers routinely use a variety of devices to monitor the speed of vehicles travelling on the city's streets. There is no expectation of privacy in the present context.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Laser speed detection device reading",
+        "admissible": true,
+        "reason": "Evidence not improperly obtained - no breach of NZBORA s 21 (no search occurred as no reasonable expectation of privacy on motorway), no breach of Police Instructions (device operated overtly, not hidden or camouflaged), and evidence obtained fairly under s 30(5)(c). Certificate of accuracy issue resolved as discrepancy in serial number notation did not raise reasonable doubt.",
+        "quote": "For these reasons I do not accept the evidence obtained from the laser detection device was unfairly and thus improperly obtained. It was therefore admissible to prove the charge that Mr Deliu faced."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved three distinct challenges to admissibility: (1) alleged breach of Police Instructions requiring overt operation of speed detection equipment; (2) alleged breach of s 21 NZBORA right against unreasonable search and seizure; and (3) discrepancy in serial number notation between officer's logbook and certificate of accuracy. Court addressed status of Police Instructions, finding they are not an enactment or rule of law under s 30(5)(a), so breach could only render evidence improperly obtained if unfair under s 30(5)(c). Court also addressed what constitutes 'overt' operation, holding it does not require visibility to motorists before detection occurs.",
+    "reasoning_summary": "Court dismissed appeal, finding evidence properly obtained on all three grounds. On Police Instructions issue, court held: (1) Instructions do not have status of enactment or rule of law; (2) any breach could only render evidence improperly obtained if unfair under s 30(5)(c); (3) positioning patrol vehicle on onramp where westbound traffic could not see it until after passing was not 'hidden or camouflaged' deployment; (4) overt operation does not require giving speeders opportunity to slow down before detection; (5) constable's actions were not unfair. On NZBORA issue, court held use of speed detection equipment on motorway did not constitute a search because motorists have no reasonable expectation of privacy from surveillance on public roads. On certificate issue, court held minor discrepancy in serial number notation (LU101453 vs 101453) did not raise reasonable doubt where model and six-digit number matched."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case is unusual in that the court found no impropriety at all, so never reached the s 30(2)(b) balancing exercise or engaged any s 30(3) factors. The court's analysis focused on whether evidence was improperly obtained under s 30(5), finding it was not. The appellant did not obtain leave to appeal on the s 21 NZBORA ground, but the court addressed it briefly anyway. All s 30(3) factors correctly coded as not engaged since court found no impropriety.",
+    "processed_date": "2026-07-30T16:02:11.923694",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.57,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[3].court: 'unknown'",
+      "Numerical discrepancies detected - manual review recommended",
+      "Numerical discrepancy in additional_context.unique_factors: 'three' may not match original text",
+      "Numerical discrepancy in additional_context.reasoning_summary: 'three' may not match original text"
+    ],
+    "quality_score": 0.9,
+    "validation_date": "2026-07-30T16:02:11.924735",
+    "numerical_validation": {
+      "numerical_discrepancies": [
+        {
+          "field_path": "additional_context.unique_factors",
+          "field_text": "three",
+          "field_value": 3.0,
+          "original_text": "five",
+          "original_value": 5.0,
+          "ratio": 0.6,
+          "severity": "moderate",
+          "context": " Appeal undertook a detailed consideration of the >>>five<<< judgments in\nHamed. 10 In that case the appellant"
+        },
+        {
+          "field_path": "additional_context.reasoning_summary",
+          "field_text": "three",
+          "field_value": 3.0,
+          "original_text": "five",
+          "original_value": 5.0,
+          "ratio": 0.6,
+          "severity": "moderate",
+          "context": " Appeal undertook a detailed consideration of the >>>five<<< judgments in\nHamed. 10 In that case the appellant"
+        }
+      ],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 2626,
+          "end_position": 2629,
+          "parsed_value": 2.0,
+          "context": "u has been granted leave to appeal in relation to >>>two<<< issues:\n(a)\nWas the evidence improperly obtained "
+        },
+        {
+          "text": "one",
+          "start_position": 5757,
+          "end_position": 5760,
+          "parsed_value": 1.0,
+          "context": "on equipment to be operated in an overt manner is\n>>>one<<< of the methods by which the objectives of fairnes"
+        },
+        {
+          "text": "five",
+          "start_position": 11179,
+          "end_position": 11183,
+          "parsed_value": 5.0,
+          "context": " Appeal undertook a detailed consideration of the >>>five<<< judgments in\nHamed. 10 In that case the appellant"
+        },
+        {
+          "text": "two",
+          "start_position": 17444,
+          "end_position": 17447,
+          "parsed_value": 2.0,
+          "context": "the discrepancy between the serial number missing >>>two<<< letters at the start, can you\ntalk to us about th"
+        },
+        {
+          "text": "six",
+          "start_position": 17927,
+          "end_position": 17930,
+          "parsed_value": 6.0,
+          "context": "ot there.\nQ. But you do accept that the following >>>six<<< digits are the same on the certificate of accurac"
+        },
+        {
+          "text": "two",
+          "start_position": 18099,
+          "end_position": 18102,
+          "parsed_value": 2.0,
+          "context": "28]\nMr Deliu contends the discrepancy between the >>>two<<< model numbers is such that it raises a reasonable"
+        },
+        {
+          "text": "six",
+          "start_position": 18706,
+          "end_position": 18709,
+          "parsed_value": 6.0,
+          "context": "lates to the same model of device having the same >>>six<<< digit\nserial number. I do not consider the fact t"
+        },
+        {
+          "text": "six",
+          "start_position": 18924,
+          "end_position": 18927,
+          "parsed_value": 6.0,
+          "context": "there was another LIDAR LR device having the\nsame >>>six<<< digit serial number. The explanation for the disc"
+        }
+      ],
+      "confidence_flags": [
+        "Numerical discrepancies detected - manual review recommended"
+      ],
+      "requires_review": true
+    }
+  }
+}

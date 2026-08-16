@@ -1,0 +1,413 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "S v Police",
+    "year": 2017,
+    "citation": "[2017] NZHC 1060",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Downs J",
+    "counsel_prosecution": "NF Flanagan and TC Clark for First Defendant; Meredith Connell, Auckland",
+    "counsel_defence": "[Redacted] for First Plaintiff; Third Plaintiff in person"
+  },
+  "charges_context": {
+    "nature_of_charges": "Criminal charges arising out of the sale of two houses, involving alleged forgery of client signatures on client authority documents",
+    "offence_categories": [
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "This is a judicial review proceeding challenging the validity of a search warrant and its execution, collateral to criminal proceedings in the District Court. The High Court struck out the claims relating to the search warrant."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Documents seized pursuant to search warrant, including client authority documents, trust ledger accounts, correspondence, settlement statements, deeds, and other documents related to property transactions",
+    "evidence_categories": [
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - alleged failure to have representative of S present during search execution",
+        "quote": "A declaration that the first defendant's search was not compliant with of § 143 of the Search and Surveillance Act 2011 and/or a Baigent's declaration that it was in violation of § 21 of the New Zealand Bill of Rights Act 1990"
+      },
+      {
+        "provision": "s 22",
+        "description": "Arbitrary detention - alleged unlawful detention of D during search warrant execution",
+        "quote": "A Baigent's declaration that the first defendant breached §§ 18(1), 21 and/or 22 of the New Zealand Bill of Rights Act 1990 in detaining the third plaintiff"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court treated NZBORA as engaged in relation to alleged arbitrary detention of D under s 22, finding this claim arguable and not clearly untenable. The court struck out S's claims relating to s 21 unreasonable search as not disclosing fundamental or jurisdictional error amenable to judicial review."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "not_determined",
+    "basis": "na",
+    "quote": null,
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "The court did not conduct a s 30 analysis as this was a judicial review proceeding, not an admissibility determination"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": "Admissibility challenge in criminal proceedings with rights of appeal before and after trial",
+      "quote": "S has alternative remedies, and all within the criminal process. In the context of an admissibility challenge, S may dispute the validity of the search warrant, and whether it was executed reasonably. As observed earlier, admissibility determinations attract rights of appeal, before and after trial.",
+      "note": "This was discussed in the context of whether judicial review was appropriate, not as part of a s 30 balancing exercise. The court cited s 30 of the Evidence Act as providing for improperly obtained evidence within the criminal process."
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "No s 30 balancing was conducted. The court determined that judicial review was not the appropriate mechanism and that admissibility should be determined in the criminal proceedings."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Attorney-General v Prince and Gardner [1998] 1 NZLR 262 (CA)",
+        "case_name": "Attorney-General v Prince and Gardner",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1998
+      },
+      {
+        "verbatim": "Couch v Attorney-General [2008] NZSC 45, [2008] 3 NZLR 725",
+        "case_name": "Couch v Attorney-General",
+        "neutral_citation": "[2008] NZSC 45",
+        "court": "NZSC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Gill v Attorney-General [2010] NZCA 468, [2011] 1 NZLR 433",
+        "case_name": "Gill v Attorney-General",
+        "neutral_citation": "[2010] NZCA 468",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Director of the Serious Fraud Office v A Firm of Solicitors [2006] 1 NZLR 586, (2005) 22 CRNZ 94",
+        "case_name": "Director of the Serious Fraud Office v A Firm of Solicitors",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "Auckland Medical Aid Trust v Taylor [1975] 1 NZLR 728 (CA)",
+        "case_name": "Auckland Medical Aid Trust v Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1975
+      },
+      {
+        "verbatim": "Tranz Rail Ltd v Wellington District Court [2002] 3 NZLR 780 (CA)",
+        "case_name": "Tranz Rail Ltd v Wellington District Court",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Tauber v Commissioner of Inland Revenue [2012] NZCA 411, [2012] 3 NZLR 549",
+        "case_name": "Tauber v Commissioner of Inland Revenue",
+        "neutral_citation": "[2012] NZCA 411",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Osborne v Worksafe New Zealand [2017] NZCA 11, [2017] 2 NZLR 513",
+        "case_name": "Osborne v Worksafe New Zealand",
+        "neutral_citation": "[2017] NZCA 11",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Commissioner of Inland Revenue v Chesterfields Preschools Ltd [2013] NZCA 53, [2013] 2 NZLR 679",
+        "case_name": "Commissioner of Inland Revenue v Chesterfields Preschools Ltd",
+        "neutral_citation": "[2013] NZCA 53",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Police v Smith & Herewini [1994] 2 NZLR 306 (CA)",
+        "case_name": "Police v Smith & Herewini",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Simpson v Attorney-General [Baigent's case] [1994] 3 NZLR 667 (CA)",
+        "case_name": "Simpson v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      }
+    ],
+    "precedent_application": "The court applied Gill v Attorney-General as the leading authority on the limited role of judicial review in criminal proceedings, holding that judicial review is appropriate only where there is fundamental or jurisdictional error in relation to a search warrant. The court distinguished Director of the Serious Fraud Office v A Firm of Solicitors on the basis that the omission there (failure to inform issuing officer of cooperation) was more serious than the alleged omission here.",
+    "specific_reasoning": "Following Gill, the court held that judicial review will rarely be appropriate where there is a readily available alternative remedy, particularly in matters involving prosecutorial discretion or investigative powers. The court emphasized that judicial review is reserved for exceptional cases involving fundamental defects going to jurisdiction, not for fact-intensive disputes about the reasonableness of search warrant execution, which are better suited to the criminal process with its fact-finding mechanisms and rights of appeal."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Documents seized pursuant to search warrant",
+        "admissible": false,
+        "reason": "Not determined - court struck out judicial review proceeding and held that admissibility should be determined in the District Court criminal proceedings",
+        "quote": "S's claims in relation to the search warrant are not, in the language of Gill, of a 'fundamental nature, where the matter could be said to go to the jurisdiction of the issuing officer, or where some other ground of true unlawfulness (such as want of jurisdiction) is established'. Judicial review is not the appropriate mechanism to resolve these claims, and there is no need for a collateral attack upon the criminal process in order to preserve S's rights. S will have her day in court—but in the correct one."
+      }
+    ],
+    "case_level_disposition": "not_determined",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case is unusual in that it involved a judicial review proceeding collateral to criminal proceedings, rather than a direct admissibility challenge under s 30. The court struck out the judicial review claims, holding that the proper forum for challenging the admissibility of the seized evidence was the District Court criminal proceedings. The court also addressed legal professional privilege claims over the seized documents, finding most did not attract privilege but ordering a small subset to be transferred to the District Court for determination in the criminal proceedings.",
+    "reasoning_summary": "The court struck out S's judicial review claims on multiple grounds: (1) no fundamental or jurisdictional defect in the search warrant was disclosed; (2) the alleged omission (not informing the issuing officer of a second law firm) was not of jurisdictional significance; (3) the bad faith allegation was speculative and without evidential foundation; (4) resolution would require fact-finding ill-suited to judicial review; (5) the claim about execution of the warrant concerned reasonableness rather than validity; (6) assessment of reasonableness under s 21 NZBORA is fact-intensive and inappropriate for judicial review; (7) S had alternative remedies within the criminal process including admissibility challenges with rights of appeal; and (8) the balance of the pleading was an untenable scattergun pleading. The court allowed D's arbitrary detention claim to proceed subject to re-pleading, finding it raised an arguable cause of action."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This judgment does not contain a s 30 Evidence Act admissibility determination. It is a High Court judicial review proceeding that was struck out, with the court holding that admissibility should be determined in the District Court criminal proceedings. The court did reference s 30 and the availability of alternative remedies within the criminal process, which I have recorded under factor (f), but this was in the context of explaining why judicial review was inappropriate, not as part of a s 30 balancing exercise. The s30_3_factors section reflects that no s 30 analysis was conducted, with all factors marked as not engaged except (f) which was discussed in a different procedural context.",
+    "processed_date": "2026-07-30T15:25:42.101178",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.55,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:25:42.101871",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1186,
+          "end_position": 1189,
+          "parsed_value": 2.0,
+          "context": "faces criminal charges arising out of the sale of >>>two<<< houses. Before laying charges, Police\nexecuted a "
+        },
+        {
+          "text": "six",
+          "start_position": 1948,
+          "end_position": 1951,
+          "parsed_value": 6.0,
+          "context": "s helpful.\n[4]\nThe complainant and his wife owned >>>six<<< houses: their home and five investment properties"
+        },
+        {
+          "text": "five",
+          "start_position": 1975,
+          "end_position": 1979,
+          "parsed_value": 5.0,
+          "context": "ant and his wife owned six houses: their home and >>>five<<< investment properties. In March\n2016, the pair ag"
+        },
+        {
+          "text": "two",
+          "start_position": 2207,
+          "end_position": 2210,
+          "parsed_value": 2.0,
+          "context": "n of matrimonial property. His lawyers discovered\n>>>two<<< of the investment properties had already been sol"
+        },
+        {
+          "text": "two",
+          "start_position": 2404,
+          "end_position": 2407,
+          "parsed_value": 2.0,
+          "context": "in relation to each records S as having witnessed >>>two<<<\nsignatures: the complainant's and his wife's. The"
+        },
+        {
+          "text": "two",
+          "start_position": 4532,
+          "end_position": 4535,
+          "parsed_value": 2.0,
+          "context": "s not present. D arrived during execution, as did >>>two<<< lawyers in S's firm. W, an employee of the\nfirm, "
+        },
+        {
+          "text": "two",
+          "start_position": 4666,
+          "end_position": 4669,
+          "parsed_value": 2.0,
+          "context": "his mobile phone to film events for approximately >>>two<<< minutes.\nThe footage was played by consent. D pre"
+        },
+        {
+          "text": "three",
+          "start_position": 6207,
+          "end_position": 6212,
+          "parsed_value": 3.0,
+          "context": "for\nparticularisation. On 30 November 2016—and so >>>three<<< months after the search—the plaintiffs filed an\na"
+        },
+        {
+          "text": "three",
+          "start_position": 10891,
+          "end_position": 10896,
+          "parsed_value": 3.0,
+          "context": "irm as S 2 —it\nappears the statement of claim has >>>three<<< core elements, two of which seek relief through j"
+        },
+        {
+          "text": "two",
+          "start_position": 10912,
+          "end_position": 10915,
+          "parsed_value": 2.0,
+          "context": "s the statement of claim has three core elements, >>>two<<< of which seek relief through judicial review\nproc"
+        },
+        {
+          "text": "eight",
+          "start_position": 16228,
+          "end_position": 16233,
+          "parsed_value": 8.0,
+          "context": " claim by S\n[33]\nS's claim must be struck out for >>>eight<<< interrelated reasons.\n[34]\nFirst, the pleadings ("
+        },
+        {
+          "text": "one",
+          "start_position": 16802,
+          "end_position": 16805,
+          "parsed_value": 1.0,
+          "context": "sdictional order could not be established even if >>>one<<< treats as correct\na contention Police failed to i"
+        },
+        {
+          "text": "one",
+          "start_position": 18111,
+          "end_position": 18114,
+          "parsed_value": 1.0,
+          "context": "f that issue would require a factual contest, and >>>one<<< ill-suited to judicial review.\nDetective Holland "
+        },
+        {
+          "text": "three",
+          "start_position": 18804,
+          "end_position": 18809,
+          "parsed_value": 3.0,
+          "context": "rant validity. In Gill, the Court of Appeal cited\n>>>three<<< examples of search warrants successfully challeng"
+        },
+        {
+          "text": "one",
+          "start_position": 22317,
+          "end_position": 22320,
+          "parsed_value": 1.0,
+          "context": "ach cause of action and, where\nthere is more than >>>one<<< plaintiff and multiple defendants, the relief sou"
+        },
+        {
+          "text": "one",
+          "start_position": 23149,
+          "end_position": 23152,
+          "parsed_value": 1.0,
+          "context": ". S will have her day in court—but in the\ncorrect >>>one<<<. The balance of the statement of claim constitute"
+        },
+        {
+          "text": "Two",
+          "start_position": 25368,
+          "end_position": 25371,
+          "parsed_value": 2.0,
+          "context": "n his account, s 118 is not clearly\nengaged.\n[50]\n>>>Two<<< different threads of case law comprise arbitrary "
+        },
+        {
+          "text": "one",
+          "start_position": 27046,
+          "end_position": 27049,
+          "parsed_value": 1.0,
+          "context": "And no real interest in these events. The fact\nno >>>one<<< appeared for it confirms as much.\nRelease of the "
+        },
+        {
+          "text": "one",
+          "start_position": 28992,
+          "end_position": 28995,
+          "parsed_value": 1.0,
+          "context": "respondence between S (and S's firm) and at least\n>>>one<<< bank, real estate agents, the purchasers' lawyers"
+        },
+        {
+          "text": "two",
+          "start_position": 30097,
+          "end_position": 30100,
+          "parsed_value": 2.0,
+          "context": "ents could conceivably attract privilege, such as >>>two<<< deeds prepared in connection\nwith the transaction"
+        },
+        {
+          "text": "seven",
+          "start_position": 31212,
+          "end_position": 31217,
+          "parsed_value": 7.0,
+          "context": " pursued, further submissions are required\nwithin >>>seven<<< working days. S and D must respond within seven d"
+        },
+        {
+          "text": "seven",
+          "start_position": 31260,
+          "end_position": 31265,
+          "parsed_value": 7.0,
+          "context": "n seven working days. S and D must respond within >>>seven<<< days thereafter.\nOrders\n[62]\nIn summary:\n“(a)\nThe"
+        },
+        {
+          "text": "two",
+          "start_position": 34492,
+          "end_position": 34495,
+          "parsed_value": 2.0,
+          "context": "looking at the documents, however, I wish to make\n>>>two<<< points:\n1.\nFirstly, it is Counsel's view that the"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,518 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Elliot v R",
+    "year": 2025,
+    "citation": "[2025] NZCA 410",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Cull J (majority), Courtney J (majority), Campbell J (dissenting)",
+    "counsel_prosecution": "K B Bell; Te Tari Ture o te Karauna | Crown Law Office, Wellington",
+    "counsel_defence": "N P Chisnall KC and S J Watt"
+  },
+  "charges_context": {
+    "nature_of_charges": "Sexual violation by rape",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Conviction set aside and retrial ordered. Campbell J dissented and would have dismissed the appeal."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Covertly recorded telephone conversation between complainant and defendant",
+    "evidence_categories": [
+      "surveillance_video",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23",
+        "description": "Right to silence and right to counsel - circumvented by covert recording when Practice Note caution should have been given",
+        "quote": "As commentators have observed, not only have the rights to silence and counsel in s 23 of the New Zealand Bill of Rights Act been incorporated into the caution under cl 2 of the Practice Note, cl 2 supplements the protections granted by s 23."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The delay by the police in charging Mr Elliot and obtaining the covert call evidence circumvented the requirements on the police to comply with cl 2 of the Practice Note."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "We conclude therefore that the evidence was unfairly and thus, improperly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "If given the caution, Mr Elliot could have made an informed choice as to whether he should remain silent, as he did when he was asked to make a statement before being formally charged.",
+      "note": "Court emphasized the importance of rights to silence and counsel protected by s 23 NZBORA and Practice Note cl 2"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "It leads to the inevitable conclusion, in our view, that this covert participant call was deliberately used to avoid compliance with the Practice Note.",
+      "note": "Court found police deliberately delayed charging to obtain covert recording without complying with Practice Note"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Despite the lack of clarity, the Crown relied on the apology from Mr Elliot and his statements as corroboration and a partial admission to the rape charge. The Judge's cautionary direction reinforces our view that the evidence should not have been admitted, as its probative value did not outweigh its unfairly prejudicial effect.",
+      "note": "Court found evidence unsatisfactory due to: (1) redacted hypervigilance evidence creating unfair context; (2) unclear allegation put to defendant"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Although the charge is serious, there was no imperative or urgency for obtaining this evidence.",
+      "note": "Court acknowledged seriousness but found it outweighed by other factors"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "We are satisfied there is no alternative remedy to exclusion of this evidence to adequately provide redress.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Although the charge is serious, there was no imperative or urgency for obtaining this evidence.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Delay in charging - 10 weeks between having sufficient evidence and charging defendant",
+        "direction": "favours_exclusion",
+        "quote": "It is clear, from the events timeline, that the police had more than sufficient evidence to charge Mr Elliot at least 10 weeks before he was spoken to and arrested. What the police sought was corroboration from an unsuspecting Mr Elliot before they formally questioned him and had to comply with the Practice Note."
+      },
+      {
+        "description": "Complainant acting as agent of state to elicit evidence",
+        "direction": "favours_exclusion",
+        "quote": "We consider that the complainant's statements, with her references to years of counselling, needing closure and missing out on life, along with the 'hypervigilant' examples, were conducive to, and elicited the apologetic statements which Mr Elliot makes during the call."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant weight given to deliberate circumvention of Practice Note protections",
+      "quote": "There is a longer-term interest in preventing the circumvention of rights by marking the courts' disapproval of a police investigative technique that avoids police compliance with the Practice Note. If the use of evidence of this kind is permitted, it risks this investigative technique being seen to be condoned by the courts, and the rights conferred by the Practice Note not being seen to be protected."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "We consider the need for an effective and credible system of justice reinforces the appropriateness of excluding the evidence in this case. Although the charge is serious, there was no imperative or urgency for obtaining this evidence. There is a longer-term interest in preventing the circumvention of rights by marking the courts' disapproval of a police investigative technique that avoids police compliance with the Practice Note."
+    },
+    "note": "Court applied Tamiefuna v R framework emphasizing longer-term repute of justice system over short-term conviction interest"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "K v R [2013] NZCA 430",
+        "case_name": "K v R",
+        "neutral_citation": "[2013] NZCA 430",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Shaw v R [2018] NZCA 588, [2019] 2 NZLR 763",
+        "case_name": "Shaw v R",
+        "neutral_citation": "[2018] NZCA 588",
+        "court": "NZCA",
+        "year": 2018
+      },
+      {
+        "verbatim": "Tamiefuna v R [2025] NZSC 40",
+        "case_name": "Tamiefuna v R",
+        "neutral_citation": "[2025] NZSC 40",
+        "court": "NZSC",
+        "year": 2025
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Kumar [2015] NZSC 124, [2016] 1 NZLR 204",
+        "case_name": "R v Kumar",
+        "neutral_citation": "[2015] NZSC 124",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Ahamat CA143/00, 19 June 2000",
+        "case_name": "R v Ahamat",
+        "neutral_citation": "CA143/00",
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "R v Barlow (1995) 14 CRNZ 9 (CA)",
+        "case_name": "R v Barlow",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Wichman [2015] NZSC 198, [2016] 1 NZLR 753",
+        "case_name": "R v Wichman",
+        "neutral_citation": "[2015] NZSC 198",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Broyles [1991] 3 SCR 595",
+        "case_name": "R v Broyles",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1991
+      },
+      {
+        "verbatim": "R v Liew [1999] 3 SCR 227",
+        "case_name": "R v Liew",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Grant 2009 SCC 32, [2009] 2 SCR 353",
+        "case_name": "R v Grant",
+        "neutral_citation": "2009 SCC 32",
+        "court": "other_jurisdiction",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "Court applied three-stage test from K v R and Shaw v R: (1) was complainant agent of state; (2) did police have sufficient evidence to charge; (3) was evidence elicited. Court distinguished K v R on facts - there, relationship existed and contact would likely have occurred anyway; here, no contact for 14 years and would not have occurred but for police intervention. Court applied Tamiefuna framework on effective and credible justice requiring longer-term focus on administration of justice.",
+    "specific_reasoning": "Court found complainant was agent of state because call would not have occurred but for police intervention - no contact for 14 years, police suggested call, provided number, arranged recording facilities. Police had sufficient evidence to charge 10 weeks before call. Evidence was elicited through complainant's emotional statements about consequences (counselling, suicidality, missing out on life) without disclosing subsequent rape by another person, which prompted defendant's apologetic responses. Court applied Kumar/Liew test on whether conversation was functional equivalent of interrogation."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Covertly recorded telephone conversation",
+        "admissible": false,
+        "reason": "Evidence unfairly obtained through deliberate circumvention of Practice Note; complainant acting as agent of state elicited statements when police had sufficient evidence to charge; exclusion proportionate to impropriety given need for effective and credible justice system",
+        "quote": "We find the covert call evidence was obtained unfairly and thus improperly, and the evidence should have been excluded under s 30(4) of the Evidence Act."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Historical sexual offending (2004/2005, complaint made 2019); complainant had suffered subsequent rape by different person which was not disclosed to defendant during call but was disclosed to jury in first trial; evidence redacted differently between first trial and retrial creating unfair prejudice; victim support person gave media interviews during jury deliberations (second ground of appeal, dismissed); Campbell J dissented finding no elicitation",
+    "reasoning_summary": "Majority (Cull J, Courtney J) found evidence improperly obtained and should be excluded. Police deliberately delayed charging defendant for 10 weeks to obtain covert recording without complying with Practice Note caution requirements. Complainant acted as agent of state and elicited apologetic statements by attributing all negative life consequences to defendant without disclosing subsequent rape by another person. Evidence quality poor due to unclear allegation and unfair context from redaction. Exclusion proportionate given need to mark disapproval of investigative technique circumventing Practice Note protections and maintain longer-term credibility of justice system. Campbell J dissented, finding no elicitation - defendant's statements were voluntary, not prompted/coaxed/cajoled, no relationship to exploit, no vulnerability, emotional content of conversation inherent in complainant confronting alleged abuser does not constitute coercion."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Strong majority/dissent split on elicitation issue. Campbell J's dissent provides detailed alternative analysis of same conversation finding no elicitation. Court's analysis of 'effective and credible justice' limb is particularly detailed and cites recent Tamiefuna NZSC authority. Note unusual procedural history with two trials and two pre-trial rulings by different judges.",
+    "processed_date": "2026-07-30T20:14:03.806418",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.95,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:14:03.806880",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2319,
+          "end_position": 2322,
+          "parsed_value": 1.0,
+          "context": "duled. In the retrial, Mr Elliot was convicted of\n>>>one<<< charge of sexual violation by rape and sentenced "
+        },
+        {
+          "text": "five",
+          "start_position": 2375,
+          "end_position": 2379,
+          "parsed_value": 5.0,
+          "context": "arge of sexual violation by rape and sentenced to >>>five<<< and a half years' imprisonment. 2\n[3]\nMr Elliot a"
+        },
+        {
+          "text": "two",
+          "start_position": 2454,
+          "end_position": 2457,
+          "parsed_value": 2.0,
+          "context": "onment. 2\n[3]\nMr Elliot appeals his conviction on >>>two<<< grounds. First, he says the jury heard a covertly"
+        },
+        {
+          "text": "two",
+          "start_position": 3494,
+          "end_position": 3497,
+          "parsed_value": 2.0,
+          "context": "'s family home to uplift some personal items. The >>>two<<< ate lunch\nand consumed wine. They consensually ki"
+        },
+        {
+          "text": "one",
+          "start_position": 4425,
+          "end_position": 4428,
+          "parsed_value": 1.0,
+          "context": " acknowledged they sat on the couch, flirted with >>>one<<< another and kissed\neach other for a period of tim"
+        },
+        {
+          "text": "Two",
+          "start_position": 4891,
+          "end_position": 4894,
+          "parsed_value": 2.0,
+          "context": "rape complaint.\nShe did not make a statement.\n[9]\n>>>Two<<< years later, following contact with a friend in J"
+        },
+        {
+          "text": "One",
+          "start_position": 6685,
+          "end_position": 6688,
+          "parsed_value": 1.0,
+          "context": "hone and\nno contact with Mr Elliot was made.\n[13]\n>>>One<<< week later on 19 November, the complainant advise"
+        },
+        {
+          "text": "eight",
+          "start_position": 9386,
+          "end_position": 9391,
+          "parsed_value": 8.0,
+          "context": "\nComplainant:\n… I spent, like, the better part of >>>eight<<< to ten years, in kinda counselling, and\nseeing a "
+        },
+        {
+          "text": "ten",
+          "start_position": 9395,
+          "end_position": 9398,
+          "parsed_value": 10.0,
+          "context": "ant:\n… I spent, like, the better part of eight to >>>ten<<< years, in kinda counselling, and\nseeing a psychol"
+        },
+        {
+          "text": "million times",
+          "start_position": 9959,
+          "end_position": 9972,
+          "parsed_value": 1000000.0,
+          "context": " … it … you know, I … I, I could only apologise\na >>>million times<<<. Like it, I, I, you know, I dunno … you know if t"
+        },
+        {
+          "text": "three",
+          "start_position": 11713,
+          "end_position": 11718,
+          "parsed_value": 3.0,
+          "context": " evidence of the intercepted call and highlighted >>>three<<< portions of the call which\nhe considered were sig"
+        },
+        {
+          "text": "million\ntimes",
+          "start_position": 11971,
+          "end_position": 11984,
+          "parsed_value": 1000000.0,
+          "context": " … it … you know, I … I, I could only apologise a >>>million\ntimes<<<. Like it, I, I, you know, I dunno … you know if t"
+        },
+        {
+          "text": "two",
+          "start_position": 13177,
+          "end_position": 13180,
+          "parsed_value": 2.0,
+          "context": "dmissibility of the participant phone call but on >>>two<<< fresh grounds.\n[21]\nThe first was that the phone "
+        },
+        {
+          "text": "two",
+          "start_position": 15573,
+          "end_position": 15576,
+          "parsed_value": 2.0,
+          "context": "25]\nDuring the jury deliberations, the jury asked >>>two<<< questions. The first related to the issue of the "
+        },
+        {
+          "text": "one",
+          "start_position": 15870,
+          "end_position": 15873,
+          "parsed_value": 1.0,
+          "context": " covert recording of a conversation to which only >>>one<<< participant — such as a complainant —\nconsents, i"
+        },
+        {
+          "text": "two",
+          "start_position": 18749,
+          "end_position": 18752,
+          "parsed_value": 2.0,
+          "context": "\nIn considering elicitation, the court undertakes >>>two<<< broad inquiries. The first relates to the nature "
+        },
+        {
+          "text": "three",
+          "start_position": 20170,
+          "end_position": 20175,
+          "parsed_value": 3.0,
+          "context": "ice interrogation.”\n[34]\nWe deal with each of the >>>three<<< questions enunciated in K v R and Shaw, commencin"
+        },
+        {
+          "text": "one",
+          "start_position": 22749,
+          "end_position": 22752,
+          "parsed_value": 1.0,
+          "context": "t. Approaching or contacting the defendant at any >>>one<<< of\nthose times was not within the complainant's c"
+        },
+        {
+          "text": "one",
+          "start_position": 26060,
+          "end_position": 26063,
+          "parsed_value": 1.0,
+          "context": " complainant returned to the police station again >>>one<<< week\nlater with her notes and with her boyfriend "
+        },
+        {
+          "text": "six",
+          "start_position": 29404,
+          "end_position": 29407,
+          "parsed_value": 6.0,
+          "context": "nant and a statement from her friend, there was a >>>six<<<-week delay before the\nfirst participant phone cal"
+        },
+        {
+          "text": "two",
+          "start_position": 29656,
+          "end_position": 29659,
+          "parsed_value": 2.0,
+          "context": "ot is not spoken to by\nthe police until more than >>>two<<< weeks later.\n[51]\nWe have found that the complain"
+        },
+        {
+          "text": "million times",
+          "start_position": 33459,
+          "end_position": 33472,
+          "parsed_value": 1000000.0,
+          "context": "s “fucked up” and that he “could\nonly apologise a >>>million times<<<”.\n[62]\nMr Elliot went on to provide other details"
+        },
+        {
+          "text": "two",
+          "start_position": 34396,
+          "end_position": 34399,
+          "parsed_value": 2.0,
+          "context": " context to Mr\nElliot's responses.\n[65]\nThere are >>>two<<< aspects to the complainant's statements. The firs"
+        },
+        {
+          "text": "eight",
+          "start_position": 40457,
+          "end_position": 40462,
+          "parsed_value": 8.0,
+          "context": " of things  …\n…\n… I spent like the better part of >>>eight<<< to ten years, in kinda counselling, and seeing a "
+        },
+        {
+          "text": "ten",
+          "start_position": 40466,
+          "end_position": 40469,
+          "parsed_value": 10.0,
+          "context": "s  …\n…\n… I spent like the better part of eight to >>>ten<<< years, in kinda counselling, and seeing a psychol"
+        },
+        {
+          "text": "one",
+          "start_position": 47048,
+          "end_position": 47051,
+          "parsed_value": 1.0,
+          "context": "hs the\nappellant at a roadside stop and retaining >>>one<<< of those photographs on the Police National Intel"
+        },
+        {
+          "text": "two",
+          "start_position": 51655,
+          "end_position": 51658,
+          "parsed_value": 2.0,
+          "context": "ality of the evidence\n[98]\nIn addition, there are >>>two<<< aspects of the evidence which we consider were un"
+        },
+        {
+          "text": "Two",
+          "start_position": 55683,
+          "end_position": 55686,
+          "parsed_value": 2.0,
+          "context": "ion is set aside and a retrial is ordered.\nGround >>>Two<<<: Conduct of the Victim Support Person\nBackground\n"
+        },
+        {
+          "text": "one",
+          "start_position": 56295,
+          "end_position": 56298,
+          "parsed_value": 1.0,
+          "context": " also denied reaching out to touch the witness at >>>one<<< stage before “checking\nherself”, as trial counsel"
+        },
+        {
+          "text": "two",
+          "start_position": 56672,
+          "end_position": 56675,
+          "parsed_value": 2.0,
+          "context": "The second challenge relates to Ms Money's giving >>>two<<< interviews on the morning of 29 June, during\nthe "
+        },
+        {
+          "text": "two",
+          "start_position": 58867,
+          "end_position": 58870,
+          "parsed_value": 2.0,
+          "context": "at there are significance differences between the >>>two<<< authorities\nprovided by Mr Chisnall and the prese"
+        },
+        {
+          "text": "three",
+          "start_position": 59121,
+          "end_position": 59126,
+          "parsed_value": 3.0,
+          "context": "hat would\nbe inadmissible. 65 The Court knew that >>>three<<< jurors had viewed extraneous materials and knew t"
+        },
+        {
+          "text": "eight",
+          "start_position": 75604,
+          "end_position": 75609,
+          "parsed_value": 8.0,
+          "context": "\nComplainant:\n… I spent, like, the better part of >>>eight<<< to ten years, in kinda counselling, and\nseeing a "
+        },
+        {
+          "text": "ten",
+          "start_position": 75613,
+          "end_position": 75616,
+          "parsed_value": 10.0,
+          "context": "ant:\n… I spent, like, the better part of eight to >>>ten<<< years, in kinda counselling, and\nseeing a psychol"
+        },
+        {
+          "text": "million times",
+          "start_position": 76177,
+          "end_position": 76190,
+          "parsed_value": 1000000.0,
+          "context": " … it … you know, I … I, I could only apologise\na >>>million times<<<. Like it, I, I, you know, I dunno … you know if t"
+        },
+        {
+          "text": "million times",
+          "start_position": 76958,
+          "end_position": 76971,
+          "parsed_value": 1000000.0,
+          "context": "d. Mr Elliot then said, “I could only apologise a\n>>>million times<<<”. This apology was unprompted. The complainant di"
+        },
+        {
+          "text": "million\ntimes",
+          "start_position": 82494,
+          "end_position": 82507,
+          "parsed_value": 1000000.0,
+          "context": " … it … you know, I … I, I could only apologise a >>>million\ntimes<<<. Like it, I, I, you know, I dunno … you know if t"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

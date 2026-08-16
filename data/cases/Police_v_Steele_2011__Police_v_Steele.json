@@ -1,0 +1,354 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Steele",
+    "year": 2011,
+    "citation": "DC Hamilton CRI-2010-019-8645, 21 March 2011",
+    "court": "NZDC",
+    "court_location": "Hamilton",
+    "judge_name": "Judge J E Maze",
+    "counsel_prosecution": "E Hook",
+    "counsel_defence": "W Dollimore"
+  },
+  "charges_context": {
+    "nature_of_charges": "Excess breath alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "No case to answer submission at conclusion of prosecution evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Breath test results and related documentation",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Unlawful detention - officer not proven to be an enforcement officer under s 114 Land Transport Act 1998",
+        "quote": "I am not presented with any evidence, and as the definition allows an officer to be an enforcement officer by one of three different routes, that is, full uniform, helmet with badge, or cap with badge, and as any of the three is equally available then to draw an inference that it was one and not the other two must be speculation. I am therefore not able to infer that the officer was an enforcement officer. It follows, therefore, there is no evidence on the point and, therefore, the officer had no right to act as he did."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The case turned on statutory compliance with Land Transport Act requirements, not NZBORA rights"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "As an evidential breath test can only be required by an enforcement officer, the breath test in this case was not carried out in accordance with the requirements of the Act. Applying Birchler, that is not a matter to which s 30 of the Evidence Act must be applied. Accordingly, the test results are inadmissible per se.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The court ruled that s 30 did not apply following Birchler, as the evidence was inadmissible per se due to non-compliance with statutory requirements"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Police v Heron [1989] DCR 309",
+        "case_name": "Police v Heron",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 1989
+      },
+      {
+        "verbatim": "Town v Police (HC Dunedin, CRI-2010-412-43, 24 November 2010, Chisholm J)",
+        "case_name": "Town v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Spiekerman v Police (HC Wanganui, AP 18/01, 7 June 2001, Durie J)",
+        "case_name": "Spiekerman v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2001
+      },
+      {
+        "verbatim": "Birchler v Police [2010] NZSC 109",
+        "case_name": "Birchler v Police",
+        "neutral_citation": "[2010] NZSC 109",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Aylwin V Police [2009] 2 NZLR 1",
+        "case_name": "Aylwin v Police",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "The court applied Birchler v Police to determine that s 30 Evidence Act does not apply where breath tests are not carried out in accordance with statutory requirements, making the evidence inadmissible per se. Police v Heron and Town v Police were cited for the mandatory requirement that officers give evidential basis for their authority to act.",
+    "specific_reasoning": "Following Birchler, the court held that where an evidential breath test can only be required by an enforcement officer and there is no evidence the officer was an enforcement officer, the test was not carried out in accordance with the requirements of the Act. This is not a matter to which s 30 of the Evidence Act applies, and the test results are inadmissible per se."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Breath test results",
+        "admissible": false,
+        "reason": "No evidence that officer was an enforcement officer under s 114 Land Transport Act; evidence inadmissible per se applying Birchler, s 30 does not apply",
+        "quote": "I have no evidence of this officer being an enforcement officer. Accordingly, the prosecution must fail for that reason alone."
+      },
+      {
+        "evidence_category": "Certificate of Compliance and instrument of authorisation",
+        "admissible": false,
+        "reason": "No link to the breath test as result card not produced; certificates stand alone with no apparent link to anything else",
+        "quote": "Exhibits 1 and 2 in this case stand alone, as it were, bald on the top of a hill, with no apparent link to anything else. I have heard no evidence whatsoever about the use of the Drager device serial number 5028, and that is because I do not have the result card. Accordingly, that certificate evidence is irrelevant"
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "The case turned on a fundamental procedural defect - the failure to prove the officer was an enforcement officer under s 114 Land Transport Act. The court applied Birchler to hold that s 30 Evidence Act does not apply where statutory requirements for obtaining evidence are not met, making evidence inadmissible per se. The court also identified multiple other evidentiary deficiencies including absence of the breath test result card and inadequate proof of compliance with statutory procedures.",
+    "reasoning_summary": "The court granted a no case to answer submission primarily because there was no evidence the officer was an enforcement officer as required by s 114 Land Transport Act. Without such evidence, the officer had no lawful authority to require breath tests, making the detention unlawful. Applying Birchler v Police, the court held that s 30 Evidence Act does not apply to evidence obtained in breach of statutory requirements - such evidence is inadmissible per se. The court also identified other evidentiary deficiencies but ruled the prosecution must fail on the enforcement officer issue alone."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a clear case where the court ruled s 30 does not apply following Birchler. The evidence was excluded as inadmissible per se due to non-compliance with statutory requirements, not through the s 30 balancing process. All s 30(3) factors are correctly marked as not engaged because the court never reached the balancing stage.",
+    "processed_date": "2026-07-30T12:24:35.948462",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.5,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[4].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Hamilton CRI-2010-019-8645, 21 March 2011'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:24:35.949790",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 3838,
+          "end_position": 3841,
+          "parsed_value": 1.0,
+          "context": "a copy of the printout to the defendant., he left >>>one<<< at the highway\nbase and he took one. He then advi"
+        },
+        {
+          "text": "one",
+          "start_position": 3874,
+          "end_position": 3877,
+          "parsed_value": 1.0,
+          "context": "ant., he left one at the highway\nbase and he took >>>one<<<. He then advised the defendant of the positive ev"
+        },
+        {
+          "text": "two",
+          "start_position": 4094,
+          "end_position": 4097,
+          "parsed_value": 2.0,
+          "context": "he officer said that as far as he knew there were >>>two<<< forms to be produced as exhibits, the officer's c"
+        },
+        {
+          "text": "two",
+          "start_position": 4861,
+          "end_position": 4864,
+          "parsed_value": 2.0,
+          "context": ", to certify on behalf of the Commissioner. Those >>>two<<<\ndocuments were admissible.\n[5]\nThe officer then s"
+        },
+        {
+          "text": "two",
+          "start_position": 4977,
+          "end_position": 4980,
+          "parsed_value": 2.0,
+          "context": "uce his check list. It was given to me. It was of >>>two<<< pages. They were the\npages which have been the su"
+        },
+        {
+          "text": "two",
+          "start_position": 5149,
+          "end_position": 5152,
+          "parsed_value": 2.0,
+          "context": "e in time\nbetween his watch and the machine was a >>>two<<< minute period. He of course did not tell me wheth"
+        },
+        {
+          "text": "two",
+          "start_position": 5214,
+          "end_position": 5217,
+          "parsed_value": 2.0,
+          "context": "od. He of course did not tell me whether that\nwas >>>two<<< minutes in advance or two minutes in arrear of th"
+        },
+        {
+          "text": "two",
+          "start_position": 5240,
+          "end_position": 5243,
+          "parsed_value": 2.0,
+          "context": "ell me whether that\nwas two minutes in advance or >>>two<<< minutes in arrear of the time on the machine, but"
+        },
+        {
+          "text": "three",
+          "start_position": 5494,
+          "end_position": 5499,
+          "parsed_value": 3.0,
+          "context": "utor mistakenly believed the officer had tendered >>>three<<< pages to me and not\ntwo. Of course, if the proper"
+        },
+        {
+          "text": "two",
+          "start_position": 5520,
+          "end_position": 5523,
+          "parsed_value": 2.0,
+          "context": "he officer had tendered three pages to me and not\n>>>two<<<. Of course, if the proper formal procedure had be"
+        },
+        {
+          "text": "five",
+          "start_position": 6501,
+          "end_position": 6505,
+          "parsed_value": 5.0,
+          "context": "e.\n[7]\nThe no case to answer submission addresses >>>five<<< particular points. The first is that it is mandat"
+        },
+        {
+          "text": "one",
+          "start_position": 8491,
+          "end_position": 8494,
+          "parsed_value": 1.0,
+          "context": "allows an officer to be an enforcement officer by >>>one<<< of three different\nroutes, that is, full uniform,"
+        },
+        {
+          "text": "three",
+          "start_position": 8498,
+          "end_position": 8503,
+          "parsed_value": 3.0,
+          "context": "an officer to be an enforcement officer by one of >>>three<<< different\nroutes, that is, full uniform, helmet w"
+        },
+        {
+          "text": "three",
+          "start_position": 8601,
+          "end_position": 8606,
+          "parsed_value": 3.0,
+          "context": " with badge, or cap with badge, and as any of the >>>three<<< is equally\navailable then to draw an inference th"
+        },
+        {
+          "text": "one",
+          "start_position": 8666,
+          "end_position": 8669,
+          "parsed_value": 1.0,
+          "context": "y\navailable then to draw an inference that it was >>>one<<< and not the other two must be speculation. I am\nt"
+        },
+        {
+          "text": "two",
+          "start_position": 8688,
+          "end_position": 8691,
+          "parsed_value": 2.0,
+          "context": "aw an inference that it was one and not the other >>>two<<< must be speculation. I am\ntherefore not able to i"
+        },
+        {
+          "text": "one",
+          "start_position": 10302,
+          "end_position": 10305,
+          "parsed_value": 1.0,
+          "context": "e was muddled, and it was hardly of the\nprecision >>>one<<< would expect of a serving police officer, who is "
+        },
+        {
+          "text": "one",
+          "start_position": 11604,
+          "end_position": 11607,
+          "parsed_value": 1.0,
+          "context": " was 525. Without\ngoing through various decisions >>>one<<< way or the other, for the purposes of today's rul"
+        },
+        {
+          "text": "one",
+          "start_position": 12859,
+          "end_position": 12862,
+          "parsed_value": 1.0,
+          "context": "anvass the legal arguments. However, there is the >>>one<<< overarching\nand glaring matter, which, even thoug"
+        },
+        {
+          "text": "one",
+          "start_position": 13187,
+          "end_position": 13190,
+          "parsed_value": 1.0,
+          "context": "ght be capable of resolution by a fancy argument, >>>one<<< way or the other, on\nthe new form must wait for a"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

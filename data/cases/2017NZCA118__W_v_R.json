@@ -1,0 +1,304 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "W v R",
+    "year": 2017,
+    "citation": "[2017] NZCA 118",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Courtney J (Kós P, Williams J)",
+    "counsel_prosecution": "M H Cooke, Crown Law Office, Wellington",
+    "counsel_defence": "K H Cook"
+  },
+  "charges_context": {
+    "nature_of_charges": "Eight counts of making an intimate visual recording",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "na",
+    "note": "This is a leave application for a second pre-trial appeal. Leave was granted. The substantive appeal has not yet been heard."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Images found on SD card and USB stick",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - search of SD card without warrant",
+        "quote": "Judge Zohrab found that Mr Heath's removal and accessing of the data on the SD card amounted to a search for the purposes of s 21 the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The District Court found the search was both lawful and reasonable. The High Court found the searches by Detective Shields and Senior Constable Parfitt were unreasonable because sufficient information existed to have supported an application for a search warrant."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Dobson J went on to express the view that even if a warrant could not have been obtained at that relatively early stage of the investigation the search would nevertheless have been unreasonable because one of the purposes of the search was the investigation of a potential criminal offence. Given that Dobson J differed from Judge Zohrab on this question, he went on to make an assessment under s 30 of the Evidence Act 2006.",
+    "extraction_confidence": 0.9
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "It is preferable, consistently with the high privacy interest recognised in such electronic storage devices, that any search for the purpose of investigation of possible criminal offending ought to be the subject of independent oversight as occurs when it is the subject of a warrant.",
+      "note": "The High Court emphasized the high privacy interest in electronic devices and data storage"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "the nature of the impropriety was at the least serious end of the continuum and did not involve any bad faith",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the nature and quality of the evidence was likely to be absolutely critical to the prosecution",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "I adopt the Court of Appeal's approach in Underwood that the relative seriousness of the alleged offending that might otherwise go unprosecuted should not be applied as a consideration in favour of inclusion of that evidence. It is also important not to derogate from the fundamental principle that rights protected by NZBORA are to apply indiscriminately for all citizens.",
+      "note": "The court explicitly declined to use seriousness of offence as a factor favouring admission, following Underwood"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "there were no other investigatory techniques available",
+      "note": "The court found no other techniques were available, but this appears to have been treated as neutral or favouring exclusion given the context that a warrant should have been obtained"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Privacy breach by defendant of victims - whether defendant's apparent breach of others' privacy lessens his own privacy expectation",
+        "direction": "favours_admission",
+        "quote": "However, on the present facts it is very ironic that from the community's perspective the greater privacy concern in this situation is that of the women whose images had been covertly recorded by the owner of the tablet. When the owner of the tablet appears to have committed the grossest breach of privacy of his or her female victims, that context might reasonably lessen the extent of that person's reasonable expectation in respect of the privacy of the recordings."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The High Court concluded the balancing exercise was determined 'firmly' in favour of inclusion but did not expressly invoke the language of s 30(2)(b) regarding proportionality or effective and credible justice"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Nouri v R [2012] NZCA 35",
+        "case_name": "Nouri v R",
+        "neutral_citation": "[2012] NZCA 35",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Hoete v R [2013] NZCA 432",
+        "case_name": "Hoete v R",
+        "neutral_citation": "[2013] NZCA 432",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Rihia [2016] NZCA 200",
+        "case_name": "R v Rihia",
+        "neutral_citation": "[2016] NZCA 200",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "McAllister v R [2014] NZCA 175, [2014] 2 NZLR 764",
+        "case_name": "McAllister v R",
+        "neutral_citation": "[2014] NZCA 175",
+        "court": "NZCA",
+        "year": 2014
+      }
+    ],
+    "precedent_application": "The Court of Appeal noted that in R v Williams privacy interests are assessed objectively and not influenced by the type of activity being conducted. In Nouri v R, the fact that appellants had drugs was not regarded as bearing on whether there was a legitimate privacy interest. However, in Hoete v R and R v Rihia, there were indications that illegal activity might lessen privacy expectations. The court identified this as an unresolved question requiring clarification.",
+    "specific_reasoning": "The Court of Appeal granted leave to appeal specifically to clarify whether the apparently illegal nature of images held on a device should lessen the privacy expectation of the owner, noting this question has general importance for police undertaking searches and for judges deciding admissibility. The court also identified a related question about whether a data storage device like an SD card attracts the same privacy interest as a PIN-protected electronic device."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Images on SD card and USB stick",
+        "admissible": true,
+        "reason": "High Court found that although search was unreasonable, the balancing exercise under s 30 was determined 'firmly' in favour of inclusion given the nature of impropriety was at the least serious end, no bad faith, evidence was critical to prosecution, and defendant's apparent breach of victims' privacy lessened his own privacy expectation",
+        "quote": "He concluded that the balancing exercise was determined 'firmly' in favour of inclusion."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involves the novel question of whether a defendant's apparent breach of others' privacy (covert recordings of women) should lessen his own privacy expectation in the device containing those recordings. The case also raises questions about the privacy interest in data storage devices (SD cards) versus the devices themselves, and whether PIN protection affects the analysis. The Court of Appeal granted leave specifically to resolve these questions of general importance.",
+    "reasoning_summary": "The High Court found the search of the SD card by Detective Shields and Senior Constable Parfitt was unreasonable because sufficient information existed to obtain a warrant. However, applying s 30, the court found exclusion would be disproportionate. Key factors favouring admission were: the impropriety was at the least serious end and involved no bad faith; the evidence was critical to prosecution; and the defendant's apparent gross breach of his victims' privacy lessened his own reasonable expectation of privacy in the recordings. The court declined to use seriousness of offence as a factor favouring admission, following Underwood. The Court of Appeal granted leave to appeal to clarify whether illegal content should lessen privacy expectations and whether SD cards attract the same privacy interest as PIN-protected devices."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_3_factors.e_other_investigatory_techniques.direction"
+    ],
+    "reviewer_notes": "This is a leave application decision, not a final determination on admissibility. The substantive appeal has not yet been heard. The s 30 analysis extracted is from the High Court judgment being appealed. The factor regarding other investigatory techniques is somewhat ambiguous - the court said there were no other techniques available, but in context this appears to have been treated neutrally or as favouring exclusion given that a warrant should have been obtained. The novel factor regarding defendant's breach of victims' privacy is the central issue on which leave was granted.",
+    "processed_date": "2026-07-30T15:05:29.437011",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.8,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:05:29.437427",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "eight",
+          "start_position": 287,
+          "end_position": 292,
+          "parsed_value": 8.0,
+          "context": "eave to appeal High Cout (‘HC’) judgment; W faced >>>eight<<< counts of making\nan intimate visual recording; an"
+        },
+        {
+          "text": "one",
+          "start_position": 726,
+          "end_position": 729,
+          "parsed_value": 1.0,
+          "context": "dmissible and the HC upheld the ruling\nHeld, only >>>one<<< of the four errors asserted by W produced questio"
+        },
+        {
+          "text": "four",
+          "start_position": 737,
+          "end_position": 741,
+          "parsed_value": 4.0,
+          "context": "nd the HC upheld the ruling\nHeld, only one of the >>>four<<< errors asserted by W produced questions of law th"
+        },
+        {
+          "text": "eight",
+          "start_position": 2769,
+          "end_position": 2774,
+          "parsed_value": 8.0,
+          "context": "urtney J\nIntroduction\n[1]\nMr W is facing trial on >>>eight<<< counts of making an intimate visual recording. 1 "
+        },
+        {
+          "text": "two",
+          "start_position": 2853,
+          "end_position": 2856,
+          "parsed_value": 2.0,
+          "context": " visual recording. 1 The Crown intends to\nrely on >>>two<<< images found on a micro secure digital card (SD c"
+        },
+        {
+          "text": "six",
+          "start_position": 2949,
+          "end_position": 2952,
+          "parsed_value": 6.0,
+          "context": "d (SD card) found in Mr W's electronic tablet and\n>>>six<<< images found on a USB stick at his home. The SD c"
+        },
+        {
+          "text": "one",
+          "start_position": 10430,
+          "end_position": 10433,
+          "parsed_value": 1.0,
+          "context": "would nevertheless have been unreasonable because >>>one<<< of\nthe purposes of the search was the investigati"
+        },
+        {
+          "text": "four",
+          "start_position": 12124,
+          "end_position": 12128,
+          "parsed_value": 4.0,
+          "context": " leave to appeal\n[20]\nMr Cook, for Mr W, asserted >>>four<<< errors but in our view only one could produce que"
+        },
+        {
+          "text": "one",
+          "start_position": 12157,
+          "end_position": 12160,
+          "parsed_value": 1.0,
+          "context": "r Mr W, asserted four errors but in our view only >>>one<<< could produce questions of law that\nwould justify"
+        },
+        {
+          "text": "two",
+          "start_position": 13410,
+          "end_position": 13413,
+          "parsed_value": 2.0,
+          "context": "contractual nature of the occupation). 14\n[23]\nIn >>>two<<< subsequent cases, however, there have been indica"
+        },
+        {
+          "text": "one",
+          "start_position": 13737,
+          "end_position": 13740,
+          "parsed_value": 1.0,
+          "context": "olice found a camera memory card\nin the pocket of >>>one<<< of the appellants during a warrantless search und"
+        },
+        {
+          "text": "one",
+          "start_position": 17810,
+          "end_position": 17813,
+          "parsed_value": 1.0,
+          "context": "ectronic device that is PIN locked higher than in >>>one<<< that\nis not?\n(d)\nIs the privacy interest in a SD "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,572 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "LJP v Police",
+    "year": 2012,
+    "citation": "[2012] NZHC 1840",
+    "court": "NZHC",
+    "court_location": "Dunedin",
+    "judge_name": "Whata J",
+    "counsel_prosecution": "R P Bates; Wilkinson Adam, Dunedin",
+    "counsel_defence": "B J Hart and A J Haskett; Nigel Cooke, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Refusing to accompany an enforcement officer; resisting police; refusing to provide a blood specimen",
+    "offence_categories": [
+      "traffic",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against both conviction and sentence dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidence of refusal to provide blood specimen and refusal to accompany enforcement officer",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "Mr Haskett submits that the appellant having been detained by Sergeant Pirovano, she must be informed of her rights under s 23(1) of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Multiple alleged breaches of s 23(1)(b) at various stages; court found reasonable opportunities were provided to consult lawyer"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "A troublesome aspect is the short period afforded to Ms P … to agree to take the blood test. It appears only two to three minutes was afforded to her. While the entire process was it seems unduly prolonged by Ms P … , two to three minutes is a short period to make what is a very important decision to allow a taking of blood. For my part the Sergeant should have allowed more time for the appellant to calmly reflect on what should be done. It was therefore potentially unfair.",
+    "extraction_confidence": 0.85
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court did not expressly address this factor in the s 30 balancing exercise"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court characterized the conduct as 'potentially unfair' but did not expressly characterize it as deliberate, reckless, etc. in the s 30 analysis"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "while this type of offending is not the most serious type of offending, there are significant policy reasons why the Court must take a firm line in relation to this offending... I am implored to treat the present type of offending, linked as it is to enforcement of drink driving regulation, very seriously.",
+      "note": "Court emphasized public policy importance of drink driving enforcement despite relatively low maximum penalties"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Multiple opportunities afforded to comply with procedures; appellant's obstructive conduct throughout",
+        "direction": "favours_admission",
+        "quote": "several opportunities were afforded to the appellant to engage in the procedures laid down by the Land Transport Act to provide for her interests. Indeed, the Sergeant's evidence was that she read the Bill of Rights' forms six times. By contrast the appellant appeared to be obstructive at every step."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Potential unfairness from short time period to decide on blood test",
+      "quote": "only the procedural unfairness just mentioned might qualify as improper conduct for the purpose of s 30(2)."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded: 'I consider that the exclusion of the evidence would be disproportionate to the potential unfairness arising from the short period afforded to the appellant to consider whether to allow a blood test.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Austin, Nichols & Co Inc v Stichting Lodestar [2008] 2 NZLR 141 (SC)",
+        "case_name": "Austin, Nichols & Co Inc v Stichting Lodestar",
+        "neutral_citation": null,
+        "court": "NZSC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Police v Anderson [1972] NZLR 233 (CA)",
+        "case_name": "Police v Anderson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1972
+      },
+      {
+        "verbatim": "R v Mangos [1981] 1 NZLR 86 (CA)",
+        "case_name": "R v Mangos",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1981
+      },
+      {
+        "verbatim": "Aylwin v Police [2009] 2 NZLR 1 (SC)",
+        "case_name": "Aylwin v Police",
+        "neutral_citation": null,
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Birchler v Police [2010] NZSC 109",
+        "case_name": "Birchler v Police",
+        "neutral_citation": "[2010] NZSC 109",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Livingston [2001] 1 NZLR 167 (CA)",
+        "case_name": "R v Livingston",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "Ministry of Transport v Noort [1992] 3 NZLR 260 (CA)",
+        "case_name": "Ministry of Transport v Noort",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Jacobs 2002 BCPC 0227",
+        "case_name": "R v Jacobs",
+        "neutral_citation": "2002 BCPC 0227",
+        "court": "other_jurisdiction",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Hansen [2007] 3 NZLR 1 (SC)",
+        "case_name": "R v Hansen",
+        "neutral_citation": null,
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Hughes [2008] NZCA 546, [2009] 3 NZLR 222",
+        "case_name": "R v Hughes",
+        "neutral_citation": "[2008] NZCA 546",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Blythe v R [2011] NZCA 190, [2011] 2 NZLR 620",
+        "case_name": "Blythe v R",
+        "neutral_citation": "[2011] NZCA 190",
+        "court": "NZCA",
+        "year": 2011
+      }
+    ],
+    "precedent_application": "Court applied Police v Anderson on standard of proof for conditions precedent; applied Ministry of Transport v Noort on reasonable opportunity to consult lawyer; distinguished R v Jacobs on facts; applied Aylwin v Police on seriousness of drink driving offences",
+    "specific_reasoning": "Court followed Anderson in holding that legality of requirements is a condition precedent to be proven on balance of probabilities, while the fact of the requirement must be proven beyond reasonable doubt. Court applied Noort's commonsense approach to assessing reasonableness of opportunity to consult lawyer, finding 50-60 minutes was ample in the circumstances."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence of refusal to provide blood specimen",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to the potential unfairness arising from the short period afforded to consider whether to allow a blood test, given multiple opportunities to comply and obstructive conduct throughout",
+        "quote": "I consider that the exclusion of the evidence would be disproportionate to the potential unfairness arising from the short period afforded to the appellant to consider whether to allow a blood test. On that basis I am not prepared to exclude the evidence."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved extensive credibility challenges to all key factual findings; appellant challenged multiple alleged breaches of s 23(1)(b) at different stages of the process; court found police spent 50-60 minutes facilitating access to lawyer; appellant was obstructive throughout process; court also addressed discharge without conviction application under s 107 Sentencing Act",
+    "reasoning_summary": "Court found potential unfairness in affording only 2-3 minutes to decide on blood test, but declined to exclude evidence on proportionality grounds. Key factors were: (1) seriousness of drink driving offences and public policy importance of enforcement; (2) multiple opportunities afforded to appellant to comply with procedures; (3) appellant's obstructive conduct throughout; (4) police read Bill of Rights forms six times. Court emphasized need to view facts through lens of commonsense against backdrop of wider undisputed facts including erratic driving and failure to cooperate at every stage."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_2a_impropriety_finding.basis",
+      "s30_3_factors.d_seriousness_of_offence.engaged"
+    ],
+    "reviewer_notes": "Court's s 30 analysis is relatively brief and focused primarily on proportionality. The finding of potential unfairness is somewhat equivocal ('might qualify as improper conduct'). Most s 30(3) factors were not expressly addressed. The seriousness of offence discussion appears in the discharge without conviction section but is clearly relevant to the s 30 balancing. Court did not expressly invoke 'effective and credible system of justice' language.",
+    "processed_date": "2026-07-30T12:43:03.501224",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.69,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:43:03.501752",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 738,
+          "end_position": 741,
+          "parsed_value": 1.0,
+          "context": "ghts and cautioned; SP alleged after Police spent >>>one<<< hour\nattempting to facilitate P’s right to consul"
+        },
+        {
+          "text": "two",
+          "start_position": 2058,
+          "end_position": 2061,
+          "parsed_value": 2.0,
+          "context": " P had unnecessarily prolonged entire process the >>>two<<< to three minutes afforded to her to decide\nwhethe"
+        },
+        {
+          "text": "three",
+          "start_position": 2065,
+          "end_position": 2070,
+          "parsed_value": 3.0,
+          "context": "unnecessarily prolonged entire process the two to >>>three<<< minutes afforded to her to decide\nwhether to allo"
+        },
+        {
+          "text": "six",
+          "start_position": 4171,
+          "end_position": 4174,
+          "parsed_value": 6.0,
+          "context": "g or obtaining a driver's licence for a period of >>>six<<<\nmonths. On the charge of resisting, she was convi"
+        },
+        {
+          "text": "four",
+          "start_position": 6582,
+          "end_position": 6586,
+          "parsed_value": 4.0,
+          "context": " right to consult a\nlawyer and calls were made to >>>four<<< lawyers of her choice. 8 About six or seven attem"
+        },
+        {
+          "text": "six",
+          "start_position": 6618,
+          "end_position": 6621,
+          "parsed_value": 6.0,
+          "context": " were made to four lawyers of her choice. 8 About >>>six<<< or seven attempts were made at\nundertaking an evi"
+        },
+        {
+          "text": "seven",
+          "start_position": 6625,
+          "end_position": 6630,
+          "parsed_value": 7.0,
+          "context": "ade to four lawyers of her choice. 8 About six or >>>seven<<< attempts were made at\nundertaking an evidential b"
+        },
+        {
+          "text": "five",
+          "start_position": 8854,
+          "end_position": 8858,
+          "parsed_value": 5.0,
+          "context": "e the District Court Judge had\nhad the benefit of >>>five<<< days of viva voce evidence, including lengthy cro"
+        },
+        {
+          "text": "one",
+          "start_position": 8930,
+          "end_position": 8933,
+          "parsed_value": 1.0,
+          "context": "dence, including lengthy cross-examination, It is >>>one<<< thing\nto isolate an error of fact in relation to "
+        },
+        {
+          "text": "two",
+          "start_position": 9255,
+          "end_position": 9258,
+          "parsed_value": 2.0,
+          "context": "f the\npolice as against the evidence of Ms P … on >>>two<<< key issues raised by her, namely her intoxication"
+        },
+        {
+          "text": "two",
+          "start_position": 9833,
+          "end_position": 9836,
+          "parsed_value": 2.0,
+          "context": " … 's evidence\nas credible. The defence points to >>>two<<< areas of the evidence that highlight why their\nsu"
+        },
+        {
+          "text": "one",
+          "start_position": 10690,
+          "end_position": 10693,
+          "parsed_value": 1.0,
+          "context": " … 's sobriety. Her own evidence was that\nshe had >>>one<<< drink that evening. Mr Masfen, who had been with "
+        },
+        {
+          "text": "two",
+          "start_position": 11551,
+          "end_position": 11554,
+          "parsed_value": 2.0,
+          "context": "ir observations. There was\nno suggestion that the >>>two<<< senior officers had colluded or unconsciously sug"
+        },
+        {
+          "text": "two",
+          "start_position": 12393,
+          "end_position": 12396,
+          "parsed_value": 2.0,
+          "context": "ordingly, the Judge preferred the evidence of the >>>two<<< Sergeants on intoxication, and rejected the\ndefen"
+        },
+        {
+          "text": "two",
+          "start_position": 13904,
+          "end_position": 13907,
+          "parsed_value": 2.0,
+          "context": "that finding. In my view, Mr Haskett is confusing >>>two<<< issues. Whether or not Ms P … was in\nfact highly "
+        },
+        {
+          "text": "four",
+          "start_position": 29742,
+          "end_position": 29746,
+          "parsed_value": 4.0,
+          "context": "ss verge outside my house which is probably about >>>four<<<\nmetres of grass whereas on the left hand side the"
+        },
+        {
+          "text": "two",
+          "start_position": 30170,
+          "end_position": 30173,
+          "parsed_value": 2.0,
+          "context": "s here and so to\nget into it I just sort of did a >>>two<<< point turn really and into my driveway and I was "
+        },
+        {
+          "text": "one",
+          "start_position": 31386,
+          "end_position": 31389,
+          "parsed_value": 1.0,
+          "context": "e. Be that as it may, the critical issue\nagain is >>>one<<< of contesting credibilities and whether or not Se"
+        },
+        {
+          "text": "two",
+          "start_position": 38410,
+          "end_position": 38413,
+          "parsed_value": 2.0,
+          "context": "pleteness, Mr Haskett complains that as little as >>>two<<< minutes were provided to telephone a\nlawyer, some"
+        },
+        {
+          "text": "two",
+          "start_position": 38512,
+          "end_position": 38515,
+          "parsed_value": 2.0,
+          "context": "ewhere between 1.08 am and 1.11 am. I accept that >>>two<<< minutes shades close to crossing\na threshold of u"
+        },
+        {
+          "text": "six",
+          "start_position": 39192,
+          "end_position": 39195,
+          "parsed_value": 6.0,
+          "context": "e had a list of lawyers and she had already spent >>>six<<<\nminutes attempting to do that and wasn't getting "
+        },
+        {
+          "text": "six",
+          "start_position": 39323,
+          "end_position": 39326,
+          "parsed_value": 6.0,
+          "context": "to go over this again because she wasn't spending >>>six<<< minutes. You've\nalready conceded it was three min"
+        },
+        {
+          "text": "three",
+          "start_position": 39367,
+          "end_position": 39372,
+          "parsed_value": 3.0,
+          "context": "nding six minutes. You've\nalready conceded it was >>>three<<< minutes or less. Now where does the six minutes c"
+        },
+        {
+          "text": "six",
+          "start_position": 39409,
+          "end_position": 39412,
+          "parsed_value": 6.0,
+          "context": " it was three minutes or less. Now where does the >>>six<<< minutes come\nfrom?\nA.\nWell as soon as I had requi"
+        },
+        {
+          "text": "three",
+          "start_position": 39823,
+          "end_position": 39828,
+          "parsed_value": 3.0,
+          "context": "ght. And at 01:11 you had arrested her, less than >>>three<<< minutes, correct.\nA.\nYes, that's correct.”\n[51]\nW"
+        },
+        {
+          "text": "six",
+          "start_position": 39991,
+          "end_position": 39994,
+          "parsed_value": 6.0,
+          "context": "rded a reasonable opportunity,\nperhaps as many as >>>six<<< minutes to contact a lawyer. This ground is dismi"
+        },
+        {
+          "text": "seven",
+          "start_position": 44395,
+          "end_position": 44400,
+          "parsed_value": 7.0,
+          "context": "f the appellant's choice;\n(c)\nIn total, less than >>>seven<<< minutes were in fact used to attempt to call pers"
+        },
+        {
+          "text": "five",
+          "start_position": 44490,
+          "end_position": 44494,
+          "parsed_value": 5.0,
+          "context": " call persons nominated\nby the appellant;\n(d)\nThe >>>five<<< phone calls were to three people only;\n(e)\nThe po"
+        },
+        {
+          "text": "three",
+          "start_position": 44515,
+          "end_position": 44520,
+          "parsed_value": 3.0,
+          "context": "y the appellant;\n(d)\nThe five phone calls were to >>>three<<< people only;\n(e)\nThe police evidence on this epis"
+        },
+        {
+          "text": "three",
+          "start_position": 45411,
+          "end_position": 45416,
+          "parsed_value": 3.0,
+          "context": "er.\nThe appellant endeavoured to contact at least >>>three<<< lawyers of her own choice. She was then afforded\n"
+        },
+        {
+          "text": "two",
+          "start_position": 49687,
+          "end_position": 49690,
+          "parsed_value": 2.0,
+          "context": "t Pirovano's evidence is that there were\nat least >>>two<<< attempts at taking an evidential breath test by t"
+        },
+        {
+          "text": "four",
+          "start_position": 51353,
+          "end_position": 51357,
+          "parsed_value": 4.0,
+          "context": "vidence of Constable Andrew that over a\nperiod of >>>four<<< years he had never experienced a problem with the"
+        },
+        {
+          "text": "one",
+          "start_position": 53838,
+          "end_position": 53841,
+          "parsed_value": 1.0,
+          "context": " even done\na complete breath test and asked to do >>>one<<<.\n[74]\nMr Haskett further contends that the prosec"
+        },
+        {
+          "text": "five",
+          "start_position": 54323,
+          "end_position": 54327,
+          "parsed_value": 5.0,
+          "context": "he District Court Judge, who had the benefit of a >>>five<<<\nday hearing. The Sergeant gave direct evidence th"
+        },
+        {
+          "text": "two",
+          "start_position": 55969,
+          "end_position": 55972,
+          "parsed_value": 2.0,
+          "context": " to agree to take the blood test.\nIt appears only >>>two<<< to three minutes was afforded to her. While the e"
+        },
+        {
+          "text": "three",
+          "start_position": 55976,
+          "end_position": 55981,
+          "parsed_value": 3.0,
+          "context": "ee to take the blood test.\nIt appears only two to >>>three<<< minutes was afforded to her. While the entire pro"
+        },
+        {
+          "text": "two",
+          "start_position": 56078,
+          "end_position": 56081,
+          "parsed_value": 2.0,
+          "context": "process was it seems unduly\nprolonged by Ms P … , >>>two<<< to three minutes is a short period to make what i"
+        },
+        {
+          "text": "three",
+          "start_position": 56085,
+          "end_position": 56090,
+          "parsed_value": 3.0,
+          "context": " was it seems unduly\nprolonged by Ms P … , two to >>>three<<< minutes is a short period to make what is a very "
+        },
+        {
+          "text": "six",
+          "start_position": 57395,
+          "end_position": 57398,
+          "parsed_value": 6.0,
+          "context": "dence was that she read the Bill\nof Rights' forms >>>six<<< times. By contrast the appellant appeared to be o"
+        },
+        {
+          "text": "three",
+          "start_position": 58927,
+          "end_position": 58932,
+          "parsed_value": 3.0,
+          "context": " provision of that Act. 36\n[83]\nI turn now to the >>>three<<< step assessment.\nStep 1\n[84]\nThere is no fixed me"
+        },
+        {
+          "text": "three",
+          "start_position": 59439,
+          "end_position": 59444,
+          "parsed_value": 3.0,
+          "context": " s 23(a) and s 60(1) carries maximum penalties of >>>three<<< months imprisonment or fines\nof $2,000 and $4,500"
+        },
+        {
+          "text": "Two",
+          "start_position": 63178,
+          "end_position": 63181,
+          "parsed_value": 2.0,
+          "context": ", crew training and flight and ground operations. >>>Two<<< key risks\nare therefore identified by the appella"
+        },
+        {
+          "text": "five",
+          "start_position": 63538,
+          "end_position": 63542,
+          "parsed_value": 5.0,
+          "context": "such travel would be prohibited without right for\n>>>five<<< years if the appellant is convicted. This is said"
+        },
+        {
+          "text": "four",
+          "start_position": 66306,
+          "end_position": 66310,
+          "parsed_value": 4.0,
+          "context": "he CAA first became aware of those\nevents (almost >>>four<<< years), I do not anticipate making an adverse rec"
+        },
+        {
+          "text": "one",
+          "start_position": 68179,
+          "end_position": 68182,
+          "parsed_value": 1.0,
+          "context": "isk presented to the appellant is a proportionate >>>one<<<.\n[96]\nAccordingly, while I have some sympathy for"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

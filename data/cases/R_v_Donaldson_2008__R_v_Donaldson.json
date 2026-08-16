@@ -1,0 +1,530 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Donaldson",
+    "year": 2008,
+    "citation": "HC Auckland CRI-2007-092-8399, 24 June 2008",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Allan J",
+    "counsel_prosecution": "R Reed for Crown; Crown Solicitor Auckland",
+    "counsel_defence": "B Hart and A Trenwith for Donaldson; S Tait and I Jayanandan for Wetini"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of methamphetamine for supply and possession of cannabis for supply",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application under s 344A Crimes Act 1961 and discharge application under s 347"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical drugs (methamphetamine and cannabis), police notebook entries, job sheet, and oral admissions made to police",
+    "evidence_categories": [
+      "drugs_physical",
+      "documentary",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - pat down of bag",
+        "quote": "Counsel for the respondents argue that the pat down of the bag was unlawful and a breach of Mr Donaldson's right to be free of unlawful search and seizure. They rely on s 21 of the New Zealand Bill of Rights Act 1990."
+      },
+      {
+        "provision": "s 22",
+        "description": "Arbitrary detention - alleged detention on public footpath",
+        "quote": "It is common ground that, save for certain special cases which are not relevant here, the police have no power to detain a person for questioning on suspicion of the commission of a crime: R v Goodwin (No.2) [1993] 2 NZLR 390 (CA); s 22 New Zealand Bill of Rights Act 1990."
+      },
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "Pursuant to s 23 (1)(b) of the New Zealand Bill of Rights Acts 1990 everyone who is arrested or detained under any enactment... shall have the right to consult and instruct a lawyer without delay and to be informed of that right."
+      },
+      {
+        "provision": "non-NZBORA",
+        "description": "Unfair obtaining of evidence - failure to videotape interview and obtain signed statement",
+        "quote": "What occurred at the police station is in a different category... it is proper to conclude that the information so elicited from Mr Donaldson was unfairly obtained."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Multiple NZBORA challenges raised but most rejected; one finding of unfair obtaining under s 30(5)(c) Evidence Act for failure to follow proper interview procedures"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "What occurred at the police station is in a different category. There is no reason why what passed between Sgt Scott and Mr Donaldson there could not have been exchanged in the course of a formal interview, whether videotaped or not. Given the provisions of r 9 of the Judges' Rules and the guidance provided by both the recent Chief Justice's practice note (albeit not at the time in force) and the Police Best Practice Manual, it is proper to conclude that the information so elicited from Mr Donaldson was unfairly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "no",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "s 30(3)(a) - this search was at the lowest end of intrusiveness",
+      "note": "This quote relates to the pat down search. The court did not expressly characterize the importance of the right breached by failure to videotape, but the overall analysis suggests low seriousness"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "There is no suggestion that Sgt Scott acted deliberately or recklessly.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "s 30(30(c) - the evidence concerned is \"real\" evidence.",
+      "note": "This quote relates to the drugs themselves; the court also found the admissions reliable despite procedural breach"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "s 30(3)(d) - viewed in Shaheed terms this is serious offending... I must take into account also the fact that Mr Donaldson faces serious charges which carry a maximum penalty of life imprisonment. The quantity involved in the current offending is likely to attract a sentence of imprisonment at the lower end of band 2 in R v Fatu [2006] 2 NZLR 72 (3-9 years).",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "s 30(3)(e) - there was no other available investigatory technique... On the other hand, there is no doubt the police were able to obtain the information concerned by other investigatory techniques — namely a written statement that was truly contemporaneous. Mr Donaldson declined to sign the notebook or to be videotaped, so Sgt Scott could not have been expected to do more than simply record questions and answers in writing in the normal way.",
+      "note": "The court found both that no other technique was available for the pat down, and that proper techniques were available but frustrated by defendant's refusal for the interview"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "s 30(3)(g) - there was an apprehended physical danger both to Sgt Scott and others in the vicinity",
+      "note": "Relates to the pat down search of the bag"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "s 30(3)(h) - there was an undoubted element of urgency attending the search... There were no circumstances of urgency or apprehended physical danger.",
+      "note": "Court found urgency for the pat down search but no urgency for the interview at police station"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Reliability of evidence despite procedural breach",
+        "direction": "favours_admission",
+        "quote": "The impropriety lies in the risk of there being a potentially unreliable record of what transpired... Neither does the job sheet contain admissions that significantly expand the scope of what had already been admitted in the police car, and partially recorded in the notebook."
+      },
+      {
+        "description": "Defendant's refusal to cooperate with proper procedures",
+        "direction": "favours_admission",
+        "quote": "Mr Donaldson declined to sign the notebook or to be videotaped, so Sgt Scott could not have been expected to do more than simply record questions and answers in writing in the normal way."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Not serious breach",
+      "quote": "I accept Ms Reed's submission that the failure to take a formal written statement from Mr Donaldson is not a serious breach. In doing so, I do not for one minute minimise the importance of the guidelines laid down for the conduct of police interviews. But each case turns on its own facts."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted detailed balancing exercise under s 30(2)(b) and concluded exclusion would be disproportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Goodwin (No.2) [1993] 2 NZLR 390 (CA)",
+        "case_name": "R v Goodwin (No.2)",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v M [1995] 1 NZLR 242",
+        "case_name": "R v M",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "Manuel v Police HC AK A29/02 31 May 2002",
+        "case_name": "Manuel v Police",
+        "neutral_citation": "HC AK A29/02",
+        "court": "NZHC",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Maihi (2002) 19 CRNZ 453 (CA)",
+        "case_name": "R v Maihi",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Tahana HC AK CRI 2006-004-6234 15 November 2006",
+        "case_name": "R v Tahana",
+        "neutral_citation": "HC AK CRI 2006-004-6234",
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Hollingsworth HC AK CRI 2006-0050310, 16 February 2007",
+        "case_name": "R v Hollingsworth",
+        "neutral_citation": "HC AK CRI 2006-0050310",
+        "court": "NZHC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Bradley (1997) 15 CRNZ 363",
+        "case_name": "R v Bradley",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Hansen HC WANG CRI 2006 083 1727 3 April 2007",
+        "case_name": "R v Hansen",
+        "neutral_citation": "HC WANG CRI 2006 083 1727",
+        "court": "NZHC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Anderson (2005) 21 CRNZ 393",
+        "case_name": "R v Anderson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Jefferies [1994] 1 NZLR 290",
+        "case_name": "R v Jefferies",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Fraser [1997] 2 NZLR 442",
+        "case_name": "R v Fraser",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Taylor [1993] 1 NZLR 647",
+        "case_name": "R v Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Koops (2002) 19 CRNZ 309",
+        "case_name": "R v Koops",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Ardmore [1989] 2 NZLR 210",
+        "case_name": "R v Ardmore",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1989
+      },
+      {
+        "verbatim": "R v Accused [1992] 2 NZLR 52",
+        "case_name": "R v Accused",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Teague HC AK CRI 2005-004-5436 28 February 2007",
+        "case_name": "R v Teague",
+        "neutral_citation": "HC AK CRI 2005-004-5436",
+        "court": "NZHC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Schriek [1997] 2 NZLR 139",
+        "case_name": "R v Schriek",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "Parris v Attorney General [2004] 1 NZLR 519",
+        "case_name": "Parris v Attorney General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Flyger [2001] 2 NZLR 721",
+        "case_name": "R v Flyger",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "R v Fatu [2006] 2 NZLR 72",
+        "case_name": "R v Fatu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      }
+    ],
+    "precedent_application": "Court applied R v M test for arbitrary detention, R v Tahana for common law safety search powers, R v Teague for delayed note-taking, and conducted s 30 balancing exercise following Evidence Act 2006 framework",
+    "specific_reasoning": "Court distinguished R v Schriek on facts regarding adequacy of rights advice. Applied R v Tahana to find common law power to pat down bag for safety reasons. Used R v Teague to assess reliability of delayed note-taking. Applied Parris v Attorney General test for s 347 discharge application."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical drugs found in bag",
+        "admissible": true,
+        "reason": "Search under s 18(2) Misuse of Drugs Act was lawful; no arbitrary detention; pat down search either lawful or if unlawful, exclusion would be disproportionate",
+        "quote": "In my view, these items, along with everything else found in Mr Donaldson's bag are admissible at Mr Donaldson's trial, as is evidence relating to their discovery."
+      },
+      {
+        "evidence_category": "Police notebook entries and job sheet",
+        "admissible": true,
+        "reason": "Although information obtained at police station was unfairly obtained, exclusion would be disproportionate to impropriety after s 30 balancing",
+        "quote": "In my opinion, the exclusion of evidence recorded in the job sheet but not in the notebook would be disproportionate to the impropriety involved. On analysis, factors pointing to exclusion are outweighed by countervailing matters. Accordingly, Sgt Scott may give evidence of the totality of what passed between him and Mr Donaldson both in the police car and at the police station."
+      },
+      {
+        "evidence_category": "Ms Wetini's signed statement",
+        "admissible": true,
+        "reason": "No NZBORA breaches; no arbitrary detention; rights properly explained; no duress",
+        "quote": "There is no merit in this aspect of Ms Wetini's challenge to the admissibility of her statement."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved multiple defendants with separate challenges. Court addressed both s 344A admissibility application and s 347 discharge application. Detailed credibility findings between competing accounts of police officer and defendant. Court applied newly enacted Evidence Act 2006 s 30 framework.",
+    "reasoning_summary": "Court rejected challenges based on arbitrary detention, unlawful search, and breach of right to counsel. Found one instance of unfair obtaining (failure to videotape/obtain signed statement at police station) but admitted evidence after detailed s 30 balancing exercise. All s 30(3) factors engaged favoured admission. Court emphasized non-deliberate nature of breach, seriousness of offending, reliability of evidence, and defendant's refusal to cooperate with proper procedures. Dismissed discharge application finding sufficient evidence for jury."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "s30_3_factors.a_right_importance.quote",
+      "s30_3_factors.h_urgency.note"
+    ],
+    "reviewer_notes": "The court's s 30(3) analysis was primarily conducted in relation to the pat down search (paragraphs 35-36), but the same factors were implicitly applied to the unfair obtaining at the police station. The quotes for s 30(3) factors come from the pat down analysis but the court's ultimate balancing (paragraphs 81-85) addresses the police station interview. Factor (h) urgency has contradictory findings - urgency for pat down but no urgency for interview.",
+    "processed_date": "2026-07-30T10:44:44.108724",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.92,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Auckland CRI-2007-092-8399, 24 June 2008'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:44:44.109514",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 4023,
+          "end_position": 4026,
+          "parsed_value": 1.0,
+          "context": " appears\neach respondent was spoken to briefly by >>>one<<< of the police officers attending the scene, but t"
+        },
+        {
+          "text": "one",
+          "start_position": 5641,
+          "end_position": 5644,
+          "parsed_value": 1.0,
+          "context": "e usual information as to his rights on\nmore than >>>one<<< occasion during the evening. The detail and timin"
+        },
+        {
+          "text": "three",
+          "start_position": 9421,
+          "end_position": 9426,
+          "parsed_value": 3.0,
+          "context": "or she is\nnot free to leave?”\n[12]\nThus there are >>>three<<< elements of an arbitrary detention for present pu"
+        },
+        {
+          "text": "two",
+          "start_position": 11699,
+          "end_position": 11702,
+          "parsed_value": 2.0,
+          "context": "nsion. He says that in\ndoing so he was noticed by >>>two<<< or three police officers who gave chase. They sho"
+        },
+        {
+          "text": "three",
+          "start_position": 11706,
+          "end_position": 11711,
+          "parsed_value": 3.0,
+          "context": "He says that in\ndoing so he was noticed by two or >>>three<<< police officers who gave chase. They shouted to h"
+        },
+        {
+          "text": "one",
+          "start_position": 11952,
+          "end_position": 11955,
+          "parsed_value": 1.0,
+          "context": " faced in the direction of the property. At least >>>one<<< officer, he says, placed\na hand on him in order t"
+        },
+        {
+          "text": "two",
+          "start_position": 12093,
+          "end_position": 12096,
+          "parsed_value": 2.0,
+          "context": "direction. He says he was accompanied\nby at least >>>two<<< officers as he walked back up the driveway of the"
+        },
+        {
+          "text": "two",
+          "start_position": 12358,
+          "end_position": 12361,
+          "parsed_value": 2.0,
+          "context": " the top of the drive near a garage. He says that >>>two<<< officers\naccompanied Mr Donaldson back onto the p"
+        },
+        {
+          "text": "one",
+          "start_position": 12430,
+          "end_position": 12433,
+          "parsed_value": 1.0,
+          "context": "ed Mr Donaldson back onto the property and he saw >>>one<<< of them with a raised hand as if to\n\nR v Donaldso"
+        },
+        {
+          "text": "two",
+          "start_position": 14261,
+          "end_position": 14264,
+          "parsed_value": 2.0,
+          "context": "e in the context of a non-negotiable direction by >>>two<<< or more police officers\nthat Mr Donaldson return "
+        },
+        {
+          "text": "two",
+          "start_position": 20153,
+          "end_position": 20156,
+          "parsed_value": 2.0,
+          "context": "im what those items were. They proved to comprise >>>two<<< canisters containing drugs.\n[29]\nSimon France J h"
+        },
+        {
+          "text": "two",
+          "start_position": 20842,
+          "end_position": 20845,
+          "parsed_value": 2.0,
+          "context": "is protruding from under the front of his T-shirt >>>two<<< shapes\nat about belly button height.\n[27]\nI consi"
+        },
+        {
+          "text": "one",
+          "start_position": 21602,
+          "end_position": 21605,
+          "parsed_value": 1.0,
+          "context": ". I have already held that the situation here was >>>one<<< where the officer could have\narrested Mr Tahana; "
+        },
+        {
+          "text": "four",
+          "start_position": 33168,
+          "end_position": 33172,
+          "parsed_value": 4.0,
+          "context": ";\nb)\napproximately 13 grams of methamphetamine in >>>four<<< plastic ziplock bags;\nc)\nseven ziplock bags conta"
+        },
+        {
+          "text": "seven",
+          "start_position": 33198,
+          "end_position": 33203,
+          "parsed_value": 7.0,
+          "context": " methamphetamine in four plastic ziplock bags;\nc)\n>>>seven<<< ziplock bags containing small quantities of metha"
+        },
+        {
+          "text": "seven",
+          "start_position": 33344,
+          "end_position": 33349,
+          "parsed_value": 7.0,
+          "context": "be;\ne)\n40 new plastic ziplock bags similar to the >>>seven<<< containing methamphetamine, together\nwith 11 new "
+        },
+        {
+          "text": "one",
+          "start_position": 37498,
+          "end_position": 37501,
+          "parsed_value": 1.0,
+          "context": "e would have drawn the matter to the attention of >>>one<<< or more of the\nother police officers attending at"
+        },
+        {
+          "text": "two",
+          "start_position": 39732,
+          "end_position": 39735,
+          "parsed_value": 2.0,
+          "context": "t he thought it was about 11 grams, together with >>>two<<<\nquestions and answers about the price paid by Mr "
+        },
+        {
+          "text": "one",
+          "start_position": 40559,
+          "end_position": 40562,
+          "parsed_value": 1.0,
+          "context": "mplete silence, and indeed gave evidence that not >>>one<<< word\n\nR v Donaldson, HC Auckland CRI-2007-092-839"
+        },
+        {
+          "text": "two",
+          "start_position": 42336,
+          "end_position": 42339,
+          "parsed_value": 2.0,
+          "context": "e there is a conflict between the evidence of the >>>two<<< I prefer\nSgt Scott's account.\n[62]\nFor that reaso"
+        },
+        {
+          "text": "one",
+          "start_position": 43563,
+          "end_position": 43566,
+          "parsed_value": 1.0,
+          "context": "ine laboratory. The officer's note was made about >>>one<<< hour after the start of the conversation. It\nwas "
+        },
+        {
+          "text": "two",
+          "start_position": 50670,
+          "end_position": 50673,
+          "parsed_value": 2.0,
+          "context": "e to the Inland Revenue Department\nand his having >>>two<<< sets of books;\ne)\nthe fact he did not declare any"
+        },
+        {
+          "text": "one",
+          "start_position": 53851,
+          "end_position": 53854,
+          "parsed_value": 1.0,
+          "context": "s not a serious breach. In doing so, I do not for >>>one<<< minute minimise the importance of the guidelines\n"
+        },
+        {
+          "text": "four",
+          "start_position": 54030,
+          "end_position": 54034,
+          "parsed_value": 4.0,
+          "context": "wn facts. Here, following\na hearing that occupied >>>four<<< days, I am satisfied that Mr Donaldson's police s"
+        },
+        {
+          "text": "two",
+          "start_position": 65123,
+          "end_position": 65126,
+          "parsed_value": 2.0,
+          "context": "be supported by the evidence. In most cases these >>>two<<< propositions are\nlikely to amount to much the sam"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

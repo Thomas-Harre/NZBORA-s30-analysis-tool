@@ -1,0 +1,729 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Asgedom v R",
+    "year": 2016,
+    "citation": "[2016] NZCA 334",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Randerson J (with Woodhouse J and Wylie J)",
+    "counsel_prosecution": "K S Grau; Crown Law Office, Wellington",
+    "counsel_defence": "R E Lawn for Appellant Asgedom; J R F Anderson for Appellant Demissie"
+  },
+  "charges_context": {
+    "nature_of_charges": "Dishonesty offences relating to a scheme to scalp Rugby World Cup tickets using unlawfully obtained credit card details; obtaining a document with intention of obtaining a pecuniary advantage contrary to s 228 Crimes Act 1961 and attempts to commit such offences",
+    "offence_categories": [
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeals against conviction by both appellants dismissed; appeal against sentence by Demissie also dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidence obtained under search warrants (including cellphone data), Excel spreadsheet containing business records of credit card transactions",
+    "evidence_categories": [
+      "digital_electronic",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure - potential breach in relation to cellphone data seizure",
+        "quote": "The Judge identified the right to be secure against unreasonable search and seizure in s 21 of the New Zealand Bill of Rights Act 1990"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court accepted that any breach of the appellants' privacy was important and a significant intrusion, but found that if there was any impropriety in relation to cellphone data, exclusion would not be proportionate"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "However, even if that data was improperly obtained for the purposes of s 30 of the Evidence Act, we are satisfied that the exclusion of that evidence would not have been proportionate to the impropriety in terms of s 30(2)(b) of the Evidence Act.",
+    "extraction_confidence": 0.9
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Addressing the factors in s 30(3), we accept that any breach of the appellants' privacy was important and a significant intrusion.",
+      "note": "Court acknowledged importance of privacy right and seriousness of intrusion but found other factors outweighed this"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "in 2011, the police could not have been aware of the more recent trend of the authorities we have discussed; there is no evidence that the police acted deliberately, recklessly or in bad faith",
+      "note": "Police could not have known of later authorities requiring specific authorization for computer searches"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "as we discuss in more detail later, the nature and quality of the evidence was high",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the offences involved were serious",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "there were no other investigatory techniques not involving any breach of the appellants' rights that were known to be available but were not used",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": null,
+      "quote": "there are no alternative remedies to exclusion of the evidence which could adequately provide redress to the appellants",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "there was considerable urgency in obtaining the improperly obtained evidence given that the RWC was due to commence the following day",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded that exclusion would not be proportionate to the impropriety based on the s 30(3) factors, with all factors except right importance favouring admission"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Vu 2013 SCC 60, [2013] 3 SCR 657",
+        "case_name": "R v Vu",
+        "neutral_citation": "2013 SCC 60",
+        "court": "other_jurisdiction",
+        "year": 2013
+      },
+      {
+        "verbatim": "Dotcom v Attorney-General [2014] NZSC 199, [2015] 1 NZLR 745",
+        "case_name": "Dotcom v Attorney-General",
+        "neutral_citation": "[2014] NZSC 199",
+        "court": "NZSC",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Cox (2004) 21 CRNZ 1 (CA)",
+        "case_name": "R v Cox",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Miller (1988) 3 CRNZ 609",
+        "case_name": "R v Miller",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1988
+      },
+      {
+        "verbatim": "Zappia v Webb [1974] WAR 15",
+        "case_name": "Zappia v Webb",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1974
+      },
+      {
+        "verbatim": "Marac Financial Services Ltd v Stewart [1993] 1 NZLR 86",
+        "case_name": "Marac Financial Services Ltd v Stewart",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Hovell [1986] 1 NZLR 500 (CA)",
+        "case_name": "R v Hovell",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1986
+      },
+      {
+        "verbatim": "Keshvara v Blanchett [2012] NZCA 553",
+        "case_name": "Keshvara v Blanchett",
+        "neutral_citation": "[2012] NZCA 553",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Kayrouz v R [2014] NZCA 139",
+        "case_name": "Kayrouz v R",
+        "neutral_citation": "[2014] NZCA 139",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Qiu [2007] NZSC 51, [2008] 1 NZLR 1",
+        "case_name": "R v Qiu",
+        "neutral_citation": "[2007] NZSC 51",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Owen v R [2007] NZSC 102, [2008] 2 NZLR 37",
+        "case_name": "Owen v R",
+        "neutral_citation": "[2007] NZSC 102",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Slavich [2009] NZCA 188",
+        "case_name": "R v Slavich",
+        "neutral_citation": "[2009] NZCA 188",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Balfour v R [2013] NZCA 429",
+        "case_name": "Balfour v R",
+        "neutral_citation": "[2013] NZCA 429",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Williams v R [2009] NZSC 41, [2009] 2 NZLR 750",
+        "case_name": "Williams v R",
+        "neutral_citation": "[2009] NZSC 41",
+        "court": "NZSC",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "The Court applied Dotcom v Attorney-General and R v Vu regarding the need for specific authorization for computer searches, but distinguished the case on the basis that those authorities did not exist in 2011 when the searches occurred. The Court applied R v Williams principles on search warrants. Business records admissibility was considered in light of R v Miller, Zappia v Webb, and R v Hovell.",
+    "specific_reasoning": "The Court found that although the Supreme Court in Dotcom had held that specific authorization was required for computer searches, this requirement was not known to police in 2011. The Court applied the s 30 balancing test and found that all factors except the importance of the right breached favoured admission. The inadvertent nature of the breach (police could not have known of later authorities) was a key factor favouring admission."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from search warrants (excluding cellphone data)",
+        "admissible": true,
+        "reason": "Search warrants were valid; application was as specific as circumstances allowed and provided sufficient grounds",
+        "quote": "We are satisfied that, with the possible exception of the cellphone data that we discuss below, the defects alleged in the application for the search warrants are not sustainable."
+      },
+      {
+        "evidence_category": "Cellphone data",
+        "admissible": true,
+        "reason": "Even if improperly obtained, exclusion would not be proportionate to the impropriety under s 30(2)(b)",
+        "quote": "However, even if that data was improperly obtained for the purposes of s 30 of the Evidence Act, we are satisfied that the exclusion of that evidence would not have been proportionate to the impropriety in terms of s 30(2)(b) of the Evidence Act."
+      },
+      {
+        "evidence_category": "Excel spreadsheet containing business records",
+        "admissible": true,
+        "reason": "Properly admitted under s 133 Evidence Act as summary of voluminous documents and under s 19 as business records",
+        "quote": "We are satisfied the spreadsheet was properly admitted under s 133 given the evidence before the court involving large volumes of computer data evidencing the numerous ticket-purchasing transactions... We also accept the Crown's submission that the material collated in the Excel spreadsheet was admissible as a business record in terms of s 19 of the Evidence Act."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a large-scale international fraud scheme targeting Rugby World Cup 2011 tickets. The Court emphasized the need for courts to take a practical approach to computer-generated business records in complex commercial transactions. The timing was significant - searches occurred the day before the RWC commenced, creating urgency. The case also involved novel issues about the admissibility of voluminous computer transaction data presented via Excel spreadsheet.",
+    "reasoning_summary": "The Court of Appeal dismissed appeals against conviction and sentence. While acknowledging that cellphone data may have been improperly obtained (as specific authorization for computer searches was not in the warrant), the Court found exclusion would not be proportionate. All s 30(3) factors except the importance of the right breached favoured admission: the impropriety was inadvertent (police could not have known of later authorities), the evidence was high quality, the offences were serious, no alternative investigatory techniques were available, no alternative remedies existed, and there was urgency given the RWC was starting the next day. The Court also upheld admission of the Excel spreadsheet as both a s 133 summary and s 19 business record, taking a practical approach to computer-generated commercial transaction data."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The Court's analysis of the cellphone data impropriety is somewhat hypothetical ('even if that data was improperly obtained') but the Court clearly engaged with s 30 factors and found exclusion would not be proportionate. The judgment is comprehensive and clear in its reasoning on all admissibility issues.",
+    "processed_date": "2026-07-30T14:48:26.111811",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.88,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:48:26.113576",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 383,
+          "end_position": 386,
+          "parsed_value": 1.0,
+          "context": "ces; unsuccessful appeal\nby D against sentence of >>>one<<< year’s home detention and 200 hours community wor"
+        },
+        {
+          "text": "two",
+          "start_position": 814,
+          "end_position": 817,
+          "parsed_value": 2.0,
+          "context": "estigation by Police, NZ Customs and\nImmigration, >>>two<<< men arriving in NZ from South Africa were found w"
+        },
+        {
+          "text": "two",
+          "start_position": 1663,
+          "end_position": 1666,
+          "parsed_value": 2.0,
+          "context": "ict was unreasonable; D claimed starting point of >>>two<<< years and\nsix months for his sentence was too hig"
+        },
+        {
+          "text": "six",
+          "start_position": 1677,
+          "end_position": 1680,
+          "parsed_value": 6.0,
+          "context": "onable; D claimed starting point of two years and\n>>>six<<< months for his sentence was too high\nHeld, applic"
+        },
+        {
+          "text": "one",
+          "start_position": 6144,
+          "end_position": 6147,
+          "parsed_value": 1.0,
+          "context": "s where the RWC tickets were not recovered (or in >>>one<<< case were intercepted before\nthey reached their d"
+        },
+        {
+          "text": "seven",
+          "start_position": 6337,
+          "end_position": 6342,
+          "parsed_value": 7.0,
+          "context": "[3]\nThe appellant Mr Demissie was found guilty of >>>seven<<< counts under s 228 and nine counts of attempting\n"
+        },
+        {
+          "text": "nine",
+          "start_position": 6366,
+          "end_position": 6370,
+          "parsed_value": 9.0,
+          "context": " was found guilty of seven counts under s 228 and >>>nine<<< counts of attempting\nto commit an offence under t"
+        },
+        {
+          "text": "seven",
+          "start_position": 6464,
+          "end_position": 6469,
+          "parsed_value": 7.0,
+          "context": "nder that section. Mr Asgedom was found guilty of >>>seven<<< counts under s 228\nand eight counts of attempting"
+        },
+        {
+          "text": "eight",
+          "start_position": 6493,
+          "end_position": 6498,
+          "parsed_value": 8.0,
+          "context": " was found guilty of seven counts under s 228\nand >>>eight<<< counts of attempting to commit an offence under t"
+        },
+        {
+          "text": "two",
+          "start_position": 6896,
+          "end_position": 6899,
+          "parsed_value": 2.0,
+          "context": "peals against his sentence.\n[6]\nMr Demissie filed >>>two<<< separate notices of appeal, both out of time. The"
+        },
+        {
+          "text": "Two",
+          "start_position": 7801,
+          "end_position": 7804,
+          "parsed_value": 2.0,
+          "context": "and Police, Immigration and Customs Services.\n[9]\n>>>Two<<< men, a Mr Seed and a Mr Boku, arrived at Auckland"
+        },
+        {
+          "text": "Nine",
+          "start_position": 8248,
+          "end_position": 8252,
+          "parsed_value": 9.0,
+          "context": "n\nAuckland and were executed on 9 September 2011. >>>Nine<<< hundred and thirty one RWC tickets were\nfound und"
+        },
+        {
+          "text": "hundred",
+          "start_position": 8253,
+          "end_position": 8260,
+          "parsed_value": 100.0,
+          "context": "kland and were executed on 9 September 2011. Nine >>>hundred<<< and thirty one RWC tickets were\nfound under Mr De"
+        },
+        {
+          "text": "thirty",
+          "start_position": 8265,
+          "end_position": 8271,
+          "parsed_value": 30.0,
+          "context": "re executed on 9 September 2011. Nine hundred and >>>thirty<<< one RWC tickets were\nfound under Mr Demissie's ho"
+        },
+        {
+          "text": "one",
+          "start_position": 8272,
+          "end_position": 8275,
+          "parsed_value": 1.0,
+          "context": "uted on 9 September 2011. Nine hundred and thirty >>>one<<< RWC tickets were\nfound under Mr Demissie's house "
+        },
+        {
+          "text": "Nine",
+          "start_position": 8405,
+          "end_position": 8409,
+          "parsed_value": 9.0,
+          "context": ",000. A significant sum in cash was\nalso located. >>>Nine<<< RWC tickets were located at Mr Asgedom's home. In"
+        },
+        {
+          "text": "six",
+          "start_position": 13353,
+          "end_position": 13356,
+          "parsed_value": 6.0,
+          "context": "n 3 September 2011. Mr Seed had in his possession >>>six<<< RWC tickets and a substantial amount\nof cash. Inq"
+        },
+        {
+          "text": "three",
+          "start_position": 14407,
+          "end_position": 14412,
+          "parsed_value": 3.0,
+          "context": "t of Mr Demissie had established he was linked to >>>three<<< credit cards purchased through\nthe Chase Bank of "
+        },
+        {
+          "text": "seven",
+          "start_position": 14545,
+          "end_position": 14550,
+          "parsed_value": 7.0,
+          "context": "ke suspicious purchases of RWC tickets. A\nfurther >>>seven<<< Chase Bank of America credit cards were linked to"
+        },
+        {
+          "text": "five",
+          "start_position": 14862,
+          "end_position": 14866,
+          "parsed_value": 5.0,
+          "context": "ad revealed he had purchased\n27 RWC tickets using >>>five<<< different credit cards. Persons with whom he had "
+        },
+        {
+          "text": "three",
+          "start_position": 14964,
+          "end_position": 14969,
+          "parsed_value": 3.0,
+          "context": "d connections had purchased\n116 RWC tickets using >>>three<<< different credit cards and another 72 RWC tickets"
+        },
+        {
+          "text": "four",
+          "start_position": 15026,
+          "end_position": 15030,
+          "parsed_value": 4.0,
+          "context": "ent credit cards and another 72 RWC tickets using >>>four<<< different\ncredit cards.\n[25]\nThe information prov"
+        },
+        {
+          "text": "two",
+          "start_position": 15715,
+          "end_position": 15718,
+          "parsed_value": 2.0,
+          "context": " imprisonment. The warrants sought\nrelated to the >>>two<<< specified addresses associated with the appellant"
+        },
+        {
+          "text": "three",
+          "start_position": 27213,
+          "end_position": 27218,
+          "parsed_value": 3.0,
+          "context": "sons\nfor verdict after trial. 16 On each of these >>>three<<< occasions, the Judge was satisfied that the mater"
+        },
+        {
+          "text": "two",
+          "start_position": 27576,
+          "end_position": 27579,
+          "parsed_value": 2.0,
+          "context": "of proceedings. The\nstay application was based on >>>two<<< grounds: undue delay in terms of s 25 of the New "
+        },
+        {
+          "text": "three",
+          "start_position": 41180,
+          "end_position": 41185,
+          "parsed_value": 3.0,
+          "context": "lent. As well, Mr Cameron had given evidence\nthat >>>three<<< credit cards sent to Mr Demissie by Mr Amera by e"
+        },
+        {
+          "text": "two",
+          "start_position": 43762,
+          "end_position": 43765,
+          "parsed_value": 2.0,
+          "context": "sible at trial, the Excel spreadsheet had to meet >>>two<<< requirements. First, a judge had\nto permit it to "
+        },
+        {
+          "text": "one",
+          "start_position": 48332,
+          "end_position": 48335,
+          "parsed_value": 1.0,
+          "context": "ntained in a business record is admissible\nif any >>>one<<< of the three circumstances in s 19(1) applies. 28"
+        },
+        {
+          "text": "three",
+          "start_position": 48343,
+          "end_position": 48348,
+          "parsed_value": 3.0,
+          "context": "a business record is admissible\nif any one of the >>>three<<< circumstances in s 19(1) applies. 28 Here, the Cr"
+        },
+        {
+          "text": "two",
+          "start_position": 53654,
+          "end_position": 53657,
+          "parsed_value": 2.0,
+          "context": "s\n[86]\nIn his written submissions, Mr Lawn raised >>>two<<< issues in support of his argument that the verdic"
+        },
+        {
+          "text": "three",
+          "start_position": 54109,
+          "end_position": 54114,
+          "parsed_value": 3.0,
+          "context": " point appears to be related to a submission that >>>three<<< mock-\nup credit cards were sent to Mr Demissie by"
+        },
+        {
+          "text": "one",
+          "start_position": 55210,
+          "end_position": 55213,
+          "parsed_value": 1.0,
+          "context": " receipt of email messages on his phone including >>>one<<< attaching the three\nmock-up American Express cred"
+        },
+        {
+          "text": "three",
+          "start_position": 55228,
+          "end_position": 55233,
+          "parsed_value": 3.0,
+          "context": "messages on his phone including one attaching the >>>three<<<\nmock-up American Express credit cards.\n(e)\nEviden"
+        },
+        {
+          "text": "three",
+          "start_position": 55291,
+          "end_position": 55296,
+          "parsed_value": 3.0,
+          "context": " American Express credit cards.\n(e)\nEvidence from >>>three<<< members of the Ethiopian community in New Zealand"
+        },
+        {
+          "text": "eight",
+          "start_position": 59577,
+          "end_position": 59582,
+          "parsed_value": 8.0,
+          "context": "essage found on Mr Asgedom's phone with a list of >>>eight<<<\nnames, unique codes and the numbers of tickets th"
+        },
+        {
+          "text": "two",
+          "start_position": 60783,
+          "end_position": 60786,
+          "parsed_value": 2.0,
+          "context": "to Ken Amera. He also accepted\nhe had given these >>>two<<< men the names of persons that could be used for t"
+        },
+        {
+          "text": "one",
+          "start_position": 61696,
+          "end_position": 61699,
+          "parsed_value": 1.0,
+          "context": " with his attitude\nthroughout the interview being >>>one<<< of evasiveness. Throughout the interview he\ngave "
+        },
+        {
+          "text": "four",
+          "start_position": 63038,
+          "end_position": 63042,
+          "parsed_value": 4.0,
+          "context": "tlets. Mr Demissie confirmed he had gone to about >>>four<<< outlets in\nAuckland to purchase tickets. He ackno"
+        },
+        {
+          "text": "one",
+          "start_position": 65295,
+          "end_position": 65298,
+          "parsed_value": 1.0,
+          "context": "others. He certainly tried to distance himself at >>>one<<< stage\nfrom his brother. His explanations, if they"
+        },
+        {
+          "text": "one",
+          "start_position": 69249,
+          "end_position": 69252,
+          "parsed_value": 1.0,
+          "context": "onclusion that the entire process was a dishonest >>>one<<< and was\ndishonest on a number of levels:\n(a)\nas t"
+        },
+        {
+          "text": "three",
+          "start_position": 71384,
+          "end_position": 71389,
+          "parsed_value": 3.0,
+          "context": "mitted it is necessary for the Crown to establish >>>three<<< things. First, it must be shown that\nthere was a "
+        },
+        {
+          "text": "four",
+          "start_position": 73620,
+          "end_position": 73624,
+          "parsed_value": 4.0,
+          "context": " evidence to establish the conspiracy between the >>>four<<< men and that both\nappellants were members of that"
+        },
+        {
+          "text": "one",
+          "start_position": 74758,
+          "end_position": 74761,
+          "parsed_value": 1.0,
+          "context": "\nthe sending of the false credit cards was simply >>>one<<< piece of circumstantial evidence the prosecution\n"
+        },
+        {
+          "text": "one",
+          "start_position": 75789,
+          "end_position": 75792,
+          "parsed_value": 1.0,
+          "context": "tion has been entered an appellant\nmust establish >>>one<<< or more of the grounds in s 385 of the Crimes Act"
+        },
+        {
+          "text": "four",
+          "start_position": 77989,
+          "end_position": 77993,
+          "parsed_value": 4.0,
+          "context": "atters:\n(a)\nThe likelihood the trial would occupy >>>four<<< weeks or longer.\n(b)\nThe scope of the evidence ne"
+        },
+        {
+          "text": "one",
+          "start_position": 79547,
+          "end_position": 79550,
+          "parsed_value": 1.0,
+          "context": "e gave on 22 May 2015. We have already dealt with >>>one<<< of the two grounds advanced in support of the\nsta"
+        },
+        {
+          "text": "two",
+          "start_position": 79558,
+          "end_position": 79561,
+          "parsed_value": 2.0,
+          "context": "2 May 2015. We have already dealt with one of the >>>two<<< grounds advanced in support of the\nstay applicati"
+        },
+        {
+          "text": "five",
+          "start_position": 80072,
+          "end_position": 80076,
+          "parsed_value": 5.0,
+          "context": "42 In that case, there had been a delay of almost >>>five<<<\nyears between arrest and determination of the pro"
+        },
+        {
+          "text": "three",
+          "start_position": 80742,
+          "end_position": 80747,
+          "parsed_value": 3.0,
+          "context": "dge Harvey found the total delay of approximately >>>three<<<\nand a half years had largely been occasioned by n"
+        },
+        {
+          "text": "four",
+          "start_position": 81066,
+          "end_position": 81070,
+          "parsed_value": 4.0,
+          "context": "toriously difficult matter to set down a trial\nof >>>four<<< weeks or more that is suitable to all counsel inv"
+        },
+        {
+          "text": "one",
+          "start_position": 82433,
+          "end_position": 82436,
+          "parsed_value": 1.0,
+          "context": "\nAsgedom, some of which were brought on more than >>>one<<< occasion. Only a very modest degree of success\nwa"
+        },
+        {
+          "text": "two",
+          "start_position": 82942,
+          "end_position": 82945,
+          "parsed_value": 2.0,
+          "context": "rm\nof the indictment. Originally, there were only >>>two<<< counts in the indictment but, on 28 January 2015,"
+        },
+        {
+          "text": "two",
+          "start_position": 83510,
+          "end_position": 83513,
+          "parsed_value": 2.0,
+          "context": "ns about the difficulty with proceeding with only\n>>>two<<< counts relating to some 1,700 documents. He defin"
+        },
+        {
+          "text": "two",
+          "start_position": 85254,
+          "end_position": 85257,
+          "parsed_value": 2.0,
+          "context": "sis that the starting point taken by\nthe Judge of >>>two<<< years and six months imprisonment was too high. I"
+        },
+        {
+          "text": "six",
+          "start_position": 85268,
+          "end_position": 85271,
+          "parsed_value": 6.0,
+          "context": "tarting point taken by\nthe Judge of two years and >>>six<<< months imprisonment was too high. It was accepted"
+        },
+        {
+          "text": "four",
+          "start_position": 85421,
+          "end_position": 85425,
+          "parsed_value": 4.0,
+          "context": " submitted that the end sentence should have been >>>four<<< to six months\nhome detention rather than the peri"
+        },
+        {
+          "text": "six",
+          "start_position": 85429,
+          "end_position": 85432,
+          "parsed_value": 6.0,
+          "context": "ed that the end sentence should have been four to >>>six<<< months\nhome detention rather than the period of 1"
+        },
+        {
+          "text": "three",
+          "start_position": 87048,
+          "end_position": 87053,
+          "parsed_value": 3.0,
+          "context": " that the starting point should\nhave been between >>>three<<< and four years, the Judge adopted a starting poin"
+        },
+        {
+          "text": "four",
+          "start_position": 87058,
+          "end_position": 87062,
+          "parsed_value": 4.0,
+          "context": "starting point should\nhave been between three and >>>four<<< years, the Judge adopted a starting point of two "
+        },
+        {
+          "text": "two",
+          "start_position": 87108,
+          "end_position": 87111,
+          "parsed_value": 2.0,
+          "context": "four years, the Judge adopted a starting point of >>>two<<< and a half years\nimprisonment.\n\nAsgedom v R, [201"
+        },
+        {
+          "text": "two",
+          "start_position": 87470,
+          "end_position": 87473,
+          "parsed_value": 2.0,
+          "context": "ce of the convictions. From\nthe starting point of >>>two<<< and a half years imprisonment the Judge allowed a"
+        },
+        {
+          "text": "six",
+          "start_position": 87537,
+          "end_position": 87540,
+          "parsed_value": 6.0,
+          "context": "ars imprisonment the Judge allowed a deduction of >>>six<<< months\nreflecting these factors.\n[136]\nTaking int"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

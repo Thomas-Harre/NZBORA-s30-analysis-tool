@@ -1,0 +1,487 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Littin",
+    "year": 2009,
+    "citation": "DC Auckland CRI-2008-004-3822, 9 June 2009",
+    "court": "NZDC",
+    "court_location": "Auckland",
+    "judge_name": "Judge T H Everitt",
+    "counsel_prosecution": "Sergeant G Boyd-Clark",
+    "counsel_defence": "A Haskett"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "First instance District Court admissibility hearing"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood alcohol analysis certificate",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Failure to provide proper ten-minute period to elect blood test under Land Transport Act procedures",
+        "quote": "I am satisfied that did not take place. What I am satisfied is that initially Mr Littin, when given his first Bill of Rights said, 'yes I want to talk to my lawyer' and I am satisfied that he did."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found procedural breaches relating to the right to consult a lawyer and the ten-minute election period, though the primary focus was on statutory compliance rather than NZBORA breach per se"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I am going resolve, as I say, this matter in favour of Mr Littin, and I would find that a suspect must be given ten minutes in which to decide his rights. To elect to have blood taken is an invasive procedure which can lead to a higher result, it can be prejudicial to a person and particularly if they agree to take blood or their election to take blood, is in some way under a pressure situation then that would be unfair.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "To elect to have blood taken is an invasive procedure which can lead to a higher result, it can be prejudicial to a person and particularly if they agree to take blood or their election to take blood, is in some way under a pressure situation then that would be unfair.",
+      "note": "The court emphasized the importance of the ten-minute period and the invasive nature of blood testing"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_exclusion",
+      "quote": "The officer thought he had given it to him, I find he did not either in fact or practice... The officer knew he had to allow ten minutes but he allowed the ten minutes where Mr Littin was seeking legal advice and any other advice he was getting on the telephone.",
+      "note": "The court found the officer made a mistake but was attempting to comply with procedures"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Once a person elects to have blood, because the end result is the blood test, that is a certainty, that is a scientific test, that is the one where it is carried out using analysis and the like, and that is reliable. There can be no complaint... that Mr Littin did have 107 milligrams of alcohol per 100 ml of blood in his bloodstream on 5 January.",
+      "note": "The court acknowledged the reliability and scientific nature of the blood test result"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Lack of informed consent/election due to pressure and confusion",
+        "direction": "favours_exclusion",
+        "quote": "Mr Haskett says in his submission that that is not a valid election because it is not an informed consent to have blood taken or an informed election, it is a rushed, hurried election where Mr Littin was put under undue pressure by the officer who thought the ten minutes had expired when in fact, I find, there had been no ten-minute period properly administered by the officer."
+      },
+      {
+        "description": "Officer's failure to properly record what occurred",
+        "direction": "favours_exclusion",
+        "quote": "I am going to decide the matter in favour of Mr Littin because the officer made a mistake, in my view, and a bad mistake in not properly recording what Mr Littin was doing."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant weight given to the procedural failure and its impact on the defendant's ability to make an informed election",
+      "quote": "In the special circumstances of this case I cannot apply the reasonable compliance provisions which are available because there has been no compliance at all, as far as I can see, advising Mr Littin of his right of ten minutes to consider his election."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The court applied s 30 balancing but focused primarily on the unfairness of admitting evidence obtained without proper compliance with the ten-minute election period"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Alwyn decision",
+        "case_name": "Alwyn",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      }
+    ],
+    "precedent_application": "The court referenced the Alwyn decision which apparently indicated that procedural mistakes during blood and breath procedures are not particularly material once a person elects to have blood taken, but distinguished the present case",
+    "specific_reasoning": "The court noted that in Alwyn, mistakes during blood and breath procedures were said not to be material because the blood test is scientifically reliable. However, the court distinguished this case on the basis that there was no proper ten-minute period at all, not merely a technical error, and the election was therefore not properly informed."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood alcohol analysis certificate",
+        "admissible": false,
+        "reason": "Evidence excluded due to failure to provide proper ten-minute election period, resulting in unfair and uninformed election to provide blood sample",
+        "quote": "Accordingly, I am going to dismiss this information because I am going to exclude the blood result certificate of the reading obtained for the reasons I have expressed in this oral decision."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a specific procedural requirement under traffic legislation - the ten-minute period to elect whether to provide a blood sample. The court found that while the officer believed he had provided this period, the defendant was actually on the phone seeking legal advice during that time, meaning no proper untrammelled period for consideration was provided. The court also made findings about an initial unlawful detention claim which it rejected.",
+    "reasoning_summary": "The court excluded the blood alcohol evidence despite its reliability because the defendant was not given a proper ten-minute period to make an informed election about providing a blood sample. The officer mistakenly believed he had provided the required period, but the defendant was using that time to consult his lawyer by phone. The court found this amounted to no compliance at all with the statutory requirement, and that admitting evidence obtained through a rushed, pressured election would be unfair. The information was dismissed."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "precedent_analysis.precedents_cited[0]"
+    ],
+    "reviewer_notes": "The Alwyn decision is referenced but the court noted it was not produced and counsel could not locate it. The court's discussion of s 30 is somewhat brief and focuses primarily on fairness and the lack of compliance with the ten-minute requirement. The court explicitly states it applied s 30(3) factors but does not systematically work through each one - the analysis is more holistic. The court's reference to 'effective and credible system of justice' limb of s 30(2)(b) is not explicit.",
+    "processed_date": "2026-07-30T11:31:40.420269",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.75,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[0].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Auckland CRI-2008-004-3822, 9 June 2009'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:31:40.421029",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 839,
+          "end_position": 842,
+          "parsed_value": 2.0,
+          "context": "ted by Mr Haskett. The evidence is being given by >>>two<<< police officers, former\nOfficer Roland Smith and "
+        },
+        {
+          "text": "ten",
+          "start_position": 1614,
+          "end_position": 1617,
+          "parsed_value": 10.0,
+          "context": "the taking of blood, that point in time where the >>>ten<<<-minute period\nwas to start and Mr Littin was to e"
+        },
+        {
+          "text": "one",
+          "start_position": 3237,
+          "end_position": 3240,
+          "parsed_value": 1.0,
+          "context": "lace was Officer Smith saw this happen and he was >>>one<<< of the officers in control of the\ncheckpoint. He "
+        },
+        {
+          "text": "three",
+          "start_position": 3425,
+          "end_position": 3430,
+          "parsed_value": 3.0,
+          "context": "oad\nto where Mr Littin had done this u-turn, type >>>three<<< point turn, and spoke to him.\n[7]\nThere is some d"
+        },
+        {
+          "text": "one",
+          "start_position": 4224,
+          "end_position": 4227,
+          "parsed_value": 1.0,
+          "context": "ficer, who was with the checkpoint group, brought\n>>>one<<< to me and I used that. I carried out the test nex"
+        },
+        {
+          "text": "two",
+          "start_position": 4498,
+          "end_position": 4501,
+          "parsed_value": 2.0,
+          "context": "carried out. Mr Littin seems to think that he had >>>two<<< tests there, a breath screening test\nand the snif"
+        },
+        {
+          "text": "one",
+          "start_position": 5261,
+          "end_position": 5264,
+          "parsed_value": 1.0,
+          "context": "iew. The officer was available to be recalled, no->>>one<<< wanted\nhim to be recalled so it was left, it is n"
+        },
+        {
+          "text": "one",
+          "start_position": 5781,
+          "end_position": 5784,
+          "parsed_value": 1.0,
+          "context": " the checkpoint by doing the u-turn. His mind was >>>one<<<\nof concern about those matters, and I do not find"
+        },
+        {
+          "text": "ten",
+          "start_position": 9940,
+          "end_position": 9943,
+          "parsed_value": 10.0,
+          "context": "midnight.\nHe said he then immediately started the >>>ten<<<-minute period at 0:42, that is 42 minutes, within"
+        },
+        {
+          "text": "ten",
+          "start_position": 10060,
+          "end_position": 10063,
+          "parsed_value": 10.0,
+          "context": "f the reading of the Bill of Rights he starts the >>>ten<<<-minute period and he ended it twelve minutes\nlate"
+        },
+        {
+          "text": "twelve",
+          "start_position": 10094,
+          "end_position": 10100,
+          "parsed_value": 12.0,
+          "context": "s he starts the ten-minute period and he ended it >>>twelve<<< minutes\nlater at 0:54. During that time he was at"
+        },
+        {
+          "text": "ten",
+          "start_position": 10908,
+          "end_position": 10911,
+          "parsed_value": 10.0,
+          "context": "r Littin, “Look\nhere, I'm starting right now your >>>ten<<<-minute period, you have to determine whether you "
+        },
+        {
+          "text": "ten",
+          "start_position": 11010,
+          "end_position": 11013,
+          "parsed_value": 10.0,
+          "context": " wish to have a\nblood specimen taken and you have >>>ten<<< minutes to decide that and I'm going to start it "
+        },
+        {
+          "text": "three",
+          "start_position": 11421,
+          "end_position": 11426,
+          "parsed_value": 3.0,
+          "context": " at 32 minutes past midnight\nand spoke to him for >>>three<<< minutes. The procedures then went on and subseque"
+        },
+        {
+          "text": "three",
+          "start_position": 11763,
+          "end_position": 11768,
+          "parsed_value": 3.0,
+          "context": "conds when he phoned Mr Hart and spoke to him for >>>three<<< minutes and 21 seconds. He then\nrang his wife aft"
+        },
+        {
+          "text": "five",
+          "start_position": 11872,
+          "end_position": 11876,
+          "parsed_value": 5.0,
+          "context": "inishing talking to Mr Hart and talked to her for >>>five<<< minutes and 54 seconds.\n[19]\nThe police say, “We "
+        },
+        {
+          "text": "ten",
+          "start_position": 12713,
+          "end_position": 12716,
+          "parsed_value": 10.0,
+          "context": "d have done then, Officer Friend,\nis to start the >>>ten<<<-period again and say, “Look Mr Littin, you've bee"
+        },
+        {
+          "text": "ten",
+          "start_position": 12869,
+          "end_position": 12872,
+          "parsed_value": 10.0,
+          "context": " been talking to in there, I'm going to start the >>>ten<<<-minute period again”. The law\nis quite clear that"
+        },
+        {
+          "text": "ten",
+          "start_position": 12927,
+          "end_position": 12930,
+          "parsed_value": 10.0,
+          "context": "te period again”. The law\nis quite clear that the >>>ten<<<-minute period must be untrammelled by lengthy con"
+        },
+        {
+          "text": "ten",
+          "start_position": 13151,
+          "end_position": 13154,
+          "parsed_value": 10.0,
+          "context": "he like,\nmust be excluded, so that the person has >>>ten<<< minutes of clear thinking.\n[21]\nI am satisfied th"
+        },
+        {
+          "text": "ten",
+          "start_position": 13330,
+          "end_position": 13333,
+          "parsed_value": 10.0,
+          "context": "gations and his\npowers, he could have started the >>>ten<<<-minute again and said, “Look Littin, you've had t"
+        },
+        {
+          "text": "ten",
+          "start_position": 13451,
+          "end_position": 13454,
+          "parsed_value": 10.0,
+          "context": "m going to be fair to you, I'm going to start the >>>ten<<< minutes now and you've got to think about this fo"
+        },
+        {
+          "text": "ten",
+          "start_position": 13515,
+          "end_position": 13518,
+          "parsed_value": 10.0,
+          "context": "w and you've got to think about this for\nthe next >>>ten<<< minutes or so and let me know whether you really "
+        },
+        {
+          "text": "ten",
+          "start_position": 13839,
+          "end_position": 13842,
+          "parsed_value": 10.0,
+          "context": "now stuck with that, can't go back\non it” and the >>>ten<<<-minute period ends once a person says, “Yes I wan"
+        },
+        {
+          "text": "ten",
+          "start_position": 14046,
+          "end_position": 14049,
+          "parsed_value": 10.0,
+          "context": "law. However it begs the question\ndid he have the >>>ten<<<-minute period and no I find he did not. There was"
+        },
+        {
+          "text": "ten",
+          "start_position": 14103,
+          "end_position": 14106,
+          "parsed_value": 10.0,
+          "context": "ute period and no I find he did not. There was no >>>ten<<<-minute at all, in actual fact.\nThe officer though"
+        },
+        {
+          "text": "ten",
+          "start_position": 14211,
+          "end_position": 14214,
+          "parsed_value": 10.0,
+          "context": "might have given, or believed he had given, him a >>>ten<<<-minute period but during\nthat time Mr Littin was "
+        },
+        {
+          "text": "ten",
+          "start_position": 14409,
+          "end_position": 14412,
+          "parsed_value": 10.0,
+          "context": " way his rights to elect blood or not within that >>>ten<<<-minute period.\n[22]\nHaving found that to be the f"
+        },
+        {
+          "text": "ten",
+          "start_position": 14613,
+          "end_position": 14616,
+          "parsed_value": 10.0,
+          "context": " have blood taken” and has not had the benefit of >>>ten<<< minutes. Mr Littin would\nhave me accept that he w"
+        },
+        {
+          "text": "two",
+          "start_position": 14816,
+          "end_position": 14819,
+          "parsed_value": 2.0,
+          "context": " lawyer had told him not to take blood, he was in >>>two<<< minds, did not know\n\nPolice v Littin, DC Auckland"
+        },
+        {
+          "text": "ten",
+          "start_position": 15334,
+          "end_position": 15337,
+          "parsed_value": 10.0,
+          "context": "der undue pressure by the officer who thought the >>>ten<<< minutes had expired when in fact, I find, there\nh"
+        },
+        {
+          "text": "ten",
+          "start_position": 15398,
+          "end_position": 15401,
+          "parsed_value": 10.0,
+          "context": "d expired when in fact, I find, there\nhad been no >>>ten<<<-minute period properly administered by the office"
+        },
+        {
+          "text": "ten",
+          "start_position": 15492,
+          "end_position": 15495,
+          "parsed_value": 10.0,
+          "context": "he officer.\n[24]\nThe officer knew he had to allow >>>ten<<< minutes but he allowed the ten minutes where Mr L"
+        },
+        {
+          "text": "ten",
+          "start_position": 15523,
+          "end_position": 15526,
+          "parsed_value": 10.0,
+          "context": "ew he had to allow ten minutes but he allowed the >>>ten<<< minutes where Mr Littin was seeking\nlegal advice "
+        },
+        {
+          "text": "one",
+          "start_position": 15676,
+          "end_position": 15679,
+          "parsed_value": 1.0,
+          "context": "ne. It seems that in the Alwyn decision,\nwhich no->>>one<<< can produce to me in Court, which is surprising, "
+        },
+        {
+          "text": "one",
+          "start_position": 16035,
+          "end_position": 16038,
+          "parsed_value": 1.0,
+          "context": "certainty, that is a scientific test, that is the >>>one<<< where it is carried out using analysis and the li"
+        },
+        {
+          "text": "ten",
+          "start_position": 16443,
+          "end_position": 16446,
+          "parsed_value": 10.0,
+          "context": "icate as to the analysis when he did not have the >>>ten<<<-minute\nperiod and was, in some way, led to believ"
+        },
+        {
+          "text": "ten",
+          "start_position": 16635,
+          "end_position": 16638,
+          "parsed_value": 10.0,
+          "context": "\n[26]\nThere is no doubt that during the officer's >>>ten<<<-minute period there was a period of time when he "
+        },
+        {
+          "text": "ten",
+          "start_position": 16762,
+          "end_position": 16765,
+          "parsed_value": 10.0,
+          "context": "rt. Mr Littin said he did not realise that he had >>>ten<<< minutes from 42 minutes past. He\nbelieved that he"
+        },
+        {
+          "text": "ten",
+          "start_position": 17418,
+          "end_position": 17421,
+          "parsed_value": 10.0,
+          "context": "in, and I would find that a\nsuspect must be given >>>ten<<< minutes in which to decide his rights. To elect t"
+        },
+        {
+          "text": "ten",
+          "start_position": 17930,
+          "end_position": 17933,
+          "parsed_value": 10.0,
+          "context": "as to what happens when a person is not given the >>>ten<<< minutes\neither full or in part but elects to have"
+        },
+        {
+          "text": "ten",
+          "start_position": 18217,
+          "end_position": 18220,
+          "parsed_value": 10.0,
+          "context": " as I can see, advising Mr Littin of his\nright of >>>ten<<< minutes to consider his election. The officer tho"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

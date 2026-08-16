@@ -1,0 +1,462 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Tararo",
+    "year": 2009,
+    "citation": "DC Wellington CRI-2008-091-3656, 21 September 2009",
+    "court": "NZDC",
+    "court_location": "Wellington",
+    "judge_name": "Judge J M Kelly",
+    "counsel_prosecution": "Mr Webber",
+    "counsel_defence": "Ms Hunt for Tremaine Tararo; Mr Gimblett for Fabian Uri"
+  },
+  "charges_context": {
+    "nature_of_charges": "Conspiracy to sell cannabis, sale of cannabis and possession of cannabis for sale",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial s 344A application regarding admissibility of identification and improperly obtained evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Covert photographs, video interview admissions, identification evidence, and physical evidence (sweatshirt)",
+    "evidence_categories": [
+      "surveillance_video",
+      "statement_confession",
+      "identification",
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Alleged unreasonable search and seizure through covert photography",
+        "quote": "Mr Gimblett said it is now well settled that electronic surveillance constitutes a search for the purposes of s 21 of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court considered whether covert photography constituted a search under s 21 but did not make a definitive finding, following the Court of Appeal's approach of not needing to decide if conduct was reasonable"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "For the reasons given I therefore find no unlawfulness in the police conduct. I also find the taking of the covert video footage of the purchases of cannabis tinnies to be reasonable given the time, place, and circumstances outlined. I do not consider the taking of the covert video footage to be unreasonable or unfair.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "qualified",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "In the circumstances of this case I am not persuaded that there can be an expectation of privacy that would override the public interest in detecting sellers of drugs. The accused were willing participants in drug transactions with strangers at the front door of the property.",
+      "note": "Court found limited expectation of privacy for activities at front door involving drug transactions with strangers"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Not engaged because court found no impropriety"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I am satisfied the photograph alleged to be of Mr Tararo is quite clear enough to be probative. Photographs that are far less clear, for example from CCTV footage, are routinely produced as evidence.",
+      "note": "Court found photographs clear and probative"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Further, in this case it would not have been possible to video the transactions at the front door from an external site as was done in R v Fraser and R v Gardiner. The evidence of Constable Cleaver (at page 22 of the transcript) was that the frosted or textured glass in the porch outside the front door obscured the view from outside the property.",
+      "note": "External surveillance was not available as an alternative technique"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Participant recording principle - if participant could give oral evidence, video record should be admissible",
+        "direction": "favours_admission",
+        "quote": "The Court of Appeal appears to have consistently taken the approach that if a participant could give oral evidence of an event in which they have participated, there can be no rational basis for excluding video records of that event. The Court has held that such video records will ordinarily give an unassailable and accurate record of the evidence."
+      },
+      {
+        "description": "Police acting within implied licence",
+        "direction": "favours_admission",
+        "quote": "Based on those facts I find that he did not go beyond the terms of the implied licence unlike the facts in R v Moran. The fact that the occupants of the house would not have consented to being covertly filmed has to be seen in the context of detection of alleged criminal activity."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court did not reach s 30(2)(b) balancing because it found no impropriety under s 30(2)(a)"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Te Kahu [2006] 1 NZLR 459",
+        "case_name": "R v Te Kahu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Moran (25 March 2003) CA 412/02",
+        "case_name": "R v Moran",
+        "neutral_citation": "CA 412/02",
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "TV3 Network Services v BSA [1995] 2 NZLR",
+        "case_name": "TV3 Network Services v BSA",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Smith (Malcolm) [2000] 3 NZLR 656",
+        "case_name": "R v Smith (Malcolm)",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "R v A [1994] 1 NZLR 429",
+        "case_name": "R v A",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Barlow (1995) 14 CRNZ 9",
+        "case_name": "R v Barlow",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Fraser [1997] 2 NZLR 442",
+        "case_name": "R v Fraser",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Gardiner (1997) 15 CRNZ 131",
+        "case_name": "R v Gardiner",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Hennessey [2009] NZCA 363",
+        "case_name": "R v Hennessey",
+        "neutral_citation": "[2009] NZCA 363",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Edmonds and Keil (CA 108/09 and CA 112/09)",
+        "case_name": "R v Edmonds and Keil",
+        "neutral_citation": "CA 108/09 and CA 112/09",
+        "court": "NZCA",
+        "year": null
+      }
+    ],
+    "precedent_application": "Court applied Court of Appeal's consistent approach that participant video recording should be admissible if participant could give oral evidence. Distinguished R v Moran (trespass case) and TV3 Network Services (non-criminal context). Applied R v Smith (Malcolm) principle that there is no difference between audio and video participant recording. Distinguished R v Hennessey on basis that police misrepresentation in present case was minor mistake, not deliberate strategy.",
+    "specific_reasoning": "Court followed R v Smith (Malcolm) in finding no difference in principle between audio and video participant recording, and that time, place and circumstance must be assessed rather than adopting absolutist stances. Court distinguished cases involving external surveillance (Fraser, Gardiner) on basis that such surveillance was not possible here due to frosted glass. Court found R v Hennessey distinguishable because the misrepresentation there was deliberate and substantial, whereas here it was a minor mistake with no causal link to admissions."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Covert photographs of Mr Tararo and Mr Uri",
+        "admissible": true,
+        "reason": "Not improperly obtained - no unlawfulness or unfairness in police conduct; reasonable given circumstances; limited expectation of privacy for drug transactions at front door",
+        "quote": "For the reasons given I therefore find that there is no basis to exclude the covert photographs of Mr Tararo or Mr Uri."
+      },
+      {
+        "evidence_category": "Video interview admissions by Mr Uri",
+        "admissible": true,
+        "reason": "Not improperly obtained - police mistake about photograph details was not deliberate and did not substantially mischaracterise evidence; no breach of Practice Note; no causal link between mistake and admissions",
+        "quote": "I therefore find that the admissions in the video interview were not improperly obtained. For the sake of completeness, even if I had I would not have considered exclusion a proportionate response."
+      },
+      {
+        "evidence_category": "Sweatshirt seized under search warrant",
+        "admissible": true,
+        "reason": "Not improperly obtained - search warrant disclosed reasonable grounds to believe",
+        "quote": "I therefore find that the sweatshirt seized in the search was not improperly obtained."
+      },
+      {
+        "evidence_category": "Identification evidence by Constable Cleaver of Mr Tararo (25 August 2008)",
+        "admissible": true,
+        "reason": "Good reason not to follow formal identification procedure under s 45(4)(e) - identification made soon after offence in course of initial investigation; defendant failed to prove unreliability on balance of probabilities",
+        "quote": "I am satisfied that he has not proved on the balance of probabilities that the identification evidence of Constable Cleaver in relation to the purchase on 25 August is unreliable."
+      },
+      {
+        "evidence_category": "Identification evidence by Constable MacDonald of Mr Uri (3 September 2008)",
+        "admissible": true,
+        "reason": "Good reason not to follow formal identification procedure under s 45(4)(e); defendant failed to prove unreliability on balance of probabilities",
+        "quote": "I am satisfied that he has not proved on the balance of probabilities that the identification evidence of Constable MacDonald in relation to the purchase on 3 September 2008 is unreliable."
+      },
+      {
+        "evidence_category": "Formal identification procedure by Constable Cleaver (12 February 2009) regarding Mr Uri",
+        "admissible": false,
+        "reason": "Did not comply with s 45(3)(a) - not conducted as soon as practicable; 5½ months delay too long; no good reason for delay",
+        "quote": "For the reasons given, I find that the formal identification procedure that took place on 12 February 2009 is inadmissible."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved both s 30 (improperly obtained evidence) and s 45 (identification evidence) challenges. Court addressed novel issue of covert participant video recording during drug purchases at front door of premises. Court distinguished between identification evidence obtained during initial investigation versus formal identification procedures conducted months later. Case involved alleged operation of 'tinnie house' with multiple undercover purchases.",
+    "reasoning_summary": "Court found covert photographs not improperly obtained, applying Court of Appeal's consistent approach that participant video recording should be admissible if participant could give oral evidence. Court found limited expectation of privacy for drug transactions at front door with strangers. Video interview admissions admissible despite police mistake about photograph details because mistake was not deliberate and did not substantially mischaracterise evidence. Identification evidence from initial investigation admissible under s 45(4)(e) exception, but formal identification procedure conducted 5½ months later inadmissible due to unreasonable delay."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court did not reach s 30(2)(b) balancing test because it found no impropriety under s 30(2)(a). The s 30(3) factors engaged relate to the court's reasoning about why there was no impropriety, not to a balancing exercise. The case primarily turned on identification evidence issues under s 45 rather than s 30 analysis.",
+    "processed_date": "2026-07-30T11:27:52.508197",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.69,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[2].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Wellington CRI-2008-091-3656, 21 September 2009'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:27:52.509604",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 981,
+          "end_position": 985,
+          "parsed_value": 4.0,
+          "context": "Kelly\nAlleged operation of a tinnie house\n[1]\nThe >>>four<<< accused face trial on charges of conspiracy to se"
+        },
+        {
+          "text": "two",
+          "start_position": 1770,
+          "end_position": 1773,
+          "parsed_value": 2.0,
+          "context": "late to the admissibility of evidence identifying >>>two<<< of\nthe accused, Mr Fabian Uri and Mr Tremaine Tar"
+        },
+        {
+          "text": "two",
+          "start_position": 5465,
+          "end_position": 5468,
+          "parsed_value": 2.0,
+          "context": "is application I will consider the evidence under >>>two<<< headings:\n(a)\nFirst, the admissibility of imprope"
+        },
+        {
+          "text": "three",
+          "start_position": 5744,
+          "end_position": 5749,
+          "parsed_value": 3.0,
+          "context": "ity of improperly obtained evidence\n[9]\nThere are >>>three<<< distinct pieces of evidence that are challenged a"
+        },
+        {
+          "text": "two",
+          "start_position": 6362,
+          "end_position": 6365,
+          "parsed_value": 2.0,
+          "context": "been here, s 30 requires the Court to\nundertake a >>>two<<<-step process:\na)\nFirst, the Court must determine,"
+        },
+        {
+          "text": "one",
+          "start_position": 9279,
+          "end_position": 9282,
+          "parsed_value": 1.0,
+          "context": "ent. Constable Cleaver then proceeded to\npurchase >>>one<<< of the tinnies offered by the male. He handed the"
+        },
+        {
+          "text": "one",
+          "start_position": 9357,
+          "end_position": 9360,
+          "parsed_value": 1.0,
+          "context": "y the male. He handed the person $20 and selected >>>one<<< out of\nthe three cannabis tinnies offered. During"
+        },
+        {
+          "text": "three",
+          "start_position": 9372,
+          "end_position": 9377,
+          "parsed_value": 3.0,
+          "context": "handed the person $20 and selected one out of\nthe >>>three<<< cannabis tinnies offered. During the transaction,"
+        },
+        {
+          "text": "two",
+          "start_position": 19275,
+          "end_position": 19278,
+          "parsed_value": 2.0,
+          "context": ", knocked and completed the purchase\nin less that >>>two<<< minutes. He then left the property. I accept the "
+        },
+        {
+          "text": "three",
+          "start_position": 25122,
+          "end_position": 25127,
+          "parsed_value": 3.0,
+          "context": "u\n$20 and you held out your right hand containing >>>three<<< tinnies and he has taken one.\nA.\nOh, shit, oh, he"
+        },
+        {
+          "text": "one",
+          "start_position": 25153,
+          "end_position": 25156,
+          "parsed_value": 1.0,
+          "context": "ht hand containing three tinnies and he has taken >>>one<<<.\nA.\nOh, shit, oh, he's got me, Um — nah, I can't "
+        },
+        {
+          "text": "three",
+          "start_position": 25292,
+          "end_position": 25297,
+          "parsed_value": 3.0,
+          "context": "t's not even a month ago\nC.\nYeah I know it's like >>>three<<< weeks ago\n…\nQ.\nSo, you sold him\nA.\n(inaudible)\nQ."
+        },
+        {
+          "text": "three",
+          "start_position": 26022,
+          "end_position": 26027,
+          "parsed_value": 3.0,
+          "context": " out your hand,\nyour right hand, and it contained >>>three<<< cannabis tinnies and after you took the money\nfro"
+        },
+        {
+          "text": "one",
+          "start_position": 26092,
+          "end_position": 26095,
+          "parsed_value": 1.0,
+          "context": "es and after you took the money\nfrom him, he took >>>one<<< from you, so it sort of rules out your theory tha"
+        },
+        {
+          "text": "one",
+          "start_position": 29475,
+          "end_position": 29478,
+          "parsed_value": 1.0,
+          "context": "ce is, we consider,\na proportionate response, and >>>one<<< necessary in the overall interests of the mainten"
+        },
+        {
+          "text": "four",
+          "start_position": 35560,
+          "end_position": 35564,
+          "parsed_value": 4.0,
+          "context": "Appeal acknowledged the High Court's finding that >>>four<<< days delay was too long. It is clear that the 5\n½"
+        },
+        {
+          "text": "one",
+          "start_position": 37509,
+          "end_position": 37512,
+          "parsed_value": 1.0,
+          "context": "t during the purchase, he recognised Mr Tararo as >>>one<<< of persons\nin the photographs he had been shown. "
+        },
+        {
+          "text": "one",
+          "start_position": 37627,
+          "end_position": 37630,
+          "parsed_value": 1.0,
+          "context": "which person or his name but he recognised him\nas >>>one<<< of the persons whose photographs he had studied l"
+        },
+        {
+          "text": "one",
+          "start_position": 38378,
+          "end_position": 38381,
+          "parsed_value": 1.0,
+          "context": "s were all standard police photographs apart from >>>one<<< photograph\nof the unidentified person that Consta"
+        },
+        {
+          "text": "one",
+          "start_position": 39687,
+          "end_position": 39690,
+          "parsed_value": 1.0,
+          "context": "o identify the person whom they purchased from as >>>one<<< of the persons\nin the photographs they were shown"
+        },
+        {
+          "text": "one",
+          "start_position": 40215,
+          "end_position": 40218,
+          "parsed_value": 1.0,
+          "context": "fident in my descriptions. So in\nthis case, yeah, >>>one<<< of the photographs I was shown was the person who"
+        },
+        {
+          "text": "one",
+          "start_position": 40469,
+          "end_position": 40472,
+          "parsed_value": 1.0,
+          "context": "n't been able to identify the person, but this is >>>one<<< of the\nones I have been able to.”\n[83]\nWhen Const"
+        },
+        {
+          "text": "one",
+          "start_position": 40729,
+          "end_position": 40732,
+          "parsed_value": 1.0,
+          "context": "in the photographs because he\nwas looking to find >>>one<<< of the persons in the photographs he said:\n“A.\nNo"
+        },
+        {
+          "text": "one",
+          "start_position": 41039,
+          "end_position": 41042,
+          "parsed_value": 1.0,
+          "context": "t (at page 9 of the transcript) that he knew\nthat >>>one<<< of the persons who was going to open the door wou"
+        },
+        {
+          "text": "one",
+          "start_position": 41098,
+          "end_position": 41101,
+          "parsed_value": 1.0,
+          "context": "e persons who was going to open the door would be >>>one<<< of the persons in the photographs\nthe following e"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

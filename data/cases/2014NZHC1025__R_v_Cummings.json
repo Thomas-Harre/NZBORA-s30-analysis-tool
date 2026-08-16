@@ -1,0 +1,786 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Cummings",
+    "year": 2014,
+    "citation": "[2014] NZHC 1025",
+    "court": "NZHC",
+    "court_location": "Dunedin",
+    "judge_name": "Panckhurst J",
+    "counsel_prosecution": "A R McRae for the Crown",
+    "counsel_defence": "M A Stevens for the Defendant Cummings; D J More for the Defendant Geary-Smart"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility ruling under s 101 Criminal Procedure Act 2011"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Incriminating statements made to undercover police officers while defendants were in custody",
+    "evidence_categories": [
+      "statement_confession",
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(4)",
+        "description": "Right to refrain from making any statement and to be informed of that right",
+        "quote": "My essential conclusion is that the rule 2 guideline has been breached. It follows, I think, that s 23(4) has also been infringed."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The right of a defendant held in custody to be cautioned and told of the right to remain silent is a fundamental protection extended to persons arrested or held in custody."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "multiple",
+    "quote": "In my view the rule 2 guideline has been breached. It follows, I think, that s 23(4) has also been infringed... I consider that the deployment of undercover police officers in the police cells in these circumstances is conduct designed to circumvent the right to silence.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "In my view the right breached is fundamental in nature, and the intrusion was a serious one. The right of a defendant held in custody to be cautioned and told of the right to remain silent is a fundamental protection extended to persons arrested or held in custody... Here, the intrusion was serious, particularly in the case of Mr Cummings, who had asserted his right to silence throughout police questioning of him. The methods adopted were designed to circumvent the right, and succeeded in doing so in relation to both men.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "neutral",
+      "quote": "I do not regard the impropriety as deliberate, reckless, or indicative of bad faith. It is evident that the decision to deploy undercover police officers in this manner was based upon the approach approved in Canada. That said, the strategy involved considerable risk given the different legal requirements which apply in this country.",
+      "note": "Court found impropriety was not deliberate, reckless or in bad faith, but also noted it involved considerable risk"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Plainly, the evidence is recorded and, therefore, reliable and is also of considerable importance, particularly in relation to the case against Mr Cummings.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The seriousness of the offence charged is self-evident... the evidence relates to charges of murder.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "It does not seem that there were other investigatory techniques available to the police which were not used. In this regard the techniques must be of a kind to obtain incriminating statements from the defendants. Interception devices may have been a possibility, but the use of such devices in relation to persons in custody would likely have been problematic.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There is no alternative remedy",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "danger... did not exist",
+      "note": "Court found this factor not applicable"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "urgency did not exist",
+      "note": "Court found this factor not applicable"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "serious and high",
+      "quote": "On the one hand the right breached and the intrusion were serious and the nature of the impropriety was also high in my estimation."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In determining whether exclusion is proportionate to the impropriety, account must be taken of the need for an effective and credible system of justice. Exclusion of the evidence may diminish the effectiveness of the system, but admitting the evidence would I think harm the credibility of the justice system."
+    },
+    "note": "Court explicitly balanced effectiveness against credibility and found credibility concerns outweighed effectiveness concerns"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Kumar [2013] NZHC 3487",
+        "case_name": "R v Kumar",
+        "neutral_citation": "[2013] NZHC 3487",
+        "court": "NZHC",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Barlow [1995] 14 CRNZ 9 (CA)",
+        "case_name": "R v Barlow",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Ahamat CA143/00, 19 June 2000",
+        "case_name": "R v Ahamat",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "R v Win HC Wellington CRI-2005-042-1575, 23 November 2006",
+        "case_name": "R v Win",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Cameron [2007] NZCA 564",
+        "case_name": "R v Cameron",
+        "neutral_citation": "[2007] NZCA 564",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Wilson HC Hamilton CRI-2011-419-10, 12 April 2011",
+        "case_name": "R v Wilson",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Hartley CA6/02, 9 May 2002",
+        "case_name": "R v Hartley",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Roper [2012] NZHC 1855",
+        "case_name": "R v Roper",
+        "neutral_citation": "[2012] NZHC 1855",
+        "court": "NZHC",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Hebert [1992] SCR 151",
+        "case_name": "R v Hebert",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Broyles [1991] 3 SCR 595",
+        "case_name": "R v Broyles",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1991
+      },
+      {
+        "verbatim": "R v Liew [1999] 3 RCS 227",
+        "case_name": "R v Liew",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Christou [1992] 1 QB 979 (CA)",
+        "case_name": "R v Christou",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Allen [2004] EWCA CRIM 2236",
+        "case_name": "R v Allen",
+        "neutral_citation": "[2004] EWCA CRIM 2236",
+        "court": "other_jurisdiction",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Swaffield & Pavic [1997] 192 CLR 159",
+        "case_name": "R v Swaffield & Pavic",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1997
+      },
+      {
+        "verbatim": "Tofilau v R [2007] 231 CLR 396 (HC)",
+        "case_name": "Tofilau v R",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court extensively reviewed Canadian, English and Australian authorities on scenario evidence and the elicitation test. Distinguished Kumar on the basis that different grounds of challenge were advanced. Followed the Canadian elicitation test from Hebert, Broyles and Liew but concluded that in the New Zealand context, with its specific statutory requirements (s 23(4) NZBORA and the Practice Note incorporating the Judges' Rules), the use of undercover officers to question defendants in custody circumvents the right to silence.",
+    "specific_reasoning": "Court accepted the Canadian elicitation test but found it must be adapted to the New Zealand context. The key distinction was that in New Zealand, unlike Canada, there is a specific requirement under the Practice Note (rule 2) that persons in custody must be cautioned before police officers may question them. The court held: 'I do not accept Mr McRae's argument directed to the wording of rule 2. The very purpose of the undercover officers' presence in the cells was to obtain further evidence. They were authorised to, and did, question both defendants. It is artificial to read down rule 2 in the manner suggested.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Scenario evidence - statements to undercover officers by Mr Cummings",
+        "admissible": false,
+        "reason": "Evidence improperly obtained through breach of s 23(4) NZBORA and Practice Note rule 2; exclusion proportionate to impropriety",
+        "quote": "In my view the fundamental nature of the right, and the seriousness and extent of the intrusion, dictate that exclusion is the proportionate response."
+      },
+      {
+        "evidence_category": "Scenario evidence - statements to undercover officers by Mr Geary-Smart",
+        "admissible": false,
+        "reason": "Evidence improperly obtained through breach of s 23(4) NZBORA and Practice Note rule 2; exclusion proportionate to impropriety",
+        "quote": "In my view the fundamental nature of the right, and the seriousness and extent of the intrusion, dictate that exclusion is the proportionate response."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This is only the second New Zealand case involving admissions made to undercover officers by defendants in custody. The court distinguished the Canadian approach by emphasizing New Zealand's specific statutory framework requiring cautions before questioning persons in custody. The court also applied the elicitation test and found the statements were actively elicited through methods akin to interrogation, involving subtle questioning, persistence, and use of two officers who covered the same ground multiple times.",
+    "reasoning_summary": "Court found evidence improperly obtained on two independent grounds: (1) breach of Practice Note rule 2 requiring caution before questioning persons in custody, which also breached s 23(4) NZBORA; and (2) statements were actively elicited in the functional equivalent of an interrogation. In the proportionality balancing, while acknowledging the high quality of evidence and seriousness of murder charges, the court found the fundamental nature of the right to silence and the serious intrusion upon it required exclusion to maintain the credibility of the justice system."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a comprehensive judgment with detailed analysis of both the impropriety finding and the proportionality balancing. The court's reasoning on both limbs is clearly articulated. The judgment is notable for its departure from the approach in Kumar and its emphasis on the New Zealand statutory context requiring adaptation of the Canadian elicitation test.",
+    "processed_date": "2026-07-30T13:40:18.757850",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.95,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:40:18.758891",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 2566,
+          "end_position": 2569,
+          "parsed_value": 2.0,
+          "context": "se factors is\nbest assessed in the context of the >>>two<<< principal grounds. If a finding that the scenario"
+        },
+        {
+          "text": "four",
+          "start_position": 3640,
+          "end_position": 3644,
+          "parsed_value": 4.0,
+          "context": " kicking and stomping.\n[6]\nThe Crown case is that >>>four<<< young men: Steven Boskell, Jacob Geary-Smart, and"
+        },
+        {
+          "text": "four",
+          "start_position": 3855,
+          "end_position": 3859,
+          "parsed_value": 4.0,
+          "context": "fliction in\nthe course of a joint enterprise. The >>>four<<< have been charged with murder. A fifth person, St"
+        },
+        {
+          "text": "five",
+          "start_position": 4062,
+          "end_position": 4066,
+          "parsed_value": 5.0,
+          "context": "\n[7]\nOn the morning of Wednesday 11 September the >>>five<<< defendants travelled in a Nissan Skyline car from"
+        },
+        {
+          "text": "two",
+          "start_position": 4618,
+          "end_position": 4621,
+          "parsed_value": 2.0,
+          "context": " or a La-Z-Boy chair. He went to the door and the >>>two<<<\nvisitors entered, while Ms Lawrence and the Geary"
+        },
+        {
+          "text": "five",
+          "start_position": 5746,
+          "end_position": 5750,
+          "parsed_value": 5.0,
+          "context": "alight and abandoned in an isolated location. The >>>five<<<\ndefendants set off to return to Oamaru, but at ab"
+        },
+        {
+          "text": "one",
+          "start_position": 8046,
+          "end_position": 8049,
+          "parsed_value": 1.0,
+          "context": " the defendant was in custody. There is,\nhowever, >>>one<<< case which is similar to this one. In R v Kumar 2"
+        },
+        {
+          "text": "one",
+          "start_position": 8080,
+          "end_position": 8083,
+          "parsed_value": 1.0,
+          "context": "re is,\nhowever, one case which is similar to this >>>one<<<. In R v Kumar 2 scenario evidence was held admiss"
+        },
+        {
+          "text": "two",
+          "start_position": 8872,
+          "end_position": 8875,
+          "parsed_value": 2.0,
+          "context": "both of the applicants.\nEvidence was given by the >>>two<<< officers who monitored the applicants while they "
+        },
+        {
+          "text": "five",
+          "start_position": 9685,
+          "end_position": 9689,
+          "parsed_value": 5.0,
+          "context": "r. This meant he was\nto be visually checked about >>>five<<< times every hour, and also monitored on a closed "
+        },
+        {
+          "text": "one",
+          "start_position": 10830,
+          "end_position": 10833,
+          "parsed_value": 1.0,
+          "context": "that the temperature in the police van during the\n>>>one<<< and a quarter hour journey to Dunedin was “freezi"
+        },
+        {
+          "text": "two",
+          "start_position": 11863,
+          "end_position": 11866,
+          "parsed_value": 2.0,
+          "context": "of the day cell. In total Mr Cummings spent\nabout >>>two<<< hours 40 minutes in the day cell with Doug and To"
+        },
+        {
+          "text": "two",
+          "start_position": 11958,
+          "end_position": 11961,
+          "parsed_value": 2.0,
+          "context": "g and Tom, sometimes both of them, but there were\n>>>two<<< periods of about 50 minutes when only one of the "
+        },
+        {
+          "text": "one",
+          "start_position": 12000,
+          "end_position": 12003,
+          "parsed_value": 1.0,
+          "context": "re were\ntwo periods of about 50 minutes when only >>>one<<< of the officers was present.\nPost-arrest events —"
+        },
+        {
+          "text": "two",
+          "start_position": 13786,
+          "end_position": 13789,
+          "parsed_value": 2.0,
+          "context": " until 8.25 am in the day room, a total period of >>>two<<< hours 25 minutes. For the most\npart both Doug and"
+        },
+        {
+          "text": "one",
+          "start_position": 13899,
+          "end_position": 13902,
+          "parsed_value": 1.0,
+          "context": "with Mr Geary-Smart, but for briefer periods only >>>one<<< of the officers\nwas present.\n[31]\nLike Mr Cumming"
+        },
+        {
+          "text": "eight",
+          "start_position": 14310,
+          "end_position": 14315,
+          "parsed_value": 8.0,
+          "context": "ings and Doug and\nTom on 15 September. There were >>>eight<<< topics identified where Mr Cummings made incrimin"
+        },
+        {
+          "text": "one",
+          "start_position": 15351,
+          "end_position": 15354,
+          "parsed_value": 1.0,
+          "context": "by Mr McFarlane were mentioned more than once. At >>>one<<< point he made these\ncomments: 5\n“I had a golf clu"
+        },
+        {
+          "text": "three",
+          "start_position": 19803,
+          "end_position": 19808,
+          "parsed_value": 3.0,
+          "context": "mber. His incriminating comments were confined to >>>three<<< topics,\nnamely motive, his entry into the house a"
+        },
+        {
+          "text": "one",
+          "start_position": 20755,
+          "end_position": 20758,
+          "parsed_value": 1.0,
+          "context": " let's get out of\nhere and then, went outside and >>>one<<< of them decided to take his car and then one of t"
+        },
+        {
+          "text": "one",
+          "start_position": 20800,
+          "end_position": 20803,
+          "parsed_value": 1.0,
+          "context": " and one of them decided to take his car and then >>>one<<< of them in\nthe back of my car jumped in that car "
+        },
+        {
+          "text": "two",
+          "start_position": 21085,
+          "end_position": 21088,
+          "parsed_value": 2.0,
+          "context": "\nThe case law\nThe issues\n[46]\nAs noted earlier 21 >>>two<<< main issues are raised by Mr Cummings and Mr Gear"
+        },
+        {
+          "text": "two",
+          "start_position": 23247,
+          "end_position": 23250,
+          "parsed_value": 2.0,
+          "context": " 22\n[50]\nMr Barlow was charged with the murder of >>>two<<< men, a father and his son. He had visited the vic"
+        },
+        {
+          "text": "one",
+          "start_position": 24007,
+          "end_position": 24010,
+          "parsed_value": 1.0,
+          "context": "al found most of the evidence was\nadmissible, but >>>one<<< conversation in which the informer went beyond th"
+        },
+        {
+          "text": "three",
+          "start_position": 24916,
+          "end_position": 24921,
+          "parsed_value": 3.0,
+          "context": "gent of the police. Richardson J aside, the other >>>three<<< judges accepted that the right to silence\ncontinu"
+        },
+        {
+          "text": "two",
+          "start_position": 25347,
+          "end_position": 25350,
+          "parsed_value": 2.0,
+          "context": "ception. In this regard, reliance was placed upon >>>two<<< decisions of the Supreme Court\nof Canada, to whic"
+        },
+        {
+          "text": "Three",
+          "start_position": 29216,
+          "end_position": 29221,
+          "parsed_value": 3.0,
+          "context": " bank\nrobbery, but the investigation had stalled. >>>Three<<< undercover officers were used to deceive Mr Wilso"
+        },
+        {
+          "text": "Three",
+          "start_position": 29774,
+          "end_position": 29779,
+          "parsed_value": 3.0,
+          "context": "on the reasoning in Ahamat, Cameron and Win.\n[61]\n>>>Three<<< post-arrest cases are referred to in submissions,"
+        },
+        {
+          "text": "one",
+          "start_position": 29844,
+          "end_position": 29847,
+          "parsed_value": 1.0,
+          "context": "ses are referred to in submissions, although only >>>one<<< involved use of the scenario\ntechnique. The first"
+        },
+        {
+          "text": "one",
+          "start_position": 30536,
+          "end_position": 30539,
+          "parsed_value": 1.0,
+          "context": " have been a relationship of trust in this case … >>>one<<< spouse or de facto\npartner has no assurance in la"
+        },
+        {
+          "text": "Two",
+          "start_position": 32274,
+          "end_position": 32277,
+          "parsed_value": 2.0,
+          "context": " on the pretext that his toilet required repairs. >>>Two<<< undercover officers were in\nthe day room, one of "
+        },
+        {
+          "text": "one",
+          "start_position": 32320,
+          "end_position": 32323,
+          "parsed_value": 1.0,
+          "context": "rs. Two undercover officers were in\nthe day room, >>>one<<< of them for almost one and a half hours. During t"
+        },
+        {
+          "text": "one",
+          "start_position": 32343,
+          "end_position": 32346,
+          "parsed_value": 1.0,
+          "context": "cers were in\nthe day room, one of them for almost >>>one<<< and a half hours. During this time Mr Kumar made "
+        },
+        {
+          "text": "three",
+          "start_position": 33929,
+          "end_position": 33934,
+          "parsed_value": 3.0,
+          "context": "ch.\nThe Canadian cases\n[66]\nBefore turning to the >>>three<<< influential Supreme Court decisions, it is inform"
+        },
+        {
+          "text": "six",
+          "start_position": 35948,
+          "end_position": 35951,
+          "parsed_value": 6.0,
+          "context": "red the leading judgment on behalf of herself and >>>six<<< of her colleagues. She began by analysing\ntwo com"
+        },
+        {
+          "text": "two",
+          "start_position": 35994,
+          "end_position": 35997,
+          "parsed_value": 2.0,
+          "context": "and six of her colleagues. She began by analysing\n>>>two<<< common law concepts which required that s 7 of th"
+        },
+        {
+          "text": "one",
+          "start_position": 37870,
+          "end_position": 37873,
+          "parsed_value": 1.0,
+          "context": " of undercover agents to observe a suspect on the >>>one<<<\nhand, and the use of undercover agents to activel"
+        },
+        {
+          "text": "two",
+          "start_position": 38835,
+          "end_position": 38838,
+          "parsed_value": 2.0,
+          "context": "scenario evidence, as can be seen by reference to\n>>>two<<< subsequent cases.\n[72]\nThe first is R v Broyles. "
+        },
+        {
+          "text": "Two",
+          "start_position": 39443,
+          "end_position": 39446,
+          "parsed_value": 2.0,
+          "context": " of elicitation more\nprecisely was identified. 45 >>>Two<<< distinct inquiries were required. The first was w"
+        },
+        {
+          "text": "one",
+          "start_position": 40180,
+          "end_position": 40183,
+          "parsed_value": 1.0,
+          "context": "ort and precise meaning of elicitation but rather >>>one<<< should look\nto a series of factors to decide the "
+        },
+        {
+          "text": "two",
+          "start_position": 40672,
+          "end_position": 40675,
+          "parsed_value": 2.0,
+          "context": "2612113\n © Thomson Reuters.\n14\nthese factors into >>>two<<< groups. This list of factors is not exhaustive, n"
+        },
+        {
+          "text": "one",
+          "start_position": 40751,
+          "end_position": 40754,
+          "parsed_value": 1.0,
+          "context": "ors is not exhaustive, nor will the answer to any\n>>>one<<< question necessarily be dispositive.\nThe first se"
+        },
+        {
+          "text": "one",
+          "start_position": 42853,
+          "end_position": 42856,
+          "parsed_value": 1.0,
+          "context": " a result that\nthe Supreme Court upheld, although >>>one<<< Judge dissented.\n[77]\nIn concluding that the evid"
+        },
+        {
+          "text": "Two",
+          "start_position": 44171,
+          "end_position": 44174,
+          "parsed_value": 2.0,
+          "context": "2014)\n2014 WL 2612113\n © Thomson Reuters.\n15\n[79]\n>>>Two<<< decisions were cited in argument. The first was R"
+        },
+        {
+          "text": "three",
+          "start_position": 44302,
+          "end_position": 44307,
+          "parsed_value": 3.0,
+          "context": "onducted an\nundercover operation in London over a >>>three<<< month period. A jewellery shop was set up, staffe"
+        },
+        {
+          "text": "two",
+          "start_position": 44362,
+          "end_position": 44365,
+          "parsed_value": 2.0,
+          "context": "h period. A jewellery shop was set up, staffed by\n>>>two<<< undercover officers. The shop developed a shady r"
+        },
+        {
+          "text": "two",
+          "start_position": 47142,
+          "end_position": 47145,
+          "parsed_value": 2.0,
+          "context": "ropean Court of Human\nRights, which found that in >>>two<<< respects the evidence used to convict him was adm"
+        },
+        {
+          "text": "two",
+          "start_position": 48654,
+          "end_position": 48657,
+          "parsed_value": 2.0,
+          "context": " R v Swaffield & Pavic, 55 a case which concerned >>>two<<< appeals to the High\nCourt of Australia. Mr Swaffi"
+        },
+        {
+          "text": "four",
+          "start_position": 52092,
+          "end_position": 52096,
+          "parsed_value": 4.0,
+          "context": "ase cited in argument was Tofilau v R. 56 In fact >>>four<<< cases were the subject of separate\nappeals to the"
+        },
+        {
+          "text": "one",
+          "start_position": 52864,
+          "end_position": 52867,
+          "parsed_value": 1.0,
+          "context": "nds that the admissions were not voluntary\nand in >>>one<<< case on the basis that the discretion to exclude "
+        },
+        {
+          "text": "four",
+          "start_position": 53042,
+          "end_position": 53046,
+          "parsed_value": 4.0,
+          "context": "he admissibility of the evidence derived from the >>>four<<< suspects. They accepted that,\nalthough a deceptio"
+        },
+        {
+          "text": "Three",
+          "start_position": 53864,
+          "end_position": 53869,
+          "parsed_value": 3.0,
+          "context": "f police investigators.”\nThe legal considerations\n>>>Three<<< issues\n[91]\nThe above review of the cases has pro"
+        },
+        {
+          "text": "three",
+          "start_position": 53968,
+          "end_position": 53973,
+          "parsed_value": 3.0,
+          "context": "ompted concerns which can best be discussed under >>>three<<< headings.\nThe issues concern the application of t"
+        },
+        {
+          "text": "two",
+          "start_position": 54198,
+          "end_position": 54201,
+          "parsed_value": 2.0,
+          "context": "it the New Zealand context.\n[92]\nThe first of the >>>two<<< inquiries required in terms of the Canadian appro"
+        },
+        {
+          "text": "two",
+          "start_position": 54383,
+          "end_position": 54386,
+          "parsed_value": 2.0,
+          "context": "ts of the state. The second inquiry seems to have >>>two<<<\nelements; whether the incriminating statements we"
+        },
+        {
+          "text": "one",
+          "start_position": 54939,
+          "end_position": 54942,
+          "parsed_value": 1.0,
+          "context": "ferences between a formal police interview on the >>>one<<< hand, and a\nsupposed cellmate discussion on the o"
+        },
+        {
+          "text": "one",
+          "start_position": 55275,
+          "end_position": 55278,
+          "parsed_value": 1.0,
+          "context": "t of the deception in relation to the identity\nof >>>one<<< of the parties and the concealment of the true pu"
+        },
+        {
+          "text": "four",
+          "start_position": 56745,
+          "end_position": 56749,
+          "parsed_value": 4.0,
+          "context": "of a supposed criminal group (see [59]).\n[96]\nThe >>>four<<< cases considered by the High Court of Australia i"
+        },
+        {
+          "text": "two",
+          "start_position": 57140,
+          "end_position": 57143,
+          "parsed_value": 2.0,
+          "context": "se.\n[97]\nThere are marked differences between the >>>two<<< types of scenario. The gang boss scenario involve"
+        },
+        {
+          "text": "one",
+          "start_position": 57667,
+          "end_position": 57670,
+          "parsed_value": 1.0,
+          "context": "extent of the officer's actions. The situation is >>>one<<< where use of the elicitation test is likely to be"
+        },
+        {
+          "text": "two",
+          "start_position": 65556,
+          "end_position": 65559,
+          "parsed_value": 2.0,
+          "context": "stigation and the direct evidence implicating the >>>two<<<\ndefendants was not strong. However, the decision "
+        },
+        {
+          "text": "two",
+          "start_position": 67126,
+          "end_position": 67129,
+          "parsed_value": 2.0,
+          "context": "025 (2014)\n2014 WL 2612113\n © Thomson Reuters.\n22\n>>>two<<< cases undercover police officers were involved, b"
+        },
+        {
+          "text": "two",
+          "start_position": 67278,
+          "end_position": 67281,
+          "parsed_value": 2.0,
+          "context": "the Australian High Court judgments.\n[113]\nIn the >>>two<<< English cases cited by counsel, Christou and Alle"
+        },
+        {
+          "text": "two",
+          "start_position": 73413,
+          "end_position": 73416,
+          "parsed_value": 2.0,
+          "context": "Boskell, but that “they just got\nme” and “there's >>>two<<< more for them to find”. 60 Doug asked, “So have t"
+        },
+        {
+          "text": "one",
+          "start_position": 74582,
+          "end_position": 74585,
+          "parsed_value": 1.0,
+          "context": "ngs revealed some details the process became\nmore >>>one<<< of elucidation and clarification.\n[128]\nAs in a f"
+        },
+        {
+          "text": "two",
+          "start_position": 75565,
+          "end_position": 75568,
+          "parsed_value": 2.0,
+          "context": "istence achieved. This was assisted by the use\nof >>>two<<< officers, as Doug put Tom in the picture followin"
+        },
+        {
+          "text": "two",
+          "start_position": 76897,
+          "end_position": 76900,
+          "parsed_value": 2.0,
+          "context": "made by Mr Cummings\nwere actively elicited by the >>>two<<< undercover officers. I have considered, but find "
+        },
+        {
+          "text": "one",
+          "start_position": 77989,
+          "end_position": 77992,
+          "parsed_value": 1.0,
+          "context": "cle contained\nsimilar information to the previous >>>one<<<, but also referred to Mr Cummings' arrest on Satu"
+        },
+        {
+          "text": "two",
+          "start_position": 79799,
+          "end_position": 79802,
+          "parsed_value": 2.0,
+          "context": "the conversation was controlled\nand guided by the >>>two<<< undercover officers. Direct questions were also u"
+        },
+        {
+          "text": "one",
+          "start_position": 82156,
+          "end_position": 82159,
+          "parsed_value": 1.0,
+          "context": "mental in nature, and the intrusion was a serious >>>one<<<. The right\nof a defendant held in custody to be c"
+        },
+        {
+          "text": "three",
+          "start_position": 84193,
+          "end_position": 84198,
+          "parsed_value": 3.0,
+          "context": "uld likely have been problematic.\n[145]\nThe final >>>three<<< statutory matters, the existence of alternative r"
+        },
+        {
+          "text": "one",
+          "start_position": 84479,
+          "end_position": 84482,
+          "parsed_value": 1.0,
+          "context": "nd urgency did not exist.\nConclusion\n[146]\nOn the >>>one<<< hand the right breached and the intrusion were se"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

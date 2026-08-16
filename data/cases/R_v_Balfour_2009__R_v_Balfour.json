@@ -1,0 +1,739 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Balfour",
+    "year": 2009,
+    "citation": "DC Palmerston North CRI-2007-010-136, 15 December 2009",
+    "court": "NZDC",
+    "court_location": "Palmerston North",
+    "judge_name": "Judge A D Garland",
+    "counsel_prosecution": "A Hall and P Murray",
+    "counsel_defence": "E J Forster for David Balfour; J Turnbull for Daryl Balfour"
+  },
+  "charges_context": {
+    "nature_of_charges": "Animal welfare offences - failing to comply with obligations in relation to physical, health and behavioural needs of animals and ill-treating animals",
+    "offence_categories": [
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility hearing pursuant to s 344A Crimes Act 1961"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence of animals and their living conditions, video footage, and oral testimony from inspectors obtained during search warrant execution",
+    "evidence_categories": [
+      "surveillance_video",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "As the search was unlawful, it was also unreasonable... Even if I had found that the search warrant had lawfully issued in this case, I would nevertheless have reached the conclusion that the search was unreasonable."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The search was both unlawful and unreasonable, breaching s 21 NZBORA due to invalid warrant and presence of TVNZ cameraman"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I conclude that the SPCA breached s 131 and 133(c) of the AWA. As a result of the illegality and the presence of the cameraman, it was also an unreasonable search under s 21 of the New Zealand Bill of Rights Act. Accordingly, I find on the balance of probabilities, that the evidence obtained as a result of the search, was improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "In this case, overall, the magnitude of the breach and the important privacy interest means that the scales are tipped towards excluding the evidence under s 30(3)(a).",
+      "note": "Court distinguished between dwelling (high privacy expectation, serious intrusion) and farm/other buildings (lesser privacy expectation)"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "In my view, the search warrant application was sloppy and careless. I am not persuaded that there was any bad faith but the SPCA could have and should have tried harder to ensure they had the entire picture in front of the judicial officer. Further, by arranging and allowing the TVNZ cameraman on the property, the SPCA aggravated the nature of the impropriety... Overall, the nature of the impropriety tips the scales towards excluding the evidence.",
+      "note": "Court found no bad faith but carelessness and sloppiness, aggravated by TVNZ cameraman presence"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence is crucial for the prosecution. Without the evidence from the search, there is no case against the defendants. This means the nature and the quality of the evidence climbs to a higher level of importance due to its centrality to the prosecution's case. This factor tips the scales towards admitting the evidence.",
+      "note": "Evidence showed prima facie case and was central to prosecution"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Overall, despite the protective aspect to it, the charges are not particularly serious. This means that this factor tips the scales towards excluding the evidence.",
+      "note": "Maximum penalty 6 months imprisonment or $25,000 fine - below Williams threshold but court noted public policy considerations"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "As noted previously (at [215]-[216]), the SPCA had the right to enter the property (aside from a dwelling) at any time to investigate claims of animals being in pain or distress. Instead of using that power, the SPCA applied for a warrant. This is understandable, given the information from the Police regarding animals in the dwelling. This means that this is a neutral factor.",
+      "note": "Section 127 AWA provided alternative power for non-dwelling areas"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There are no other alternative remedies that would provide adequate redress to the defendants.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no physical danger to police or others that necessitated the impropriety. The term 'and others' in the wording of s 30(3)(g) cannot be meant to include animals that may be in danger, only other people.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no urgency required in obtaining the improperly obtained evidence. This is best shown by the fact that the SPCA waited for five and a half months before actually applying for the warrant.",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Very serious breach regarding dwelling, less serious regarding farm and other buildings due to alternative lawful power",
+      "quote": "In my judgment, exclusion of some, but not all, of the evidence in this case would be proportionate to the impropriety... The evidence obtained in the search of the dwelling is the result of a very serious breach of the AWA and s 21 of the NZBORA."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "It is my conclusion that the proportionate response to the errors in searching the dwelling in this case, is to hold the evidence obtained as a result of that search, inadmissible. I consider the seriousness of the breach requires such an order, and in doing so I take into account the need for an effective and credible system of justice.",
+      "note": "Court applied this consideration to support exclusion of dwelling evidence"
+    },
+    "note": "Court made nuanced ruling: excluded evidence from dwelling and all TVNZ footage, but admitted remaining evidence from farm/other buildings"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v HVT [2008] NZCA 99",
+        "case_name": "R v HVT",
+        "neutral_citation": "[2008] NZCA 99",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Ransfield v The Radio Network Ltd [2005] 1 NZLR 233",
+        "case_name": "Ransfield v The Radio Network Ltd",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2005
+      },
+      {
+        "verbatim": "Wilson v Layne 119 S.Ct 1692 (1999)",
+        "case_name": "Wilson v Layne",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Burns (Darryl) [2002] 1 NZLR 204",
+        "case_name": "R v Burns",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Campbell v Police (HC Rotorua CRI-2006-463-87 7/6/07 Asher J)",
+        "case_name": "Campbell v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Solicitor-General v Delbridge [2009] NZCA 301",
+        "case_name": "Solicitor-General v Delbridge",
+        "neutral_citation": "[2009] NZCA 301",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Yee [2007] NZCA 580",
+        "case_name": "R v Yee",
+        "neutral_citation": "[2007] NZCA 580",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Climie [2007] NZCA 490",
+        "case_name": "R v Climie",
+        "neutral_citation": "[2007] NZCA 490",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied Williams extensively for search warrant validity principles and s 30 balancing test. Applied Ransfield test for whether SPCA was subject to NZBORA. Drew on US and Canadian jurisprudence regarding media presence during searches. Applied Yee to interpret seriousness of offence beyond imprisonment threshold.",
+    "specific_reasoning": "Court found warrant invalid applying Williams principles on delay and hearsay. Distinguished privacy expectations in dwelling vs farm buildings. Applied US cases (Wilson v Layne, Hanlon v Berger) and Canadian cases (R v Derksen, R v West) to find TVNZ cameraman presence unlawful and unreasonable."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from search of dwelling",
+        "admissible": false,
+        "reason": "Very serious breach of AWA and s 21 NZBORA; important privacy right; serious intrusion; charges not particularly serious; no urgency",
+        "quote": "I rule that the evidence obtained as a result of the search of the defendants' dwelling is inadmissible."
+      },
+      {
+        "evidence_category": "TVNZ cameraman evidence and all film footage",
+        "admissible": false,
+        "reason": "Unlawful presence under s 133(c) AWA; unreasonable search; presence served illegitimate publicity purpose",
+        "quote": "I rule that the evidence of the TVNZ cameraman, Terry Williams, including all film footage taken by him, is inadmissible."
+      },
+      {
+        "evidence_category": "Evidence from search of farm and other buildings (excluding dwelling)",
+        "admissible": true,
+        "reason": "Could have been obtained lawfully under s 127 AWA; lesser privacy expectation; exclusion would be disproportionate",
+        "quote": "I rule that the remaining evidence obtained as a result of the search of the farm and other buildings, is admissible."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "First, this is an Animal Welfare Act prosecution by SPCA, not a criminal prosecution by Police. Second, court had to determine whether SPCA was subject to NZBORA (found yes under s 3(b)). Third, court made nuanced ruling distinguishing evidence from dwelling vs farm/other buildings based on alternative lawful powers. Fourth, extensive analysis of media 'ride-along' issue drawing on US and Canadian jurisprudence. Fifth, court found warrant invalid primarily due to unreasonable 5-month delay between information and application, not just form deficiencies.",
+    "reasoning_summary": "Court found search warrant invalid due to unreasonable delay making information stale, and presence of TVNZ cameraman unlawful under s 133(c) AWA. Search was unreasonable breach of s 21 NZBORA. In balancing under s 30, court distinguished between dwelling (high privacy, serious breach, exclusion proportionate) and farm/other buildings (lower privacy, alternative lawful power available, exclusion disproportionate). All TVNZ footage excluded as unlawful regardless of location. Court emphasized seriousness of breach, lack of urgency, and non-serious nature of charges in excluding dwelling evidence, but admitted farm/building evidence as it could have been lawfully obtained under s 127 AWA."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a comprehensive and well-reasoned judgment with clear findings on each s 30 factor. The court's nuanced approach to admissibility - excluding some evidence but admitting other evidence - is clearly explained and well-supported. The extensive discussion of international jurisprudence on media ride-alongs is notable.",
+    "processed_date": "2026-07-30T11:26:48.613799",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.98,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'DC Palmerston North CRI-2007-010-136, 15 December 2009'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:26:48.614650",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 1464,
+          "end_position": 1468,
+          "parsed_value": 4.0,
+          "context": "our and his wife, Daryl Kirsty Reid Balfour, face >>>four<<< indictably-laid\ncharges of:\na)\nFailing to comply "
+        },
+        {
+          "text": "Ten",
+          "start_position": 2722,
+          "end_position": 2725,
+          "parsed_value": 10.0,
+          "context": "hearing was conducted between 2 and 10 June 2009. >>>Ten<<< witnesses were called by the Crown.\nThirteen witn"
+        },
+        {
+          "text": "Thirteen",
+          "start_position": 2762,
+          "end_position": 2770,
+          "parsed_value": 13.0,
+          "context": "une 2009. Ten witnesses were called by the Crown.\n>>>Thirteen<<< witnesses were called by the Defence. At the conc"
+        },
+        {
+          "text": "one",
+          "start_position": 3708,
+          "end_position": 3711,
+          "parsed_value": 1.0,
+          "context": "was not included in the application,\nany error is >>>one<<< of form rather than substance and would not have "
+        },
+        {
+          "text": "four",
+          "start_position": 6125,
+          "end_position": 6129,
+          "parsed_value": 4.0,
+          "context": "irit of the AWA;\nd)\nThe search was conducted over >>>four<<< days and was not authorised by the warrant;\ne)\nLe"
+        },
+        {
+          "text": "two",
+          "start_position": 6698,
+          "end_position": 6701,
+          "parsed_value": 2.0,
+          "context": "ate to the impropriety.\nThe Issues\n[12]\nThere are >>>two<<< principal issues that I must decide:\n12.1\nWas the"
+        },
+        {
+          "text": "one",
+          "start_position": 10314,
+          "end_position": 10317,
+          "parsed_value": 1.0,
+          "context": "ction, power, or duty being exercised\nis a public >>>one<<< for the purposes of s 3(b).\n(e)\nA person or body "
+        },
+        {
+          "text": "seven",
+          "start_position": 19410,
+          "end_position": 19415,
+          "parsed_value": 7.0,
+          "context": "nt under s 131 of\nthe AWA. The defendants rely on >>>seven<<< grounds:\na)\nDelay between the receipt of the info"
+        },
+        {
+          "text": "one",
+          "start_position": 19912,
+          "end_position": 19915,
+          "parsed_value": 1.0,
+          "context": " search warrant\n[31]\nI shall deal with each claim >>>one<<<-by-one. However, the headings do “mix in” with ea"
+        },
+        {
+          "text": "one",
+          "start_position": 19919,
+          "end_position": 19922,
+          "parsed_value": 1.0,
+          "context": " warrant\n[31]\nI shall deal with each claim one-by->>>one<<<. However, the headings do “mix in” with each othe"
+        },
+        {
+          "text": "five",
+          "start_position": 20099,
+          "end_position": 20103,
+          "parsed_value": 5.0,
+          "context": "ue of the warrant:\n[32]\nThere was approximately a >>>five<<<-month delay between the police visiting the prope"
+        },
+        {
+          "text": "one",
+          "start_position": 20955,
+          "end_position": 20958,
+          "parsed_value": 1.0,
+          "context": "it was based on a pattern of events rather\nthan a >>>one<<<-off incident, it was less likely that the informa"
+        },
+        {
+          "text": "five",
+          "start_position": 23645,
+          "end_position": 23649,
+          "parsed_value": 5.0,
+          "context": "dants could do so similarly in the future.\n[41]\nA >>>five<<< month delay means that that the information was “"
+        },
+        {
+          "text": "five",
+          "start_position": 25553,
+          "end_position": 25557,
+          "parsed_value": 5.0,
+          "context": "iew, based on the circumstances and the evidence, >>>five<<< months delay is unreasonable. This is\nfurther agg"
+        },
+        {
+          "text": "one",
+          "start_position": 27969,
+          "end_position": 27972,
+          "parsed_value": 1.0,
+          "context": "sed the issue of informant reliability\nis\n“ … but >>>one<<< factor in the broader inquiry whether sufficient "
+        },
+        {
+          "text": "nine",
+          "start_position": 34157,
+          "end_position": 34161,
+          "parsed_value": 9.0,
+          "context": "nts'\nproperty. It was presented as exhibit number >>>nine<<< to this Court. It would have been preferable for "
+        },
+        {
+          "text": "six",
+          "start_position": 39267,
+          "end_position": 39270,
+          "parsed_value": 6.0,
+          "context": "d of the complaints that were made over the\nnext ‘>>>six<<< months’ came from members of the public. Some of "
+        },
+        {
+          "text": "one",
+          "start_position": 39864,
+          "end_position": 39867,
+          "parsed_value": 1.0,
+          "context": " more than\nmere suspicion, rumour or gossip.\nWhen >>>one<<< looks at the affidavit, the only outside actors t"
+        },
+        {
+          "text": "One",
+          "start_position": 40027,
+          "end_position": 40030,
+          "parsed_value": 1.0,
+          "context": "ts) are Local Animal Control, the Police and MAF. >>>One<<<\ncould infer from reading the application that the"
+        },
+        {
+          "text": "six",
+          "start_position": 40124,
+          "end_position": 40127,
+          "parsed_value": 6.0,
+          "context": "at the complaints made to the SPCA over\nthe ‘next >>>six<<< months’ came from MAF, Local Animal Control or th"
+        },
+        {
+          "text": "six",
+          "start_position": 40580,
+          "end_position": 40583,
+          "parsed_value": 6.0,
+          "context": "s that even if the complaints made over the ‘next >>>six<<< months’ were\nnot identified as coming from the pu"
+        },
+        {
+          "text": "five",
+          "start_position": 45060,
+          "end_position": 45064,
+          "parsed_value": 5.0,
+          "context": " applicant was\nsuggesting, was still in existence >>>five<<< months after the last information was received.\n["
+        },
+        {
+          "text": "one",
+          "start_position": 50462,
+          "end_position": 50465,
+          "parsed_value": 1.0,
+          "context": "thorise any constable at any time or times within >>>one<<< month from the date thereof to enter\nand search t"
+        },
+        {
+          "text": "one",
+          "start_position": 57790,
+          "end_position": 57793,
+          "parsed_value": 1.0,
+          "context": "one invaded their home. This search stands out as >>>one<<< that at all times\nwas intended to serve a major p"
+        },
+        {
+          "text": "Six",
+          "start_position": 60045,
+          "end_position": 60048,
+          "parsed_value": 6.0,
+          "context": "formation obtained from a confidential informant. >>>Six<<< agents went\nto the plaintiffs' residence without "
+        },
+        {
+          "text": "one",
+          "start_position": 60156,
+          "end_position": 60159,
+          "parsed_value": 1.0,
+          "context": "ant, banged on the door, pushed their way\nin when >>>one<<< of the plaintiffs answered, and began searching t"
+        },
+        {
+          "text": "three",
+          "start_position": 60293,
+          "end_position": 60298,
+          "parsed_value": 3.0,
+          "context": "h the warrant several hours later, accompanied by >>>three<<< other Secret Service\nagents, and three members of"
+        },
+        {
+          "text": "three",
+          "start_position": 60332,
+          "end_position": 60337,
+          "parsed_value": 3.0,
+          "context": "mpanied by three other Secret Service\nagents, and >>>three<<< members of a CBS television crew. The television "
+        },
+        {
+          "text": "one",
+          "start_position": 60477,
+          "end_position": 60480,
+          "parsed_value": 1.0,
+          "context": "ey taped the search of the plaintiffs' home. When >>>one<<< of the\nplaintiffs complained about the videotapin"
+        },
+        {
+          "text": "two",
+          "start_position": 61858,
+          "end_position": 61861,
+          "parsed_value": 2.0,
+          "context": "police had been approached some\nmonths earlier by >>>two<<< television stations asking to accompany the polic"
+        },
+        {
+          "text": "two",
+          "start_position": 68312,
+          "end_position": 68315,
+          "parsed_value": 2.0,
+          "context": "oyd was telling the truth when he said there were >>>two<<< purposes to filming. Does the\nillegitimate purpos"
+        },
+        {
+          "text": "One",
+          "start_position": 69445,
+          "end_position": 69448,
+          "parsed_value": 1.0,
+          "context": "). It was not produced in evidence as an exhibit. >>>One<<<\nis unable to predict with absolute certainty whet"
+        },
+        {
+          "text": "two",
+          "start_position": 74288,
+          "end_position": 74291,
+          "parsed_value": 2.0,
+          "context": "ns.\n[129]\nOn the first day of the search warrant, >>>two<<< kittens were destroyed by the accused's veterinar"
+        },
+        {
+          "text": "seven",
+          "start_position": 79043,
+          "end_position": 79048,
+          "parsed_value": 7.0,
+          "context": "s put to him, (see p 334 of the transcript),\nthat >>>seven<<< SPCA officers arrived, along with two police offi"
+        },
+        {
+          "text": "two",
+          "start_position": 79083,
+          "end_position": 79086,
+          "parsed_value": 2.0,
+          "context": "pt),\nthat seven SPCA officers arrived, along with >>>two<<< police officers, and then more SPCA\npersonnel arr"
+        },
+        {
+          "text": "two",
+          "start_position": 79147,
+          "end_position": 79150,
+          "parsed_value": 2.0,
+          "context": "icers, and then more SPCA\npersonnel arrived about >>>two<<< and a half hours later. Balfour disagreed. He cla"
+        },
+        {
+          "text": "six",
+          "start_position": 79364,
+          "end_position": 79367,
+          "parsed_value": 6.0,
+          "context": "hin 15 — 20 minutes.\n•\nMr Balfour maintained that >>>six<<< people were in his house and another six to nine "
+        },
+        {
+          "text": "six",
+          "start_position": 79405,
+          "end_position": 79408,
+          "parsed_value": 6.0,
+          "context": "ned that six people were in his house and another >>>six<<< to nine people\nwere running around his property.\n"
+        },
+        {
+          "text": "nine",
+          "start_position": 79412,
+          "end_position": 79416,
+          "parsed_value": 9.0,
+          "context": "t six people were in his house and another six to >>>nine<<< people\nwere running around his property.\n•\nMr Bal"
+        },
+        {
+          "text": "one",
+          "start_position": 80021,
+          "end_position": 80024,
+          "parsed_value": 1.0,
+          "context": "-340 of the transcript).\n•\nMr Balfour said he saw >>>one<<< person with a stick in her hand near the dog runs"
+        },
+        {
+          "text": "one",
+          "start_position": 81952,
+          "end_position": 81955,
+          "parsed_value": 1.0,
+          "context": "ad no hesitation in yelling across the paddock\nto >>>one<<< another to come and have a look at this etc.\n•\nWh"
+        },
+        {
+          "text": "three",
+          "start_position": 85292,
+          "end_position": 85297,
+          "parsed_value": 3.0,
+          "context": "made arrangements to feed and water\nthe cats, the >>>three<<< of them did it.\n•\nShe said it was a very stressfu"
+        },
+        {
+          "text": "five",
+          "start_position": 90928,
+          "end_position": 90932,
+          "parsed_value": 5.0,
+          "context": "property”.\n•\nPara 10\nHe said there were closer to >>>five<<< people doing it (not nine or 10 — as\nsuggested by"
+        },
+        {
+          "text": "nine",
+          "start_position": 90954,
+          "end_position": 90958,
+          "parsed_value": 9.0,
+          "context": "id there were closer to five people doing it (not >>>nine<<< or 10 — as\nsuggested by his wife). He said he cou"
+        },
+        {
+          "text": "one",
+          "start_position": 92194,
+          "end_position": 92197,
+          "parsed_value": 1.0,
+          "context": "who saw and heard no such things in the period of >>>one<<< hour after the search\ncommenced).\n[155]\nMr Robins"
+        },
+        {
+          "text": "One",
+          "start_position": 93452,
+          "end_position": 93455,
+          "parsed_value": 1.0,
+          "context": "ing at the Woodville Police Station except for TV\n>>>One<<< cameraman, Terry Williams, who Mr Boyd said was u"
+        },
+        {
+          "text": "One",
+          "start_position": 93726,
+          "end_position": 93729,
+          "parsed_value": 1.0,
+          "context": "ry\nonto the Balfour property. He permitted the TV >>>One<<< cameraman, Mr Williams, to enter\nthe property as "
+        },
+        {
+          "text": "one",
+          "start_position": 96989,
+          "end_position": 96992,
+          "parsed_value": 1.0,
+          "context": "h warrant and that the welfare of the animals was >>>one<<< of the\nprimary reasons for the warrant. He didn't"
+        },
+        {
+          "text": "six",
+          "start_position": 98094,
+          "end_position": 98097,
+          "parsed_value": 6.0,
+          "context": "erred\nto, for care.\n[161]\nHe said there were only >>>six<<< SPCA officers and two police officers on the prop"
+        },
+        {
+          "text": "two",
+          "start_position": 98116,
+          "end_position": 98119,
+          "parsed_value": 2.0,
+          "context": "61]\nHe said there were only six SPCA officers and >>>two<<< police officers on the property in the early stag"
+        },
+        {
+          "text": "five",
+          "start_position": 99243,
+          "end_position": 99247,
+          "parsed_value": 5.0,
+          "context": "ucted with Mr Balfour. He undertook approximately\n>>>five<<< hours of filming. An edited 20-minute compilation"
+        },
+        {
+          "text": "one",
+          "start_position": 99945,
+          "end_position": 99948,
+          "parsed_value": 1.0,
+          "context": " times in the video footage shown. The impression >>>one<<< got from the edited video\nfootage was of a search"
+        },
+        {
+          "text": "two",
+          "start_position": 101644,
+          "end_position": 101647,
+          "parsed_value": 2.0,
+          "context": "l to overflowing in shed closest to homestead and >>>two<<< dead animals.\n[178]\nHe also described the subsequ"
+        },
+        {
+          "text": "one",
+          "start_position": 103299,
+          "end_position": 103302,
+          "parsed_value": 1.0,
+          "context": " knocked the box of frozen food over the floor in >>>one<<< area.\nf)\nBenjamin Stephen Lakomy (Animal Welfare "
+        },
+        {
+          "text": "two",
+          "start_position": 103719,
+          "end_position": 103722,
+          "parsed_value": 2.0,
+          "context": ", lack of water and the\npresence of the bodies of >>>two<<< deceased animals.\n[193]\nHe gave evidence of meeti"
+        },
+        {
+          "text": "one",
+          "start_position": 106950,
+          "end_position": 106953,
+          "parsed_value": 1.0,
+          "context": "essed me as a very credible\nand reliable witness, >>>one<<< who had no special interest in the proceeding eit"
+        },
+        {
+          "text": "one",
+          "start_position": 107274,
+          "end_position": 107277,
+          "parsed_value": 1.0,
+          "context": "er. He was\nonly at the property for approximately >>>one<<< hour on 5 March 2007. However, it was during that"
+        },
+        {
+          "text": "one",
+          "start_position": 109701,
+          "end_position": 109704,
+          "parsed_value": 1.0,
+          "context": "\nwhere the nature of the privacy interest will be >>>one<<< of the important factors influencing how\nseriousl"
+        },
+        {
+          "text": "one",
+          "start_position": 110894,
+          "end_position": 110897,
+          "parsed_value": 1.0,
+          "context": "\nreasonable, a baseless search must be worse than >>>one<<< where there were in fact sufficient grounds\nto ju"
+        },
+        {
+          "text": "one",
+          "start_position": 112522,
+          "end_position": 112525,
+          "parsed_value": 1.0,
+          "context": "as drawers and cupboards (particularly ones where >>>one<<< would expect to\nfind private correspondence or in"
+        },
+        {
+          "text": "one",
+          "start_position": 113673,
+          "end_position": 113676,
+          "parsed_value": 1.0,
+          "context": "ing the bedrooms. It was not a targeted search\nof >>>one<<< single room or one particular piece of furniture "
+        },
+        {
+          "text": "one",
+          "start_position": 113692,
+          "end_position": 113695,
+          "parsed_value": 1.0,
+          "context": "t was not a targeted search\nof one single room or >>>one<<< particular piece of furniture (see R v Climie [20"
+        },
+        {
+          "text": "one",
+          "start_position": 117235,
+          "end_position": 117238,
+          "parsed_value": 1.0,
+          "context": "e the breach\nis substantive and where the code is >>>one<<< in which Parliament has carefully, and in detail,"
+        },
+        {
+          "text": "one",
+          "start_position": 123580,
+          "end_position": 123583,
+          "parsed_value": 1.0,
+          "context": "the Court outlined that a serious offence will be >>>one<<< with a starting point of more\nthan four years imp"
+        },
+        {
+          "text": "four",
+          "start_position": 123619,
+          "end_position": 123623,
+          "parsed_value": 4.0,
+          "context": "ce will be one with a starting point of more\nthan >>>four<<< years imprisonment. However, this was qualified i"
+        },
+        {
+          "text": "four",
+          "start_position": 124320,
+          "end_position": 124324,
+          "parsed_value": 4.0,
+          "context": "hat\nhas frequently been commented upon. While the >>>four<<<-year period mentioned in Williams is a\nuseful gui"
+        },
+        {
+          "text": "six",
+          "start_position": 124669,
+          "end_position": 124672,
+          "parsed_value": 6.0,
+          "context": "nder s 12 of the AWA is a term of imprisonment of >>>six<<< months or a\nfine of $25,000 against each individu"
+        },
+        {
+          "text": "four",
+          "start_position": 124789,
+          "end_position": 124793,
+          "parsed_value": 4.0,
+          "context": "WA). Clearly this does not reach the threshold of\n>>>four<<< years imprisonment as outlined in Williams. Nor i"
+        },
+        {
+          "text": "six",
+          "start_position": 125667,
+          "end_position": 125670,
+          "parsed_value": 6.0,
+          "context": "only prescribes a\nmaximum term of imprisonment of >>>six<<< months.\n[233]\nOverall, despite the protective asp"
+        },
+        {
+          "text": "five",
+          "start_position": 127348,
+          "end_position": 127352,
+          "parsed_value": 5.0,
+          "context": "s best shown by\nthe fact that the SPCA waited for >>>five<<< and a half months before actually applying for th"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

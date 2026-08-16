@@ -1,0 +1,424 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Reynolds",
+    "year": 2017,
+    "citation": "[2017] NZCA 611",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Winkelmann J, Wylie J, Whata J",
+    "counsel_prosecution": "K S Grau, Crown Law Office, Wellington",
+    "counsel_defence": "PHB Hall QC and E Huda, Connors Legal, Greymouth"
+  },
+  "charges_context": {
+    "nature_of_charges": "Sexual offending against three complainants (two sisters, AM and LJ, and a childhood friend of AM, KI) alleged to have occurred between 2000 and 2007",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "allowed",
+    "note": "Crown appeal against District Court ruling excluding blackmail evidence. Court of Appeal allowed appeal (majority), Whata J dissenting."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidence of blackmail demands, payments made in response to blackmail, and confidentiality agreement",
+    "evidence_categories": [
+      "documentary",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "No NZBORA rights engaged; impropriety based on unfairness under s 30(5)(c)",
+        "quote": "The rights set out in the New Zealand Bill of Rights Act are not engaged. Mr Reynolds does not appear to argue that they are."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "NZBORA not engaged; evidence obtained through blackmail by complainants, not state actors"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "We also consider the blackmail is sufficient to constitute unfairness. Mr Reynolds' conduct, on which the Crown now seeks to rely in a prosecution against him, was induced by the commission of a crime of which he was the victim.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "no",
+      "intrusion_seriousness": null,
+      "direction": "neutral",
+      "quote": "We next turn to the importance of the right breached. We do not find this factor of any particular relevance in this case. The rights set out in the New Zealand Bill of Rights Act are not engaged.",
+      "note": "Court found this factor not relevant as no NZBORA rights were engaged"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "As to the nature of the impropriety, the conduct in question involved blackmail — the making of the threats. This was criminal conduct by AM and KI. Mr Reynolds paid the money in response to the threats. In this respect, a parallel can be drawn between how the evidence of the payments was obtained and evidence to which ss 28 and 29 are directed — unreliable statements and statements influenced by oppression. The courts are traditionally reluctant to allow evidence to be produced which has been obtained through criminal conduct or threats, because of the concern that the courts should not, and should not be seen to, condone the conduct resulting in the evidence. This would normally tell against admitting evidence obtained as a result of blackmail",
+      "note": "Court acknowledged this normally favours exclusion but found countervailing factors in this case"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We address the nature and quality of the evidence. The evidence is relevant and, we accept, important to the Crown's case. However, the conduct the Crown wishes to rely on was induced through blackmail which, as identified, means that various inferences can be drawn from it — for example, that Mr Reynolds paid only to avoid a false accusation. But if the evidence is admitted, it can be placed in its full context and, with the assistance of judicial direction, the jury can properly assess the significance of AM and KI's blackmail of Mr Reynolds to both the Crown and defence cases.",
+      "note": "Court acknowledged evidence is important to Crown case despite equivocal nature"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We also weigh that the evidence is relevant to very serious allegations of sexual offending against three complainants when they were children, in the case of AM when she was as young as seven and continuing over several years.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Complainants charged and dealt with for blackmail - no ongoing affront to administration of justice",
+        "direction": "favours_admission",
+        "quote": "First, AM and KI have both been charged and dealt with by the courts in respect of their criminal conduct. There is no ongoing affront to the administration of justice and the courts have not condoned the commission of blackmail."
+      },
+      {
+        "description": "Evidence not obtained through unlawful conduct by police or state actors",
+        "direction": "favours_admission",
+        "quote": "Thirdly, we also see as significant that the evidence was not obtained through unlawful conduct by the police or any other agent of the state. The situation is not akin to entrapment, or indeed to oppressive interrogation, by a state actor. The risk that admitting the evidence will encourage the future collection of evidence by blackmail or other illegal conduct does not bear much weight in our assessment."
+      },
+      {
+        "description": "Unfairness to complainants if evidence only used in cross-examination",
+        "direction": "favours_admission",
+        "quote": "Moreover, there is something in the Crown's point that to allow the evidence to be used only by the defence in cross-examination would be unfair to the complainants, as it may appear to the jury they have withheld this information from it."
+      },
+      {
+        "description": "Evidence also damaging to complainants' credibility",
+        "direction": "favours_admission",
+        "quote": "We also weigh that the effect of this evidence is by no means all one way. That AM and KI blackmailed Mr Reynolds is damaging to their credibility. It shows that they are capable of illegal collusion."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant but outweighed by countervailing factors including that complainants were prosecuted, evidence not obtained by state actors, and seriousness of charges",
+      "quote": "This would normally tell against admitting evidence obtained as a result of blackmail, but we consider there are three factors which weigh against that conclusion in the circumstances of this case"
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Secondly, it is important to take a long-term view as to what public confidence in and the integrity of the administration of justice require. In our judgment and in the circumstances of this case, both require that the evidence be admitted, albeit subject to significant direction by the trial judge. The evidence should be admitted because of its probative value and its relevance to the factual narrative.",
+      "note": null
+    },
+    "note": "Majority concluded exclusion not proportionate; Whata J dissenting found exclusion proportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Bain [2009] NZSC 16, [2010] 1 NZLR 1",
+        "case_name": "R v Bain",
+        "neutral_citation": "[2009] NZSC 16",
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Wi v R [2009] NZSC 121, [2010] 2 NZLR 11",
+        "case_name": "Wi v R",
+        "neutral_citation": "[2009] NZSC 121",
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v White [1998] 2 SCR 72",
+        "case_name": "R v White",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1998
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Edwards v R (1993) 178 CLR 193",
+        "case_name": "Edwards v R",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1993
+      },
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312, [2017] 2 NZLR 433",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Garraway v R [2014] NZCA 67",
+        "case_name": "Garraway v R",
+        "neutral_citation": "[2014] NZCA 67",
+        "court": "NZCA",
+        "year": 2014
+      }
+    ],
+    "precedent_application": "Court applied Canadian Supreme Court authority on post-offence conduct (R v White) to assess admissibility of blackmail evidence. Applied Chetty on causative link requirement for s 30(5)(c). Distinguished from cases involving state-obtained evidence.",
+    "specific_reasoning": "Court adopted White's framework that post-offence conduct is circumstantial evidence subject to competing interpretations, but noted blackmail evidence is more directly corroborative than mere flight or lies. Court emphasized this appears to be first case in New Zealand, Australia and UK where prosecution sought to call evidence induced by blackmail."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence of blackmail (including making of demands, payments and finding of confidentiality agreement)",
+        "admissible": true,
+        "reason": "Evidence relevant under s 7, exclusion not proportionate to impropriety under s 30, probative value not outweighed by prejudicial effect under s 8 (majority view)",
+        "quote": "The evidence of the blackmail (including the making of demands, the payments and the finding of the confidentiality agreement in Mr Reynolds' possession) is admissible at trial."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "First reported case in New Zealand (and apparently Australia and UK) where prosecution sought to call evidence induced by blackmail. Evidence obtained through criminal conduct by complainants, not state actors. Complainants subsequently prosecuted and discharged without conviction for blackmail. Payment also made to third complainant not involved in blackmail, providing additional context.",
+    "reasoning_summary": "Majority (Winkelmann and Wylie JJ) found evidence admissible despite being unfairly obtained through blackmail. Key factors: complainants prosecuted for blackmail; no state involvement in obtaining evidence; seriousness of sexual offending charges; evidence important to Crown case and can be properly assessed by jury with appropriate directions. Whata J dissented, finding evidence equivocal with low probative value and high risk of unfair prejudice, and that prosecutorial use of evidence induced by criminal wrongdoing harms credibility of justice system without strong justification."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Complex case with detailed majority and dissenting judgments. Majority found evidence admissible despite impropriety; dissent would have excluded for all purposes. Novel issue of blackmail-induced evidence. Court extensively discussed relationship between s 30(5)(c) and evidence obtained by private citizens through criminal conduct.",
+    "processed_date": "2026-07-30T15:17:17.052482",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.82,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:17:17.052981",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 1648,
+          "end_position": 1653,
+          "parsed_value": 3.0,
+          "context": " for trial on charges of sexual offending against >>>three<<< complainants: two sisters, AM\nand LJ, and a child"
+        },
+        {
+          "text": "two",
+          "start_position": 1668,
+          "end_position": 1671,
+          "parsed_value": 2.0,
+          "context": "s of sexual offending against three complainants: >>>two<<< sisters, AM\nand LJ, and a childhood friend of AM,"
+        },
+        {
+          "text": "two",
+          "start_position": 2101,
+          "end_position": 2104,
+          "parsed_value": 2.0,
+          "context": "ved a “confidentiality\nagreement” signed by those >>>two<<< complainants. Shortly thereafter AM, KI and LJ co"
+        },
+        {
+          "text": "six",
+          "start_position": 2934,
+          "end_position": 2937,
+          "parsed_value": 6.0,
+          "context": "me to appeal. The application for leave was filed >>>six<<< days late due to procedural\nconfusion as to the a"
+        },
+        {
+          "text": "seven",
+          "start_position": 3917,
+          "end_position": 3922,
+          "parsed_value": 7.0,
+          "context": "eges the offending against\nher began when she was >>>seven<<< years old, which was around 2000. On her account "
+        },
+        {
+          "text": "eight",
+          "start_position": 4281,
+          "end_position": 4286,
+          "parsed_value": 8.0,
+          "context": "lds and H had a son together, J. AM (by then aged >>>eight<<<) swapped bedrooms\nand at that point Mr Reynolds' "
+        },
+        {
+          "text": "one",
+          "start_position": 5256,
+          "end_position": 5259,
+          "parsed_value": 1.0,
+          "context": "ch him and he touched the girls' naked bodies. On >>>one<<< occasion he attempted to\nperform oral sex on KI b"
+        },
+        {
+          "text": "three",
+          "start_position": 8555,
+          "end_position": 8560,
+          "parsed_value": 3.0,
+          "context": " WL 6729193\n © Thomson Reuters.\n4\nAM/KI: You have >>>three<<< days to reply to this message or il make the choi"
+        },
+        {
+          "text": "two",
+          "start_position": 12255,
+          "end_position": 12258,
+          "parsed_value": 2.0,
+          "context": "s statement he denied having offended against the >>>two<<< but said he paid them because,\nfrom his previous "
+        },
+        {
+          "text": "four",
+          "start_position": 12717,
+          "end_position": 12721,
+          "parsed_value": 4.0,
+          "context": " blackmail is relevant to the issues at trial for >>>four<<< principal reasons.\n[22]\nFirst, it says the blackm"
+        },
+        {
+          "text": "two",
+          "start_position": 14046,
+          "end_position": 14049,
+          "parsed_value": 2.0,
+          "context": " Hall argues that the evidence is inadmissible on >>>two<<< principal grounds:\n(a)\nIt does not satisfy the th"
+        },
+        {
+          "text": "one",
+          "start_position": 14633,
+          "end_position": 14636,
+          "parsed_value": 1.0,
+          "context": "dence also carries a\nheavy prejudicial punch, and >>>one<<< which is unfair, because it is highly likely the "
+        },
+        {
+          "text": "two",
+          "start_position": 15494,
+          "end_position": 15497,
+          "parsed_value": 2.0,
+          "context": "nt) he is acknowledging the offending against the >>>two<<< complainants?”. 4 The Judge\nconsidered that the e"
+        },
+        {
+          "text": "Two",
+          "start_position": 23742,
+          "end_position": 23745,
+          "parsed_value": 2.0,
+          "context": "sue, rather than to some other culpable act.\n[23]\n>>>Two<<< legal doctrines have arisen in response to these "
+        },
+        {
+          "text": "one",
+          "start_position": 24083,
+          "end_position": 24086,
+          "parsed_value": 1.0,
+          "context": "lly support an inference of guilt with respect to >>>one<<<\ncrime rather than the other. That rule is essenti"
+        },
+        {
+          "text": "two",
+          "start_position": 25865,
+          "end_position": 25868,
+          "parsed_value": 2.0,
+          "context": "ence. Mr Hall's argument is that, where there are >>>two<<< equally available explanations for the\npost-offen"
+        },
+        {
+          "text": "one",
+          "start_position": 26161,
+          "end_position": 26164,
+          "parsed_value": 1.0,
+          "context": "ly capable\nof allowing the jury to choose between >>>one<<< of two available inferences — that the payments w"
+        },
+        {
+          "text": "two",
+          "start_position": 26168,
+          "end_position": 26171,
+          "parsed_value": 2.0,
+          "context": "ble\nof allowing the jury to choose between one of >>>two<<< available inferences — that the payments were mad"
+        },
+        {
+          "text": "three",
+          "start_position": 32720,
+          "end_position": 32725,
+          "parsed_value": 3.0,
+          "context": " a result of blackmail, but we consider there are >>>three<<< factors which weigh\nagainst that conclusion in th"
+        },
+        {
+          "text": "three",
+          "start_position": 34388,
+          "end_position": 34393,
+          "parsed_value": 3.0,
+          "context": "y serious allegations of sexual offending against\n>>>three<<< complainants when they were children, in the case"
+        },
+        {
+          "text": "seven",
+          "start_position": 34475,
+          "end_position": 34480,
+          "parsed_value": 7.0,
+          "context": "ldren, in the case of AM when she was as young as >>>seven<<< and\ncontinuing over several years.\n[58]\nWe addres"
+        },
+        {
+          "text": "one",
+          "start_position": 36775,
+          "end_position": 36778,
+          "parsed_value": 1.0,
+          "context": "at the effect of this evidence is by no means all >>>one<<< way. That AM and KI blackmailed\nMr Reynolds is da"
+        },
+        {
+          "text": "one",
+          "start_position": 39709,
+          "end_position": 39712,
+          "parsed_value": 1.0,
+          "context": "duct, they should be told to put that\nevidence to >>>one<<< side.\nResult\n[67]\nAn extension of time to apply f"
+        },
+        {
+          "text": "Two",
+          "start_position": 45007,
+          "end_position": 45010,
+          "parsed_value": 2.0,
+          "context": "are, as I have said, equivocal evidence of\nguilt. >>>Two<<< plausible explanations for the payments are avail"
+        },
+        {
+          "text": "one",
+          "start_position": 47590,
+          "end_position": 47593,
+          "parsed_value": 1.0,
+          "context": " it is also evident to me that the preference for\n>>>one<<< explanation or another will depend on the strengt"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

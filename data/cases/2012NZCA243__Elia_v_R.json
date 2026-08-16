@@ -1,0 +1,482 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Elia v R",
+    "year": 2012,
+    "citation": "[2012] NZCA 243",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Asher J (Randerson J, Keane J concurring)",
+    "counsel_prosecution": "K A L Bicknell; Crown Law, Wellington",
+    "counsel_defence": "C H Bennett for Appellant Elia; M M Mason and S C Blake for Appellant Tanu"
+  },
+  "charges_context": {
+    "nature_of_charges": "aggravated robbery and aggravated wounding",
+    "offence_categories": [
+      "violence",
+      "property"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "allowed",
+    "note": "District Court Judge Singh ruled parts of both appellants' statements admissible; Court of Appeal reversed and excluded all statements"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Statements to Police by two 14-year-old co-accused",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Breach of s 215 Children, Young Persons, and Their Families Act 1989 - failure to give required explanations before questioning young persons",
+        "quote": "the Judge ruled that an initial statement he made at his home was inadmissible, but that his later statements at the Police Station were admissible"
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The case concerned breaches of the Children, Young Persons, and Their Families Act 1989, not NZBORA rights"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Section 30(5)(a) of the Evidence Act specifically provides that a statement is improperly obtained if it is obtained 'in consequence' of a breach of any enactment, which must include the CYPFA.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Given that Mr Tanu was a young person we consider that the unfairness was serious.",
+      "note": "Court emphasized the vulnerability of children and young persons and their entitlement to special protection under s 208(h) CYPFA"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence is undoubtedly helpful to the Police, although we understand there is other evidence linking Mr Tanu to the offending.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The charge is serious.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "It was open to the Police to make it clear to Mr Tanu that his original statement could not be used against him and this was not done.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Real and substantial connection between initial inadmissible admission and later statements",
+        "direction": "favours_exclusion",
+        "quote": "We conclude that the first statement was a substantial factor which contributed to the making of the second, third and fourth admissions. There was a significant connection. Accordingly those later statements are inadmissible."
+      },
+      {
+        "description": "Age and vulnerability of young persons (14 years old)",
+        "direction": "favours_exclusion",
+        "quote": "The existence of a real and substantial connection must be seen in the context of Mr Tanu being a youth of 14 and a half years old. It can be assumed that there can be increased susceptibility to the expectation and pressure emanating from an earlier admission wrongfully obtained, if the defendant is a child or young person."
+      },
+      {
+        "description": "Extensive questioning and failure to respect young person's wish not to make further statement",
+        "direction": "favours_exclusion",
+        "quote": "When he made that final statement Mr Tanu had been undergoing quite intense questioning for approximately two and a half hours... We consider that his indication at 5.16 pm that he did not want to make a statement about the robbery should have put an end to the questioning. To subject him to a further round of an explanation of rights and then a repeat of earlier questions for what was effectively the fourth time was unfair."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "serious unfairness given young person status",
+      "quote": "Given that Mr Tanu was a young person we consider that the unfairness was serious."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded: 'In the circumstances we consider that the exclusion of the evidence is proportionate to the impropriety.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "S v Police [2006] NZFLR 961 (HC)",
+        "case_name": "S v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v I (LR) [1993] 4 SCR 504",
+        "case_name": "R v I (LR)",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Te Kira [1993] 3 NZLR 257 (CA)",
+        "case_name": "R v Te Kira",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Bartle [1994] 3 SCR 173",
+        "case_name": "R v Bartle",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Z (CA604/07) [2008] NZCA 246, [2008] 3 NZLR 342",
+        "case_name": "R v Z",
+        "neutral_citation": "[2008] NZCA 246",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v R CA398/99, 7 October 1999",
+        "case_name": "R v R",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "Collins v R (1987) 38 DLR (4th) 508",
+        "case_name": "Collins v R",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1987
+      }
+    ],
+    "precedent_application": "Court applied the 'real and substantial connection' test from R v I (LR) and S v Police to determine whether later statements obtained after proper warnings were tainted by an initial improperly obtained admission. Court also applied R v Z principles regarding the need to ensure young persons actually understand their rights under CYPFA.",
+    "specific_reasoning": "Court adopted the Canadian Supreme Court test from R v I (LR): 'A previous statement may operate to compel a further statement notwithstanding explanations and advice belatedly proffered. If, therefore, the successor statement is simply a continuation of the first, or if the first statement is a substantial factor contributing to the making of the second, the condition envisaged by [the Young Offenders Act 1985] has not been attained and the statement is inadmissible.' Court found this test was met because the initial wrongly obtained admission continued to operate on the young persons' minds during subsequent questioning."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Aaron Tanu's statements to Police (all four admissions)",
+        "admissible": false,
+        "reason": "Real and substantial connection between initial inadmissible admission and later statements; unfair questioning of young person",
+        "quote": "We conclude that the second, third and fourth admissions are inadmissible. There was a real and substantial connection between them and the earlier wrongfully obtained admission. Therefore, they were obtained unfairly."
+      },
+      {
+        "evidence_category": "Kaelim Elia's statement to Police",
+        "admissible": false,
+        "reason": "Failure to comply with ss 215, 218, and 221 CYPFA - inadequate explanation of rights in manner appropriate to young person's understanding",
+        "quote": "We are therefore not satisfied that there has been compliance with the requirements of ss 215, 218, and 221 of the CYPFA. For this reason we have concluded that the evidence of Mr Elia's interview is also inadmissible."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved two 14-year-old co-accused; Court emphasized special protection required for vulnerable young persons under CYPFA s 208(h); Court applied 'real and substantial connection' test to determine whether later properly warned statements were tainted by initial improperly obtained admission; Court held that young person's wish not to make further statement after extensive questioning should have been respected",
+    "reasoning_summary": "For Tanu: Initial admission obtained without s 215 CYPFA warnings was inadmissible. Later admissions, though obtained after proper warnings, were also inadmissible due to real and substantial connection with first admission - the initial confession continued to operate on Tanu's mind, implied references back to it during questioning, same officer conducting all interviews, and young person's inability to resile from earlier statement without being told it was inadmissible. For Elia: Statement inadmissible because police failed to ensure he actually understood his rights, particularly right to lawyer and how lawyer could assist; no evidence of real understanding despite nodding responses; failure to ask Elia to explain rights in his own words or ask if he wanted lawyer. Court emphasized vulnerability of young persons requires special protection and more than mere recitation of rights."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_2b_balance.effective_credible_justice - Court did not expressly invoke this limb of the balancing test"
+    ],
+    "reviewer_notes": "Court tentatively expressed view that s 30 may not apply where evidence is inadmissible under s 221(2) CYPFA for failure to give proper explanations, but did not decide the point. However, Court clearly applied s 30 to the 'real and substantial connection' issue regarding Tanu's later statements. The case involves complex interaction between CYPFA requirements and Evidence Act s 30.",
+    "processed_date": "2026-07-30T12:30:03.706246",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.76,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:30:03.706585",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "nine",
+          "start_position": 479,
+          "end_position": 483,
+          "parsed_value": 9.0,
+          "context": "d wounding proceedings; E and\nT aged 14 years and >>>nine<<< months when charged; when spoken to by Police, T "
+        },
+        {
+          "text": "two",
+          "start_position": 5093,
+          "end_position": 5096,
+          "parsed_value": 2.0,
+          "context": "J\nIntroduction\n[1]\nKaelim Elia and Aaron Tanu are >>>two<<< of four persons charged with aggravated robbery a"
+        },
+        {
+          "text": "four",
+          "start_position": 5100,
+          "end_position": 5104,
+          "parsed_value": 4.0,
+          "context": "duction\n[1]\nKaelim Elia and Aaron Tanu are two of >>>four<<< persons charged with aggravated robbery and aggra"
+        },
+        {
+          "text": "nine",
+          "start_position": 5295,
+          "end_position": 5299,
+          "parsed_value": 9.0,
+          "context": "the alleged offending\nthey were aged 14 years and >>>nine<<< months, and 14 years and seven months respectivel"
+        },
+        {
+          "text": "seven",
+          "start_position": 5325,
+          "end_position": 5330,
+          "parsed_value": 7.0,
+          "context": "e aged 14 years and nine months, and 14 years and >>>seven<<< months respectively. They appeal the\nrulings of J"
+        },
+        {
+          "text": "four",
+          "start_position": 5798,
+          "end_position": 5802,
+          "parsed_value": 4.0,
+          "context": "e of events\ndescribing the robbery of the shop by >>>four<<< youths. In the course of these events, two of the"
+        },
+        {
+          "text": "two",
+          "start_position": 5842,
+          "end_position": 5845,
+          "parsed_value": 2.0,
+          "context": "op by four youths. In the course of these events, >>>two<<< of the youths\nstabbed the owner with a knife. Two"
+        },
+        {
+          "text": "Two",
+          "start_position": 5892,
+          "end_position": 5895,
+          "parsed_value": 2.0,
+          "context": "two of the youths\nstabbed the owner with a knife. >>>Two<<< hundred dollars was taken. The youths rode off on"
+        },
+        {
+          "text": "hundred",
+          "start_position": 5896,
+          "end_position": 5903,
+          "parsed_value": 100.0,
+          "context": "of the youths\nstabbed the owner with a knife. Two >>>hundred<<< dollars was taken. The youths rode off on bicycle"
+        },
+        {
+          "text": "One",
+          "start_position": 6069,
+          "end_position": 6072,
+          "parsed_value": 1.0,
+          "context": "fe wounds to his back, chest, side, arm and\nhand. >>>One<<< of the wounds penetrated his lung.\n\nElia v R, [20"
+        },
+        {
+          "text": "two",
+          "start_position": 6915,
+          "end_position": 6918,
+          "parsed_value": 2.0,
+          "context": "ts of Messrs Tanu and Elia on 31 October 2011. In >>>two<<< reserved decisions\nof 24 November 2011 the Judge "
+        },
+        {
+          "text": "two",
+          "start_position": 7990,
+          "end_position": 7993,
+          "parsed_value": 2.0,
+          "context": "date\nof 25 June 2012.\n[8]\nAlthough the Judge gave >>>two<<< different decisions, we will consider them togeth"
+        },
+        {
+          "text": "two",
+          "start_position": 12922,
+          "end_position": 12925,
+          "parsed_value": 2.0,
+          "context": "he detailed sequence of events\n[15]\nApproximately >>>two<<< weeks after the robbery and wounding, Sergeant Ja"
+        },
+        {
+          "text": "one",
+          "start_position": 17050,
+          "end_position": 17053,
+          "parsed_value": 1.0,
+          "context": "e is a list available at base and you can talk to >>>one<<< in private and ask them any\nquestions you may hav"
+        },
+        {
+          "text": "two",
+          "start_position": 18310,
+          "end_position": 18313,
+          "parsed_value": 2.0,
+          "context": "ve died aye?\nHe said: It wasn't me or Kaelim, the >>>two<<< older guys.”\nWe will refer to this as the second "
+        },
+        {
+          "text": "three",
+          "start_position": 21076,
+          "end_position": 21081,
+          "parsed_value": 3.0,
+          "context": ". He was asked who else was involved and he named\n>>>three<<< other persons. He then read the notebook and sign"
+        },
+        {
+          "text": "four",
+          "start_position": 22847,
+          "end_position": 22851,
+          "parsed_value": 4.0,
+          "context": "evious statement during questioning, and that all\n>>>four<<< admissions were made to the same officer. She sub"
+        },
+        {
+          "text": "one",
+          "start_position": 28874,
+          "end_position": 28877,
+          "parsed_value": 1.0,
+          "context": "child or\nyoung person. The question in the end is >>>one<<< of fairness. Was the first admission continuing t"
+        },
+        {
+          "text": "two",
+          "start_position": 30846,
+          "end_position": 30849,
+          "parsed_value": 2.0,
+          "context": " immediate response, “it wasn't me or Kaelim, the >>>two<<< older guys”. We see this\nas indicating that Mr Ta"
+        },
+        {
+          "text": "one",
+          "start_position": 32905,
+          "end_position": 32908,
+          "parsed_value": 1.0,
+          "context": "t the first statement was inadmissible and put to >>>one<<< side.\n[48]\nWe are mindful that the vulnerability "
+        },
+        {
+          "text": "one",
+          "start_position": 33297,
+          "end_position": 33300,
+          "parsed_value": 1.0,
+          "context": " be admissible against him and would be put it to >>>one<<< side. It would not bind him. The\nSergeant did not"
+        },
+        {
+          "text": "two",
+          "start_position": 34453,
+          "end_position": 34456,
+          "parsed_value": 2.0,
+          "context": "going quite intense questioning for\napproximately >>>two<<< and a half hours. He had spoken to a lawyer twice"
+        },
+        {
+          "text": "two",
+          "start_position": 34616,
+          "end_position": 34619,
+          "parsed_value": 2.0,
+          "context": "ed stabbing the shop owner, had already named the >>>two<<< older boys,\n\nElia v R, [2012] NZCA 243 (2012)\n(20"
+        },
+        {
+          "text": "two",
+          "start_position": 37693,
+          "end_position": 37696,
+          "parsed_value": 2.0,
+          "context": "ion form with Mr Elia and his\nmother. He left the >>>two<<< together in private to discuss matters. At 10.55 "
+        },
+        {
+          "text": "two",
+          "start_position": 42454,
+          "end_position": 42457,
+          "parsed_value": 2.0,
+          "context": "d “yes”. Mr Elia stated that he, Mr Tanu, and the >>>two<<< older boys were involved. He said\nthat he did not"
+        },
+        {
+          "text": "two",
+          "start_position": 45058,
+          "end_position": 45061,
+          "parsed_value": 2.0,
+          "context": "that Mr Elia was given his rights on no less than >>>two<<< separate\noccasions and that his confirmation by n"
+        },
+        {
+          "text": "one",
+          "start_position": 45348,
+          "end_position": 45351,
+          "parsed_value": 1.0,
+          "context": " Mr Elia being free to leave and the fact that at >>>one<<< stage Mr Elia actually said that he would\ngo home"
+        },
+        {
+          "text": "one",
+          "start_position": 46698,
+          "end_position": 46701,
+          "parsed_value": 1.0,
+          "context": "d experience of what a lawyer is, how to instruct >>>one<<<\nand what functions the lawyer would perform.\n…\nTh"
+        },
+        {
+          "text": "two",
+          "start_position": 48933,
+          "end_position": 48936,
+          "parsed_value": 2.0,
+          "context": "tive sets out what he had told\nMr Elia, there are >>>two<<< occasions in which a reaction is elicited from Mr"
+        },
+        {
+          "text": "two",
+          "start_position": 49530,
+          "end_position": 49533,
+          "parsed_value": 2.0,
+          "context": "s relatively passive but, as discussed, nodded on >>>two<<< occasions when the Detective\nasked him whether he"
+        },
+        {
+          "text": "two",
+          "start_position": 49610,
+          "end_position": 49613,
+          "parsed_value": 2.0,
+          "context": "ve\nasked him whether he understood.\n[73]\nOn these >>>two<<< occasions, Mr Elia's responses were not in relati"
+        },
+        {
+          "text": "two",
+          "start_position": 50276,
+          "end_position": 50279,
+          "parsed_value": 2.0,
+          "context": "n also be contrasted to the police interview some >>>two<<< months earlier on a different\nmatter where Mr Eli"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "C v Police",
+    "year": 2021,
+    "citation": "[2021] NZHC 2208",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Whata J",
+    "counsel_prosecution": "D Becker; Meredith Connell, Auckland",
+    "counsel_defence": "J Mather"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of 111.4 grams of cannabis for supply and possession of MDMA contained in six tablets",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal from District Court decision declining application to exclude evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Cannabis (111.4 grams), MDMA tablets (6), scales, cash, zip-lock bags, cell phones and text messages",
+    "evidence_categories": [
+      "drugs_physical",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 18",
+        "description": "Freedom of movement",
+        "quote": "The unlawful stopping amounted to a breach of the rights affirmed by ss 18 and 22 of the NZBORA to freedom of movement and not to be arbitrarily arrested or detained."
+      },
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure",
+        "quote": "In addition, while that illegality was antecedent to an otherwise lawful search, the right to be secure against unreasonable search and seizure affirmed by s 21 was nevertheless infringed."
+      },
+      {
+        "provision": "s 22",
+        "description": "Right not to be arbitrarily arrested or detained",
+        "quote": "The unlawful stopping amounted to a breach of the rights affirmed by ss 18 and 22 of the NZBORA to freedom of movement and not to be arbitrarily arrested or detained."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The unlawful stopping was a serious infringement of Mr C's right to be free from arbitrary detention, analogous to an unlawful arrest, in clear breach of ss 18, 21 and 22 of the NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Nevertheless, I consider the evidence was improperly obtained given the unlawful stopping.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "I therefore commence the analysis on the basis that there has been a serious breach of the rights affirmed at ss 18, 21 and 22 of the NZBORA.",
+      "note": "Court rejected submission that privacy interests in vehicles being less significant than dwellings diminished the impropriety, stating 'The critical breach here is the unlawful stopping and the infringement of rights that entailed.'"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_exclusion",
+      "quote": "I also consider the impropriety of the Police conduct to be serious. The Constable did not have a proper basis to stop the car and he acknowledged that he did not have enough information to engage his search powers. The purpose for which he invoked the powers in s 114 was therefore plainly unlawful and a serious infringement of Mr C's right to be free from arbitrary detention... Having said that, it is evident to me that Constable Attwood's actions were due to ignorance of the proper boundaries of his powers rather than intentional or calculated breach of the law.",
+      "note": "Court found the impropriety serious despite being unintentional, noting it was common Police practice and emphasizing 'the significance of ensuring its powers are used lawfully'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence is central to the Police case.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The offending is not particularly serious. Based on the evidence before me, including evidence of text messages, the Crown's allegations may at best describe Mr C as a low-level street dealer, selling bags of cannabis at about $250 each, of which he had four at the time of his arrest... Rather, it is relatively low-level cannabis dealing by a young man.",
+      "note": "Court noted Mr C was only 19 at the time and could expect a non-custodial sentence if convicted"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no real alternative technique in the circumstances either to the stopping or the search.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There is no available alternative remedy.",
+      "remedy_identified": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no danger or immediate urgency in terms of the safety of another person.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no danger or immediate urgency in terms of the safety of another person.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Common Police practice of misusing s 114 powers",
+        "direction": "favours_exclusion",
+        "quote": "However, the fact it is common Police practice in Constable Attwood's experience to regularly use s 114 powers in association with detecting offending emphasises the significance of ensuring its powers are used lawfully. Constable Attwood's evidence was that in the two years he had been a Police officer, he would stop vehicles upwards of 10 times a day. The potential for misuse of the s 114 powers could be very significant. This adds reason for concern and demands a clear, curative response."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious impropriety requiring curative response despite being unintentional",
+      "quote": "Weighing all of the above factors, I consider orders excluding the evidence are proportionate to the nature of the impropriety. While unintentional, this type of misuse of the power to stop vehicles, in breach of s 21 of the NZBORA, undermines the credibility and integrity of the Police process and thus the integrity of the criminal justice system as a whole."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "While unintentional, this type of misuse of the power to stop vehicles, in breach of s 21 of the NZBORA, undermines the credibility and integrity of the Police process and thus the integrity of the criminal justice system as a whole... the seriousness of the intrusion on individual interests outweighs the importance of the legitimate State interests",
+      "note": "Court cited R v Thomas for the proposition that 'the total public interest in securing proper police standards also comes into consideration and is a factor that weighs against bringing the alleged offender to justice'"
+    },
+    "note": "Court noted that had the offending been more serious, the balance may have favoured admission, but this was 'a proper case for the exclusion of the evidence' given the need to 'proactively respond to a clear misuse of a commonly used Police power'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Dodgson (1995) 2 HRNZ 300 (CA)",
+        "case_name": "R v Dodgson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Alsford [2017] NZSC 42, [2017] 1 NZLR 710",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2017] NZSC 42",
+        "court": "NZSC",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Thomas (2001) 19 CRNZ 392 (CA)",
+        "case_name": "R v Thomas",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "R v Jeffries [1994] 1 NZLR 290; (1993) 10 CRNZ 202 (CA)",
+        "case_name": "R v Jeffries",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "McGarrett v R [2017] NZCA 204",
+        "case_name": "McGarrett v R",
+        "neutral_citation": "[2017] NZCA 204",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Allen HC Auckland CRI-2005-004-023236, 25 July 2006",
+        "case_name": "R v Allen",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "Ngan v R [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "Ngan v R",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Ward v R [2016] NZCA 580",
+        "case_name": "Ward v R",
+        "neutral_citation": "[2016] NZCA 580",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Lorigan v R [2012] NZCA 264, (2012) 25 CRNZ 729",
+        "case_name": "Lorigan v R",
+        "neutral_citation": "[2012] NZCA 264",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Mellas v R [2020] NZCA 418",
+        "case_name": "Mellas v R",
+        "neutral_citation": "[2020] NZCA 418",
+        "court": "NZCA",
+        "year": 2020
+      },
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, [2010] 3 NZLR 734",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Austin, Nicholls & Co Inc v Stichting Lodestar [2007] NZSC 103, [2008] NZLR 141",
+        "case_name": "Austin, Nicholls & Co Inc v Stichting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73, [2018] 2 NZLR 1",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Practice Note - R v Leonard [2007] NZCA 452, [2008] 2 NZLR 218",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied R v Thomas as directly analogous, finding that like Thomas, this was not a technical or procedural breach but a serious breach of NZBORA rights where there was no reasonable basis to stop the vehicle. Court distinguished McGarrett on the basis that the offending here was not sufficiently serious (low-level cannabis dealing vs methamphetamine for supply). Court applied Dodgson and Hamed principles regarding external observations and reasonable expectations of privacy to find the viewing through the car window was not an unreasonable search.",
+    "specific_reasoning": "The Court found the case analogous to R v Thomas, stating: 'The purpose for which he invoked the powers in s 114 was therefore plainly unlawful and a serious infringement of Mr C's right to be free from arbitrary detention. In this regard, the present case is analogous to R v Thomas.' The Court adopted Thomas's reasoning that 'the total public interest in securing proper police standards also comes into consideration and is a factor that weighs against bringing the alleged offender to justice' and concluded that 'the seriousness of the intrusion on individual interests outweighs the importance of the legitimate State interests.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All evidence obtained as a consequence of the unlawful stopping (cannabis, MDMA, scales, cash, zip-lock bags, cell phones and text messages)",
+        "admissible": false,
+        "reason": "Evidence improperly obtained through unlawful stopping in breach of ss 18, 21 and 22 NZBORA; exclusion proportionate to the impropriety given the serious nature of the breach, common Police practice of misusing s 114 powers, and relatively low-level nature of the offending",
+        "quote": "The appeal is allowed. I order that the evidence obtained as a consequence of the unlawful stopping is to be excluded."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved a systemic issue where the officer testified that stopping vehicles under s 114 LTA for the purpose of detecting offending was common Police practice (upwards of 10 times a day). The Court emphasized this required a 'clear, curative response' and that 'the potential for misuse of the s 114 powers could be very significant.' The defendant was only 19 years old at the time of the alleged offending.",
+    "reasoning_summary": "The High Court allowed the appeal and excluded all evidence. While the Court found the subsequent search was lawful (viewing through the car window was an external observation not constituting an unreasonable search, and the officer then had proper grounds to invoke s 20 SSA powers), the initial stopping of the vehicle was unlawful as s 114 LTA cannot be used for non-road transport purposes. The unlawful stopping breached ss 18, 21 and 22 NZBORA. In the s 30 balancing exercise, the Court found exclusion proportionate given: (1) the serious nature of the NZBORA breaches; (2) the serious impropriety despite being unintentional, particularly given it was common Police practice; (3) the relatively low-level nature of the offending (low-level cannabis dealing by a 19-year-old likely to receive a non-custodial sentence); and (4) the need to proactively respond to misuse of a commonly used Police power to maintain the integrity and credibility of the justice system."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a clear and well-reasoned judgment with explicit findings on all key issues. The Court's s 30 analysis is thorough and systematic. The only minor uncertainty relates to whether urgency (factor h) should be coded as engaged given the brief statement about 'no danger or immediate urgency' - I have coded it as engaged and neutral as the Court did address it, albeit briefly.",
+    "processed_date": "2026-07-30T17:08:32.980611",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:08:32.981332",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "six",
+          "start_position": 1049,
+          "end_position": 1052,
+          "parsed_value": 6.0,
+          "context": "for supply 1 and possession of MDMA,\ncontained in >>>six<<< tablets. 2 The cannabis and MDMA were found in Mr"
+        },
+        {
+          "text": "two",
+          "start_position": 2279,
+          "end_position": 2282,
+          "parsed_value": 2.0,
+          "context": " transactions.\n(d)\nThe constable said that he saw >>>two<<< males (the defendant being one) at the rear of th"
+        },
+        {
+          "text": "one",
+          "start_position": 2310,
+          "end_position": 2313,
+          "parsed_value": 1.0,
+          "context": "e said that he saw two males (the defendant being >>>one<<<) at the rear of the\nHonda vehicle (which was a st"
+        },
+        {
+          "text": "Two",
+          "start_position": 4519,
+          "end_position": 4522,
+          "parsed_value": 2.0,
+          "context": "(2021)\n2021 WL 4441601\n © Thomson Reuters.\n3\n(iv)\n>>>Two<<< cell phones.\n(u)\nThe constable asked the defendan"
+        },
+        {
+          "text": "two",
+          "start_position": 4620,
+          "end_position": 4623,
+          "parsed_value": 2.0,
+          "context": "ant if he would give to him the passwords for the >>>two<<<\ncell phones.\n(v)\nThe defendant provided the const"
+        },
+        {
+          "text": "one",
+          "start_position": 6282,
+          "end_position": 6285,
+          "parsed_value": 1.0,
+          "context": "ight of the officer's belief that the carpark was >>>one<<< used for drug trading,\njustifiably gave him reaso"
+        },
+        {
+          "text": "two",
+          "start_position": 10730,
+          "end_position": 10733,
+          "parsed_value": 2.0,
+          "context": "icion in respect of drug transactions;\n(b)\nhe saw >>>two<<< males exchange something which he believed to be "
+        },
+        {
+          "text": "two",
+          "start_position": 10831,
+          "end_position": 10834,
+          "parsed_value": 2.0,
+          "context": "e a drug transaction;\n(c)\non Police approach, the >>>two<<< males left;\n(d)\nMr C gave consent to look inside "
+        },
+        {
+          "text": "two",
+          "start_position": 15255,
+          "end_position": 15258,
+          "parsed_value": 2.0,
+          "context": "eal. Constable Attwood's evidence was that in his >>>two<<< years' experience, stopping vehicles\npursuant to "
+        },
+        {
+          "text": "two",
+          "start_position": 15988,
+          "end_position": 15991,
+          "parsed_value": 2.0,
+          "context": " time I hadn't met that threshold.\nQ. And in your >>>two<<< years of policing, you've already given evidence "
+        },
+        {
+          "text": "one",
+          "start_position": 17778,
+          "end_position": 17781,
+          "parsed_value": 1.0,
+          "context": "equired. That the\nconstable had to crouch down is >>>one<<< aspect to be taken into account. Another, more ge"
+        },
+        {
+          "text": "one",
+          "start_position": 18576,
+          "end_position": 18579,
+          "parsed_value": 1.0,
+          "context": "ch an\nexpectation and whether the expectation was >>>one<<< that society is prepared to regard as reasonable."
+        },
+        {
+          "text": "two",
+          "start_position": 23699,
+          "end_position": 23702,
+          "parsed_value": 2.0,
+          "context": "lly. Constable Attwood's evidence was that in the >>>two<<< years he had been a Police officer, he would\nstop"
+        },
+        {
+          "text": "four",
+          "start_position": 24392,
+          "end_position": 24396,
+          "parsed_value": 4.0,
+          "context": "s\nof cannabis at about $250 each, of which he had >>>four<<< at the time of his arrest. Mr Becker submitted\nth"
+        },
+        {
+          "text": "eight",
+          "start_position": 27229,
+          "end_position": 27234,
+          "parsed_value": 8.0,
+          "context": "se of Drugs Act 1975, ss 6(1)(f). Maximum penalty >>>eight<<< years' imprisonment.\n2\nMisuse of Drugs Act, ss 7("
+        },
+        {
+          "text": "three",
+          "start_position": 27318,
+          "end_position": 27323,
+          "parsed_value": 3.0,
+          "context": "Drugs Act, ss 7(l)(a) and (2)(b). Maximum penalty >>>three<<< months' imprisonment or a fine of\n$500.00.\n3\nEvid"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

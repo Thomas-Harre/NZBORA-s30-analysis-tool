@@ -1,0 +1,443 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Wichman v R",
+    "year": 2014,
+    "citation": "[2014] NZCA 339",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Miller J (Randerson J, White J, Miller J)",
+    "counsel_prosecution": "A Markham and P D Marshall; Crown Law Office, Wellington",
+    "counsel_defence": "P V Paino and S M Bolland; Paino & Robinson, Upper Hutt"
+  },
+  "charges_context": {
+    "nature_of_charges": "Manslaughter of infant daughter; recklessly causing grievous bodily harm",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "High Court ruled confession admissible; Court of Appeal reversed and excluded the evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Covertly recorded confession obtained through 'scenario technique' (Mr Big) undercover operation",
+    "evidence_categories": [
+      "statement_confession",
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Right to counsel and right to silence previously exercised but circumvented through undercover operation",
+        "quote": "It is not in dispute for our purposes that the New Zealand Bill of Rights Act 1990 and the Practice Note on Police Questioning were not engaged; before the appellant made his admissions the police lacked sufficient evidence to charge him and he was not in custody."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "NZBORA and Practice Note not engaged as appellant was not in custody and police lacked sufficient evidence to charge at time of confession"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "Our view is that the appellant's confession was unfairly, and hence improperly, obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "the element of undermining rights... the police, knowing that the suspect has exercised his right to silence, use an undercover interview to interrogate or otherwise actively elicit information that would not normally have been disclosed in conversation. Intervention is justified on the policy ground that such behaviour may undermine suspects' rights.",
+      "note": "Court found that while no express NZBORA right was breached, the technique circumvented previously exercised rights to counsel and silence"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "the police evidently believed they were entitled to behave in this way... In inviting W to confess and assuring him his confession would have no adverse consequences Police had practiced deceit on a substantial scale",
+      "note": "Police deliberately used the technique but believed it was lawful; however, the deceit was on a substantial scale"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The confession is also relevant and, if reliable, strongly probative of guilt... There is no doubt that the recording is accurate.",
+      "note": "Court acknowledged the evidence was probative and accurately recorded, though reliability concerns remained"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "homicide is always very serious, mitigating circumstances notwithstanding",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The scenario technique was evidently used as a last resort.",
+      "note": "Court noted it was used as last resort, but this appears to have been a neutral or slightly exclusionary factor in context"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Unfairness of the scenario technique - psychological pressure, inducements, and interrogation",
+        "direction": "favours_exclusion",
+        "quote": "We consider that the scenarios used here were likely to place the appellant under substantial psychological pressure to confess. There were many of them, and they occurred very regularly over a substantial period. Police officers befriended him, they made 16 payments totalling $2,600 to him, and they repeatedly exposed him to an affluent lifestyle that would be his if admitted to membership."
+      },
+      {
+        "description": "Risk of unreliability and false confession",
+        "direction": "favours_exclusion",
+        "quote": "The combination of substantial inducements and interrogation also raises serious doubts about the confession's reliability... we consider that the technique was apt to induce a false confession in this case, having regard to its nature and scale and evident impact on the appellant."
+      },
+      {
+        "description": "Appellant's vulnerability - youth, inexperience, limited criminal history",
+        "direction": "favours_exclusion",
+        "quote": "The evidence indicates that he was vulnerable to the technique's appeal to familial loyalty; so effective was it that he told Scott 'I feel like, as long as I follow all your instructions and all your rules that everything's going to be fine for me … it's a good feeling … I feel just very safe'."
+      },
+      {
+        "description": "Disadvantage at trial from having to explore scenarios",
+        "direction": "favours_exclusion",
+        "quote": "The undercover operation would also place the appellant at a substantial disadvantage at trial. The impact of the technique upon him would become the central issue... in order to persuade the jury that the confession may be unreliable he would have to explore the scenarios in detail, inevitably emphasising to the jury that the appellant had been willing to involve himself in serious criminal offending."
+      },
+      {
+        "description": "Scale and nature of deceit practiced",
+        "direction": "favours_exclusion",
+        "quote": "Here the police unquestionably practised deceit on a very substantial scale... Deceit is the correct term if only because of the invitation to confess and associated assurance that confession would have no adverse consequences."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Substantial weight given to degree of unfairness, risk of unreliability, and undermining of rights",
+      "quote": "Substantial though they are, the considerations favouring the confession's admission are outweighed, in the particular circumstances of this case, by the degree of unfairness, the risk of unreliability, and the element of undermining rights."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "an effective and credible justice system must also give effect to the rule of law, meaning that a balance must be struck... The admission of improperly obtained evidence must always, to a greater or lesser extent, tend to undermine the rule of law... the longer-term effect of doing so on an effective and credible system of justice must always be considered",
+      "note": "Court cited Hamed v R and emphasized that effective and credible justice requires consideration of long-term effects on rule of law, not just immediate case"
+    },
+    "note": "Court conducted full balancing exercise and concluded exclusion was proportionate despite seriousness of offence and probative value of evidence"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Cameron [2007] NZCA 564",
+        "case_name": "R v Cameron",
+        "neutral_citation": "[2007] NZCA 564",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Cameron [2009] NZCA 87",
+        "case_name": "R v Cameron",
+        "neutral_citation": "[2009] NZCA 87",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Grandinetti v R 2005 SCC 5, [2005] 1 SCR 27",
+        "case_name": "Grandinetti v R",
+        "neutral_citation": "2005 SCC 5",
+        "court": "other_jurisdiction",
+        "year": 2005
+      },
+      {
+        "verbatim": "Tofilau v R [2007] HCA 39, (2007) 231 CLR 396",
+        "case_name": "Tofilau v R",
+        "neutral_citation": "[2007] HCA 39",
+        "court": "other_jurisdiction",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Christou [1992] QB 979 (CA)",
+        "case_name": "R v Christou",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Hebert [1990] 2 SCR 151",
+        "case_name": "R v Hebert",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1990
+      },
+      {
+        "verbatim": "R v Broyles [1991] 3 SCR 595",
+        "case_name": "R v Broyles",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1991
+      },
+      {
+        "verbatim": "R v Barlow (1995) 14 CRNZ 9 (CA)",
+        "case_name": "R v Barlow",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "K (CA106/13) v R [2013] NZCA 430",
+        "case_name": "K v R",
+        "neutral_citation": "[2013] NZCA 430",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Hennessey [2009] NZCA 363",
+        "case_name": "R v Hennessey",
+        "neutral_citation": "[2009] NZCA 363",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Wilson HC Hamilton CRI-2011-419-10, 9 December 2011",
+        "case_name": "R v Wilson",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2011
+      }
+    ],
+    "precedent_application": "Court distinguished Cameron on basis that nature and scale of technique matters. Cameron had accepted scenario technique was lawful but noted it could be unfair depending on nature and scale. Court found this case involved more extensive operation with greater psychological pressure, inducements, and vulnerability of suspect.",
+    "specific_reasoning": "Court rejected High Court Judge's view that Cameron required admission. Court emphasized Cameron's recognition that 'nature and scale' of technique matters and that it could lead to unfairness. Court found little detail about Cameron operation in judgments, making it difficult to compare. Court applied Canadian and Australian authorities on scenario technique but found unfairness in particular circumstances of this case."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Confession to 'Scott' obtained through scenario technique",
+        "admissible": false,
+        "reason": "Unfairly obtained; exclusion proportionate to impropriety given degree of unfairness, risk of unreliability, and undermining of rights",
+        "quote": "We order that evidence of the appellant's statements to 'Scott' is inadmissible at his trial."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "First New Zealand appellate decision to exclude evidence obtained through 'scenario technique' (Mr Big operation). Court expressed substantial concerns about the technique including: (1) inducements designed to place suspect under psychological pressure; (2) technique designed to place undercover officer in position of authority; (3) boss's opportunity to exploit police file details during interrogation; (4) potential to circumvent suspect's rights. Operation involved 21 scenarios over 5 months, payments totaling $2,600, exposure to affluent lifestyle, and culminated in isolated interrogation. Appellant was young (21), inexperienced, vulnerable to familial loyalty appeals. Court noted technique had been used 6 times in NZ since 2006.",
+    "reasoning_summary": "Court of Appeal reversed High Court and excluded confession obtained through elaborate 5-month undercover operation. While acknowledging scenario technique had been accepted in Cameron and was not invariably unfair, Court found this particular operation unfair due to its nature and scale. Key factors: substantial psychological pressure through inducements and befriending; interrogation exploiting trust and police file information; circumvention of previously exercised rights to counsel and silence; appellant's youth and vulnerability; substantial deceit; risk of false confession; disadvantage at trial. Despite seriousness of homicide charge and probative value of confession, Court found degree of unfairness, risk of unreliability, and undermining of rights outweighed considerations favoring admission. Court emphasized that effective and credible justice system must give effect to rule of law and consider long-term effects on justice system, not just immediate case."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a landmark decision on the scenario technique in New Zealand. The Court's analysis is detailed and comprehensive. All key factors and reasoning have been extracted. The judgment was later reversed by the Supreme Court (noted in KeyCite), but this extraction reflects only the Court of Appeal decision as presented.",
+    "processed_date": "2026-07-30T13:33:21.238481",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.89,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:33:21.244158",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "six",
+          "start_position": 1909,
+          "end_position": 1912,
+          "parsed_value": 6.0,
+          "context": "isk of false confessions;\ntechnique used in NZ on >>>six<<< previous occasions; technique caused Court concer"
+        },
+        {
+          "text": "five",
+          "start_position": 5652,
+          "end_position": 5656,
+          "parsed_value": 5.0,
+          "context": "“Mr Big”. 2 Police initiated the appellant over a >>>five<<<-month period, beginning in\n\nWichman v R, [2014] N"
+        },
+        {
+          "text": "one",
+          "start_position": 9212,
+          "end_position": 9215,
+          "parsed_value": 1.0,
+          "context": " induced it.\nThe Crown case\n[9]\nThe baby girl was >>>one<<< of twins born prematurely to the appellant and hi"
+        },
+        {
+          "text": "one",
+          "start_position": 9555,
+          "end_position": 9558,
+          "parsed_value": 1.0,
+          "context": "e frustrated when the baby cried.\nIt is said that >>>one<<< evening between 22 January 2009 and 4 March 2009 "
+        },
+        {
+          "text": "four",
+          "start_position": 11276,
+          "end_position": 11280,
+          "parsed_value": 4.0,
+          "context": " told that his name would go into a draw to win a >>>four<<<-wheel drive adventure in Rotorua. Of\ncourse this,"
+        },
+        {
+          "text": "four",
+          "start_position": 11589,
+          "end_position": 11593,
+          "parsed_value": 4.0,
+          "context": "from his home and took him to Rotorua. There\nwere >>>four<<< other people in the van, all undercover police of"
+        },
+        {
+          "text": "One",
+          "start_position": 11651,
+          "end_position": 11654,
+          "parsed_value": 1.0,
+          "context": "eople in the van, all undercover police officers. >>>One<<< of them, “Ben”, had instructions\nto befriend the "
+        },
+        {
+          "text": "four",
+          "start_position": 11762,
+          "end_position": 11766,
+          "parsed_value": 4.0,
+          "context": "t. The party travelled to Rotorua where they went >>>four<<<-wheel driving and go-\nkarting. At lunch the appel"
+        },
+        {
+          "text": "Two",
+          "start_position": 12286,
+          "end_position": 12289,
+          "parsed_value": 2.0,
+          "context": "on 5 February 2013 to enlist his help with a job. >>>Two<<< days later Ben took him\nto a mall in Albany where"
+        },
+        {
+          "text": "one",
+          "start_position": 13738,
+          "end_position": 13741,
+          "parsed_value": 1.0,
+          "context": " prized honesty and loyalty among its members. In >>>one<<< he witnessed\na member being fired for his bad att"
+        },
+        {
+          "text": "two",
+          "start_position": 15439,
+          "end_position": 15442,
+          "parsed_value": 2.0,
+          "context": "he of firearms to Ben's car. The weapons included >>>two<<< AK47s, two\nshotguns, pistols and a small machine "
+        },
+        {
+          "text": "two",
+          "start_position": 15450,
+          "end_position": 15453,
+          "parsed_value": 2.0,
+          "context": "rms to Ben's car. The weapons included two AK47s, >>>two<<<\nshotguns, pistols and a small machine gun.\n[23]\nO"
+        },
+        {
+          "text": "one",
+          "start_position": 17344,
+          "end_position": 17347,
+          "parsed_value": 1.0,
+          "context": "nisation.\nThe interview\n[28]\nThe interview lasted >>>one<<< hour and 37 minutes. It began with a conversation"
+        },
+        {
+          "text": "four",
+          "start_position": 29173,
+          "end_position": 29177,
+          "parsed_value": 4.0,
+          "context": "matter for the jury. 22\n[47]\nWe draw attention to >>>four<<< features of the technique that cause concern. Fir"
+        },
+        {
+          "text": "five",
+          "start_position": 31864,
+          "end_position": 31868,
+          "parsed_value": 5.0,
+          "context": " engaged\nthe appellant in simulated crimes over a >>>five<<<-month period. 28 They explained that they knew po"
+        },
+        {
+          "text": "three",
+          "start_position": 32764,
+          "end_position": 32769,
+          "parsed_value": 3.0,
+          "context": "eading case, Tofilau v R, the\nHigh Court rejected >>>three<<< bases for exclusion: inducement, involuntariness "
+        },
+        {
+          "text": "six",
+          "start_position": 35183,
+          "end_position": 35186,
+          "parsed_value": 6.0,
+          "context": "e in 2006. We understand that it has been used on >>>six<<<\noccasions. Counsel could not point to any particu"
+        },
+        {
+          "text": "three",
+          "start_position": 41199,
+          "end_position": 41204,
+          "parsed_value": 3.0,
+          "context": "he appellant no\nincentives to lie. It offered him >>>three<<<: membership of a “family”, material rewards, and "
+        },
+        {
+          "text": "one",
+          "start_position": 43388,
+          "end_position": 43391,
+          "parsed_value": 1.0,
+          "context": "ading New Zealand case is still R v Barlow. 46 In >>>one<<< recent case, K (CA106/13)\nv R, which involved an "
+        },
+        {
+          "text": "two",
+          "start_position": 43519,
+          "end_position": 43522,
+          "parsed_value": 2.0,
+          "context": "his Court reviewed the authorities and identified\n>>>two<<< considerations: whether the exchange between the "
+        },
+        {
+          "text": "three",
+          "start_position": 44191,
+          "end_position": 44196,
+          "parsed_value": 3.0,
+          "context": " in very different circumstances. It is\ntrue that >>>three<<< years had passed since the last interview, but th"
+        },
+        {
+          "text": "ONE",
+          "start_position": 57932,
+          "end_position": 57935,
+          "parsed_value": 1.0,
+          "context": "26\nR v Mentuck 2001 SCC 76, [2001] 3 SCR 442; R v >>>ONE<<< 2001 SCC 77, [2001] 3 SCR 478.\n27\nTofilau v R [20"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

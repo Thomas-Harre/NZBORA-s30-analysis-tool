@@ -1,0 +1,230 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Roberts v Police",
+    "year": 2024,
+    "citation": "[2024] NZCA 443",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Whata J (Palmer J, Whata J, Downs J)",
+    "counsel_prosecution": "P D Marshall and T Zhang; Crown Law Office | Te Tari Ture o te Karauna, Wellington",
+    "counsel_defence": "L A Elborough and T Sutcliffe"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of cannabis for supply",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "na",
+    "note": "This is a leave application for a second appeal. The Court of Appeal granted leave but has not yet determined the substantive appeal. The District Court excluded the evidence but the High Court reversed that decision and admitted it."
+  },
+  "evidence_details": {
+    "type_of_evidence": "1,047 g of cannabis found in orange bucket in boot of vehicle during inventory search",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "There was nothing unreasonable about the search, nor was it carried out for an ulterior motive, and so it did not breach the right to be free from unreasonable search and seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The High Court found no breach of s 21. The District Court found the search unlawful but did not explicitly characterize it as a NZBORA breach in the excerpts provided."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Judge K B F Saunders held the inventory search was unlawful but, in light of the balancing exercise in s 30(3) of the Evidence Act, the improperly obtained evidence was admissible.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "The District Court judgment summary does not discuss this factor explicitly in the excerpts provided."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "The Constable nevertheless acted in good faith and the offending was moderately serious, and excluding the evidence would be wholly disproportionate.",
+      "note": "The District Court found the officer acted in good faith, which characterizes the impropriety as inadvertent rather than deliberate or reckless."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Constable nevertheless acted in good faith and the offending was moderately serious, and excluding the evidence would be wholly disproportionate.",
+      "note": "The District Court characterized the offending as 'moderately serious' in the context of finding exclusion would be disproportionate."
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The District Court concluded that 'excluding the evidence would be wholly disproportionate' but did not expressly articulate the two limbs of the s 30(2)(b) balancing process in the excerpts provided."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Casey v R [2021] NZCA 29 at [21]",
+        "case_name": "Casey v R",
+        "neutral_citation": "[2021] NZCA 29",
+        "court": "NZCA",
+        "year": 2021
+      },
+      {
+        "verbatim": "Gardner v Police [2022] NZHC 1258 at [67]",
+        "case_name": "Gardner v Police",
+        "neutral_citation": "[2022] NZHC 1258",
+        "court": "NZHC",
+        "year": 2022
+      },
+      {
+        "verbatim": "Zhang v Auckland Council [2016] NZCA 332 at [11]",
+        "case_name": "Zhang v Auckland Council",
+        "neutral_citation": "[2016] NZCA 332",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "McAllister v R [2014] NZCA 175, [2014] 2 NZLR 764 at [36]",
+        "case_name": "McAllister v R",
+        "neutral_citation": "[2014] NZCA 175",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Wedge v R [2024] NZCA 259 at [12]",
+        "case_name": "Wedge v R",
+        "neutral_citation": "[2024] NZCA 259",
+        "court": "NZCA",
+        "year": 2024
+      }
+    ],
+    "precedent_application": "The High Court applied Casey v R to hold that inventory searches are conducted for the benefit of the owner and broader interests, including to protect the impounding agent, and that there is no requirement for reasonable grounds to believe that an item of value or danger may be in the vehicle. The Court of Appeal noted that Wedge v R recently stated that the law relating to inventory searches is generally well-settled, but distinguished this case as raising a specific issue about the scope of the power to search for dangerous items.",
+    "specific_reasoning": "The High Court held it was bound by Casey v R and that the Senior Constable's invariable practice of conducting inventory checks to protect police from subsequent claims was lawful. The Court of Appeal granted leave because the specific question of whether a police officer may search for dangerous items where such items are not reasonably likely to be present is a matter of public importance not fully addressed by existing precedent, and because two experienced trial judges reached different conclusions on the lawfulness of the search."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Cannabis found in inventory search",
+        "admissible": true,
+        "reason": "High Court found search lawful; District Court found search unlawful but exclusion would be disproportionate under s 30",
+        "quote": "Judge K B F Saunders held the inventory search was unlawful but, in light of the balancing exercise in s 30(3) of the Evidence Act, the improperly obtained evidence was admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This is a leave application for a second appeal, not a final determination. The case involves the scope of inventory searches for dangerous items when a vehicle is impounded. The Court of Appeal noted that the Senior Constable 'routinely searches all cars that she impounds for dangerous items regardless of the circumstances in which the impounding occurs' and that this practice raises questions about whether some restriction should be imposed on the power to search for dangerous items.",
+    "reasoning_summary": "The Court of Appeal granted leave to appeal on the narrow question of whether a police officer may search an impounded car for dangerous items where dangerous items are not reasonably likely to be present. This is a matter of public importance with broad application. The District Court found the search unlawful because there was insufficient objective justification (the owner had removed all property he wanted), but admitted the evidence because the officer acted in good faith, the offending was moderately serious, and exclusion would be disproportionate. The High Court reversed, finding the search lawful under Casey v R. The substantive appeal has not yet been determined."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_3_factors.a_right_importance",
+      "s30_2b_balance.weight_given_to_impropriety",
+      "s30_2b_balance.effective_credible_justice"
+    ],
+    "reviewer_notes": "This is a leave application decision, not a final determination on the merits. The s 30 analysis is based on the District Court's decision as summarized in the Court of Appeal judgment. The full reasoning of the District Court may contain additional factors not captured in the summary. The High Court found the search lawful and therefore did not engage in s 30 analysis. The substantive appeal will be heard later and may provide a fuller s 30 analysis if the Court of Appeal finds the search unlawful.",
+    "processed_date": "2026-07-30T19:47:10.150711",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.65,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:47:10.151461",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2909,
+          "end_position": 2912,
+          "parsed_value": 1.0,
+          "context": "bis. Mr\nRoberts' fingerprints were later found on >>>one<<< of the rubbish bags containing cannabis that were"
+        },
+        {
+          "text": "one",
+          "start_position": 6285,
+          "end_position": 6288,
+          "parsed_value": 1.0,
+          "context": "imb, a matter of general or public importance is “>>>one<<< raising an important question\nof law having broad"
+        },
+        {
+          "text": "two",
+          "start_position": 7804,
+          "end_position": 7807,
+          "parsed_value": 2.0,
+          "context": "search for dangerous items. We also note that the >>>two<<< very experienced trial Court\nJudges reached diffe"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

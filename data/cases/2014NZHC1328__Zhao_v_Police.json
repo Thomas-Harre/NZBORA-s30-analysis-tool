@@ -1,0 +1,422 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Zhao v Police",
+    "year": 2014,
+    "citation": "[2014] NZHC 1328",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Keane J",
+    "counsel_prosecution": "J B Hamlin; Crown Solicitor, Auckland",
+    "counsel_defence": "N K McDonald; Oranga Law, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol level, 776 micrograms",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against conviction on ground that constable did not advise without delay of right to elect blood sample"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result showing 776 micrograms of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Alleged breach of s 77(3)(a) Land Transport Act 1998 duty to advise without delay",
+        "quote": null
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The case concerned compliance with statutory duties under the Land Transport Act 1998, not NZBORA rights. The Supreme Court in Birchler stated that non-compliance with statutory preconditions means s 30 of the Evidence Act 2006 does not apply."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "On the constable's complete evidence, therefore, I conclude that the Judge was entitled to hold that he had complied with his s 77(3)(a) duty without delay and had no need to consider a Wheeler calculation with the difficulties that entails.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed as s 30 did not apply"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed as no impropriety was found"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Section 30 balancing exercise not reached because the Supreme Court in Birchler held that s 30 does not apply where statutory preconditions are not met. The court found the preconditions were met."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Aylwin v Police [2008] NZSC 113, [2009] 2 NZLR 1",
+        "case_name": "Aylwin v Police",
+        "neutral_citation": "[2008] NZSC 113",
+        "court": "NZSC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Birchler v NZ Police [2010] NZSC 109, [2011] 1 NZLR 169",
+        "case_name": "Birchler v NZ Police",
+        "neutral_citation": "[2010] NZSC 109",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Wheeler v New Zealand Police HC Auckland CRI-2009-404-000150, 31 August 2009",
+        "case_name": "Wheeler v New Zealand Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Talwar v New Zealand Police [2013] NZHC 315",
+        "case_name": "Talwar v New Zealand Police",
+        "neutral_citation": "[2013] NZHC 315",
+        "court": "NZHC",
+        "year": 2013
+      },
+      {
+        "verbatim": "Leota v New Zealand Police HC Auckland CRI-2009-404-373, 4 March 2010",
+        "case_name": "Leota v New Zealand Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Cullen v New Zealand Police [2014] NZHC 1252",
+        "case_name": "Cullen v New Zealand Police",
+        "neutral_citation": "[2014] NZHC 1252",
+        "court": "NZHC",
+        "year": 2014
+      }
+    ],
+    "precedent_application": "The court distinguished Wheeler v New Zealand Police, where time discrepancies between officer's watch and device times were fatal to admissibility. Here, the court found the constable's complete evidence showed a constant 13-14 minute discrepancy, with only a one minute difference between start and end discrepancies, which was insignificant given the different events being recorded.",
+    "specific_reasoning": "The court applied Birchler's principle that s 30 does not apply where statutory preconditions are not met. It distinguished Wheeler by finding the officer's time-keeping was sufficiently accurate and consistent. The court noted that the one minute difference between the 13 minute discrepancy at the start and 14 minute discrepancy at the end was insignificant because the officer's recorded times and device times did not correspond to identical events."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": true,
+        "reason": "Constable complied with s 77(3)(a) duty to advise without delay. Time discrepancies between officer's cell phone and device were constant (13-14 minutes) and the one minute variation was insignificant given the different events being recorded.",
+        "quote": "On the constable's complete evidence, therefore, I conclude that the Judge was entitled to hold that he had complied with his s 77(3)(a) duty without delay and had no need to consider a Wheeler calculation with the difficulties that entails. I dismiss the appeal."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case turned on technical analysis of time-keeping discrepancies between an officer's cell phone and an evidential breath testing device. The court distinguished Wheeler by finding the discrepancies here were more consistent and the one minute variation was explained by the different events being recorded by officer versus device.",
+    "reasoning_summary": "The appeal was dismissed because the court found the constable's time-keeping was sufficiently accurate and consistent. The 13-14 minute discrepancy between his cell phone and the device was constant, and the one minute difference between start and end discrepancies was insignificant because the times recorded by the officer and device did not correspond to identical events. The constable therefore complied with his statutory duty to advise without delay, and the breath test result was properly admitted."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case did not involve a s 30 Evidence Act analysis because the Supreme Court in Birchler held that s 30 does not apply where statutory preconditions under the Land Transport Act are not met. The court found the preconditions were met, so the evidence was admissible without any s 30 balancing. All s 30(3) factors are therefore marked as not engaged.",
+    "processed_date": "2026-07-30T13:42:37.290395",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.56,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:42:37.290962",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 365,
+          "end_position": 368,
+          "parsed_value": 1.0,
+          "context": "ended\nmotor accident at intersection and spoke to >>>one<<< of the drivers who told him that the other driver"
+        },
+        {
+          "text": "four",
+          "start_position": 999,
+          "end_position": 1003,
+          "parsed_value": 4.0,
+          "context": "e understood what he had explained to\nher; Z made >>>four<<< attempts at breath test and succeeded on second a"
+        },
+        {
+          "text": "six",
+          "start_position": 3726,
+          "end_position": 3729,
+          "parsed_value": 6.0,
+          "context": "crograms. She was\nfined $750 and disqualified for >>>six<<< months.\n[2]\nMs Zhao appeals her conviction on the"
+        },
+        {
+          "text": "one",
+          "start_position": 4473,
+          "end_position": 4476,
+          "parsed_value": 1.0,
+          "context": "om Avenue and Manukau Road, Auckland. He spoke to >>>one<<< of the\ndrivers, who told him that the other drive"
+        },
+        {
+          "text": "two",
+          "start_position": 6112,
+          "end_position": 6115,
+          "parsed_value": 2.0,
+          "context": "14 WL 2999741\n © Thomson Reuters.\n3\n[9]\nTo supply >>>two<<< breath samples, as she had to, Ms Zhao made four "
+        },
+        {
+          "text": "four",
+          "start_position": 6160,
+          "end_position": 6164,
+          "parsed_value": 4.0,
+          "context": "y two breath samples, as she had to, Ms Zhao made >>>four<<< attempts. She succeeded on her\nsecond and fourth "
+        },
+        {
+          "text": "one",
+          "start_position": 7163,
+          "end_position": 7166,
+          "parsed_value": 1.0,
+          "context": "to a lawyer but had first to find out the name of >>>one<<<\nfrom a friend. The constable allowed her to ring "
+        },
+        {
+          "text": "two",
+          "start_position": 7875,
+          "end_position": 7878,
+          "parsed_value": 2.0,
+          "context": "r\n[15]\nMs McDonald, Ms Zhao's counsel, relying on >>>two<<< decisions of this Court, especially Wheeler v New"
+        },
+        {
+          "text": "nine",
+          "start_position": 8445,
+          "end_position": 8449,
+          "parsed_value": 9.0,
+          "context": "evidential breath test, the constable had delayed >>>nine<<< - 10 minutes before advising\nMs Zhao of the posit"
+        },
+        {
+          "text": "one",
+          "start_position": 9513,
+          "end_position": 9516,
+          "parsed_value": 1.0,
+          "context": "reme Court confirmed that, to prove that offence, >>>one<<< of the four matters the\nprosecution has to establ"
+        },
+        {
+          "text": "four",
+          "start_position": 9524,
+          "end_position": 9528,
+          "parsed_value": 4.0,
+          "context": "confirmed that, to prove that offence, one of the >>>four<<< matters the\nprosecution has to establish is “that"
+        },
+        {
+          "text": "four",
+          "start_position": 11397,
+          "end_position": 11401,
+          "parsed_value": 4.0,
+          "context": "ly.\n[24]\nThe Supreme Court did not state that the >>>four<<< matters essential to the offence are elements to "
+        },
+        {
+          "text": "two",
+          "start_position": 11812,
+          "end_position": 11815,
+          "parsed_value": 2.0,
+          "context": "ourt has ruled, in a manner consistent with those >>>two<<< Supreme Court decisions,\nthat positive breath tes"
+        },
+        {
+          "text": "nine",
+          "start_position": 12100,
+          "end_position": 12104,
+          "parsed_value": 9.0,
+          "context": "under s 64(2). Unexplained delays ranging between >>>nine<<< — 11 minutes have been found to be fatal. 5\n[26]\n"
+        },
+        {
+          "text": "One",
+          "start_position": 12663,
+          "end_position": 12666,
+          "parsed_value": 1.0,
+          "context": "(2014)\n2014 WL 2999741\n © Thomson Reuters.\n5\n[27]\n>>>One<<< of those cases is Wheeler v New Zealand Police, o"
+        },
+        {
+          "text": "six",
+          "start_position": 13524,
+          "end_position": 13527,
+          "parsed_value": 6.0,
+          "context": "device recorded that the test began at 8.28 pm, a >>>six<<< minute discrepancy. Then, he noted that\nhe advise"
+        },
+        {
+          "text": "four",
+          "start_position": 13788,
+          "end_position": 13792,
+          "parsed_value": 4.0,
+          "context": "times his times differed as between\nthemselves by >>>four<<< minutes.\n[30]\nDuffy J assumed the device to be ac"
+        },
+        {
+          "text": "four",
+          "start_position": 14023,
+          "end_position": 14027,
+          "parsed_value": 4.0,
+          "context": "pellant had delayed beginning the breath\ntest for >>>four<<< minutes. But as to that there was no evidence and"
+        },
+        {
+          "text": "seven",
+          "start_position": 14327,
+          "end_position": 14332,
+          "parsed_value": 7.0,
+          "context": "the officer's times, Duffy J said, he had delayed >>>seven<<< minutes after obtaining the positive result\nin gi"
+        },
+        {
+          "text": "two",
+          "start_position": 14886,
+          "end_position": 14889,
+          "parsed_value": 2.0,
+          "context": "possible. It incorporated the more extreme of the >>>two<<< discrepancies\nbetween the officer's times and the"
+        },
+        {
+          "text": "six",
+          "start_position": 14999,
+          "end_position": 15002,
+          "parsed_value": 6.0,
+          "context": "mes, 10 minutes. That between the start times was >>>six<<<\nminutes. But, on the evidence, Duffy J held, that"
+        },
+        {
+          "text": "seven",
+          "start_position": 15298,
+          "end_position": 15303,
+          "parsed_value": 7.0,
+          "context": "gous reasoning, a delay\nlying conceivably between >>>seven<<< — 19 minutes, but seven minutes was accepted not "
+        },
+        {
+          "text": "seven",
+          "start_position": 15322,
+          "end_position": 15327,
+          "parsed_value": 7.0,
+          "context": "lying conceivably between seven — 19 minutes, but >>>seven<<< minutes was accepted not to involve an\nunreasonab"
+        },
+        {
+          "text": "two",
+          "start_position": 15561,
+          "end_position": 15564,
+          "parsed_value": 2.0,
+          "context": "at there was no unreasonable delay.\n[34]\nAs these >>>two<<< cases illustrate, everything depends on how scrup"
+        },
+        {
+          "text": "four",
+          "start_position": 16576,
+          "end_position": 16580,
+          "parsed_value": 4.0,
+          "context": "ose discrepancies differ\nas between themselves by >>>four<<< minutes, just as in Wheeler. The constable must h"
+        },
+        {
+          "text": "nine",
+          "start_position": 16887,
+          "end_position": 16891,
+          "parsed_value": 9.0,
+          "context": "She then subtracts the time\nthe breath test took, >>>nine<<< minutes (the device printout records the first ev"
+        },
+        {
+          "text": "six",
+          "start_position": 17049,
+          "end_position": 17052,
+          "parsed_value": 6.0,
+          "context": "tends, the constable delayed giving the advice by >>>six<<< minutes.\n[38]\nAccordingly, Ms McDonald submits, t"
+        },
+        {
+          "text": "three",
+          "start_position": 17727,
+          "end_position": 17732,
+          "parsed_value": 3.0,
+          "context": "rst incomplete test. That for the second test was >>>three<<< minutes later at 8.17 pm\nand, when related to the"
+        },
+        {
+          "text": "one",
+          "start_position": 17865,
+          "end_position": 17868,
+          "parsed_value": 1.0,
+          "context": "lts in a 13 minute discrepancy. There is, then, a\n>>>one<<< minute difference between that discrepancy and th"
+        },
+        {
+          "text": "one",
+          "start_position": 17976,
+          "end_position": 17979,
+          "parsed_value": 1.0,
+          "context": "ute discrepancy at the end of the test.\n[41]\nThat >>>one<<< minute difference is insignificant. The event tim"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

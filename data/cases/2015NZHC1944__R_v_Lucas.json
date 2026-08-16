@@ -1,0 +1,357 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Lucas",
+    "year": 2015,
+    "citation": "[2015] NZHC 1944",
+    "court": "NZHC",
+    "court_location": "Timaru",
+    "judge_name": "Mander J",
+    "counsel_prosecution": "A R McRae",
+    "counsel_defence": "R Glover and D Brown"
+  },
+  "charges_context": {
+    "nature_of_charges": "Party to manslaughter and assault with intent to rob",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial application by Crown for admissibility ruling under s 101 Criminal Procedure Act 2011"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Contents of handbag including cellphone data (contacts list, text messages), receipt with phone numbers, and data from two SIM cards",
+    "evidence_categories": [
+      "digital_electronic",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "no"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "The right to be free from unlawful search and seizure is enshrined in the New Zealand Bill of Rights Act 1990 and the importance of the right also underpins the ethos of the Act."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The police action involved a serious breach of a person's right to be free from unreasonable search."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Having concluded the evidence was improperly obtained, I must now consider whether exclusion of that evidence would be proportionate to the Police impropriety.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "I therefore consider the right breached to be important (freedom from unlawful search and seizure, and privacy), and the intrusion must be considered serious.",
+      "note": "Court noted privacy interests in handbag are relatively high, and privacy interest in cellphone is very high per Supreme Court and Court of Appeal authority"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_exclusion",
+      "quote": "In this case, the nature of the impropriety is somewhat unusual. I would suggest the conduct of the police bordered perhaps on reckless, but was not in bad faith.",
+      "note": "Court found police could have obtained warrant with reasonable forethought and avoided the situation"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As previously stated, it is solely directed to the attribution of names to numbers already known. In this respect, the evidence does not appear to be substantive. Indeed, Mr McRae on behalf of the Crown confirmed that the contact information and the attribution of telephone numbers can likely be obtained from alternate sources.",
+      "note": "Court found nature and quality of evidence to be relatively low"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Ms Lucas is charged with serious violent offending involving an alleged homicide.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "As I have already observed, however, the situation could have been avoided and a warrant obtained before and after Ms Lucas was brought to the police station. The police did not need to inform Ms Lucas of the telecommunications information they had obtained before acquiring a warrant, yet they chose to do so.",
+      "note": "Court found alternative investigatory techniques were available - police could have obtained a warrant"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": "financial compensation",
+      "quote": "Though Mr McRae initially contended in written submissions that financial compensation might be an alternative remedy in this case, it was conceded in oral argument that exclusion would likely be the only adequate remedy.",
+      "note": "Crown initially suggested financial compensation but conceded exclusion was the only adequate remedy"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "It seems to me the urgency complained of by Detective Dalziel was a product of the police's making.",
+      "note": "Court found no real urgency existed - police had ample time to obtain warrant (approximately 7 hours from when Ms Lucas returned to station until interview completed)"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Availability of evidence from other sources",
+        "direction": "favours_exclusion",
+        "quote": "I understand it can be sourced from other material."
+      },
+      {
+        "description": "Evidence not particularly critical or valuable",
+        "direction": "favours_exclusion",
+        "quote": "The charges Ms Lucas faces are serious, however, it was not demonstrated to me that the evidence was particularly critical or valuable, or carried great probative weight."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious breach that was readily avoidable",
+      "quote": "The police action involved a serious breach of a person's right to be free from unreasonable search. In my view, the illegality was readily avoidable."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted balancing exercise and concluded exclusion was proportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "McLean v R [2015] NZCA 101",
+        "case_name": "McLean v R",
+        "neutral_citation": "[2015] NZCA 101",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Dotcom v Attorney-General [2014] NZSC 199",
+        "case_name": "Dotcom v Attorney-General",
+        "neutral_citation": "[2014] NZSC 199",
+        "court": "NZSC",
+        "year": 2014
+      },
+      {
+        "verbatim": "Carroll v R [2011] NZCA 174",
+        "case_name": "Carroll v R",
+        "neutral_citation": "[2011] NZCA 174",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Taylor [2009] NZCA 462",
+        "case_name": "R v Taylor",
+        "neutral_citation": "[2009] NZCA 462",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Police v Mulligan [1989] DCR 381 (DC)",
+        "case_name": "Police v Mulligan",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 1989
+      },
+      {
+        "verbatim": "R v Sanders [1994] 3 NZLR 450 (CA)",
+        "case_name": "R v Sanders",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court relied heavily on McLean v R which had very similar facts involving warrantless search of cellphone. Court also relied on Dotcom v Attorney-General for Supreme Court's comments on high privacy interests in cellphones and computers. Carroll v R was distinguished as involving lower impropriety where Crown conceded unlawfulness and evidence was admitted.",
+    "specific_reasoning": "Court applied McLean v R's reasoning that privacy interest in cellphone is high and cannot be searched without warrant except in narrow circumstances. Court distinguished Carroll v R where evidence was admitted despite impropriety, noting that in Carroll the impropriety was lower and Crown had conceded the unlawfulness. Court also applied Dotcom principle that searches of computers and smartphones raise special privacy concerns due to nature and extent of information they hold."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Contents of handbag including cellphone data, receipt with phone numbers, and SIM card data",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety - serious breach of right to be free from unreasonable search, readily avoidable, alternative investigatory techniques available, evidence not particularly critical and available from other sources",
+        "quote": "Having had regard to the relevant factors, I must step back and consider whether the exclusion of the evidence would be proportionate to the impropriety. In this case I have reached the conclusion that exclusion would be a proportionate response."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved detailed statutory interpretation of 'place' under s 15 of Search and Surveillance Act 2012. Court held that 'place' does not encompass items of personal property like handbags, but refers to geographical or physical locations. Court found a narrow lacuna in warrantless search powers where police could not search personal property of person at police station who was not yet arrested or detained. Court also found that any urgency was police-generated and avoidable.",
+    "reasoning_summary": "Court first determined that s 15 of Search and Surveillance Act did not authorize the search because 'place' does not include items of personal property like handbags. Even if s 15 applied, the urgency precondition was not met as police had ample time to obtain warrant. Having found evidence improperly obtained, Court conducted s 30 balancing exercise. Court found: (1) right breached was important and intrusion serious; (2) impropriety bordered on reckless and was readily avoidable; (3) evidence was of low quality and available from other sources; (4) offence was serious; (5) alternative investigatory techniques (warrant) were available; (6) no adequate alternative remedy to exclusion; (7) no real urgency. Court concluded exclusion was proportionate response to impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very detailed judgment with clear findings on all key issues. Court's reasoning on statutory interpretation of 'place' took up significant portion of judgment. Court explicitly addressed most s 30(3) factors. Only uncertainty is whether 'effective and credible system of justice' limb was implicitly considered even though not expressly mentioned.",
+    "processed_date": "2026-07-30T14:18:44.369739",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.94,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:18:44.370512",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 1198,
+          "end_position": 1203,
+          "parsed_value": 3.0,
+          "context": "nd assault with intent to rob. She,\ntogether with >>>three<<< other defendants, faces trial in relation to a de"
+        },
+        {
+          "text": "two",
+          "start_position": 4030,
+          "end_position": 4033,
+          "parsed_value": 2.0,
+          "context": ", was also located and copied, and the content of >>>two<<< loose SIM cards\nelectronically extracted.\nThe Sea"
+        },
+        {
+          "text": "four",
+          "start_position": 5009,
+          "end_position": 5013,
+          "parsed_value": 4.0,
+          "context": "ation of whether s 15 justified the search raises >>>four<<< issues. First, whether s 15 has application\nat al"
+        },
+        {
+          "text": "three",
+          "start_position": 11887,
+          "end_position": 11892,
+          "parsed_value": 3.0,
+          "context": "uestion. Whether it is a quarter, a half\nacre, or >>>three<<< acres cannot affect the question, if it is a ‘pla"
+        },
+        {
+          "text": "three",
+          "start_position": 12726,
+          "end_position": 12731,
+          "parsed_value": 3.0,
+          "context": "n holding that this\nwas a ‘place.’ The area is of >>>three<<< or four acres in extent. The ‘place’ is one inclo"
+        },
+        {
+          "text": "four",
+          "start_position": 12735,
+          "end_position": 12739,
+          "parsed_value": 4.0,
+          "context": " that this\nwas a ‘place.’ The area is of three or >>>four<<< acres in extent. The ‘place’ is one inclosed, hav"
+        },
+        {
+          "text": "one",
+          "start_position": 12772,
+          "end_position": 12775,
+          "parsed_value": 1.0,
+          "context": " of three or four acres in extent. The ‘place’ is >>>one<<< inclosed, having a\ngateway. Persons were admitted"
+        },
+        {
+          "text": "one",
+          "start_position": 13454,
+          "end_position": 13457,
+          "parsed_value": 1.0,
+          "context": "e bets with\nvarious persons. They remained in the >>>one<<< position throughout the races. Grove J there comm"
+        },
+        {
+          "text": "one",
+          "start_position": 15294,
+          "end_position": 15297,
+          "parsed_value": 1.0,
+          "context": "ses to remain during his hours of attendance upon >>>one<<<\nparticular spot within that area, or whether he p"
+        },
+        {
+          "text": "one",
+          "start_position": 15390,
+          "end_position": 15393,
+          "parsed_value": 1.0,
+          "context": "er he prefers to move-about within that area from >>>one<<<\nspot to another as he is minded. The Act speaks o"
+        },
+        {
+          "text": "one",
+          "start_position": 15558,
+          "end_position": 15561,
+          "parsed_value": 1.0,
+          "context": "ce the bookmaker must fix himself on and use only >>>one<<< spot, he would always\nhave it in his power to eva"
+        },
+        {
+          "text": "one",
+          "start_position": 26246,
+          "end_position": 26249,
+          "parsed_value": 1.0,
+          "context": "est potentially became available. Leaving that to >>>one<<< side, events\nshowed the police had since that aft"
+        },
+        {
+          "text": "seven",
+          "start_position": 26324,
+          "end_position": 26329,
+          "parsed_value": 7.0,
+          "context": "police had since that afternoon, or at least some >>>seven<<< hours, from when Ms Lucas was\nreturned to the pol"
+        },
+        {
+          "text": "one",
+          "start_position": 30852,
+          "end_position": 30855,
+          "parsed_value": 1.0,
+          "context": "n,\nitemised and kept for safekeeping.\n[46]\nBefore >>>one<<< of the constables interviewed Mr McLean, he remov"
+        },
+        {
+          "text": "seven",
+          "start_position": 35395,
+          "end_position": 35400,
+          "parsed_value": 7.0,
+          "context": "dealing\nwith the matter. She did not.\n[51]\nAround >>>seven<<< months later an unwarranted search of the bag was"
+        },
+        {
+          "text": "One",
+          "start_position": 36793,
+          "end_position": 36796,
+          "parsed_value": 1.0,
+          "context": "ndamental rights, including the\nright to privacy. >>>One<<< manifestation of this, is the principle that warr"
+        },
+        {
+          "text": "one",
+          "start_position": 36902,
+          "end_position": 36905,
+          "parsed_value": 1.0,
+          "context": "s searches are only justified\nwhen falling within >>>one<<< of the narrow exceptions in the Search and Survei"
+        },
+        {
+          "text": "one",
+          "start_position": 37329,
+          "end_position": 37332,
+          "parsed_value": 1.0,
+          "context": "have\nconfirmed, the privacy interest attaching to >>>one<<<'s cellphone, which contains personal information,"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

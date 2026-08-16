@@ -1,0 +1,234 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Park v Police",
+    "year": 2008,
+    "citation": "HC Auckland CRI-2008-404-208, 22 September 2008",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Harrison J",
+    "counsel_prosecution": "Anna Longdill (Meredith Connell, Auckland)",
+    "counsel_defence": "Nicola Scott (Public Defence Service, Manukau)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against conviction in District Court at Auckland on 24 June 2008"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test results",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "Mr Park's counsel, Mrs Nicola Scott, submits that the District Court Judge erred in law in determining that during the breath testing process Mr Park had an appreciable understanding of his rights under s 23 New Zealand Bill of Rights Act 1990 (NZBORA) to instruct and consult with a lawyer without delay or that the police officer did all that was required of him to preserve those rights."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The High Court found no breach occurred; the District Court Judge correctly found that the constable properly explained Mr Park's NZBORA rights to consult a lawyer and that there was nothing to put the officer on inquiry or notice at any stage to the effect that Mr Park did not understand his rights."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I am unable on appeal to find any basis upon which to conclude this factual conclusion was not available to Judge Thorburn.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": null,
+      "direction": "favours_exclusion",
+      "quote": "While the right to counsel is important, any breach here was unintentional and not deliberate or reckless.",
+      "note": "Court acknowledged importance of right to counsel in hypothetical s 30 analysis"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "While the right to counsel is important, any breach here was unintentional and not deliberate or reckless.",
+      "note": "Hypothetical analysis assuming breach had been found"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature of the evidence is, as Ms Longdill points out, of a high quality, reliable and central to the prosecution case (indeed it was not challenged at hearing).",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offence of driving with an excess breath alcohol is serious because it raises public safety concerns.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Whether legal advice would have made any practical difference to the outcome",
+        "direction": "favours_admission",
+        "quote": "But most decisively, as Mrs Scott realistically accepts, a legal advisor would have been unable to assist Mr Park once the breath testing mechanism recorded a reading of 903 micrograms where its accuracy was not in issue... Simply put, legal advice would not have assisted Mr Park in these particular circumstances."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted hypothetical s 30 analysis: 'Exclusion of the breath test result would be disproportionate to any impropriety in failing to properly communicate Mr Park's NZBORA right to consult a lawyer. The statutory balancing exercise would lead inexorably to admission.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Browne v Police HC Hamilton AP6/95 16 June 1995",
+        "case_name": "Browne v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528 (CA)",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      }
+    ],
+    "precedent_application": "The Court applied Penlington J's formulation in Browne v Police regarding the test for whether a suspect understood their rights, which accords with Richardson J's test in R v Mallinson that the crucial question is whether it was brought home to the arrested person that he or she had those rights.",
+    "specific_reasoning": "The Court followed the principle that where rights have been adequately explained, there is a strong inference that the explanation has been understood, and where there is evidence to the contrary the prosecution must prove on the balance of probabilities that the suspect did in fact understand the explanation."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test results",
+        "admissible": true,
+        "reason": "No impropriety found; District Court Judge correctly found police properly explained rights and Mr Park understood them. Hypothetically, even if evidence was improperly obtained, all statutory factors favoured admission under s 30.",
+        "quote": "In my judgment, even if the Court had found evidence from the breath test was improperly obtained, all the statutory factors favour admission: s 30(3)."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved Korean national with three years residence in New Zealand. Key factual dispute centered on whether appellant's English comprehension was sufficient to understand rights, with evidence showing cooperative behavior and good English communication until adverse breath test result disclosed (903 micrograms, more than double legal limit), at which point appellant claimed inability to understand English. Court noted this was a credibility assessment best made by trial judge who saw and heard witnesses.",
+    "reasoning_summary": "The High Court dismissed the appeal, finding the District Court Judge correctly determined that police properly explained NZBORA rights and that Mr Park understood them. The Judge was entitled to accept police evidence that Mr Park was compliant and spoke good English at the start of the procedure, but changed his approach after learning of the adverse breath test result. The Court noted that even if evidence had been improperly obtained, s 30 factors would have led inexorably to admission, particularly because legal advice would not have assisted Mr Park given the reading was more than double the legal limit and its accuracy was not challenged."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The s 30 analysis in this case is hypothetical (obiter) because the Court found no impropriety. The Court explicitly stated it would have admitted the evidence under s 30 even if impropriety had been found. All s 30(3) factor engagements are based on this hypothetical analysis in paragraphs [18]-[23].",
+    "processed_date": "2026-07-30T11:01:32.933489",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.76,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Auckland CRI-2008-404-208, 22 September 2008'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:01:32.934500",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 415,
+          "end_position": 420,
+          "parsed_value": 3.0,
+          "context": "; P Korean national; had lived\nin New Zealand for >>>three<<< years; P apprehended by Police while driving moth"
+        },
+        {
+          "text": "one",
+          "start_position": 2553,
+          "end_position": 2556,
+          "parsed_value": 1.0,
+          "context": "the District Court at Auckland on 24 June 2008 on\n>>>one<<< charge of driving with excess breath alcohol. Mr "
+        },
+        {
+          "text": "one",
+          "start_position": 2627,
+          "end_position": 2630,
+          "parsed_value": 1.0,
+          "context": "th excess breath alcohol. Mr Park's appeal raises >>>one<<< issue. His counsel, Mrs\nNicola Scott, submits tha"
+        },
+        {
+          "text": "three",
+          "start_position": 4135,
+          "end_position": 4140,
+          "parsed_value": 3.0,
+          "context": " Korean national. He has lived in New Zealand for >>>three<<< years. He works here as a hairdresser\nin partners"
+        },
+        {
+          "text": "two",
+          "start_position": 9539,
+          "end_position": 9542,
+          "parsed_value": 2.0,
+          "context": " Mr Park was able to follow his instructions. The >>>two<<< engaged in\ndiscussions. The officer gave him orth"
+        },
+        {
+          "text": "one",
+          "start_position": 13598,
+          "end_position": 13601,
+          "parsed_value": 1.0,
+          "context": "e between criminal\nproceedings on the ground that >>>one<<< is summary and another is indictable. The princip"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

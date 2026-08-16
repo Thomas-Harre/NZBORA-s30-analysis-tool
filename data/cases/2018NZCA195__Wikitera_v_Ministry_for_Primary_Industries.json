@@ -1,0 +1,252 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Wikitera v Ministry for Primary Industries",
+    "year": 2018,
+    "citation": "[2018] NZCA 195",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Mander J (with Asher J and Venning J)",
+    "counsel_prosecution": "R M A McCoubrey and N B Porter for Respondent; Crown Solicitor, Auckland for Respondent",
+    "counsel_defence": "B J Meyer and S J Mutch for Appellant Wikitera; P J Broad for Appellant Matkovich; High Street Law, Auckland for Appellant Wikitera"
+  },
+  "charges_context": {
+    "nature_of_charges": "Offences of obtaining benefits from illegally trading in paua",
+    "offence_categories": [
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Applications for leave to appeal pre-trial decision were declined"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Text messages, call data and telecommunications records obtained from telecommunications providers",
+    "evidence_categories": [
+      "digital_electronic",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Privacy interest in telecommunications data",
+        "quote": "there is a significant privacy interest that attaches to telecommunications data"
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The Court acknowledged significant privacy interests but did not find a NZBORA breach; the search was found to be lawful under s 199A of the Fisheries Act 1996"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Because we have concluded the fishery officer could not have obtained a production order and that his reliance on his warrantless power of search was reasonable, no issue arises regarding the admissibility of the evidence that was obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "there is a significant privacy interest that attaches to telecommunications data, and any unlawful acquiring of such information represents a significant intrusion on a person's right to privacy. However, we do not consider such a breach as being equivalent to an unauthorised search of personal electronic devices such as cell phones or computers which may hold an array of highly private information other than messages, such as photographs, bank information and contact lists. Nor do we consider such a search equates to the unlawful entry of a private home.",
+      "note": "This analysis was conducted hypothetically, as the Court found no impropriety"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "There is no suggestion of bad faith or recklessness on the part of the fishery officer who was acting in accordance with the ambit of his statutory search power as it was understood at that time, and for which there was some authoritative precedent.",
+      "note": "This analysis was conducted hypothetically, as the Court found no impropriety"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The quality of the evidence is high. By its nature, it was reliable and highly probative of Messrs Wikitera and Matkovich's involvement. The prosecution's case is entirely dependent on its availability.",
+      "note": "This analysis was conducted hypothetically, as the Court found no impropriety"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Because of the value placed on the paua fishery, both from an economic, environmental, and cultural perspective, the charges are to be viewed as relatively serious. They carry a maximum period of five years' imprisonment, and the quantity of paua involved exceeded 100 kilograms.",
+      "note": "This analysis was conducted hypothetically, as the Court found no impropriety"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The threshold for a production order under s 71 of the SSA requires only reasonable suspicion, and there is no realistic prospect that a production order would not have been issued (had such an application been available).",
+      "note": "The Court found that a production order was not available to the fishery officer, so this was not a case of choosing not to use an available technique"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Narrow scope of information sought",
+        "direction": "favours_admission",
+        "quote": "In the present case, the information sought from the telecommunications company was of a narrow compass, confined to information relating to incoming and outgoing calls, and text messages from and to a stipulated telephone number over a limited period."
+      },
+      {
+        "description": "Reasonable grounds for belief that offence committed",
+        "direction": "favours_admission",
+        "quote": "Judge Collins found there were reasonable grounds not just to suspect but, as is required by s 199A of the FA, to believe an offence had been committed and that evidence would be located at the place that was the subject of the intended search."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant privacy intrusion but not equivalent to most serious types of search",
+      "quote": "there is a significant privacy interest that attaches to telecommunications data, and any unlawful acquiring of such information represents a significant intrusion on a person's right to privacy. However, we do not consider such a breach as being equivalent to an unauthorised search of personal electronic devices such as cell phones or computers which may hold an array of highly private information other than messages, such as photographs, bank information and contact lists. Nor do we consider such a search equates to the unlawful entry of a private home."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The Court's s 30 analysis was hypothetical, conducted on the assumption that the evidence had been improperly obtained (which it found it was not). The Court concluded: 'Notwithstanding the privacy interest, when all factors are weighed, we would not have considered the exclusion of the evidence to have been a proportionate response had we found the evidence to have been improperly obtained.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Equal Enterprises Ltd v Director-General of Agriculture and Fisheries HC Napier CP10/93, 26 February 1993",
+        "case_name": "Equal Enterprises Ltd v Director-General of Agriculture and Fisheries",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Sanders [1994] 3 NZLR 450 (CA)",
+        "case_name": "R v Sanders",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73, [2018] 2 NZLR 1",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Leonard [2007] NZCA 452, (2007) 23 CRNZ 624",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "The Court relied on Equal Enterprises Ltd for the proposition that it would be repugnant to commonsense if a warrantless search power could not be used to obtain information from a telecommunications provider by written request. R v Sanders was cited for the principle that search and seizure are not contingent upon prior entry, and that seizure does not require prior search. Hohipa v R was cited for the proposition that lack of merit points towards refusing leave to appeal pre-trial.",
+    "specific_reasoning": "The Court applied the reasoning from Equal Enterprises Ltd that a fishery officer need not physically enter premises to conduct a search, and that a limited, specific written request suffices. The Court adopted the principle from R v Sanders that entry, search and seizure are distinct concepts and that seizure is not necessarily contingent upon prior search or entry."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Text messages, call data and telecommunications records",
+        "admissible": true,
+        "reason": "Evidence was lawfully obtained under s 199A of the Fisheries Act 1996; fishery officer had reasonable grounds to believe an offence had been committed and could lawfully exercise warrantless search power",
+        "quote": "Because we have concluded the fishery officer could not have obtained a production order and that his reliance on his warrantless power of search was reasonable, no issue arises regarding the admissibility of the evidence that was obtained."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved the intersection of the Fisheries Act 1996 and the Search and Surveillance Act 2012, with the Court finding that fishery officers could not obtain production orders because they could not apply for search warrants except in limited circumstances (private dwellings and Maori reservations). The Court also addressed whether a warrantless search power required physical entry of premises or could be exercised by written request to a record holder. The Court conducted a hypothetical s 30 analysis despite finding the evidence was lawfully obtained.",
+    "reasoning_summary": "The Court held that s 199A of the Fisheries Act 1996 authorized the fishery officer's warrantless search of telecommunications records. The officer could not have obtained a production order under s 71 of the Search and Surveillance Act 2012 because he could not apply for a search warrant (a prerequisite for a production order) except in limited circumstances not applicable here. The search did not require physical entry of premises and could be conducted by written request. The Court rejected arguments that s 199A should be read down to require a warrant for telecommunications data. In a hypothetical s 30 analysis, the Court found that even if the evidence had been improperly obtained, exclusion would not be proportionate given the lack of bad faith, the high quality and probative value of the evidence, the seriousness of the offences, and the narrow scope of the information sought."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The Court's s 30 analysis was entirely hypothetical, conducted after finding the evidence was lawfully obtained. The Court stated: 'However, for completeness, we record that had the fishery officer's reliance on s 199A been unlawful, we would not have considered the exclusion of the evidence a proportionate response to the impropriety.' All s 30 factor analysis should be understood in this context.",
+    "processed_date": "2026-07-30T15:44:34.946064",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.85,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:44:34.946653",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 7424,
+          "end_position": 7427,
+          "parsed_value": 2.0,
+          "context": "rch\nwas legal. His argument essentially rested on >>>two<<< grounds. Firstly, that the fishery officer was ab"
+        },
+        {
+          "text": "five",
+          "start_position": 13354,
+          "end_position": 13358,
+          "parsed_value": 5.0,
+          "context": "urveillance Act 2012\n[11]\nThe SSA is divided into >>>five<<< parts. Part 1 provides that the FA binds the Crow"
+        },
+        {
+          "text": "one",
+          "start_position": 20908,
+          "end_position": 20911,
+          "parsed_value": 1.0,
+          "context": "under s 71\nof the SSA if the suspected offence is >>>one<<< in respect of which a search warrant is available"
+        },
+        {
+          "text": "one",
+          "start_position": 21462,
+          "end_position": 21465,
+          "parsed_value": 1.0,
+          "context": " which the production order is being sought to be >>>one<<< for which an\nenactment specified in column 2 of t"
+        },
+        {
+          "text": "five",
+          "start_position": 34729,
+          "end_position": 34733,
+          "parsed_value": 5.0,
+          "context": "elatively serious. They carry a maximum period of >>>five<<<\nyears' imprisonment, and the quantity of paua inv"
+        },
+        {
+          "text": "four",
+          "start_position": 35096,
+          "end_position": 35100,
+          "parsed_value": 4.0,
+          "context": "ug dealing offences for which he was sentenced to >>>four<<< years' imprisonment.\n\nWikitera v Ministry for Pri"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

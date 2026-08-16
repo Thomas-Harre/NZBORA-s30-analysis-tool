@@ -1,0 +1,375 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Kuru v Police",
+    "year": 2015,
+    "citation": "[2015] NZHC 357",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Toogood J",
+    "counsel_prosecution": "L Mills",
+    "counsel_defence": "DHP Schellenberg"
+  },
+  "charges_context": {
+    "nature_of_charges": "Burglary - residential property burglary involving theft of $108,452.00 worth of jewellery from a safe",
+    "offence_categories": [
+      "property"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal from District Court decision ruling DNA evidence admissible; High Court reversed and excluded the evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "DNA profile evidence from blood samples taken in 2014 pursuant to suspect compulsion order, which was obtained based on a DNA profile from a 1998 blood sample held in Police database",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure - breach through failure to comply with CIBSA requirements for informed consent when taking 1998 blood sample",
+        "quote": "I have found it to be probable that the Police breached Mr Kuru's right, declared in s 21 of the New Zealand Bill of Rights Act 1990, to be secure against unreasonable search and seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The breach in this case was highly invasive because it involved the unlawful taking of blood, impacting on Mr Kuru's bodily integrity."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I find, therefore, that because the 1998 blood samples were not obtained by the defendant's informed consent in accordance with the prescribed procedure the 1998 blood sample was improperly obtained... The procedure adopted in 2014 is indelibly tainted by the failure of the Police to establish that the 1998 sample was properly obtained. In such circumstances, the DNA profile evidence from 2014 must also be regarded as having been improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Blanchard J acknowledged in R v Hamed that 'the case for exclusion is always stronger when a breach of the Bill of Rights Act has been found'. The breach in this case was highly invasive because it involved the unlawful taking of blood, impacting on Mr Kuru's bodily integrity. The Court of Appeal in R v Shaheed observed that a breach of this nature counts heavily against admissibility because of its invasive quality. Further, Parliament has acknowledged the seriousness of a person's right not to have his or her bodily sample taken unlawfully by prescribing a strict procedure that ensures a person is aware of all of his or her rights. It follows that the nature of the right breached in this appeal strongly favours the exclusion of the evidence.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_exclusion",
+      "quote": "In the absence of such evidence, I am not prepared to find that the officer deliberately misled Mr Kuru or otherwise acted in bad faith. I have concluded, however, that Mr Kuru did not understand that he was entitled to refuse to give a sample and that he did not have explained to him the consequences of giving one. The requirement for informed consent is fundamentally important to the integrity of the procedure; its absence in this case is a serious matter weighing against admissibility.",
+      "note": "Court found no deliberate or bad faith conduct, but found the absence of informed consent to be a serious matter weighing against admissibility"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained by the sample collected at the 2013 burglary scene is compelling evidence of Mr Kuru's involvement in the alleged crime; he is at least 300 million times more likely to have been responsible for depositing the blood on the window than somebody else. Admissibility is favoured if the improperly obtained evidence is reliable and probative evidence of guilt. Accordingly, the reliability of the sample collected in 2014 weighs heavily in favour of its admissibility.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Mr Kuru is charged with burglary which carries with it a maximum of 10 years' imprisonment. In light of the high probative value of the DNA evidence, the seriousness of this crime favours the inclusion of the challenged evidence.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "It is not possible to argue in this case that the Police should have applied to the Court in 1998 for a suspect compulsion order to obtain the databank sample. A DNA profile could not have been obtained under the suspect compulsion provisions of the CIBSA in 1998 because analysis of a blood sample taken from Mr Kuru would not tend to confirm or disprove his involvement in the commission of the cannabis offence. In the absence of an admissible foundation for obtaining the 2014 compulsion order, the Police had no other means of proving Mr Kuru's involvement in the 2013 burglary. This favours admission of the evidence.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Mr Mills for the Crown suggests that the appellant's rights could be vindicated by requiring the future removal of the 1998 sample from the Police database... I do not accept that argument. Removing the 1998 sample leaves the 2014 DNA profile in the database. In any event, ordering the removal of both DNA profiles would not adequately redress its unlawful use in this case. If the evidence were to be admitted, there is no effective alternative remedy for this breach of Mr Kuru's rights. This favours exclusion.",
+      "remedy_identified": "removal of DNA profile from database",
+      "note": "Crown proposed removal from database as alternative remedy, but court rejected this as inadequate"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Failure of Police to maintain adequate records of informed consent procedure",
+        "direction": "favours_exclusion",
+        "quote": "The inability of the prosecution to call evidence of informed consent arises in this case from the failure of the Police to maintain adequate records of a significant intrusion upon the privacy rights of a citizen."
+      },
+      {
+        "description": "Fundamental nature of the breach going to integrity of the procedure",
+        "direction": "favours_exclusion",
+        "quote": "I have found that the Police did not comply with the obligation under the Act to obtain the sample by consent given on an informed basis. That is a failure going to the fundamental integrity of the procedure."
+      },
+      {
+        "description": "Downstream taint - causal connection between 1998 breach and 2014 evidence",
+        "direction": "favours_exclusion",
+        "quote": "It is clear that there would have been no compulsion order and no 2014 samples for profiling had it not been for the presence in the database of Mr Kuru's DNA profile obtained from the 1998 sample. The procedure adopted in 2014 is indelibly tainted by the failure of the Police to establish that the 1998 sample was properly obtained."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "The breach of the fundamental requirement that the Police were entitled to hold evidence of Mr Kuru's DNA profile only where he had given his informed consent fatally undermines the integrity of the procedure",
+      "quote": "I have concluded that the breach of the fundamental requirement that the Police were entitled to hold evidence of Mr Kuru's DNA profile only where he had given his informed consent fatally undermines the integrity of the procedure by which the evidence was obtained. The important nature of the right and the fundamental nature of the breach, considered alongside the lack of a sufficient alternative remedy, outweigh the factors that favour the admissibility of the evidence."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "I accept that there is a risk that the effectiveness and credibility of our justice system may be undermined by the discharge of a defendant as a result of the exclusion of compelling evidence of the commission of a serious crime. Consistently with the views of the Court of Appeal in R v T, I consider also, however, that an effective and credible system of justice demands that the Police comply strictly with prescribed procedures before they embark on a significant intrusion upon the privacy rights of a citizen. To allow the Police to lead the DNA evidence in this case would be to favour pragmatism and pay mere lip service to the underlying purpose of the legislative protections."
+    },
+    "note": "Court explicitly balanced both limbs - acknowledging risk to effectiveness from exclusion, but finding that credible justice demands strict compliance with prescribed procedures"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v T [1999] 2 NZLR 602",
+        "case_name": "R v T",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Smith CA389/00, 22 November 2000",
+        "case_name": "R v Smith",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "Parmanadan v Minister of Immigration",
+        "case_name": "Parmanadan v Minister of Immigration",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": null
+      },
+      {
+        "verbatim": "R v Te Kira [1993] 3 NZLR 257 (CA)",
+        "case_name": "R v Te Kira",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Hanford CRI-2007-057-1922, HC Auckland, 24 July 2007",
+        "case_name": "R v Hanford",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hodgkinson v R [2010] NZCA 457",
+        "case_name": "Hodgkinson v R",
+        "neutral_citation": "[2010] NZCA 457",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Austin, Nichols & Co Inc v Stichting Lodestar [2007] NZSC 103, [2008] 2 NZLR 141",
+        "case_name": "Austin, Nichols & Co Inc v Stichting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "O'Neill v Police HC Auckland CRI-2007-404-405, 9 October 2008",
+        "case_name": "O'Neill v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Hanna [2004] 2 NZLR 301 (CA)",
+        "case_name": "R v Hanna",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "Police v Y HC Palmerston North CRI-2006-454-44, 6 November 2006",
+        "case_name": "Police v Y",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Burns [2007] NZCA 308",
+        "case_name": "R v Burns",
+        "neutral_citation": "[2007] NZCA 308",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court distinguished R v Hanna (where breach was failure to ensure lawyer present, but sample obtained under compulsion order) from present case (where fundamental requirement of informed consent not met). Court applied R v T principle that CIBSA must be read as a code requiring strict compliance. Court applied R v Williams downstream taint analysis. Court followed R v Shaheed approach to serious breaches involving lack of informed consent and denial of legal advice.",
+    "specific_reasoning": "The Court distinguished cases where minor non-compliance with CIBSA did not render evidence inadmissible (R v Smith, Police v Y, R v Burns) on the basis that those cases involved lawful obtaining of samples despite minor procedural defects, whereas here the fundamental requirement of informed consent was not met. The Court applied R v T's reasoning that Parliament's detailed prescription of procedures indicates intention to require strict compliance, particularly given the significant intrusion on privacy rights. The Court followed the downstream taint analysis from R v Williams, finding that the 2014 evidence would not have been obtained but for the 1998 breach."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "DNA profile evidence from 2014 blood samples",
+        "admissible": false,
+        "reason": "Evidence improperly obtained due to downstream taint from 1998 sample taken without informed consent; exclusion proportionate to impropriety",
+        "quote": "I allow the appeal and rule that the DNA evidence is inadmissible."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a downstream taint issue where DNA evidence obtained pursuant to a valid 2014 court order was excluded because it was based on a DNA profile from a 1998 sample that was improperly obtained. The case highlights the importance of maintaining adequate records of consent procedures, particularly given that DNA database samples may not be used for many years. The Court emphasized that the requirement for informed consent is not mere bureaucratic formality but an assertive protection of fundamental rights. The case also demonstrates tension between the utility of DNA databases for law enforcement and the need to protect privacy rights through strict procedural compliance.",
+    "reasoning_summary": "The High Court found that the District Court Judge erred in finding the 1998 sample was properly obtained. The Judge's credibility findings were flawed - he incorrectly characterized Mr Kuru's evidence as detailed when it was not, and drew adverse inferences from matters that were equally consistent with Mr Kuru's account. The prosecution failed to prove informed consent was obtained in accordance with CIBSA requirements, particularly the oral explanation of rights required by s 30(2)(b). The 2014 DNA evidence was tainted by the 1998 impropriety under the R v Williams test. In the s 30 balancing exercise, while the evidence was highly probative and the offence serious, the fundamental nature of the breach (going to informed consent), the highly invasive nature of the right breached (bodily integrity), and the lack of adequate alternative remedies outweighed factors favouring admission. The Court held that an effective and credible justice system demands strict compliance with prescribed procedures protecting privacy rights, and that admitting the evidence would favour pragmatism over fundamental protections."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a comprehensive judgment with detailed analysis of both the impropriety finding and the s 30 balancing exercise. The Court explicitly addressed most s 30(3) factors and both limbs of the s 30(2)(b) balance. The judgment provides clear reasoning for each factor and the ultimate exclusion decision. Confidence is very high.",
+    "processed_date": "2026-07-30T14:28:40.435632",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.95,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:28:40.436206",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 5055,
+          "end_position": 5058,
+          "parsed_value": 2.0,
+          "context": " to exclude\nthe evidence, the judge must follow a >>>two<<<-stage process:\n\nKuru v Police, [2015] NZHC 357 (2"
+        },
+        {
+          "text": "one",
+          "start_position": 7893,
+          "end_position": 7896,
+          "parsed_value": 1.0,
+          "context": "uilibrium, and that the judge must make a finding >>>one<<< way or the other. 6\nWhat the Police were required"
+        },
+        {
+          "text": "one",
+          "start_position": 11084,
+          "end_position": 11087,
+          "parsed_value": 1.0,
+          "context": "presence of a medical practitioner, a lawyer, and >>>one<<<\nother person, each of the person's own choice:\n(v"
+        },
+        {
+          "text": "one",
+          "start_position": 14020,
+          "end_position": 14023,
+          "parsed_value": 1.0,
+          "context": "ample —\n(a)\na medical practitioner, a lawyer, and >>>one<<< person, each of whom\nshall be chosen by that pers"
+        },
+        {
+          "text": "one",
+          "start_position": 16440,
+          "end_position": 16443,
+          "parsed_value": 1.0,
+          "context": "ily absorb the\ncontents of a written notice, even >>>one<<< which is clearly stated. The Act is complicated. "
+        },
+        {
+          "text": "four",
+          "start_position": 19996,
+          "end_position": 20000,
+          "parsed_value": 4.0,
+          "context": "was obtained with his consent, was in the\nform of >>>four<<< documents:\n(a)\nA fingerprint form completed at th"
+        },
+        {
+          "text": "three",
+          "start_position": 21707,
+          "end_position": 21712,
+          "parsed_value": 3.0,
+          "context": "od memory. Mr Kuru was then cross-examined on the >>>three<<< DNA-related documents.\nThe coversheet includes Mr"
+        },
+        {
+          "text": "two",
+          "start_position": 27617,
+          "end_position": 27620,
+          "parsed_value": 2.0,
+          "context": " exclude the evidence involves a consideration of >>>two<<< important and competing tensions. He\ncontinued:\n“"
+        },
+        {
+          "text": "one",
+          "start_position": 34777,
+          "end_position": 34780,
+          "parsed_value": 1.0,
+          "context": "The expression “an extensive criminal history” is >>>one<<< which Mr Kuru must have heard used many times\nby "
+        },
+        {
+          "text": "one",
+          "start_position": 46891,
+          "end_position": 46894,
+          "parsed_value": 1.0,
+          "context": " have explained to him the consequences of giving >>>one<<<.\nThe requirement for informed consent is fundamen"
+        },
+        {
+          "text": "at least 300 million times",
+          "start_position": 47265,
+          "end_position": 47291,
+          "parsed_value": 300000000.0,
+          "context": "Mr Kuru's involvement in the alleged crime; he is >>>at least 300 million times<<< more likely to have been\nresponsible for depositi"
+        },
+        {
+          "text": "three",
+          "start_position": 54051,
+          "end_position": 54056,
+          "parsed_value": 3.0,
+          "context": "Court held that the evidence was inadmissible for >>>three<<< reasons. First, the Police did\nnot have the power"
+        },
+        {
+          "text": "one",
+          "start_position": 55645,
+          "end_position": 55648,
+          "parsed_value": 1.0,
+          "context": "ic formality;\nthey are an assertive protection of >>>one<<< of our most fundamental rights.\nWeighing the need"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

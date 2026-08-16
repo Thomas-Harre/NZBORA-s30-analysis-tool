@@ -1,0 +1,378 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Terrill v R",
+    "year": 2022,
+    "citation": "[2022] NZCA 514",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Ellis J (Goddard J, Dunningham J)",
+    "counsel_prosecution": "S A H Bishop and A J Brosnan; Crown Solicitor, Wellington",
+    "counsel_defence": "B J Dawson"
+  },
+  "charges_context": {
+    "nature_of_charges": "Unlawful possession of pistol, unlawful possession of ammunition, possessing offensive weapon (knuckle dusters), possessing Class C controlled drug (cannabis)",
+    "offence_categories": [
+      "firearms",
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Leave to appeal granted but appeal dismissed; District Court admissibility ruling upheld"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Revolver with ammunition, knuckle dusters, cannabis, cash, temporary driver's licences",
+    "evidence_categories": [
+      "firearms",
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right not to be subject to unreasonable search and seizure",
+        "quote": "The right breached in this case was the right not to be subject to unreasonable search and seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court of Appeal found the s 28 search was unlawful, constituting a breach of s 21 NZBORA, but admitted the evidence under s 30 of the Evidence Act"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "In our view, likely gang membership or affiliation, the capacity of the panniers and the officer's experience were not sufficient to constitute reasonable grounds to suspect under s 28... So the question is whether the fact that Mr Terrill had just been found to be in possession of knuckle dusters (without any apparent lawful reason) is what tips the balance here. In our view (and by a narrow margin) it does not.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The right breached in this case was the right not to be subject to unreasonable search and seizure. The inherent value protected by that right is that of privacy. The right is stronger in relation to a person's home than it is in relation to a vehicle, but that is a relative; the expectation of privacy remains important regardless.",
+      "note": "Court noted privacy expectation lower for vehicle than home but still important; also noted breach was not clear cut and further lawful search powers invoked after revolver found"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "There is no question of bad faith in this case and nor do we consider the actions of the officers to be reckless.",
+      "note": "Court explicitly rejected bad faith and recklessness; described as 'relatively minor impropriety'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained as a result of the s 28 search was the revolver and the ammunition loaded in its chamber. That evidence is strongly probative — and likely dispositive — of two of the charges now faced by Mr Terrill.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Arms Act and Crimes Act charges now faced by Mr Terrill carry a maximum penalty of three years' imprisonment. We would describe them as moderately serious.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As the Judge said, it would have been impractical for the officers to obtain a warrant in the context of a roadside stop.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "There is no suggestion that any alternative remedy would be available to Mr Terrill; the most obvious remedy, and the remedy he seeks, is the exclusion of the evidence.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There is no suggestion that the officers concerned apprehended physical danger to themselves or others.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no specific urgency in relation to the search of which we are aware.",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "relatively minor",
+      "quote": "We are satisfied, given the relatively minor impropriety and the lack of any bad faith, and the importance of the evidence, that exclusion of the evidence would not be a proportionate response to the impropriety by which the evidence was obtained."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted overall balancing and concluded exclusion would be disproportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Ngawaka HC Rotorua T 26-95, 7 November 1995",
+        "case_name": "R v Ngawaka",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Jeffries [1994] 1 NZLR 290 (CA)",
+        "case_name": "R v Jeffries",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Rimine v R [2010] NZCA 462",
+        "case_name": "Rimine v R",
+        "neutral_citation": "[2010] NZCA 462",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Gillies v R [2016] NZCA 289",
+        "case_name": "Gillies v R",
+        "neutral_citation": "[2016] NZCA 289",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Police v Tapara [1990] 3 NZLR 199 (HC)",
+        "case_name": "Police v Tapara",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1990
+      },
+      {
+        "verbatim": "Po v Ministry of Transport [1987] 2 NZLR 756",
+        "case_name": "Po v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1987
+      },
+      {
+        "verbatim": "Mellas v R [2020] NZCA 418",
+        "case_name": "Mellas v R",
+        "neutral_citation": "[2020] NZCA 418",
+        "court": "NZCA",
+        "year": 2020
+      },
+      {
+        "verbatim": "Gardner v R [2021] NZCA 650",
+        "case_name": "Gardner v R",
+        "neutral_citation": "[2021] NZCA 650",
+        "court": "NZCA",
+        "year": 2021
+      }
+    ],
+    "precedent_application": "Court distinguished Ngawaka (where stop was solely for gang membership check) and Rimine (where gang affiliation and nervousness insufficient for s 28). Court found Gillies distinguishable as that case involved bullet-proof vest at 3am suggesting imminent armed conflict. Court applied Mellas and Gardner on privacy expectations being lower for vehicles than homes.",
+    "specific_reasoning": "The Court held that unlike Ngawaka, the stop here was for a legitimate LTA purpose (licensing check) even though gang membership played a role. The Court found the s 28 search unlawful by applying Rimine and distinguishing Gillies - possession of knuckle dusters alone, even with gang affiliation and full panniers, did not create reasonable grounds to suspect further weapons were present, as there was no indication of imminent conflict as in Gillies."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All evidence obtained from searches (revolver, ammunition, knuckle dusters, cannabis, cash, licences)",
+        "admissible": true,
+        "reason": "Although s 28 search was unlawful, exclusion would not be proportionate to the relatively minor impropriety given lack of bad faith, importance of evidence, and moderate seriousness of offences",
+        "quote": "We are satisfied, given the relatively minor impropriety and the lack of any bad faith, and the importance of the evidence, that exclusion of the evidence would not be a proportionate response to the impropriety by which the evidence was obtained."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved cascading searches following traffic stop. Court found initial LTA stop lawful but subsequent s 28 SSA search unlawful. Court noted breach was 'not clear cut' and by 'narrow margin'. Once revolver found, further lawful search powers under Arms Act were invoked. Publication suppressed until trial disposition.",
+    "reasoning_summary": "The Court of Appeal upheld admission despite finding the s 28 search unlawful. The Court distinguished this case from Ngawaka because the stop had a legitimate LTA purpose (licensing check) even though gang membership was a factor. The s 28 search was found unlawful because possession of knuckle dusters, gang affiliation, and full panniers did not create reasonable grounds to suspect further weapons without indication of imminent conflict (distinguishing Gillies). However, under s 30, the Court found the impropriety relatively minor with no bad faith, the evidence was highly probative and important, the offences moderately serious, and obtaining a warrant impractical in a roadside context. Exclusion would therefore be disproportionate."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court's s 30 analysis was conducted on assumption that both stop and search might be unlawful, but Court ultimately found stop lawful and only s 28 search unlawful. The s 30 factors analysis appears to have been conducted primarily in relation to the s 28 search impropriety. District Court judge's brief s 30 analysis is also quoted but the substantive s 30 analysis extracted is from the Court of Appeal's own reasoning.",
+    "processed_date": "2026-07-30T17:25:45.958945",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.94,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[5].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:25:45.959574",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1813,
+          "end_position": 1816,
+          "parsed_value": 1.0,
+          "context": "\n[1]\nMr Terrill faces the following charges:\n“(a)\n>>>one<<< charge of unlawful possession of a pistol; 1\n(b)\n"
+        },
+        {
+          "text": "one",
+          "start_position": 1866,
+          "end_position": 1869,
+          "parsed_value": 1.0,
+          "context": " charge of unlawful possession of a pistol; 1\n(b)\n>>>one<<< charge of unlawful possession of ammunition; 2\n(c"
+        },
+        {
+          "text": "one",
+          "start_position": 1921,
+          "end_position": 1924,
+          "parsed_value": 1.0,
+          "context": "harge of unlawful possession of ammunition; 2\n(c)\n>>>one<<< charge of possessing an offensive weapon (knuckle"
+        },
+        {
+          "text": "one",
+          "start_position": 1995,
+          "end_position": 1998,
+          "parsed_value": 1.0,
+          "context": " an offensive weapon (knuckle dusters); 3 and\n(d)\n>>>one<<< charge of possessing a Class C controlled drug (c"
+        },
+        {
+          "text": "two",
+          "start_position": 2525,
+          "end_position": 2528,
+          "parsed_value": 2.0,
+          "context": "District Court. Following\na hearing, at which the >>>two<<< police officers concerned gave evidence, Judge Ho"
+        },
+        {
+          "text": "two",
+          "start_position": 3449,
+          "end_position": 3452,
+          "parsed_value": 2.0,
+          "context": "r in Central Wellington. Constable McCabe noticed >>>two<<< large engine motorcycles travelling on\nto Courten"
+        },
+        {
+          "text": "one",
+          "start_position": 4856,
+          "end_position": 4859,
+          "parsed_value": 1.0,
+          "context": "s had to play in his decision-making. Although at >>>one<<< point he said that\nhe likely would have pulled th"
+        },
+        {
+          "text": "one",
+          "start_position": 5526,
+          "end_position": 5529,
+          "parsed_value": 1.0,
+          "context": "ed\nthat Mr Terrill was on active bail conditions, >>>one<<< of which prohibited him from driving a motor vehi"
+        },
+        {
+          "text": "three",
+          "start_position": 6055,
+          "end_position": 6060,
+          "parsed_value": 3.0,
+          "context": "it an offence (punishable by a term not exceeding >>>three<<< years'\nimprisonment) to have such a weapon in a p"
+        },
+        {
+          "text": "two",
+          "start_position": 7222,
+          "end_position": 7225,
+          "parsed_value": 2.0,
+          "context": "ay:\n“Um I looked over at the motorbike and it had >>>two<<< very distinctive saddlebags attached to\nthe rear "
+        },
+        {
+          "text": "two",
+          "start_position": 7824,
+          "end_position": 7827,
+          "parsed_value": 2.0,
+          "context": "wn self defence or to cause harm to others. These >>>two<<<\nthings together brought me to the suspicion that "
+        },
+        {
+          "text": "Four",
+          "start_position": 8131,
+          "end_position": 8135,
+          "parsed_value": 4.0,
+          "context": "all calibre revolver\nin the right-hand saddlebag. >>>Four<<< .22 calibre bullets were in the cylinder. A furth"
+        },
+        {
+          "text": "three",
+          "start_position": 8328,
+          "end_position": 8333,
+          "parsed_value": 3.0,
+          "context": ", led to the officer finding $2440.30\nin cash and >>>three<<< New Zealand temporary driver's licences in Mr Ter"
+        },
+        {
+          "text": "three",
+          "start_position": 11737,
+          "end_position": 11742,
+          "parsed_value": 3.0,
+          "context": "on appeal\n[21]\nMr Terrill's appeal challenges all >>>three<<< of the Judge's findings. He maintains the Judge w"
+        },
+        {
+          "text": "one",
+          "start_position": 17643,
+          "end_position": 17646,
+          "parsed_value": 1.0,
+          "context": "follows that, by and of itself, the possession of >>>one<<< weapon at a particular point in time makes\nit mor"
+        },
+        {
+          "text": "two",
+          "start_position": 20900,
+          "end_position": 20903,
+          "parsed_value": 2.0,
+          "context": " strongly probative — and likely dispositive — of >>>two<<< of the charges now\nfaced by Mr Terrill.\nSeriousne"
+        },
+        {
+          "text": "three",
+          "start_position": 21072,
+          "end_position": 21077,
+          "parsed_value": 3.0,
+          "context": "ow faced by Mr Terrill carry a maximum penalty of >>>three<<< years'\nimprisonment. We would describe them as mo"
+        },
+        {
+          "text": "three",
+          "start_position": 22710,
+          "end_position": 22715,
+          "parsed_value": 3.0,
+          "context": "otes\n1\nArms Act 1983, s 50(1)(a), maximum penalty >>>three<<< years' imprisonment and/or $4,000 fine.\n2\nSection"
+        },
+        {
+          "text": "three",
+          "start_position": 22792,
+          "end_position": 22797,
+          "parsed_value": 3.0,
+          "context": " $4,000 fine.\n2\nSection 50(1)(b), maximum penalty >>>three<<< years' imprisonment and/or $4,000 fine.\n3\nCrimes "
+        },
+        {
+          "text": "three",
+          "start_position": 22887,
+          "end_position": 22892,
+          "parsed_value": 3.0,
+          "context": "\n3\nCrimes Act 1961, s 202A(4)(a), maximum penalty >>>three<<< years' imprisonment.\n4\nMisuse of Drugs Act 1975, "
+        },
+        {
+          "text": "three",
+          "start_position": 22981,
+          "end_position": 22986,
+          "parsed_value": 3.0,
+          "context": " Act 1975, ss 7(1)(a) and (2)(b), maximum penalty >>>three<<< months' imprisonment and/or\n$500 fine.\n5\nR v Terr"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

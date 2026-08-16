@@ -1,0 +1,350 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Reti v R",
+    "year": 2019,
+    "citation": "[2019] NZCA 17",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Brown J, Duffy J, Peters J",
+    "counsel_prosecution": "P D Marshall; Crown Law Office, Wellington",
+    "counsel_defence": "W D McKean for Appellant Reti; A M Harvey for Appellant Wood; Webb Ross McNab Kilpatrick Ltd, Whangarei for Appellant Reti; Thomson Wilson, Whangarei for Appellant Wood"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession and supply of methamphetamine (16 charges against Reti, 6 against Wood); possession of restricted weapon (taser) (1 charge against Reti)",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal against District Court pre-trial ruling declining to exclude improperly obtained evidence; Court of Appeal reversed and excluded the evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Recordings of telephone calls from prison obtained via production order; 44.8 grams of methamphetamine and taser obtained during search pursuant to warrant",
+    "evidence_categories": [
+      "digital_electronic",
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure",
+        "quote": "the order breached Mr Reti's right to be secure against unreasonable search and seizure"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The order breached Mr Reti's right to be secure against unreasonable search and seizure under s 21 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The appellants' argument, which the Judge accepted, was that the order was unlawful and the recordings improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "qualified",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_admission",
+      "quote": "the order breached Mr Reti's right to be secure against unreasonable search and seizure. However, Mr Reti knew his telephone calls were monitored and recorded and the Judge considered he did not have the same right to privacy as a person in the community.",
+      "note": "District Court Judge found the right was breached but intrusion less serious because Reti knew calls were monitored and had reduced privacy expectation in prison"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "Constable Hall's omissions were neither deliberate, reckless nor in bad faith.",
+      "note": "District Court Judge's finding; Court of Appeal did not expressly overturn this characterisation but found the impropriety more serious in context of the deal"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "critical to the prosecution case against all defendants.",
+      "note": "District Court Judge's finding"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "serious. Crown counsel submitted that the quantity of methamphetamine alleged to be involved in Mr Reti's offending was 485 grams. If proved, this would attract a starting point of eight to 11 years' imprisonment, as it would be within band 3 of Fatu.",
+      "note": "District Court Judge's finding"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "availability of other investigatory techniques not involving a breach of rights/apprehended physical harm/urgency: nil.",
+      "note": "District Court Judge found no other techniques available"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Defendant's right to expect police would honour deal made in good faith; unfairness of using actions taken pursuant to police agreement against defendant",
+        "direction": "favours_exclusion",
+        "quote": "Mr Reti had a right to expect that he could deal with the police in good faith; that Mr Reti had a right to expect that his efforts to fulfil his part of the agreement would not be used against him"
+      },
+      {
+        "description": "Public interest in police honouring agreements with defendants; impact on future willingness of defendants to cooperate",
+        "direction": "favours_exclusion",
+        "quote": "agreements such as those Detective Burke and Mr Reti reached are in the public interest but that in future a defendant will be reluctant to reach such an agreement if his or her actions may be used against them"
+      },
+      {
+        "description": "Whether defendant was actually committing an offence when acting pursuant to police agreement",
+        "direction": "favours_exclusion",
+        "quote": "we have reservations about whether a defendant such as Mr Reti, who is arranging the surrender of firearms to the police, and doing so with police encouragement, can be said to be committing an offence. It would seem an obvious response to such a charge that it was being done at the behest of the police."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious in context of breach of police agreement and use of defendant's cooperative actions against him",
+      "quote": "It would be unfair to allow the prosecution to adduce the evidence that is in dispute at trial, given that such evidence was only discovered in reliance on the telephone calls Mr Reti made pursuant to his agreement with the police."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In conducting the balancing exercise under s 30(2), it is necessary to take proper account of the need for an effective and credible system of justice. In this case, we consider that need best met by excluding the evidence obtained under the order and therefore the warrant.",
+      "note": null
+    },
+    "note": "Court of Appeal emphasized that police agreement must be honoured and that effective and credible justice required exclusion"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Fatu [2006] 2 NZLR 72 (CA)",
+        "case_name": "R v Fatu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "A Firm of Solicitors v District Court at Auckland [2006] 1 NZLR 586 (CA) at [41]—[46]",
+        "case_name": "A Firm of Solicitors v District Court at Auckland",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Dumolo [2013] NZCA 223, [2013] NZAR 889 at [31]—[32]",
+        "case_name": "R v Dumolo",
+        "neutral_citation": "[2013] NZCA 223",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Ferens v R [2015] NZCA 564 at [85]",
+        "case_name": "Ferens v R",
+        "neutral_citation": "[2015] NZCA 564",
+        "court": "NZCA",
+        "year": 2015
+      }
+    ],
+    "precedent_application": "Court applied line of authority that courts will not second-guess what issuing officer might have done if material information had been disclosed",
+    "specific_reasoning": "Court cited A Firm of Solicitors, Dumolo and Ferens for proposition that it will not speculate about whether order would have been granted if omitted information had been included"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Recordings of telephone calls obtained pursuant to production order dated 4 August 2016",
+        "admissible": false,
+        "reason": "Evidence improperly obtained; exclusion proportionate to impropriety given police must honour agreement and need for effective and credible system of justice",
+        "quote": "The evidence improperly obtained pursuant to the production order dated 4 August 2016, and in the course of the search executed at Mr Reti's address on 1 November 2016 is inadmissible at the trial of the appellants and Mr T Yan."
+      },
+      {
+        "evidence_category": "Evidence obtained during search of 1 November 2016 (44.8 grams methamphetamine and taser)",
+        "admissible": false,
+        "reason": "Evidence improperly obtained as warrant relied on improperly obtained telephone recordings; exclusion proportionate to impropriety",
+        "quote": "The evidence improperly obtained pursuant to the production order dated 4 August 2016, and in the course of the search executed at Mr Reti's address on 1 November 2016 is inadmissible at the trial of the appellants and Mr T Yan."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Highly unusual case involving police use of defendant's cooperative actions pursuant to a deal (arranging surrender of firearms) as basis for obtaining production order for all his phone calls. Court emphasized importance of police honouring agreements made in public interest and impact on future cooperation if such deals not respected.",
+    "reasoning_summary": "Court of Appeal reversed District Court and excluded all evidence. While District Court had found evidence improperly obtained but declined to exclude based on s 30(3) factors favouring admission, Court of Appeal held exclusion was proportionate because: (1) police agreement must be honoured; (2) unfair to use defendant's cooperative actions against him; (3) questionable whether defendant was even committing offence when acting pursuant to police agreement; (4) need for effective and credible system of justice best met by exclusion; (5) public interest in maintaining such agreements and ensuring future cooperation. Court also held it would not speculate whether order would have been granted if omitted information disclosed, and raised doubt about whether reasonable grounds existed to suspect offence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is an appeal decision so contains both District Court and Court of Appeal reasoning. District Court findings on s 30(3) factors are recorded as they appear in the judgment, though Court of Appeal ultimately reached opposite conclusion on proportionality. Court of Appeal's reasoning focused heavily on fairness and need to honour police agreements rather than traditional s 30(3) factors, which is reflected in other_factors_relied_on.",
+    "processed_date": "2026-07-30T16:07:12.575008",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.9,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:07:12.575421",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "six",
+          "start_position": 444,
+          "end_position": 447,
+          "parsed_value": 6.0,
+          "context": "pply of methamphetamine; 16 charges against R and\n>>>six<<< charges against W derived from recordings of phon"
+        },
+        {
+          "text": "two",
+          "start_position": 809,
+          "end_position": 812,
+          "parsed_value": 2.0,
+          "context": " phone system\nto discuss procurement of firearms; >>>two<<< other charges against R derived from evidence obt"
+        },
+        {
+          "text": "one",
+          "start_position": 5126,
+          "end_position": 5129,
+          "parsed_value": 1.0,
+          "context": "ogether with a Mr T Yan, face charges which, with >>>one<<< exception,\nrelate to the possession and supply of"
+        },
+        {
+          "text": "six",
+          "start_position": 5567,
+          "end_position": 5570,
+          "parsed_value": 6.0,
+          "context": "evidence\n[3]\nMr Reti faces 18 charges and Mr Wood >>>six<<<. Mr Reti and Mr Wood are charged jointly on three"
+        },
+        {
+          "text": "three",
+          "start_position": 5615,
+          "end_position": 5620,
+          "parsed_value": 3.0,
+          "context": "d six. Mr Reti and Mr Wood are charged jointly on >>>three<<< charges.\n[4]\nSixteen of the charges against Mr Re"
+        },
+        {
+          "text": "Sixteen",
+          "start_position": 5634,
+          "end_position": 5641,
+          "parsed_value": 16.0,
+          "context": "Mr Wood are charged jointly on three charges.\n[4]\n>>>Sixteen<<< of the charges against Mr Reti and all of those a"
+        },
+        {
+          "text": "two",
+          "start_position": 6102,
+          "end_position": 6105,
+          "parsed_value": 2.0,
+          "context": "perly obtained.\n[5]\nThe evidence on the remaining >>>two<<< charges, both against Mr Reti, was obtained durin"
+        },
+        {
+          "text": "three",
+          "start_position": 10190,
+          "end_position": 10195,
+          "parsed_value": 3.0,
+          "context": "telephone calls from prison, as a result of which\n>>>three<<< firearms were delivered to the police on 27 May 2"
+        },
+        {
+          "text": "five",
+          "start_position": 10254,
+          "end_position": 10258,
+          "parsed_value": 5.0,
+          "context": " were delivered to the police on 27 May 2016, and >>>five<<< more followed in August 2016.\n[11]\nConstable Hall"
+        },
+        {
+          "text": "one",
+          "start_position": 10554,
+          "end_position": 10557,
+          "parsed_value": 1.0,
+          "context": " going to be offered, and that it would be a good >>>one<<< and one that we should take and that\nthe [possess"
+        },
+        {
+          "text": "one",
+          "start_position": 10562,
+          "end_position": 10565,
+          "parsed_value": 1.0,
+          "context": "o be offered, and that it would be a good one and >>>one<<< that we should take and that\nthe [possession of m"
+        },
+        {
+          "text": "one",
+          "start_position": 11014,
+          "end_position": 11017,
+          "parsed_value": 1.0,
+          "context": "n of the most serious of the\nMarch charges, being >>>one<<< of possession for supply of 11 grams of methamphe"
+        },
+        {
+          "text": "one",
+          "start_position": 11102,
+          "end_position": 11105,
+          "parsed_value": 1.0,
+          "context": "ms of methamphetamine. This charge was\nreduced to >>>one<<< of possession simpliciter.\n\nReti v R, [2019] NZCA"
+        },
+        {
+          "text": "two",
+          "start_position": 13753,
+          "end_position": 13756,
+          "parsed_value": 2.0,
+          "context": "nowledged in evidence that he had “connected” the >>>two<<< matters —\ndiscussions regarding firearms and a de"
+        },
+        {
+          "text": "two",
+          "start_position": 13924,
+          "end_position": 13927,
+          "parsed_value": 2.0,
+          "context": "ence, it seems clear that Constable Hall had put “>>>two<<< and two” together by the time he sought the\norder"
+        },
+        {
+          "text": "two",
+          "start_position": 13932,
+          "end_position": 13935,
+          "parsed_value": 2.0,
+          "context": " seems clear that Constable Hall had put “two and >>>two<<<” together by the time he sought the\norder.\nOrder\n"
+        },
+        {
+          "text": "eight",
+          "start_position": 16260,
+          "end_position": 16265,
+          "parsed_value": 8.0,
+          "context": "If\nproved, this would attract a starting point of >>>eight<<< to 11 years' imprisonment, as it would\nbe within "
+        },
+        {
+          "text": "two",
+          "start_position": 18426,
+          "end_position": 18429,
+          "parsed_value": 2.0,
+          "context": "impropriety.\n[27]\nCounsel for the appellants made >>>two<<< principal submissions on this aspect of case. Fir"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

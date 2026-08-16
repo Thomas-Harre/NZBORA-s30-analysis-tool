@@ -1,0 +1,841 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Collins",
+    "year": 2009,
+    "citation": "[2009] NZCA 388",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Baragwanath J, Venning J, Winkelmann J",
+    "counsel_prosecution": "M A Woolford for Crown; Crown Law Office, Wellington",
+    "counsel_defence": "M W Ryan for Appellant"
+  },
+  "charges_context": {
+    "nature_of_charges": "Four counts of manufacturing Class A drug methamphetamine, two of possession of methamphetamine for supply, one representative count of supplying methamphetamine, four counts of possession of equipment, materials, and precursor substances, one count of cultivating cannabis, four counts of receiving stolen property, two counts of possession of firearms, four counts of possession of explosives, and one count of escaping custody",
+    "offence_categories": [
+      "drugs",
+      "property",
+      "firearms",
+      "other"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "varied",
+    "note": "Appeal against conviction and sentence on count 30 (cultivation of cannabis at Ridge Road) allowed and conviction and sentence set aside. In all other respects appeals against conviction and sentence dismissed."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence from searches (methamphetamine laboratories, firearms, ammunition, explosives, cash, stolen property) and videotaped interview",
+    "evidence_categories": [
+      "drugs_physical",
+      "firearms",
+      "statement_confession",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - initial entry at Ridge Road property found to be unlawful",
+        "quote": "Keane J considered that the police might have acted unlawfully"
+      },
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay - appellant requested lawyer twice but interview continued without calling lawyer",
+        "quote": "At 8:38 am on 8 May 2007 at the North Shore Police Station the appellant asked to speak to his lawyer. But at 9:02 am Constable Hawke sought to continue to interview him on video"
+      },
+      {
+        "provision": "s 23(4)",
+        "description": "Right to refrain from making any statement and to remain silent",
+        "quote": "That modern Practice Note did not intend the caution to be a ritual incantation, to be uttered and then ignored. Rather it is an important procedure designed to alert the interviewee of the constitutional right to silence, recognised both at common law and under ss 23(4) and 25(d) of the New Zealand Bill of Rights Act"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court found breaches of NZBORA rights in relation to the videotaped interview, stating that the evidence resulted 'not from a waiver of rights by the appellant but from the interviewing officer's determination to proceed without regard to the appellant's repeated claim to exercise his rights.'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "The evidence was improperly obtained and in terms of s 30(2)(b) of the Evidence Act the public interest favours its exclusion.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "That modern Practice Note did not intend the caution to be a ritual incantation, to be uttered and then ignored. Rather it is an important procedure designed to alert the interviewee of the constitutional right to silence, recognised both at common law and under ss 23(4) and 25(d) of the New Zealand Bill of Rights Act, and of the supplementary right endorsed by s 23(1)(b) to consult and instruct a lawyer without delay.",
+      "note": "Court emphasized the importance of rights to silence and legal advice"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "We are satisfied that the statement resulted not from a waiver of rights by the appellant but from the interviewing officer's determination to proceed without regard to the appellant's repeated claim to exercise his rights.",
+      "note": "Officer deliberately proceeded despite appellant's repeated requests for lawyer"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Breach of Chief Justice's Practice Note on Police Questioning",
+        "direction": "favours_exclusion",
+        "quote": "The evidence was improperly obtained and in terms of s 30(2)(b) of the Evidence Act the public interest favours its exclusion."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The evidence was improperly obtained and in terms of s 30(2)(b) of the Evidence Act the public interest favours its exclusion."
+    },
+    "note": "Court found exclusion proportionate for videotaped interview obtained in breach of rights to silence and legal advice"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] 3 NZLR 207",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Karalus (2005) 21 CRNZ 728",
+        "case_name": "R v Karalus",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "Dunlea v The Attorney-General [2000] 3 NZLR 136",
+        "case_name": "Dunlea v The Attorney-General",
+        "neutral_citation": "[2000] 3 NZLR 136",
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "R v Harder (2004) 21 CRNZ 255 (CA)",
+        "case_name": "R v Harder",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Fatu [2006] 2 NZLR 72",
+        "case_name": "R v Fatu",
+        "neutral_citation": "[2006] 2 NZLR 72",
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Dunn (No 6) HC AK CRI 2006-404-005581 17 April 2008",
+        "case_name": "R v Dunn (No 6)",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Secretary for State for the Home Department v GG [2009] EWCA Civ 786",
+        "case_name": "Secretary for State for the Home Department v GG",
+        "neutral_citation": "[2009] EWCA Civ 786",
+        "court": "other_jurisdiction",
+        "year": 2009
+      },
+      {
+        "verbatim": "Stradling v Morgan (1560) 1 Pl 1999; 75 ER 305",
+        "case_name": "Stradling v Morgan",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1560
+      },
+      {
+        "verbatim": "District of Columbia v Heller 128 S Ct 2783 (2008)",
+        "case_name": "District of Columbia v Heller",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Anslow CA182/05 18 November 2005",
+        "case_name": "R v Anslow",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Aram [2007] NZCA 328",
+        "case_name": "R v Aram",
+        "neutral_citation": "[2007] NZCA 328",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied R v Harder on waiver of rights, finding no true waiver occurred. Applied R v Williams on privacy expectations in residential property. Distinguished R v Laugalis regarding when search warrants must be obtained. Applied R v Fatu sentencing bands for methamphetamine manufacturing.",
+    "specific_reasoning": "Court found that unlike in Harder, there was no conscious, free, unequivocal waiver of rights. The officer's determination to proceed despite repeated requests for lawyer meant the statement was improperly obtained. For the Ridge Road search, the Court found that once the appellant made admissions about the lab, s 18(2) Misuse of Drugs Act was satisfied, distinguishing the case from situations where police lack reasonable grounds."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from West Coast Road search (3 August 2005)",
+        "admissible": true,
+        "reason": "Section 61 Arms Act conditions satisfied - commissioned officer had reason to suspect firearms present, search was lawful",
+        "quote": "We are satisfied that there were reasonable grounds for suspicion that Mr Collins would have arms and/or drugs at West Coast Road"
+      },
+      {
+        "evidence_category": "Evidence from Ridge Road search (8 May 2007)",
+        "admissible": true,
+        "reason": "Appellant's admissions about lab in garage satisfied s 18(2) Misuse of Drugs Act conditions for warrantless search, making entry lawful",
+        "quote": "The admission that there was a lab in the garage and the appellant was 'doing the bake' satisfied the conditions of s 18(2) of the Misuse of Drugs Act"
+      },
+      {
+        "evidence_category": "Videotaped interview regarding cannabis cultivation",
+        "admissible": false,
+        "reason": "Evidence improperly obtained through breach of rights to silence and legal advice; exclusion proportionate",
+        "quote": "The evidence was improperly obtained and in terms of s 30(2)(b) of the Evidence Act the public interest favours its exclusion."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved four separate episodes of methamphetamine manufacturing over three years at three different locations. Court addressed multiple search powers under different statutes (Arms Act s 61, Misuse of Drugs Act s 18(2), Summary Proceedings Act s 198). Appellant had escaped custody during proceedings. Court emphasized emergency nature of Arms Act powers and dangers of methamphetamine manufacturing.",
+    "reasoning_summary": "Court upheld searches under Arms Act and Misuse of Drugs Act as lawful, finding conditions satisfied. However, excluded videotaped interview obtained after appellant twice requested lawyer, finding this was deliberate breach of fundamental rights that could not be characterized as waiver. Conviction on cannabis cultivation count (count 30) depended on excluded interview and was set aside. All other convictions and sentences upheld. Court emphasized grave nature of recidivist methamphetamine manufacturing and dangers to public safety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with multiple admissibility rulings. Court applied s 30 analysis only to videotaped interview, finding it improperly obtained and exclusion proportionate. Other searches upheld as lawful under specific statutory powers, so s 30 analysis not required for those. Conviction on count 30 set aside due to exclusion of interview evidence.",
+    "processed_date": "2026-07-30T11:18:31.612769",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.74,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:18:31.613709",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 377,
+          "end_position": 381,
+          "parsed_value": 4.0,
+          "context": "is\nUnsuccessful appeal by C against conviction on >>>four<<< counts of manufacturing Class A drug methamphetam"
+        },
+        {
+          "text": "two",
+          "start_position": 436,
+          "end_position": 439,
+          "parsed_value": 2.0,
+          "context": "ts of manufacturing Class A drug methamphetamine,\n>>>two<<< of possession of methamphetamine for supply, one "
+        },
+        {
+          "text": "one",
+          "start_position": 485,
+          "end_position": 488,
+          "parsed_value": 1.0,
+          "context": "\ntwo of possession of methamphetamine for supply, >>>one<<< representative count of supplying methamphetamine"
+        },
+        {
+          "text": "four",
+          "start_position": 540,
+          "end_position": 544,
+          "parsed_value": 4.0,
+          "context": "epresentative count of supplying methamphetamine, >>>four<<<\ncounts of possession of equipment, materials, and"
+        },
+        {
+          "text": "one",
+          "start_position": 617,
+          "end_position": 620,
+          "parsed_value": 1.0,
+          "context": "f equipment, materials, and precursor substances, >>>one<<< count of cultivating cannabis, four\ncounts of rec"
+        },
+        {
+          "text": "four",
+          "start_position": 652,
+          "end_position": 656,
+          "parsed_value": 4.0,
+          "context": "or substances, one count of cultivating cannabis, >>>four<<<\ncounts of receiving stolen property, two counts o"
+        },
+        {
+          "text": "two",
+          "start_position": 694,
+          "end_position": 697,
+          "parsed_value": 2.0,
+          "context": "nnabis, four\ncounts of receiving stolen property, >>>two<<< counts of possession of firearms, four counts of "
+        },
+        {
+          "text": "four",
+          "start_position": 732,
+          "end_position": 736,
+          "parsed_value": 4.0,
+          "context": "n property, two counts of possession of firearms, >>>four<<< counts of possession of explosives,\nand one count"
+        },
+        {
+          "text": "one",
+          "start_position": 777,
+          "end_position": 780,
+          "parsed_value": 1.0,
+          "context": "rms, four counts of possession of explosives,\nand >>>one<<< count of escaping custody; unsuccessful appeal by"
+        },
+        {
+          "text": "fifteen",
+          "start_position": 853,
+          "end_position": 860,
+          "parsed_value": 15.0,
+          "context": "ody; unsuccessful appeal by C against sentence of >>>fifteen<<< years six months'\nimprisonment with minimum term "
+        },
+        {
+          "text": "six",
+          "start_position": 867,
+          "end_position": 870,
+          "parsed_value": 6.0,
+          "context": "ful appeal by C against sentence of fifteen years >>>six<<< months'\nimprisonment with minimum term of nine ye"
+        },
+        {
+          "text": "nine",
+          "start_position": 913,
+          "end_position": 917,
+          "parsed_value": 9.0,
+          "context": "ars six months'\nimprisonment with minimum term of >>>nine<<< years; police called to warehouse premises in Rup"
+        },
+        {
+          "text": "two",
+          "start_position": 1441,
+          "end_position": 1444,
+          "parsed_value": 2.0,
+          "context": "on of premises; in March 2005\nC pleaded guilty to >>>two<<< charges of cultivating cannabis in January and Ma"
+        },
+        {
+          "text": "two",
+          "start_position": 2529,
+          "end_position": 2532,
+          "parsed_value": 2.0,
+          "context": "e laboratory, with hot plate in operation heating\n>>>two<<< reaction vessels for production of methamphetamin"
+        },
+        {
+          "text": "two",
+          "start_position": 2632,
+          "end_position": 2635,
+          "parsed_value": 2.0,
+          "context": "e; police also found in C's bedroom $39,000 cash, >>>two<<<\nsawnoff shotguns, two boxes of shotgun cartridges"
+        },
+        {
+          "text": "two",
+          "start_position": 2654,
+          "end_position": 2657,
+          "parsed_value": 2.0,
+          "context": "n C's bedroom $39,000 cash, two\nsawnoff shotguns, >>>two<<< boxes of shotgun cartridges, number of loose shot"
+        },
+        {
+          "text": "four",
+          "start_position": 3211,
+          "end_position": 3215,
+          "parsed_value": 4.0,
+          "context": "owed initial unlawful\nentry, (c) that counts from >>>four<<< episodes should have been tried at separate trial"
+        },
+        {
+          "text": "nine",
+          "start_position": 4510,
+          "end_position": 4514,
+          "parsed_value": 9.0,
+          "context": "g; imposition of minimum term was inevitable; its >>>nine<<< year length least that could\nbe justified for suc"
+        },
+        {
+          "text": "fifteen",
+          "start_position": 5668,
+          "end_position": 5675,
+          "parsed_value": 15.0,
+          "context": "against convictions and sentences to an effective >>>fifteen<<< years six\nmonths with a minimum term of nine year"
+        },
+        {
+          "text": "six",
+          "start_position": 5682,
+          "end_position": 5685,
+          "parsed_value": 6.0,
+          "context": "tions and sentences to an effective fifteen years >>>six<<<\nmonths with a minimum term of nine years resultin"
+        },
+        {
+          "text": "nine",
+          "start_position": 5716,
+          "end_position": 5720,
+          "parsed_value": 9.0,
+          "context": "e fifteen years six\nmonths with a minimum term of >>>nine<<< years resulting principally from four episodes of"
+        },
+        {
+          "text": "four",
+          "start_position": 5754,
+          "end_position": 5758,
+          "parsed_value": 4.0,
+          "context": "mum term of nine years resulting principally from >>>four<<< episodes of alleged\nmanufacture of methamphetamin"
+        },
+        {
+          "text": "two",
+          "start_position": 6933,
+          "end_position": 6936,
+          "parsed_value": 2.0,
+          "context": "]\nOn 7 March 2005 the appellant pleaded guilty to >>>two<<< charges of cultivating cannabis in January and\nMa"
+        },
+        {
+          "text": "two",
+          "start_position": 8439,
+          "end_position": 8442,
+          "parsed_value": 2.0,
+          "context": "laboratory, with a hot plate in operation heating\n>>>two<<< reaction vessels for the production of methamphet"
+        },
+        {
+          "text": "two",
+          "start_position": 8602,
+          "end_position": 8605,
+          "parsed_value": 2.0,
+          "context": "00. They further found in the appellant's bedroom >>>two<<< sawn-off shotguns, two boxes\nof shotgun cartridge"
+        },
+        {
+          "text": "two",
+          "start_position": 8625,
+          "end_position": 8628,
+          "parsed_value": 2.0,
+          "context": "in the appellant's bedroom two sawn-off shotguns, >>>two<<< boxes\nof shotgun cartridges, a number of loose sh"
+        },
+        {
+          "text": "four",
+          "start_position": 8844,
+          "end_position": 8848,
+          "parsed_value": 4.0,
+          "context": "pellant was convicted on 12 December 2008 of:\n(a)\n>>>four<<< counts of manufacturing methamphetamine;\n(b)\ntwo "
+        },
+        {
+          "text": "two",
+          "start_position": 8894,
+          "end_position": 8897,
+          "parsed_value": 2.0,
+          "context": "four counts of manufacturing methamphetamine;\n(b)\n>>>two<<< counts of possession of methamphetamine for suppl"
+        },
+        {
+          "text": "one",
+          "start_position": 8954,
+          "end_position": 8957,
+          "parsed_value": 1.0,
+          "context": " of possession of methamphetamine for supply;\n(c)\n>>>one<<< representative count of supplying methamphetamine"
+        },
+        {
+          "text": "four",
+          "start_position": 9013,
+          "end_position": 9017,
+          "parsed_value": 4.0,
+          "context": "sentative count of supplying methamphetamine;\n(d)\n>>>four<<< counts of possession of equipment for manufacture"
+        },
+        {
+          "text": "four",
+          "start_position": 9073,
+          "end_position": 9077,
+          "parsed_value": 4.0,
+          "context": "s of possession of equipment for manufacture;\n(e)\n>>>four<<< counts of possession of materials for manufacture"
+        },
+        {
+          "text": "four",
+          "start_position": 9133,
+          "end_position": 9137,
+          "parsed_value": 4.0,
+          "context": "s of possession of materials for manufacture;\n(f)\n>>>four<<< counts of possession of precursor substances;\n(g)"
+        },
+        {
+          "text": "one",
+          "start_position": 9188,
+          "end_position": 9191,
+          "parsed_value": 1.0,
+          "context": "counts of possession of precursor substances;\n(g)\n>>>one<<< count of cultivating cannabis;\n\nR v Collins, [200"
+        },
+        {
+          "text": "four",
+          "start_position": 9302,
+          "end_position": 9306,
+          "parsed_value": 4.0,
+          "context": " (2009)\n2009 WL 2845620\n © Thomson Reuters.\n4\n(h)\n>>>four<<< counts of receiving stolen property;\n(i)\ntwo coun"
+        },
+        {
+          "text": "two",
+          "start_position": 9348,
+          "end_position": 9351,
+          "parsed_value": 2.0,
+          "context": "(h)\nfour counts of receiving stolen property;\n(i)\n>>>two<<< counts of possession of firearms;\n(j)\nfour counts"
+        },
+        {
+          "text": "four",
+          "start_position": 9390,
+          "end_position": 9394,
+          "parsed_value": 4.0,
+          "context": "ty;\n(i)\ntwo counts of possession of firearms;\n(j)\n>>>four<<< counts of possession of explosives;\n(k)\none count"
+        },
+        {
+          "text": "one",
+          "start_position": 9435,
+          "end_position": 9438,
+          "parsed_value": 1.0,
+          "context": "\n(j)\nfour counts of possession of explosives;\n(k)\n>>>one<<< count of escaping custody.\nGrounds of appeal\n[12]"
+        },
+        {
+          "text": "four",
+          "start_position": 10013,
+          "end_position": 10017,
+          "parsed_value": 4.0,
+          "context": "tial unlawful entry;\n(c)\nthat the counts from the >>>four<<< episodes should have been tried at separate trial"
+        },
+        {
+          "text": "two",
+          "start_position": 13490,
+          "end_position": 13493,
+          "parsed_value": 2.0,
+          "context": " the Arms Act.\n(c)\nThe police were aware from the >>>two<<< searches of Rupeke Place that there was a risk of"
+        },
+        {
+          "text": "three",
+          "start_position": 15985,
+          "end_position": 15990,
+          "parsed_value": 3.0,
+          "context": "tion without the need to obtain a warrant. Within\n>>>three<<< days of such action being taken a full written re"
+        },
+        {
+          "text": "five",
+          "start_position": 16457,
+          "end_position": 16461,
+          "parsed_value": 5.0,
+          "context": " provisions that powers of entry are provided\nfor >>>five<<< main purposes:\n•\nemergency situations;\n•\ndetectio"
+        },
+        {
+          "text": "two",
+          "start_position": 18865,
+          "end_position": 18868,
+          "parsed_value": 2.0,
+          "context": " under s 60 and inside buildings under s 61, have >>>two<<< notable features. The first\nis that the powers ar"
+        },
+        {
+          "text": "one",
+          "start_position": 27459,
+          "end_position": 27462,
+          "parsed_value": 1.0,
+          "context": "said, ‘What garage is it in?’\n \nHe said, ‘The big >>>one<<<. Nothing anywhere else’.\n \nI said, ‘And who has b"
+        },
+        {
+          "text": "four",
+          "start_position": 29618,
+          "end_position": 29622,
+          "parsed_value": 4.0,
+          "context": "n was inevitable.\nGround (c): the counts from the >>>four<<< episodes should have been tried at separate trial"
+        },
+        {
+          "text": "one",
+          "start_position": 35652,
+          "end_position": 35655,
+          "parsed_value": 1.0,
+          "context": "ving a bad morning “I'm fine during the day …\nThe >>>one<<< that affects my mental capacity are the ones at n"
+        },
+        {
+          "text": "fifteen",
+          "start_position": 36602,
+          "end_position": 36609,
+          "parsed_value": 15.0,
+          "context": "the argument.\nSentence\n[48]\nThe effective term of >>>fifteen<<< years six months with a minimum term of nine year"
+        },
+        {
+          "text": "six",
+          "start_position": 36616,
+          "end_position": 36619,
+          "parsed_value": 6.0,
+          "context": "Sentence\n[48]\nThe effective term of fifteen years >>>six<<< months with a minimum term of nine years resulted"
+        },
+        {
+          "text": "nine",
+          "start_position": 36650,
+          "end_position": 36654,
+          "parsed_value": 9.0,
+          "context": "f fifteen years six months with a minimum term of >>>nine<<< years resulted from\nthe Judge's adoption of an el"
+        },
+        {
+          "text": "eleven",
+          "start_position": 36702,
+          "end_position": 36708,
+          "parsed_value": 11.0,
+          "context": "ne years resulted from\nthe Judge's adoption of an >>>eleven<<< year starting point for count twelve of the amend"
+        },
+        {
+          "text": "twelve",
+          "start_position": 36739,
+          "end_position": 36745,
+          "parsed_value": 12.0,
+          "context": "option of an eleven year starting point for count >>>twelve<<< of the amended indictment\n(manufacture of methamp"
+        },
+        {
+          "text": "four",
+          "start_position": 36959,
+          "end_position": 36963,
+          "parsed_value": 4.0,
+          "context": "oduced, the repeated nature of the manufacturing (>>>four<<< different\nlabs at three different locations over "
+        },
+        {
+          "text": "three",
+          "start_position": 36982,
+          "end_position": 36987,
+          "parsed_value": 3.0,
+          "context": "ture of the manufacturing (four different\nlabs at >>>three<<< different locations over three years), the findin"
+        },
+        {
+          "text": "three",
+          "start_position": 37013,
+          "end_position": 37018,
+          "parsed_value": 3.0,
+          "context": " different\nlabs at three different locations over >>>three<<< years), the finding of firearms and/or ammunition"
+        },
+        {
+          "text": "three",
+          "start_position": 37072,
+          "end_position": 37077,
+          "parsed_value": 3.0,
+          "context": "rs), the finding of firearms and/or ammunition at >>>three<<< of\nthose sites, the finding of commercial quantit"
+        },
+        {
+          "text": "four",
+          "start_position": 37330,
+          "end_position": 37334,
+          "parsed_value": 4.0,
+          "context": "b, and\nthe receiving of stolen property. He added >>>four<<< years to recognise those factors. He added a furt"
+        },
+        {
+          "text": "one",
+          "start_position": 37388,
+          "end_position": 37391,
+          "parsed_value": 1.0,
+          "context": "rs to recognise those factors. He added a further >>>one<<<\nyear because the West Coast Road offending occurr"
+        },
+        {
+          "text": "six",
+          "start_position": 37487,
+          "end_position": 37490,
+          "parsed_value": 6.0,
+          "context": "curred while the appellant was on bail. He made a >>>six<<<\nmonth deduction for the 24 hour curfew while the "
+        },
+        {
+          "text": "three",
+          "start_position": 37680,
+          "end_position": 37685,
+          "parsed_value": 3.0,
+          "context": "ncurrent sentences of imprisonment:\n(a)\nthe other >>>three<<< manufacturing counts, six years on each count;\n(b"
+        },
+        {
+          "text": "six",
+          "start_position": 37708,
+          "end_position": 37711,
+          "parsed_value": 6.0,
+          "context": "onment:\n(a)\nthe other three manufacturing counts, >>>six<<< years on each count;\n(b)\npossession of methamphet"
+        },
+        {
+          "text": "five",
+          "start_position": 37779,
+          "end_position": 37783,
+          "parsed_value": 5.0,
+          "context": "nt;\n(b)\npossession of methamphetamine for supply, >>>five<<< years on each;\n(c)\nsupplying methamphetamine, fiv"
+        },
+        {
+          "text": "five",
+          "start_position": 37830,
+          "end_position": 37834,
+          "parsed_value": 5.0,
+          "context": "ive years on each;\n(c)\nsupplying methamphetamine, >>>five<<< years;\n(d)\npossession of equipment for manufactur"
+        },
+        {
+          "text": "three",
+          "start_position": 37906,
+          "end_position": 37911,
+          "parsed_value": 3.0,
+          "context": " of equipment for manufacture of methamphetamine, >>>three<<< years on each;\n(e)\npossession of materials for ma"
+        },
+        {
+          "text": "three",
+          "start_position": 37972,
+          "end_position": 37977,
+          "parsed_value": 3.0,
+          "context": "ach;\n(e)\npossession of materials for manufacture, >>>three<<< years on each;\n(f)\npossession of precursor substa"
+        },
+        {
+          "text": "three",
+          "start_position": 38033,
+          "end_position": 38038,
+          "parsed_value": 3.0,
+          "context": " on each;\n(f)\npossession of precursor substances, >>>three<<< years on each;\n(g)\ncultivating cannabis, twelve m"
+        },
+        {
+          "text": "twelve",
+          "start_position": 38080,
+          "end_position": 38086,
+          "parsed_value": 12.0,
+          "context": "s, three years on each;\n(g)\ncultivating cannabis, >>>twelve<<< months;\n(h)\nreceiving stolen property, two years "
+        },
+        {
+          "text": "two",
+          "start_position": 38126,
+          "end_position": 38129,
+          "parsed_value": 2.0,
+          "context": "is, twelve months;\n(h)\nreceiving stolen property, >>>two<<< years on each;\n(i)\npossession of firearms, two ye"
+        },
+        {
+          "text": "two",
+          "start_position": 38173,
+          "end_position": 38176,
+          "parsed_value": 2.0,
+          "context": "y, two years on each;\n(i)\npossession of firearms, >>>two<<< years on each;\n(j)\npossession of explosives, eigh"
+        },
+        {
+          "text": "eighteen",
+          "start_position": 38222,
+          "end_position": 38230,
+          "parsed_value": 18.0,
+          "context": " two years on each;\n(j)\npossession of explosives, >>>eighteen<<< months on each;\n(k)\nescaping custody, eighteen mo"
+        },
+        {
+          "text": "eighteen",
+          "start_position": 38269,
+          "end_position": 38277,
+          "parsed_value": 18.0,
+          "context": "s, eighteen months on each;\n(k)\nescaping custody, >>>eighteen<<< months.\n[50]\nThe appellant submitted that certain"
+        },
+        {
+          "text": "four",
+          "start_position": 38437,
+          "end_position": 38441,
+          "parsed_value": 4.0,
+          "context": "setting\nthe starting point and that the uplift of >>>four<<< years was excessive.\n\nR v Collins, [2009] NZCA 38"
+        },
+        {
+          "text": "three",
+          "start_position": 39004,
+          "end_position": 39009,
+          "parsed_value": 3.0,
+          "context": "etermination to continue with such offending — at >>>three<<< sites and over\nfour distinct periods. In R v Fatu"
+        },
+        {
+          "text": "four",
+          "start_position": 39025,
+          "end_position": 39029,
+          "parsed_value": 4.0,
+          "context": "nue with such offending — at three sites and over\n>>>four<<< distinct periods. In R v Fatu [2006] 2 NZLR 72 th"
+        },
+        {
+          "text": "two",
+          "start_position": 41984,
+          "end_position": 41987,
+          "parsed_value": 2.0,
+          "context": "e applicable in the case of importers:\n…\n(b)\nBand >>>two<<< — manufacturing up to 250 g — four years' to 11 y"
+        },
+        {
+          "text": "four",
+          "start_position": 42018,
+          "end_position": 42022,
+          "parsed_value": 4.0,
+          "context": "ers:\n…\n(b)\nBand two — manufacturing up to 250 g — >>>four<<< years' to 11 years'\nimprisonment.\n(c)\nBand three "
+        },
+        {
+          "text": "three",
+          "start_position": 42066,
+          "end_position": 42071,
+          "parsed_value": 3.0,
+          "context": "— four years' to 11 years'\nimprisonment.\n(c)\nBand >>>three<<< — manufacturing large commercial quantities (250 "
+        },
+        {
+          "text": "ten",
+          "start_position": 42135,
+          "end_position": 42138,
+          "parsed_value": 10.0,
+          "context": "ng large commercial quantities (250 g to 500\ng) — >>>ten<<< years' to 15 years' imprisonment.\n(d)\nBand four —"
+        },
+        {
+          "text": "four",
+          "start_position": 42182,
+          "end_position": 42186,
+          "parsed_value": 4.0,
+          "context": " — ten years' to 15 years' imprisonment.\n(d)\nBand >>>four<<< — manufacturing very large commercial quantities "
+        },
+        {
+          "text": "four",
+          "start_position": 43573,
+          "end_position": 43577,
+          "parsed_value": 4.0,
+          "context": "nces that the court considers\nrelevant.”\n[55]\nThe >>>four<<< quite distinct episodes of offending in this case"
+        },
+        {
+          "text": "nine",
+          "start_position": 44348,
+          "end_position": 44352,
+          "parsed_value": 9.0,
+          "context": " imposition of a minimum term was inevitable. Its >>>nine<<< year length is in our\nopinion the least that coul"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

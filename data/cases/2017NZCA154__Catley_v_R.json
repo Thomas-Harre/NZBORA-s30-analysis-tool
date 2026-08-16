@@ -1,0 +1,322 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Catley v R",
+    "year": 2017,
+    "citation": "[2017] NZCA 154",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Cooper J (with Woodhouse J and Collins J)",
+    "counsel_prosecution": "B D Tantrum and DMA Wiseman; Crown Solicitor, Auckland",
+    "counsel_defence": "M E Goodwin for Appellant Catley; A M Ives for Appellant Ross; K Raftery QC as Counsel assisting"
+  },
+  "charges_context": {
+    "nature_of_charges": "Methamphetamine-related charges and charges under the Arms Act 1983",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeals against pre-trial High Court decision ruling evidence admissible; leave to appeal granted but appeals dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidence obtained from tracking device on vehicle, cellphone production order, and subsequent search warrants",
+    "evidence_categories": [
+      "digital_electronic",
+      "surveillance_video",
+      "drugs_physical",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search - breach via tracking device warrant issued without sufficient grounds",
+        "quote": "the use of the tracking device resulted in a breach of Mr Catley's right under s 21 of the New Zealand Bill of Rights Act 1990 to be free from unreasonable search"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Crown accepted that the evidence obtained by use of the tracking device was improperly obtained within the meaning of s 30(5)(a) of the Evidence Act"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The Crown accepted in this Court that the evidence obtained by use of the tracking device was improperly obtained within the meaning of s 30(5)(a) of the Evidence Act",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "We agree with Lang J that the breach of Mr Catley's rights was not significant. The warrant authorised the police to track the location of the motor vehicle, something that could lawfully have been done without any court order as the vehicle travelled along the public roads.",
+      "note": "Court found the intrusion minimal because it only tracked vehicle location on public roads, not person, dwelling, vehicle interior or communications"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "We also agree with the Judge that the police failure to provide the informants' information cannot properly be described as reckless. Nor was it deliberate or done in bad faith. In fact, as the Judge pointed out, the failure was if anything counterproductive to the police's objectives.",
+      "note": "Omission of informants' information from warrant application was due to clerical error and software update issues"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As to the nature and quality of the evidence obtained, there is no issue as to its reliability. It led directly to the police being able to obtain the information that was subsequently used to apply for the production order in respect of Ms Ross's cellphone number. As the Judge found, that was important because it led the police to Mr Catley's own cellphone number.",
+      "note": "Evidence was reliable and led to significant investigative developments"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We do not accept Mr Goodwin's submission that the Judge erred by including in his consideration of the seriousness of the offending the substantial quantity of methamphetamine found in the car driven by Mr Harland. It is clear from the police investigation that this was part of the overall offending in which Mr Catley was thought to be involved and, as Mr Tantrum submitted, all of the charges faced by the appellants are interconnected.",
+      "note": "Court considered all interconnected methamphetamine offending including 1.16 kg found in vehicle"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We accept that the police could have physically followed the motor vehicle that they had associated with Mr Catley but that would have been a more time-consuming and potentially fallible process, as Mr Tantrum pointed out. The apparent scale of the operation justified dispatch. In any event, the suggestion that other techniques could have achieved the same purpose simply underlines the low level of the intrusion into Mr Catley's rights involved in the use of the tracker.",
+      "note": "Court acknowledged physical surveillance was possible but less efficient; existence of alternatives actually underlined minimal intrusion"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Appellant argued no urgency but court did not expressly address this factor in its analysis"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded: 'Overall, we are satisfied that the evidence obtained by use of the first surveillance device should not be excluded; that would not be proportionate to the impropriety.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "The Attorney General of Canada v CanadianOxy Chemicals Ltd [1999] 1 SCR 743",
+        "case_name": "The Attorney General of Canada v CanadianOxy Chemicals Ltd",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1999
+      }
+    ],
+    "precedent_application": "Court applied Canadian Supreme Court reasoning on broad interpretation of 'evidence with respect to the commission of an offence' to interpret 'evidential material' under s 72(b)(i) of the Search and Surveillance Act 2012",
+    "specific_reasoning": "Court adopted the principle that 'anything relevant or rationally connected to the incident under investigation, the parties involved, and their potential culpability falls within the scope of the warrant' and found this applied at least as strongly to the New Zealand statutory language"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from first surveillance device warrant (tracking device)",
+        "admissible": true,
+        "reason": "Exclusion would not be proportionate to the impropriety; breach not significant, impropriety inadvertent, evidence reliable and important, offending serious",
+        "quote": "Overall, we are satisfied that the evidence obtained by use of the first surveillance device should not be excluded; that would not be proportionate to the impropriety."
+      },
+      {
+        "evidence_category": "Evidence from first production order (Ms Ross's cellphone)",
+        "admissible": true,
+        "reason": "Production order was validly issued; reasonable grounds existed to suspect offending and believe material would constitute evidential material relevant to investigation",
+        "quote": "For these reasons, we consider the High Court correctly concluded that the issuing officer was justified in granting the production order in respect of Ms Ross's cellphone."
+      },
+      {
+        "evidence_category": "Evidence from subsequent warrants and orders",
+        "admissible": true,
+        "reason": "Appellants conceded they would not challenge other warrants if first surveillance device warrant and first production order evidence was admissible",
+        "quote": "In this Court, the appellants have taken the approach that if the information obtained by executing the first surveillance device warrant and the first production order is admissible they would not seek to maintain a pre-trial challenge in relation to the other warrants and orders."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved appointment of counsel to assist court (Mr Raftery QC) due to redacted material being withheld from defence counsel. Production order analysis turned on broad interpretation of 'evidential material' to include contact information (phone number) relevant to investigation even where insufficient grounds to suspect the person whose phone was subject to order was involved in offending.",
+    "reasoning_summary": "Court of Appeal dismissed appeals against High Court pre-trial admissibility ruling. For tracking device evidence: impropriety was inadvertent clerical error, intrusion minimal (only tracked vehicle on public roads), evidence reliable and led to important developments, offending serious. Exclusion would be disproportionate. For production order: validly issued because reasonable grounds existed to believe Ms Ross's phone would contain evidential material (Mr Catley's phone number) relevant to investigation of his offending, even without grounds to suspect her involvement. Broad statutory definition of 'evidential material' encompassed information rationally connected to investigation."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_2b_balance.weight_given_to_impropriety",
+      "s30_2b_balance.effective_credible_justice"
+    ],
+    "reviewer_notes": "Court did not expressly invoke the two limbs of s 30(2)(b) balancing (weight to impropriety vs effective and credible justice) but conducted detailed factor analysis under s 30(3). The proportionality determination was clear. Note that production order analysis was primarily about whether evidence was improperly obtained at all (validity of warrant) rather than s 30 balancing, as court found warrant was validly issued.",
+    "processed_date": "2026-07-30T15:06:31.750525",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.84,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:06:31.751513",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 6332,
+          "end_position": 6335,
+          "parsed_value": 2.0,
+          "context": "ms of methamphetamine, about\n$160,000 in cash and >>>two<<< tasers.\n(c)\nThe police executed a search warrant "
+        },
+        {
+          "text": "six",
+          "start_position": 6553,
+          "end_position": 6556,
+          "parsed_value": 6.0,
+          "context": " when in\nChristchurch. This led to the seizure of >>>six<<< firearms, live ammunition, 0.8 of a gram of\nmetha"
+        },
+        {
+          "text": "two",
+          "start_position": 6701,
+          "end_position": 6704,
+          "parsed_value": 2.0,
+          "context": "mately $5,200 in cash.\n[6]\nThe Crown alleges that >>>two<<< days before police stopped Mr Harland, he met wit"
+        },
+        {
+          "text": "four",
+          "start_position": 9034,
+          "end_position": 9038,
+          "parsed_value": 4.0,
+          "context": "tion purported to rely on information supplied by >>>four<<< informants, one of whom was\nregistered. 3 It stat"
+        },
+        {
+          "text": "one",
+          "start_position": 9051,
+          "end_position": 9054,
+          "parsed_value": 1.0,
+          "context": " rely on information supplied by four informants, >>>one<<< of whom was\nregistered. 3 It stated that it conta"
+        },
+        {
+          "text": "one",
+          "start_position": 9845,
+          "end_position": 9848,
+          "parsed_value": 1.0,
+          "context": "rips to Auckland,\nMr Catley stayed no longer than >>>one<<< or two days before returning to Christchurch. He "
+        },
+        {
+          "text": "two",
+          "start_position": 9852,
+          "end_position": 9855,
+          "parsed_value": 2.0,
+          "context": " Auckland,\nMr Catley stayed no longer than one or >>>two<<< days before returning to Christchurch. He also tr"
+        },
+        {
+          "text": "seven",
+          "start_position": 9937,
+          "end_position": 9942,
+          "parsed_value": 7.0,
+          "context": "church. He also travelled by\ninterisland ferry on >>>seven<<< occasions.\n[12]\nIn addition, the application gave"
+        },
+        {
+          "text": "two",
+          "start_position": 10004,
+          "end_position": 10007,
+          "parsed_value": 2.0,
+          "context": "[12]\nIn addition, the application gave details of >>>two<<< occasions when Mr Catley had purchased tickets\non"
+        },
+        {
+          "text": "two",
+          "start_position": 11777,
+          "end_position": 11780,
+          "parsed_value": 2.0,
+          "context": "up in the checking process, despite its review\nby >>>two<<< separate police employees.\n[15]\nThis affidavit wa"
+        },
+        {
+          "text": "seven",
+          "start_position": 13982,
+          "end_position": 13987,
+          "parsed_value": 7.0,
+          "context": "e was concerned, the application recorded that on >>>seven<<< occasions between 28 February\nand 4 August 2015 s"
+        },
+        {
+          "text": "three",
+          "start_position": 14117,
+          "end_position": 14122,
+          "parsed_value": 3.0,
+          "context": "y from Christchurch to Auckland or vice versa. On\n>>>three<<< of these occasions she was also accompanied by he"
+        },
+        {
+          "text": "one",
+          "start_position": 21143,
+          "end_position": 21146,
+          "parsed_value": 1.0,
+          "context": "ission to provide the informants' information was >>>one<<<\nthat had not assisted the police; had the materia"
+        },
+        {
+          "text": "two",
+          "start_position": 24238,
+          "end_position": 24241,
+          "parsed_value": 2.0,
+          "context": "lso submitted the Judge had wrongly conflated the >>>two<<< sets of charges faced by Mr\nCatley, claiming that"
+        },
+        {
+          "text": "seven",
+          "start_position": 30196,
+          "end_position": 30201,
+          "parsed_value": 7.0,
+          "context": "th Mr Catley between\nAuckland and Christchurch on >>>seven<<< separate occasions between February and July 2015"
+        },
+        {
+          "text": "three",
+          "start_position": 30260,
+          "end_position": 30265,
+          "parsed_value": 3.0,
+          "context": " occasions between February and July 2015, and on >>>three<<<\nof those occasions had been accompanied by her yo"
+        },
+        {
+          "text": "two",
+          "start_position": 31284,
+          "end_position": 31287,
+          "parsed_value": 2.0,
+          "context": " the\nreasonableness of the police belief in those >>>two<<< factors was not assessed or substantiated in the "
+        },
+        {
+          "text": "two",
+          "start_position": 40701,
+          "end_position": 40704,
+          "parsed_value": 2.0,
+          "context": "at the police had gained\nbetween the dates of the >>>two<<< applications. However, we do not think there is a"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Sami",
+    "year": 2010,
+    "citation": "DC Manukau CRI-2008-092-20806, 3 March 2010",
+    "court": "NZDC",
+    "court_location": "Manukau",
+    "judge_name": "Judge JP Clapham",
+    "counsel_prosecution": "not specified",
+    "counsel_defence": "not specified"
+  },
+  "charges_context": {
+    "nature_of_charges": "assault, wounding with intent to injure (initially arrested for disorderly behaviour)",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application under s 344A Crimes Act 1961"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Notebook entries recording discussion with defendant, video interview, DNA evidence",
+    "evidence_categories": [
+      "statement_confession",
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay - defence alleged breach",
+        "quote": "Counsel for the defendant has challenged the admissibility of the evidence on the grounds that it was improperly obtained in terms of s 30 of the Evidence Act 2006, in breach of s 23(1)(b) NZBORA 1990"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "No breach found - caution still operative, accused understood nature of inquiry and jeopardy faced"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I rule that the evidence was not improperly obtained, the accused knew the nature of the allegations and the jeopardy he faced. He was given a caution which was still operative at the time of the questioning, and it was not unfair that the constable interviewed the accused before doing a formal video interview.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach occurred, so did not assess importance of right or seriousness of intrusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not characterise nature of impropriety"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety, so did not reach s 30(2)(b) balancing exercise"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v J (CA487/99, 2 December 1999)",
+        "case_name": "R v J",
+        "neutral_citation": "CA487/99",
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Tawhiti [1993] 3 HRNZ 616, 620",
+        "case_name": "R v Tawhiti",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v V (1996) 3 HRNZ 616, 620",
+        "case_name": "R v V",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1996
+      },
+      {
+        "verbatim": "R v Williams (CA101/00, 31 July 2000)",
+        "case_name": "R v Williams",
+        "neutral_citation": "CA101/00",
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "R v Shriek [1997] 2 NZLR 139 at 152 (CA)",
+        "case_name": "R v Shriek",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Grey (1995) 2 HRNZ 254, 259 (CA)",
+        "case_name": "R v Grey",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Robinson (CA16/97, 12 May 1997)",
+        "case_name": "R v Robinson",
+        "neutral_citation": "CA16/97",
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Jones (CA312/92, 16 July 1993)",
+        "case_name": "R v Jones",
+        "neutral_citation": "CA312/92",
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Perkins v Police [1988] 1 NZLR 257, 262 (CA)",
+        "case_name": "Perkins v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1988
+      },
+      {
+        "verbatim": "Christie v Leachinsky [1947] AC 573 (HL)",
+        "case_name": "Christie v Leachinsky",
+        "neutral_citation": null,
+        "court": "UKHL",
+        "year": 1947
+      }
+    ],
+    "precedent_application": "Court applied precedents on duty to re-advise of rights (finding 90 minutes not a substantial period), on knowing nature of inquiry and jeopardy faced (finding accused sufficiently informed about serious assault investigation despite arrest for disorderly behaviour), and on requirements for informing of reasons for arrest (finding technical precision not required).",
+    "specific_reasoning": "Court distinguished R v V (weeks between cautions) and R v Williams (4.5 hours plus advanced stage of inquiry) from present case where only 90 minutes elapsed. Applied R v Robinson principle that suspect must know real substance of likely allegations, finding accused knew from being told about 'serious assault' and being present at scene. Applied Perkins v Police and Christie v Leachinsky that technical precision not required for s 23(1)(a) compliance."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Notebook entries of Constable Starr",
+        "admissible": true,
+        "reason": "Not improperly obtained - caution still operative, accused knew nature of allegations and jeopardy, no unfairness",
+        "quote": "Accordingly, the notebook entries are admissible."
+      },
+      {
+        "evidence_category": "Video interview",
+        "admissible": true,
+        "reason": "Not improperly obtained - preliminary interview complied with Practice Note, accused confirmed written statement in video, no unfairness",
+        "quote": "Accordingly the notebook entries and video interview are admissible."
+      },
+      {
+        "evidence_category": "DNA evidence",
+        "admissible": true,
+        "reason": "Not fruit of poisonous tree as preliminary interview was not improper",
+        "quote": "Accordingly the notebook entries and video interview are admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Defence argued preliminary cell interview was a 'dummy run' before video interview. Court found constable was genuine enquirer and preliminary interview necessary to determine if accused was one of several people who may have been involved. Court noted accused's honesty and forthrightness deserved credit.",
+    "reasoning_summary": "Court found no breach of s 23(1)(b) NZBORA. The 90-minute gap between initial caution and cell interview was not substantial enough to require re-cautioning. The accused understood the nature of the inquiry (serious assault) and his jeopardy despite being arrested for disorderly behaviour, as he was present at the scene. The preliminary interview before video recording complied with the Practice Note and was not unfair - it was necessary to determine which of several people arrested were actually involved before conducting formal video interview. The accused confirmed the written statement in the subsequent video interview."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case where court found no impropriety, so s 30(2)(b) balancing and s 30(3) factors were not engaged. Court's analysis focused on whether NZBORA s 23 was breached and whether Practice Note was complied with. DNA evidence mentioned in application but not discussed separately in ruling - appears to be admitted as part of overall ruling that evidence not improperly obtained.",
+    "processed_date": "2026-07-30T12:08:34.794915",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.51,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[1].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[2].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Manukau CRI-2008-092-20806, 3 March 2010'"
+    ],
+    "quality_score": 0.95,
+    "validation_date": "2026-07-30T12:08:34.795645",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 1504,
+          "end_position": 1509,
+          "parsed_value": 3.0,
+          "context": "nt for a walk meeting up with another friend. The >>>three<<< of them went out for a\nwalk eventually ending upo"
+        },
+        {
+          "text": "three",
+          "start_position": 1595,
+          "end_position": 1600,
+          "parsed_value": 3.0,
+          "context": "lly ending upon McNaughton Avenue in Mangere. The >>>three<<< walked on to a small reserve\nthat leads to Kivell"
+        },
+        {
+          "text": "One",
+          "start_position": 1811,
+          "end_position": 1814,
+          "parsed_value": 1.0,
+          "context": "oup of people walking behind them on the reserve. >>>One<<< of this group\nwas carrying a piece of wood. One o"
+        },
+        {
+          "text": "One",
+          "start_position": 1859,
+          "end_position": 1862,
+          "parsed_value": 1.0,
+          "context": ". One of this group\nwas carrying a piece of wood. >>>One<<< of the complainant's friends said “run” so they d"
+        },
+        {
+          "text": "two",
+          "start_position": 2184,
+          "end_position": 2187,
+          "parsed_value": 2.0,
+          "context": " the head\nwith a piece of fence paling. The other >>>two<<< accused, Sam Sami and Morgan Alanotama punched an"
+        },
+        {
+          "text": "three",
+          "start_position": 3290,
+          "end_position": 3295,
+          "parsed_value": 3.0,
+          "context": " Sami. Mr Sami was at that stage the first of the >>>three<<< defendants to\nbe spoken to by police about the in"
+        },
+        {
+          "text": "one",
+          "start_position": 6566,
+          "end_position": 6569,
+          "parsed_value": 1.0,
+          "context": "rmally interviewing him on video since he was but >>>one<<<\nof several people arrested at the scene who may h"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

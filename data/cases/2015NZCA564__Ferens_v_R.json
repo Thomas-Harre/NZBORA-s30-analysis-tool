@@ -1,0 +1,613 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Ferens v R",
+    "year": 2015,
+    "citation": "[2015] NZCA 564",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Harrison J, Dobson J, Gilbert J (judgment delivered by Gilbert J)",
+    "counsel_prosecution": "S Symon; Crown Solicitor, Auckland",
+    "counsel_defence": "P Davey; Steindle Williams Legal, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Acting as director of phoenix company, obtaining by deception (representative), attempting to obtain by deception (representative), falsifying documents with intent to defraud or deceive, wilfully attempting to pervert the course of justice, theft by a person in a special relationship",
+    "offence_categories": [
+      "dishonesty",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal against District Court Judge Ronayne's ruling that evidence obtained in unlawful searches was admissible"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Documents, computer records, emails, phone records seized from home and business premises",
+    "evidence_categories": [
+      "documentary",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure",
+        "quote": "The Crown accepts that, for the purposes of s 30 of the Evidence Act 2006, the evidence was improperly obtained in breach of s 21 of the New Zealand Bill of Rights Act 1990 which assures the fundamental right to be secure against unreasonable search or seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Search warrants authorise what would otherwise be an unlawful intrusion on fundamental rights assured under the New Zealand Bill of Rights Act."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The searches of the Ferens' house and business premises were unlawful because the search warrants that purported to authorise them were issued on the application of a senior investigator working for the Registrar of Companies at the Ministry of Business Innovation and Employment (MBIE) rather than a police constable as required under s 6 of the Search and Surveillance Act 2012. The warrants were therefore invalid. The Crown accepts that, for the purposes of s 30 of the Evidence Act 2006, the evidence was improperly obtained in breach of s 21 of the New Zealand Bill of Rights Act 1990",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Search warrants authorise what would otherwise be an unlawful intrusion on fundamental rights assured under the New Zealand Bill of Rights Act. In this case, extensive unlawful searches were conducted at the Ferens' business premises and at their home over a four hour period by numerous people. Mr Ferens was detained for the purpose of the search of the business premises. Large numbers of documents were seized from the Ferens' home with little or no consideration as to whether these were relevant to the suspected offending... The Ferens' privacy interests were invaded, their property interests were breached and Mr Ferens' personal freedom was interfered with. The fact that the search involved breaches of fundamental rights is an important factor that must be taken into account.",
+      "note": "Court of Appeal found the District Court Judge correctly acknowledged high privacy interests at home but emphasized the extensive nature of the intrusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_exclusion",
+      "quote": "The error was no doubt inadvertent, as the Judge found. However, we consider that the collective failure to look at the Act and determine who may apply for a search warrant was grossly negligent. We do not agree that this can be classified as a mere technical breach and dismissed as unimportant.",
+      "note": "District Court Judge characterized as inadvertent and technical; Court of Appeal found it inadvertent but grossly negligent, not merely technical"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We acknowledge that some of the evidence improperly obtained is reliable and cogent evidence of serious offending, in particular, the evidence supporting the Mayhew and Hogendoorn complaints.",
+      "note": "Court acknowledged evidence was highly probative but this was outweighed by other factors"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We acknowledge that some of the evidence improperly obtained is reliable and cogent evidence of serious offending",
+      "note": "Court acknowledged serious offending but did not elaborate extensively on this factor"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The Registrar had considerable evidence to support the phoenix company charges without needing to seek a search warrant. To that extent, the application was not only unlawful, it was also unnecessary.",
+      "note": "Court found search warrant unnecessary for phoenix company charges; Registrar had powers under s 365 Companies Act"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no urgency with the application and it ought to have been prepared thoroughly and carefully.",
+      "note": "Court noted lack of urgency as a factor weighing against the impropriety"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Deficiencies in the search warrants - unreasonably vague and general, failing to meet s 103(4)(g) requirements",
+        "direction": "favours_exclusion",
+        "quote": "These warrants fell far short of meeting the requirements of s 103(4)(g) of the Act stating that 'anything' could be searched for and seized if the executing officer had reasonable grounds to believe it would provide evidence of the commission of offences in any of the broad categories listed... the warrants were unreasonably vague and general and were therefore fundamentally defective."
+      },
+      {
+        "description": "Material omissions and misleading statements in the warrant application",
+        "direction": "favours_exclusion",
+        "quote": "For the reasons given, we accept Mr Davey's submission that material information was omitted from the application. The application was deficient and, in part, misleading. This was an important factor that the Judge should have taken into account in the balancing exercise under s 30 of the Evidence Act."
+      },
+      {
+        "description": "Subsequent unauthorized search of cloned computers for unrelated Mayhew complaint",
+        "direction": "favours_exclusion",
+        "quote": "The documents concerning the Mayhew complaint were not relevant to the Bushouse and ISL charges and the Registrar of Companies was not entitled to retain them after 20 December 2013. It follows that the Registrar was not authorised to conduct a further search of these documents for evidence to support the Mayhew complaint... So, even if the initial search and seizure had been lawful and reasonable, the subsequent search was not."
+      },
+      {
+        "description": "Inadequacy of briefing to cure warrant defects",
+        "direction": "favours_exclusion",
+        "quote": "The deficiencies in the warrants cannot be saved by the briefing although we accept that this can be taken into account in the balancing exercise under s 30 of the Evidence Act... We do not agree with the Judge's view that the briefing was 'careful and specific'."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Multiple and material errors of significant weight",
+      "quote": "In this case, there were multiple and material errors: the person who made the application for the search warrants had no right to do so; the application was seriously deficient and, in part, misleading; the warrants were unreasonably general and vague; a large number of irrelevant documents were seized; and documents were searched for unauthorised purposes."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court of Appeal found District Court Judge erred in evaluation of statutory factors and in concluding exclusion would be disproportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Tranz Rail Ltd v Wellington District Court [2002] 3 NZLR 780 (CA)",
+        "case_name": "Tranz Rail Ltd v Wellington District Court",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Vector Gas Ltd v Bay of Plenty Energy Ltd [2010] NZCS 5, [2010] 2 NZLR 444",
+        "case_name": "Vector Gas Ltd v Bay of Plenty Energy Ltd",
+        "neutral_citation": "[2010] NZCS 5",
+        "court": "NZSC",
+        "year": 2010
+      }
+    ],
+    "precedent_application": "Court applied Tranz Rail principles on specificity requirements for search warrants and duty of full and candid disclosure. R v Williams cited for detailed requirements in warrant applications. Vector Gas cited regarding counsel conflict of interest.",
+    "specific_reasoning": "Court emphasized Tranz Rail principle that 'A search warrant is a document evidencing judicial authority to search. That authority must be as specific as the circumstances allow. Anything else would be inconsistent with the privacy considerations inherent in s 21 of the Bill of Rights.' Also applied Tranz Rail principle that 'A failure to observe the duty to make full and candid disclosure should not be excused too readily on the basis of immateriality.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All evidence obtained from searches of home and business premises including hard drives, documents, computer records, emails, phone records",
+        "admissible": false,
+        "reason": "Multiple and material errors in obtaining warrants; exclusion proportionate to impropriety given nature and scale of defects, importance of rights breached, and seriousness of intrusion",
+        "quote": "Having regard to the nature and scale of the defects in the application and warrant, the importance of the right breached and the seriousness of the intrusion on it, we are satisfied that the Judge erred in his evaluation of each of the relevant statutory factors and in concluding that exclusion of the evidence would be disproportionate to the overall impropriety in this case."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved regulatory prosecution by MBIE rather than Police; warrants issued under Search and Surveillance Act 2012 which had only been in force 8 months; subsequent unauthorized search of seized materials for unrelated complaint; conflict of interest issue with Crown counsel having advised on warrant application",
+    "reasoning_summary": "Court of Appeal reversed District Court, finding evidence must be excluded. Key factors: (1) applicant had no legal authority to apply for warrant under Search and Surveillance Act 2012 - grossly negligent not merely technical error; (2) warrants unreasonably vague and general, failing statutory specificity requirements; (3) material omissions and misleading statements in application including failure to disclose prior notice to defendants, availability of MYOB files from liquidators, and lack of evidentiary foundation for destruction concerns; (4) briefing inadequate to cure warrant defects; (5) search unnecessary as Registrar had sufficient evidence for phoenix company charges and alternative investigatory powers; (6) subsequent unauthorized search of seized materials for unrelated Mayhew complaint; (7) extensive intrusion on fundamental rights including privacy, property and personal freedom. Despite acknowledging evidence was cogent proof of serious offending, Court found multiple material errors meant exclusion was proportionate response."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very detailed judgment with extensive discussion of all relevant factors. Court of Appeal comprehensively addressed District Court's errors in s 30 analysis. All key factors clearly engaged and discussed with supporting quotes readily available.",
+    "processed_date": "2026-07-30T14:05:45.287684",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.92,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:05:45.288686",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 525,
+          "end_position": 530,
+          "parsed_value": 3.0,
+          "context": "ber of charges arising out of their management of\n>>>three<<< successive companies.; Crown claimed Fs managed t"
+        },
+        {
+          "text": "three",
+          "start_position": 579,
+          "end_position": 584,
+          "parsed_value": 3.0,
+          "context": "e successive companies.; Crown claimed Fs managed >>>three<<< successive companies, Inner Sanctum Systems Ltd\n("
+        },
+        {
+          "text": "two",
+          "start_position": 1055,
+          "end_position": 1058,
+          "parsed_value": 2.0,
+          "context": "th (a) acting as director of phoenix company, (b) >>>two<<< representative\ncharges of obtaining by deception,"
+        },
+        {
+          "text": "two",
+          "start_position": 1113,
+          "end_position": 1116,
+          "parsed_value": 2.0,
+          "context": "esentative\ncharges of obtaining by deception, (c) >>>two<<< representative charges of attempting to obtain by"
+        },
+        {
+          "text": "one",
+          "start_position": 1182,
+          "end_position": 1185,
+          "parsed_value": 1.0,
+          "context": "charges of attempting to obtain by deception, (d) >>>one<<<\ncharge of falsifying documents with intent to def"
+        },
+        {
+          "text": "one",
+          "start_position": 1259,
+          "end_position": 1262,
+          "parsed_value": 1.0,
+          "context": "cuments with intent to defraud or deceive and (e) >>>one<<< charge of wilfully attempting to\npervert course o"
+        },
+        {
+          "text": "six",
+          "start_position": 1785,
+          "end_position": 1788,
+          "parsed_value": 6.0,
+          "context": "BIE\nobtained evidence from 56 boxes of documents, >>>six<<< computer hard drives, emails and phone records fr"
+        },
+        {
+          "text": "four",
+          "start_position": 2366,
+          "end_position": 2370,
+          "parsed_value": 4.0,
+          "context": "s people took\nplace at Fs’ business premises over >>>four<<< hour period and Mr F was detained; lack of specif"
+        },
+        {
+          "text": "three",
+          "start_position": 5752,
+          "end_position": 5757,
+          "parsed_value": 3.0,
+          "context": "ber of charges arising out of their management of >>>three<<< successive\ncompanies through which they operated "
+        },
+        {
+          "text": "one",
+          "start_position": 6051,
+          "end_position": 6054,
+          "parsed_value": 1.0,
+          "context": "d ISL are phoenix companies. A phoenix company is >>>one<<< that\nhas the same name or a similar name as a fai"
+        },
+        {
+          "text": "five",
+          "start_position": 6195,
+          "end_position": 6199,
+          "parsed_value": 5.0,
+          "context": "e debts and\nplaced in liquidation within the past >>>five<<< years. 2 Subject to certain exceptions or the per"
+        },
+        {
+          "text": "five",
+          "start_position": 6328,
+          "end_position": 6332,
+          "parsed_value": 5.0,
+          "context": "tor of a failed company must not, for a period of >>>five<<< years after the commencement of the\nliquidation o"
+        },
+        {
+          "text": "two",
+          "start_position": 7669,
+          "end_position": 7672,
+          "parsed_value": 2.0,
+          "context": "hoenix company. 9\n[6]\nMr and Mrs Ferens also face >>>two<<< representative charges of theft by a person in a "
+        },
+        {
+          "text": "two",
+          "start_position": 7893,
+          "end_position": 7896,
+          "parsed_value": 2.0,
+          "context": "d\nMrs Ferens misappropriated money as trustees of >>>two<<< trusts he had formed, the Twin Tunnels Trust and\n"
+        },
+        {
+          "text": "Three",
+          "start_position": 11910,
+          "end_position": 11915,
+          "parsed_value": 3.0,
+          "context": "shouse Holdings Ltd trading as Inner Sanctum\n[13]\n>>>Three<<< weeks before ISSL's liquidation, Mr and Mrs Feren"
+        },
+        {
+          "text": "three",
+          "start_position": 12422,
+          "end_position": 12427,
+          "parsed_value": 3.0,
+          "context": "son Reuters.\n5\n[14]\nThe Crown alleges that in the >>>three<<< week period between the incorporation of Bushouse"
+        },
+        {
+          "text": "two",
+          "start_position": 15611,
+          "end_position": 15614,
+          "parsed_value": 2.0,
+          "context": "ng a complaint that\nhe had acted as a director of >>>two<<< phoenix companies, Bushouse and ISL, and asked hi"
+        },
+        {
+          "text": "two",
+          "start_position": 17332,
+          "end_position": 17335,
+          "parsed_value": 2.0,
+          "context": "had then formed, managed and become a director of >>>two<<< phoenix companies,\nBushouse trading as Inner Sanc"
+        },
+        {
+          "text": "five",
+          "start_position": 17802,
+          "end_position": 17806,
+          "parsed_value": 5.0,
+          "context": "or breaching s 386A was a term of imprisonment of >>>five<<< years or a fine of $200,000. Ms Flood\nconcluded h"
+        },
+        {
+          "text": "two",
+          "start_position": 19490,
+          "end_position": 19493,
+          "parsed_value": 2.0,
+          "context": "ther source. Ms\nMcHugh also provided the names of >>>two<<< former employees who she thought might be able to"
+        },
+        {
+          "text": "one",
+          "start_position": 22818,
+          "end_position": 22821,
+          "parsed_value": 1.0,
+          "context": "taken over and continued. Every time we performed >>>one<<< of these transfers we obtained\nsupporting documen"
+        },
+        {
+          "text": "one",
+          "start_position": 23241,
+          "end_position": 23244,
+          "parsed_value": 1.0,
+          "context": "the sequence of the debtor invoice serial numbers >>>one<<< way or another\nI'm not sure what mechanisms MYOB "
+        },
+        {
+          "text": "three",
+          "start_position": 23702,
+          "end_position": 23707,
+          "parsed_value": 3.0,
+          "context": "he application, she\nsummarised the history of the >>>three<<< companies and Ms McHugh's complaint but made no r"
+        },
+        {
+          "text": "two",
+          "start_position": 25797,
+          "end_position": 25800,
+          "parsed_value": 2.0,
+          "context": "nd 28 February 2013;\n(b)\nMr Ferens had offered on >>>two<<< occasions to meet with Companies Office staff to "
+        },
+        {
+          "text": "one",
+          "start_position": 26910,
+          "end_position": 26913,
+          "parsed_value": 1.0,
+          "context": "hich ISL had taken\nover and continued. Every time >>>one<<< of these transfers were [sic] performed the\nliqui"
+        },
+        {
+          "text": "five",
+          "start_position": 28835,
+          "end_position": 28839,
+          "parsed_value": 5.0,
+          "context": "\nAlthough the warrants referred to “the offence”, >>>five<<< categories of suspected offences were listed. No\n"
+        },
+        {
+          "text": "three",
+          "start_position": 29768,
+          "end_position": 29773,
+          "parsed_value": 3.0,
+          "context": "nts. The notes contain a brief description\nof the >>>three<<< companies and Mr and Mrs Ferens' involvement with"
+        },
+        {
+          "text": "five",
+          "start_position": 29834,
+          "end_position": 29838,
+          "parsed_value": 5.0,
+          "context": "and Mr and Mrs Ferens' involvement with them. The >>>five<<< categories of suspected\noffending were listed but"
+        },
+        {
+          "text": "three",
+          "start_position": 29981,
+          "end_position": 29986,
+          "parsed_value": 3.0,
+          "context": " notes conclude with a section headed “Tips” with >>>three<<< subheadings, “Computers”,\n“Mobiles/Smart Phones” "
+        },
+        {
+          "text": "two",
+          "start_position": 30077,
+          "end_position": 30080,
+          "parsed_value": 2.0,
+          "context": " Phones” and “What we are looking for”. The first >>>two<<< subsections provide instructions\non how to handle"
+        },
+        {
+          "text": "four",
+          "start_position": 30289,
+          "end_position": 30293,
+          "parsed_value": 4.0,
+          "context": "ccounting records; debtors' invoices particularly >>>four<<< months either side of\n13 April 2010 (ISSL went in"
+        },
+        {
+          "text": "Two",
+          "start_position": 30471,
+          "end_position": 30474,
+          "parsed_value": 2.0,
+          "context": "rds; and producer statements and warranties.\n[44]\n>>>Two<<< teams were assigned, one for each address. Seven "
+        },
+        {
+          "text": "one",
+          "start_position": 30496,
+          "end_position": 30499,
+          "parsed_value": 1.0,
+          "context": "nts and warranties.\n[44]\nTwo teams were assigned, >>>one<<< for each address. Seven people were assigned to c"
+        },
+        {
+          "text": "Seven",
+          "start_position": 30518,
+          "end_position": 30523,
+          "parsed_value": 7.0,
+          "context": "4]\nTwo teams were assigned, one for each address. >>>Seven<<< people were assigned to carry out the search at\nt"
+        },
+        {
+          "text": "nine",
+          "start_position": 30593,
+          "end_position": 30597,
+          "parsed_value": 9.0,
+          "context": "d to carry out the search at\nthe home address and >>>nine<<< at the business premises. These included six poli"
+        },
+        {
+          "text": "six",
+          "start_position": 30639,
+          "end_position": 30642,
+          "parsed_value": 6.0,
+          "context": "and nine at the business premises. These included >>>six<<< police officers, three of whom\nwere designated to"
+        },
+        {
+          "text": "three",
+          "start_position": 30660,
+          "end_position": 30665,
+          "parsed_value": 3.0,
+          "context": "ess premises. These included six police officers, >>>three<<< of whom\nwere designated to assist in executing th"
+        },
+        {
+          "text": "one",
+          "start_position": 31144,
+          "end_position": 31147,
+          "parsed_value": 1.0,
+          "context": "© Thomson Reuters.\n11\nCompanies Office employees, >>>one<<< designated as the exhibits officer and photograph"
+        },
+        {
+          "text": "two",
+          "start_position": 31214,
+          "end_position": 31217,
+          "parsed_value": 2.0,
+          "context": "e exhibits officer and photographer and the other\n>>>two<<< as searchers.\n[46]\nMs Flood was the officer in ch"
+        },
+        {
+          "text": "two",
+          "start_position": 31394,
+          "end_position": 31397,
+          "parsed_value": 2.0,
+          "context": "e personnel, a photographer, an exhibits officer, >>>two<<< searchers and an independent IT consultant,\nBrent"
+        },
+        {
+          "text": "two",
+          "start_position": 31545,
+          "end_position": 31548,
+          "parsed_value": 2.0,
+          "context": "e searches were carried out simultaneously at the >>>two<<< addresses over a four hour period commencing\nshor"
+        },
+        {
+          "text": "four",
+          "start_position": 31566,
+          "end_position": 31570,
+          "parsed_value": 4.0,
+          "context": "ed out simultaneously at the two addresses over a >>>four<<< hour period commencing\nshortly after 9 am on 20 J"
+        },
+        {
+          "text": "two",
+          "start_position": 32110,
+          "end_position": 32113,
+          "parsed_value": 2.0,
+          "context": "C drives, an external hard drive\n(server backup), >>>two<<< desktop computers, Mr Ferens' iPhone and the empl"
+        },
+        {
+          "text": "four",
+          "start_position": 32399,
+          "end_position": 32403,
+          "parsed_value": 4.0,
+          "context": "e period from December\n2009 to August 2012, being >>>four<<< months either side of the transitions from ISSL t"
+        },
+        {
+          "text": "one",
+          "start_position": 32904,
+          "end_position": 32907,
+          "parsed_value": 1.0,
+          "context": "s of irrelevant\nboxes of documents seized include >>>one<<< labelled “house plans”, another relating to Mr Fe"
+        },
+        {
+          "text": "two",
+          "start_position": 33440,
+          "end_position": 33443,
+          "parsed_value": 2.0,
+          "context": "d Mrs Ferens had\nmisappropriated trust funds from >>>two<<< of his family trusts, MBIE's solicitors instructe"
+        },
+        {
+          "text": "Six",
+          "start_position": 33837,
+          "end_position": 33840,
+          "parsed_value": 6.0,
+          "context": "tained during the search of the Ferens' home:\n(a)\n>>>Six<<< hard drives.\n(b)\nVarious folders of documents and"
+        },
+        {
+          "text": "four",
+          "start_position": 36431,
+          "end_position": 36435,
+          "parsed_value": 4.0,
+          "context": "erens' business premises and at their home over a >>>four<<< hour period by numerous people. Mr Ferens\nwas det"
+        },
+        {
+          "text": "two",
+          "start_position": 37460,
+          "end_position": 37463,
+          "parsed_value": 2.0,
+          "context": ". The Judge\nassessed the privacy interests in the >>>two<<< seized iPhones as “relatively high” but noted tha"
+        },
+        {
+          "text": "eight",
+          "start_position": 40383,
+          "end_position": 40388,
+          "parsed_value": 8.0,
+          "context": "nt. 20 The legislation had been in force for over\n>>>eight<<< months at the time the application was made. The "
+        },
+        {
+          "text": "three",
+          "start_position": 45532,
+          "end_position": 45537,
+          "parsed_value": 3.0,
+          "context": "d that the subjects of the investigation were the >>>three<<< companies and Mr and Mrs Ferens\nas directors. She"
+        },
+        {
+          "text": "four",
+          "start_position": 47510,
+          "end_position": 47514,
+          "parsed_value": 4.0,
+          "context": "t. No information is supplied regarding the other >>>four<<< categories of alleged offending.\n[72]\nThe only ot"
+        },
+        {
+          "text": "four",
+          "start_position": 49925,
+          "end_position": 49929,
+          "parsed_value": 4.0,
+          "context": "fending in the application,\nparticularly the last >>>four<<< categories listed. Mr Davey submits that five oth"
+        },
+        {
+          "text": "five",
+          "start_position": 49971,
+          "end_position": 49975,
+          "parsed_value": 5.0,
+          "context": "ast four categories listed. Mr Davey submits that >>>five<<< other significant factors were\neither misstated o"
+        },
+        {
+          "text": "three",
+          "start_position": 54091,
+          "end_position": 54096,
+          "parsed_value": 3.0,
+          "context": "panies Office had written to Mr and Mrs Ferens on >>>three<<< occasions advising them in some\ndetail of the Reg"
+        },
+        {
+          "text": "eight",
+          "start_position": 55802,
+          "end_position": 55807,
+          "parsed_value": 8.0,
+          "context": " this complaint was not made until February 2014, >>>eight<<< months after\nthe warrants were issued.\n[87]\nDocum"
+        },
+        {
+          "text": "six",
+          "start_position": 55950,
+          "end_position": 55953,
+          "parsed_value": 6.0,
+          "context": "xecuted on 20 June 2013 had to be returned within\n>>>six<<< months unless required for investigative or evide"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

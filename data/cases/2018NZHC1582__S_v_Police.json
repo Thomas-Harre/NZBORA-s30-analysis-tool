@@ -1,0 +1,412 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "S v Police",
+    "year": 2018,
+    "citation": "[2018] NZHC 1582",
+    "court": "NZHC",
+    "court_location": "Rotorua",
+    "judge_name": "Duffy J",
+    "counsel_prosecution": "O M Salt",
+    "counsel_defence": "A Haskett"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol content",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal from District Court conviction; conviction set aside on appeal"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood test result showing 117 (plus or minus six) milligrams of alcohol per 100 millilitres of blood",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure - search conducted in unreasonable manner causing serious infringement of privacy and dignity",
+        "quote": "I am satisfied that, whilst the search properly complied with the requirements of Part 6 of the Land Transport Act, the manner in which the search was conducted was so unreasonable that it breached s 21 of the NZBORA."
+      },
+      {
+        "provision": "s 23(5)",
+        "description": "Right to be treated with humanity and respect for inherent dignity of the person while detained",
+        "quote": "Judge Harding found that the appellant was treated in a sufficiently demeaning manner as to breach s 23(5) but not s 9."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The appellant was deprived of his right to be treated with humanity under s 23(5) of the New Zealand Bill of Rights Act 1990 (NZBORA). The search was conducted in a manner that breached s 21 of NZBORA due to serious infringement of privacy and dignity."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Thus the evidence on which the conviction largely rests was obtained in consequence of a search that breached s 21 of the NZBORA. Accordingly, I find the requirements of s 30(5) of the EVA are satisfied, which means that the evidence has been improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The right to be free from unreasonable search and for the citizen's privacy and dignity not to be interfered with (either by search or through loss of liberty) are important rights. I consider the gravity of the intrusion on those rights to be very serious. Here a natural bodily function which most persons expect to be entitled to perform in private was by reason of the breaches of ss 21 and 23(5) of the NZBORA compelled to be performed in a public setting and in circumstance where other persons present (in particular the nurse) could not help but be aware of what had occurred.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "Given the length of time the appellant was detained by the constable, given his repeated requests which had begun almost from the outset to use bathroom facilities, and given the close proximity of bathroom facilities to the 'booze bus', the failure to accommodate the appellant's request was in my view definitely careless.",
+      "note": "Court found carelessness but could not find recklessness due to lack of cross-examination on whether constable considered possibility of soiling. Court found no bad faith or deliberate conduct."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Judge Harding found the nature and quality of the evidence obtained was statutorily unimpeachable within the statutory regime. That is correct. This evidence is also fundamental to the conviction.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In the wider context of offending in general this offence is not particularly serious. The offence was driving with excess blood alcohol first or second, which makes it a not particularly serious offence in the context of land transport offending... Accordingly, for an offence of this type when looked at overall I place it at the lower end of seriousness.",
+      "note": "Court noted appellant was first offender, blood alcohol level only moderately over limit, no other driving offence, randomly stopped at checkpoint"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The Judge found there were other investigatory techniques available. In this regard he noted the constable simply needed to take the appellant down to the nearby garage, let him use the bathroom facilities and then take him back to continue the process. Judge Harding found that there was no need for the appellant to have been prevented from using the bathroom, particularly when the constable became aware it was defecation rather than urination. I agree.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "Judge Harding found there was no other practical remedy that the Court could offer, and I agree with that view.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Judge Harding found that what occurred was not necessary to avoid any risk of physical danger to the Police or others",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "there was no particular urgency in getting the blood test, subject to the statutory requirements of moving with appropriate speed",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Failure to offer assistance to clean himself after soiling - compounding the breach",
+        "direction": "favours_exclusion",
+        "quote": "I consider the breach of s 21 of the NZBORA was compounded by the failure of the Constable to offer assistance after the appellant had soiled himself. Once the constable was aware the appellant had soiled himself the constable should have taken steps to give the appellant the opportunity to clean himself... The omission of the constable or other police officers in the near vicinity to offer the appellant an opportunity to clean himself adds to the gravity of the breach of s 21 as it is a further blow to the appellant's dignity."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious and substantial impropriety warranting exclusion",
+      "quote": "when I weigh the relevant factors discussed above my assessment is that the exclusion of the improperly obtained evidence is proportionate to the gravity of the Police impropriety. The impropriety suffered by the appellant was serious and substantial. His rights under ss 21 and 23(5) of the NZBORA were seriously and substantially infringed."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "As was recognised in Hamed v R an effective and credible system of justice has the potential to cut both ways. Whilst the view I have reached will mean that the conviction cannot be sustained, I consider the need for effective vindication of the breach of the appellant's ss 21 and 23(5) rights warrants exclusion of the evidence. No other remedy is available. Upholding those rights in circumstances such as the present is very important, not just in terms of the appellant's rights to privacy and dignity but also in terms of the rights of other persons who may find themselves in a similar predicament. An effective and credible system of justice would not countenance the breaches which have occurred here, nor let them go unanswered and without remedy."
+    },
+    "note": "Court distinguished Kelly v Police on basis of lower seriousness of offending, carelessness rather than inadvertence, and unnecessary nature of impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Kelly v Police [2017] NZHC 1611",
+        "case_name": "Kelly v Police",
+        "neutral_citation": "[2017] NZHC 1611",
+        "court": "NZHC",
+        "year": 2017
+      },
+      {
+        "verbatim": "Taunoa v Attorney-General [2007] NZSC 70, [2008] 1 NZLR 429",
+        "case_name": "Taunoa v Attorney-General",
+        "neutral_citation": "[2007] NZSC 70",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Police v McGrath [2013] NZCA 3",
+        "case_name": "Police v McGrath",
+        "neutral_citation": "[2013] NZCA 3",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Matenga v R [2009] NZSC 18",
+        "case_name": "Matenga v R",
+        "neutral_citation": "[2009] NZSC 18",
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Wiley v R [2016] NZCA 28",
+        "case_name": "Wiley v R",
+        "neutral_citation": "[2016] NZCA 28",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Sungsuwan [2006] 1 NZLR 730 (SC)",
+        "case_name": "R v Sungsuwan",
+        "neutral_citation": null,
+        "court": "NZSC",
+        "year": 2006
+      },
+      {
+        "verbatim": "B v Waitemata District Health Board [2016] NZCA 184, [2016] 3 NZLR 569",
+        "case_name": "B v Waitemata District Health Board",
+        "neutral_citation": "[2016] NZCA 184",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Pratt [1994] 3 NZLR 21 (CA)",
+        "case_name": "R v Pratt",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "McGrath v Police HC Auckland CRI-2011-404-110, 20 December 2011",
+        "case_name": "McGrath v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Scott v Ministry of Transport [1983] NZLR 234 (CA)",
+        "case_name": "Scott v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1983
+      },
+      {
+        "verbatim": "Boskell v R [2014] NZCA 497",
+        "case_name": "Boskell v R",
+        "neutral_citation": "[2014] NZCA 497",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Pollard v R [2010] NZCA 294",
+        "case_name": "Pollard v R",
+        "neutral_citation": "[2010] NZCA 294",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Nicol v R [2017] NZCA 140",
+        "case_name": "Nicol v R",
+        "neutral_citation": "[2017] NZCA 140",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Muggeridge v New Zealand Police HC Tauranga CRI-2008-463-57, 2 December 2008",
+        "case_name": "Muggeridge v New Zealand Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Police v Kelly [2017] NZDC 651",
+        "case_name": "Police v Kelly",
+        "neutral_citation": "[2017] NZDC 651",
+        "court": "NZDC",
+        "year": 2017
+      }
+    ],
+    "precedent_application": "Court applied R v Pratt analogy regarding strip search in public place being unreasonable despite being lawful. Distinguished Kelly v Police on basis of lower seriousness of offending, carelessness rather than inadvertence, and unnecessary nature of impropriety. Applied Taunoa threshold for s 9 breach. Applied Pollard v R regarding impropriety tainting evidence obtained.",
+    "specific_reasoning": "Court found the situation analogous to R v Pratt where a lawful search was rendered unreasonable by the manner of its conduct. The experience of involuntary public defecation was found to be as serious an infringement of privacy and dignity as being stripped naked in a side street. Court distinguished Kelly v Police where similar s 23(5) breach occurred but evidence was admitted, noting the present case involved less serious offending, careless rather than inadvertent impropriety, and the impropriety was entirely unnecessary."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood test result",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety - serious and substantial breach of ss 21 and 23(5) NZBORA, careless and unnecessary impropriety, lower seriousness of offence, alternative investigatory techniques available, no alternative remedy, effective and credible justice requires vindication of rights",
+        "quote": "I am satisfied the blood test sample evidence must be excluded, which means there is no evidence to support the conviction. Thus, the appeal is allowed and the conviction is set aside."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Highly unusual factual circumstances involving involuntary defecation during compulsory testing regime. Court found District Court Judge erred by proceeding directly to s 30(2)(b) balancing without first determining whether evidence was improperly obtained under s 30(5). Court also found additional breach of s 23(5) based on failure to offer appellant opportunity to clean himself after soiling. Permanent suppression order granted to protect appellant's identity.",
+    "reasoning_summary": "High Court found blood test was improperly obtained through breaches of ss 21 and 23(5) NZBORA. The compulsory search was conducted in unreasonable manner causing serious infringement of privacy and dignity when appellant was denied access to bathroom facilities for 1 hour 45 minutes, resulting in involuntary defecation. Balancing s 30(3) factors, court found exclusion proportionate: rights important and intrusion very serious; impropriety careless and unnecessary; offence at lower end of seriousness; alternative techniques available; no other remedy; no danger or urgency. Effective and credible justice required vindication of rights. Distinguished from Kelly v Police. Appeal allowed, conviction set aside."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very thorough judgment with clear analysis of all s 30 factors. District Court Judge's error in skipping s 30(5) analysis was corrected on appeal. Court found two separate breaches of s 23(5) - one during detention and one from failure to offer cleaning assistance afterwards. Suppression order material included at end of judgment.",
+    "processed_date": "2026-07-30T15:56:25.364157",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:56:25.364700",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "six",
+          "start_position": 4192,
+          "end_position": 4195,
+          "parsed_value": 6.0,
+          "context": "lood test produced a result of 117 (plus or minus >>>six<<<) milligrams of alcohol per 100\nmillilitres of blo"
+        },
+        {
+          "text": "one",
+          "start_position": 4575,
+          "end_position": 4578,
+          "parsed_value": 1.0,
+          "context": "ingly, he was in Police custody for\napproximately >>>one<<< hour and 45 minutes.\n[16]\nThe respondent accepts "
+        },
+        {
+          "text": "one",
+          "start_position": 8983,
+          "end_position": 8986,
+          "parsed_value": 1.0,
+          "context": "ss of the intrusion was extremely grave, causing “>>>one<<< of the most degrading\nresults imaginable”;\n(b)\nCo"
+        },
+        {
+          "text": "three",
+          "start_position": 15336,
+          "end_position": 15341,
+          "parsed_value": 3.0,
+          "context": "rdict would be unsafe. 21\nAnalysis\n[40]\nThere are >>>three<<< questions that require addressing:\n(a)\nHas there "
+        },
+        {
+          "text": "one",
+          "start_position": 17632,
+          "end_position": 17635,
+          "parsed_value": 1.0,
+          "context": "gregious”. A public and involuntary\ndefecation in >>>one<<<'s trousers is of course significantly embarrassin"
+        },
+        {
+          "text": "one",
+          "start_position": 17841,
+          "end_position": 17844,
+          "parsed_value": 1.0,
+          "context": "ned person access to a bathroom\nfor approximately >>>one<<< hour and 45 minutes can be said to constitute tre"
+        },
+        {
+          "text": "one",
+          "start_position": 21067,
+          "end_position": 21070,
+          "parsed_value": 1.0,
+          "context": "the appellant needed to defecate. 32 On appeal no->>>one<<<\ndisputed that had the appellant been given a shor"
+        },
+        {
+          "text": "two",
+          "start_position": 27947,
+          "end_position": 27950,
+          "parsed_value": 2.0,
+          "context": "ly obtained?\n[64]\nSection 30 of the EVA imposes a >>>two<<<-stage process which requires the Court to conside"
+        },
+        {
+          "text": "two",
+          "start_position": 32600,
+          "end_position": 32603,
+          "parsed_value": 2.0,
+          "context": "therefore there was no causative link between the >>>two<<<. I accept that in principle the\nblood test could "
+        },
+        {
+          "text": "two",
+          "start_position": 34395,
+          "end_position": 34398,
+          "parsed_value": 2.0,
+          "context": "ach. Accordingly,\nI consider that the presence of >>>two<<< breaches does not exacerbate the impropriety by w"
+        },
+        {
+          "text": "one",
+          "start_position": 36786,
+          "end_position": 36789,
+          "parsed_value": 1.0,
+          "context": "appellant was in Police custody\nfor approximately >>>one<<< hour and 45 minutes. Throughout that period he ma"
+        },
+        {
+          "text": "One",
+          "start_position": 41703,
+          "end_position": 41706,
+          "parsed_value": 1.0,
+          "context": "te speed. Again,\nJudge Harding stated: 59\n“[24]\n… >>>One<<< imagines that it would have been possible for the"
+        },
+        {
+          "text": "two",
+          "start_position": 42819,
+          "end_position": 42822,
+          "parsed_value": 2.0,
+          "context": ". The latter offence carried a\nmaximum penalty of >>>two<<< years' imprisonment or a fine not exceeding $6,00"
+        },
+        {
+          "text": "One",
+          "start_position": 46725,
+          "end_position": 46728,
+          "parsed_value": 1.0,
+          "context": "he Court to suppress the identity of a\ndefendant. >>>One<<< of the grounds for so doing is when the Court is "
+        },
+        {
+          "text": "three",
+          "start_position": 49322,
+          "end_position": 49327,
+          "parsed_value": 3.0,
+          "context": "t 1998, s 56(2); the maximum penalty for which is >>>three<<< months' imprisonment or a fine\nof $4,500.\n2\n[reda"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

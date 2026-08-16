@@ -1,0 +1,343 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v McGaughey",
+    "year": 2007,
+    "citation": "[2007] NZCA 411",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Robertson J, Wild J, Fogarty J",
+    "counsel_prosecution": "D R La Hood; Crown Law Office, Wellington",
+    "counsel_defence": "R M Lithgow QC and M R Lander"
+  },
+  "charges_context": {
+    "nature_of_charges": "Supply of five grams of Class A controlled drug methamphetamine",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Leave to appeal granted but appeal dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Contents of text messages obtained from Telecom's records",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - warrant unlawfully and unreasonably obtained",
+        "quote": "Venning J found that, although the evidence in support of the warrant may have provided a basis for suspecting drug dealing, the judicial officer could not have had reasonable grounds for believing that, at the time the warrant was applied for, there was ongoing offending"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Warrant unlawfully and unreasonably obtained"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Having held that the warrant had been unlawfully and unreasonably obtained, Venning J ruled the resulting evidence admissible",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "We accept that the Judge may have understated, to a degree, the general expectation of privacy in text communication. Normally there would be no expectation that the text stored on the telephone company's computers will be read... On the other hand, the expectation of text message privacy should not be elevated to the same level as a private face to face conversation.",
+      "note": "Court found privacy interest more significant than trial judge but still not at highest level"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_admission",
+      "quote": "We agree that the illegality is moderately serious to serious. There is support in what this Court said in Williams for Mr Lithgow's submission that the Court should not tolerate woefully inadequate warrants... A counterpoint is that the evidence in question is not, for example, a confessional statement obtained by the police by an abuse of process... s 30 does not mean that incompetence triggers exclusion of improperly obtained evidence. Section 30(3)(b) directs attention to impropriety that is deliberate, reckless, or done in bad faith.",
+      "note": "Trial judge found carelessness but not gross carelessness; Court of Appeal affirmed this characterisation"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "when judging whether the exclusion of the evidence is proportionate to the impropriety, the Judge must take account of the consequence of the exclusion of the evidence. It is crucial to the case.",
+      "note": "Evidence described as crucial to the case"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "While we acknowledge this change, the remaining offence is still serious, as it involves supplying methamphetamine.",
+      "note": "Court noted Crown accepted sentencing starting point would be two to four years"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Manner of execution - warrant not executed directly against accused personally or at home but against historical records maintained by Telecom",
+        "direction": "favours_admission",
+        "quote": "The seriousness of the breach is diminished by the fact the warrant was not executed directly against the accused personally or at his home but rather was executed against historical records maintained by Telecom."
+      },
+      {
+        "description": "Lack of significant response to breach beyond finding of incompetence",
+        "direction": "favours_exclusion",
+        "quote": "Part of the problem in striking the correct balance here is that ruling the evidence admissible means there will not have been any significant response to the breach, beyond the finding of carelessness (less euphemistically put, of incompetence).",
+        "note": "Court acknowledged this as a problem but did not find it determinative"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "moderately serious to serious",
+      "quote": "We agree that the illegality is moderately serious to serious."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "determine whether or not the exclusion of the evidence is proportionate to the impropriety by means of a balancing process that gives appropriate weight to the impropriety but also takes proper account of the need for an effective and credible system of justice"
+    },
+    "note": "Court applied s 30(2)(b) balancing test and affirmed trial judge's determination that exclusion would be unbalanced and disproportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Williams (2007) 23 CRNZ 1 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Cox (2004) 21 CRNZ 1 (CA)",
+        "case_name": "R v Cox",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Wong [1990] 3 SCR 36",
+        "case_name": "R v Wong",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1990
+      }
+    ],
+    "precedent_application": "Court applied s 30 Evidence Act 2006 framework which replaced but was similar to the Shaheed test. Court relied on Williams for guidance on woefully inadequate warrants and gradation of privacy interests. Cox informed the degree of reasonable expectation of privacy in text communications stored by telephone operators.",
+    "specific_reasoning": "Court noted that under Shaheed the aim was to assess whether exclusion was proportionate to the breach, and that s 30 gives the Judge a similar task. Court emphasized importance of not displacing Parliament's words in s 30(2)(b). Applied Williams principle that strict rules cannot be laid down guiding the Judge's determination and that appellate court is checking the Judge's balancing process."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Text messages from Telecom records",
+        "admissible": true,
+        "reason": "Exclusion would not be proportionate response to breach - illegality moderately serious to serious arising from carelessness, but impropriety not deliberate/reckless/bad faith; evidence crucial to case; offence serious; privacy interest limited in circumstances; warrant executed against historical records not directly against accused",
+        "quote": "We are not persuaded that the three changes to the factors Venning J balanced, nor the differently formulated grounds in s 30, justify disturbing his judgment that the exclusion of the evidence would not be a proportionate response to the breach."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This was one of the first Court of Appeal cases applying the new s 30 Evidence Act 2006 framework. The case involved text messages stored by Telecom rather than a direct search of the accused's property. The number of charges had reduced from four to one between the High Court ruling and the appeal. The Court emphasized that incompetence does not trigger exclusion and that s 30(3)(b) directs attention to deliberate, reckless or bad faith impropriety.",
+    "reasoning_summary": "Court of Appeal granted leave but dismissed appeal. While acknowledging the illegality was moderately serious to serious and that the trial judge may have understated privacy expectations in text communications, the Court found the impropriety was carelessness not gross carelessness, the evidence was crucial, the offence was serious, and the warrant was executed against historical records not directly against the accused. The Court emphasized that s 30(3)(b) directs attention to deliberate, reckless or bad faith impropriety, and incompetence does not trigger exclusion. Applying the s 30(2)(b) balancing test, exclusion would not be proportionate to the impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear application of s 30 Evidence Act 2006. Court engaged extensively with factors (a), (b), (c), and (d). The Court's discussion of the s 30(2)(b) balancing test is explicit and detailed. The characterisation of impropriety as carelessness/negligence rather than gross carelessness was central to the outcome.",
+    "processed_date": "2026-07-30T10:17:11.172651",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.86,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:17:11.173220",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "five",
+          "start_position": 544,
+          "end_position": 548,
+          "parsed_value": 5.0,
+          "context": "ages used as basis for single charge of supply of\n>>>five<<< grams of methamphetamine; High Court (‘HC’) found"
+        },
+        {
+          "text": "one",
+          "start_position": 1022,
+          "end_position": 1025,
+          "parsed_value": 1.0,
+          "context": "d (d) circumstances\nhad changed as there was only >>>one<<< charge against McG\nHeld, Judge did not err in dec"
+        },
+        {
+          "text": "one",
+          "start_position": 1333,
+          "end_position": 1336,
+          "parsed_value": 1.0,
+          "context": "ning offence still serious even if there was only >>>one<<< charge against McG; incompetence\ndid not trigger "
+        },
+        {
+          "text": "five",
+          "start_position": 2627,
+          "end_position": 2631,
+          "parsed_value": 5.0,
+          "context": "asis for\nwhat is now a single charge of supply of >>>five<<< grams of the Class A controlled drug methamphetam"
+        },
+        {
+          "text": "one",
+          "start_position": 3762,
+          "end_position": 3765,
+          "parsed_value": 1.0,
+          "context": "umstances have now changed in that there was only >>>one<<< charge against Mr\nMcGaughey.\nBackground circumsta"
+        },
+        {
+          "text": "one",
+          "start_position": 8746,
+          "end_position": 8749,
+          "parsed_value": 1.0,
+          "context": "d the application. The present case is worse than >>>one<<< where the police may have\nhad further information"
+        },
+        {
+          "text": "one",
+          "start_position": 10536,
+          "end_position": 10539,
+          "parsed_value": 1.0,
+          "context": "ss, and finding only the\nformer, was a considered >>>one<<<. Although a different view was open, Mr Lithgow c"
+        },
+        {
+          "text": "one",
+          "start_position": 10630,
+          "end_position": 10633,
+          "parsed_value": 1.0,
+          "context": "Lithgow conceded the decision\nwas a discretionary >>>one<<<, and the view the Judge took was one open to him."
+        },
+        {
+          "text": "one",
+          "start_position": 10667,
+          "end_position": 10670,
+          "parsed_value": 1.0,
+          "context": "iscretionary one, and the view the Judge took was >>>one<<< open to him.\nWhether the Judge understated the co"
+        },
+        {
+          "text": "one",
+          "start_position": 11376,
+          "end_position": 11379,
+          "parsed_value": 1.0,
+          "context": "as drawers and\ncupboards (particularly ones where >>>one<<< would expect to find private correspondence\nor in"
+        },
+        {
+          "text": "one",
+          "start_position": 13412,
+          "end_position": 13415,
+          "parsed_value": 1.0,
+          "context": "ater.\nThe relevance of the fact there is now only >>>one<<< charge against Mr McGaughey\n[18]\nMr Lithgow empha"
+        },
+        {
+          "text": "one",
+          "start_position": 13495,
+          "end_position": 13498,
+          "parsed_value": 1.0,
+          "context": "18]\nMr Lithgow emphasised that there was now only >>>one<<< charge, not the four as when the matter was\nconsi"
+        },
+        {
+          "text": "four",
+          "start_position": 13515,
+          "end_position": 13519,
+          "parsed_value": 4.0,
+          "context": "sised that there was now only one charge, not the >>>four<<< as when the matter was\nconsidered by Venning J. T"
+        },
+        {
+          "text": "two",
+          "start_position": 13645,
+          "end_position": 13648,
+          "parsed_value": 2.0,
+          "context": "encing starting point for this offending would\nbe >>>two<<< to four years. While we acknowledge this change, "
+        },
+        {
+          "text": "four",
+          "start_position": 13652,
+          "end_position": 13656,
+          "parsed_value": 4.0,
+          "context": "starting point for this offending would\nbe two to >>>four<<< years. While we acknowledge this change, the rema"
+        },
+        {
+          "text": "one",
+          "start_position": 15587,
+          "end_position": 15590,
+          "parsed_value": 1.0,
+          "context": "e Judge;\n(b)\nthe evidence is now relevant to only >>>one<<< count, rather than to a number; and\n(c)\nthe Crown"
+        },
+        {
+          "text": "two",
+          "start_position": 15720,
+          "end_position": 15723,
+          "parsed_value": 2.0,
+          "context": "onviction, the sentencing starting point would\nbe >>>two<<< to four years' imprisonment.\n[23]\nWe agree that t"
+        },
+        {
+          "text": "four",
+          "start_position": 15727,
+          "end_position": 15731,
+          "parsed_value": 4.0,
+          "context": "on, the sentencing starting point would\nbe two to >>>four<<< years' imprisonment.\n[23]\nWe agree that the illeg"
+        },
+        {
+          "text": "three",
+          "start_position": 17041,
+          "end_position": 17046,
+          "parsed_value": 3.0,
+          "context": " in bad faith.\n[27]\nWe are not persuaded that the >>>three<<< changes to the factors Venning J balanced, nor th"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

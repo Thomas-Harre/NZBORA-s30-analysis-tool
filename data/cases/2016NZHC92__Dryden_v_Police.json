@@ -1,0 +1,314 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Dryden v Police",
+    "year": 2016,
+    "citation": "[2016] NZHC 92",
+    "court": "NZHC",
+    "court_location": "Whanganui",
+    "judge_name": "Collins J",
+    "counsel_prosecution": "N A Refoy-Butler for Respondent; Crown Solicitor, Whanganui for Respondent",
+    "counsel_defence": "C P Brosnahan for Appellant; Roger Crowley, Whanganui for Appellant"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against conviction dismissed; District Court conviction and sentence affirmed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Breath screening test result and subsequent evidential breath test result",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 22",
+        "description": "Right not to be arbitrarily detained",
+        "quote": "This is because it was obtained in a manner that breached s 22 of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Unlawful detention occurred when Mr Dryden was required to exit his car and move to the parked police car to undergo breath screening test"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Consequently, the evidence obtained by the police as a result of the breath screening test and subsequent conduct was 'improperly obtained'. This is because it was obtained in a manner that breached s 22 of the New Zealand Bill of Rights Act 1990.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "I appreciate that the right against unlawful detention is an important right, as affirmed in the New Zealand Bill of Rights Act and other international instruments. However, this was not a significant breach. Mr Dryden was not taken from the immediate vicinity and the distance he moved away from his car was minor.",
+      "note": "Court acknowledged importance of right but found intrusion minor"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_admission",
+      "quote": "There was no bad faith on the police. Subsequent police conduct was also carried out lawfully and with patience.",
+      "note": "District Court found detention was deliberate but not in bad faith; High Court affirmed no bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence which Mr Dryden challenges is strong and essential to the Crown's case.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Contrary to Mr Brosnahan's submissions, I am satisfied Judge McGuire was right to conclude driving with excess breath alcohol is a moderately serious offence. Although Mr Dryden's ultimate sentence was at the lower end of the range available, driving with excess breath alcohol is a serious matter.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "An alternative investigatory technique was open to the police officers by way of a portable breath screening device and this could have been transported to Mr Dryden's car. However, the decision to undergo a breath screening test away from congested traffic and members of the public was very reasonable in the circumstances.",
+      "note": "Court acknowledged alternative existed but found police decision reasonable"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "there are no obvious alternative remedies to the exclusion of the evidence",
+      "note": "This was Judge McGuire's finding, quoted by Collins J at [8](4)"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I would add that the impropriety is likely to have been necessary in the circumstances. Members of the public were being held up and it is understandable that the attending officers decided to move Mr Dryden's car from the drive-through area and carry out the breath screening test elsewhere. The police officers were anxious to restore normality.",
+      "note": "Court found impropriety likely necessary, though framed more in terms of public convenience than physical danger"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There was thus some urgency in obtaining the improperly obtained evidence.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Police attempting to restore normality to disorder created by defendant",
+        "direction": "favours_admission",
+        "quote": "Mr Dryden's detention was minor and the police were simply attempting to restore normality to the disorder he had created."
+      },
+      {
+        "description": "Reasonableness of police conduct in the circumstances",
+        "direction": "favours_admission",
+        "quote": "Judge McGuire was correct to conclude that the actions of the police were 'understandable and reasonable' and the need for an effective credible justice system outweighed any impropriety in this case."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Minor detention",
+      "quote": "Mr Dryden's detention was minor and the police were simply attempting to restore normality to the disorder he had created."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the need for an effective credible justice system outweighed any impropriety in this case"
+    },
+    "note": "Court explicitly balanced impropriety against need for effective justice system and found latter outweighed former"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Excell v Police HC Tauranga AP 75/01, 29 April 2002",
+        "case_name": "Excell v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2002
+      },
+      {
+        "verbatim": "McCallum v Police [2014] NZHC 1135",
+        "case_name": "McCallum v Police",
+        "neutral_citation": "[2014] NZHC 1135",
+        "court": "NZHC",
+        "year": 2014
+      },
+      {
+        "verbatim": "Ambler v Ministry of Transport HC Dunedin M104/80, 19 November 1980",
+        "case_name": "Ambler v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1980
+      },
+      {
+        "verbatim": "Ryan v Police HC Invercargill AP 53/92, 27 November 1992",
+        "case_name": "Ryan v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1992
+      },
+      {
+        "verbatim": "Austin, Nichols & Co Inc v Stichting Lodestar [2007] NZSC 103, [2008] 2 NZLR 141",
+        "case_name": "Austin, Nichols & Co Inc v Stichting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Wilson v R [2015] NZSC 189",
+        "case_name": "Wilson v R",
+        "neutral_citation": "[2015] NZSC 189",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "George v Police [2014] NZHC 1725",
+        "case_name": "George v Police",
+        "neutral_citation": "[2014] NZHC 1725",
+        "court": "NZHC",
+        "year": 2014
+      },
+      {
+        "verbatim": "Police v Swarbrick [2010] DCR 295",
+        "case_name": "Police v Swarbrick",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 2010
+      }
+    ],
+    "precedent_application": "Court applied Excell v Police to find unlawful detention occurred. Distinguished McCallum v Police on basis that in that case defendant voluntarily exited and had ability to decline. Applied Police v Swarbrick as analogous case where minor detention did not warrant exclusion.",
+    "specific_reasoning": "Court found that like in Excell, requiring defendant to move from his vehicle to police vehicle for breath screening constituted unlawful detention as there was no statutory power under s 68 Land Transport Act to require test be carried out elsewhere. However, following Swarbrick, found detention so minor it did not warrant exclusion under s 30 balancing exercise."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Breath screening test result and all subsequently obtained evidence",
+        "admissible": true,
+        "reason": "Although improperly obtained through unlawful detention, exclusion not proportionate to minor impropriety when balanced against need for effective justice system",
+        "quote": "It therefore follows that the evidence obtained as a result of the breath screening test is admissible. In reaching this conclusion, I have carefully weighed the police impropriety against the relevant factors in s 30(3) of the Act, and the need to have proper regard for an effective and credible system of justice."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved minor spatial displacement (5-10 metres) for breath screening test in context of drive-through restaurant disruption. Police motivation was to restore normality and reduce public inconvenience rather than investigative necessity.",
+    "reasoning_summary": "Court found unlawful detention occurred when defendant required to move from his vehicle to police vehicle for breath screening test, as no statutory power existed for this requirement and portable device could have been brought to defendant's car. However, applying s 30 balancing exercise, court found detention was minor, police acted reasonably without bad faith to restore normality, offence was moderately serious, evidence was strong and essential, and need for effective justice system outweighed the impropriety. Evidence therefore admissible and conviction upheld."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with explicit s 30 analysis. All key factors engaged and discussed. Court explicitly found impropriety but admitted evidence after balancing exercise. Factor (f) alternative remedies pointed toward exclusion per District Court finding quoted at [8](4), though High Court did not explicitly revisit this factor's direction.",
+    "processed_date": "2026-07-30T14:59:27.133947",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:59:27.134600",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 3554,
+          "end_position": 3557,
+          "parsed_value": 2.0,
+          "context": " the Taupo Police\nStation and a few minutes later >>>two<<< police officers arrived. She said the police offi"
+        },
+        {
+          "text": "five",
+          "start_position": 3945,
+          "end_position": 3949,
+          "parsed_value": 5.0,
+          "context": "ke his way to the police car parked approximately >>>five<<< to ten metres away. Once\nMr Dryden made his way o"
+        },
+        {
+          "text": "ten",
+          "start_position": 3953,
+          "end_position": 3956,
+          "parsed_value": 10.0,
+          "context": "ay to the police car parked approximately five to >>>ten<<< metres away. Once\nMr Dryden made his way over to "
+        },
+        {
+          "text": "six",
+          "start_position": 6742,
+          "end_position": 6745,
+          "parsed_value": 6.0,
+          "context": "g or obtaining a driver's licence for a period of >>>six<<< months.\nLegal principles governing an appeal\n[11]"
+        },
+        {
+          "text": "ten",
+          "start_position": 8096,
+          "end_position": 8099,
+          "parsed_value": 10.0,
+          "context": "ening test at the parked police car, no less than >>>ten<<< metres away. The issues\nthat arise are:\n\nDryden v"
+        },
+        {
+          "text": "Two",
+          "start_position": 8752,
+          "end_position": 8755,
+          "parsed_value": 2.0,
+          "context": "ot unlawfully detained at the relevant time.\n[17]\n>>>Two<<< cases preceding Excell are cited by the Crown as "
+        },
+        {
+          "text": "five",
+          "start_position": 11762,
+          "end_position": 11766,
+          "parsed_value": 5.0,
+          "context": "rant the exclusion of the evidence. The following >>>five<<< key points are\nmade:\n(1)\nthe rights contained wit"
+        },
+        {
+          "text": "five",
+          "start_position": 15022,
+          "end_position": 15026,
+          "parsed_value": 5.0,
+          "context": "urther away (20 metres) than in the present case (>>>five<<< to ten metres).\n[36]\nMr Dryden's detention was mi"
+        },
+        {
+          "text": "ten",
+          "start_position": 15030,
+          "end_position": 15033,
+          "parsed_value": 10.0,
+          "context": "way (20 metres) than in the present case (five to >>>ten<<< metres).\n[36]\nMr Dryden's detention was minor and"
+        },
+        {
+          "text": "one",
+          "start_position": 15965,
+          "end_position": 15968,
+          "parsed_value": 1.0,
+          "context": "C Tauranga AP 75/01, 29 April 2002. In that case, >>>one<<< of two cars in a collision left\nthe accident scen"
+        },
+        {
+          "text": "two",
+          "start_position": 15972,
+          "end_position": 15975,
+          "parsed_value": 2.0,
+          "context": "nga AP 75/01, 29 April 2002. In that case, one of >>>two<<< cars in a collision left\nthe accident scene. Mr E"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

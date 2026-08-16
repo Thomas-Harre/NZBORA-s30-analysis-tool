@@ -1,0 +1,476 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Leota",
+    "year": 2023,
+    "citation": "[2023] NZHC 583",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Campbell J",
+    "counsel_prosecution": "S McMullan and K Li for the Crown",
+    "counsel_defence": "G Newell and L Qian for Mr Leota; D Dickinson and G Timms for Mr Thomsen"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder, wounding with intent to cause grievous bodily harm, accessory after the fact to murder, unlawful possession of a firearm",
+    "offence_categories": [
+      "violence",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Statements to Police (Mr Thomsen and Mr Leota); physical items from car search (loaded shotgun and hunting knife)",
+    "evidence_categories": [
+      "statement_confession",
+      "firearms_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure from unreasonable search and seizure",
+        "quote": "Mr Leota says the search of his car was not authorised under s 84 of the SSA and so was unlawful. He also says the search was unreasonable. For those reasons, he says the evidence from the car was obtained in breach of his right, in s 21 of the New Zealand Bill of Rights Act 1990 (Bill of Rights), to be secure from unreasonable search and seizure."
+      },
+      {
+        "provision": "non-NZBORA",
+        "description": "Breach of Practice Note on Police Questioning",
+        "quote": "Mr Leota also says that the post-interview statements were obtained in breach of the Chief Justice's Practice Note on Police Questioning (Practice Note)."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court found search lawful and reasonable, so no s 21 breach. Practice Note breaches constituted unfairness under s 30(5) Evidence Act."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "I conclude, therefore, that Mr Leota's post-interview statements were improperly obtained under s 30(5).",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The breached right is important.",
+      "note": "This relates to the post-interview statements and Practice Note breaches"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_exclusion",
+      "quote": "The impropriety was serious. Though not done in bad faith or deliberately or recklessly, the failure to record the further statements on DVD was a serious shortcoming. Further, it should have been clear (given the course of the interview) that Mr Leota was under a misapprehension that his post-interview statements were somehow off the record. Both Detectives then failed to give Mr Leota the opportunity to review and, if necessary, correct their records of his statements. Detective Bullock said he considered he did not have to do so because he was merely monitoring the interview. Detective Ball said that she did not do so because Mr Leota had been taken to another facility by the time she prepared her notes. While I accept that the Detectives were merely mistaken rather than acting deliberately, neither of these matters relieved them from the obligations in cl 5 of the Practice Note.",
+      "note": "Court characterized as serious but not deliberate, reckless or bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The Detectives' records of the statements are themselves not entirely consistent. They did not give Mr Leota the opportunity, sat the time he made the statements, to review or correct their records. There is therefore some doubt as to the reliability of parts of their records.",
+      "note": "Reliability concerns favoured exclusion"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The charges are serious.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There were alternative investigatory techniques available to the Detectives, namely recording Mr Leota's statements on DVD.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Urgency was discussed in relation to the car search (which was found lawful and reasonable), not the post-interview statements"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Causative link between unfairness and making of statements",
+        "direction": "favours_exclusion",
+        "quote": "There is a strong causative link between the unfairness (the failure to record the statements on DVD) and the making of the statements."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious impropriety with strong causative link",
+      "quote": "On balance, I conclude that exclusion of the evidence is a proportionate response to the impropriety."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted balancing exercise at [93]-[94] and concluded exclusion proportionate at [94]"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Wi v R [2009] NZSC 121, [2010] 2 NZLR 11 at [8]",
+        "case_name": "Wi v R",
+        "neutral_citation": "[2009] NZSC 121",
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Dewar [2008] NZCA 344 at [17]",
+        "case_name": "R v Dewar",
+        "neutral_citation": "[2008] NZCA 344",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Tepu [2008] NZCA 460, [2009] 3 NZLR 216 at [17]",
+        "case_name": "R v Tepu",
+        "neutral_citation": "[2008] NZCA 460",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "McLaughlin v R [2015] NZCA 339 at [43]",
+        "case_name": "McLaughlin v R",
+        "neutral_citation": "[2015] NZCA 339",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Pou [2002] 3 NZLR 637 (CA)",
+        "case_name": "R v Pou",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Hawkes v R [2015] NZCA 49",
+        "case_name": "Hawkes v R",
+        "neutral_citation": "[2015] NZCA 49",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Wood v R [2022] NZCA 79",
+        "case_name": "Wood v R",
+        "neutral_citation": "[2022] NZCA 79",
+        "court": "NZCA",
+        "year": 2022
+      },
+      {
+        "verbatim": "Devich v R [2014] NZCA 386",
+        "case_name": "Devich v R",
+        "neutral_citation": "[2014] NZCA 386",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Sanders [1994] 3 NZLR 450 (CA)",
+        "case_name": "R v Sanders",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Hall v R [2018] NZCA 279, [2019] 2 NZLR 325",
+        "case_name": "Hall v R",
+        "neutral_citation": "[2018] NZCA 279",
+        "court": "NZCA",
+        "year": 2018
+      },
+      {
+        "verbatim": "Smith v Police [2019] NZHC 2371",
+        "case_name": "Smith v Police",
+        "neutral_citation": "[2019] NZHC 2371",
+        "court": "NZHC",
+        "year": 2019
+      },
+      {
+        "verbatim": "Razouk v Police [2022] NZHC 28",
+        "case_name": "Razouk v Police",
+        "neutral_citation": "[2022] NZHC 28",
+        "court": "NZHC",
+        "year": 2022
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350 (CA)",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Liava'a v Police [2021] NZHC 2042",
+        "case_name": "Liava'a v Police",
+        "neutral_citation": "[2021] NZHC 2042",
+        "court": "NZHC",
+        "year": 2021
+      },
+      {
+        "verbatim": "R v Ji [2004] 1 NZLR 59 (CA)",
+        "case_name": "R v Ji",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Harder (2004) 21 CRNZ 255 (CA)",
+        "case_name": "R v Harder",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Morgan [2021] NZCA 460",
+        "case_name": "R v Morgan",
+        "neutral_citation": "[2021] NZCA 460",
+        "court": "NZCA",
+        "year": 2021
+      },
+      {
+        "verbatim": "Denney v R [2017] NZCA 80, [2018] 1 NZLR 26",
+        "case_name": "Denney v R",
+        "neutral_citation": "[2017] NZCA 80",
+        "court": "NZCA",
+        "year": 2017
+      }
+    ],
+    "precedent_application": "Court applied R v Chetty and Denney v R on Practice Note breaches and causation. Applied R v Williams and Hamed v R on lawfulness/reasonableness distinction for searches. Applied Smith v Police on warrant preference principle.",
+    "specific_reasoning": "Court distinguished between lawfulness and reasonableness of search, finding search lawful under s 84 SSA but considering whether it was unreasonable. For post-interview statements, applied Chetty on causative link and detrimental consequences of Practice Note breaches."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Mr Thomsen's interview statements",
+        "admissible": true,
+        "reason": "Statements were relevant and probative value not outweighed by prejudicial effect",
+        "quote": "Mr Thomsen's statements in his interview are admissible."
+      },
+      {
+        "evidence_category": "Evidence found in Mr Leota's car (shotgun and knife)",
+        "admissible": true,
+        "reason": "Search was lawful and reasonable, evidence not improperly obtained",
+        "quote": "The evidence found in Mr Leota's car was obtained lawfully and reasonably. It is admissible."
+      },
+      {
+        "evidence_category": "Mr Leota's post-interview statements",
+        "admissible": false,
+        "reason": "Improperly obtained due to Practice Note breaches; exclusion proportionate to impropriety",
+        "quote": "Mr Leota's post-interview statements are inadmissible."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved three separate admissibility challenges: relevance/prejudice (Thomsen statements), warrantless search (car), and Practice Note compliance (post-interview statements). Court found car search lawful under s 84 SSA despite warrant preference principle. Post-interview statements excluded despite serious charges due to strong causative link and reliability concerns.",
+    "reasoning_summary": "Court admitted Thomsen's lies as relevant to self-defence and knowledge issues. Car search upheld as lawful under s 84 SSA and reasonable given urgency (remote wiping risk), limited resources, and lower privacy interest in vehicles. Post-interview statements excluded due to serious Practice Note breaches with strong causative link - Leota would not have spoken if DVD recording resumed in another room."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear judgment with three distinct rulings. S 30 analysis only applied to post-interview statements (car search found not improperly obtained). Counterfactual s 30 analysis for car search at [68] not coded as it was obiter. All factors clearly engaged and quoted.",
+    "processed_date": "2026-07-30T19:37:22.348155",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.82,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:37:22.348735",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 994,
+          "end_position": 997,
+          "parsed_value": 2.0,
+          "context": " Thomsen and Mr Leota are charged with murder and >>>two<<< charges of wounding with intent to cause\ngrievous"
+        },
+        {
+          "text": "four",
+          "start_position": 1175,
+          "end_position": 1179,
+          "parsed_value": 4.0,
+          "context": "to murder and\nunlawful possession of a firearm. A >>>four<<<-week trial is scheduled to begin on 24 July 2023."
+        },
+        {
+          "text": "two",
+          "start_position": 2071,
+          "end_position": 2074,
+          "parsed_value": 2.0,
+          "context": ". It is alleged that Mr Thomsen seriously wounded >>>two<<< occupants with a machete and\nthat Mr Timoti fatal"
+        },
+        {
+          "text": "three",
+          "start_position": 2679,
+          "end_position": 2684,
+          "parsed_value": 3.0,
+          "context": " station and interviewed that day.\n[9]\nMeanwhile, >>>three<<< officers secured the Russell Road property. Anoth"
+        },
+        {
+          "text": "three",
+          "start_position": 3473,
+          "end_position": 3478,
+          "parsed_value": 3.0,
+          "context": "The challenged evidence\n[13]\nThe admissibility of >>>three<<< items of evidence is challenged.\n[14]\nMr Thomsen "
+        },
+        {
+          "text": "two",
+          "start_position": 4431,
+          "end_position": 4434,
+          "parsed_value": 2.0,
+          "context": "[18]\nMr Thomsen was interviewed for a little over >>>two<<< and a half hours. He denied any involvement in or"
+        },
+        {
+          "text": "two",
+          "start_position": 6025,
+          "end_position": 6028,
+          "parsed_value": 2.0,
+          "context": "ve an\nunfairly prejudicial effect.\n[23]\nThere are >>>two<<< issues. Are the lies relevant? If so, is their re"
+        },
+        {
+          "text": "Three",
+          "start_position": 9138,
+          "end_position": 9143,
+          "parsed_value": 3.0,
+          "context": " with obtaining a warrant to search the property. >>>Three<<< officers remained\nat the property to prevent anyo"
+        },
+        {
+          "text": "three",
+          "start_position": 11268,
+          "end_position": 11273,
+          "parsed_value": 3.0,
+          "context": "ed under s 30 of the Evidence Act.\n[42]\nThere are >>>three<<< issues. Was the search unlawful? Was the search u"
+        },
+        {
+          "text": "two",
+          "start_position": 13921,
+          "end_position": 13924,
+          "parsed_value": 2.0,
+          "context": "unce said he therefore believed that Mr Leota had >>>two<<< cell phones and\nthat one was in Mr Leota's car. T"
+        },
+        {
+          "text": "one",
+          "start_position": 13946,
+          "end_position": 13949,
+          "parsed_value": 1.0,
+          "context": "lieved that Mr Leota had two cell phones and\nthat >>>one<<< was in Mr Leota's car. That is consistent with Co"
+        },
+        {
+          "text": "three",
+          "start_position": 16134,
+          "end_position": 16139,
+          "parsed_value": 3.0,
+          "context": "on of what\nhappened. He said that there were only >>>three<<< officers at the property when Mr Leota arrived. O"
+        },
+        {
+          "text": "three",
+          "start_position": 22032,
+          "end_position": 22037,
+          "parsed_value": 3.0,
+          "context": "one was not placed into airplane\nmode until about >>>three<<< hours after it was seized. I do not consider that"
+        },
+        {
+          "text": "three",
+          "start_position": 23130,
+          "end_position": 23135,
+          "parsed_value": 3.0,
+          "context": "ited\npolice resources at the property. There were >>>three<<< officers there, but they had been tasked with kee"
+        },
+        {
+          "text": "two",
+          "start_position": 26095,
+          "end_position": 26098,
+          "parsed_value": 2.0,
+          "context": "a answered “no comment” to Detective Ball's first >>>two<<< questions. He then said: “I'll just wait to\nspeak"
+        },
+        {
+          "text": "eight",
+          "start_position": 26760,
+          "end_position": 26765,
+          "parsed_value": 8.0,
+          "context": "speak to a lawyer. He spoke to a\nlawyer for about >>>eight<<< minutes. He then re-entered the interview room an"
+        },
+        {
+          "text": "Two",
+          "start_position": 29033,
+          "end_position": 29036,
+          "parsed_value": 2.0,
+          "context": "idence Act. He says they should be excluded.\n[81]\n>>>Two<<< issues arise. Were the post-interview statements "
+        },
+        {
+          "text": "one",
+          "start_position": 31599,
+          "end_position": 31602,
+          "parsed_value": 1.0,
+          "context": "ted in cross-examination that there\nwas more than >>>one<<< interview room available and that one could have "
+        },
+        {
+          "text": "one",
+          "start_position": 31637,
+          "end_position": 31640,
+          "parsed_value": 1.0,
+          "context": "s more than one interview room available and that >>>one<<< could have been used to record the post-\n\nR v Leo"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

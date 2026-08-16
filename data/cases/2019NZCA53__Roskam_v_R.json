@@ -1,0 +1,430 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Roskam v R",
+    "year": 2019,
+    "citation": "[2019] NZCA 53",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Kós P, French J, Miller J",
+    "counsel_prosecution": "C E R Power; Crown Law Office, Wellington",
+    "counsel_defence": "S A Saunderson-Warner and D L Henderson"
+  },
+  "charges_context": {
+    "nature_of_charges": "Two charges of burglary",
+    "offence_categories": [
+      "property"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Pre-trial appeal from District Court ruling on admissibility; leave granted"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Seven items of alleged stolen property seized from appellant's bedroom",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure",
+        "quote": "Section 21 of that Act provides that everyone has the right to be secure against unreasonable search or seizure, including of their property."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "An interpretation of the Search Act consistent with s 21 is to be preferred."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "We conclude that the six disputed items were seized lawfully.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_exclusion",
+      "quote": "Section 30(3) considerations in favour of exclusion include the importance of the right allegedly breached (including rights against unreasonable search and trespass)",
+      "note": "Discussed in context of hypothetical s 30 analysis at [41]"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "Secondly, there was no recklessness or bad faith in the actions of the police.",
+      "note": "Discussed in context of hypothetical s 30 analysis at [42]; also noted police acted in good faith at [44]"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Thirdly, the evidence seized is real evidence of considerable probative value, a factor favouring admission.",
+      "note": "Discussed in context of hypothetical s 30 analysis at [42]"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Although the offence Mr Roskam has been charged with is a serious one, it was an offence against property rather than the person. We therefore regard it as a relatively neutral consideration in the overall mix.",
+      "note": "Discussed in context of hypothetical s 30 analysis at [43]"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "the availability of other investigatory techniques, and the absence of urgency. A second search warrant could have been obtained (given stolen property — the laptop — had been located in Mr Roskam's room).",
+      "note": "Discussed in context of hypothetical s 30 analysis at [41]"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "the availability of other investigatory techniques, and the absence of urgency.",
+      "note": "Discussed in context of hypothetical s 30 analysis at [41]"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Police could have achieved same result by casting warrant in wider terms or obtaining second warrant",
+        "direction": "favours_admission",
+        "quote": "first, the degree of any unlawful intrusion would have been low given the capacity of the police to have achieved the same result by either (1) casting the search warrant in slightly wider terms or (2) by obtaining a second search warrant."
+      },
+      {
+        "description": "Scene could have been secured under s 117 Search Act pending second warrant",
+        "direction": "favours_exclusion",
+        "quote": "Mr Roskam had been arrested and taken away to the police station. The scene could have been further secured against interference in the meantime under s 117 of the Search Act."
+      },
+      {
+        "description": "Police were lawfully on premises in first place and stolen property had been recovered",
+        "direction": "favours_admission",
+        "quote": "The police were lawfully in the premises in the first place. Stolen property had been recovered."
+      },
+      {
+        "description": "Police acted in good faith believing s 123 applied",
+        "direction": "favours_admission",
+        "quote": "The police acted in good faith, believing s 123 applied."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "modest impropriety",
+      "quote": "we are satisfied that exclusion of the evidence, even if unlawfully obtained, would not have been proportionate to the modest impropriety of the unlawfulness alleged."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "It is important that in a free and democratic society to require law enforcement agencies to respect limits on statutory powers of invasion of privacy. It is also important to bear in mind that the status of the items seized at issue here has not yet been determined, albeit the police had strong grounds to believe they had been stolen. However, that status should not be presumed now. Despite those considerations, however, we are satisfied that exclusion of the evidence, even if unlawfully obtained, would not have been proportionate to the modest impropriety of the unlawfulness alleged.",
+      "note": "Court balanced privacy interests against law enforcement interests"
+    },
+    "note": "This was a hypothetical s 30 analysis conducted in case the Court's primary finding (that evidence was lawfully obtained) was wrong"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Sanders [1994] 3 NZLR 450 (CA), at 471-472; (1994) 12 CRNZ 12, at 33",
+        "case_name": "R v Sanders",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "McFarlane v Sharp [1972] NZLR 838 (CA) at 844",
+        "case_name": "McFarlane v Sharp",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1972
+      },
+      {
+        "verbatim": "R v Power (1999) 17 CRNZ 662 (CA), at 665",
+        "case_name": "R v Power",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Fountain CA 176/05, 10 August 2005",
+        "case_name": "R v Fountain",
+        "neutral_citation": "CA 176/05",
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Thomas CA173/05, 7 July 2005",
+        "case_name": "R v Thomas",
+        "neutral_citation": "CA173/05",
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA) at [32]",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Coolidge v New Hampshire (1971) 403 US 443",
+        "case_name": "Coolidge v New Hampshire",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1971
+      },
+      {
+        "verbatim": "Arizona v Hicks (1987) 480 US 321",
+        "case_name": "Arizona v Hicks",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1987
+      },
+      {
+        "verbatim": "R v Belnavis [1997] 3 SCR 341 (SCC) at [78]",
+        "case_name": "R v Belnavis",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Spindloe (2001) 154 CCC (3d) 8 (Sask CA) at [50]",
+        "case_name": "R v Spindloe",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2001
+      },
+      {
+        "verbatim": "Director of the Serious Fraud Office v A Firm of Solicitors [2006] 1 NZLR 586, at [91] and [97]",
+        "case_name": "Director of the Serious Fraud Office v A Firm of Solicitors",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "Reynolds v Commissioner of Police for the Metropolis [1985] 1 QB 881 (CA), at 886",
+        "case_name": "Reynolds v Commissioner of Police for the Metropolis",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1985
+      }
+    ],
+    "precedent_application": "Court distinguished Canadian authorities (Belnavis, Spindloe) that would have limited plain view doctrine to items directly visible without opening containers. Court preferred broader interpretation consistent with Law Commission recommendations and US plain view doctrine from Coolidge v New Hampshire.",
+    "specific_reasoning": "Court held that s 123 permits seizure of containers that may contain criminal evidence, provided officer has reasonable grounds to believe a warrant could be obtained for the container itself. This broader view represents proper balance between privacy and law enforcement, is supported by s 112 which permits removal of items where uncertainty exists, and would likely result in admission under s 30 anyway if narrower view were adopted."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Six disputed items of alleged stolen property (cellphone in basket, five items in bags under bed)",
+        "admissible": true,
+        "reason": "Items lawfully seized under s 123 Search and Surveillance Act 2012 as items found as result of observations where officers had reasonable grounds to believe they could obtain warrant to search for and seize those items",
+        "quote": "We conclude that the six disputed items were seized lawfully."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case primarily concerned interpretation of s 123 Search and Surveillance Act 2012 'plain view' seizure power, particularly whether it extended to items in containers (bags, basket) that were themselves visible but contents were not. Court adopted broader interpretation than Canadian authorities, permitting seizure of containers where officer has reasonable grounds to believe warrant could be obtained for container itself. Court also conducted hypothetical s 30 analysis in case primary finding of lawfulness was wrong.",
+    "reasoning_summary": "Court held evidence lawfully obtained under s 123 Search and Surveillance Act. Search warrant was executed when laptop was handed over, but officers remained lawfully on premises and could seize other items under s 123 if: (1) lawfully present, (2) items found as result of observations, and (3) reasonable grounds to believe warrant could be obtained. Bags and basket containing disputed items had been observed during lawful search and officers had reasonable grounds to believe they could obtain warrant to seize them. Court rejected narrower Canadian interpretation that would limit plain view to items directly visible. Alternatively, even if seizure unlawful, evidence would be admitted under s 30 as exclusion would not be proportionate to modest impropriety given police were lawfully present, acted in good faith, second warrant could have been obtained, and evidence was real evidence of considerable probative value."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court's s 30 analysis at [39]-[45] was explicitly hypothetical ('even if we had reached a different conclusion'). The primary holding was that evidence was lawfully obtained, so technically s 30 was not engaged. However, the Court provided detailed s 30 analysis as alternative basis. All s 30(3) factors have been coded as engaged based on this hypothetical analysis, with note added to clarify context.",
+    "processed_date": "2026-07-30T16:12:12.741054",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.95,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:12:12.741719",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "seven",
+          "start_position": 4959,
+          "end_position": 4964,
+          "parsed_value": 7.0,
+          "context": "e officers remaining in the room found and seized >>>seven<<<\nother items alleged to be stolen property.\n[2]\nMr"
+        },
+        {
+          "text": "two",
+          "start_position": 5032,
+          "end_position": 5035,
+          "parsed_value": 2.0,
+          "context": "ed to be stolen property.\n[2]\nMr Roskam now faces >>>two<<< charges of burglary. He says the property seized,"
+        },
+        {
+          "text": "one",
+          "start_position": 5112,
+          "end_position": 5115,
+          "parsed_value": 1.0,
+          "context": "ys the property seized, except for the laptop and\n>>>one<<< other item, was improperly obtained because the s"
+        },
+        {
+          "text": "seven",
+          "start_position": 5472,
+          "end_position": 5477,
+          "parsed_value": 7.0,
+          "context": "re of other items. The evidence relating to those >>>seven<<< items should therefore be excluded under\ns 30 of "
+        },
+        {
+          "text": "three",
+          "start_position": 6950,
+          "end_position": 6955,
+          "parsed_value": 3.0,
+          "context": "r: 074205342953”.\n[6]\nThe warrant was executed by >>>three<<< police officers. They were aware Mr Roskam had be"
+        },
+        {
+          "text": "five",
+          "start_position": 7035,
+          "end_position": 7039,
+          "parsed_value": 5.0,
+          "context": "are Mr Roskam had been released from\nprison about >>>five<<< months previously. Senior Constable Burke gave Mr"
+        },
+        {
+          "text": "two",
+          "start_position": 7214,
+          "end_position": 7217,
+          "parsed_value": 2.0,
+          "context": "omputer stolen in a burglary at Canongate. Within >>>two<<<\nminutes of that Mr Roskam reached under his bed a"
+        },
+        {
+          "text": "seven",
+          "start_position": 7950,
+          "end_position": 7955,
+          "parsed_value": 7.0,
+          "context": "stolen. Most of\nthese have now been returned. The >>>seven<<< items retained are alleged to have been stolen fr"
+        },
+        {
+          "text": "Five",
+          "start_position": 13429,
+          "end_position": 13433,
+          "parsed_value": 5.0,
+          "context": "rose from and reflects the Commission's proposal. >>>Five<<< points should be noted about it.\nFirst, it confer"
+        },
+        {
+          "text": "two",
+          "start_position": 13863,
+          "end_position": 13866,
+          "parsed_value": 2.0,
+          "context": "urthly, s 123(2) permits seizure of such items in >>>two<<< circumstances:\n(1) where the item is found in the"
+        },
+        {
+          "text": "six",
+          "start_position": 15821,
+          "end_position": 15824,
+          "parsed_value": 6.0,
+          "context": "on the shelf at the head of the bed. 12 The other >>>six<<< items were not in plain view. Furthermore, there\n"
+        },
+        {
+          "text": "two",
+          "start_position": 16024,
+          "end_position": 16027,
+          "parsed_value": 2.0,
+          "context": "rtaken. That burglary was not in the minds of the >>>two<<< officers who conducted the further search and\nsei"
+        },
+        {
+          "text": "one",
+          "start_position": 16204,
+          "end_position": 16207,
+          "parsed_value": 1.0,
+          "context": "zed the items under a\nfurther search warrant, had >>>one<<< then been sought under the Search Act.\n[18]\nFor t"
+        },
+        {
+          "text": "three",
+          "start_position": 18976,
+          "end_position": 18981,
+          "parsed_value": 3.0,
+          "context": "ermit the police to seize other items, subject to >>>three<<< conditions.\n1.\nLawfully on the premises\n[23]\nThe "
+        },
+        {
+          "text": "four",
+          "start_position": 21740,
+          "end_position": 21744,
+          "parsed_value": 4.0,
+          "context": "he Search Act, and we do not follow it. There are >>>four<<< reasons why we do not do so.\n[28]\nFirst, we infer"
+        },
+        {
+          "text": "one",
+          "start_position": 23664,
+          "end_position": 23667,
+          "parsed_value": 1.0,
+          "context": "t\nsuggests the narrow view is neither correct nor >>>one<<< intended by Parliament. A more robust view of the"
+        },
+        {
+          "text": "one",
+          "start_position": 25213,
+          "end_position": 25216,
+          "parsed_value": 1.0,
+          "context": "pon, beyond the terms of the warrant (if there is >>>one<<<), which they believe to be\ncriminal evidence. The"
+        },
+        {
+          "text": "six",
+          "start_position": 26061,
+          "end_position": 26064,
+          "parsed_value": 6.0,
+          "context": "lication to the facts\n[34]\nWe find seizure of the >>>six<<< disputed items fell within the scope of s 123. Al"
+        },
+        {
+          "text": "five",
+          "start_position": 27573,
+          "end_position": 27577,
+          "parsed_value": 5.0,
+          "context": " Thomson Reuters.\n9\n[36]\nWe turn now to the other >>>five<<< items. All were contained in bags under the bed. "
+        },
+        {
+          "text": "six",
+          "start_position": 28788,
+          "end_position": 28791,
+          "parsed_value": 6.0,
+          "context": "of s 123(2).\nConclusion\n[38]\nWe conclude that the >>>six<<< disputed items were seized lawfully.\nIs the evide"
+        },
+        {
+          "text": "one",
+          "start_position": 30790,
+          "end_position": 30793,
+          "parsed_value": 1.0,
+          "context": "ence Mr Roskam has been charged with is a serious >>>one<<<, it was an offence against\nproperty rather than t"
+        },
+        {
+          "text": "six",
+          "start_position": 31398,
+          "end_position": 31401,
+          "parsed_value": 6.0,
+          "context": "applied.\nConclusion\n[45]\nAccordingly, even if the >>>six<<< disputed items had been seized unlawfully as alle"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

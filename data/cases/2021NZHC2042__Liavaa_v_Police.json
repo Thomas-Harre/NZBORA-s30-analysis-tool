@@ -1,0 +1,300 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Liava'a v Police",
+    "year": 2021,
+    "citation": "[2021] NZHC 2042",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Edwards J",
+    "counsel_prosecution": "A R Kempster (Meredith Connell, Office of the Crown Solicitor, Auckland)",
+    "counsel_defence": "A Spika (Ministry of Justice, Public Defence Service, Auckland)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Threatening to kill, possession of a firearm, possession of a pipe",
+    "offence_categories": [
+      "violence",
+      "firearms",
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "dismissed",
+    "note": "District Court admitted firearm evidence but excluded methamphetamine pipe evidence. High Court granted leave to appeal and dismissed appeal, affirming admission of firearm evidence."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Break-open double barrel shotgun found in boot of car, shotgun shell found in house, methamphetamine pipe",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "Although lawful, the failure to apply for a warrant makes the search unreasonable in terms of s 21 of the New Zealand Bill of Rights Act."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The search was lawful under ss 18 and 84 of the Search and Surveillance Act 2012 but unreasonable under s 21 NZBORA due to failure to obtain a warrant when one could have been obtained"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "It was implicit in the Judge's ruling that he considered the evidence to be 'improperly obtained' within the meaning of s 30 of the Evidence Act. There was no challenge to that determination on appeal.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "The right to be free from unreasonable search and seizure is a fundamental right of importance to all New Zealanders. Any intrusion on that right is to be accorded due weight. Considering the circumstances of this case in totality, I consider the seriousness of the breach, and the nature of the impropriety, were at the low end of the scale.",
+      "note": "Court acknowledged importance of the right but found intrusion at low end of scale, particularly noting search was of car not house and expectations of privacy are less in relation to a car"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "It was accepted by all parties that the search was not carried out in bad faith or with improper motive. This was not a case of reckless, careless, or cavalier impropriety. Constable Rowland turned his mind to obtaining a warrant, and the concerns for the complainant and the possible concealment of evidence were genuinely and honestly held. There is no evidence that the failure to obtain a warrant was a deliberate attempt to circumvent the provisions of the Act.",
+      "note": "Court found impropriety at low end of scale, not deliberate, reckless or in bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence improperly obtained is a break-open double barrel shotgun. It is an inherently dangerous weapon which poses risks to those in the position of the complainant, and the public more widely... the presence of the firearm in Mr Liava'a's car is very strong, if not dispositive, evidence relating to that charge... the firearm is probative of the seriousness of the threat and so is key evidence in relation to that charge also.",
+      "note": "Evidence was key to both firearm possession charge and threatening to kill charge"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The threatening to kill charge is the most serious charge, carrying a maximum penalty of seven years' imprisonment. The unlawful possession of a firearm charge carries a maximum penalty of four years' imprisonment... given the very strong public interest in ensuring the prosecution of both charges, I consider this factor weighs in favour of admitting the evidence at trial.",
+      "note": "Court emphasized public interest in prosecuting firearm-related offences"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Other than obtaining a warrant, there were no other investigatory techniques available to the police.",
+      "note": "Court found warrant could and should have been obtained"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "There are no other alternative remedies to compensate the defendant for the breach.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Although there were genuine concerns for the safety of the complainant and the potential risk that she would conceal or destroy evidence, there was, in my view, sufficient time to obtain a warrant and the failure to do so was unreasonable.",
+      "note": "Court acknowledged genuine concerns but found they did not justify warrantless search as warrant could have been obtained"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Although there were genuine concerns for the safety of the complainant and the potential risk that she would conceal or destroy evidence, there was, in my view, sufficient time to obtain a warrant and the failure to do so was unreasonable.",
+      "note": "Court found concerns were genuine but sufficient time existed to obtain warrant, including by phone"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Low end of the scale",
+      "quote": "Overall, I assess the seriousness of the breach and the nature of the impropriety as being at the low end of the scale."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "However, the public interest in ensuring the prosecution of firearm-related offences is very high. Excluding the firearm evidence in these circumstances would be disproportionate to the nature of the impropriety in my view.",
+      "note": "Court emphasized public interest in prosecuting firearm offences as part of effective and credible justice system"
+    },
+    "note": "Court conducted balancing exercise weighing low-level impropriety against high public interest in prosecuting firearm offences"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, [2010] 3 NZLR 734 at [49]-[53]",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Austin, Nichols & Co Inc v Stichting Lodestar [2007] NZSC 103, [2008] 2 NZLR 141 at [5]",
+        "case_name": "Austin, Nichols & Co Inc v Stichting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Lethbridge v Police [2018] NZHC 2240 at [17]",
+        "case_name": "Lethbridge v Police",
+        "neutral_citation": "[2018] NZHC 2240",
+        "court": "NZHC",
+        "year": 2018
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Smith v Police [2019] NZHC 2371",
+        "case_name": "Smith v Police",
+        "neutral_citation": "[2019] NZHC 2371",
+        "court": "NZHC",
+        "year": 2019
+      },
+      {
+        "verbatim": "Hall v R [2018] NZHC 279",
+        "case_name": "Hall v R",
+        "neutral_citation": "[2018] NZHC 279",
+        "court": "NZHC",
+        "year": 2018
+      }
+    ],
+    "precedent_application": "Court applied three-stage approach from Lethbridge v Police (citing R v Williams and Hamed v R): (1) was search unlawful; (2) was search unreasonable; (3) s 30 balancing test. Court applied warrant preference rule from R v Williams and Smith v Police. Court applied Hamed v R principles on s 30 balancing test and meaning of effective and credible system of justice.",
+    "specific_reasoning": "Court distinguished Lethbridge v Police, noting s 30 balancing test is fact-specific and differences included that Lethbridge involved unlawful and unreasonable search with forced entry to house when nobody present, and evidence was not sole evidence for charge. Court emphasized that although warrant preference rule applies to s 18 searches (per Smith v Police), practicalities of policing must be considered (per R v Williams)."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Firearm (break-open double barrel shotgun)",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to the low-level impropriety given the high public interest in prosecuting firearm-related offences and the probative value of the evidence",
+        "quote": "Overall, I am satisfied that the District Court Judge was correct to rule that the evidence of the firearm was admissible at trial and the appeal should be dismissed."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved domestic violence context with threat to kill using firearm. Court distinguished between search of house and search of car, noting lower privacy expectations in car. Court found search lawful under both s 18 and s 84 of Search and Surveillance Act 2012 but unreasonable due to failure to obtain warrant. District Court had excluded methamphetamine pipe evidence but admitted firearm evidence; appeal only concerned firearm.",
+    "reasoning_summary": "Court found warrantless search was lawful under ss 18 and 84 of Search and Surveillance Act 2012 but unreasonable under s 21 NZBORA because warrant could have been obtained, including by phone, and s 117 could have been used to secure car while warrant obtained. However, impropriety was at low end of scale - not deliberate, reckless or in bad faith, and officer genuinely considered obtaining warrant. Concerns for complainant safety and evidence destruction were genuine but did not justify warrantless search. Firearm evidence was key to both charges and public interest in prosecuting firearm offences was very high. Exclusion would be disproportionate to low-level impropriety. Evidence admitted."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and detailed judgment with explicit s 30 analysis. Court engaged all s 30(3) factors. District Court ruling excluded pipe but admitted firearm; appeal only concerned firearm. High Court conducted fresh analysis as general appeal. Confidence high due to explicit reasoning throughout.",
+    "processed_date": "2026-07-30T17:06:11.936648",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 1.0,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:06:11.937431",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 1129,
+          "end_position": 1134,
+          "parsed_value": 3.0,
+          "context": "DS J\nEdwards J\n[1]\nMr Liava'a faces the following >>>three<<< charges:\n“(a)\nthreatening to kill; 1\n(b)\npossessi"
+        },
+        {
+          "text": "Four",
+          "start_position": 4101,
+          "end_position": 4105,
+          "parsed_value": 4.0,
+          "context": "search the vehicle and address for firearms.\n[12]\n>>>Four<<< police officers arrived at the address at approxi"
+        },
+        {
+          "text": "one",
+          "start_position": 7018,
+          "end_position": 7021,
+          "parsed_value": 1.0,
+          "context": "held that urgency could have been met by at least >>>one<<< of the four officers guarding the vehicle\nand the"
+        },
+        {
+          "text": "four",
+          "start_position": 7029,
+          "end_position": 7033,
+          "parsed_value": 4.0,
+          "context": "rgency could have been met by at least one of the >>>four<<< officers guarding the vehicle\nand the house while"
+        },
+        {
+          "text": "one",
+          "start_position": 15735,
+          "end_position": 15738,
+          "parsed_value": 1.0,
+          "context": " and credible system of justice in New Zealand is\n>>>one<<< that gives substantive effect to human rights and"
+        },
+        {
+          "text": "Four",
+          "start_position": 22848,
+          "end_position": 22852,
+          "parsed_value": 4.0,
+          "context": "serve both the house and the car from a distance. >>>Four<<< police officers then arrived at the scene. Mr\nLia"
+        },
+        {
+          "text": "one",
+          "start_position": 23124,
+          "end_position": 23127,
+          "parsed_value": 1.0,
+          "context": "s.\n9\nwith their child. It is not at all clear why >>>one<<< of the officers attending could not have secured "
+        },
+        {
+          "text": "one",
+          "start_position": 25022,
+          "end_position": 25025,
+          "parsed_value": 1.0,
+          "context": " relation to a car than a house, and there was no >>>one<<< present in the\ncar at the time.\n[57]\nThe right to"
+        },
+        {
+          "text": "seven",
+          "start_position": 25968,
+          "end_position": 25973,
+          "parsed_value": 7.0,
+          "context": "ost serious charge, carrying a maximum penalty of\n>>>seven<<< years' imprisonment. The unlawful possession of a"
+        },
+        {
+          "text": "four",
+          "start_position": 26068,
+          "end_position": 26072,
+          "parsed_value": 4.0,
+          "context": " of a firearm charge carries a maximum penalty of\n>>>four<<< years' imprisonment.\n[60]\nThere will be no eviden"
+        },
+        {
+          "text": "four",
+          "start_position": 29924,
+          "end_position": 29928,
+          "parsed_value": 4.0,
+          "context": "ses of the admissibility application. None of the >>>four<<< officers were required for cross-examination at\nt"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

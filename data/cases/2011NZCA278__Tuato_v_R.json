@@ -1,0 +1,315 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Tuato v R",
+    "year": 2011,
+    "citation": "[2011] NZCA 278",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Wild J, Keane J, Miller J",
+    "counsel_prosecution": "H Ebersohn; Crown Law Office, Wellington",
+    "counsel_defence": "C W J Stevenson"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving on suspended licence, possession of methamphetamine, firearms and ammunition offences",
+    "offence_categories": [
+      "traffic",
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against District Court ruling that evidence found during police search was admissible"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Methamphetamine pipe, plastic bag containing methamphetamine, green SKS semi-automatic rifle, and 47 live rounds of ammunition found in vehicle",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure",
+        "quote": "Both the common law and s 21 require of the police officer that he or she should not act unreasonably in dealing with the property"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court considered whether the search was reasonable under s 21 NZBORA and common law, ultimately finding it was lawful and reasonable"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "we regard Constable Campbell's action in looking in the glove box as lawful",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "While the right under s 21 of the Bill of Rights Act to be secure against unreasonable search and seizure is always important, an unreasonable search of a motor vehicle (and in this case only of the glove box) is less intrusive than a search of a person or a home. The intrusion is still less when the motor vehicle is searched following an accident where there are legitimate concerns for the safety of its contents, or where it has been, or is in the course of being, impounded. Indeed, in Iwihora this Court commented that the intrusion into the appellant's privacy in that impoundment situation was 'very low down on the scale of seriousness'.",
+      "note": "Court engaged this factor in hypothetical s 30(2)(b) balancing exercise at paragraph 22(a)"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "The impropriety was minor. It was not suggested the Police acted in bad faith, or that this was deliberate or knowing 'misconduct'. ... We are simply unable to accept Mr Stevenson's submission that the Police action in searching the glove box was 'grossly careless' such that the evidence obtained would have been excluded under R v Williams.",
+      "note": "Court engaged this factor in hypothetical s 30(2)(b) balancing exercise at paragraph 22(b)"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence is reliable and highly probative. The prosecution hinges on it.",
+      "note": "Court engaged this factor in hypothetical s 30(2)(b) balancing exercise at paragraph 22(c)"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "While the charges may not be 'serious offending', as defined in R v Williams, they were certainly not trivial offences. The two firearms charges here carry maximum sentences of four years' imprisonment.",
+      "note": "Court engaged this factor in hypothetical s 30(2)(b) balancing exercise at paragraph 22(d)"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "No other means of ascertaining who owned the car was readily open to the police. We have accepted that the police could have attempted to contact the registered owner by telephone or by calling at his address, but checking the glove box was an efficient and expedient way of attempting to confirm that the registered and true owners were the same person.",
+      "note": "Court engaged this factor in hypothetical s 30(2)(b) balancing exercise at paragraph 22(e)"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "minor",
+      "quote": "The impropriety was minor."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted hypothetical s 30(2)(b) balancing exercise at paragraph 22, stating: 'If, contrary to our view, the evidence of the drugs, and firearm and ammunition was improperly obtained, we would have held, pursuant to s 30(2)(b) of the Evidence Act 2006, that its exclusion was disproportionate to the impropriety of the search.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Ngan [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "R v Ngan",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Waterfield [1964] 1 QB 164",
+        "case_name": "R v Waterfield",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1964
+      },
+      {
+        "verbatim": "R v Taui CA225/06",
+        "case_name": "R v Taui",
+        "neutral_citation": "CA225/06",
+        "court": "NZCA",
+        "year": null
+      },
+      {
+        "verbatim": "R v Iwihora [2007] NZCA 2",
+        "case_name": "R v Iwihora",
+        "neutral_citation": "[2007] NZCA 2",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Glasbrook Brothers Ltd v Glamorgan County Council [1925] AC 270",
+        "case_name": "Glasbrook Brothers Ltd v Glamorgan County Council",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1925
+      },
+      {
+        "verbatim": "R v Nicolosi",
+        "case_name": "R v Nicolosi",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      }
+    ],
+    "precedent_application": "The Court applied R v Ngan extensively to establish the common law powers and duties of police as bailees and in protecting property. The Waterfield test was applied to determine lawfulness of police conduct. R v Iwihora and R v Taui were applied regarding reduced privacy expectations in impoundment situations. R v Williams was applied regarding the balancing exercise and characterization of impropriety.",
+    "specific_reasoning": "The Court relied on Ngan's analysis of police common law duties to protect property and the Waterfield two-stage test. The Court distinguished the case from situations involving imminent criminal injury, noting Ngan involved scattered cash at an accident scene. The Court applied Iwihora's finding that intrusion into privacy in impoundment situations is 'very low down on the scale of seriousness'. The Court also applied Taui regarding limited privacy expectations when a vehicle becomes a traffic hazard and must be secured."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Methamphetamine pipe, drugs, firearm and ammunition",
+        "admissible": true,
+        "reason": "Search of glove box was lawful as it was reasonable to ascertain true ownership of vehicle in circumstances of impoundment, and fell within police powers under s 96(4) Land Transport Act and common law duties to protect property",
+        "quote": "we regard Constable Campbell's action in looking in the glove box as lawful"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved an impoundment situation where the registered owner was listed only as 'Kingy' with no first or second name, and the appellant was evasive about ownership. The Court noted that in Porirua, registered owners often differ from actual owners. The Court also noted the appellant's suspicious reaction when police attempted to retrieve his wallet from the vehicle.",
+    "reasoning_summary": "The Court upheld the District Court's ruling that evidence was admissible, but on different grounds. The Court rejected the District Court's reliance on inevitable discovery doctrine due to lack of evidence about police impoundment procedures. Instead, the Court found the glove box search was lawful because: (1) it was reasonable in the circumstances to verify ownership given the appellant's evasiveness and the limited registration information; (2) it was a faster, less resource-intensive method than contacting the registered owner; (3) it fell within police powers under s 96(4) of the Land Transport Act to secure and safeguard personal property in impounded vehicles; and (4) it was within common law police duties to protect property as bailees. The Court also conducted a hypothetical s 30(2)(b) balancing exercise, finding that even if the evidence had been improperly obtained, exclusion would be disproportionate given the minor nature of any impropriety, low privacy intrusion in an impoundment context, reliability and probative value of evidence, non-trivial nature of offences, and lack of readily available alternative investigatory techniques."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "The Court's s 30 analysis was hypothetical (paragraph 22) because it found the evidence was lawfully obtained. All s 30(3) factors engaged were discussed in this hypothetical context. The Court did not expressly invoke 'effective and credible system of justice' language in its balancing exercise.",
+    "processed_date": "2026-07-30T12:13:24.965580",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.85,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[6].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:13:24.967312",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 3660,
+          "end_position": 3663,
+          "parsed_value": 1.0,
+          "context": "olice check established\nthat the owner was simply >>>one<<< “Kingy”, with a Porirua address. The car had not "
+        },
+        {
+          "text": "two",
+          "start_position": 5263,
+          "end_position": 5266,
+          "parsed_value": 2.0,
+          "context": " drugs, firearm and ammunition was\nadmissible for >>>two<<< reasons. First, because those items would inevita"
+        },
+        {
+          "text": "two",
+          "start_position": 9528,
+          "end_position": 9531,
+          "parsed_value": 2.0,
+          "context": "e owner of the vehicle was. We take that view for\n>>>two<<< reasons. First, in the circumstances we have outl"
+        },
+        {
+          "text": "one",
+          "start_position": 10035,
+          "end_position": 10038,
+          "parsed_value": 1.0,
+          "context": "tual owner was was a faster and easier check, and >>>one<<<\nmuch less demanding of police resources. As the j"
+        },
+        {
+          "text": "one",
+          "start_position": 10421,
+          "end_position": 10424,
+          "parsed_value": 1.0,
+          "context": "s also a confined and comparatively non-intrusive >>>one<<<, a point we will revert to.\n[12]\nSecondly, we reg"
+        },
+        {
+          "text": "one",
+          "start_position": 11276,
+          "end_position": 11279,
+          "parsed_value": 1.0,
+          "context": "t. 9 In a situation — and this appeared not to be >>>one<<< — where\nthe police were concerned about the secur"
+        },
+        {
+          "text": "one",
+          "start_position": 12383,
+          "end_position": 12386,
+          "parsed_value": 1.0,
+          "context": " what appeared to be a soft sunglasses pouch that >>>one<<< of the\npolice officers had placed, along with a l"
+        },
+        {
+          "text": "one",
+          "start_position": 15859,
+          "end_position": 15862,
+          "parsed_value": 1.0,
+          "context": " not be done unreasonably.\nAn excessive search or >>>one<<< conducted for an ulterior purpose, in order, for "
+        },
+        {
+          "text": "two",
+          "start_position": 16616,
+          "end_position": 16619,
+          "parsed_value": 2.0,
+          "context": "ip. Measured against that touchstone, and for the >>>two<<< reasons we\nhave given, we regard Constable Campbe"
+        },
+        {
+          "text": "two",
+          "start_position": 21332,
+          "end_position": 21335,
+          "parsed_value": 2.0,
+          "context": " 24\nthey were certainly not trivial offences. The >>>two<<< firearms charges here carry maximum\nsentences of "
+        },
+        {
+          "text": "four",
+          "start_position": 21385,
+          "end_position": 21389,
+          "parsed_value": 4.0,
+          "context": " firearms charges here carry maximum\nsentences of >>>four<<< years' imprisonment. 25\n(e)\nNo other means of asc"
+        },
+        {
+          "text": "two",
+          "start_position": 23187,
+          "end_position": 23190,
+          "parsed_value": 2.0,
+          "context": "k, the police officer noticed\nwhat appeared to be >>>two<<< plastic point bags of methamphetamine in the pock"
+        },
+        {
+          "text": "four",
+          "start_position": 23662,
+          "end_position": 23666,
+          "parsed_value": 4.0,
+          "context": "arting point was “likely to\nbe in the vicinity of >>>four<<< years' imprisonment and over”.\n25\nArms Act 1983, "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

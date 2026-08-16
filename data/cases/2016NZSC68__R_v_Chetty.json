@@ -1,0 +1,752 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Chetty",
+    "year": 2016,
+    "citation": "[2016] NZSC 68",
+    "court": "NZSC",
+    "court_location": null,
+    "judge_name": "William Young, Glazebrook, Arnold and O'Regan JJ (majority); Elias CJ (dissent)",
+    "counsel_prosecution": "B J Horsley and P D Marshall",
+    "counsel_defence": "S J Lance"
+  },
+  "charges_context": {
+    "nature_of_charges": "Two charges of sexual violation (rape and unlawful sexual connection)",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "allowed",
+    "note": "High Court admitted evidence; Court of Appeal excluded it (majority); Supreme Court reinstated High Court order admitting evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Admissions made during police interview",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(4)",
+        "description": "Right to refrain from making any statement",
+        "quote": "In the context of statements obtained through police questioning, unfairness must be concerned with pressure or trickery which undermines these rights."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Practice Note protects fundamental rights of those in custody to refrain from answering questions and is linked to protection of the fundamental rights of silence and proof under the New Zealand Bill of Rights Act"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "It is no longer disputed by the Crown that the statements made by Mr Chetty were, as Gilbert J found on the balance of probabilities in the High Court, improperly obtained because obtained 'unfairly' within the meaning of s 30(5) of the Evidence Act.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The privilege against self-incrimination is a fundamental element of fair process in criminal investigation and trial and is inextricably linked with the presumption of innocence and the obligation of the Crown to prove guilt. Since admissions may be sufficient evidence of guilt, unfair conscription of the person accused against himself is a serious an intrusion on an important right.",
+      "note": "Majority found breach of r 5 significant tending to favour exclusion; Elias CJ found serious intrusion on fundamental rights"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "Gilbert J found that while Mr Chetty was misled by what the detectives said, the detectives did not act deliberately or in bad faith... We assess the level of police impropriety overall as low to moderate.",
+      "note": "Majority: low to moderate impropriety, not deliberate or bad faith. Elias CJ: serious impropriety despite lack of bad faith, carelessness about rights protection"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained is confessional in nature... Although Mr Chetty now says that his admissions were false, there was no challenge to the reliability of the admissions under s 28, nor is it alleged that they were obtained through oppression in terms of s 29... In these circumstances, we do not have significant concerns about the nature and quality of the evidence.",
+      "note": "Majority found no significant concerns; Elias CJ noted confessional evidence always scrutinized carefully and circumstances apt to produce false confession"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Rape is obviously a serious offence, a factor which can cut both ways, but in this case favours admission.",
+      "note": "Majority favoured admission; Elias CJ noted it can point to proportionality in exclusion rather than admission"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Given that the critical events involved only the complainant and Mr Chetty, no other investigative techniques were available to the police. This also favours admission.",
+      "note": "Elias CJ disagreed, stating unfair pressure to obtain confession is not properly regarded as an 'investigatory technique'"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "It is not obvious that any other remedy is available (or necessary) in the circumstances of this case.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Neither of these factors provides a justification for the impropriety in this case, which favours exclusion.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Neither of these factors provides a justification for the impropriety in this case, which favours exclusion.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Repeated cautions and advice of rights throughout interview",
+        "direction": "favours_admission",
+        "quote": "Mr Chetty was advised and reminded of his rights on numerous occasions in the course of the day. In particular, when the video interview recommenced at 2.14 pm, Mr Chetty was again advised of his rights."
+      },
+      {
+        "description": "Discriminating nature of admissions made",
+        "direction": "favours_admission",
+        "quote": "Mr Chetty was discriminating in what he admitted. He admitted that the complainant was unconscious when he began having sexual intercourse with her, but explained this by saying that he was following through on what he thought had been about to happen earlier in the washroom at the club."
+      },
+      {
+        "description": "Breach of Practice Note rule 3 (cross-examination)",
+        "direction": "favours_exclusion",
+        "quote": "Although the detectives may have been more persistent than was appropriate, their persistence did not affect the answers Mr Chetty gave... The questioning breached r 3 essentially because it was unduly persistent on the crucial issue of consent."
+      },
+      {
+        "description": "Breach of Practice Note rule 5 (failure to record)",
+        "direction": "favours_exclusion",
+        "quote": "We consider this to be a significant breach of r 5 of the Practice Note... We consider that the breach of r 5 was more serious and should not have occurred."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Low to moderate impropriety; significant breach of r 5 but not causative of admissions in direct sense",
+      "quote": "We assess the level of police impropriety overall as low to moderate. Any breach of r 3 was minor in nature. The breach of r 5 was more serious... Their failure to comply was not directly causative of Mr Chetty's admissions, however, although it did result in a dispute as to what exactly the police said before Mr Chetty made the admissions."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In these circumstances, we consider that the exclusion of the evidence would not be proportionate to the impropriety and we would admit the evidence.",
+      "note": "Elias CJ noted: 'an effective and credible system of justice' must respect observance of fundamental elements such as the privilege against self-incrimination"
+    },
+    "note": "Majority found exclusion disproportionate; Elias CJ dissented, finding exclusion proportionate given seriousness of intrusion on fundamental rights"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Panoff [2008] NZCA 188",
+        "case_name": "R v Panoff",
+        "neutral_citation": "[2008] NZCA 188",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "F (CA541/2009) v R [2010] NZCA 520",
+        "case_name": "F v R",
+        "neutral_citation": "[2010] NZCA 520",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Weaver [1956] NZLR 590",
+        "case_name": "R v Weaver",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1956
+      },
+      {
+        "verbatim": "R v Wilson [1981] 1 NZLR 316",
+        "case_name": "R v Wilson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1981
+      },
+      {
+        "verbatim": "Boskell v R [2014] NZCA 497",
+        "case_name": "Boskell v R",
+        "neutral_citation": "[2014] NZCA 497",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Hennessey [2009] NZCA 363",
+        "case_name": "R v Hennessey",
+        "neutral_citation": "[2009] NZCA 363",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Wichman [2015] NZSC 198",
+        "case_name": "R v Wichman",
+        "neutral_citation": "[2015] NZSC 198",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Rowlands [1974] 1 NZLR 759",
+        "case_name": "R v Rowlands",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1974
+      }
+    ],
+    "precedent_application": "Court applied established principles on cross-examination from R v Weaver and R v Panoff. Emphasized need for balance between protecting accused from inquisitorial attack and allowing police proper degree of freedom in investigations. Distinguished cases involving oppressive questioning.",
+    "specific_reasoning": "Majority held that questioning must be assessed for fairness taking into account all circumstances, not just whether it is overbearing or oppressive. Key consideration is whether questioning is unfair in nature. Police entitled to challenge suspect's assertions by referring to inconsistent evidence, but may not act as inquisitors. Questioning that is aggressive, intimidatory, unnecessarily persistent or designed to wear suspect down crosses the boundary."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Admissions made in second video interview (2.14 pm onwards)",
+        "admissible": true,
+        "reason": "Exclusion not proportionate to impropriety. While evidence unfairly obtained through combination of cross-examination and unrecorded statements, impropriety assessed as low to moderate, not deliberate or bad faith, and exclusion would be disproportionate given seriousness of offence and importance of evidence.",
+        "quote": "In these circumstances, we consider that the exclusion of the evidence would not be proportionate to the impropriety and we would admit the evidence."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved 25-minute unrecorded portion of interview in breach of Practice Note rule 5, creating dispute about what was said. Majority and dissent disagreed on whether detectives implicitly held out prospect of reduced sentence. Case demonstrates tension between different approaches to assessing 'cross-examination' under Practice Note and significance of absence of recording.",
+    "reasoning_summary": "Majority (4-1) allowed Crown appeal and reinstated High Court order admitting evidence. Found breaches of Practice Note rules 3 and 5, with r 5 breach being significant. However, assessed overall impropriety as low to moderate, not deliberate or bad faith. Exclusion not proportionate given seriousness of offence, importance of evidence, lack of alternative investigatory techniques, and fact that Mr Chetty was repeatedly cautioned and discriminating in admissions. Elias CJ dissented, finding serious intrusion on fundamental rights, serious breach of r 5 causing real disadvantage, and that detectives implicitly held out prospect of reduced sentence. Would have excluded evidence as proportionate response to impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a complex split decision with detailed majority and dissenting judgments. The majority and dissent disagree on key factual inferences (whether inducement was offered) and on the seriousness of the impropriety. All key factors have been extracted from both perspectives where they differ materially. The case provides important guidance on interpretation of Practice Note rules 3 and 5 and the s 30 balancing exercise.",
+    "processed_date": "2026-07-30T15:02:07.940379",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:02:07.941065",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 440,
+          "end_position": 443,
+          "parsed_value": 2.0,
+          "context": "rder\nadmitting Police interview evidence; C faced >>>two<<< charges of sexual violation after complainant acc"
+        },
+        {
+          "text": "two",
+          "start_position": 7193,
+          "end_position": 7196,
+          "parsed_value": 2.0,
+          "context": "[1]\nThe respondent, Mr Chetty, is facing trial on >>>two<<< charges of sexually violating the complainant. In"
+        },
+        {
+          "text": "two",
+          "start_position": 8312,
+          "end_position": 8315,
+          "parsed_value": 2.0,
+          "context": "ime, Mr Chetty was a 39 year old married man with >>>two<<< children.\n[3]\nUltimately, in the early hours of t"
+        },
+        {
+          "text": "two",
+          "start_position": 9730,
+          "end_position": 9733,
+          "parsed_value": 2.0,
+          "context": "as placed in an\ninterview room and interviewed by >>>two<<< detectives.\n[5]\nThe interview, which was recorded"
+        },
+        {
+          "text": "three",
+          "start_position": 9835,
+          "end_position": 9840,
+          "parsed_value": 3.0,
+          "context": "n video, began at 10.19 am. It was effectively in >>>three<<< parts: running\nfrom 10.19 am to 11.34 am, when th"
+        },
+        {
+          "text": "five",
+          "start_position": 9985,
+          "end_position": 9989,
+          "parsed_value": 5.0,
+          "context": "hen from 12.56 pm\nuntil 1.11 pm, when there was a >>>five<<< minute break; and finally from 1.16 pm until it c"
+        },
+        {
+          "text": "two",
+          "start_position": 16287,
+          "end_position": 16290,
+          "parsed_value": 2.0,
+          "context": " of the Evidence Act 2006) 8 had been breached in >>>two<<< respects:\n(a)\nFirst, it was said that some parts "
+        },
+        {
+          "text": "two",
+          "start_position": 19356,
+          "end_position": 19359,
+          "parsed_value": 2.0,
+          "context": "ss required by s 30(2)(b). We consider this under >>>two<<< headings:\n(a)\nWas there impermissible cross-exami"
+        },
+        {
+          "text": "three",
+          "start_position": 20418,
+          "end_position": 20423,
+          "parsed_value": 3.0,
+          "context": "have said, the initial video interview falls into >>>three<<< parts — from 10.19 am to 11.34 am, from\n12.56 pm "
+        },
+        {
+          "text": "one",
+          "start_position": 20993,
+          "end_position": 20996,
+          "parsed_value": 1.0,
+          "context": "th the complainant's cousin, to several clubs.\nAt >>>one<<<, they ended up in a men's washroom, where the com"
+        },
+        {
+          "text": "One",
+          "start_position": 21624,
+          "end_position": 21627,
+          "parsed_value": 1.0,
+          "context": "into the parking lot and they had\nconsensual sex. >>>One<<< of the matters that the detectives raised on seve"
+        },
+        {
+          "text": "one",
+          "start_position": 24496,
+          "end_position": 24499,
+          "parsed_value": 1.0,
+          "context": "n to your having sex.\nA. Yeah well I was the only >>>one<<< sober there. So I'm telling you it's a lie, she w"
+        },
+        {
+          "text": "one",
+          "start_position": 24725,
+          "end_position": 24728,
+          "parsed_value": 1.0,
+          "context": "ing anything to her, well nothing but she was the >>>one<<< who\nprovoked me so and then she's saying that she"
+        },
+        {
+          "text": "two",
+          "start_position": 25139,
+          "end_position": 25142,
+          "parsed_value": 2.0,
+          "context": "rs. These included an incident where he picked up >>>two<<<\n“girls” and took them to Alexandra Park raceway, "
+        },
+        {
+          "text": "one",
+          "start_position": 25198,
+          "end_position": 25201,
+          "parsed_value": 1.0,
+          "context": "s” and took them to Alexandra Park raceway, where >>>one<<< alleged that he raped her (although that\nwas appa"
+        },
+        {
+          "text": "two",
+          "start_position": 25622,
+          "end_position": 25625,
+          "parsed_value": 2.0,
+          "context": "e had had him under surveillance for the previous >>>two<<< days, and had\nobserved him attempting to “hit on”"
+        },
+        {
+          "text": "one",
+          "start_position": 26329,
+          "end_position": 26332,
+          "parsed_value": 1.0,
+          "context": " the truth.\nA. Yep right.\nQ. We've given you this >>>one<<< opportunity.\nA. Yep I, whatever you say I've done"
+        },
+        {
+          "text": "one",
+          "start_position": 29924,
+          "end_position": 29927,
+          "parsed_value": 1.0,
+          "context": "he's already, there's no point of enjoying sex if >>>one<<< is down and the other is doing it, that is so\nI d"
+        },
+        {
+          "text": "Two",
+          "start_position": 31437,
+          "end_position": 31440,
+          "parsed_value": 2.0,
+          "context": "her.\n… ”\nThe video interview then concluded.\n[23]\n>>>Two<<< rules from the Practice Note are particularly rel"
+        },
+        {
+          "text": "two",
+          "start_position": 33190,
+          "end_position": 33193,
+          "parsed_value": 2.0,
+          "context": "rts endeavour to achieve a proper balance between >>>two<<<\ncompeting policies: on the one hand of protecting"
+        },
+        {
+          "text": "one",
+          "start_position": 33221,
+          "end_position": 33224,
+          "parsed_value": 1.0,
+          "context": "er balance between two\ncompeting policies: on the >>>one<<< hand of protecting accused persons from\ninquisito"
+        },
+        {
+          "text": "two",
+          "start_position": 34211,
+          "end_position": 34214,
+          "parsed_value": 2.0,
+          "context": "rts endeavour to achieve a proper\nbalance between >>>two<<< competing policies: on the one hand protecting ac"
+        },
+        {
+          "text": "one",
+          "start_position": 34242,
+          "end_position": 34245,
+          "parsed_value": 1.0,
+          "context": "er\nbalance between two competing policies: on the >>>one<<< hand protecting accused persons\nfrom inquisitoria"
+        },
+        {
+          "text": "two",
+          "start_position": 35102,
+          "end_position": 35105,
+          "parsed_value": 2.0,
+          "context": "that courts should continue to have regard to the >>>two<<< policies identified by the Court\nof Appeal in Ali"
+        },
+        {
+          "text": "one",
+          "start_position": 35548,
+          "end_position": 35551,
+          "parsed_value": 1.0,
+          "context": "vents to the suspect. The assessment is a factual\n>>>one<<<, so that any attempt to state hard and fast rules"
+        },
+        {
+          "text": "one",
+          "start_position": 35823,
+          "end_position": 35826,
+          "parsed_value": 1.0,
+          "context": "ing or closed questions may be unobjectionable in >>>one<<< context but objectionable in\nanother. The key con"
+        },
+        {
+          "text": "two",
+          "start_position": 36783,
+          "end_position": 36786,
+          "parsed_value": 2.0,
+          "context": "crossed,\nit is important that courts bear in mind >>>two<<< factors in particular. First, as the Law Commissi"
+        },
+        {
+          "text": "two",
+          "start_position": 37721,
+          "end_position": 37724,
+          "parsed_value": 2.0,
+          "context": "cases, show that false confessions typically have >>>two<<< main causes: “manipulative or coercive\ninterrogat"
+        },
+        {
+          "text": "One",
+          "start_position": 39383,
+          "end_position": 39386,
+          "parsed_value": 1.0,
+          "context": ") rather than the suspect's\nversion of events. 29 >>>One<<< of the advantages of videotaping police interview"
+        },
+        {
+          "text": "two",
+          "start_position": 39968,
+          "end_position": 39971,
+          "parsed_value": 2.0,
+          "context": "obtained full details of his\naccount in the first >>>two<<< parts of the interview. Where they are said to ha"
+        },
+        {
+          "text": "One",
+          "start_position": 43571,
+          "end_position": 43574,
+          "parsed_value": 1.0,
+          "context": "inutes after the first\nvideo interview concluded. >>>One<<< of the detectives, Detective Blake, described the"
+        },
+        {
+          "text": "two",
+          "start_position": 48003,
+          "end_position": 48006,
+          "parsed_value": 2.0,
+          "context": "ral objectives. It seeks to prevent dispute about >>>two<<< matters — whether a suspect did in\nfact make admi"
+        },
+        {
+          "text": "one",
+          "start_position": 49470,
+          "end_position": 49473,
+          "parsed_value": 1.0,
+          "context": "f\nthe competing narratives he accepted. 33 On the >>>one<<< hand, the Judge found that the police had told Mr"
+        },
+        {
+          "text": "three",
+          "start_position": 55005,
+          "end_position": 55010,
+          "parsed_value": 3.0,
+          "context": "d unfairly is to the same effect. In terms of all\n>>>three<<< situations provided by s 30(5) the statement can "
+        },
+        {
+          "text": "one",
+          "start_position": 64638,
+          "end_position": 64641,
+          "parsed_value": 1.0,
+          "context": "ed on an overall basis, and\nif there is more than >>>one<<< impropriety the collective impropriety must be co"
+        },
+        {
+          "text": "three",
+          "start_position": 64795,
+          "end_position": 64800,
+          "parsed_value": 3.0,
+          "context": "n of this impropriety as ‘comparatively\nlow’. The >>>three<<< factors considered together indicate a moderate t"
+        },
+        {
+          "text": "two",
+          "start_position": 76291,
+          "end_position": 76294,
+          "parsed_value": 2.0,
+          "context": "ught to bear on Mr Chetty in the interview by the >>>two<<< detectives which led to his admission,\nafter init"
+        },
+        {
+          "text": "three",
+          "start_position": 76377,
+          "end_position": 76382,
+          "parsed_value": 3.0,
+          "context": "ssion,\nafter initial denials maintained over some >>>three<<< and a half hours of questioning. 58 The pressure "
+        },
+        {
+          "text": "three",
+          "start_position": 76474,
+          "end_position": 76479,
+          "parsed_value": 3.0,
+          "context": "ressure was\nheld to arise out of a combination of >>>three<<< circumstances. Two constitute breaches of provisi"
+        },
+        {
+          "text": "Two",
+          "start_position": 76495,
+          "end_position": 76498,
+          "parsed_value": 2.0,
+          "context": "rise out of a combination of three circumstances. >>>Two<<< constitute breaches of provisions of the\nPractice"
+        },
+        {
+          "text": "two",
+          "start_position": 80961,
+          "end_position": 80964,
+          "parsed_value": 2.0,
+          "context": "the statements he had maintained during more than >>>two<<< hours of close\nquestioning. The admissions made d"
+        },
+        {
+          "text": "two",
+          "start_position": 87029,
+          "end_position": 87032,
+          "parsed_value": 2.0,
+          "context": "They also undertook surveillance of Mr Chetty for >>>two<<< days to observe what\napproaches he made to women."
+        },
+        {
+          "text": "two",
+          "start_position": 87203,
+          "end_position": 87206,
+          "parsed_value": 2.0,
+          "context": "\nbelow at [97]).\n[89]\nMr Chetty was arrested some >>>two<<< weeks after the events giving rise to the complai"
+        },
+        {
+          "text": "two",
+          "start_position": 87371,
+          "end_position": 87374,
+          "parsed_value": 2.0,
+          "context": " he was cautioned but agreed to be interviewed by >>>two<<<\ndetectives and did not ask to speak to a lawyer. "
+        },
+        {
+          "text": "one",
+          "start_position": 87914,
+          "end_position": 87917,
+          "parsed_value": 1.0,
+          "context": "ve consensual sexual\nintercourse in a bathroom at >>>one<<< of the clubs, but had been interrupted. He spoke "
+        },
+        {
+          "text": "two",
+          "start_position": 88654,
+          "end_position": 88657,
+          "parsed_value": 2.0,
+          "context": "was then questioned on video camera for more than >>>two<<< hours over a\nthree and a half hour period (with o"
+        },
+        {
+          "text": "three",
+          "start_position": 88671,
+          "end_position": 88676,
+          "parsed_value": 3.0,
+          "context": "ed on video camera for more than two hours over a\n>>>three<<< and a half hour period (with one long break of ab"
+        },
+        {
+          "text": "one",
+          "start_position": 88706,
+          "end_position": 88709,
+          "parsed_value": 1.0,
+          "context": "o hours over a\nthree and a half hour period (with >>>one<<< long break of about an hour and two short breaks "
+        },
+        {
+          "text": "two",
+          "start_position": 88742,
+          "end_position": 88745,
+          "parsed_value": 2.0,
+          "context": " period (with one long break of about an hour and >>>two<<< short breaks of a few minutes\neach). Throughout t"
+        },
+        {
+          "text": "one",
+          "start_position": 91377,
+          "end_position": 91380,
+          "parsed_value": 1.0,
+          "context": "ier in the evening when he had been excluded from\n>>>one<<< of the clubs. It was put to him that it was not b"
+        },
+        {
+          "text": "two",
+          "start_position": 94036,
+          "end_position": 94039,
+          "parsed_value": 2.0,
+          "context": " “fulltime\nsurveillance team” on him for the past >>>two<<< days and had observed him attempting to pick up o"
+        },
+        {
+          "text": "one",
+          "start_position": 94420,
+          "end_position": 94423,
+          "parsed_value": 1.0,
+          "context": " the truth, tell the truth …\nWe've given you this >>>one<<< opportunity” and that if “you want to make a chan"
+        },
+        {
+          "text": "one",
+          "start_position": 96882,
+          "end_position": 96885,
+          "parsed_value": 1.0,
+          "context": "described earlier. After going over the sequence “>>>one<<< last time”, the officers commented\nthat Mr Chetty"
+        },
+        {
+          "text": "two",
+          "start_position": 101705,
+          "end_position": 101708,
+          "parsed_value": 2.0,
+          "context": "not be another opportunity for him to talk to the\n>>>two<<< officers who conducted the interview:\n\nR v Chetty"
+        },
+        {
+          "text": "two",
+          "start_position": 105886,
+          "end_position": 105889,
+          "parsed_value": 2.0,
+          "context": "d, the Judge heard evidence on voir dire from the >>>two<<< detectives, Detective Blake\nand Detective Woodham"
+        },
+        {
+          "text": "five",
+          "start_position": 106597,
+          "end_position": 106601,
+          "parsed_value": 5.0,
+          "context": "e Woodhams' account was not written up until some >>>five<<< months later.\n[110]\nNot surprisingly, without an "
+        },
+        {
+          "text": "three",
+          "start_position": 109592,
+          "end_position": 109597,
+          "parsed_value": 3.0,
+          "context": "tements he had repeatedly made over the preceding >>>three<<< and a half hours of interview.”\n[115]\nAgainst thi"
+        },
+        {
+          "text": "one",
+          "start_position": 118287,
+          "end_position": 118290,
+          "parsed_value": 1.0,
+          "context": " be noted that\nsimilar references to Mr Chetty's “>>>one<<< opportunity” and that he was “not gonna get anoth"
+        },
+        {
+          "text": "one",
+          "start_position": 120731,
+          "end_position": 120734,
+          "parsed_value": 1.0,
+          "context": "hat there is some inconsistency between “[o]n the\n>>>one<<< hand” the Judge's “finding” that “the police had "
+        },
+        {
+          "text": "three",
+          "start_position": 125781,
+          "end_position": 125786,
+          "parsed_value": 3.0,
+          "context": "rned to this issue again and again throughout the >>>three<<< and a\nhalf hour initial interview and their quest"
+        },
+        {
+          "text": "One",
+          "start_position": 133276,
+          "end_position": 133279,
+          "parsed_value": 1.0,
+          "context": "ermination that exclusion is proportionate.\n[148]\n>>>One<<< text-writer has suggested that the wording of r 3"
+        },
+        {
+          "text": "two",
+          "start_position": 137707,
+          "end_position": 137710,
+          "parsed_value": 2.0,
+          "context": "ve Blake (which failed to make any mention of\nthe >>>two<<< significant points made in the off-camera discuss"
+        },
+        {
+          "text": "Two",
+          "start_position": 145128,
+          "end_position": 145131,
+          "parsed_value": 2.0,
+          "context": "551, 2016 WL 3383481\n © Thomson Reuters.\n43\n[164]\n>>>Two<<< pieces of information provided to Mr Chetty in th"
+        },
+        {
+          "text": "one",
+          "start_position": 158253,
+          "end_position": 158256,
+          "parsed_value": 1.0,
+          "context": "age was conveyed is the only realistic and proper >>>one<<< on the primary findings of fact, as explained\nat "
+        },
+        {
+          "text": "two",
+          "start_position": 163125,
+          "end_position": 163128,
+          "parsed_value": 2.0,
+          "context": "ir reasons at\n[46]—[71]. I preface them by making >>>two<<< general points. First, the appropriate account to"
+        },
+        {
+          "text": "three",
+          "start_position": 167076,
+          "end_position": 167081,
+          "parsed_value": 3.0,
+          "context": " interview ending at 1.50 pm as having lasted for\n>>>three<<< and a half hours: see Chetty (HC), above n 1, at "
+        },
+        {
+          "text": "ten",
+          "start_position": 170334,
+          "end_position": 170337,
+          "parsed_value": 10.0,
+          "context": "he suspect that he should tell the truth at least >>>ten<<< times in the course of an interview lasting\nappro"
+        },
+        {
+          "text": "three",
+          "start_position": 170396,
+          "end_position": 170401,
+          "parsed_value": 3.0,
+          "context": " the course of an interview lasting\napproximately >>>three<<< and a half hours and made it clear on numerous oc"
+        },
+        {
+          "text": "three",
+          "start_position": 173017,
+          "end_position": 173022,
+          "parsed_value": 3.0,
+          "context": " Williams JJ.\n58\nThe interview was interrupted by >>>three<<< breaks, one of approximately an hour and the othe"
+        },
+        {
+          "text": "one",
+          "start_position": 173031,
+          "end_position": 173034,
+          "parsed_value": 1.0,
+          "context": "58\nThe interview was interrupted by three breaks, >>>one<<< of approximately an hour and the others of a few "
+        },
+        {
+          "text": "two",
+          "start_position": 180516,
+          "end_position": 180519,
+          "parsed_value": 2.0,
+          "context": "ission. Similarly, in R v Wichman [2015] NZSC 198 >>>two<<< members of this\nCourt considered that the serious"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

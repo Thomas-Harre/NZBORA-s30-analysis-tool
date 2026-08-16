@@ -1,0 +1,681 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Vaitohi",
+    "year": 2022,
+    "citation": "[2022] NZHC 1165",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Gordon J",
+    "counsel_prosecution": "CP Howard and JAE Tausi for the Crown",
+    "counsel_defence": "AS Bloem for Sosaia Vaitohi; J-A Kincade QC and S Brickell for Methuselah Talakai"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application under s 101 Criminal Procedure Act 2011"
+  },
+  "evidence_details": {
+    "type_of_evidence": "DNA evidence from warrantless vehicle search; voice identification evidence",
+    "evidence_categories": [
+      "biological_forensic",
+      "identification"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "In circumstances where evidence is obtained without proper lawful authority, it will be improperly obtained... An unreasonable search is a breach of s 21 of the NZBORA, meaning that frequently, breaches of the SSA will also (and perhaps, automatically) become a breach of the NZBORA."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found the search was lawful and therefore did not breach s 21 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "For all the above reasons the issues having been answered in favour of the Crown, the evidence found as a result of the warrantless search of the Honda Jazz is admissible.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "no",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "I find that neither defendant had any privacy rights or interests in the Honda Jazz at the time it was seized and searched by Police: Mr Talakai had expressly disowned and abandoned the vehicle, and Mr Vaitohi's rights as a passenger did not extend past the duration of his occupation of the vehicle. I find that this factor weighs in favour of admitting the evidence at trial.",
+      "note": "Analysis conducted hypothetically under s 30 in case the court was wrong about lawfulness"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "In my view, neither DSS Gollan nor DC Eruera acted in bad faith. Nor was their conduct reckless, negligent or careless... I do not accept Mr Brickell's submission that either of these police officers knowingly and deliberately avoided seeking a search warrant for the vehicle because they knew that they lacked a sufficient basis to obtain one... This factor favours admission of the evidence.",
+      "note": "Court found no bad faith, recklessness, negligence or carelessness"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The critical evidence obtained from the vehicle examination is DNA analysis of blood found in the Honda Jazz. The analysis shows that the blood is that of the deceased and one of the defendants. The nature and quality of this type of evidence is therefore objective, presumptively reliable and scientific. For these reasons, the evidence is important to the case... This factor favours admission.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": null,
+      "quote": "The Crown says that the charge of murder is the most serious type, with a maximum penalty of life imprisonment. This is not in dispute... As noted in Hamed v R, the seriousness of the offence is a factor which is best assessed in combination with factors such as the deliberateness of the impropriety or the knowledge of alternative investigatory techniques available not involving breach of rights. For this reason, I will address this factor in my conclusion.",
+      "note": "Court deferred weighing this factor to overall conclusion"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Mr Brickell submits that the obvious alternative investigatory technique available was to obtain a search warrant... This factor favours exclusion.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "I accept that there are no alternative remedies available to the defendants which might provide redress for the breach. However, given that I have found that the defendants' privacy rights were not breached by the search, in the particular circumstances of this case, I do not consider a remedy either necessary or appropriate. This factor is therefore neutral.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "For the reasons given above, in relation to the exercise of the power to move the vehicle under s 122, I accept the Crown's submission that it would not have been safe or practicable to conduct a thorough search on the roadside, in a potentially dangerous and unpredictable environment. The public interest in enabling police officers to conduct evidence examinations in a safe and controlled environment is high. This factor weighs in favour of admission of the evidence.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "All three 'urgent circumstances' identified by the Law Commission — apprehension of offenders at large; protection of evidence; risk of harm to police officers — were engaged when DC Eruera located the vehicle on Gurtin Road... While I accept that two of the urgency factors fell away once the Honda Jazz was secured at the lockup, the need to identify and apprehend the perpetrators of the homicide, who had used a firearm, remained a live and urgent concern. The public interest in an expedient investigation remained high. In these circumstances, I consider that urgency is a factor which weighs in favour of admitting the evidence.",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted hypothetical s 30 analysis: 'If I am wrong in that finding, I am of the view that after balancing all the above factors the evidence obtained from the search of the Honda Jazz should be admitted.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Ngawhika [2016] NZCA 311",
+        "case_name": "R v Ngawhika",
+        "neutral_citation": "[2016] NZCA 311",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Lucas [2015] NZHC 1944",
+        "case_name": "R v Lucas",
+        "neutral_citation": "[2015] NZHC 1944",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Devich v R [2014] NZCA 386, (2014) 27 CRNZ 154",
+        "case_name": "Devich v R",
+        "neutral_citation": "[2014] NZCA 386",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Cooper v Police [2020] NZHC 1514",
+        "case_name": "Cooper v Police",
+        "neutral_citation": "[2020] NZHC 1514",
+        "court": "NZHC",
+        "year": 2020
+      },
+      {
+        "verbatim": "R v Anderson (2005) 21 CRNZ 393 (CA)",
+        "case_name": "R v Anderson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "Ruru v R [2020] NZCA 125",
+        "case_name": "Ruru v R",
+        "neutral_citation": "[2020] NZCA 125",
+        "court": "NZCA",
+        "year": 2020
+      },
+      {
+        "verbatim": "R v Nuku CA395/92, 20 November 1995",
+        "case_name": "R v Nuku",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Rueben [1995] 3 NZLR 165 (CA)",
+        "case_name": "R v Rueben",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "Hall v R [2018] NZCA 279, [2019] 2 NZLR 325",
+        "case_name": "Hall v R",
+        "neutral_citation": "[2018] NZCA 279",
+        "court": "NZCA",
+        "year": 2018
+      },
+      {
+        "verbatim": "SF v R [2014] NZCA 313",
+        "case_name": "SF v R",
+        "neutral_citation": "[2014] NZCA 313",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Kalekale v R [2016] NZCA 259",
+        "case_name": "Kalekale v R",
+        "neutral_citation": "[2016] NZCA 259",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, [2010] 3 NZLR 734",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "T (CA438/15) v R [2016] NZCA 148",
+        "case_name": "T v R",
+        "neutral_citation": "[2016] NZCA 148",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Lethbridge v R [2018] NZHC 2240",
+        "case_name": "Lethbridge v R",
+        "neutral_citation": "[2018] NZHC 2240",
+        "court": "NZHC",
+        "year": 2018
+      },
+      {
+        "verbatim": "McLean v R [2015] NZCA 101",
+        "case_name": "McLean v R",
+        "neutral_citation": "[2015] NZCA 101",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73, [2018] 2 NZLR 1",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Waipouri [1993] 2 NZLR 410 (CA)",
+        "case_name": "R v Waipouri",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      }
+    ],
+    "precedent_application": "Court applied Hamed v R framework for s 30 balancing; relied on Ngawhika for interpretation of 'place' to include vehicles; applied Devich v R for 'reasonable grounds to believe' threshold; applied Ruru v R on abandonment of property; applied Hohipa v R for voice identification reliability factors",
+    "specific_reasoning": "Court distinguished R v Lucas (which concerned personal property, not vehicles) and found Ngawhika more analogous. Court applied abandonment principles from Ruru, Nuku and Rueben to find defendants had no privacy interest in the vehicle. Court applied Hohipa factors to find voice identification unreliable."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "DNA evidence from warrantless vehicle search",
+        "admissible": true,
+        "reason": "Search was lawful under s 17 Search and Surveillance Act 2012; vehicle was in public place and police had reasonable grounds to believe evidential material relating to murder was in vehicle; s 122 permitted relocation to lockup",
+        "quote": "For all the above reasons the issues having been answered in favour of the Crown, the evidence found as a result of the warrantless search of the Honda Jazz is admissible."
+      },
+      {
+        "evidence_category": "Voice identification evidence",
+        "admissible": false,
+        "reason": "Crown failed to prove on balance of probabilities that circumstances produced reliable identification under s 46 Evidence Act 2006",
+        "quote": "Having regard to the combination of the remaining factors I consider the Crown has not proven on the balance of probabilities that the circumstances in which the identification was made have produced a reliable identification... His opinion evidence that the speaker was the same on both occasions is inadmissible."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Court conducted detailed analysis of whether vehicle qualifies as 'place' under s 15 SSA; extensive discussion of abandonment doctrine and its effect on privacy rights; court found vehicle had been effectively abandoned by defendant who instructed it be cleaned and scrapped to remove traces of himself",
+    "reasoning_summary": "Court found warrantless search lawful under s 17 SSA because: (1) vehicle was in public place; (2) police had reasonable grounds to believe evidential material relating to murder was in vehicle based on description, location, timing, missing plates, evidence of cleaning, and CCTV; (3) urgency existed due to safety concerns (firearm outstanding, suspects at large) and risk of evidence destruction; (4) s 122 permitted relocation to lockup where impracticable to search on roadside. Court rejected defence argument that s 17 power ceased when vehicle moved from public place. Hypothetically applied s 30 and found exclusion would not be proportionate given lack of privacy rights (vehicle abandoned), no bad faith by police, high quality DNA evidence, seriousness of murder charge, and urgency/safety factors outweighing availability of warrant process. Voice identification excluded as unreliable under s 46 EA."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court's s 30 analysis was hypothetical (conducted in case court was wrong about lawfulness). Primary ruling was that search was lawful, therefore evidence not improperly obtained. The s 30 factors were engaged only as alternative reasoning. Voice identification ruling was separate and based on s 46 EA reliability test, not s 30.",
+    "processed_date": "2026-07-30T17:32:54.176791",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.85,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:32:54.177472",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 1169,
+          "end_position": 1174,
+          "parsed_value": 3.0,
+          "context": "elah Talakai face a joint charge of murder.\n[2]\nA >>>three<<<-week trial is scheduled in the Auckland High Cour"
+        },
+        {
+          "text": "two",
+          "start_position": 1274,
+          "end_position": 1277,
+          "parsed_value": 2.0,
+          "context": "t, commencing on 12 September 2022.\n[3]\nThere are >>>two<<< evidence admissibility issues for determination: "
+        },
+        {
+          "text": "one",
+          "start_position": 1723,
+          "end_position": 1726,
+          "parsed_value": 1.0,
+          "context": "dants and the deceased, Alec Moala, were known to >>>one<<< another. The offending took place\nat a private ad"
+        },
+        {
+          "text": "two",
+          "start_position": 2221,
+          "end_position": 2224,
+          "parsed_value": 2.0,
+          "context": " but turned up shortly thereafter. She joined the >>>two<<< men in their car\nand drove with them to a petrol "
+        },
+        {
+          "text": "three",
+          "start_position": 3630,
+          "end_position": 3635,
+          "parsed_value": 3.0,
+          "context": "al altercation ensued.\n[11]\nMr Vaitohi then fired >>>three<<< shots.\n[12]\nThe first shot did not hit anything. "
+        },
+        {
+          "text": "Two",
+          "start_position": 4980,
+          "end_position": 4983,
+          "parsed_value": 2.0,
+          "context": "cle search\nSeizure and search of the vehicle\n[18]\n>>>Two<<< police officers, Detective Constable Eruera (DC E"
+        },
+        {
+          "text": "one",
+          "start_position": 6177,
+          "end_position": 6180,
+          "parsed_value": 1.0,
+          "context": " parked, at 2.57 am on 23\nMay 2021 (approximately >>>one<<< hour after the homicide occurred). It also showed"
+        },
+        {
+          "text": "six",
+          "start_position": 10936,
+          "end_position": 10939,
+          "parsed_value": 6.0,
+          "context": " the first\nof the following occurs: the expiry of >>>six<<< hours from when the power is first exercised; the"
+        },
+        {
+          "text": "two",
+          "start_position": 17940,
+          "end_position": 17943,
+          "parsed_value": 2.0,
+          "context": "ruera with visiting addresses associated with the >>>two<<< defendants — who\nwere both suspects at this stage"
+        },
+        {
+          "text": "three",
+          "start_position": 18758,
+          "end_position": 18763,
+          "parsed_value": 3.0,
+          "context": "ai, Mr Brickell submits that the Police relied on >>>three<<< key factors to invoke s 17:\nthe description of th"
+        },
+        {
+          "text": "1.6 million",
+          "start_position": 20534,
+          "end_position": 20545,
+          "parsed_value": 1600000.0,
+          "context": "rves that Auckland has an estimated population of >>>1.6 million<<<\npeople and a dark coloured hatchback is a popular"
+        },
+        {
+          "text": "one",
+          "start_position": 20656,
+          "end_position": 20659,
+          "parsed_value": 1.0,
+          "context": "hicle. It was parked in a different suburb to\nthe >>>one<<< in which the homicide occurred. The missing plate"
+        },
+        {
+          "text": "three",
+          "start_position": 20963,
+          "end_position": 20968,
+          "parsed_value": 3.0,
+          "context": "orise a warrantless search was not limited to the >>>three<<< items identified by defence\ncounsel. He believed "
+        },
+        {
+          "text": "two",
+          "start_position": 21179,
+          "end_position": 21182,
+          "parsed_value": 2.0,
+          "context": "nvestigation was proceeding on the basis that the >>>two<<< defendants Mr Talakai and\nMr Vaitohi were the pri"
+        },
+        {
+          "text": "one",
+          "start_position": 21390,
+          "end_position": 21393,
+          "parsed_value": 1.0,
+          "context": "\n(d)\n9 Gurtin Road was an address associated with >>>one<<< of the suspects, Mr Talakai;\n(e)\nDC Eruera and an"
+        },
+        {
+          "text": "one",
+          "start_position": 22581,
+          "end_position": 22584,
+          "parsed_value": 1.0,
+          "context": "location at around 2.57 am on\n23 May 2021 (within >>>one<<< hour of the homicide), and the driver exiting the"
+        },
+        {
+          "text": "three",
+          "start_position": 24673,
+          "end_position": 24678,
+          "parsed_value": 3.0,
+          "context": " pm on 26 May 2021, Ms Khan states that she has a >>>three<<<-year-old\ndaughter with Mr Talakai. Although they "
+        },
+        {
+          "text": "one",
+          "start_position": 25588,
+          "end_position": 25591,
+          "parsed_value": 1.0,
+          "context": "truck was on its way, although she had not called >>>one<<<.\n\nR v Vaitohi, [2022] NZHC 1165 (2022)\n2022 WL 16"
+        },
+        {
+          "text": "one",
+          "start_position": 26107,
+          "end_position": 26110,
+          "parsed_value": 1.0,
+          "context": "icle at around\n3 am on 23 May 2021 (approximately >>>one<<< hour after the homicide occurred). He told Mr Haf"
+        },
+        {
+          "text": "three",
+          "start_position": 28470,
+          "end_position": 28475,
+          "parsed_value": 3.0,
+          "context": "ith that rule.\n[57]\nThe Law Commission identifies >>>three<<< “urgent circumstances” in which the public intere"
+        },
+        {
+          "text": "two",
+          "start_position": 29094,
+          "end_position": 29097,
+          "parsed_value": 2.0,
+          "context": "I did not, and the reason for that is because our >>>two<<< defendants were still outstanding at that\nstage. "
+        },
+        {
+          "text": "one",
+          "start_position": 29156,
+          "end_position": 29159,
+          "parsed_value": 1.0,
+          "context": "ts were still outstanding at that\nstage. That was >>>one<<< of the addresses that we were going to look at wi"
+        },
+        {
+          "text": "one",
+          "start_position": 29919,
+          "end_position": 29922,
+          "parsed_value": 1.0,
+          "context": "on”. He said:\n“Well, [9 Gurtin Road] has links to >>>one<<< of the defendants, we have got a firearm outstand"
+        },
+        {
+          "text": "one",
+          "start_position": 31513,
+          "end_position": 31516,
+          "parsed_value": 1.0,
+          "context": "rearm was still outstanding and it was known that >>>one<<< of the suspects, Mr Talakai,\nhad a connection to "
+        },
+        {
+          "text": "three",
+          "start_position": 43799,
+          "end_position": 43804,
+          "parsed_value": 3.0,
+          "context": "ivacy interests even when they are in public. The >>>three<<<\nprovisions in subpart 5 are therefore better unde"
+        },
+        {
+          "text": "three",
+          "start_position": 43965,
+          "end_position": 43970,
+          "parsed_value": 3.0,
+          "context": " “people in public” and “vehicles in public”. All >>>three<<< provisions require reasonable grounds\nto believe "
+        },
+        {
+          "text": "one",
+          "start_position": 57271,
+          "end_position": 57274,
+          "parsed_value": 1.0,
+          "context": "s a gratuitous passenger for a number of hours on >>>one<<< occasion only, three days\nbefore the Honda Jazz w"
+        },
+        {
+          "text": "three",
+          "start_position": 57290,
+          "end_position": 57295,
+          "parsed_value": 3.0,
+          "context": "enger for a number of hours on one occasion only, >>>three<<< days\nbefore the Honda Jazz was located by Police."
+        },
+        {
+          "text": "one",
+          "start_position": 59549,
+          "end_position": 59552,
+          "parsed_value": 1.0,
+          "context": "new that they lacked a sufficient basis to\nobtain >>>one<<<. Both witnesses strongly refuted this suggestion "
+        },
+        {
+          "text": "two",
+          "start_position": 59650,
+          "end_position": 59653,
+          "parsed_value": 2.0,
+          "context": "n under cross-examination. It was also put to\nthe >>>two<<< officers that knowing that they did not have enou"
+        },
+        {
+          "text": "one",
+          "start_position": 62651,
+          "end_position": 62654,
+          "parsed_value": 1.0,
+          "context": " shows that the blood is that of the deceased and >>>one<<< of the defendants. The\nnature and quality of this"
+        },
+        {
+          "text": "three",
+          "start_position": 68188,
+          "end_position": 68193,
+          "parsed_value": 3.0,
+          "context": "s been discussed above at [55] to [63].\n[146]\nAll >>>three<<< “urgent circumstances” identified by the Law Comm"
+        },
+        {
+          "text": "two",
+          "start_position": 68513,
+          "end_position": 68516,
+          "parsed_value": 2.0,
+          "context": "\n © Thomson Reuters.\n23\n[147]\nWhile I accept that >>>two<<< of the urgency factors fell away once the Honda J"
+        },
+        {
+          "text": "three",
+          "start_position": 71330,
+          "end_position": 71335,
+          "parsed_value": 3.0,
+          "context": "3]\nAfter the car arrived at Ms Mafileo's home the >>>three<<< of them, that is Mr Faavae, Mr Moala and Ms\nMafil"
+        },
+        {
+          "text": "five",
+          "start_position": 71443,
+          "end_position": 71447,
+          "parsed_value": 5.0,
+          "context": "inside. Mr Faavae says they were inside for about >>>five<<< minutes before Mr Moala and Ms\nMafileo walked out"
+        },
+        {
+          "text": "two",
+          "start_position": 71535,
+          "end_position": 71538,
+          "parsed_value": 2.0,
+          "context": "o walked outside. He says he walked outside about >>>two<<< minutes later. He saw Mr Moala and Ms\nMafileo sit"
+        },
+        {
+          "text": "three",
+          "start_position": 72532,
+          "end_position": 72537,
+          "parsed_value": 3.0,
+          "context": "nelle yell something like ‘stop’ and then I heard >>>three<<< loud bangs.\nI freaked out and jumped out of the c"
+        },
+        {
+          "text": "ten",
+          "start_position": 74973,
+          "end_position": 74976,
+          "parsed_value": 10.0,
+          "context": " Faavae's first statement suggests that less than >>>ten<<< minutes had\npassed. This suggests Mr Faavae's rec"
+        },
+        {
+          "text": "one",
+          "start_position": 75229,
+          "end_position": 75232,
+          "parsed_value": 1.0,
+          "context": " not a unique feature it is a relatively\nuncommon >>>one<<< in Auckland, reducing the chances Mr Faavae is in"
+        },
+        {
+          "text": "ten",
+          "start_position": 75864,
+          "end_position": 75867,
+          "parsed_value": 10.0,
+          "context": " Ms Mafileo soon, then, within the space of about >>>ten<<< minutes a different male with a\nsimilar voice and"
+        },
+        {
+          "text": "one",
+          "start_position": 76363,
+          "end_position": 76366,
+          "parsed_value": 1.0,
+          "context": " Ms Kincade submits that\nMr Faavae cannot go that >>>one<<< step further and state that the speakers are the "
+        },
+        {
+          "text": "two",
+          "start_position": 78021,
+          "end_position": 78024,
+          "parsed_value": 2.0,
+          "context": "68]\nThe unreliability of recognition evidence has >>>two<<< dimensions. First, the witness may\nbe mistaken. V"
+        },
+        {
+          "text": "one",
+          "start_position": 82461,
+          "end_position": 82464,
+          "parsed_value": 1.0,
+          "context": "ituation in which Mr\nFaavae found himself was not >>>one<<< which was conducive to making a reliable voice\nid"
+        },
+        {
+          "text": "two",
+          "start_position": 83020,
+          "end_position": 83023,
+          "parsed_value": 2.0,
+          "context": "ality of the voice may have been different on the >>>two<<<\noccasions, especially given the circumstances exi"
+        },
+        {
+          "text": "ten",
+          "start_position": 83422,
+          "end_position": 83425,
+          "parsed_value": 10.0,
+          "context": "then heard a\nvoice with an American accent around >>>ten<<< minutes later. It is possible that the timing\npre"
+        },
+        {
+          "text": "three",
+          "start_position": 84025,
+          "end_position": 84030,
+          "parsed_value": 3.0,
+          "context": "ould pull either way.”\n[166]\nI put aside the last >>>three<<< factors which are neutral. Having regard to the c"
+        },
+        {
+          "text": "two",
+          "start_position": 84290,
+          "end_position": 84293,
+          "parsed_value": 2.0,
+          "context": "ade have produced a reliable identification. Only >>>two<<< of the above factors\npotentially assist the Crown"
+        },
+        {
+          "text": "two",
+          "start_position": 84376,
+          "end_position": 84379,
+          "parsed_value": 2.0,
+          "context": " assist the Crown; namely that the speaker on the >>>two<<< occasions had an American accent and\nthe two occa"
+        },
+        {
+          "text": "two",
+          "start_position": 84421,
+          "end_position": 84424,
+          "parsed_value": 2.0,
+          "context": " the two occasions had an American accent and\nthe >>>two<<< occasions on which Mr Faavae heard the voice were"
+        },
+        {
+          "text": "two",
+          "start_position": 84613,
+          "end_position": 84616,
+          "parsed_value": 2.0,
+          "context": "in (b) and (d) above in response to each of these >>>two<<< factors.\n[167]\nAs is acknowledged by Ms Kincade, "
+        },
+        {
+          "text": "ten",
+          "start_position": 85206,
+          "end_position": 85209,
+          "parsed_value": 10.0,
+          "context": "Ms Mafileo soon and then, within a space of about >>>ten<<< minutes a different male with a similar voice\nand"
+        },
+        {
+          "text": "one",
+          "start_position": 86687,
+          "end_position": 86690,
+          "parsed_value": 1.0,
+          "context": " was unreasonable, thereby elevating the issue to >>>one<<< concerning the NZBORA.\n9\nSection 6(b).\n10\nSection"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

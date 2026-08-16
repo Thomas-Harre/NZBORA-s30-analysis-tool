@@ -1,0 +1,417 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Boskell",
+    "year": 2014,
+    "citation": "[2014] NZHC 2012",
+    "court": "NZHC",
+    "court_location": "Dunedin",
+    "judge_name": "Dunningham J",
+    "counsel_prosecution": "A R McRae and L Preston",
+    "counsel_defence": "J A Westgate"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial ruling on admissibility of confession statement"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Confession statement made to police on 12 September 2013",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "no"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "right to silence",
+        "description": "Right to silence protected by the New Zealand Bill of Rights Act 1990",
+        "quote": "if the unfairness prompted the accused to make his statement when he would not otherwise have done so, it erodes his right to silence protected by the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found that misleading representations eroded the defendant's right to silence, but that this was not pivotal in his decision to provide the statement"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "I am, accordingly, satisfied that, on the basis of my findings set out at [67](b) and (c) above, this is improperly obtained evidence under s 30.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "In my view, the importance of the right breached is the primary reason weighing in balance of excluding this statement. However, I am not of the view that in the particular circumstances, the representations made by the police were seriously misleading, nor was Mr Boskell misled by them.",
+      "note": "Court found this was the primary reason favouring exclusion, but tempered by the fact that the representations were not seriously misleading"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "I also consider that the statements made by police were not made in bad faith. I think they genuinely felt sympathy for Mr Boskell in his position and believed it was in his best interests to make a statement. They regularly cautioned him, and were compliant with his requests about how the statement was to be given.",
+      "note": "Court found no bad faith, which favoured admission"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In respect of the nature and quality of the improperly obtained evidence, there was no dispute by any party about the reliability of the evidence. The evidence is not at odds with the other statements made, nor with the physical evidence, so that this is not a case of police pressure leading to the giving of a statement which is of reduced probative value.",
+      "note": "Court cited R v Hawea for the proposition that reliability is a relevant factor for the s 30(3) balancing process"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "In relation to the seriousness of the offence with which the defendant is charged it is clear this is a very serious offence. However, equally it could be argued that the more serious the offence, the more important it is that evidence is properly obtained. In the present case, I do not consider this factor weighs either way in undertaking the balancing exercise.",
+      "note": "Court acknowledged the offence was very serious but treated the factor as neutral"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In respect of the question of whether there were any other investigatory techniques, not involving any breach of the rights, that were known to be available but were not used, this is not a case like R v Eddie, where the alternative was to interview the defendant in the presence of his lawyer. In this case Mr Boskell had been advised of those rights and had not sought to have a lawyer attend. The only plausible alternative option was to see if Mr Boskell would give an interview of his own volition in the absence of the misleading representations I have identified at a later date, perhaps once other statements had been given. As all the other offenders bar one have since given statements, it seems highly likely that a statement would have been given in due course in any event.",
+      "note": "Court found that a statement would likely have been given in due course anyway"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Importance of the evidence for the prosecution",
+        "direction": "neutral",
+        "quote": "I note that I may also have regard to the importance of the evidence for the prosecution. Here there is a substantial body of other evidence pointing to Mr Boskell's involvement, although the statement gives additional helpful details of the level of that involvement. It is therefore important, but not critical, to the prosecution case. I do not find this factor bears on my decision one way or another."
+      },
+      {
+        "description": "Defendant's pre-existing disposition to confess",
+        "direction": "favours_admission",
+        "quote": "I also place considerable weight on the fact that Mr Boskell, on his own admission, was giving serious consideration to confessing and was suffering considerable pangs of conscience as a consequence of his experience. Importantly, he agreed in cross-examination with the proposition that 'There was no compulsion, no coercion, you decided before you began that noted statement that you would give the statement that you did?'"
+      },
+      {
+        "description": "Compliance with Practice Note on Police Questioning in the formal statement phase",
+        "direction": "favours_admission",
+        "quote": "When that wish was honoured, the statement was given in an orthodox way and in adherence to the Practice Note on Police Questioning."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Not pivotal in defendant's decision to provide statement",
+      "quote": "In all the circumstances, I am satisfied that any impropriety on the part of the police by making statements which were misleading, in order to encourage Mr Boskell to make a statement, were not pivotal in his decision to provide this statement."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "For all these reasons, I am satisfied, by some margin, that the statement should be admitted having undertaken the balancing process envisaged by s 30(2)(b) and taking account the need for an effective and credible system of justice."
+    },
+    "note": "Court found exclusion not proportionate 'by some margin'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Hanford HC Auckland CRI-2007-057-1922, 24 July 2008",
+        "case_name": "R v Hanford",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Kokiri (2003) 20 CRNZ 1016 (CA)",
+        "case_name": "R v Kokiri",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "R v Hawea [2009] NZCA 127",
+        "case_name": "R v Hawea",
+        "neutral_citation": "[2009] NZCA 127",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Eddy [2013] NZHC 3163",
+        "case_name": "R v Eddy",
+        "neutral_citation": "[2013] NZHC 3163",
+        "court": "NZHC",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Hennessey [2009] NZCA 363",
+        "case_name": "R v Hennessey",
+        "neutral_citation": "[2009] NZCA 363",
+        "court": "NZCA",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "Court applied R v Hawea for the proposition that reliability of confessional statement is relevant to s 30(3) balancing. Distinguished R v Eddie on the basis that alternative investigatory techniques were not as clearly available. Cited R v Kokiri for the principle that confessional statements are more likely to be held inadmissible than physical evidence. Cited R v Hennessey for the proposition that importance of evidence to prosecution is a relevant consideration.",
+    "specific_reasoning": "Court followed Hanford in acknowledging the difficulty of resolving conflicting evidence about circumstances of taking a statement, but noted the express requirement in s 30 to decide on the balance of probabilities. Applied Hawea's reasoning about reliability being relevant to the balancing process despite being primarily a s 28 issue."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Confession statement dated 12 September 2013",
+        "admissible": true,
+        "reason": "Exclusion not proportionate to impropriety under s 30(2)(b) balancing process",
+        "quote": "Accordingly, I find the statement admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The court found the evidence was improperly obtained due to misleading representations by police (suggesting they had information from other participants and that manslaughter was a possible outcome), but admitted it nonetheless. The court placed considerable weight on the defendant's pre-existing disposition to confess and the fact that the impropriety was not pivotal to his decision. The court also noted that no notes were taken during an initial 1 hour 20 minute discussion at the defendant's request, but found this did not constitute impropriety as the police only relied on the subsequent formal statement.",
+    "reasoning_summary": "Court found evidence improperly obtained under s 30(5)(c) due to misleading representations by police. However, after conducting the s 30(2)(b) balancing exercise, found exclusion not proportionate 'by some margin'. Key factors favouring admission: (1) defendant already disposed to confess; (2) impropriety not pivotal to decision; (3) no bad faith by police; (4) evidence reliable; (5) statement likely would have been given anyway; (6) formal statement taken in orthodox manner. Primary factor favouring exclusion was importance of right to silence, but this was outweighed by other considerations."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed findings on both impropriety and balancing. Court explicitly found evidence improperly obtained but admitted it after balancing. All key factors clearly addressed in judgment.",
+    "processed_date": "2026-07-30T13:44:35.694163",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.88,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:44:35.694659",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 803,
+          "end_position": 806,
+          "parsed_value": 1.0,
+          "context": "GHAM J\nDunningham J\n[1]\nSteven Kenneth Boskell is >>>one<<< of four parties charged with murder. On 12 Septem"
+        },
+        {
+          "text": "four",
+          "start_position": 810,
+          "end_position": 814,
+          "parsed_value": 4.0,
+          "context": "Dunningham J\n[1]\nSteven Kenneth Boskell is one of >>>four<<< parties charged with murder. On 12 September 2013"
+        },
+        {
+          "text": "two",
+          "start_position": 1779,
+          "end_position": 1782,
+          "parsed_value": 2.0,
+          "context": " voir dire was held\nwhere both Mr Boskell and the >>>two<<< police officers involved gave evidence and were c"
+        },
+        {
+          "text": "five",
+          "start_position": 2215,
+          "end_position": 2219,
+          "parsed_value": 5.0,
+          "context": "Mr Ryan Geary-Smart's Nissan Skyline car.\n[5]\nThe >>>five<<< snorted Ritalin lines before buying alcohol and r"
+        },
+        {
+          "text": "five",
+          "start_position": 3256,
+          "end_position": 3260,
+          "parsed_value": 5.0,
+          "context": "e victim up with an electrical cord\nattached to a >>>five<<< fin oil heater. The victim was also hit with this"
+        },
+        {
+          "text": "one",
+          "start_position": 3998,
+          "end_position": 4001,
+          "parsed_value": 1.0,
+          "context": " by the defendants.\n[11]\nBefore leaving the house >>>one<<< of the defendants covered the victim's face and u"
+        },
+        {
+          "text": "five",
+          "start_position": 4087,
+          "end_position": 4091,
+          "parsed_value": 5.0,
+          "context": "m's face and upper body area with a\nsheet and the >>>five<<< defendants left in two cars; Ryan Geary-Smart's N"
+        },
+        {
+          "text": "two",
+          "start_position": 4111,
+          "end_position": 4114,
+          "parsed_value": 2.0,
+          "context": "area with a\nsheet and the five defendants left in >>>two<<< cars; Ryan Geary-Smart's Nissan and the victim's "
+        },
+        {
+          "text": "two",
+          "start_position": 6973,
+          "end_position": 6976,
+          "parsed_value": 2.0,
+          "context": "Bill of Rights Act.\n[21]\nMr Boskell left with the >>>two<<< detectives in the police car. Detective Sergeant "
+        },
+        {
+          "text": "two",
+          "start_position": 9080,
+          "end_position": 9083,
+          "parsed_value": 2.0,
+          "context": "\nhe put his notebook on the table in front of the >>>two<<< of them for Mr Boskell to view. He said “I was\nno"
+        },
+        {
+          "text": "one",
+          "start_position": 10515,
+          "end_position": 10518,
+          "parsed_value": 1.0,
+          "context": "although they\nhad been talking in total for about >>>one<<< hour and 20 minutes.\n[28]\nAfter the cigarette bre"
+        },
+        {
+          "text": "three",
+          "start_position": 14890,
+          "end_position": 14895,
+          "parsed_value": 3.0,
+          "context": "ed\nwith manslaughter and would probably get about >>>three<<< and a half years imprisonment, and that one of\n\nR"
+        },
+        {
+          "text": "one",
+          "start_position": 14936,
+          "end_position": 14939,
+          "parsed_value": 1.0,
+          "context": "out three and a half years imprisonment, and that >>>one<<< of\n\nR v Boskell, [2014] NZHC 2012 (2014)\n2014 WL "
+        },
+        {
+          "text": "two",
+          "start_position": 15964,
+          "end_position": 15967,
+          "parsed_value": 2.0,
+          "context": "t know. They were simply aware from the fact that >>>two<<< vehicles had been driven and that\nthere were mult"
+        },
+        {
+          "text": "three",
+          "start_position": 16272,
+          "end_position": 16277,
+          "parsed_value": 3.0,
+          "context": "old he would be charged with manslaughter and get\n>>>three<<< and a half years, both officers say they did not "
+        },
+        {
+          "text": "one",
+          "start_position": 20897,
+          "end_position": 20900,
+          "parsed_value": 1.0,
+          "context": " was improperly obtained. I must therefore decide\n>>>one<<< way or another.\n[45]\nI have the benefit of seeing"
+        },
+        {
+          "text": "three",
+          "start_position": 20955,
+          "end_position": 20960,
+          "parsed_value": 3.0,
+          "context": "or another.\n[45]\nI have the benefit of seeing all >>>three<<< witnesses being cross-examined. I am not of the v"
+        },
+        {
+          "text": "two",
+          "start_position": 21456,
+          "end_position": 21459,
+          "parsed_value": 2.0,
+          "context": " than a murder charge.\n[46]\nEqually, I heard from >>>two<<< experienced police officers who gave consistent a"
+        },
+        {
+          "text": "three",
+          "start_position": 27517,
+          "end_position": 27522,
+          "parsed_value": 3.0,
+          "context": " as he acknowledges, he was formally\ncautioned on >>>three<<< separate occasions; when he got into the car, whe"
+        },
+        {
+          "text": "one",
+          "start_position": 27927,
+          "end_position": 27930,
+          "parsed_value": 1.0,
+          "context": "laughter\n[58]\nNext, I consider the assertion that >>>one<<< of the officers said Mr Boskell would be looking "
+        },
+        {
+          "text": "one",
+          "start_position": 29361,
+          "end_position": 29364,
+          "parsed_value": 1.0,
+          "context": "ce of probabilities, that a statement\nwas made by >>>one<<< of the officers that he did not believe that Mr B"
+        },
+        {
+          "text": "one",
+          "start_position": 29429,
+          "end_position": 29432,
+          "parsed_value": 1.0,
+          "context": "s that he did not believe that Mr Boskell was the >>>one<<< that actually killed\nMr McFarlane and would say t"
+        },
+        {
+          "text": "one",
+          "start_position": 30742,
+          "end_position": 30745,
+          "parsed_value": 1.0,
+          "context": "euters.\n11\n[62]\nThe alleged breach relates to the >>>one<<< hour 20 minute long discussion in the interview r"
+        },
+        {
+          "text": "one",
+          "start_position": 32198,
+          "end_position": 32201,
+          "parsed_value": 1.0,
+          "context": " the discussions,\nwhich went on for approximately >>>one<<< hour and twenty minutes. However, of course, the "
+        },
+        {
+          "text": "twenty",
+          "start_position": 32211,
+          "end_position": 32217,
+          "parsed_value": 20.0,
+          "context": "ons,\nwhich went on for approximately one hour and >>>twenty<<< minutes. However, of course, the police do not\nre"
+        },
+        {
+          "text": "one",
+          "start_position": 32721,
+          "end_position": 32724,
+          "parsed_value": 1.0,
+          "context": "ement, change it if he wanted to (and he did make >>>one<<< small correction)\nand sign it as correct.\nDo thes"
+        },
+        {
+          "text": "one",
+          "start_position": 38743,
+          "end_position": 38746,
+          "parsed_value": 1.0,
+          "context": "ts\nhad been given. As all the other offenders bar >>>one<<< have since given statements, it seems highly like"
+        },
+        {
+          "text": "one",
+          "start_position": 39771,
+          "end_position": 39774,
+          "parsed_value": 1.0,
+          "context": "e. I do\nnot find this factor bears on my decision >>>one<<< way or another.\nConclusion\n[79]\nIn all the circum"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

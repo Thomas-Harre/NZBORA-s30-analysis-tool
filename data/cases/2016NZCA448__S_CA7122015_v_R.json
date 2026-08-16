@@ -1,0 +1,339 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "S (CA712/2015) v R",
+    "year": 2016,
+    "citation": "[2016] NZCA 448",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Randerson J, Woodhouse J, Wylie J",
+    "counsel_prosecution": "M A Corlett QC; Crown Law Office, Wellington",
+    "counsel_defence": "S J Bonnar QC and C S Fredric; McVeagh Fleming, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Six counts of importation of the class B drug pseudoephedrine",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court conviction. Pre-trial ruling by Judge Sharp admitted evidence; trial before Judge Sinclair resulted in conviction."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Data extracted from two iPhones including text messages, photographs, and contact data",
+    "evidence_categories": [
+      "digital_electronic",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - warrantless search of iPhones",
+        "quote": "The essence of the submission made by Mr Bonnar QC on behalf of S is that s 151 must be interpreted in a manner consistent with: (a) Section 21 of the NZBORA"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "We conclude that the search of S's iPhones was lawfully authorised by s 151 of the Act. As such, the search was not unreasonable for the purposes of s 21 of the NZBORA in the absence of any other factors that may have rendered a lawful search unreasonable. No such factors were identified."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "We conclude that the search of S's iPhones was lawfully authorised by s 151 of the Act.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "We accept that if the s 21 right had been breached, this is an important right and there would have been a serious intrusion upon it.",
+      "note": "This was discussed hypothetically in the s 30 balancing analysis at [49], even though the court found no breach"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "However, there is no evidence that the examination was undertaken deliberately, recklessly or in bad faith. Rather, in view of the decision in R v Baird, the Customs officers must be taken to have acted in good faith in reliance on that decision.",
+      "note": "Discussed hypothetically at [49] in the context of what the court would have found if there had been impropriety"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offences with which S was charged were serious and there could be little challenge to the nature and quality of the evidence obtained. It is clear that exclusion of the evidence would have effectively meant the Crown case would fail.",
+      "note": "Discussed hypothetically at [49]"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offences with which S was charged were serious",
+      "note": "Discussed hypothetically at [49]"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "While there was no particular urgency and a search warrant could have been obtained, the Customs officers were entitled to believe none was required.",
+      "note": "Discussed hypothetically at [49]. Court acknowledged warrant could have been obtained but officers reasonably believed it was not required"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "While there was no particular urgency and a search warrant could have been obtained, the Customs officers were entitled to believe none was required.",
+      "note": "Discussed hypothetically at [49]. Court found no urgency but this was not determinative given officers' reasonable belief"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The court's s 30 analysis at [48]-[49] was hypothetical only, as it had already found the evidence was lawfully obtained. The court stated: 'if we had been required to do so, we would have found that if the evidence from the iPhones had been improperly obtained, the exclusion of that evidence would not have been proportionate to the impropriety for the purposes of s 30(2).'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Baird HC Auckland CRI-2009-004-13439, 27 May 2011",
+        "case_name": "R v Baird",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2011
+      },
+      {
+        "verbatim": "McLean v R [2015] NZCA 101",
+        "case_name": "McLean v R",
+        "neutral_citation": "[2015] NZCA 101",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Lucas [2015] NZHC 1944",
+        "case_name": "R v Lucas",
+        "neutral_citation": "[2015] NZHC 1944",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Dotcom v Attorney-General [2014] NZSC 199, [2015] 1 NZLR 745",
+        "case_name": "Dotcom v Attorney-General",
+        "neutral_citation": "[2014] NZSC 199",
+        "court": "NZSC",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Vu 2013 SCC 60, [2013] 3 SCR 657",
+        "case_name": "R v Vu",
+        "neutral_citation": "2013 SCC 60",
+        "court": "other_jurisdiction",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Fearon 2014 SCC 77, [2014] 3 SCR 621",
+        "case_name": "R v Fearon",
+        "neutral_citation": "2014 SCC 77",
+        "court": "other_jurisdiction",
+        "year": 2014
+      },
+      {
+        "verbatim": "Riley v California 573 US __ (2014)",
+        "case_name": "Riley v California",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2014
+      },
+      {
+        "verbatim": "Pene v R [2016] NZCA 153",
+        "case_name": "Pene v R",
+        "neutral_citation": "[2016] NZCA 153",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Reid v Comptroller of Customs (1999) 1 NZCC 61,066 (HC)",
+        "case_name": "Reid v Comptroller of Customs",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Sew Hoy (1991) 1 HRNZ 424 (CA)",
+        "case_name": "R v Sew Hoy",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1991
+      },
+      {
+        "verbatim": "Ministry for Primary Industries v Sajo Oyang Corporation [2014] NZCA 46, [2014] 2 NZLR 673",
+        "case_name": "Ministry for Primary Industries v Sajo Oyang Corporation",
+        "neutral_citation": "[2014] NZCA 46",
+        "court": "NZCA",
+        "year": 2014
+      }
+    ],
+    "precedent_application": "The Court of Appeal considered itself bound by and followed R v Baird, which had interpreted s 151 of the Customs and Excise Act as providing Customs officers with the widest possible powers to examine goods including electronic devices. The court distinguished privacy cases like Dotcom, Vu, Fearon, Riley and McLean on the basis that those involved either search warrants under general statutory powers or warrantless searches incidental to arrest, whereas s 151 specifically authorised examination of goods by any means including electronic devices.",
+    "specific_reasoning": "The court stated at [20]: 'We are satisfied the conclusions reached by Lang J in R v Baird as to the scope of s 151 of the Act are correct.' The court distinguished the privacy cases at [43]-[44], noting: 'By contrast, s 151 specifically authorises the examination and analysis of goods which, it is accepted, included S's iPhones. Subsection (4) makes it plain that any such examination or analysis is not limited to a mere visual inspection of the goods. Rather, it authorises the facilitation of the examination \"by any means whatever\" including, specifically, by an electronic device.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Data from iPhones (text messages, photographs, contact data)",
+        "admissible": true,
+        "reason": "Search lawfully authorised by s 151 Customs and Excise Act 1996; not unreasonable under s 21 NZBORA",
+        "quote": "We conclude that the search of S's iPhones was lawfully authorised by s 151 of the Act. As such, the search was not unreasonable for the purposes of s 21 of the NZBORA in the absence of any other factors that may have rendered a lawful search unreasonable."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved the interpretation of s 151 Customs and Excise Act 1996 in the context of modern digital devices (iPhones). The court had to reconcile the broad statutory powers given to Customs officers with contemporary privacy expectations regarding electronic devices. The court also addressed the relationship between the Customs and Excise Act and the Search and Surveillance Act 2012, noting that Parliament deliberately left s 151 unchanged when enacting the latter. A secondary ground of appeal concerned propensity evidence in the form of photographs found on the phones.",
+    "reasoning_summary": "The Court of Appeal held that s 151 of the Customs and Excise Act 1996 unambiguously authorised Customs officers to examine iPhones and extract data from them without a warrant. The court rejected arguments that the provision should be read down to require warrants for electronic devices, noting the explicit statutory language authorising examination 'by any means whatever' including electronic devices. The court distinguished privacy cases involving search warrants or searches incidental to arrest, emphasizing that s 151 was a specific statutory power with a clear border control purpose. The court also held that even if the evidence had been improperly obtained, exclusion would not have been proportionate given the lack of bad faith, the seriousness of the offences, and the quality of the evidence. The appeal was dismissed."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "The s 30 analysis in this case is hypothetical only (discussed at [48]-[49]) because the court found the evidence was lawfully obtained. The factors are coded as 'engaged: true' because the court did expressly discuss them, but the discussion was in the conditional ('if we had been required to do so'). The District Court Judge (Judge Sharp) also conducted a brief s 30 analysis at [14] which is recorded in the case but the Court of Appeal's hypothetical analysis is what is primarily captured in the s30_3_factors section.",
+    "processed_date": "2026-07-30T14:51:22.554294",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.88,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:51:22.555145",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "six",
+          "start_position": 4028,
+          "end_position": 4031,
+          "parsed_value": 6.0,
+          "context": "d after a jury trial before Judge P J Sinclair on >>>six<<< counts of importation\nof the class B drug pseudoe"
+        },
+        {
+          "text": "six",
+          "start_position": 4111,
+          "end_position": 4114,
+          "parsed_value": 6.0,
+          "context": "class B drug pseudoephedrine. He was sentenced to >>>six<<< years imprisonment. 1\n[2]\nThe evidence against S "
+        },
+        {
+          "text": "two",
+          "start_position": 4587,
+          "end_position": 4590,
+          "parsed_value": 2.0,
+          "context": "trial. 2\n[3]\nS's conviction appeal is advanced on >>>two<<< grounds:\n“(a)\nThe evidence obtained from the iPho"
+        },
+        {
+          "text": "eight",
+          "start_position": 5239,
+          "end_position": 5244,
+          "parsed_value": 8.0,
+          "context": "uly and October 2013\nCustoms officers intercepted >>>eight<<< importations of pseudoephedrine through Auckland "
+        },
+        {
+          "text": "two",
+          "start_position": 5672,
+          "end_position": 5675,
+          "parsed_value": 2.0,
+          "context": "S denied knowing who the drugs belonged to. 3 His >>>two<<< iPhones were seized,\na Customs officer recording "
+        },
+        {
+          "text": "two",
+          "start_position": 6270,
+          "end_position": 6273,
+          "parsed_value": 2.0,
+          "context": "sted and the items seized from him, including the >>>two<<<\niPhones, were retained.\n[7]\nThe following day, th"
+        },
+        {
+          "text": "three",
+          "start_position": 6455,
+          "end_position": 6460,
+          "parsed_value": 3.0,
+          "context": "nation. It was not until 11 March 2014, more than >>>three<<< months later, that the iPhones were\nsystematicall"
+        },
+        {
+          "text": "one",
+          "start_position": 15334,
+          "end_position": 15337,
+          "parsed_value": 1.0,
+          "context": "lligence purposes. I take that from the fact that >>>one<<< of the functions\nof the Customs Service is to ass"
+        },
+        {
+          "text": "one",
+          "start_position": 23496,
+          "end_position": 23499,
+          "parsed_value": 1.0,
+          "context": "ion but s 175D does. This section was inserted as >>>one<<< of a number of\namendments to the Act made by the "
+        },
+        {
+          "text": "one",
+          "start_position": 24319,
+          "end_position": 24322,
+          "parsed_value": 1.0,
+          "context": "ds or documents are evidence of the\ncommission of >>>one<<< or more offences in specified enactments. These e"
+        },
+        {
+          "text": "one",
+          "start_position": 25656,
+          "end_position": 25659,
+          "parsed_value": 1.0,
+          "context": "terial obtained was evidence\nof the commission of >>>one<<< of the specified offences under s 175D(1)(a) of t"
+        },
+        {
+          "text": "two",
+          "start_position": 28633,
+          "end_position": 28636,
+          "parsed_value": 2.0,
+          "context": "Court\nreviewed a number of authorities, including >>>two<<< decisions of the Supreme Court of Canada, R v Vu2"
+        },
+        {
+          "text": "two",
+          "start_position": 32363,
+          "end_position": 32366,
+          "parsed_value": 2.0,
+          "context": "uld have said so. That conclusion is supported by >>>two<<< other important factors. First, as we have\nalread"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

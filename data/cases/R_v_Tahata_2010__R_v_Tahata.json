@@ -1,0 +1,386 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Tahata",
+    "year": 2010,
+    "citation": "DC Wellington CRI-2009-085-8558, 16 December 2010",
+    "court": "NZDC",
+    "court_location": "Wellington",
+    "judge_name": "Judge S M Harrop",
+    "counsel_prosecution": "Ms G L Mallett",
+    "counsel_defence": "Mr C J Tennet"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of methamphetamine for supply, possession of an offensive weapon (golf club), possession of cannabis for sale",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial application under s 344A Crimes Act for admission of evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence obtained from vehicle search (methamphetamine, cannabis, drug paraphernalia, offensive weapon, cellphones) and house search (cannabis and utensils)",
+    "evidence_categories": [
+      "drugs_physical",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search",
+        "quote": "Like any other citizen Mr Tahata has a fundamental right to privacy, enshrined in s 21 of the New Zealand Bill of Rights Act 1990. He has the right to be secure against an unreasonable search of his car."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Fundamental right to privacy and to be secure against unreasonable search, though practical force significantly reduced for drivers on public roads subject to random stops"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I therefore conclude, on the balance of probabilities, that the car was stopped for the legitimate purpose of requesting the driver, Mr Tahata, to undergo a passive breath test (and potentially other relevant tests). I also conclude, in consequence, that, if the s 18(2) search was otherwise justified, the evidence obtained as a result was, on the balance of probabilities, to use the words of s 30(2)(a) of the Evidence Act, not improperly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "Like any other citizen Mr Tahata has a fundamental right to privacy, enshrined in s 21 of the New Zealand Bill of Rights Act 1990. He has the right to be secure against an unreasonable search of his car. Clearly however the practical force of this right is significantly reduced for anyone driving a car on a public road when the law permits random police stops for a variety of reasons, including breath tests. When such stops occur, there is a risk that the police involved may be provided with reasonable grounds to institute a search which they would not otherwise have acquired. Accordingly, while the right involved is important, the seriousness of the intrusion on it in these circumstances is much reduced compared with say the search of a car parked on private property, let alone the search of a person or of a person's home.",
+      "note": "Discussed in hypothetical balancing exercise at para [26](a)"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "bad_faith",
+      "direction": "favours_exclusion",
+      "quote": "If I had concluded that the evidence was improperly obtained that would necessarily have involved the conclusion that it was more likely than not that there was no legitimate stopping of the vehicle. That would have to have been seen as deliberate and, given DC Sum's knowledge of the law on his powers to stop, could be seen as a form of acting in bad faith or to put it, as Gallen J did in Tapara v Police [1990] 3 NZLR 204, as 'capricious stopping' Clearly, this would be a matter of significant concern to the Court and would strongly point in favour of exclusion of evidence.",
+      "note": "Discussed in hypothetical balancing exercise at para [26](b)"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained is strongly probative of, and fundamental to, the Crown case. Without the evidence the charges Mr Tahata faces could not be sustained. Clearly then this factor points in favour of admissibility.",
+      "note": "Discussed in hypothetical balancing exercise at para [26](c)"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Although I accept the amounts of methamphetamine involved in this case are small, the evidence supports a very serious charge carrying the maximum penalty known to our law, life imprisonment. Parliament has made it clear therefore that this offending is at the top end of the spectrum with the usual sentence being a significant term of imprisonment. It might also be said that as between the various Class A drugs, methamphetamine is regarded as 'Public Enemy No. 1' and requiring particular deterrence on sentence. That said, I accept as indeed does Ms Mallett for the Crown that given the amount of drugs found and the lack of relevant criminal history on the part of Mr Tahata, he is unlikely to be sentenced to as much as four years' imprisonment that being the threshold for 'serious offending' as identified in R v Williams [2007] 3 NZLR 207. Overall though this factor certainly weighs in favour of admissibility.",
+      "note": "Discussed in hypothetical balancing exercise at para [26](d)"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There do not appear to be any alternative techniques available at the time of search and in the absence of the search that was carried out it is, as Ms Mallett submits, highly unlikely that the drugs would have been uncovered. This factor therefore tends to support admissibility.",
+      "note": "Discussed in hypothetical balancing exercise at para [26](e)"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "I agree with both counsel that this is not a case where any alternative remedy would appear to be available or that any such remedy would suffice.",
+      "note": "Discussed in hypothetical balancing exercise at para [26](f)"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "This factor is irrelevant in Mr Tahata's case.",
+      "note": "Discussed in hypothetical balancing exercise at para [26](g)"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There was no such urgency but on the other hand given that the drugs were found in a car I accept the Crown submission that realistically only a search without warrant was feasible in the circumstances. I consider this factor supports admissibility as well.",
+      "note": "Discussed in hypothetical balancing exercise at para [26](h)"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "significant",
+      "quote": "the reason my conclusion is reached only by a fine margin is that the nature of the impropriety would, on the basis that this was a capricious stop, have to be regarded as significant. The Court could not be seen to condone capricious stopping of a vehicle. Under our law, the end does not justify the means."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "on the application of the balancing test under s 30(2)(b) exclusion of the evidence would not be proportionate to the impropriety involved, especially having regard, as I must under that subsection, to the need for an effective and credible system of justice."
+    },
+    "note": "Hypothetical balancing exercise conducted at para [26]-[27] in case impropriety finding had been made. Judge concluded by fine margin that exclusion would not be proportionate."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Thomas (2001) 19 CRNZ 392",
+        "case_name": "R v Thomas",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2001
+      },
+      {
+        "verbatim": "Tapara v Police [1990] 3 NZLR 204",
+        "case_name": "Tapara v Police",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1990
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Shirinov [2010] NZCA 434",
+        "case_name": "R v Shirinov",
+        "neutral_citation": "[2010] NZCA 434",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Shepherd (T 11-13/94, High Court Blenheim, 14 February 1995)",
+        "case_name": "R v Shepherd",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Yeung (CRI-2006-092-010945, High Court Auckland, 22 May 2009)",
+        "case_name": "R v Yeung",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "Judge distinguished R v Thomas (where officers were suspicious of drug offending) from present case where stop was for legitimate breath testing. Applied reasoning from R v Yeung and R v Shepherd regarding continuation of s 18(2) searches at different locations, preferring this approach over stricter approach in R v Laugalis. Distinguished R v Shirinov regarding reasonable grounds to believe vs suspicion.",
+    "specific_reasoning": "Judge followed Winkelmann J's reasoning in R v Yeung that where a search can properly be regarded as a continuation of an existing s 18(2) search, there is no further infringement of privacy and no justification for reading down the power in s 18(2). Applied practical approach from R v Shepherd rather than stricter warrant requirement from R v Laugalis where roadside search had already commenced."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from vehicle search (drugs, paraphernalia, weapon, cellphones)",
+        "admissible": true,
+        "reason": "Evidence not improperly obtained - vehicle stop was lawful for breath testing purposes, s 18(2) search properly invoked, continuation at police station justified",
+        "quote": "It follows that I conclude that all of the evidence obtained by the police following from the justified s 18(2) search at the car, through to that obtained at the Police Station, on arrest of Mr Tahata and on a search of his home is admissible. It was not improperly obtained"
+      },
+      {
+        "evidence_category": "Evidence from house search (cannabis and utensils)",
+        "admissible": true,
+        "reason": "Not tainted by any impropriety in earlier searches",
+        "quote": "It follows that I conclude that all of the evidence obtained by the police following from the justified s 18(2) search at the car, through to that obtained at the Police Station, on arrest of Mr Tahata and on a search of his home is admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved significant credibility dispute about whether breath test was actually administered. Judge found on balance of probabilities it was, despite being unable to be satisfied beyond reasonable doubt. Judge conducted detailed hypothetical s 30 balancing exercise in case impropriety had been found, concluding by fine margin that evidence would still be admissible. Case also addressed continuation of s 18(2) search at different location and search of cellphone as incidental to arrest.",
+    "reasoning_summary": "Judge found vehicle stop lawful for breath testing purposes despite credibility concerns, applying balance of probabilities standard. S 18(2) search properly invoked based on observation of cut straw and golf club. Continuation of search at police station justified for safety and thoroughness. Cellphone search lawful as incidental to arrest. In alternative, even if improperly obtained, exclusion would not be proportionate given reduced privacy expectation for roadside stops, seriousness of offending, probative value of evidence, and lack of alternative investigatory techniques, despite significant nature of any impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "All s 30(3) factors discussed in hypothetical balancing exercise at para [26] in case impropriety had been found. Judge ultimately found evidence not improperly obtained, so factors were not determinative but were fully analyzed. The hypothetical analysis is detailed and complete.",
+    "processed_date": "2026-07-30T12:02:51.711664",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 1.0,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[0].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[1].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[2].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Wellington CRI-2009-085-8558, 16 December 2010'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:02:51.712326",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2301,
+          "end_position": 2304,
+          "parsed_value": 1.0,
+          "context": "tail in order to assess the issues properly. With >>>one<<< significant\nexception there is little material di"
+        },
+        {
+          "text": "three",
+          "start_position": 2577,
+          "end_position": 2582,
+          "parsed_value": 3.0,
+          "context": "been a police officer for some 14 years, the last >>>three<<< with the Criminal Investigation Branch.\nEarly on "
+        },
+        {
+          "text": "one",
+          "start_position": 4204,
+          "end_position": 4207,
+          "parsed_value": 1.0,
+          "context": "a straw cut to about 2 to 3 inches in length with >>>one<<< of the ends cut on a diagonal lying in the footwe"
+        },
+        {
+          "text": "two",
+          "start_position": 4818,
+          "end_position": 4821,
+          "parsed_value": 2.0,
+          "context": "a dealer. He pulled DC Sum aside, told him of the >>>two<<< items he had seen and that he believed there were"
+        },
+        {
+          "text": "one",
+          "start_position": 5017,
+          "end_position": 5020,
+          "parsed_value": 1.0,
+          "context": " to Mr\nTahata and invoked that search. He was the >>>one<<< who did so because he had already been talking to"
+        },
+        {
+          "text": "two",
+          "start_position": 6229,
+          "end_position": 6232,
+          "parsed_value": 2.0,
+          "context": "out were Constables Lancashire and MacKenzie, the >>>two<<< general duties\nConstables who had come to Taranak"
+        },
+        {
+          "text": "two",
+          "start_position": 6826,
+          "end_position": 6829,
+          "parsed_value": 2.0,
+          "context": "n this\npoint and there may perhaps have only been >>>two<<< involved.\n[7]\nUltimately the search of the car ge"
+        },
+        {
+          "text": "Two",
+          "start_position": 6899,
+          "end_position": 6902,
+          "parsed_value": 2.0,
+          "context": "ately the search of the car generally revealed:\n-\n>>>Two<<< glass methamphetamine pipes, two cut plastic stra"
+        },
+        {
+          "text": "two",
+          "start_position": 6932,
+          "end_position": 6935,
+          "parsed_value": 2.0,
+          "context": "ally revealed:\n-\nTwo glass methamphetamine pipes, >>>two<<< cut plastic straws, a Telecom cellphone, a golf\nc"
+        },
+        {
+          "text": "one",
+          "start_position": 6990,
+          "end_position": 6993,
+          "parsed_value": 1.0,
+          "context": "plastic straws, a Telecom cellphone, a golf\nclub, >>>one<<< cannabis tinnie and a green satchel.\n[8]\nInside t"
+        },
+        {
+          "text": "four",
+          "start_position": 7135,
+          "end_position": 7139,
+          "parsed_value": 4.0,
+          "context": "ontainer containing 19 unused plastic point bags, >>>four<<< used plastic\npoint bags with remnants of a crysta"
+        },
+        {
+          "text": "four",
+          "start_position": 7209,
+          "end_position": 7213,
+          "parsed_value": 4.0,
+          "context": "bags with remnants of a crystalline substance and >>>four<<< plastic point bags containing\na crystalline subst"
+        },
+        {
+          "text": "three",
+          "start_position": 7306,
+          "end_position": 7311,
+          "parsed_value": 3.0,
+          "context": "e substance.\n-\nA small metal container containing >>>three<<< plastic point bags with crystalline substance.\n-\n"
+        },
+        {
+          "text": "two",
+          "start_position": 7426,
+          "end_position": 7429,
+          "parsed_value": 2.0,
+          "context": "ge, a small set of scales, a small metal box with >>>two<<< unused snaplock bags\nand a silver Samsung and a b"
+        },
+        {
+          "text": "one",
+          "start_position": 7592,
+          "end_position": 7595,
+          "parsed_value": 1.0,
+          "context": "Tahata revealed a further cellphone; this was the >>>one<<< which had\nthe quoted text message.\n[10]\nDC Sum as"
+        },
+        {
+          "text": "ten",
+          "start_position": 11379,
+          "end_position": 11382,
+          "parsed_value": 10.0,
+          "context": "derstandable given\nthat it had occurred more than >>>ten<<< months before he gave evidence about it. He repea"
+        },
+        {
+          "text": "two",
+          "start_position": 12358,
+          "end_position": 12361,
+          "parsed_value": 2.0,
+          "context": "n does his colleague. He said that as between the >>>two<<< he was the more\nenthusiastic about this form of p"
+        },
+        {
+          "text": "one",
+          "start_position": 12942,
+          "end_position": 12945,
+          "parsed_value": 1.0,
+          "context": "ecause the\nincident turned out to be a remarkable >>>one<<< which had led to the drug search and to the curre"
+        },
+        {
+          "text": "two",
+          "start_position": 15459,
+          "end_position": 15462,
+          "parsed_value": 2.0,
+          "context": "ere is a very considerable difference between the >>>two<<< standards of proof, one can be met\nby a 51% proba"
+        },
+        {
+          "text": "one",
+          "start_position": 15483,
+          "end_position": 15486,
+          "parsed_value": 1.0,
+          "context": "le difference between the two standards of proof, >>>one<<< can be met\nby a 51% probability, the other, while"
+        },
+        {
+          "text": "four",
+          "start_position": 21713,
+          "end_position": 21717,
+          "parsed_value": 4.0,
+          "context": "ata, he is unlikely to\nbe sentenced to as much as >>>four<<< years' imprisonment that being the threshold for "
+        },
+        {
+          "text": "one",
+          "start_position": 27777,
+          "end_position": 27780,
+          "parsed_value": 1.0,
+          "context": "ame officer who undertook the\nsupervision was the >>>one<<< whose observations instigated the search namely D"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

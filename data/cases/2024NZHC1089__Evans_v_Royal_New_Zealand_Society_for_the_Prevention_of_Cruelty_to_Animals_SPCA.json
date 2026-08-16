@@ -1,0 +1,300 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Evans v Royal New Zealand Society for the Prevention of Cruelty to Animals (SPCA)",
+    "year": 2024,
+    "citation": "[2024] NZHC 1089",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Lang J",
+    "counsel_prosecution": "R W Belcher and A Mitra",
+    "counsel_defence": "A Simperingham"
+  },
+  "charges_context": {
+    "nature_of_charges": "Animal welfare offences under ss 12(a) and 29(a) of the Animal Welfare Act 1999 - failure to meet physical, health and behavioural needs of horses and ill-treatment causing unreasonable/unnecessary pain and distress",
+    "offence_categories": [
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal against conviction following Judge-alone trial. Two pre-trial rulings by Judge Manuel and Judge Fraser admitted the evidence. Judge Dawson convicted on 30 charges. High Court allowed appeal and set aside convictions."
+  },
+  "evidence_details": {
+    "type_of_evidence": "CCTV film footage obtained via surveillance device warrant showing continuous 24-hour surveillance of interior of horse stables over 23-day period",
+    "evidence_categories": [
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "I am satisfied that the resulting search was unreasonable. It follows that the evidence was obtained in breach of s 21 of NZBORA."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The continuous use of the CCTV camera to film activities that occurred in the stables over a 23-day period constituted a 'search' for the purposes of s 21 of NZBORA. The search was unreasonable because the SPCA had no legal right to seek a surveillance device warrant authorising trespass surveillance and the offending being investigated did not qualify for such a warrant."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The SPCA did not ultimately use force to install or maintain the CCTV camera because it used otherwise lawful inspections of the stables to mask those activities. However, in doing so the SPCA accepts that it went beyond the purposes for which it was lawfully permitted to enter onto the property. The SPCA therefore accepts it did not obtain the CCTV film footage lawfully.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The rights that the SPCA breached were Mr Evans' rights to privacy and to be free from unreasonable search in the stables where he housed his horses... Although the stables were some distance from the road, they were part of a shared facility... Viewed objectively, the stables were Mr Evans' place of work... I agree with the Judges in the District Court that the right to expect privacy in this context was considerably less than would apply to a dwelling house or a residential address... On the other hand, the SPCA acknowledges that it exceeded its lawful powers when it used the opportunities presented by lawful inspections to covertly engage in unauthorised activities. The most serious aspect of the unauthorised intrusion lies in the fact that it involved the filming of activities that occurred inside the stables on a continuous basis for a 23-day period.",
+      "note": "Court found privacy expectation less than in a dwelling but still significant. The continuous 23-day surveillance was identified as the most serious aspect of the intrusion."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_admission",
+      "quote": "Mr Simperingham does not suggest that the SPCA acted in bad faith. Nor could he realistically do so... there is no suggestion that the SPCA or its solicitors knew there was a risk that what they were doing was unlawful. Had that been the case their actions would have been reckless. Their culpability lies in failing to appreciate that the wording used in the warrant authorised the use of trespass surveillance when the SPCA had no right to apply for a warrant authorising this. The impropriety has therefore occurred through negligence on the part of the SPCA, rather than through deliberate or reckless conduct.",
+      "note": "Court found the impropriety resulted from negligence rather than deliberate, reckless or bad faith conduct. SPCA had sought legal advice but failed to appreciate jurisdictional limitations."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I agree with the assessment of both Judges in the District Court that the evidence obtained through the film footage was not only compelling but also reliable to the point where it could not be refuted. It provided an independent empirical means by which the allegations made by the SPCA could be assessed.",
+      "note": "Evidence was highly probative, reliable and central to the prosecution case."
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I accept that any offending involving allegations involving the neglect or wilful ill treatment of animals must be viewed as moderately serious in general terms. However, it is also necessary in the present context to take into account two other factors. The first is the maximum penalty for the offences that the SPCA was investigating... by the end of the trial the maximum penalty for all the remaining charges was 12 months imprisonment... By comparison, s 45(1)(a) of the SSA requires the applicant to be seeking to obtain evidence to support charges carrying a maximum penalty of not less than seven years imprisonment. The alleged offending that the SPCA was investigating in the present case was therefore well below the statutory threshold imposed by s 45(1)(a). Secondly, the overall culpability of the offending may be gauged by the fact that, when Judge Dawson sentenced Mr Evans on 24 August 2023, he noted that the offending was at the medium level... This demonstrates that, although the charges may be regarded as moderately serious offending of a particular type, they fall at the lower end of the scale so far as criminal culpability is concerned.",
+      "note": "Court found offending moderately serious of its type but at lower end of criminal culpability scale, well below the statutory threshold for trespass surveillance warrants."
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The only other investigatory technique that the SPCA could have used was to carry out further inspections and/or to execute search warrants at the stables. However, these techniques would not have captured images of Mr Evans ill-treating the animals because he would not have acted in this way if the inspectors had been present. Like the Judges in the District Court, I consider there were limited other alternative investigatory techniques available.",
+      "note": "Limited alternative techniques available that would have been as effective."
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "I agree with the Judges in the District Court that there is no alternative remedy to exclusion that could address the impropriety that has occurred.",
+      "note": "No alternative remedy identified."
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Jurisdictional limitation - SPCA had no statutory power to apply for trespass surveillance warrant and offending did not qualify for such a warrant",
+        "direction": "favours_exclusion",
+        "quote": "However, I consider the determinative factor in the present case to be the fact that the SPCA as an agency did not have the power to seek a surveillance device warrant that authorised it to engage in trespass surveillance. Nor did the offending that it was investigating qualify for the issue of such a warrant. Had the attention of the Judge who granted the application been drawn to either of these issues there could only have been one outcome. The Judge would inevitably have declined the application on the basis that there was no jurisdiction to grant the orders that the SPCA sought."
+      },
+      {
+        "description": "Parliamentary intention regarding restrictions on trespass surveillance",
+        "direction": "favours_exclusion",
+        "quote": "Parliament has chosen to impose strict criteria for surveillance device warrants that authorise trespass surveillance and the use of intercept devices. This no doubt reflects the fact that these types of surveillance are extremely intrusive. To address this issue Parliament has framed the SSA in a manner that makes it clear that trespass surveillance should only be undertaken by three nominated enforcement agencies. Furthermore, those agencies may only undertake such surveillance when they are seeking to obtain evidence about offending of the type specified in s 45 of the SSA. The offending the SPCA was investigating fell well outside the scope of offences for which a surveillance device warrant could be issued. These factors lead me to conclude that, if the evidence in the present case was to be admitted, it would significantly undermine Parliament's clear intention to impose significant restrictions on the use of trespass surveillance."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant weight given to the jurisdictional breach and undermining of Parliamentary intent, despite negligent rather than deliberate nature",
+      "quote": "Weighing in favour of admissibility is the fact that the impropriety occurred through negligence on the part of the SPCA and its advisers rather than recklessness or deliberate disregard of the requirements of the SSA. The lesser expectation of privacy in what is effectively a place of work similarly supports the argument for admissibility, as does the undoubted probative value of the evidence. Weighing against these considerations is the continuous length of time over which the unauthorised surveillance occurred."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "It follows in my view that admission of the CCTV evidence would reduce the credibility of the criminal justice system. I therefore consider that it ought to have been excluded. This was the only appropriate response to the impropriety that occurred in the present case."
+    },
+    "note": "The court found that despite factors favouring admission (negligent conduct, probative evidence, limited alternatives), the jurisdictional breach and need to uphold Parliamentary restrictions on trespass surveillance meant exclusion was proportionate and necessary to maintain credibility of justice system."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Tamiefuna v R [2023] NZCA 163, [2023] 3 NZLR 109",
+        "case_name": "Tamiefuna v R",
+        "neutral_citation": "[2023] NZCA 163",
+        "court": "NZCA",
+        "year": 2023
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "W v R [2017] NZCA 522",
+        "case_name": "W v R",
+        "neutral_citation": "[2017] NZCA 522",
+        "court": "NZCA",
+        "year": 2017
+      }
+    ],
+    "precedent_application": "Court applied Hamed and Tamiefuna to establish that continuous filming constituted a search and that an unlawful search is generally unreasonable unless the breach was minor/technical or based on reasonable but erroneous belief of lawfulness. Court distinguished this case from the exception, finding the failure to appreciate jurisdictional limitations was not a reasonable belief in lawfulness.",
+    "specific_reasoning": "The court relied on Hamed and Tamiefuna to establish that photographing/filming constitutes a search where there is a reasonable expectation of privacy, and that unlawful searches are generally unreasonable. The court applied R v Williams and W v R regarding objective assessment of privacy interests. The court found the SPCA's belief in lawfulness was not reasonable because any reasonable investigating agency must ensure the court has jurisdiction before seeking a surveillance warrant, particularly for an agency that had never applied for such a warrant before."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "CCTV surveillance footage",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety - SPCA had no statutory power to seek trespass surveillance warrant, offending did not qualify for such warrant, admission would undermine Parliamentary intent to restrict trespass surveillance, and would reduce credibility of criminal justice system",
+        "quote": "It follows in my view that admission of the CCTV evidence would reduce the credibility of the criminal justice system. I therefore consider that it ought to have been excluded. This was the only appropriate response to the impropriety that occurred in the present case."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a regulatory prosecuting authority (SPCA) rather than Police. The impropriety arose from a fundamental jurisdictional error - the SPCA had no statutory power to apply for trespass surveillance warrants and the offences being investigated did not meet the statutory threshold. The warrant was granted by a District Court Judge who was not alerted to these jurisdictional limitations. The case involved two pre-trial rulings admitting the evidence before different judges, followed by an aborted trial, then a second trial resulting in conviction, then this successful appeal.",
+    "reasoning_summary": "The High Court allowed the appeal and excluded the evidence despite several factors favouring admission (negligent rather than deliberate conduct, highly probative evidence, limited alternative investigatory techniques, moderately serious offending). The determinative factor was that the SPCA had no statutory power to seek a trespass surveillance warrant and the offending did not qualify for such a warrant. The court held that admitting the evidence would undermine Parliament's clear intention to impose strict restrictions on trespass surveillance, limited to three nominated agencies investigating serious offending. This would reduce the credibility of the criminal justice system, making exclusion the only proportionate response."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a comprehensive and well-reasoned judgment with clear findings on all relevant factors. The court explicitly engaged with the s 30 balancing exercise and clearly identified the determinative factor (jurisdictional limitation) that led to exclusion despite other factors favouring admission. The judgment provides detailed analysis of the statutory framework under the Search and Surveillance Act 2012 and explains why the SPCA's conduct, though negligent rather than deliberate, nevertheless warranted exclusion to maintain the credibility of the justice system and uphold Parliamentary intent.",
+    "processed_date": "2026-07-30T19:56:02.402477",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.99,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:56:02.403178",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "Four",
+          "start_position": 5940,
+          "end_position": 5944,
+          "parsed_value": 4.0,
+          "context": "ible in a ruling delivered on 17 November 2022. 3 >>>Four<<< days later, on 21\nNovember 2022, Judge Fraser rul"
+        },
+        {
+          "text": "seven",
+          "start_position": 14707,
+          "end_position": 14712,
+          "parsed_value": 7.0,
+          "context": "erial relating either to an offence punishable by >>>seven<<<\nyears imprisonment or one of the offences specifi"
+        },
+        {
+          "text": "one",
+          "start_position": 14735,
+          "end_position": 14738,
+          "parsed_value": 1.0,
+          "context": "offence punishable by seven\nyears imprisonment or >>>one<<< of the offences specified in s 45(1)(b) or (c). T"
+        },
+        {
+          "text": "Four",
+          "start_position": 29872,
+          "end_position": 29876,
+          "parsed_value": 4.0,
+          "context": "of the days, the horses remained in their stalls. >>>Four<<< horses were not\nlet out of their stalls for the e"
+        },
+        {
+          "text": "three",
+          "start_position": 29932,
+          "end_position": 29937,
+          "parsed_value": 3.0,
+          "context": "s were not\nlet out of their stalls for the entire >>>three<<<-week period of surveillance. Judge Dawson\nfound, "
+        },
+        {
+          "text": "four",
+          "start_position": 30039,
+          "end_position": 30043,
+          "parsed_value": 4.0,
+          "context": "t]he treatment of these horses, in particular the >>>four<<< horses that did not leave\ntheir stalls at all, ca"
+        },
+        {
+          "text": "two",
+          "start_position": 31669,
+          "end_position": 31672,
+          "parsed_value": 2.0,
+          "context": "ssary in the present\ncontext to take into account >>>two<<< other factors. The first is the maximum penalty f"
+        },
+        {
+          "text": "five",
+          "start_position": 31886,
+          "end_position": 31890,
+          "parsed_value": 5.0,
+          "context": " before\nJudge Fraser carried a maximum penalty of >>>five<<< years imprisonment. However, by the end of the tr"
+        },
+        {
+          "text": "seven",
+          "start_position": 32512,
+          "end_position": 32517,
+          "parsed_value": 7.0,
+          "context": "arges carrying a maximum penalty of not less than >>>seven<<< years imprisonment. The alleged offending\nthat th"
+        },
+        {
+          "text": "one",
+          "start_position": 35385,
+          "end_position": 35388,
+          "parsed_value": 1.0,
+          "context": "either of these issues there could\nonly have been >>>one<<< outcome. The Judge would inevitably have declined"
+        },
+        {
+          "text": "three",
+          "start_position": 35928,
+          "end_position": 35933,
+          "parsed_value": 3.0,
+          "context": "respass surveillance should only be undertaken by >>>three<<< nominated enforcement\nagencies. Furthermore, thos"
+        },
+        {
+          "text": "one",
+          "start_position": 40434,
+          "end_position": 40437,
+          "parsed_value": 1.0,
+          "context": "nce device warrant report must be provided within >>>one<<< month after the\nexpiry of the period for which th"
+        },
+        {
+          "text": "seven",
+          "start_position": 43091,
+          "end_position": 43096,
+          "parsed_value": 7.0,
+          "context": "or exercising control over\nhorses for a period of >>>seven<<< years from 31 July 2018.\nEnd of Document\n© 2025 T"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

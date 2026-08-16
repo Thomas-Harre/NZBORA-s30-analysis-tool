@@ -1,0 +1,366 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v W",
+    "year": 2007,
+    "citation": "HC Christchurch CRI-2006-009-14839, 25 October 2007",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "John Hansen J",
+    "counsel_prosecution": "C J Lange for Crown; Crown Solicitors, Christchurch",
+    "counsel_defence": "B R Green (on behalf of PHB Hall) for Accused; Cameron & Co, Christchurch; (Counsel: PHB Hall, Christchurch)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Two charges of rape of a 13-year-old complainant of low intellect",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application challenging evidence obtained under search warrants"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidence obtained pursuant to search warrants: telecommunications data from Vodafone and Telecom showing text messages and phone calls; cellphones; computer containing agreement document; bedding and other items from residential search",
+    "evidence_categories": [
+      "digital_electronic",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - search of residential property and telecommunications data",
+        "quote": "I accept the search of the house is an important right that has been breached."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The judge acknowledged the search of property attracts the highest expectation of privacy and that an important right had been breached, though found any impropriety to be at the lowest end"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "In my view, though there were errors, on the balance of probabilities I am satisfied that there were reasonable grounds for the Deputy Registrar of the District Court at Christchurch to issue the two search warrants obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "In terms of subs (3) I accept the search of the house is an important right that has been breached. ... While acknowledging that the search of property attracts the highest expectation of privacy",
+      "note": "Discussed in the alternative analysis assuming impropriety was found"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "But the impropriety is at the lowest end ... In my view the impropriety in this case is at the lower end for the reasons set out above. ... There is nothing to suggest that there was any bad faith or misconduct on the part of Detective Fenton or Detective Sergeant Power. Rather there has been inadvertence and a lack of care in drawing up the relevant affidavits.",
+      "note": "Discussed in the alternative analysis assuming impropriety was found"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The data obtained from the telecommunications companies is strongly confirmatory of the allegations of an unhealthy and obsessional relationship between the accused and the complainant, and thus is highly probative. ... In fact the nature of the evidence is not readily challengeable, as to a certain extent the possession of the cellphones, the data and the agreement speak for themselves.",
+      "note": "Discussed in the alternative analysis assuming impropriety was found"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The accused faces a very serious charge involving sexual violation by rape of a somewhat handicapped young teenager.",
+      "note": "Discussed in the alternative analysis assuming impropriety was found"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In relation to the telephone data, there are other investigatory techniques such as subpoenaing the relevant employees. No other investigatory technique could have obtained the material from the residential address.",
+      "note": "Court noted alternative techniques existed for some evidence (telecommunications data) but not for residential search items. Discussed in the alternative analysis assuming impropriety was found"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "In relation to (f), the remedy sought by the accused is the exclusion of the evidence and there are not alternative remedies.",
+      "note": "Court found no alternative remedies available. Discussed in the alternative analysis assuming impropriety was found"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "I accept that the matters under (g) and (h) do not apply.",
+      "note": "Court explicitly stated this factor did not apply. Discussed in the alternative analysis assuming impropriety was found"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "I accept that the matters under (g) and (h) do not apply.",
+      "note": "Court explicitly stated this factor did not apply. Discussed in the alternative analysis assuming impropriety was found"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Availability of subpoena as alternative means to obtain telecommunications data",
+        "direction": "favours_admission",
+        "quote": "It is also relevant in this balancing context to acknowledge that the Crown could subpoena the relevant witnesses to give the necessary evidence. ... the search of the electronic data recorded by a telecommunications provider is material readily and often accessed by the police."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "lowest end / minor impropriety",
+      "quote": "In my view the impropriety in this case is at the lower end for the reasons set out above. ... In my view the exclusion of the evidence would be out of all proportion to the minor impropriety shown in this case."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The court conducted the s 30(2)(b) balancing exercise in the alternative, assuming impropriety had been found, and concluded exclusion would be disproportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams & Ors [2007] NZCA 52",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Poelman (2004) 21 CRNZ 69 (CA)",
+        "case_name": "R v Poelman",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      }
+    ],
+    "precedent_application": "The court applied R v Williams concerning best practice for search warrant affidavits, noting the affidavits were prepared before Williams was decided but some errors had already been identified in Poelman. The court acknowledged the affidavits did not follow best practice as set out in Williams.",
+    "specific_reasoning": "The judge noted that while the affidavits suffered from many of the faults identified in Williams (cut and paste technique, conclusory statements, failure to identify source of information with precision), when viewed in context and in their entirety, the source of information was implicit and there was a sound and reasonable basis for the searches."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Telecommunications data from Vodafone and Telecom",
+        "admissible": true,
+        "reason": "Search warrant validly issued; reasonable grounds existed; in alternative, any impropriety at lowest end and exclusion would be disproportionate",
+        "quote": "Accordingly I rule that the evidence obtained pursuant to the search warrants is admissible."
+      },
+      {
+        "evidence_category": "Items from residential search including cellphones",
+        "admissible": true,
+        "reason": "Search warrant validly issued; reasonable grounds existed; in alternative, any impropriety at lowest end and exclusion would be disproportionate",
+        "quote": "Accordingly I rule that the evidence obtained pursuant to the search warrants is admissible."
+      },
+      {
+        "evidence_category": "Computer and agreement document",
+        "admissible": true,
+        "reason": "Accused consented to police accessing and taking the computer",
+        "quote": "Overall I am satisfied the computer was given to the police by consent and the evidence obtained, which is relevant and highly probative, is admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved a two-stage analysis: first, the court found the search warrants were validly issued and evidence was not improperly obtained; second, in the alternative assuming impropriety, the court conducted a full s 30 balancing exercise and found exclusion would be disproportionate. The computer evidence was dealt with separately on the basis of consent. The judge expressed concern about ongoing police failure to follow best practice despite clear guidance from appellate courts.",
+    "reasoning_summary": "The judge found that while the search warrant affidavits did not follow best practice and contained various deficiencies (cut and paste technique, conclusory statements, lack of precision in identifying sources), when viewed in context and as a whole, they provided reasonable grounds for issuing the warrants. The source of information was implicit, there was no bad faith or misconduct, and the affidavits represented a genuine effort to put relevant facts before the judicial officer. In the alternative, assuming impropriety, the judge found it was at the lowest end, the evidence was highly probative, the offence was very serious, and exclusion would be out of all proportion to any minor impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The court conducted a thorough alternative analysis under s 30 despite finding no impropriety. All s 30(3) factors discussed were in the context of this alternative analysis. The judge's primary finding was that the evidence was NOT improperly obtained, but he went on to consider what the outcome would be if he was wrong about that.",
+    "processed_date": "2026-07-30T10:30:49.384764",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.97,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Christchurch CRI-2006-009-14839, 25 October 2007'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:30:49.385493",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 389,
+          "end_position": 392,
+          "parsed_value": 2.0,
+          "context": "ed under search warrant was inadmissible; W faced\n>>>two<<< charges of rape of low intellect 13-year-old comp"
+        },
+        {
+          "text": "two",
+          "start_position": 2396,
+          "end_position": 2399,
+          "parsed_value": 2.0,
+          "context": "89585\n © Thomson Reuters.\n2\n[1]\nThe accused faces >>>two<<< charges of rape of the teenaged complainant. He c"
+        },
+        {
+          "text": "two",
+          "start_position": 2663,
+          "end_position": 2666,
+          "parsed_value": 2.0,
+          "context": "culty with reading and writing.\nShe has undergone >>>two<<< evidential video interviews. In the course of the"
+        },
+        {
+          "text": "two",
+          "start_position": 2787,
+          "end_position": 2790,
+          "parsed_value": 2.0,
+          "context": "eges that\nthe accused had intercourse with her on >>>two<<< occasions at his home.\n[3]\nThe alleged offending "
+        },
+        {
+          "text": "eight",
+          "start_position": 2946,
+          "end_position": 2951,
+          "parsed_value": 8.0,
+          "context": "sed and the complainant's\nfamily over a period of >>>eight<<< years. The accused was separated from his wife an"
+        },
+        {
+          "text": "two",
+          "start_position": 3018,
+          "end_position": 3021,
+          "parsed_value": 2.0,
+          "context": "ed was separated from his wife and had custody of >>>two<<<\nteenage sons who periodically stayed with their m"
+        },
+        {
+          "text": "one",
+          "start_position": 3530,
+          "end_position": 3533,
+          "parsed_value": 1.0,
+          "context": "en 50 contacts between him and the complainant on >>>one<<< day. On one\nday it is alleged the accused sent 65"
+        },
+        {
+          "text": "one",
+          "start_position": 3542,
+          "end_position": 3545,
+          "parsed_value": 1.0,
+          "context": "ts between him and the complainant on one day. On >>>one<<<\nday it is alleged the accused sent 65 text messag"
+        },
+        {
+          "text": "four",
+          "start_position": 3704,
+          "end_position": 3708,
+          "parsed_value": 4.0,
+          "context": "h were successful. In return the complainant made >>>four<<< calls to the accused.\n[6]\nWhile the complainant's"
+        },
+        {
+          "text": "two",
+          "start_position": 6169,
+          "end_position": 6172,
+          "parsed_value": 2.0,
+          "context": "rther issue arises in relation to the evidence of >>>two<<< workers at the\nFamily Planning Association.\nThe s"
+        },
+        {
+          "text": "two",
+          "start_position": 6626,
+          "end_position": 6629,
+          "parsed_value": 2.0,
+          "context": "ually every part of each affidavit supporting the >>>two<<< applications.\n[13]\nIn relation to the first affid"
+        },
+        {
+          "text": "two",
+          "start_position": 7612,
+          "end_position": 7615,
+          "parsed_value": 2.0,
+          "context": "at the conduct related to events within a week or >>>two<<<\nof the complainant's birthday of 5 October 2006 a"
+        },
+        {
+          "text": "two",
+          "start_position": 8345,
+          "end_position": 8348,
+          "parsed_value": 2.0,
+          "context": "at the accused had sexual intercourse with her on >>>two<<< occasions\nwhen she had been in the house at night"
+        },
+        {
+          "text": "two",
+          "start_position": 9622,
+          "end_position": 9625,
+          "parsed_value": 2.0,
+          "context": "hirteenth\nbirthday and that she had undergone the >>>two<<< evidential interviews. He complained, however, th"
+        },
+        {
+          "text": "two",
+          "start_position": 10666,
+          "end_position": 10669,
+          "parsed_value": 2.0,
+          "context": "”.\n[21]\nFor the Crown, Mr Lange accepted that the >>>two<<< affidavits in support did not meet best practice "
+        },
+        {
+          "text": "three",
+          "start_position": 11899,
+          "end_position": 11904,
+          "parsed_value": 3.0,
+          "context": "avit\nas a whole that the source of information is >>>three<<<-fold: namely the complainant, her mother, and pol"
+        },
+        {
+          "text": "two",
+          "start_position": 13613,
+          "end_position": 13616,
+          "parsed_value": 2.0,
+          "context": " clear it is believed the information held by the >>>two<<<\ntelecommunications providers will corroborate tha"
+        },
+        {
+          "text": "two",
+          "start_position": 14251,
+          "end_position": 14254,
+          "parsed_value": 2.0,
+          "context": "ed she had sexual intercourse with the accused on >>>two<<< occasions, which comes from the second\nevidential"
+        },
+        {
+          "text": "one",
+          "start_position": 16952,
+          "end_position": 16955,
+          "parsed_value": 1.0,
+          "context": " to, he submitted, was clearly an error, and when >>>one<<< views it the handwritten\nbracket indicating the t"
+        },
+        {
+          "text": "two",
+          "start_position": 17004,
+          "end_position": 17007,
+          "parsed_value": 2.0,
+          "context": "e views it the handwritten\nbracket indicating the >>>two<<< lines which have been deleted in error are appare"
+        },
+        {
+          "text": "one",
+          "start_position": 20223,
+          "end_position": 20226,
+          "parsed_value": 1.0,
+          "context": " the application for the search warrant. However, >>>one<<<\ncan only urge the police yet again to check the a"
+        },
+        {
+          "text": "two",
+          "start_position": 21186,
+          "end_position": 21189,
+          "parsed_value": 2.0,
+          "context": " relation to the search warrant itself, there are >>>two<<< passages that have been deleted and initialled\n“d"
+        },
+        {
+          "text": "two",
+          "start_position": 30447,
+          "end_position": 30450,
+          "parsed_value": 2.0,
+          "context": "f the District Court at Christchurch to issue the >>>two<<< search\nwarrants obtained.\n[54]\nIf I am wrong in t"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

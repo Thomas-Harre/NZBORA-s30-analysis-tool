@@ -1,0 +1,591 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Reti",
+    "year": 2020,
+    "citation": "[2020] NZSC 16",
+    "court": "NZSC",
+    "court_location": null,
+    "judge_name": "Winkelmann CJ, Glazebrook J, O'Regan J, Ellen France J, Williams J",
+    "counsel_prosecution": "P D Marshall and K L Kensington for Appellant; Crown Law Office, Wellington for Appellant",
+    "counsel_defence": "W D McKean for First Respondent; A B Fairley and A M Harvey for Second Respondent; Webb Ross McNab Kilpatrick Ltd, Whangarei for First Respondent; Thomson Wilson, Whangarei for Second Respondent"
+  },
+  "charges_context": {
+    "nature_of_charges": "Multiple charges relating to supply of methamphetamine and firearms offences",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "dismissed",
+    "note": "Crown appeal from Court of Appeal which had allowed appeal from District Court. Supreme Court dismissed Crown appeal, upholding Court of Appeal's exclusion of evidence."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Prison phone call recordings and evidence obtained from search warrant of first respondent's home",
+    "evidence_categories": [
+      "digital_electronic",
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - unlawful search through invalid production order and search warrant",
+        "quote": "We have already concluded that police actions in obtaining the recorded phone calls, in reliance upon an invalid production order, constituted an unlawful and unreasonable search of that material, in breach of the first respondent's rights."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breach of right against unreasonable search and seizure through invalid production order and search warrant obtained with material non-disclosure"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "multiple",
+    "quote": "We have already concluded that police actions in obtaining the recorded phone calls, in reliance upon an invalid production order, constituted an unlawful and unreasonable search of that material, in breach of the first respondent's rights... We also address the effect of s 379 of the Criminal Procedure Act 2011 on the validity of the production order... In light of our conclusion that the issuing officer was very unlikely to have issued a production order if proper disclosure had been made, we have no hesitation in concluding that a miscarriage of justice has occurred... There is a further issue as to whether the evidence of the telephone calls was unfairly obtained... We do agree that these facts give rise to an unfairness, such that it could be said that the evidence has been unfairly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The breach of privacy entailed in the release of the content of the phone calls therefore weighs in favour of exclusion, if only to a limited extent... Because of our finding regarding the search warrant, there are other rights to be weighed here, namely the first respondent's right to privacy in his home... There is a high privacy interest in a person's home. This weighs heavily in favour of exclusion.",
+      "note": "Court found limited privacy interest in prison calls but high privacy interest in home search"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_exclusion",
+      "quote": "We do not accept the Crown's submission that any impropriety was not serious. In this case the non-disclosure was serious; material which was highly relevant to the issuing officer was omitted from the application. This had the effect of misleading the issuing officer as to the circumstances in which the production order and warrant were issued. Moreover, as we have found, police conduct was unfair in the sense that police sought to rely upon conduct they had implicitly approved, as evidence of wrongdoing on the first respondent's part. The impropriety was therefore toward the more serious end of the spectrum. This weighs firmly in favour of exclusion.",
+      "note": "Majority found impropriety serious due to material non-disclosure and unfairness. Ellen France J dissented, finding breach was not deliberate, reckless or in bad faith."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Crown submits the evidence obtained here is both reliable and highly probative of the offending that the respondents and Mr Yan are charged with. It is of fundamental importance to the Crown case. The Crown says that without it the charges will be dismissed. We accept that characterisation of the evidence. There is nothing in the right breached which impugns the quality of the evidence. This factor weighs in favour of admission of the evidence.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Addressing, then, the weight to be applied to the seriousness of the offending, in this case there is a public interest in seeing those who distribute methamphetamine held to account for their conduct. This is serious offending, and that weighs in favour of admission. We note that it weighs more heavily in favour of admission against the first respondent than it does the second respondent (given the more serious allegations against the first respondent).",
+      "note": "Court noted seriousness cuts both ways but ultimately weighed in favour of admission"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "It is not suggested that there are alternative remedies to exclusion.",
+      "remedy_identified": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no evidence of physical danger to police or others",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no evidence of physical danger to police or others, or other urgency necessitating that Constable Hall apply for the production order before he had concluded his inquiries of Detective Inspector Burke, or that he proceed in the way that he did, providing incomplete material in support of the application.",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious impropriety involving material non-disclosure and unfairness",
+      "quote": "The nature and seriousness of the breach strongly favours exclusion of the evidence. It involved a serious omission in utilising processes under the Search and Surveillance Act. It entailed police conduct in collecting the evidence which is properly characterised as unfair."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Therefore, we consider that the balance comes down in favour of exclusion of the evidence. That is a proportionate response to the deficiency and unfairness in process here, taking into account the long term interest there is in the maintenance of an effective and credible system of justice."
+    },
+    "note": "Court of Appeal had invoked effective and credible justice but Supreme Court majority conducted fresh balancing exercise"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Alsford [2017] NZSC 42, [2017] 1 NZLR 710",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2017] NZSC 42",
+        "court": "NZSC",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v McColl (1999) 17 CRNZ 136 (CA)",
+        "case_name": "R v McColl",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "Tranz Rail Ltd v Wellington District Court [2002] 3 NZLR 780 (CA)",
+        "case_name": "Tranz Rail Ltd v Wellington District Court",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Kissling [2008] NZCA 559, [2009] 1 NZLR 641",
+        "case_name": "R v Kissling",
+        "neutral_citation": "[2008] NZCA 559",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Beckham v R [2015] NZSC 98, [2016] 1 NZLR 505",
+        "case_name": "Beckham v R",
+        "neutral_citation": "[2015] NZSC 98",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Hager v Attorney-General [2015] NZHC 3268, [2016] 2 NZLR 523",
+        "case_name": "Hager v Attorney-General",
+        "neutral_citation": "[2015] NZHC 3268",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Hodgkinson v R [2010] NZCA 457",
+        "case_name": "Hodgkinson v R",
+        "neutral_citation": "[2010] NZCA 457",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Rock [2008] NZCA 81",
+        "case_name": "R v Rock",
+        "neutral_citation": "[2008] NZCA 81",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Brooker v Police [2007] NZSC 30, [2007] 3 NZLR 91",
+        "case_name": "Brooker v Police",
+        "neutral_citation": "[2007] NZSC 30",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312, [2017] 2 NZLR 433",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Grant 2009 SCC 32, [2009] 2 SCR 353",
+        "case_name": "R v Grant",
+        "neutral_citation": "2009 SCC 32",
+        "court": "other_jurisdiction",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Burns [2002] 1 NZLR 204 (CA)",
+        "case_name": "R v Burns",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Pineaha (2001) 19 CRNZ 149 (CA)",
+        "case_name": "R v Pineaha",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      }
+    ],
+    "precedent_application": "Court applied Hamed v R principles on transparency of balancing exercise and proportionality. Applied Beckham v R on material non-disclosure invalidating warrants. Applied Alsford on production orders as less intrusive alternative to search warrants. Applied Hamed and Grant on seriousness of offending cutting both ways.",
+    "precedent_reasoning": "The Court emphasized the requirement from Hamed that the balancing exercise must be transparent with conscientious disclosure of full reasons. The Court applied Beckham's principle that material non-disclosure can invalidate a production order or warrant. The Court also applied the principle from Hamed and Grant that while serious offending favours admission, there is also a vital public interest in a justice system above reproach, particularly where penal stakes are high."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Prison phone call recordings obtained under production order",
+        "admissible": false,
+        "reason": "Production order invalid due to material non-disclosure; evidence improperly obtained; exclusion proportionate to impropriety",
+        "quote": "The evidence obtained pursuant to the production order and the subsequent search warrant for the first respondent's home was improperly obtained. On balance, the exclusion of the evidence is proportionate to the impropriety. The Court of Appeal was correct to exclude it."
+      },
+      {
+        "evidence_category": "Evidence from search of first respondent's home",
+        "admissible": false,
+        "reason": "Search warrant invalid due to same material non-disclosure and causal connection to invalid production order; exclusion proportionate",
+        "quote": "Because of our finding regarding the search warrant, there are other rights to be weighed here, namely the first respondent's right to privacy in his home. We have held that the search warrant was invalid by reason of the same non-disclosure that affected the production order. That means that the search of the first respondent's home was made without lawful authority."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a unique factual scenario where police made a deal with the defendant to reduce charges in exchange for firearms, then used the defendant's prison calls made to fulfill that deal as the basis for obtaining a production order for those same calls. The case involved split decisions with Glazebrook J and Ellen France J dissenting on the balancing exercise. The case also addressed the interpretation of s 107(1)(a) of the Search and Surveillance Act regarding material non-disclosure.",
+    "reasoning_summary": "The Supreme Court majority found material non-disclosure in the production order application because Constable Hall failed to disclose information about the 'good deal' with police and his suspicions that the firearms calls related to that deal. This non-disclosure was serious and rendered both the production order and subsequent search warrant invalid. The majority conducted a fresh s 30 balancing exercise and found that while the offending was serious and the evidence of high quality (favouring admission), the serious nature of the impropriety, the unfairness of police relying on conduct they had encouraged, and the breach of privacy rights (particularly in the home search) weighed more heavily in favour of exclusion. The majority concluded exclusion was proportionate and necessary for an effective and credible system of justice. Glazebrook J and Ellen France J dissented, finding the privacy interest minimal given the Corrections Act monitoring regime and that exclusion would be disproportionate given the seriousness of the offending and quality of evidence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a complex Supreme Court decision with majority and dissenting judgments. The majority judgment by Winkelmann CJ (joined by O'Regan and Williams JJ) excluded the evidence. Glazebrook J and Ellen France J each wrote separate dissenting judgments that would have admitted the evidence, though Ellen France J agreed with the majority on the invalidity of the production order and search warrant. The extraction focuses on the majority reasoning as that represents the Court's decision, but notes the dissents where relevant. The case involved detailed analysis of the Search and Surveillance Act 2012 provisions alongside the Evidence Act s 30 analysis.",
+    "processed_date": "2026-07-30T16:54:56.265235",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.95,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:54:56.266558",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 7098,
+          "end_position": 7101,
+          "parsed_value": 1.0,
+          "context": "f firearms, the supply charge would be reduced to >>>one<<< of simple\npossession. The first respondent used a"
+        },
+        {
+          "text": "four",
+          "start_position": 9880,
+          "end_position": 9884,
+          "parsed_value": 4.0,
+          "context": "mongst other things, 11 grams of\nmethamphetamine, >>>four<<< large unused snap-lock bags, a small amount of ca"
+        },
+        {
+          "text": "two",
+          "start_position": 9972,
+          "end_position": 9975,
+          "parsed_value": 2.0,
+          "context": "amount of cannabis, a scanner, electronic\nscales, >>>two<<< cell phones, five pre-paid SIM cards and two cash"
+        },
+        {
+          "text": "five",
+          "start_position": 9989,
+          "end_position": 9993,
+          "parsed_value": 5.0,
+          "context": "s, a scanner, electronic\nscales, two cell phones, >>>five<<< pre-paid SIM cards and two cash deposit slips for"
+        },
+        {
+          "text": "two",
+          "start_position": 10017,
+          "end_position": 10020,
+          "parsed_value": 2.0,
+          "context": "les, two cell phones, five pre-paid SIM cards and >>>two<<< cash deposit slips for that day totalling $2,000."
+        },
+        {
+          "text": "two",
+          "start_position": 10851,
+          "end_position": 10854,
+          "parsed_value": 2.0,
+          "context": "ell knew him. From this point in time, there were\n>>>two<<< lines of police activity in connection with the f"
+        },
+        {
+          "text": "one",
+          "start_position": 10921,
+          "end_position": 10924,
+          "parsed_value": 1.0,
+          "context": "activity in connection with the first respondent, >>>one<<< involving Detective Inspector\nBurke and one invol"
+        },
+        {
+          "text": "one",
+          "start_position": 10965,
+          "end_position": 10968,
+          "parsed_value": 1.0,
+          "context": "dent, one involving Detective Inspector\nBurke and >>>one<<< involving Constable Hall.\nDealings with Detective"
+        },
+        {
+          "text": "nine",
+          "start_position": 12393,
+          "end_position": 12397,
+          "parsed_value": 9.0,
+          "context": "s. As a result of\nthose calls it was decided that >>>nine<<< firearms were to be delivered to police. The firs"
+        },
+        {
+          "text": "three",
+          "start_position": 12522,
+          "end_position": 12527,
+          "parsed_value": 3.0,
+          "context": " making inquiries of people he knew, came up with >>>three<<< firearms. He understood the deal to be that\nas a "
+        },
+        {
+          "text": "three",
+          "start_position": 12619,
+          "end_position": 12624,
+          "parsed_value": 3.0,
+          "context": "at\nas a sign of good faith he would hand over the >>>three<<< firearms and the police would not oppose bail, an"
+        },
+        {
+          "text": "six",
+          "start_position": 12725,
+          "end_position": 12728,
+          "parsed_value": 6.0,
+          "context": "\nthen when on bail he would procure the remaining >>>six<<< firearms. Although he did not get bail when he\nne"
+        },
+        {
+          "text": "one",
+          "start_position": 12867,
+          "end_position": 12870,
+          "parsed_value": 1.0,
+          "context": "at (on 25 July 2016), the charges were reduced to >>>one<<< of simple\npossession. The first respondent was se"
+        },
+        {
+          "text": "three",
+          "start_position": 12931,
+          "end_position": 12936,
+          "parsed_value": 3.0,
+          "context": "possession. The first respondent was sentenced to >>>three<<< months in prison and immediately released from\npr"
+        },
+        {
+          "text": "one",
+          "start_position": 13070,
+          "end_position": 13073,
+          "parsed_value": 1.0,
+          "context": "\nAlthough the police reduced the supply charge to >>>one<<< of simple possession after receipt of only three\n"
+        },
+        {
+          "text": "three",
+          "start_position": 13117,
+          "end_position": 13122,
+          "parsed_value": 3.0,
+          "context": "to one of simple possession after receipt of only >>>three<<<\nfirearms, the first respondent nevertheless carri"
+        },
+        {
+          "text": "five",
+          "start_position": 13226,
+          "end_position": 13230,
+          "parsed_value": 5.0,
+          "context": "hrough on the agreement. He surrendered a further\n>>>five<<< firearms and told the police of the location of a"
+        },
+        {
+          "text": "three",
+          "start_position": 14068,
+          "end_position": 14073,
+          "parsed_value": 3.0,
+          "context": "r Burke in\na supermarket car park and handed over >>>three<<< firearms. Then on 13 August, after the first resp"
+        },
+        {
+          "text": "five",
+          "start_position": 14195,
+          "end_position": 14199,
+          "parsed_value": 5.0,
+          "context": "prison, an associate of the first respondent left >>>five<<< firearms at Mr Mitchell's office. Mr\nMitchell con"
+        },
+        {
+          "text": "three",
+          "start_position": 15046,
+          "end_position": 15051,
+          "parsed_value": 3.0,
+          "context": "He confirmed that around 26 or 27 May he received >>>three<<< firearms\nfrom Mr Mitchell.\n[15]\nAs to how the cha"
+        },
+        {
+          "text": "two",
+          "start_position": 15708,
+          "end_position": 15711,
+          "parsed_value": 2.0,
+          "context": " only people that would be\ndiscussed would be the >>>two<<< members of the intelligence section”.\nConstable H"
+        },
+        {
+          "text": "one",
+          "start_position": 16032,
+          "end_position": 16035,
+          "parsed_value": 1.0,
+          "context": " going\nto be offered, and that it would be a good >>>one<<< and one that we should take and that the supply c"
+        },
+        {
+          "text": "one",
+          "start_position": 16040,
+          "end_position": 16043,
+          "parsed_value": 1.0,
+          "context": "o be offered, and that it would be a good one and >>>one<<< that we should take and that the supply charge\nsh"
+        },
+        {
+          "text": "two",
+          "start_position": 22252,
+          "end_position": 22255,
+          "parsed_value": 2.0,
+          "context": "address police found 44 grams of methamphetamine, >>>two<<< tick lists, a scanner,\ntwo cell phone jammers and"
+        },
+        {
+          "text": "two",
+          "start_position": 22279,
+          "end_position": 22282,
+          "parsed_value": 2.0,
+          "context": "ms of methamphetamine, two tick lists, a scanner,\n>>>two<<< cell phone jammers and a taser. They also obtaine"
+        },
+        {
+          "text": "two",
+          "start_position": 22512,
+          "end_position": 22515,
+          "parsed_value": 2.0,
+          "context": "sh under\nthe mattress of his bed. They also found >>>two<<< jet skis and a Toyota Hilux which on their case t"
+        },
+        {
+          "text": "two",
+          "start_position": 22746,
+          "end_position": 22749,
+          "parsed_value": 2.0,
+          "context": "by the first respondent to obtain in exchange for >>>two<<< ounces of\nmethamphetamine.\nLower Courts' decision"
+        },
+        {
+          "text": "one",
+          "start_position": 32744,
+          "end_position": 32747,
+          "parsed_value": 1.0,
+          "context": "” Detective Inspector Burke had told\nhim of, were >>>one<<< and the same. Although he emailed Detective Inspe"
+        },
+        {
+          "text": "one",
+          "start_position": 45681,
+          "end_position": 45684,
+          "parsed_value": 1.0,
+          "context": " of\nthe first respondent implicitly encouraged by >>>one<<< officer has been characterised as unlawful by ano"
+        },
+        {
+          "text": "five",
+          "start_position": 47135,
+          "end_position": 47139,
+          "parsed_value": 5.0,
+          "context": "on him.\nHe admitted smoking methamphetamine about >>>five<<< hours earlier. He said he had been\nvisiting a fri"
+        },
+        {
+          "text": "two",
+          "start_position": 47451,
+          "end_position": 47454,
+          "parsed_value": 2.0,
+          "context": "gain\npresent. On 7 September Constable Hall noted >>>two<<< vehicles registered to Mr Yan at the\naddress.\n(d)"
+        },
+        {
+          "text": "one",
+          "start_position": 47765,
+          "end_position": 47768,
+          "parsed_value": 1.0,
+          "context": "he validity of the search warrant is, in a sense, >>>one<<< step removed from that\nconcerning the production "
+        },
+        {
+          "text": "one",
+          "start_position": 51212,
+          "end_position": 51215,
+          "parsed_value": 1.0,
+          "context": "n 30(2)(b) requires that the balancing process is >>>one<<< that\n“gives appropriate weight to the impropriety"
+        },
+        {
+          "text": "two",
+          "start_position": 55449,
+          "end_position": 55452,
+          "parsed_value": 2.0,
+          "context": "37\n[77]\nThe Crown says that it follows from these >>>two<<< factors that the first respondent's privacy inter"
+        },
+        {
+          "text": "two",
+          "start_position": 80237,
+          "end_position": 80240,
+          "parsed_value": 2.0,
+          "context": "n reaching\nthat conclusion I assess the weight of >>>two<<< of the s 30 factors differently, namely, the impo"
+        },
+        {
+          "text": "two",
+          "start_position": 82326,
+          "end_position": 82329,
+          "parsed_value": 2.0,
+          "context": "WL 4464554\nFootnotes\n1\nThe first respondent faces >>>two<<< charges of possession of methamphetamine, seven c"
+        },
+        {
+          "text": "seven",
+          "start_position": 82372,
+          "end_position": 82377,
+          "parsed_value": 7.0,
+          "context": "ces two charges of possession of methamphetamine, >>>seven<<< charges of supplying\nmethamphetamine, two charges"
+        },
+        {
+          "text": "two",
+          "start_position": 82416,
+          "end_position": 82419,
+          "parsed_value": 2.0,
+          "context": "mine, seven charges of supplying\nmethamphetamine, >>>two<<< charges of offering to supply methamphetamine and"
+        },
+        {
+          "text": "three",
+          "start_position": 82470,
+          "end_position": 82475,
+          "parsed_value": 3.0,
+          "context": "charges of offering to supply methamphetamine and >>>three<<< charges of conspiracy to\nsupply methamphetamine, "
+        },
+        {
+          "text": "one",
+          "start_position": 82579,
+          "end_position": 82582,
+          "parsed_value": 1.0,
+          "context": "under the Misuse of Drugs Act 1975. He also faces >>>one<<< charge of possession\nof a restricted weapon, name"
+        },
+        {
+          "text": "three",
+          "start_position": 82708,
+          "end_position": 82713,
+          "parsed_value": 3.0,
+          "context": "of the Arms Act 1983. The second respondent faces\n>>>three<<< charges of supplying methamphetamine. The respond"
+        },
+        {
+          "text": "three",
+          "start_position": 82808,
+          "end_position": 82813,
+          "parsed_value": 3.0,
+          "context": "spondents are also jointly charged with a further >>>three<<<\nconspiracy to supply methamphetamine charges.\n2\nR"
+        },
+        {
+          "text": "one",
+          "start_position": 83629,
+          "end_position": 83632,
+          "parsed_value": 1.0,
+          "context": "ituation was further complicated\nby the fact that >>>one<<< of the defence counsel felt unable to cross exami"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

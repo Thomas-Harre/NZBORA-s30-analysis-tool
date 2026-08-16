@@ -1,0 +1,325 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Amuketi-Campbell v R",
+    "year": 2023,
+    "citation": "[2023] NZCA 250",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Gilbert J, Courtney J, Goddard J",
+    "counsel_prosecution": "P D Marshall and L J Sullivan; Crown Law Office, Wellington",
+    "counsel_defence": "J D Lucas and J M Campbell for Mr Amuketi-Campbell; G H Vear and J M Grainger for Mr Meo; Public Defence Service, Christchurch for Applicant in CA631/2022"
+  },
+  "charges_context": {
+    "nature_of_charges": "Four aggravated robberies and an aggravated burglary of retail premises",
+    "offence_categories": [
+      "violence",
+      "property"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Applications for leave to appeal declined; trial scheduled to proceed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "CCTV camera images from petrol stations showing vehicles and defendants in matching clothing; off-camera statement made during cigarette break",
+    "evidence_categories": [
+      "surveillance_video",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search - proposed ground not argued in District Court regarding use of Auror platform",
+        "quote": null
+      },
+      {
+        "provision": "non-NZBORA",
+        "description": "Right to silence - off-camera statement during break",
+        "quote": "Although the right to silence in issue was an important right, the Judge regarded the level of intrusion as being 'at the lower end'"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court of Appeal accepted that s 21 BORA issues were arguable but not suitable for pre-trial determination; District Court addressed right to silence in context of off-camera statement"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "not_determined",
+    "basis": "unclear",
+    "quote": "We accept it is arguable that the evidence was improperly obtained. It was accepted that Mr Amuketi-Campbell needed a break from the interview. In these circumstances, it is arguable that it was improper and unfair to continue the interview off-camera during the break.",
+    "extraction_confidence": 0.85
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "Although the right to silence in issue was an important right, the Judge regarded the level of intrusion as being 'at the lower end'",
+      "note": "Court of Appeal discussing District Court's reasoning on off-camera statement"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_admission",
+      "quote": "the impropriety as 'reckless at worst'",
+      "note": "District Court characterization cited by Court of Appeal"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offending was very serious",
+      "note": "District Court finding cited by Court of Appeal"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "there was some urgency, given the need to identify and locate the firearms and the potential for their further use",
+      "note": "District Court finding cited by Court of Appeal"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court of Appeal stated: 'we do not consider there is any seriously arguable error in the Judge's assessment that exclusion of the evidence would be disproportionate to any impropriety in this case applying the balancing process required under s 30 of the Evidence Act'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73, [2018] 2 NZLR 1",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Practice Note — R v Leonard [2007] NZCA 452, [2008] 2 NZLR 218",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Taylor v R [2010] NZCA 333",
+        "case_name": "Taylor v R",
+        "neutral_citation": "[2010] NZCA 333",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "White v R [2019] NZCA 164",
+        "case_name": "White v R",
+        "neutral_citation": "[2019] NZCA 164",
+        "court": "NZCA",
+        "year": 2019
+      },
+      {
+        "verbatim": "Practice Note — Police Questioning (s 30(6) of the Evidence Act 2006) [2007] 3 NZLR 297",
+        "case_name": "Practice Note — Police Questioning",
+        "neutral_citation": null,
+        "court": "other",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied Hohipa v R criteria for determining whether to grant leave to appeal against pre-trial decisions. Cited Taylor v R and White v R for principle that pre-trial appeals are normally confined to the record and determined on basis of evidence and arguments addressed in judgment under appeal.",
+    "specific_reasoning": "Court concluded that new grounds regarding BORA s 21 and Privacy Act breaches raised issues of complexity requiring more extensive evidence about Auror system, not suitable for determination in pre-trial appeal context. Issues could be considered in post-trial appeal if applicants convicted."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "CCTV evidence from Auror platform",
+        "admissible": true,
+        "reason": "Leave to appeal declined; District Court ruling admitting evidence stands; Court of Appeal declined to determine new grounds in pre-trial context",
+        "quote": "we are satisfied it is not in the interests of justice to hear the appeal before the trial. The issues now sought to be argued can be considered in the context of a post-trial appeal if the applicants are convicted"
+      },
+      {
+        "evidence_category": "Off-camera statement during cigarette break",
+        "admissible": true,
+        "reason": "Leave to appeal declined; no seriously arguable error in District Court's assessment that exclusion would be disproportionate to impropriety",
+        "quote": "we do not consider there is any seriously arguable error in the Judge's assessment that exclusion of the evidence would be disproportionate to any impropriety in this case applying the balancing process required under s 30 of the Evidence Act"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved novel issues regarding Auror platform (private web-based crime prevention tool using automated number plate recognition). Court of Appeal declined to determine admissibility issues in pre-trial appeal context, preferring they be addressed post-trial if necessary. Off-camera statement made during cigarette break in breach of Practice Note on police questioning requiring video recording.",
+    "reasoning_summary": "Court of Appeal declined leave to appeal on both CCTV evidence and off-camera statement. For CCTV evidence, new grounds regarding BORA s 21 and Privacy Act not argued below required more extensive factual findings about Auror system not suitable for pre-trial appeal. For off-camera statement, while arguably improperly obtained, no seriously arguable error in District Court's proportionality assessment under s 30 given: important right but low intrusion, reckless impropriety at worst, very serious offending, and urgency to locate firearms."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_2a_impropriety_finding.improperly_obtained"
+    ],
+    "reviewer_notes": "This is a Court of Appeal decision on leave to appeal, not a substantive appeal determination. The s 30 analysis extracted relates primarily to the District Court's reasoning as cited by the Court of Appeal. The Court of Appeal accepted evidence was 'arguably' improperly obtained but did not make definitive finding, instead declining leave on basis no seriously arguable error in proportionality assessment. CCTV evidence admissibility issues deferred for potential post-trial consideration.",
+    "processed_date": "2026-07-30T19:23:43.970013",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.78,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:23:43.970766",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1592,
+          "end_position": 1595,
+          "parsed_value": 2.0,
+          "context": "Gilbert, Courtney and Goddard JJ\n[1]\nOver about a >>>two<<<-week period in September and October 2021 there w"
+        },
+        {
+          "text": "four",
+          "start_position": 1649,
+          "end_position": 1653,
+          "parsed_value": 4.0,
+          "context": "k period in September and October 2021 there were >>>four<<< aggravated robberies\nand an aggravated burglary o"
+        },
+        {
+          "text": "One",
+          "start_position": 2671,
+          "end_position": 2674,
+          "parsed_value": 1.0,
+          "context": " is used by retailers as a crime prevention tool. >>>One<<< of Auror's\nfunctions is to capture images of vehi"
+        },
+        {
+          "text": "two",
+          "start_position": 4270,
+          "end_position": 4273,
+          "parsed_value": 2.0,
+          "context": "nds.\n[7]\nMr Meo also seeks leave to raise another >>>two<<< grounds not pursued in the District Court — that "
+        },
+        {
+          "text": "Four",
+          "start_position": 4966,
+          "end_position": 4970,
+          "parsed_value": 4.0,
+          "context": "n\nwere set out by this Court in Hohipa v R. 5\n[9]\n>>>Four<<< factors favour the grant of leave in this case. F"
+        },
+        {
+          "text": "One",
+          "start_position": 9329,
+          "end_position": 9332,
+          "parsed_value": 1.0,
+          "context": " Amuketi-Campbell:]\nYeah.\n…\n[Detective Lonsdale:]\n>>>One<<< of the key things you're governing right now is w"
+        },
+        {
+          "text": "three",
+          "start_position": 9548,
+          "end_position": 9553,
+          "parsed_value": 3.0,
+          "context": "Warrant and\nwhat I tell your [M]um? Those are the >>>three<<< things that you're governing right now, and also\n"
+        },
+        {
+          "text": "five",
+          "start_position": 10402,
+          "end_position": 10406,
+          "parsed_value": 5.0,
+          "context": "rnam went to find cigarettes. He was away between >>>five<<< and ten minutes.\nIt is not suggested that Mr Amuk"
+        },
+        {
+          "text": "ten",
+          "start_position": 10411,
+          "end_position": 10414,
+          "parsed_value": 10.0,
+          "context": " to find cigarettes. He was away between five and >>>ten<<< minutes.\nIt is not suggested that Mr Amuketi-Camp"
+        },
+        {
+          "text": "two",
+          "start_position": 11020,
+          "end_position": 11023,
+          "parsed_value": 2.0,
+          "context": "ETI-CAMPBELL our main concern was the presence of >>>two<<< firearms\nduring the aggravated robberies.\n[Mr] AM"
+        },
+        {
+          "text": "four",
+          "start_position": 11607,
+          "end_position": 11611,
+          "parsed_value": 4.0,
+          "context": " to allow him to clear his\nthoughts etc.\nAdvised [>>>four<<< times] @ [Mr Amuketi-Campbell's home address] and"
+        },
+        {
+          "text": "one",
+          "start_position": 13200,
+          "end_position": 13203,
+          "parsed_value": 1.0,
+          "context": "terial regardless of where that is, and\nobviously >>>one<<< of the obvious places to look would be his family"
+        },
+        {
+          "text": "one",
+          "start_position": 14196,
+          "end_position": 14199,
+          "parsed_value": 1.0,
+          "context": " search warrants being\nundertaken today including >>>one<<< at his family address.\nDetective Constable LONSDA"
+        },
+        {
+          "text": "two",
+          "start_position": 14315,
+          "end_position": 14318,
+          "parsed_value": 2.0,
+          "context": "was necessary to locate evidence particularly the\n>>>two<<< firearms used during the aggravated robberies.\n[M"
+        },
+        {
+          "text": "one",
+          "start_position": 19875,
+          "end_position": 19878,
+          "parsed_value": 1.0,
+          "context": "third\nman, Tyson Lukic, is charged in relation to >>>one<<< of the aggravated robberies and a variety of dish"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

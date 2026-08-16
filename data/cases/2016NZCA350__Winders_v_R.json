@@ -1,0 +1,459 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Winders v R",
+    "year": 2016,
+    "citation": "[2016] NZCA 350",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "French J (with Collins J and Fogarty J)",
+    "counsel_prosecution": "M D Downs and C H MacKlin; Crown Law Office, Wellington",
+    "counsel_defence": "J P Temm and C B Wilkinson-Smith"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder - shooting victim in the head with a .22 calibre rifle",
+    "offence_categories": [
+      "violence",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from pre-trial ruling of Toogood J in High Court at Rotorua regarding admissibility of propensity evidence, visual identification evidence, and police interview evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Propensity evidence (four prior shooting incidents), visual identification evidence (photo montage identification), and police interview statements",
+    "evidence_categories": [
+      "statement_confession",
+      "identification",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 22",
+        "description": "Right to be free from arbitrary arrest or detention - arrest and detention was unlawful as sole purpose was to confine Mr Winders to question him on murder when police lacked sufficient evidence to arrest and charge him",
+        "quote": "the arrest and detention was unlawful and a breach of s 22 of the New Zealand Bill of Rights Act 1990 (the right to be free from arbitrary arrest or detention)"
+      },
+      {
+        "provision": "s 23",
+        "description": "Breach of s 23 - actively misled by police as to reason for detention",
+        "quote": "having been actively misled by police as to the reason he was there (in breach of s 23 of the Bill of Rights Act)"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Judge found the arrest and detention was unlawful and breached ss 22 and 23 of NZBORA, but that the evidence was nevertheless admissible as there was no causal nexus between the impropriety and obtaining the statements"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Justice Toogood found the sole purpose for the arrest was to confine Mr Winders in order to question him on the murder. The reference to the reckless driving allegation was just a pretext. As at 4 April 2013 the police did not have sufficient evidence to arrest and charge Mr Winders with murder. There being no proper basis for the arrest and no power in New Zealand to detain a suspect for questioning, the Judge held the arrest and detention was unlawful and a breach of s 22 of the New Zealand Bill of Rights Act 1990",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The breaches were undoubtedly serious",
+      "note": "Court acknowledged seriousness of breaches of ss 22 and 23 NZBORA"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "the absence of bad faith on the part of the police (a finding of Toogood J we see no reason to disturb)",
+      "note": "Court noted absence of bad faith and that police genuinely believed they had right to arrest"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the importance of the statement to the Crown case. Of particular importance is Mr Winders' account of his earlier encounter with Mr Taiaroa and his account of his movements on the day of the murder",
+      "note": "Court emphasized importance of statements to Crown case"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the seriousness of the offence",
+      "note": "Murder charge - court listed this as factor weighing in favour of admission"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Weakness of causal link between impropriety and obtaining of evidence",
+        "direction": "favours_admission",
+        "quote": "the weakness of any causal link (assuming one existed)"
+      },
+      {
+        "description": "Absence of causal nexus - statements not obtained as result of impropriety",
+        "direction": "favours_admission",
+        "quote": "the critical question is whether the statement itself was obtained as a result of the impropriety. We are satisfied it was not and that therefore the necessary causal link is absent"
+      },
+      {
+        "description": "Fairness of interview itself and appellant's willingness to speak",
+        "direction": "favours_admission",
+        "quote": "the interview itself was conducted fairly. Mr Winders showed no reluctance to speak to the detective about the Taiaroa homicide and confirmed on a number of occasions that he was happy to help with the inquiries... it was not Mr Winders' detention nor the reasons given to him for his detention that led to his making the statement but rather his willingness to speak"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious breaches but outweighed by other factors",
+      "quote": "The breaches were undoubtedly serious but against that must be weighed the weakness of any causal link (assuming one existed), the absence of bad faith on the part of the police (a finding of Toogood J we see no reason to disturb), the seriousness of the offence, and the importance of the statement to the Crown case"
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "even if the evidence was improperly obtained, it would still be admissible under the balancing process of s 30... taking into account the need for an effective and credible system of justice",
+      "note": "Court affirmed Toogood J's finding that even if improperly obtained, evidence should be admitted under s 30 balancing"
+    },
+    "note": "Court found no causal nexus as primary basis for admission, but also held that even if causal nexus existed, s 30 balancing would favour admission"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Boskell v R [2014] NZCA 497",
+        "case_name": "Boskell v R",
+        "neutral_citation": "[2014] NZCA 497",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Harney v Police [2011] NZSC 107, [2012] 1 NZLR 725",
+        "case_name": "Harney v Police",
+        "neutral_citation": "[2011] NZSC 107",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Edmonds [2009] NZCA 303, [2010] 1 NZLR 762",
+        "case_name": "R v Edmonds",
+        "neutral_citation": "[2009] NZCA 303",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Aleki [2010] NZCA 442",
+        "case_name": "R v Aleki",
+        "neutral_citation": "[2010] NZCA 442",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Malone v R [2010] NZCA 59",
+        "case_name": "Malone v R",
+        "neutral_citation": "[2010] NZCA 59",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Tahitangatatarei v R [2013] NZCA 293",
+        "case_name": "Tahitangatatarei v R",
+        "neutral_citation": "[2013] NZCA 293",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Harrison v R [2013] NZCA 644",
+        "case_name": "Harrison v R",
+        "neutral_citation": "[2013] NZCA 644",
+        "court": "NZCA",
+        "year": 2013
+      }
+    ],
+    "precedent_application": "Court applied Chetty and Boskell for proposition that causal link between improper police conduct and making of statement is essential element of s 30 admissibility inquiry. Applied Malone for interpretation of 'as soon as practicable' in s 45 identification procedures. Distinguished Harney and Edmonds regarding scope of s 45(2) reliability inquiry",
+    "specific_reasoning": "Court held that while police would not have been able to interview appellant but for unlawful detention, the critical question was whether statement itself was obtained as result of impropriety. Following Chetty, court found no causal nexus because: (1) appellant was specifically informed police needed to talk to him about homicide before interview; (2) he was advised of rights including right to silence and lawyer; (3) interview was conducted fairly; (4) appellant showed no reluctance and confirmed willingness to help; (5) request for lawyer arose only when police did not accept his version"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Propensity evidence - four prior shooting incidents",
+        "admissible": true,
+        "reason": "Probative value not outweighed by prejudicial effect under s 43 Evidence Act. Evidence showed tendency to react disproportionately and violently to perceived slights through use of firearm. Risk of disproportionate weight could be managed by judicial direction",
+        "quote": "We conclude that the probative value of the propensity evidence is not outweighed by its prejudicial effect and therefore agree with Toogood J that the evidence should be put before the jury"
+      },
+      {
+        "evidence_category": "Visual identification evidence - photo montage",
+        "admissible": true,
+        "reason": "Formal procedure followed under s 45(1) Evidence Act - conducted as soon as practicable. Appellant failed to prove on balance of probabilities that identification was unreliable. Photo montage was fair and identification supported by other evidence",
+        "quote": "The appellant has failed to satisfy us on the balance of probabilities that the identification evidence is unreliable. We therefore rule it is admissible under s 45(1) of the Evidence Act"
+      },
+      {
+        "evidence_category": "Police interview statements",
+        "admissible": true,
+        "reason": "No causal nexus between unlawful detention and obtaining of statements. Even if causal nexus existed, exclusion would be disproportionate to impropriety under s 30 balancing",
+        "quote": "the critical question is whether the statement itself was obtained as a result of the impropriety. We are satisfied it was not and that therefore the necessary causal link is absent... We also agree with Toogood J that even if the evidence was improperly obtained, it would still be admissible under the balancing process of s 30"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved multiple categories of evidence with different admissibility frameworks: propensity evidence under s 43, identification evidence under s 45, and improperly obtained evidence under s 30. Court found unlawful arrest and detention but no causal nexus to obtaining of statements because appellant was informed of true purpose of interview and voluntarily chose to speak. Court emphasized that appellant's willingness to speak, not the detention itself, led to statements being made",
+    "reasoning_summary": "Court of Appeal dismissed appeal and upheld High Court's admission of all three categories of evidence. For propensity evidence, probative value outweighed prejudicial effect. For identification evidence, formal procedure was followed as soon as practicable and reliability established. For interview evidence, despite finding unlawful detention breaching ss 22 and 23 NZBORA, court held no causal link existed between impropriety and obtaining statements because appellant was informed of true purpose, advised of rights, and voluntarily chose to speak. Court also held that even if causal nexus existed, s 30 balancing would favour admission given seriousness of offence, importance of evidence, absence of bad faith, and weakness of any causal link"
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a comprehensive Court of Appeal decision addressing multiple evidentiary issues. The s 30 analysis is particularly interesting because the court found impropriety (unlawful detention) but no causal nexus, and also conducted alternative s 30 balancing analysis. The court's treatment of the causal nexus issue as determinative, with s 30 balancing as alternative reasoning, is clearly articulated. All three categories of evidence were admitted on different legal bases",
+    "processed_date": "2026-07-30T14:49:31.056559",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.87,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:49:31.057147",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 873,
+          "end_position": 877,
+          "parsed_value": 4.0,
+          "context": " to be fatal’; High Court Judge ruled evidence of >>>four<<< such incidents admissible; W appealed\non grounds "
+        },
+        {
+          "text": "two",
+          "start_position": 999,
+          "end_position": 1002,
+          "parsed_value": 2.0,
+          "context": "ient evidence establishing identity of shooter in >>>two<<< of the alleged incidents, (b)\nother evidence nega"
+        },
+        {
+          "text": "two",
+          "start_position": 1363,
+          "end_position": 1366,
+          "parsed_value": 2.0,
+          "context": "s it was obtained on false pretences\nHeld, in the >>>two<<< incidents W challenged, there was evidence that s"
+        },
+        {
+          "text": "one",
+          "start_position": 4867,
+          "end_position": 4870,
+          "parsed_value": 1.0,
+          "context": ". The case\nagainst Mr Winders is a circumstantial >>>one<<<.\n[7]\nOn appeal, there were three categories of ev"
+        },
+        {
+          "text": "three",
+          "start_position": 4898,
+          "end_position": 4903,
+          "parsed_value": 3.0,
+          "context": "s a circumstantial one.\n[7]\nOn appeal, there were >>>three<<< categories of evidence at issue.\nPropensity evide"
+        },
+        {
+          "text": "four",
+          "start_position": 5433,
+          "end_position": 5437,
+          "parsed_value": 4.0,
+          "context": " be fatal”.\n[9]\nJustice Toogood ruled evidence of >>>four<<< such incidents admissible under s 43 of the Evide"
+        },
+        {
+          "text": "three",
+          "start_position": 5571,
+          "end_position": 5576,
+          "parsed_value": 3.0,
+          "context": "these occurred in January 2009 when a Mr Ford and >>>three<<< teenage boys were lawfully\npig hunting one mornin"
+        },
+        {
+          "text": "one",
+          "start_position": 5616,
+          "end_position": 5619,
+          "parsed_value": 1.0,
+          "context": " and three teenage boys were lawfully\npig hunting >>>one<<< morning on property adjoining that occupied by Mr"
+        },
+        {
+          "text": "two",
+          "start_position": 5692,
+          "end_position": 5695,
+          "parsed_value": 2.0,
+          "context": "joining that occupied by Mr Winders. Mr Ford says >>>two<<< shots\nwere fired at or near him and the boys in q"
+        },
+        {
+          "text": "three",
+          "start_position": 5848,
+          "end_position": 5853,
+          "parsed_value": 3.0,
+          "context": "operty.\nAccording to Mr Ford, the first was about >>>three<<< metres over the top of his head and the second st"
+        },
+        {
+          "text": "three",
+          "start_position": 5924,
+          "end_position": 5929,
+          "parsed_value": 3.0,
+          "context": "of his head and the second struck\nthe track about >>>three<<< metres directly in front of him. Mr Ford and his "
+        },
+        {
+          "text": "four",
+          "start_position": 6483,
+          "end_position": 6487,
+          "parsed_value": 4.0,
+          "context": "nd 11.00 pm near Mr Winders' farmhouse. Suddenly, >>>four<<< or five shots were fired behind\nthem and up into "
+        },
+        {
+          "text": "five",
+          "start_position": 6491,
+          "end_position": 6495,
+          "parsed_value": 5.0,
+          "context": " pm near Mr Winders' farmhouse. Suddenly, four or >>>five<<< shots were fired behind\nthem and up into a row of"
+        },
+        {
+          "text": "one",
+          "start_position": 6972,
+          "end_position": 6975,
+          "parsed_value": 1.0,
+          "context": "as a neighbour of Mr Winders and was spotlighting >>>one<<<\nevening in April 2011 for deer on a public road. "
+        },
+        {
+          "text": "three",
+          "start_position": 7806,
+          "end_position": 7811,
+          "parsed_value": 3.0,
+          "context": "emm, challenged the admission of this evidence on >>>three<<<\ngrounds.\nInsufficient evidence establishing the i"
+        },
+        {
+          "text": "two",
+          "start_position": 8329,
+          "end_position": 8332,
+          "parsed_value": 2.0,
+          "context": "here was insufficient evidence in relation to the >>>two<<< Kuriger incidents. Mr Temm emphasised\nthat Mr Kur"
+        },
+        {
+          "text": "six",
+          "start_position": 9414,
+          "end_position": 9417,
+          "parsed_value": 6.0,
+          "context": "leged tendency\n[19]\nMr Temm drew our attention to >>>six<<< witness statements obtained by the police that he"
+        },
+        {
+          "text": "three",
+          "start_position": 11054,
+          "end_position": 11059,
+          "parsed_value": 3.0,
+          "context": "al behaviour. The incidents involved, at least in >>>three<<< cases, the discharge of a firearm of the same\ncal"
+        },
+        {
+          "text": "four",
+          "start_position": 11335,
+          "end_position": 11339,
+          "parsed_value": 4.0,
+          "context": "ause of some perceived\nwrong. Taken together, the >>>four<<< incidents present a disturbing picture of an indi"
+        },
+        {
+          "text": "seven",
+          "start_position": 11601,
+          "end_position": 11606,
+          "parsed_value": 7.0,
+          "context": "ce that a person with\nthat propensity should only >>>seven<<< days before the murder be involved in an incident"
+        },
+        {
+          "text": "seven",
+          "start_position": 13436,
+          "end_position": 13441,
+          "parsed_value": 7.0,
+          "context": " April 2013.\nIt included photos of Mr Winders and >>>seven<<< other men. Ms Walker identified Mr Winders as the"
+        },
+        {
+          "text": "Two",
+          "start_position": 14317,
+          "end_position": 14320,
+          "parsed_value": 2.0,
+          "context": "f s 45, certain requirements must be\nsatisfied. 7 >>>Two<<< of those requirements are that the procedure must"
+        },
+        {
+          "text": "seven",
+          "start_position": 14547,
+          "end_position": 14552,
+          "parsed_value": 7.0,
+          "context": "son to be\nidentified is compared to no fewer than >>>seven<<< other persons who are similar in appearance to th"
+        },
+        {
+          "text": "seven",
+          "start_position": 14706,
+          "end_position": 14711,
+          "parsed_value": 7.0,
+          "context": "again on appeal, Mr Temm sought to argue that the >>>seven<<< other photos used in\nthe montage were not of peop"
+        },
+        {
+          "text": "eight",
+          "start_position": 15124,
+          "end_position": 15129,
+          "parsed_value": 8.0,
+          "context": "hose criticisms. We agree with Toogood J that all >>>eight<<< men in\nthe montage appear sufficiently similar to"
+        },
+        {
+          "text": "five",
+          "start_position": 17213,
+          "end_position": 17217,
+          "parsed_value": 5.0,
+          "context": "to the time it took to prepare the photo montage (>>>five<<< hours), 2\nApril was the earliest date on which it"
+        },
+        {
+          "text": "one",
+          "start_position": 19865,
+          "end_position": 19868,
+          "parsed_value": 1.0,
+          "context": "nsidered that was a very different situation from >>>one<<< where a witness only gets a fleeting\nglimpse and "
+        },
+        {
+          "text": "one",
+          "start_position": 26785,
+          "end_position": 26788,
+          "parsed_value": 1.0,
+          "context": "weighed the weakness of any causal link (assuming >>>one<<< existed), the absence of bad faith on the\npart of"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

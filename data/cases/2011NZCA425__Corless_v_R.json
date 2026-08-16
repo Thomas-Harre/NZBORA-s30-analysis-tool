@@ -1,0 +1,330 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Corless v R",
+    "year": 2011,
+    "citation": "[2011] NZCA 425",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Harrison J, Rodney Hansen J, Andrews J",
+    "counsel_prosecution": "H Ebersohn; Crown Law, Wellington",
+    "counsel_defence": "R M Mansfield"
+  },
+  "charges_context": {
+    "nature_of_charges": "Manufacturing methamphetamine, possession of methamphetamine for supply, attempting to manufacture methamphetamine, and possession of precursors, equipment, and material for manufacturing methamphetamine",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Leave to appeal granted but appeal dismissed; District Court admissibility ruling upheld"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence obtained from warrantless search of garage and car including methamphetamine, chemicals, equipment and materials for manufacturing methamphetamine",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Freedom from unreasonable search and seizure",
+        "quote": "Accordingly, we conclude that when he went over the fence, Sergeant Salton acted unlawfully, in breach of the implied licence. While, as this Court observed in Williams that a 'minor or technical' breach may not make an unlawful search, the breach of the implied licence was more than 'merely minor or technical'. Accordingly, we conclude that Sergeant Salton's conduct was unreasonable, in terms of s 21 of the Bill of Rights."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court found the search unreasonable under s 21 NZBORA due to breach of implied licence that was more than minor or technical"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Having found that Sergeant Salton was in breach of an implied licence, the Judge held that evidence obtained from the subsequent search was 'improperly obtained', for the purposes of s 30(2)(a) of the Evidence Act.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_exclusion",
+      "quote": "We accept that the right to be free from unreasonable search and seizure is an important right, and that Mr Corless had an expectation of privacy that was not lessened by his status as a visitor to the property (s 30(3)(a))... We would, on balance, assess the intrusion as being slight to moderate, and accept that it points towards excluding the evidence.",
+      "note": "Court assessed intrusion as 'slight to moderate' which points towards exclusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "We accept, as did the Judge, that Sergeant Salton did not act recklessly or in bad faith (s 30(3)(b)). He could not ignore the information he had received — the smell of toluene, the noises he had heard, and Mr McLuskie's efforts to lead him away from the garage.",
+      "note": "Court found no recklessness or bad faith, which favoured admission"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Further, as Mr Mansfield acknowledged, the evidence obtained from the search is highly probative of drug manufacturing and dealing",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the offences with which Mr Corless has been charged are serious (s 30(3)(c) and (d))",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We do not accept Mr Mansfield's submission that there were other investigatory techniques, which did not involve any breach, open to the Police (s 30(3)(e))... As Mr McLuskie was aware of the police interest in the property (and in particular, of Sergeant Salton's awareness of the toluene), retreating to obtain a search warrant, or undertaking surveillance, were not practicable.",
+      "note": "Court found no practicable alternative techniques available"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "While danger from toluene was discussed in relation to urgency and other techniques, it was not expressly addressed as a separate s 30(3)(g) factor"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We do not accept Mr Mansfield's submission that... there was no urgency in the situation (s 30(3)(h)). We have referred to Sergeant Salton's evidence as to the danger presented by toluene, a toxic volatile, substance. That and Mr McLuskie's attempt to divert him away from the garage left the Sergeant with little or no choice.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Public interest in police investigating criminal activity",
+        "direction": "favours_admission",
+        "quote": "The Judge noted the 'important public interest in police investigating criminal activity' when assessing the extent of the intrusion into Mr Corless' privacy."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Factors pointing towards exclusion significantly outweighed by factors favouring admission",
+      "quote": "We are not satisfied that the Judge erred in finding pursuant to s 30(4) that excluding the evidence obtained in the search would not be proportionate to its impropriety. The factors pointing towards exclusion are significantly outweighed by the factors favouring admission of the evidence."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted balancing exercise and found exclusion would not be proportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Ngan v R [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "Ngan v R",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Glasbrook Brothers Ltd v Glamorgan County Council [1925] AC 270 (HL)",
+        "case_name": "Glasbrook Brothers Ltd v Glamorgan County Council",
+        "neutral_citation": null,
+        "court": "UKHL",
+        "year": 1925
+      },
+      {
+        "verbatim": "Tararo v R [2010] NZCA 287, (2010) 24 CRNZ 888",
+        "case_name": "Tararo v R",
+        "neutral_citation": "[2010] NZCA 287",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Tararo v R [2010] NZSC 157",
+        "case_name": "Tararo v R",
+        "neutral_citation": "[2010] NZSC 157",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Hunt v R [2010] NZCA 528, [2011] 2 NZLR 499",
+        "case_name": "Hunt v R",
+        "neutral_citation": "[2010] NZCA 528",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v H CA340/00, 27 September 2000",
+        "case_name": "R v H",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      }
+    ],
+    "precedent_application": "Court applied Williams principles on implied licence, reasonable expectation of privacy, and the s 30 balancing exercise. Applied Tararo on scope of implied licence and public interest in investigating crime. Applied R v H on reasonable grounds test in common sense way.",
+    "specific_reasoning": "Court followed Williams in holding that visitor to property has reasonable expectation of privacy with acquiescence of occupier. Applied Williams principle that minor or technical breach may not make search unreasonable. Followed Tararo on scope of implied licence being partly defined by reasonable expectations of privacy and partly by public interest in investigation of crime."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from warrantless search (methamphetamine, chemicals, equipment)",
+        "admissible": true,
+        "reason": "Although evidence improperly obtained through unreasonable search in breach of s 21 NZBORA, exclusion not proportionate to impropriety under s 30(4) balancing exercise",
+        "quote": "We are not satisfied that the Judge erred in finding pursuant to s 30(4) that excluding the evidence obtained in the search would not be proportionate to its impropriety. The factors pointing towards exclusion are significantly outweighed by the factors favouring admission of the evidence. The evidence obtained in the search is admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved warrantless search where officer went over fence after co-accused tried to divert him from garage where methamphetamine manufacturing was occurring. Presence of toxic volatile substance (toluene) created urgency and danger. Appellant was visitor to property rather than occupier but Court held this did not reduce expectation of privacy.",
+    "reasoning_summary": "Court of Appeal upheld District Court finding that evidence was improperly obtained through unreasonable search breaching s 21 NZBORA, but exclusion not proportionate. Key factors favouring admission: no bad faith, highly probative evidence, serious offences, no alternative investigatory techniques available, urgency due to danger from toluene and risk of evidence destruction. Factor favouring exclusion: important right breached with slight to moderate intrusion. Factors favouring admission significantly outweighed factor favouring exclusion."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed analysis of s 30 factors. Court expressly addressed most statutory factors. The characterisation of intrusion seriousness varied slightly between 'slight to moderate' and references to it being 'not minimal' but 'moderate to lower end' - coded as 'low' based on final assessment of 'slight to moderate' pointing towards exclusion but being outweighed.",
+    "processed_date": "2026-07-30T12:14:27.244027",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.9,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:14:27.244800",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 704,
+          "end_position": 707,
+          "parsed_value": 2.0,
+          "context": "fficed for search\nwarrant; S walked to house with >>>two<<< police officers and saw co-accused McCluskie (‘M’"
+        },
+        {
+          "text": "one",
+          "start_position": 4399,
+          "end_position": 4402,
+          "parsed_value": 1.0,
+          "context": "ined a warrant for the\nsearch, and Mr Corless and >>>one<<< of his co-accused (Ms Rickit) objected to the adm"
+        },
+        {
+          "text": "two",
+          "start_position": 4675,
+          "end_position": 4678,
+          "parsed_value": 2.0,
+          "context": " on 29 April 2011, with evidence being heard from >>>two<<< police officers,\nSergeant Salton and Constable Mo"
+        },
+        {
+          "text": "two",
+          "start_position": 5549,
+          "end_position": 5552,
+          "parsed_value": 2.0,
+          "context": "et. There are fences between the driveway and the >>>two<<< adjoining properties that front onto\nAlma Street."
+        },
+        {
+          "text": "two",
+          "start_position": 5869,
+          "end_position": 5872,
+          "parsed_value": 2.0,
+          "context": "ked originally as a panelbeater and then for some >>>two<<< and a half\nyears in the Police drugs squad. Serge"
+        },
+        {
+          "text": "Two",
+          "start_position": 6368,
+          "end_position": 6371,
+          "parsed_value": 2.0,
+          "context": "cient information to obtain a search warrant.\n[6]\n>>>Two<<< constables joined Sergeant Salton. They then walk"
+        },
+        {
+          "text": "one",
+          "start_position": 6978,
+          "end_position": 6981,
+          "parsed_value": 1.0,
+          "context": " seen by Sergeant Salton was known to him, and\nis >>>one<<< of the co-accused, Mr McLuskie. Sergeant Salton s"
+        },
+        {
+          "text": "two",
+          "start_position": 8614,
+          "end_position": 8617,
+          "parsed_value": 2.0,
+          "context": "e powder, the\nSergeant formed the belief that the >>>two<<< men were manufacturing methamphetamine. Both men "
+        },
+        {
+          "text": "five",
+          "start_position": 9183,
+          "end_position": 9187,
+          "parsed_value": 5.0,
+          "context": "self-sealing plastic\nbags, and a plastic spoon. A >>>five<<< litre plastic measuring jug was found in the gara"
+        },
+        {
+          "text": "three",
+          "start_position": 9252,
+          "end_position": 9257,
+          "parsed_value": 3.0,
+          "context": "measuring jug was found in the garage, containing >>>three<<< and\na half litres of a two-layer liquid. In the b"
+        },
+        {
+          "text": "two",
+          "start_position": 9281,
+          "end_position": 9284,
+          "parsed_value": 2.0,
+          "context": "e garage, containing three and\na half litres of a >>>two<<<-layer liquid. In the boot of a car parked outside"
+        },
+        {
+          "text": "two",
+          "start_position": 9346,
+          "end_position": 9349,
+          "parsed_value": 2.0,
+          "context": "d. In the boot of a car parked outside the garage >>>two<<< 20 litre containers\nwere found, also containing a"
+        },
+        {
+          "text": "two",
+          "start_position": 9408,
+          "end_position": 9411,
+          "parsed_value": 2.0,
+          "context": " containers\nwere found, also containing a similar >>>two<<<-layer liquid. Upon analysis, these liquids were f"
+        },
+        {
+          "text": "one",
+          "start_position": 13103,
+          "end_position": 13106,
+          "parsed_value": 1.0,
+          "context": "oked inside the garage to check that there\nwas no >>>one<<< else who could come up behind him and threaten hi"
+        },
+        {
+          "text": "two",
+          "start_position": 15582,
+          "end_position": 15585,
+          "parsed_value": 2.0,
+          "context": "tail of counsels' submissions by reference to the >>>two<<< primary issues of whether\nthe search was unlawful"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

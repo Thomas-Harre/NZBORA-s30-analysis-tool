@@ -1,0 +1,320 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Tonga v Police",
+    "year": 2020,
+    "citation": "[2020] NZHC 1106",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Powell J",
+    "counsel_prosecution": "J C",
+    "counsel_defence": "A Shaw"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol and careless driving",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against conviction on excess breath alcohol charge and sentence. District Court admitted evidence and convicted. High Court dismissed appeal."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result showing 770 micrograms of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": null
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The High Court found no breach of s 23(1)(b) rights. The District Court had found that even if there had been a breach, 'the impropriety would have been so marginal and unintended that exclusion of the evidence under s 30 of the Evidence Act 2006 would be a disproportionate consequence.'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "The High Court upheld the District Court's finding that there was no breach of NZBORA rights. The Court found that Mr Tonga 'did understand that he was entitled to a lawyer' and that 'Constable Poi had discharged his obligation to facilitate counsel for Mr Tonga.'",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach, so did not engage in s 30 analysis of this factor"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "the impropriety would have been so marginal and unintended that exclusion of the evidence under s 30 of the Evidence Act 2006 would be a disproportionate consequence",
+      "note": "This was the District Court's finding, quoted by the High Court at [18], addressing the hypothetical scenario if there had been a breach"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "marginal and unintended",
+      "quote": "the impropriety would have been so marginal and unintended that exclusion of the evidence under s 30 of the Evidence Act 2006 would be a disproportionate consequence"
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The High Court also noted at [33] that 'if the failure to facilitate had been the only breach of the Bill of Rights the evidence resulting from the evidential breath test would not have been excluded' citing Ahuja, indicating that even if there had been a breach, exclusion would be disproportionate."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Sena v Police [2019] NZSC 55, [2019] 1 NZLR 575",
+        "case_name": "Sena v Police",
+        "neutral_citation": "[2019] NZSC 55",
+        "court": "NZSC",
+        "year": 2019
+      },
+      {
+        "verbatim": "Austin, Nichols & Co Inc v Stichting Lodestar [2007] NZSC 103, [2008] 2 NZLR 141",
+        "case_name": "Austin, Nichols & Co Inc v Stichting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Tutakangahau v R [2014] NZCA 279, [2014] 3 NZLR 482",
+        "case_name": "Tutakangahau v R",
+        "neutral_citation": "[2014] NZCA 279",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Tallentire v Police [2012] NZHC 1546",
+        "case_name": "Tallentire v Police",
+        "neutral_citation": "[2012] NZHC 1546",
+        "court": "NZHC",
+        "year": 2012
+      },
+      {
+        "verbatim": "Police v Kohler [1993] 3 NZLR 129 (CA)",
+        "case_name": "Police v Kohler",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Ahuja v Police [2019] NZCA 643",
+        "case_name": "Ahuja v Police",
+        "neutral_citation": "[2019] NZCA 643",
+        "court": "NZCA",
+        "year": 2019
+      },
+      {
+        "verbatim": "McMillan v Police (1995) 2 HRNZ 445 (HC)",
+        "case_name": "McMillan v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528, (1992) 8 CRNZ 707 (CA)",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Ministry of Transport v Noort",
+        "case_name": "Ministry of Transport v Noort",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      },
+      {
+        "verbatim": "Rae v Police",
+        "case_name": "Rae v Police",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2000
+      }
+    ],
+    "precedent_application": "The Court applied Mallinson principles on the obligation to inform of right to counsel, finding Mr Tonga understood his rights. The Court distinguished Ahuja (where a named lawyer was not contacted) and applied Tallentire (where the defendant did not provide sufficient information to facilitate contact with lawyer of choice). The Court also applied Ahuja's holding that failure to facilitate alone would not warrant exclusion.",
+    "specific_reasoning": "The Court found the case closer to Tallentire than Ahuja because Mr Tonga did not advise Constable Poi of the identity of the Tongan lawyer he had in mind. The Court noted that in Ahuja, even the failure to facilitate would not have warranted exclusion if it had been the only breach, and any failure here could not be more serious than in Ahuja."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": true,
+        "reason": "No breach of NZBORA s 23(1)(b) rights found. Mr Tonga understood his rights and made an informed waiver. Police discharged obligation to facilitate. Even if there had been a breach, exclusion would be disproportionate to any marginal and unintended impropriety.",
+        "quote": "In those circumstances I agree with Judge Clark that Constable Poi had discharged his obligation to facilitate counsel for Mr Tonga."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved request for Tongan-speaking lawyer but defendant did not provide name of specific lawyer he had in mind. Defendant was intoxicated at time of detention which affected his credibility as witness but court found his English comprehension was adequate. Defendant indicated he wanted lawyer but then told officer 'don't worry about it' and repeatedly confirmed he did not wish to consult lawyer.",
+    "reasoning_summary": "The High Court dismissed the appeal, finding no breach of the right to counsel. The Court held that Mr Tonga understood his rights and made an informed waiver after initially indicating he wanted a lawyer. The police officer discharged his obligation to facilitate by providing the PDLA list and offering to contact lawyers, but Mr Tonga did not provide the name of his preferred Tongan-speaking lawyer and ultimately declined to speak with any lawyer. The Court distinguished cases where a specific lawyer was named but not contacted. Even if there had been a breach, the Court indicated exclusion would be disproportionate, citing the District Court's finding that any impropriety would have been marginal and unintended, and noting that Ahuja held that failure to facilitate alone would not warrant exclusion."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The s 30 analysis is limited because the Court found no impropriety. The only s 30(3) factor engaged was factor (b) nature of impropriety, and only hypothetically in the District Court's alternative finding. The proportionality determination reflects both the District Court's hypothetical finding and the High Court's endorsement at [33] citing Ahuja.",
+    "processed_date": "2026-07-30T16:42:50.373667",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.66,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[8].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[9].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:42:50.374143",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "six",
+          "start_position": 1191,
+          "end_position": 1194,
+          "parsed_value": 6.0,
+          "context": "Clark sentenced Mr Tonga to a fine of\n$900, and a >>>six<<<-month disqualification from driving. 4 On the cha"
+        },
+        {
+          "text": "one",
+          "start_position": 4818,
+          "end_position": 4821,
+          "parsed_value": 1.0,
+          "context": "ought that up and said to the defendant to choose >>>one<<< of the\nnames on the list he requested a Tongan-sp"
+        },
+        {
+          "text": "one",
+          "start_position": 4977,
+          "end_position": 4980,
+          "parsed_value": 1.0,
+          "context": " if any of the lawyers speak Tongan but if he has >>>one<<< we can contact that one. The defendant\nsaid he di"
+        },
+        {
+          "text": "one",
+          "start_position": 5001,
+          "end_position": 5004,
+          "parsed_value": 1.0,
+          "context": "peak Tongan but if he has one we can contact that >>>one<<<. The defendant\nsaid he didn't have a lawyer and s"
+        },
+        {
+          "text": "one",
+          "start_position": 5078,
+          "end_position": 5081,
+          "parsed_value": 1.0,
+          "context": "didn't have a lawyer and so I asked him to choose >>>one<<< on the list if he wanted to continue\nto speak to "
+        },
+        {
+          "text": "one",
+          "start_position": 8731,
+          "end_position": 8734,
+          "parsed_value": 1.0,
+          "context": "gard to a number of matters to the extent that at >>>one<<< point, I felt it necessary to intervene to\nclarif"
+        },
+        {
+          "text": "three",
+          "start_position": 9555,
+          "end_position": 9560,
+          "parsed_value": 3.0,
+          "context": "e PDLA list and\nrecommending that Mr Tonga select >>>three<<< lawyers to contact. 20 Her Honour relied\nupon Ash"
+        },
+        {
+          "text": "two",
+          "start_position": 13287,
+          "end_position": 13290,
+          "parsed_value": 2.0,
+          "context": "and to\nbe informed of that right.”\n[24]\nThere are >>>two<<< key limbs to this right, imposing two correlating"
+        },
+        {
+          "text": "two",
+          "start_position": 13325,
+          "end_position": 13328,
+          "parsed_value": 2.0,
+          "context": "]\nThere are two key limbs to this right, imposing >>>two<<< correlating obligations on Police:\n“(a)\nTo inform"
+        },
+        {
+          "text": "three",
+          "start_position": 20817,
+          "end_position": 20822,
+          "parsed_value": 3.0,
+          "context": "ort Act 1998, s 56(1) and (3). Maximum penalty of >>>three<<< months' imprisonment or a fine not\nexceeding $4,5"
+        },
+        {
+          "text": "six",
+          "start_position": 20977,
+          "end_position": 20980,
+          "parsed_value": 6.0,
+          "context": "ed from holding or obtaining a driver\nlicence for >>>six<<< months or more.\n2\nLand Transport Act 1998, s 37(1"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

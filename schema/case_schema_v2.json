@@ -1,0 +1,713 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NZBORA s 30 case record, schema 2.0",
+  "description": "One record per reported judgment applying s 30 of the Evidence Act 2006. Extracted by large language model from the full text of the judgment. See schema/README.md.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "case_identification",
+    "s30_2a_impropriety_finding",
+    "s30_3_factors",
+    "outcome"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.0"
+    },
+    "case_identification": {
+      "type": "object",
+      "properties": {
+        "case_name": {
+          "type": "string"
+        },
+        "year": {
+          "type": "integer"
+        },
+        "citation": {
+          "type": "string",
+          "description": "Neutral citation where available; pre-2005 judgments carry the reported citation or court file number."
+        },
+        "court": {
+          "type": "string",
+          "enum": [
+            "NZDC",
+            "NZHC",
+            "NZCA",
+            "NZSC"
+          ]
+        },
+        "court_location": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Registry. Applicable to first-instance courts only; NZCA and NZSC are single national courts."
+        },
+        "judge_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "counsel_prosecution": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "counsel_defence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "charges_context": {
+      "type": "object",
+      "properties": {
+        "nature_of_charges": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "offence_categories": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "dishonesty",
+              "drugs",
+              "firearms",
+              "other",
+              "property",
+              "regulatory",
+              "sexual",
+              "traffic",
+              "violence"
+            ]
+          }
+        },
+        "prosecuting_authority": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "procedural_posture": {
+      "type": "object",
+      "properties": {
+        "is_appeal": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "appellant": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "both",
+            "defence",
+            "na",
+            "prosecution",
+            null
+          ]
+        },
+        "lower_court_ruling_on_admissibility": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "disposition_of_appeal": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "affirmed",
+            "allowed",
+            "dismissed",
+            "na",
+            "varied",
+            null
+          ]
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "evidence_details": {
+      "type": "object",
+      "properties": {
+        "type_of_evidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence_categories": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "biological_forensic",
+              "digital_electronic",
+              "documentary",
+              "drugs_physical",
+              "firearms",
+              "firearms_physical",
+              "forensic",
+              "identification",
+              "other",
+              "property",
+              "statement_confession",
+              "surveillance_video"
+            ]
+          }
+        },
+        "critical_to_prosecution_case": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "nzbora_analysis": {
+      "type": "object",
+      "properties": {
+        "rights_breached": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "provision": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "quote": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "nzbora_engaged": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "judge_characterization": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "s30_2a_impropriety_finding": {
+      "type": "object",
+      "description": "The threshold finding under s 30(2)(a).",
+      "properties": {
+        "improperly_obtained": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "no",
+            "not_determined",
+            "yes",
+            null
+          ]
+        },
+        "basis": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Which limb of s 30(5)."
+        },
+        "quote": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "extraction_confidence": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "s30_3_factors": {
+      "type": "object",
+      "description": "The eight factors listed in s 30(3). Engagement is recorded separately from direction; see schema/README.md.",
+      "properties": {
+        "a_right_importance": {
+          "type": "object",
+          "description": "s 30(3)(a) importance of the right and seriousness of the intrusion",
+          "properties": {
+            "engaged": {
+              "type": "boolean",
+              "description": "Did the court discuss this factor at all? Recorded independently of which way it pointed."
+            },
+            "direction": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "favours_admission",
+                "favours_exclusion",
+                "neutral",
+                null
+              ],
+              "description": "If engaged, which way the court said the factor pointed."
+            },
+            "quote": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Verbatim passage from the judgment supporting the direction. Mandatory where direction is non-null."
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "right_important": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "intrusion_seriousness": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "b_nature_of_impropriety": {
+          "type": "object",
+          "description": "s 30(3)(b) nature of the impropriety, in particular whether deliberate, reckless or done in bad faith",
+          "properties": {
+            "engaged": {
+              "type": "boolean",
+              "description": "Did the court discuss this factor at all? Recorded independently of which way it pointed."
+            },
+            "direction": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "favours_admission",
+                "favours_exclusion",
+                "neutral",
+                null
+              ],
+              "description": "If engaged, which way the court said the factor pointed."
+            },
+            "quote": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Verbatim passage from the judgment supporting the direction. Mandatory where direction is non-null."
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "characterisation": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "bad_faith",
+                "deliberate",
+                "deliberate|reckless",
+                "inadvertent",
+                "negligent",
+                "not deliberate, not bad faith",
+                "not deliberate, not reckless, not bad faith",
+                "not_characterised",
+                "reckless",
+                "technical",
+                null
+              ]
+            }
+          }
+        },
+        "c_nature_quality_of_evidence": {
+          "type": "object",
+          "description": "s 30(3)(c) nature and quality of the improperly obtained evidence",
+          "properties": {
+            "engaged": {
+              "type": "boolean",
+              "description": "Did the court discuss this factor at all? Recorded independently of which way it pointed."
+            },
+            "direction": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "favours_admission",
+                "favours_exclusion",
+                "neutral",
+                null
+              ],
+              "description": "If engaged, which way the court said the factor pointed."
+            },
+            "quote": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Verbatim passage from the judgment supporting the direction. Mandatory where direction is non-null."
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "d_seriousness_of_offence": {
+          "type": "object",
+          "description": "s 30(3)(d) seriousness of the offence with which the defendant is charged",
+          "properties": {
+            "engaged": {
+              "type": "boolean",
+              "description": "Did the court discuss this factor at all? Recorded independently of which way it pointed."
+            },
+            "direction": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "favours_admission",
+                "favours_exclusion",
+                "neutral",
+                null
+              ],
+              "description": "If engaged, which way the court said the factor pointed."
+            },
+            "quote": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Verbatim passage from the judgment supporting the direction. Mandatory where direction is non-null."
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "e_other_investigatory_techniques": {
+          "type": "object",
+          "description": "s 30(3)(e) whether other investigatory techniques not involving impropriety were known to be available",
+          "properties": {
+            "engaged": {
+              "type": "boolean",
+              "description": "Did the court discuss this factor at all? Recorded independently of which way it pointed."
+            },
+            "direction": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "favours_admission",
+                "favours_exclusion",
+                "neutral",
+                null
+              ],
+              "description": "If engaged, which way the court said the factor pointed."
+            },
+            "quote": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Verbatim passage from the judgment supporting the direction. Mandatory where direction is non-null."
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "f_alternative_remedies": {
+          "type": "object",
+          "description": "s 30(3)(f) whether alternative remedies can adequately provide redress",
+          "properties": {
+            "engaged": {
+              "type": "boolean",
+              "description": "Did the court discuss this factor at all? Recorded independently of which way it pointed."
+            },
+            "direction": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "favours_admission",
+                "favours_exclusion",
+                "neutral",
+                null
+              ],
+              "description": "If engaged, which way the court said the factor pointed."
+            },
+            "quote": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Verbatim passage from the judgment supporting the direction. Mandatory where direction is non-null."
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "remedy_identified": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "The specific alternative remedy named by the court, if any."
+            }
+          }
+        },
+        "g_avoid_physical_danger": {
+          "type": "object",
+          "description": "s 30(3)(g) whether the impropriety was necessary to avoid apprehended physical danger",
+          "properties": {
+            "engaged": {
+              "type": "boolean",
+              "description": "Did the court discuss this factor at all? Recorded independently of which way it pointed."
+            },
+            "direction": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "favours_admission",
+                "favours_exclusion",
+                "neutral",
+                null
+              ],
+              "description": "If engaged, which way the court said the factor pointed."
+            },
+            "quote": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Verbatim passage from the judgment supporting the direction. Mandatory where direction is non-null."
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "h_urgency": {
+          "type": "object",
+          "description": "s 30(3)(h) whether there was any urgency in obtaining the evidence",
+          "properties": {
+            "engaged": {
+              "type": "boolean",
+              "description": "Did the court discuss this factor at all? Recorded independently of which way it pointed."
+            },
+            "direction": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "favours_admission",
+                "favours_exclusion",
+                "neutral",
+                null
+              ],
+              "description": "If engaged, which way the court said the factor pointed."
+            },
+            "quote": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Verbatim passage from the judgment supporting the direction. Mandatory where direction is non-null."
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "s30_2b_balance": {
+      "type": "object",
+      "description": "The two limbs of the s 30(2)(b) balancing exercise. Not a s 30(3) factor.",
+      "properties": {
+        "weight_given_to_impropriety": {
+          "type": "object"
+        },
+        "effective_credible_justice": {
+          "type": "object",
+          "description": "Whether the court expressly invoked the need for an effective and credible system of justice. Records express invocation only; the balance is always in play as a matter of law."
+        },
+        "proportionality_determination": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "outcome": {
+      "type": "object",
+      "properties": {
+        "admissibility_rulings": {
+          "type": "array",
+          "description": "The unit of record. Appellate judgments frequently rule on several categories of evidence separately.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "evidence_category": {
+                "type": "string"
+              },
+              "admissible": {
+                "type": "boolean"
+              },
+              "reason": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "quote": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "case_level_disposition": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "all_admitted",
+            "all_excluded",
+            "mixed",
+            "not_determined",
+            null
+          ]
+        },
+        "proceeded_to_trial": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "precedent_analysis": {
+      "type": "object"
+    },
+    "additional_context": {
+      "type": "object"
+    },
+    "analysis_metadata": {
+      "type": "object",
+      "properties": {
+        "model_used": {
+          "type": "string"
+        },
+        "temperature": {
+          "type": "number"
+        },
+        "schema_version": {
+          "type": "string"
+        },
+        "processed_date": {
+          "type": "string"
+        },
+        "attempt_number": {
+          "type": "integer"
+        },
+        "stop_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "model_reported_confidence": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "The model's own stated confidence. Preserved; not used for sampling."
+        },
+        "completeness_score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Proportion of schema fields populated. A completeness measure, NOT an accuracy measure. Treats 'na' as unfilled."
+        }
+      }
+    },
+    "validation_metadata": {
+      "type": "object"
+    }
+  }
+}

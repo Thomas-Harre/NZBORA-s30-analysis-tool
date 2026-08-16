@@ -1,0 +1,971 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Tongia",
+    "year": 2020,
+    "citation": "[2020] NZHC 2382",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Edwards J",
+    "counsel_prosecution": "D G Johnstone and S T L Teppett for the Crown; Meredith Connell (Office of the Crown Solicitor), Auckland",
+    "counsel_defence": "L O Smith and P K Hamlin for the Defendant (together with J Wright, Speech-Language Therapist and Court-appointed Communication Assistant)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder and attempted murder arising from stabbings during a group fight",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "This is a s 10 involvement hearing under the Criminal Procedure (Mentally Impaired Persons) Act 2003, not a trial or appeal. The defendant was found unfit to stand trial."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Statements made by defendant to police and report from Dr Nuth regarding defendant's mental disabilities",
+    "evidence_categories": [
+      "statement_confession",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Potential breach of right to silence and right to consult lawyer - leading question asked before caution given",
+        "quote": "Joshua's first admission was made in response to a leading question, 'obviously you were involved in it, where is the knife?': Evidence Act 2006, s 30(6); and Chief Justice's Practice Note on Police Questioning 2007, cl 13. Moreover, that question was asked prior to Joshua being cautioned as to his rights under the New Zealand Bill of Rights Act 1990: Practice Note, cl 2."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court noted potential NZBORA issues in a footnote but did not make a formal finding of breach, as the defence did not pursue exclusion of the statements"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "not_determined",
+    "basis": "unclear",
+    "quote": "The defence did not contend that Joshua's admissions regarding the knife were improperly obtained and should be excluded under s 30 of the Evidence Act 2006. That may be because excluding this evidence would lead to the exculpatory evidence being excluded also. That would be more prejudicial to Joshua's case than if the evidence was admitted.",
+    "extraction_confidence": 0.85
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "The court noted potential NZBORA issues in a footnote but did not engage in s 30 analysis as the defence did not seek exclusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "No s 30 balancing exercise was undertaken as the defence did not seek exclusion of the statements"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Antoine [2001] 1 AC 340 (HL)",
+        "case_name": "R v Antoine",
+        "neutral_citation": null,
+        "court": "UKHL",
+        "year": 2001
+      },
+      {
+        "verbatim": "R v Te Moni [2009] NZCA 560",
+        "case_name": "R v Te Moni",
+        "neutral_citation": "[2009] NZCA 560",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Ardler [2004] ACTCA 4, (2004) 144 A Crim R 552",
+        "case_name": "R v Ardler",
+        "neutral_citation": "[2004] ACTCA 4",
+        "court": "other_jurisdiction",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Cumming HC Christchurch CRI-2001-009-835552, 17 July 2009",
+        "case_name": "R v Cumming",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Lyttleton HC Auckland CRI-2008-044-9466, 4 November 2009",
+        "case_name": "R v Lyttleton",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Wells [2015] EWCA Crim 2, [2015] 1 WLR 2797",
+        "case_name": "R v Wells",
+        "neutral_citation": "[2015] EWCA Crim 2",
+        "court": "other_jurisdiction",
+        "year": 2015
+      },
+      {
+        "verbatim": "Maangi v R [2017] NZCA 534",
+        "case_name": "Maangi v R",
+        "neutral_citation": "[2017] NZCA 534",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v McKay [2009] NZCA 378, [2010] 1 NZLR 441",
+        "case_name": "R v McKay",
+        "neutral_citation": "[2009] NZCA 378",
+        "court": "NZCA",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "The court extensively analysed the scope of s 10(2) involvement hearings, drawing on UK and Australian authorities regarding the treatment of self-defence in unfitness proceedings. The court adopted the objective approach from Antoine and Wells regarding assessment of self-defence.",
+    "specific_reasoning": "The court held that statements made by a defendant suffering mental disability should be excluded if the disability undermines reliability at the time of speaking (per Wells), but found Joshua's statements were coherent and rational despite his cognitive disabilities, making them admissible for weight rather than exclusion."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Statements to police by defendant",
+        "admissible": true,
+        "reason": "Defence did not seek exclusion; statements were coherent and rational; excluding them would also exclude exculpatory evidence prejudicial to defendant's case; reliability affected weight not admissibility",
+        "quote": "Although Joshua's cognitive disabilities existed at the time, and may have affected his comprehension of his rights, there is no evidence that his disability rendered his statements to police unreliable. His statements are coherent and rational and provide the only direct evidence of how Joshua was behaving on the night in question... The fact that the evidence was not given under oath and was not tested by way of cross-examination is relevant to weight. However, I consider the overall interests of justice require these statements to be taken into account when determining Joshua's involvement under s 10."
+      },
+      {
+        "evidence_category": "Dr Nuth's report on defendant's mental disabilities",
+        "admissible": false,
+        "reason": "Irrelevant to objective assessment of self-defence; would introduce mens rea element into involvement determination; no link between cognitive deficits and perception of events",
+        "quote": "I consider the report to be irrelevant. To take it into account would be to introduce a mens rea element back into the determination of involvement. That is a step too far in my view... In any event, it is far from clear just how Joshua's disability could be taken into account in assessing the circumstances from his point of view. Dr Nuth's report simply identifies the features of his disability, with the key findings relating to Joshua's cognitive deficits. There is no link between those deficits and how Joshua may have perceived events on the night of 7 December 2018."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a s 10 involvement hearing under the Criminal Procedure (Mentally Impaired Persons) Act 2003 rather than a criminal trial. The defendant was found permanently unfit to stand trial due to cognitive disabilities. The court extensively analysed whether self-defence should be considered in involvement hearings and what standard of proof applies. The court expressed concern that applying the civil standard of proof in involvement hearings for permanently unfit defendants may constitute unfair discrimination and recommended urgent legislative attention.",
+    "reasoning_summary": "The court admitted the defendant's statements to police despite potential NZBORA issues because: (1) the defence did not seek exclusion; (2) excluding inculpatory statements would also exclude exculpatory evidence; (3) the statements were coherent and rational; (4) reliability affected weight not admissibility; and (5) the interests of justice required consideration of the only direct evidence of the defendant's actions. The court excluded Dr Nuth's report as irrelevant to the objective assessment of self-defence required in involvement hearings. Ultimately, the court found the defendant was acting in self-defence and defence of another, dismissing both charges."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_2a_impropriety_finding.improperly_obtained",
+      "nzbora_analysis.rights_breached"
+    ],
+    "reviewer_notes": "This case does not involve a traditional s 30 Evidence Act analysis because the defence did not seek exclusion of the statements. The court noted potential NZBORA issues in footnote 36 but did not make formal findings. The admissibility discussion focused on relevance and the interests of justice in the context of a s 10 involvement hearing rather than s 30 balancing. The case is primarily about the scope of involvement hearings under the Criminal Procedure (Mentally Impaired Persons) Act 2003 and whether self-defence should be considered in that context.",
+    "processed_date": "2026-07-30T16:45:17.190317",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.53,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:45:17.191633",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1667,
+          "end_position": 1670,
+          "parsed_value": 2.0,
+          "context": "rder 1 and attempted murder. 2 Because there were >>>two<<< sets of siblings involved in the\nfight, I will re"
+        },
+        {
+          "text": "two",
+          "start_position": 3933,
+          "end_position": 3936,
+          "parsed_value": 2.0,
+          "context": "tabbings took place during an altercation between >>>two<<< groups. Rima and\nTaufa were part of one group, wh"
+        },
+        {
+          "text": "one",
+          "start_position": 3973,
+          "end_position": 3976,
+          "parsed_value": 1.0,
+          "context": "n between two groups. Rima and\nTaufa were part of >>>one<<< group, which I shall refer to as the Siu group. T"
+        },
+        {
+          "text": "four",
+          "start_position": 4036,
+          "end_position": 4040,
+          "parsed_value": 4.0,
+          "context": "ich I shall refer to as the Siu group. There were >>>four<<< others in that\ngroup namely: David Siu (Taufa's b"
+        },
+        {
+          "text": "two",
+          "start_position": 4858,
+          "end_position": 4861,
+          "parsed_value": 2.0,
+          "context": "(VW Golf). There was an altercation between these >>>two<<< men on\nthe one hand, and Joshua and Misi on the o"
+        },
+        {
+          "text": "one",
+          "start_position": 4873,
+          "end_position": 4876,
+          "parsed_value": 1.0,
+          "context": "e was an altercation between these two men on\nthe >>>one<<< hand, and Joshua and Misi on the other. I will re"
+        },
+        {
+          "text": "two",
+          "start_position": 5058,
+          "end_position": 5061,
+          "parsed_value": 2.0,
+          "context": "hort time later with the rest of the Siu group in >>>two<<< separate\nvehicles. The Crown says that Misi smash"
+        },
+        {
+          "text": "one",
+          "start_position": 5638,
+          "end_position": 5641,
+          "parsed_value": 1.0,
+          "context": "hat Joshua came out of his house holding at least >>>one<<<, but possibly two, large kitchen\nknives. He is al"
+        },
+        {
+          "text": "two",
+          "start_position": 5656,
+          "end_position": 5659,
+          "parsed_value": 2.0,
+          "context": "t of his house holding at least one, but possibly >>>two<<<, large kitchen\nknives. He is alleged to have stab"
+        },
+        {
+          "text": "three",
+          "start_position": 5963,
+          "end_position": 5968,
+          "parsed_value": 3.0,
+          "context": "i on the ground at the time.\nJoshua stabbed Taufa >>>three<<< times in the back, once in the head, and once mor"
+        },
+        {
+          "text": "three",
+          "start_position": 11205,
+          "end_position": 11210,
+          "parsed_value": 3.0,
+          "context": "tralian Capital Territory Court of Appeal set out >>>three<<< possible interpretations of the phrase in\nquestio"
+        },
+        {
+          "text": "one",
+          "start_position": 12870,
+          "end_position": 12873,
+          "parsed_value": 1.0,
+          "context": "and armed youths,\nstrikes out and lands a blow on >>>one<<< of them who unfortunately falls to the ground sus"
+        },
+        {
+          "text": "one",
+          "start_position": 13530,
+          "end_position": 13533,
+          "parsed_value": 1.0,
+          "context": "ter.”\n[26]\nThat case has some parallels with this >>>one<<< in the sense that self-defence is being alleged i"
+        },
+        {
+          "text": "three",
+          "start_position": 15487,
+          "end_position": 15492,
+          "parsed_value": 3.0,
+          "context": "tralia. The Judge concluded that the first of the >>>three<<< possible options\nfor interpreting s 9 was to be p"
+        },
+        {
+          "text": "three",
+          "start_position": 16616,
+          "end_position": 16621,
+          "parsed_value": 3.0,
+          "context": " Like Wylie\nJ, Jagose J favoured the first of the >>>three<<< possibilities outlined in Ardler, and concluded t"
+        },
+        {
+          "text": "one",
+          "start_position": 22208,
+          "end_position": 22211,
+          "parsed_value": 1.0,
+          "context": "hy that was the case. 29\n[41]\nThis difference was >>>one<<< of the reasons Wylie J reached a different view i"
+        },
+        {
+          "text": "one",
+          "start_position": 29587,
+          "end_position": 29590,
+          "parsed_value": 1.0,
+          "context": "ntention to kill. Culpable homicide is the act of >>>one<<<\nperson who kills another by an unlawful act. Atte"
+        },
+        {
+          "text": "three",
+          "start_position": 30040,
+          "end_position": 30045,
+          "parsed_value": 3.0,
+          "context": "o be, it is reasonable\nto use. This gives rise to >>>three<<< questions:\n(a)\nWhat were the circumstances as the"
+        },
+        {
+          "text": "one",
+          "start_position": 36627,
+          "end_position": 36630,
+          "parsed_value": 1.0,
+          "context": "fe?’\nHe said, ‘In the room.’\nI said, ‘Is that the >>>one<<< used in the fight?’\nHe said, ‘Yeah.’\nI said, ‘You"
+        },
+        {
+          "text": "one",
+          "start_position": 39367,
+          "end_position": 39370,
+          "parsed_value": 1.0,
+          "context": "nswered, ‘It's beside the bed.’\nI said, ‘It's the >>>one<<< by the tomato sauce.’\nAnd then Joshua looked in t"
+        },
+        {
+          "text": "three",
+          "start_position": 42574,
+          "end_position": 42579,
+          "parsed_value": 3.0,
+          "context": "hua's brother, Misi, was being beaten by at least >>>three<<<\npeople at one point in time. Although the direct "
+        },
+        {
+          "text": "one",
+          "start_position": 42590,
+          "end_position": 42593,
+          "parsed_value": 1.0,
+          "context": "isi, was being beaten by at least three\npeople at >>>one<<< point in time. Although the direct evidence of Ri"
+        },
+        {
+          "text": "one",
+          "start_position": 45215,
+          "end_position": 45218,
+          "parsed_value": 1.0,
+          "context": "he power to direct the Crown\nto call witnesses is >>>one<<< of those safeguards.\n\nR v Tongia, [2020] NZHC 238"
+        },
+        {
+          "text": "four",
+          "start_position": 46285,
+          "end_position": 46289,
+          "parsed_value": 4.0,
+          "context": "rinciples, I considered that the testimony of all >>>four<<< witnesses was necessary to allow\nthe narrative to"
+        },
+        {
+          "text": "two",
+          "start_position": 46874,
+          "end_position": 46877,
+          "parsed_value": 2.0,
+          "context": "grounds that he was not truthful in either of his >>>two<<< statements to\npolice about the extent of his invo"
+        },
+        {
+          "text": "three",
+          "start_position": 47878,
+          "end_position": 47883,
+          "parsed_value": 3.0,
+          "context": "directed the Crown to call him at trial.\n[81]\nThe >>>three<<< other witnesses fell into the Tongia camp. By the"
+        },
+        {
+          "text": "three",
+          "start_position": 48269,
+          "end_position": 48274,
+          "parsed_value": 3.0,
+          "context": "and declined the application in relation to these >>>three<<< witnesses.\nDid Joshua stab Rima and Taufa?\n[82]\nA"
+        },
+        {
+          "text": "one",
+          "start_position": 48784,
+          "end_position": 48787,
+          "parsed_value": 1.0,
+          "context": "h Rima\nand Taufa.\n[83]\nEssentially, this issue is >>>one<<< of identification. The defence signalled this as "
+        },
+        {
+          "text": "one",
+          "start_position": 49727,
+          "end_position": 49730,
+          "parsed_value": 1.0,
+          "context": "ctors in mind, I am satisfied that Joshua was the >>>one<<< who stabbed Taufa. At the time he\nwas stabbed, Ta"
+        },
+        {
+          "text": "two",
+          "start_position": 51006,
+          "end_position": 51009,
+          "parsed_value": 2.0,
+          "context": "uring the second altercation”. 52 There were only >>>two<<< males\nhome that night at 19 William Blofield. Mis"
+        },
+        {
+          "text": "one",
+          "start_position": 51065,
+          "end_position": 51068,
+          "parsed_value": 1.0,
+          "context": "\nhome that night at 19 William Blofield. Misi was >>>one<<< of them and he was being beaten\nby members of the"
+        },
+        {
+          "text": "one",
+          "start_position": 51158,
+          "end_position": 51161,
+          "parsed_value": 1.0,
+          "context": "ers of the Siu group at this time. The only other >>>one<<< was Joshua.\n(b)\nEmily described seeing Joshua in "
+        },
+        {
+          "text": "Two",
+          "start_position": 51292,
+          "end_position": 51295,
+          "parsed_value": 2.0,
+          "context": "he incident rifling\nthrough some plastic bags. 53 >>>Two<<< bloodstained stainless steel kitchen knives were "
+        },
+        {
+          "text": "One",
+          "start_position": 51399,
+          "end_position": 51402,
+          "parsed_value": 1.0,
+          "context": "d\nin Joshua's bedroom near some plastic bags.\n(c)\n>>>One<<< of the two knives located had both Taufa and Rima"
+        },
+        {
+          "text": "two",
+          "start_position": 51410,
+          "end_position": 51413,
+          "parsed_value": 2.0,
+          "context": "'s bedroom near some plastic bags.\n(c)\nOne of the >>>two<<< knives located had both Taufa and Rima's blood on"
+        },
+        {
+          "text": "One",
+          "start_position": 51579,
+          "end_position": 51582,
+          "parsed_value": 1.0,
+          "context": "d the knife to stab Taufa, also stabbed\nRima.\n(d)\n>>>One<<< of the shoes located in Joshua's bedroom had Rima"
+        },
+        {
+          "text": "three",
+          "start_position": 51959,
+          "end_position": 51964,
+          "parsed_value": 3.0,
+          "context": "the relevant circumstances?\n[88]\nThe first of the >>>three<<< enquiries for self-defence involves an assessment"
+        },
+        {
+          "text": "one",
+          "start_position": 52085,
+          "end_position": 52088,
+          "parsed_value": 1.0,
+          "context": "umstances. The\nassessment is usually a subjective >>>one<<<, but, for the purposes of determining involvement"
+        },
+        {
+          "text": "nine",
+          "start_position": 52408,
+          "end_position": 52412,
+          "parsed_value": 9.0,
+          "context": "in the driveway. Emily's 10-year old son, and\nthe >>>nine<<<-year old daughter of Kalina and Misi, were asleep"
+        },
+        {
+          "text": "one",
+          "start_position": 52466,
+          "end_position": 52469,
+          "parsed_value": 1.0,
+          "context": "r old daughter of Kalina and Misi, were asleep in >>>one<<< of the bedrooms. Kalina and Emily\n\nR v Tongia, [2"
+        },
+        {
+          "text": "three",
+          "start_position": 52912,
+          "end_position": 52917,
+          "parsed_value": 3.0,
+          "context": "lock Community Centre car park. Rima had supplied >>>three<<<\nboxes of 18 cans of Woodstock. 57 Simi described "
+        },
+        {
+          "text": "two",
+          "start_position": 54671,
+          "end_position": 54674,
+          "parsed_value": 2.0,
+          "context": "It is not surprising that Taufa would confuse the >>>two<<< incidents given the volume of alcohol drunk\nthat "
+        },
+        {
+          "text": "One",
+          "start_position": 55081,
+          "end_position": 55084,
+          "parsed_value": 1.0,
+          "context": "p in the fence. Misi told the men to fuck off. 65 >>>One<<< or both of the Siu brothers\nwere saying things li"
+        },
+        {
+          "text": "one",
+          "start_position": 55470,
+          "end_position": 55473,
+          "parsed_value": 1.0,
+          "context": "e context to the exchange. 67\n[95]\nMisi said that >>>one<<< of the Siu brothers got out of the car and came o"
+        },
+        {
+          "text": "four",
+          "start_position": 56120,
+          "end_position": 56124,
+          "parsed_value": 4.0,
+          "context": "ut of the car and approached the Tongia home. The >>>four<<< members of the Tongia\nhousehold moved from the en"
+        },
+        {
+          "text": "One",
+          "start_position": 56650,
+          "end_position": 56653,
+          "parsed_value": 1.0,
+          "context": " to leave, and Misi was telling them to fuck off. >>>One<<< of the Siu brothers yelled\nout “I know your famil"
+        },
+        {
+          "text": "four",
+          "start_position": 56784,
+          "end_position": 56788,
+          "parsed_value": 4.0,
+          "context": "nd “I'll blow your fucking head off”. 74\n[98]\nThe >>>four<<< males began fighting. Taufa was fighting Misi; Da"
+        },
+        {
+          "text": "one",
+          "start_position": 57434,
+          "end_position": 57437,
+          "parsed_value": 1.0,
+          "context": "\n[99]\nKalina described a tussle with the bat with >>>one<<< of the Siu brothers during this first incident. O"
+        },
+        {
+          "text": "two",
+          "start_position": 57617,
+          "end_position": 57620,
+          "parsed_value": 2.0,
+          "context": "not the first. I consider Kalina\nhas confused the >>>two<<< incidents. On balance, it is more likely that Kal"
+        },
+        {
+          "text": "one",
+          "start_position": 58114,
+          "end_position": 58117,
+          "parsed_value": 1.0,
+          "context": "n her first statement to police, Kalina described >>>one<<< of the Siu brothers (a guy in a black\nt-shirt) as"
+        },
+        {
+          "text": "Two",
+          "start_position": 58884,
+          "end_position": 58887,
+          "parsed_value": 2.0,
+          "context": " this with Misi and Kalina in the interim. 82\n(d)\n>>>Two<<< screwdrivers were found in the VW Golf. A black a"
+        },
+        {
+          "text": "one",
+          "start_position": 59046,
+          "end_position": 59049,
+          "parsed_value": 1.0,
+          "context": " driver's position in the car. A yellow and black >>>one<<< was found\nin the driver's door pocket. 83\n[101]\nI"
+        },
+        {
+          "text": "one",
+          "start_position": 59153,
+          "end_position": 59156,
+          "parsed_value": 1.0,
+          "context": "sider it likely that a screwdriver was wielded by >>>one<<< of the Siu brothers in this altercation, but\nnot "
+        },
+        {
+          "text": "One",
+          "start_position": 61554,
+          "end_position": 61557,
+          "parsed_value": 1.0,
+          "context": "l of aggression was such that police were called. >>>One<<< of the Siu brothers\nwielded a screwdriver, but it"
+        },
+        {
+          "text": "one",
+          "start_position": 61789,
+          "end_position": 61792,
+          "parsed_value": 1.0,
+          "context": " over it at this stage. As the Siu brothers left, >>>one<<<\nyelled out that they were going to come back and "
+        },
+        {
+          "text": "six",
+          "start_position": 62319,
+          "end_position": 62322,
+          "parsed_value": 6.0,
+          "context": "ht. 89 They were drunk and hyped up. 90\n[109]\nAll >>>six<<< of the Siu group returned to William Blofield in "
+        },
+        {
+          "text": "two",
+          "start_position": 62372,
+          "end_position": 62375,
+          "parsed_value": 2.0,
+          "context": " of the Siu group returned to William Blofield in >>>two<<< cars. The Siu brothers were in David's green\nVW G"
+        },
+        {
+          "text": "four",
+          "start_position": 62647,
+          "end_position": 62651,
+          "parsed_value": 4.0,
+          "context": " in the front passenger seat.\n[110]\nThe remaining >>>four<<< men were in Dareece's car, a black Nissan Bluebir"
+        },
+        {
+          "text": "two",
+          "start_position": 63737,
+          "end_position": 63740,
+          "parsed_value": 2.0,
+          "context": ". 94 Although Misi said he then moved between the >>>two<<< parked\ncars, they were parked bumper to bumper an"
+        },
+        {
+          "text": "two",
+          "start_position": 64059,
+          "end_position": 64062,
+          "parsed_value": 2.0,
+          "context": "en followed.\n[114]\nThe Siu group got out of their >>>two<<< cars. The exact sequence of who got out when is d"
+        },
+        {
+          "text": "two",
+          "start_position": 64333,
+          "end_position": 64336,
+          "parsed_value": 2.0,
+          "context": "is broadly consistent with Emily's description of >>>two<<< men getting\nout of the first car, and then three "
+        },
+        {
+          "text": "three",
+          "start_position": 64380,
+          "end_position": 64385,
+          "parsed_value": 3.0,
+          "context": "of two men getting\nout of the first car, and then >>>three<<< or four getting out of the second car. 95\n[115]\nT"
+        },
+        {
+          "text": "four",
+          "start_position": 64389,
+          "end_position": 64393,
+          "parsed_value": 4.0,
+          "context": "n getting\nout of the first car, and then three or >>>four<<< getting out of the second car. 95\n[115]\nTangi too"
+        },
+        {
+          "text": "five",
+          "start_position": 64507,
+          "end_position": 64511,
+          "parsed_value": 5.0,
+          "context": "oad, as he did not want to be involved. That left >>>five<<< in the Siu group against\nMisi. I consider it like"
+        },
+        {
+          "text": "five",
+          "start_position": 65902,
+          "end_position": 65906,
+          "parsed_value": 5.0,
+          "context": ".\n[118]\nTherefore, Misi was being beaten by up to >>>five<<< of the Siu group at any one time. That is consist"
+        },
+        {
+          "text": "one",
+          "start_position": 65931,
+          "end_position": 65934,
+          "parsed_value": 1.0,
+          "context": "eing beaten by up to five of the Siu group at any >>>one<<< time. That is consistent with\nEmily's evidence wh"
+        },
+        {
+          "text": "four",
+          "start_position": 66039,
+          "end_position": 66043,
+          "parsed_value": 4.0,
+          "context": "cribed her brother being “pummelled” but at least >>>four<<< to five guys in the\nmiddle of the road. She remai"
+        },
+        {
+          "text": "five",
+          "start_position": 66047,
+          "end_position": 66051,
+          "parsed_value": 5.0,
+          "context": "er brother being “pummelled” but at least four to >>>five<<< guys in the\nmiddle of the road. She remained firm"
+        },
+        {
+          "text": "three",
+          "start_position": 66123,
+          "end_position": 66128,
+          "parsed_value": 3.0,
+          "context": " the road. She remained firm that it was at least >>>three<<< men when challenged. 103\n[119]\nIn terms of injuri"
+        },
+        {
+          "text": "one",
+          "start_position": 68109,
+          "end_position": 68112,
+          "parsed_value": 1.0,
+          "context": " out of the house by this time. She tried to pull >>>one<<< of the men off Misi. This was a\nguy with a black "
+        },
+        {
+          "text": "three",
+          "start_position": 69117,
+          "end_position": 69122,
+          "parsed_value": 3.0,
+          "context": "a then turned and stabbed Taufa once in the head, >>>three<<< times in the back, and\nthen once in the chest whe"
+        },
+        {
+          "text": "six",
+          "start_position": 71085,
+          "end_position": 71088,
+          "parsed_value": 6.0,
+          "context": "trands is contextual. Rima was part of a group of >>>six<<< men who had been drinking\nheavily that afternoon "
+        },
+        {
+          "text": "four",
+          "start_position": 71203,
+          "end_position": 71207,
+          "parsed_value": 4.0,
+          "context": "l in the group said they were drunk, and Rima was >>>four<<< times over\nthe driving limit. 118 The group had a"
+        },
+        {
+          "text": "two",
+          "start_position": 73665,
+          "end_position": 73668,
+          "parsed_value": 2.0,
+          "context": "as only a few steps (subsequently estimated to be >>>two<<< to four metres) away\nfrom where Rima lay on the d"
+        },
+        {
+          "text": "four",
+          "start_position": 73672,
+          "end_position": 73676,
+          "parsed_value": 4.0,
+          "context": " a few steps (subsequently estimated to be two to >>>four<<< metres) away\nfrom where Rima lay on the driveway "
+        },
+        {
+          "text": "three",
+          "start_position": 74294,
+          "end_position": 74299,
+          "parsed_value": 3.0,
+          "context": "e distance between where Misi was being beaten by >>>three<<< men, and\nwhere Rima lay on the driveway, to be be"
+        },
+        {
+          "text": "five",
+          "start_position": 74355,
+          "end_position": 74359,
+          "parsed_value": 5.0,
+          "context": "and\nwhere Rima lay on the driveway, to be between >>>five<<< and 10 steps. 128 This would also\nbe consistent w"
+        },
+        {
+          "text": "four",
+          "start_position": 75072,
+          "end_position": 75076,
+          "parsed_value": 4.0,
+          "context": "to contain Misi's DNA. Mr Gillespie said that the\n>>>four<<< samples labelled #35019, #35020, #35022, and #350"
+        },
+        {
+          "text": "two",
+          "start_position": 75411,
+          "end_position": 75414,
+          "parsed_value": 2.0,
+          "context": ".\n[136]\nThe pattern of these bloodstains suggests >>>two<<< things. First, it suggests that Misi did not rema"
+        },
+        {
+          "text": "one",
+          "start_position": 75776,
+          "end_position": 75779,
+          "parsed_value": 1.0,
+          "context": " evidence confirms that the fight did not stay in >>>one<<< place,\nbut moved up and over the road, towards 16"
+        },
+        {
+          "text": "One",
+          "start_position": 75862,
+          "end_position": 75865,
+          "parsed_value": 1.0,
+          "context": " road, towards 16 William Blofield Ave. 132\n[137]\n>>>One<<< of Misi's blood samples is of particular interest"
+        },
+        {
+          "text": "one",
+          "start_position": 76829,
+          "end_position": 76832,
+          "parsed_value": 1.0,
+          "context": "as stabbed. But it does suggest that, at least at >>>one<<< point in time, the beating\nwas close to where Rim"
+        },
+        {
+          "text": "two",
+          "start_position": 79158,
+          "end_position": 79161,
+          "parsed_value": 2.0,
+          "context": "e Siu group initially told police:\n(a)\nTaufa gave >>>two<<< statements to police after the incident. In the f"
+        },
+        {
+          "text": "two",
+          "start_position": 83108,
+          "end_position": 83111,
+          "parsed_value": 2.0,
+          "context": "th the\nknife after all the men had got out of the >>>two<<< cars. Emily said it was later than this. She says"
+        },
+        {
+          "text": "Two",
+          "start_position": 84423,
+          "end_position": 84426,
+          "parsed_value": 2.0,
+          "context": "number of knives Joshua was carrying at the time. >>>Two<<< knives were\ndiscovered in his bedroom, the blades"
+        },
+        {
+          "text": "one",
+          "start_position": 84843,
+          "end_position": 84846,
+          "parsed_value": 1.0,
+          "context": "nfirmed that DNA could have been transferred from >>>one<<< knife to the other,\nparticularly if the blood was"
+        },
+        {
+          "text": "one",
+          "start_position": 85012,
+          "end_position": 85015,
+          "parsed_value": 1.0,
+          "context": "e other\nevidence at trial is consistent with only >>>one<<< knife being used. The Siu witnesses only describe"
+        },
+        {
+          "text": "one",
+          "start_position": 85081,
+          "end_position": 85084,
+          "parsed_value": 1.0,
+          "context": "d. The Siu witnesses only described a man\nholding >>>one<<< knife. Dareece was close enough to identify that "
+        },
+        {
+          "text": "two",
+          "start_position": 85229,
+          "end_position": 85232,
+          "parsed_value": 2.0,
+          "context": "n Joshua's right hand. If Joshua had been holding >>>two<<< knives, then you would have expected Dareece\nto s"
+        },
+        {
+          "text": "one",
+          "start_position": 85579,
+          "end_position": 85582,
+          "parsed_value": 1.0,
+          "context": " a knife in both hands. But, Joshua only mentions >>>one<<< knife used in the stabbing, and he\npoints the pol"
+        },
+        {
+          "text": "one",
+          "start_position": 85830,
+          "end_position": 85833,
+          "parsed_value": 1.0,
+          "context": "ght of the evidence points to Joshua only holding\n>>>one<<< knife at the time he went out to the street, and "
+        },
+        {
+          "text": "two",
+          "start_position": 88049,
+          "end_position": 88052,
+          "parsed_value": 2.0,
+          "context": "nd in the dark”. That\nevidence is compared to the >>>two<<< stab wounds found on Rima's body. The non-fatal s"
+        },
+        {
+          "text": "one",
+          "start_position": 88883,
+          "end_position": 88886,
+          "parsed_value": 1.0,
+          "context": "cation of the wounds, in particular the\nnon-fatal >>>one<<<, adds weight to that inference. The nature and lo"
+        },
+        {
+          "text": "three",
+          "start_position": 89168,
+          "end_position": 89173,
+          "parsed_value": 3.0,
+          "context": "e when his brother was\nbeing attacked by at least >>>three<<< men, maybe more. Rima formed part of that group a"
+        },
+        {
+          "text": "one",
+          "start_position": 89712,
+          "end_position": 89715,
+          "parsed_value": 1.0,
+          "context": "nd kicking, Mr Tongia armed himself with at least >>>one<<< kitchen knife and\nwent out contemplating the pros"
+        },
+        {
+          "text": "one",
+          "start_position": 89843,
+          "end_position": 89846,
+          "parsed_value": 1.0,
+          "context": "ever had arrived at his home. Of\nitself, given no->>>one<<< had sought to call the Police in response to what"
+        },
+        {
+          "text": "three",
+          "start_position": 90688,
+          "end_position": 90693,
+          "parsed_value": 3.0,
+          "context": "ding the knife, Misi was being beaten by at least >>>three<<<, if not\nmore, men. Joshua was acting in response "
+        },
+        {
+          "text": "one",
+          "start_position": 91424,
+          "end_position": 91427,
+          "parsed_value": 1.0,
+          "context": "y multiple people while lying on the ground. Just\n>>>one<<< of those kicks or punches could have resulted in "
+        },
+        {
+          "text": "one",
+          "start_position": 91776,
+          "end_position": 91779,
+          "parsed_value": 1.0,
+          "context": "lternative. Using his fists or trying to pick off >>>one<<< man at a time was unlikely\nto stop the attack. Jo"
+        },
+        {
+          "text": "One",
+          "start_position": 94301,
+          "end_position": 94304,
+          "parsed_value": 1.0,
+          "context": " wounds to his back as feeling like “bee-stings”. >>>One<<< of these “bee-stings” was\nnot enough to stop Tauf"
+        },
+        {
+          "text": "four",
+          "start_position": 94394,
+          "end_position": 94398,
+          "parsed_value": 4.0,
+          "context": " stop Taufa beating Misi, as he had to be stabbed >>>four<<< times before he turned around. 159\nIn light of th"
+        },
+        {
+          "text": "six",
+          "start_position": 100832,
+          "end_position": 100835,
+          "parsed_value": 6.0,
+          "context": "HC 3278.\n39\nThe application originally related to >>>six<<< witnesses but was withdrawn in relation to two of"
+        },
+        {
+          "text": "two",
+          "start_position": 100879,
+          "end_position": 100882,
+          "parsed_value": 2.0,
+          "context": "to six witnesses but was withdrawn in relation to >>>two<<< of those witnesses.\n40\nMaangi v R [2017] NZCA 534"
+        },
+        {
+          "text": "four",
+          "start_position": 101787,
+          "end_position": 101791,
+          "parsed_value": 4.0,
+          "context": "inking Vodka Smirnoff and had drunk approximately >>>four<<< cans each by the time of\nthe first incident: see "
+        },
+        {
+          "text": "eight",
+          "start_position": 102674,
+          "end_position": 102679,
+          "parsed_value": 8.0,
+          "context": "ga]. Phone records establish that police received >>>eight<<< calls to the 111 number that\nevening from 11.08 p"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Singleton",
+    "year": 2012,
+    "citation": "DC Manukau CRI-2011-092-7307, 20 June 2012",
+    "court": "NZDC",
+    "court_location": "Manukau",
+    "judge_name": "Judge D J McNaughton",
+    "counsel_prosecution": "C Bradfield-Williams",
+    "counsel_defence": "Z Mohamed"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "First instance District Court admissibility ruling"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result showing 608 microgrammes of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay and to be informed of that right",
+        "quote": "Overall the circumstances amount to a breach of the defendant's right to effective legal advice."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breach of the defendant's right to effective legal advice due to lack of privacy and inability to consult counsel of choice"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Overall the circumstances amount to a breach of the defendant's right to effective legal advice. I am satisfied on the balance of probabilities that the evidence was improperly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "It is not enough for the Police to simply provide access to a telephone. The motorist must be able to exercise the right and real and practical way. Facilitation of the right includes facilitating the actual contact with the lawyer but also supplying a telephone in circumstances of reasonable privacy",
+      "note": "Court emphasized the importance of effective facilitation of the right to counsel"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "I am not prepared to find that Constable Karma was reckless or acting in bad faith",
+      "note": "Court found the breach was not deliberate, reckless or in bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I accept that the quality of the evidence sought to be excluded cannot be impeached and that the evidence is crucial to the prosecution.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The offence with which the defendant is charged is not particularly serious given the maximum penalty of three months imprisonment",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "I am not prepared to find that Constable Karma was reckless or acting in bad faith, nonetheless on the evidence before me the available facilities at Mangere Police Station are wholly inadequate for private communication with counsel and the only effective remedy is to exclude the evidence otherwise the Police will continue to pay lip service to effective facilitation of the rights.",
+      "note": "Court found no alternative remedy adequate"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "there are no issues regarding physical danger",
+      "note": "Factor noted as not applicable"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "there are no issues regarding... urgency",
+      "note": "Factor noted as not applicable"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Systemic inadequacy of police facilities for private communication with counsel",
+        "direction": "favours_exclusion",
+        "quote": "the available facilities at Mangere Police Station are wholly inadequate for private communication with counsel and the only effective remedy is to exclude the evidence otherwise the Police will continue to pay lip service to effective facilitation of the rights"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant weight given to the impropriety despite it not being deliberate, due to systemic inadequacy of facilities",
+      "quote": "It is then for the Court to determine whether or not exclusion of the evidence is proportionate to the impropriety by means of a balancing process that gives appropriate weight to the impropriety but also takes proper account for the need for an effective and credible system of justice."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Whilst some might see this decision as yet another drink driver escaping conviction on a technicality an effective and credible system of justice must ensure that defendant's rights mandated by the Bill of Rights and upheld by our superior Courts for decades are effectively facilitated.",
+      "note": "Court found that an effective and credible system of justice requires exclusion to ensure rights are effectively facilitated"
+    },
+    "note": "Court balanced the factors and concluded exclusion was proportionate despite the quality of evidence and its importance to prosecution"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Young v P HC Auckland, M1750/84",
+        "case_name": "Young v P",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1984
+      },
+      {
+        "verbatim": "Aylwin v P [2008] NZSC 113",
+        "case_name": "Aylwin v P",
+        "neutral_citation": "[2008] NZSC 113",
+        "court": "NZSC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Steel v Police (1994) 11 CRNZ 383 paragraph 58",
+        "case_name": "Steel v Police",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1994
+      }
+    ],
+    "precedent_application": "Steel v Police applied for the proposition that facilitation of the right to counsel includes supplying a telephone in circumstances of reasonable privacy. Young v P cited for the proposition that discrepancies in evidence can create reasonable doubt. Aylwin v P distinguished as not applicable to the present case.",
+    "specific_reasoning": "The court applied Steel v Police to establish the standard for effective facilitation of the right to counsel, requiring not just access to a telephone but reasonable privacy. The court found the prosecution failed to meet this standard."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": false,
+        "reason": "Evidence excluded as proportionate response to breach of right to effective legal advice due to inadequate facilities for private communication with counsel",
+        "quote": "the only effective remedy is to exclude the evidence otherwise the Police will continue to pay lip service to effective facilitation of the rights"
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved systemic inadequacy of police station facilities (telephone in public corridor without privacy) rather than individual officer misconduct. Court emphasized need for exclusion to ensure police provide adequate facilities for exercise of rights.",
+    "reasoning_summary": "Court found breach of right to effective legal advice where defendant was required to use telephone in public corridor of police station without privacy and was not permitted to contact counsel of choice. Despite finding officer not reckless or in bad faith, and acknowledging high quality of evidence and its importance to prosecution, court excluded evidence as proportionate response to ensure police provide adequate facilities for exercise of rights. Court emphasized that effective and credible system of justice requires effective facilitation of Bill of Rights protections."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with explicit findings on impropriety and balancing. Court engaged with multiple s 30(3) factors and provided detailed reasoning for exclusion. The systemic nature of the breach (inadequate facilities) was a key factor in the proportionality determination.",
+    "processed_date": "2026-07-30T12:59:13.182344",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.96,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[2].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Manukau CRI-2011-092-7307, 20 June 2012'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:59:13.183035",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 725,
+          "end_position": 728,
+          "parsed_value": 1.0,
+          "context": "HTON\nD J McNaughton Judge\n[1]\nThe defendant faces >>>one<<< charge of driving with excess breath alcohol. On "
+        },
+        {
+          "text": "two",
+          "start_position": 2023,
+          "end_position": 2026,
+          "parsed_value": 2.0,
+          "context": "ma described the EBA suite as a small room barely >>>two<<< metres by four metres. There is one\nevidential br"
+        },
+        {
+          "text": "four",
+          "start_position": 2037,
+          "end_position": 2041,
+          "parsed_value": 4.0,
+          "context": "he EBA suite as a small room barely two metres by >>>four<<< metres. There is one\nevidential breath testing de"
+        },
+        {
+          "text": "one",
+          "start_position": 2059,
+          "end_position": 2062,
+          "parsed_value": 1.0,
+          "context": "l room barely two metres by four metres. There is >>>one<<<\nevidential breath testing device in the room. He "
+        },
+        {
+          "text": "one",
+          "start_position": 2130,
+          "end_position": 2133,
+          "parsed_value": 1.0,
+          "context": " testing device in the room. He said there was no >>>one<<< in the room when he arrived at the\npolice station"
+        },
+        {
+          "text": "two",
+          "start_position": 4373,
+          "end_position": 4376,
+          "parsed_value": 2.0,
+          "context": "tial breath test. He said reading the advice took\n>>>two<<< to three minutes which commenced after the result"
+        },
+        {
+          "text": "three",
+          "start_position": 4380,
+          "end_position": 4385,
+          "parsed_value": 3.0,
+          "context": "eath test. He said reading the advice took\ntwo to >>>three<<< minutes which commenced after the result was advi"
+        },
+        {
+          "text": "two",
+          "start_position": 6354,
+          "end_position": 6357,
+          "parsed_value": 2.0,
+          "context": "12)\n2012 WL 3574726\n © Thomson Reuters.\n3\nin fact >>>two<<< EBA suites with two evidential breath testing dev"
+        },
+        {
+          "text": "two",
+          "start_position": 6374,
+          "end_position": 6377,
+          "parsed_value": 2.0,
+          "context": " © Thomson Reuters.\n3\nin fact two EBA suites with >>>two<<< evidential breath testing devices and one on each"
+        },
+        {
+          "text": "one",
+          "start_position": 6416,
+          "end_position": 6419,
+          "parsed_value": 1.0,
+          "context": "es with two evidential breath testing devices and >>>one<<< on each room. It was suggested\nthat the nurse had"
+        },
+        {
+          "text": "five",
+          "start_position": 6612,
+          "end_position": 6616,
+          "parsed_value": 5.0,
+          "context": "rm. Constable Karma said the nurse arrived within >>>five<<< minutes of the phone call. He said as\nfar as he k"
+        },
+        {
+          "text": "two",
+          "start_position": 8768,
+          "end_position": 8771,
+          "parsed_value": 2.0,
+          "context": "ne in the corridor with the constable who dialled >>>two<<< numbers without success.\nHe said he asked the con"
+        },
+        {
+          "text": "four",
+          "start_position": 9106,
+          "end_position": 9110,
+          "parsed_value": 4.0,
+          "context": "female who he spoke to and said the telephone was\n>>>four<<< or five to seven metres away from the interview r"
+        },
+        {
+          "text": "five",
+          "start_position": 9114,
+          "end_position": 9118,
+          "parsed_value": 5.0,
+          "context": "ho he spoke to and said the telephone was\nfour or >>>five<<< to seven metres away from the interview room in a"
+        },
+        {
+          "text": "seven",
+          "start_position": 9122,
+          "end_position": 9127,
+          "parsed_value": 7.0,
+          "context": "oke to and said the telephone was\nfour or five to >>>seven<<< metres away from the interview room in a corridor"
+        },
+        {
+          "text": "five",
+          "start_position": 9414,
+          "end_position": 9418,
+          "parsed_value": 5.0,
+          "context": "le and another officer were within proximity some\n>>>five<<< to 10 metres away.\n[16]\nUnder cross examination t"
+        },
+        {
+          "text": "four",
+          "start_position": 9621,
+          "end_position": 9625,
+          "parsed_value": 4.0,
+          "context": " Rugby clubrooms from 5.30pm. He said he consumed >>>four<<< to five\nstubbie bottles of beer. He said he left "
+        },
+        {
+          "text": "five",
+          "start_position": 9629,
+          "end_position": 9633,
+          "parsed_value": 5.0,
+          "context": "lubrooms from 5.30pm. He said he consumed four to >>>five<<<\nstubbie bottles of beer. He said he left the club"
+        },
+        {
+          "text": "four",
+          "start_position": 17433,
+          "end_position": 17437,
+          "parsed_value": 4.0,
+          "context": "hat there were\nother people within a proximity of >>>four<<< to seven metres. I accept also that Mr Singleton "
+        },
+        {
+          "text": "seven",
+          "start_position": 17441,
+          "end_position": 17446,
+          "parsed_value": 7.0,
+          "context": "e were\nother people within a proximity of four to >>>seven<<< metres. I accept also that Mr Singleton wished to"
+        },
+        {
+          "text": "three",
+          "start_position": 20463,
+          "end_position": 20468,
+          "parsed_value": 3.0,
+          "context": "particularly serious\ngiven the maximum penalty of >>>three<<< months imprisonment and there are no issues regar"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

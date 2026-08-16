@@ -1,0 +1,251 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Broad v Police",
+    "year": 2008,
+    "citation": "HC Auckland CRI-2008-404-189",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Keane J",
+    "counsel_prosecution": "A R Longdill; Crown Solicitor, Auckland",
+    "counsel_defence": "Z K Mohamed"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court conviction; single issue on adequacy of advice regarding right to counsel"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood alcohol analysis",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "the Judge was satisfied that the officer had not acted in breach of his duty under s 23(1)(b) of the New Zealand Bill of Rights Act 1990"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Judge found no breach of s 23(1)(b); the High Court affirmed that the appellant was adequately advised of his right to advice"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "it was clearly open to the Judge, … to conclude that Mr Gallichan was adequately advised of his right to advice, and that no breach of s 35(a)(c) of the Evidence Act 2006 rendered the analysis on which the charge was ultimately founded inadmissible",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach occurred, so did not assess importance or seriousness"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Even if there had been any omission, exclusion would have been wholly disproportionate",
+      "quote": "If, however, there could be any suggestion that the constable ought to have gone further despite Mr Gallichan's apparent lack of interest in taking advice, any omission on the constable's part ought not … to have rendered the blood test inadmissible. In terms of s 30(2)(b) that would have been wholly disproportionate."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court addressed proportionality hypothetically, stating that even if there had been a breach, exclusion would be disproportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "New Zealand Police v Gallichan (DC AK, CRN 0700-402-4242), 26 May 2008)",
+        "case_name": "New Zealand Police v Gallichan",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Tye [2008] 1 NZLR 214, CA",
+        "case_name": "R v Tye",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Gallichan v New Zealand Police (HC AK, CRI 2008-404-000184)",
+        "case_name": "Gallichan v New Zealand Police",
+        "neutral_citation": "HC AK, CRI 2008-404-000184",
+        "court": "NZHC",
+        "year": 2008
+      }
+    ],
+    "precedent_application": "The District Court Judge relied on the Gallichan District Court decision on indistinguishable facts. The High Court affirmed, applying its own decision in the Gallichan appeal issued concurrently with this judgment. The Court found R v Tye did not affect the Gallichan analysis.",
+    "specific_reasoning": "The Court applied the reasoning from its concurrent Gallichan decision that it was open to the Judge to conclude the appellant was adequately advised of his right to advice, that the advice was not abstractly expressed in a problematic way, and that the appellant's response could be taken at face value with no objective cause for concern."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood alcohol analysis",
+        "admissible": true,
+        "reason": "No breach of s 23(1)(b) NZBORA; appellant adequately advised of right to counsel",
+        "quote": "it was clearly open to the Judge, … to conclude that Mr Gallichan was adequately advised of his right to advice, and that no breach of s 35(a)(c) of the Evidence Act 2006 rendered the analysis on which the charge was ultimately founded inadmissible"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "The Court noted that the appellant elected not to give evidence, raising a question about whether he had raised an issue of impropriety on the basis of an evidential foundation as required by s 30(1)(a), though the Court did not need to resolve this issue. The Court found the appellant may have done enough by pointing to a concerning feature of the prosecution's own evidence.",
+    "reasoning_summary": "The High Court dismissed the appeal, affirming the District Court's finding that the appellant was adequately advised of his right to counsel under s 23(1)(b) NZBORA. The appellant was advised three times of his right to consult a lawyer without charge under the Police Detention Legal Assistance Scheme. Each time he indicated he understood and declined to exercise the right. The Court held it was open to the trial Judge to conclude the advice was adequate and that the appellant's responses could be taken at face value. The Court applied its concurrent decision in Gallichan v Police on indistinguishable facts. Even if there had been any omission, the Court stated exclusion would have been wholly disproportionate under s 30(2)(b)."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_2a_impropriety_finding.basis"
+    ],
+    "reviewer_notes": "The judgment primarily addresses whether a breach occurred rather than conducting a full s 30 analysis. The proportionality discussion is hypothetical (addressing what would happen 'if' there had been a breach). The reference to s 35(a)(c) of the Evidence Act 2006 in the quoted passage appears to be a citation error or typo, as s 30 is the relevant provision for admissibility of improperly obtained evidence.",
+    "processed_date": "2026-07-30T10:58:25.297574",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.61,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Auckland CRI-2008-404-189'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:58:25.298219",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 837,
+          "end_position": 840,
+          "parsed_value": 1.0,
+          "context": " immediate right without cost to take advice from\n>>>one<<< of panel of lawyers available for that purpose\nHe"
+        },
+        {
+          "text": "seven",
+          "start_position": 1727,
+          "end_position": 1732,
+          "parsed_value": 7.0,
+          "context": " of blood. He was fined $750 and disqualified for >>>seven<<< months. He takes a single issue\non this appeal.\n["
+        },
+        {
+          "text": "two",
+          "start_position": 2360,
+          "end_position": 2363,
+          "parsed_value": 2.0,
+          "context": "l advice but on this appeal pursues the second of >>>two<<<\npoints that did not find favour at the hearing. I"
+        },
+        {
+          "text": "one",
+          "start_position": 2637,
+          "end_position": 2640,
+          "parsed_value": 1.0,
+          "context": " immediate right without cost to take advice from >>>one<<< of a panel of lawyers available\nfor the purpose.\n"
+        },
+        {
+          "text": "three",
+          "start_position": 5640,
+          "end_position": 5645,
+          "parsed_value": 3.0,
+          "context": "onveyed to him, and like Mr Gallichan he was told >>>three<<< times. He was\ntold once the requirement to accomp"
+        },
+        {
+          "text": "two",
+          "start_position": 5870,
+          "end_position": 5873,
+          "parsed_value": 2.0,
+          "context": "esented with the\ndocumentation he demonstrated in >>>two<<< ways that he clearly understood what he was doing"
+        },
+        {
+          "text": "one",
+          "start_position": 6918,
+          "end_position": 6921,
+          "parsed_value": 1.0,
+          "context": "s I have set out\nin my decision, issued with this >>>one<<<, Gallichan v New Zealand Police (HC AK, CRI 2008-"
+        },
+        {
+          "text": "one",
+          "start_position": 7055,
+          "end_position": 7058,
+          "parsed_value": 1.0,
+          "context": "smissing that appeal, just as I must dismiss this >>>one<<<:\n“[37]\nOn the evidence, it was clearly open to th"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

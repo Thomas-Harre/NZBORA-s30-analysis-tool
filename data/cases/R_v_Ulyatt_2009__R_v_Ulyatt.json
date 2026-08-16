@@ -1,0 +1,353 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Ulyatt",
+    "year": 2009,
+    "citation": "CRI-2008-092-4546",
+    "court": "NZDC",
+    "court_location": "Manukau",
+    "judge_name": "Chief Judge RJ Johnson",
+    "counsel_prosecution": "C Merrick",
+    "counsel_defence": "R Weir for B Ulyatt; V Heather for K Voss"
+  },
+  "charges_context": {
+    "nature_of_charges": "Cultivation of cannabis, possession of cannabis for the purpose of supply, and possession of equipment capable of being used in or for the cultivation of cannabis",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application under s 344A Crimes Act 1961"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence from search warrant execution: cannabis plants (mature and immature), dried cannabis plant material, and cultivation equipment",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - alleged but not found",
+        "quote": "The search was not unreasonable and in breach of s 21."
+      },
+      {
+        "provision": "non-NZBORA",
+        "description": "Breach of ss 198(3) and 198(8) Summary Proceedings Act 1957",
+        "quote": "The Court finds that the evidence was obtained following a breach of s 198(3) and (8)."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found the search was unlawful due to breach of statutory provisions but was not unreasonable under s 21 NZBORA. The breach was technical in nature."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The Court finds that the evidence discovered during the search of 40B Robbies Road was improperly obtained. There was a breach of ss 198(3) and 198(8) of the Summary Proceedings Act by the Police because the warrant they presented as authorising the search did not in fact authorise the search. The breach was by persons to whom the New Zealand Bill of Rights Act applies.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "no",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "In this case there has been no breach of a right in the New Zealand Bill of Rights Act 1990. The search was reasonable but unlawful. There has been a breach of two statutory provisions (by the same conduct), which has been characterised by the Court as technical or minor. Having said that it is important that Police do take care to ensure they carry the correct warrant as it is evidence of their authority to search.",
+      "note": "Court found no NZBORA breach, only statutory breach characterised as technical/minor"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "The breach of s 198(3) cannot be described as deliberate, reckless or as being done in bad faith. On the contrary it was the result of sloppiness on the part of the officers executing the warrant. The Police did not have knowledge of the impropriety when they undertook the search.",
+      "note": "Court described it as sloppiness, not deliberate, reckless or bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "A significant amount of real evidence was obtained. It is cogent evidence of the commission of the crimes the defendant is charged with. The evidence in question forms the basis for the Crown case.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offences here carry penalties of 8, 7 and 5 years imprisonment. The facts seem to indicate offending in the region of category 2 in R v Terewi [1999] 3 NZLR 62, suggesting a starting point of around 2 — 4 years (subject to anything else arising at trial).",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Other investigatory techniques. Not applicable.",
+      "note": "Court stated not applicable"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": null,
+      "quote": "Alternative remedies to exclusion of evidence? No other remedies are available for the breaches of ss 198(3) and (8).",
+      "note": "Court found no alternative remedies available"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Impropriety necessary to avoid harm to any persons. Not applicable.",
+      "note": "Court stated not applicable"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no urgency which required the police to conduct an unlawful search. Having said that the Police did not know at the time that the search was unlawful, so this matter carries little weight.",
+      "note": "Court found no urgency but noted police were unaware of unlawfulness"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Inevitability of discovery - police had lawfully obtained a warrant for the correct address and would have collected it had they realised the mistake",
+        "direction": "favours_admission",
+        "quote": "While it is important that the Police only conduct searches which are authorised by a warrant, the peculiar facts of this case mean that although the warrant presented did not authorise the search, the police had in fact obtained a warrant which did. It is inevitable that had police realised the mistake, they would have collected the correct warrant and the evidence would have been found. The search was conducted on powers that were lawfully available to the Police. In that sense, discovery of the evidence was inevitable."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "minor",
+      "quote": "The impropriety was in all the circumstances minor, and exclusion of the evidence would be disproportionate to that level of impropriety."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court explicitly found exclusion would be disproportionate to the minor impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Kissling [2009] 1 NZLR 641 (CA)",
+        "case_name": "R v Kissling",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v T [2008] NZCA 99",
+        "case_name": "R v T",
+        "neutral_citation": "[2008] NZCA 99",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Thompson [2001] 1 NZLR 129 (CA)",
+        "case_name": "R v Thompson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "R v Groves (CA 210/03, 23 September 2003, Blanchard J, Goddard J, William Young J)",
+        "case_name": "R v Groves",
+        "neutral_citation": "CA 210/03",
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "R v Condren (CA 233/96, 10 September 1996, Henry J, Tompkins J, Anderson J)",
+        "case_name": "R v Condren",
+        "neutral_citation": "CA 233/96",
+        "court": "NZCA",
+        "year": 1996
+      },
+      {
+        "verbatim": "R v Kappely [2001] 1 ZNLR 7 (CA)",
+        "case_name": "R v Kappely",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "R v Barnes (HC Whangarei, T 68/93, 23 February 1994, Tompkins J)",
+        "case_name": "R v Barnes",
+        "neutral_citation": "T 68/93",
+        "court": "NZHC",
+        "year": 1994
+      },
+      {
+        "verbatim": "Auckland Medical Aid Trust v Taylor [1975] 1 NZLR 728",
+        "case_name": "Auckland Medical Aid Trust v Taylor",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1975
+      },
+      {
+        "verbatim": "R v Terewi [1999] 3 NZLR 62",
+        "case_name": "R v Terewi",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1999
+      }
+    ],
+    "precedent_application": "The court applied Williams and Kissling on warrant sufficiency, distinguishing this case from Kappely where police knowingly used a defective warrant. The court followed Barnes, finding that where police had a valid warrant but presented the wrong one unknowingly, the search was unlawful but not unreasonable. The court relied on Williams for the proposition that technical breaches may not render a search unreasonable.",
+    "specific_reasoning": "The court distinguished Kappely on the basis that in that case police knew the warrant was defective but proceeded anyway, whereas here police were unaware they had the wrong warrant. The court applied Barnes directly, finding that where the application contained sufficient information, the correct warrant existed, and officers were unaware of the defect, the search though unlawful was not unreasonable. The court characterised the breach as 'technical' within the Williams exception to the general rule that unlawful searches are unreasonable."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from search of 40B Robbies Road",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to the minor, technical impropriety",
+        "quote": "The impropriety was in all the circumstances minor, and exclusion of the evidence would be disproportionate to that level of impropriety. The evidence from the search of 40B Robbies Road will be admitted."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Unusual factual scenario where police had obtained a valid warrant for the correct address but mistakenly took and presented a warrant for a different property. The court emphasised the inevitability of discovery given that police had lawful authority and would have simply collected the correct warrant had they realised the error.",
+    "reasoning_summary": "The court found the evidence improperly obtained due to breach of ss 198(3) and 198(8) Summary Proceedings Act - the warrant presented did not authorise the search of the premises actually searched. However, the court characterised this as a technical breach because: (1) police had in fact obtained a valid warrant for the correct address; (2) the application contained sufficient information; (3) police were unaware of the error; and (4) discovery was inevitable. The search was unlawful but not unreasonable under s 21 NZBORA. Applying the s 30 balancing test, the court found the impropriety minor and exclusion disproportionate, particularly given the cogent nature of the evidence, seriousness of the offending, and inevitability of discovery."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment with explicit findings on all key issues. The court systematically addressed each s 30(3) factor. The distinction between unlawfulness and unreasonableness is carefully explained. High confidence in extraction accuracy.",
+    "processed_date": "2026-07-30T11:32:28.900924",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.96,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[8].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[9].court: 'unknown'",
+      "Citation format may be incorrect: 'CRI-2008-092-4546'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:32:28.901585",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1392,
+          "end_position": 1395,
+          "parsed_value": 2.0,
+          "context": "arch warrant ruled admissible\nat the trial of the >>>two<<< defendants.\n[2]\nCounsel for Ulyatt, Mr Weir, chal"
+        },
+        {
+          "text": "two",
+          "start_position": 3492,
+          "end_position": 3495,
+          "parsed_value": 2.0,
+          "context": " granted on the 25 th of March 2008. Warrants for >>>two<<< other properties linked to Ulyatt\nwere also grant"
+        },
+        {
+          "text": "one",
+          "start_position": 4320,
+          "end_position": 4323,
+          "parsed_value": 1.0,
+          "context": "y of the same warrant shown to\nthe defendant, was >>>one<<< of the other warrants authorising the search of a"
+        },
+        {
+          "text": "one",
+          "start_position": 5156,
+          "end_position": 5159,
+          "parsed_value": 1.0,
+          "context": "t, discovering other cannabis growing material at >>>one<<< of those addresses. Ulyatt challenges the\nadmissi"
+        },
+        {
+          "text": "one",
+          "start_position": 16145,
+          "end_position": 16148,
+          "parsed_value": 1.0,
+          "context": "d the search of a different residence altogether, >>>one<<<\nfor 4 Setona Court, Flat Bush. The Police had obt"
+        },
+        {
+          "text": "three",
+          "start_position": 16204,
+          "end_position": 16209,
+          "parsed_value": 3.0,
+          "context": " Setona Court, Flat Bush. The Police had obtained >>>three<<< warrants and it appears there was a mix\nup leadin"
+        },
+        {
+          "text": "one",
+          "start_position": 17310,
+          "end_position": 17313,
+          "parsed_value": 1.0,
+          "context": "thorise any constable at any time or times within >>>one<<< month from the date thereof\nto enter and search t"
+        },
+        {
+          "text": "one",
+          "start_position": 20029,
+          "end_position": 20032,
+          "parsed_value": 1.0,
+          "context": "d in breach of s 198(8):\n“It is the duty of every >>>one<<< executing any search warrant to have it with him "
+        },
+        {
+          "text": "two",
+          "start_position": 21221,
+          "end_position": 21224,
+          "parsed_value": 2.0,
+          "context": "took a warrant for a different address with them, >>>two<<< cases are instructive.\n[38]\nIn R v Kappely [2001]"
+        },
+        {
+          "text": "one",
+          "start_position": 21995,
+          "end_position": 21998,
+          "parsed_value": 1.0,
+          "context": "ut proceeded regardless) and it\nwas practical for >>>one<<< officer to correct the address of the warrant whi"
+        },
+        {
+          "text": "one",
+          "start_position": 23981,
+          "end_position": 23984,
+          "parsed_value": 1.0,
+          "context": "erly described as “technical”, bringing it within >>>one<<< of the\nexceptions identified by Williams to the g"
+        },
+        {
+          "text": "one",
+          "start_position": 24561,
+          "end_position": 24564,
+          "parsed_value": 1.0,
+          "context": "hey searched, but they simply presented the wrong >>>one<<<.\n[43]\nThis is not the type of case described in t"
+        },
+        {
+          "text": "one",
+          "start_position": 25016,
+          "end_position": 25019,
+          "parsed_value": 1.0,
+          "context": "to search Robbies Road but somehow took the wrong >>>one<<< with them.\n[45]\nThis is not a case where the Poli"
+        },
+        {
+          "text": "two",
+          "start_position": 26728,
+          "end_position": 26731,
+          "parsed_value": 2.0,
+          "context": "asonable but unlawful. There has been a breach of >>>two<<< statutory provisions\n(by the same conduct), which"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

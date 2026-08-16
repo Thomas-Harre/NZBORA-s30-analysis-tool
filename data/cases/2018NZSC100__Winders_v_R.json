@@ -1,0 +1,234 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Winders v R",
+    "year": 2018,
+    "citation": "[2018] NZSC 100",
+    "court": "NZSC",
+    "court_location": null,
+    "judge_name": "William Young J, Glazebrook J, O'Regan J",
+    "counsel_prosecution": "A Markham; Crown Law Office, Wellington",
+    "counsel_defence": "J P Temm"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for leave to appeal to Supreme Court from Court of Appeal decision upholding conviction and sentence. Both High Court and Court of Appeal had ruled evidence admissible despite NZBORA breach."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Statements made by applicant during police interview about his movements on the day of the murder, which Crown relied on to show he had lied",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "unclear"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 22",
+        "description": "Arrest and subsequent detention for reckless driving when sole reason for arrest was to question applicant about alleged murder",
+        "quote": "Toogood J found that the sole reason for the arrest was to question the applicant about the alleged murder, and that his arrest and subsequent detention were in breach of s 22 of the Bill of Rights Act."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breach of s 22 NZBORA - improper arrest and detention"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Toogood J found that the sole reason for the arrest was to question the applicant about the alleged murder, and that his arrest and subsequent detention were in breach of s 22 of the Bill of Rights Act.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Supreme Court judgment does not discuss this factor; it was a leave application focused on whether lower courts erred"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Supreme Court judgment does not discuss characterisation of impropriety"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": "reduction in sentence (or minimum period of imprisonment)",
+      "quote": "The applicant argued in the High Court that there should be a reduction in sentence (or, more correctly, in the minimum period of imprisonment) as a remedy for the breach of rights described earlier. Toogood J ruled that the applicant's case was not an appropriate one for the Court to recognise a breach of rights by a reduction in sentence.",
+      "note": "Court discussed alternative remedy of sentence reduction but found it inappropriate in this case given s 104 Sentencing Act requirements. Court noted this issue was worthy of consideration in an appropriate case but this was not such a case."
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Causative link between improper police conduct and making of statements",
+        "direction": "favours_admission",
+        "quote": "Toogood J found there was no causative link between the improper police conduct and the making of the statements by the applicant. In the absence of such a causative link, he found the evidence was admissible."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Supreme Court judgment focused on whether leave should be granted. The s 30 balancing was conducted by High Court and upheld by Court of Appeal. Supreme Court noted: 'He also found that, even if he were wrong on that point, the evidence would be admissible under the balancing process set out in s 30 of the Evidence Act 2006. Those findings were upheld by the Court of Appeal in the pre-trial appeal and the Court of Appeal declined to revisit that finding when considering the applicant's conviction appeal.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Beckham v R [2015] NZSC 98, [2016] 1 NZLR 505",
+        "case_name": "Beckham v R",
+        "neutral_citation": "[2015] NZSC 98",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Williams [2009] NZSC 41, [2009] 2 NZLR 750",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2009] NZSC 41",
+        "court": "NZSC",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "Court relied on R v Chetty for the proposition that the causative link issue had been addressed by the Supreme Court in 2016, so no point of public importance arose. Court relied on Beckham v R and R v Williams for the proposition that sentence reduction can be a remedy for NZBORA breach in appropriate cases, but declined to make general pronouncement and found this was not an appropriate case given s 104 Sentencing Act requirements.",
+    "specific_reasoning": "The Supreme Court noted that even if a causative link were established, the applicant would need to establish that the concurrent findings of the Courts below that the evidence was admissible under the s 30 balancing test were wrong. The Court saw insufficient prospects of success on the s 30 issue to justify grant of leave, characterizing the issues as essentially factual with no appearance of miscarriage."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Statements made during police interview about movements on day of murder",
+        "admissible": true,
+        "reason": "No causative link between improper police conduct and making of statements; and even if causative link existed, evidence admissible under s 30 balancing test",
+        "quote": "Toogood J found there was no causative link between the improper police conduct and the making of the statements by the applicant. In the absence of such a causative link, he found the evidence was admissible. He also found that, even if he were wrong on that point, the evidence would be admissible under the balancing process set out in s 30 of the Evidence Act 2006. Those findings were upheld by the Court of Appeal in the pre-trial appeal and the Court of Appeal declined to revisit that finding when considering the applicant's conviction appeal."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This was a leave application to the Supreme Court, not a substantive appeal. The s 30 analysis had been conducted by the High Court and upheld by the Court of Appeal. The Supreme Court's role was to determine whether there was sufficient basis to grant leave to appeal. The Court found no point of public importance arose and no appearance of miscarriage, characterizing the issues as essentially factual. The case also involved consideration of whether sentence reduction could be an alternative remedy for NZBORA breach in the context of mandatory minimum sentences under s 104 Sentencing Act.",
+    "reasoning_summary": "Supreme Court dismissed leave application on four grounds. On the s 30 issue, the Court found: (1) no point of public importance arose regarding causative link as this had been addressed in R v Chetty; (2) even if causative link established, insufficient prospects of success on s 30 balancing test to justify leave; (3) issues essentially factual with no appearance of miscarriage. On alternative remedy issue, Court acknowledged sentence reduction as remedy for NZBORA breach may be worthy of consideration in appropriate case, but this was not such a case given s 104 Sentencing Act requirements for murder involving calculated planning."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_3_factors.f_alternative_remedies.direction"
+    ],
+    "reviewer_notes": "This is a Supreme Court leave application, not a substantive s 30 ruling. The actual s 30 balancing was done by High Court (Toogood J) and upheld by Court of Appeal. The Supreme Court judgment does not engage with most s 30(3) factors directly - it only discusses whether there was sufficient basis to grant leave to appeal the lower courts' findings. The discussion of alternative remedies (sentence reduction) is substantive but the Court ultimately found it inappropriate in this case, so I coded direction as 'neutral' rather than favours_admission or favours_exclusion. The causative link issue is coded under 'other_factors_relied_on' as it was central to the High Court's reasoning but is not a s 30(3) factor per se.",
+    "processed_date": "2026-07-30T16:06:07.736669",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.65,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:06:07.737903",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1417,
+          "end_position": 1420,
+          "parsed_value": 2.0,
+          "context": ") trial Judge’s handling of concerns expressed by >>>two<<<\njurors to a Court crier about their foreperson an"
+        },
+        {
+          "text": "four",
+          "start_position": 3941,
+          "end_position": 3945,
+          "parsed_value": 4.0,
+          "context": "l. 4\n[4]\nLeave to appeal is sought in relation to >>>four<<< issues.\n[5]\nThe first issue concerns evidence obt"
+        },
+        {
+          "text": "two",
+          "start_position": 7214,
+          "end_position": 7217,
+          "parsed_value": 2.0,
+          "context": "ourt Judge received a jury\ncommunication in which >>>two<<< jurors expressed concern about the manner in whic"
+        },
+        {
+          "text": "Two",
+          "start_position": 7648,
+          "end_position": 7651,
+          "parsed_value": 2.0,
+          "context": "J outlined his recollection of what had occurred. >>>Two<<< jurors had informally raised with the\nCourt Crier"
+        },
+        {
+          "text": "one",
+          "start_position": 10285,
+          "end_position": 10288,
+          "parsed_value": 1.0,
+          "context": " that the applicant's case was not an appropriate >>>one<<< for the Court to recognise a breach of rights\nby "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

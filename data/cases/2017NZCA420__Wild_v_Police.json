@@ -1,0 +1,270 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Wild v Police",
+    "year": 2017,
+    "citation": "[2017] NZCA 420",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Woolford J (French J, Williams J, Woolford J)",
+    "counsel_prosecution": "J E Mildenhall; Crown Law Office, Wellington",
+    "counsel_defence": "J M Hudson"
+  },
+  "charges_context": {
+    "nature_of_charges": "Unlawful possession of a sawn-off shotgun and unlawful possession of two shotgun cartridges",
+    "offence_categories": [
+      "firearms"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for leave to bring a second appeal declined. District Court admitted evidence, High Court affirmed, Court of Appeal declined leave to appeal."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Sawn-off shotgun found in boot of car and two shotgun cartridges found in jacket",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search",
+        "quote": "the impropriety was the breach of the right of Mr Wild to be secure against the unreasonable search of his property."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Potential breach of s 21 NZBORA (right to be secure against unreasonable search of property) if search was unlawful"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "not_determined",
+    "basis": "unclear",
+    "quote": "Assuming the search was unlawful, the impropriety was the breach of the right of Mr Wild to be secure against the unreasonable search of his property.",
+    "extraction_confidence": 0.9
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "Judge Hikaka was of the view the initial search of Mr Wild's car was a less serious intrusion of Mr Wild's privacy than had it been a search of his person.",
+      "note": "Court of Appeal endorsed District Court finding on this factor"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "the search of the vehicle was neither reckless nor done in bad faith.",
+      "note": "Court of Appeal endorsed District Court finding"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the evidence obtained was a sawn-off shotgun, which was designed for covert and illegal intent.",
+      "note": "Court of Appeal endorsed District Court finding"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "possession of such a weapon was a moderately serious offence.",
+      "note": "Court of Appeal also noted 'the seriousness of the offence of possession of a sawn-off shotgun'"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "there were no other investigatory techniques not involving a breach of rights known to be available.",
+      "note": "Court of Appeal endorsed District Court finding"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": null,
+      "quote": "there were no other remedies but to exclude the evidence of the sawn-off shotgun and the cartridges.",
+      "note": "Court of Appeal also noted 'the lack of remedies other than exclusion'"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "there was an aspect of avoiding apprehended physical danger to the police and others.",
+      "note": "Court of Appeal stated: 'Any such breach must be viewed against the fact Mr Kipa had been seen in the vehicle a day prior and was believed to be in possession of firearms, which he said he would use if stopped by the police. There was therefore an aspect of avoiding physical danger to the police and public.'"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "there was a degree of urgency in ensuring that the sawn-off shotgun was retained.",
+      "note": "Court of Appeal endorsed District Court finding"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court of Appeal concluded: 'we are satisfied exclusion of the evidence would be disproportionate to any impropriety.' District Court concluded: 'it would be disproportionate to exclude the evidence of finding the sawn-off shotgun and cartridges, even if he had found that it had been obtained improperly.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "McAllister v R [2014] NZCA 175, [2014] 2 NZLR 764",
+        "case_name": "McAllister v R",
+        "neutral_citation": "[2014] NZCA 175",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Zhang v Auckland Council [2016] NZCA 332 at [11]",
+        "case_name": "Zhang v Auckland Council",
+        "neutral_citation": "[2016] NZCA 332",
+        "court": "NZCA",
+        "year": 2016
+      }
+    ],
+    "precedent_application": "McAllister v R cited for the proposition that the test for leave to bring a second appeal under s 223(3) Criminal Procedure Act is a high one. Zhang v Auckland Council cited for the proposition that a second appeal of a pre-trial admissibility ruling is 'exceptional'.",
+    "specific_reasoning": "Court applied the high threshold for second appeals and concluded that the case involved factual application of well-established concepts rather than a matter of general or public importance, and that no miscarriage of justice would occur because the s 30 factors favoured admission even assuming the search was unlawful."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Sawn-off shotgun and shotgun cartridges",
+        "admissible": true,
+        "reason": "Even assuming search was unlawful, exclusion would be disproportionate to any impropriety given all s 30(3) factors favoured admission",
+        "quote": "we are satisfied exclusion of the evidence would be disproportionate to any impropriety."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This was an application for leave to bring a second appeal. The Court of Appeal did not definitively determine whether the search was lawful or unlawful, but proceeded on the assumption it was unlawful for purposes of the s 30 analysis. The case involved a high-risk situation where police believed a person with firearms who had threatened to shoot police was in the vehicle.",
+    "reasoning_summary": "The Court of Appeal declined leave to bring a second appeal because the case did not involve a matter of general or public importance (it was factual application of established principles) and no miscarriage of justice would occur because even assuming the search was unlawful, all s 30(3) factors favoured admission of the evidence. The court particularly emphasized the aspect of avoiding physical danger to police and public, the seriousness of the offence, and the lack of alternative remedies."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_2a_impropriety_finding.improperly_obtained"
+    ],
+    "reviewer_notes": "The Court of Appeal did not make a definitive finding on whether the evidence was improperly obtained. It assumed for purposes of analysis that the search was unlawful but concluded that even on that assumption, the evidence should be admitted. The s 30(3) factors are drawn from both the District Court decision (as endorsed by the High Court and Court of Appeal) and the Court of Appeal's own analysis at paragraph [20].",
+    "processed_date": "2026-07-30T15:11:11.312786",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.97,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:11:11.313492",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2629,
+          "end_position": 2632,
+          "parsed_value": 1.0,
+          "context": "lford J\nIntroduction\n[1]\nDavid William Wild faces >>>one<<< charge of unlawful possession of a sawn-off shotg"
+        },
+        {
+          "text": "one",
+          "start_position": 2689,
+          "end_position": 2692,
+          "parsed_value": 1.0,
+          "context": " of unlawful possession of a sawn-off shotgun and >>>one<<< charge of\nunlawful possession of two shotgun cart"
+        },
+        {
+          "text": "two",
+          "start_position": 2726,
+          "end_position": 2729,
+          "parsed_value": 2.0,
+          "context": " shotgun and one charge of\nunlawful possession of >>>two<<< shotgun cartridges. 1 His case has been set down "
+        },
+        {
+          "text": "two",
+          "start_position": 2785,
+          "end_position": 2788,
+          "parsed_value": 2.0,
+          "context": "un cartridges. 1 His case has been set down for a >>>two<<< hour defended\nhearing in the District Court at Ma"
+        },
+        {
+          "text": "two",
+          "start_position": 2981,
+          "end_position": 2984,
+          "parsed_value": 2.0,
+          "context": "s car when it was searched without a\nwarrant. The >>>two<<< shotgun cartridges were found in Mr Wild's jacket"
+        },
+        {
+          "text": "one",
+          "start_position": 4083,
+          "end_position": 4086,
+          "parsed_value": 1.0,
+          "context": "ur unless the appeal is heard. The test is a high >>>one<<<. 5\nThis Court has previously described a second a"
+        },
+        {
+          "text": "two",
+          "start_position": 4247,
+          "end_position": 4250,
+          "parsed_value": 2.0,
+          "context": "\nFacts\n[6]\nAt about 10.45 am on 11 November 2016, >>>two<<< police officers in a marked patrol vehicle observ"
+        },
+        {
+          "text": "One",
+          "start_position": 5353,
+          "end_position": 5356,
+          "parsed_value": 1.0,
+          "context": "lden Commodore and activated the flashing lights.\n>>>One<<< of the police officers armed himself with a rifle"
+        },
+        {
+          "text": "one",
+          "start_position": 5974,
+          "end_position": 5977,
+          "parsed_value": 1.0,
+          "context": "tain whether there was anyone hiding in the boot, >>>one<<<\nof the police officers found a sawn-off shotgun. "
+        },
+        {
+          "text": "Two",
+          "start_position": 6168,
+          "end_position": 6171,
+          "parsed_value": 2.0,
+          "context": "in accordance with normal post-arrest procedures. >>>Two<<< shotgun\ncartridges were found in Mr Wild's jacket"
+        },
+        {
+          "text": "one",
+          "start_position": 7230,
+          "end_position": 7233,
+          "parsed_value": 1.0,
+          "context": "ing in the boot. It was\ntherefore appropriate for >>>one<<< of the police officers to check if anyone was con"
+        },
+        {
+          "text": "two",
+          "start_position": 14382,
+          "end_position": 14385,
+          "parsed_value": 2.0,
+          "context": "riety.\n[21]\nWe also note that if convicted of the >>>two<<< offences following the defended hearing Mr Wild w"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

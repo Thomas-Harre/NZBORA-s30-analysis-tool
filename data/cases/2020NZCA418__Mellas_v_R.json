@@ -1,0 +1,275 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Mellas v R",
+    "year": 2020,
+    "citation": "[2020] NZCA 418",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Ellis J (Goddard J, Dunningham J)",
+    "counsel_prosecution": "M H Cooke; Crown Law Office, Wellington",
+    "counsel_defence": "K F Preston and V E Thursby"
+  },
+  "charges_context": {
+    "nature_of_charges": "Drug charges: possession of Class A drug (cocaine) for supply, possession of Class B drug (MDMA hydrochloride), possession of Class C drug (cannabis). Also family violence charges (separate proceeding).",
+    "offence_categories": [
+      "drugs",
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal only relates to drug charges (jury trial). Family violence charges (Judge-alone trial) subject to separate High Court jurisdiction but outcome likely influential."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical drugs found during warrantless search of vehicle: 2.7 grams cocaine, 2.4 grams MDMA hydrochloride, 9.4 grams cannabis",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unlawful search and seizure",
+        "quote": "The right to be free from unlawful search and seizure is an important right; one that is confirmed by s 21 of the New Zealand Bill of Rights Act 1990. That right was breached here."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court of Appeal found that the warrantless search was unlawful and breached s 21 NZBORA, as the police did not have reasonable grounds to believe the stolen phone was in the car."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "In our view, the prerequisites for a search under s 84 of the SSA were not met at the time it was carried out. So the search was unlawful, and the evidence was improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The right to be free from unlawful search and seizure is an important right; one that is confirmed by s 21 of the New Zealand Bill of Rights Act 1990. That right was breached here. But as the Judge noted, it has also long been recognised that privacy interests attaching to vehicles are less significant than those attached to private dwellings. We think this factor weighs in favour of exclusion, but not strongly.",
+      "note": "Court found the right important but intrusion less serious due to vehicle context; overall favours exclusion but not strongly."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "We agree with the Judge that it could not be suggested that the police acted in bad faith here. But we do consider that their conduct both before and after the search showed carelessness. There is no suggestion that the officers considered obtaining a warrant, despite the absence of any apparent urgency to conduct a search of the car. Moreover, Sergeant Rawlinson's evidence that he simply disbelieves whatever anyone tells him indicates a lack of discrimination. And we think that the significance of the failure to comply with s 133 of the SSA was perhaps understated by the Judge. That statutory requirement is in place for important reasons; it is significant that compliance can only be deferred or excused by a Judge. The police's disregard of it was cavalier. We consider these matters also weigh in favour of exclusion.",
+      "note": "Court characterized conduct as careless and cavalier, not bad faith or reckless, but still favouring exclusion."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence is important and cogent. Its exclusion would defeat the Crown's case. This factor favours admission.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "At a general level, the charge of possession of a Class A drug (cocaine) for supply is a serious offence. The offence carries a maximum sentence of life imprisonment... That said, however, we acknowledge that 2.7 grams is not a significant quantity, the other drugs located in Mr Mellas' car were in reasonably small quantities, and no other indicia of supply were found. So even accepting — as we must — that the presumption is in play, the scale of the presumed supply in this case must be regarded as sitting at the lowest end of the spectrum. Ultimately, we regard this as a fairly neutral factor.",
+      "note": "Court acknowledged general seriousness but found specific circumstances placed offending at lowest end of spectrum, making factor neutral."
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Mr Mellas had been arrested on the family violence charges so as noted above, s 23(1) of the Bail Act applied, and prevented his release on police bail for a further 24 hours. There was therefore no urgency to carry out any search. The car could have been locked and left with a view to obtaining a warrant, if grounds for doing so in fact existed (which we doubt). Moreover, inquiries could have been made at the address where, according to Mr Mellas, the phone had been left. Had those inquiries been made, the phone would have been found. These matters favour exclusion.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "As the Crown accepted, there are no alternative remedies to exclusion of the evidence that would provide effective redress to Mr Mellas. This factor favours exclusion.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no apprehended danger or urgency here.",
+      "note": "Court noted absence of danger; treated as neutral rather than favouring either direction."
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no apprehended danger or urgency here.",
+      "note": "Court noted absence of urgency; treated as neutral rather than favouring either direction."
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Availability of warrant process and failure to use it",
+        "direction": "favours_exclusion",
+        "quote": "As well, the circumstances of the search here engage with the wider and well-established principle that it is not reasonable to proceed with a warrantless search in circumstances where a warrant could have been sought. As we have said, Mr Mellas had given the police information about where the phone could be located. The car that Mr Mellas was stopped in was safely parked off the road. Mr Mellas had been arrested and would be in police custody for the next 24 hours. There was time to check whether the information Mr Mellas had provided was correct, before deciding whether a search of the car was justified. Had that step been taken, the phone would have been located and no search of the car would have taken place. We think this fortifies our conclusion that reasonable grounds were absent here."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "The Court found the District Court Judge overstated seriousness of offending and understated the nature of the impropriety",
+      "quote": "We consider the District Court Judge overstated the seriousness of the alleged offending and understated the nature of the impropriety. While we would not go so far as to say that recklessness was involved there were aspects of the police approach both before and after the search that were cavalier."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Warrantless searches involve a serious intrusion on rights; it is important that high standards are maintained. We consider that the need for an effective and credible system of justice justifies exclusion here."
+    },
+    "note": "Court emphasized importance of maintaining high standards for warrantless searches and found exclusion justified by need for effective and credible system of justice."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Swain v R [2014] NZCA 194 at [13]",
+        "case_name": "Swain v R",
+        "neutral_citation": "[2014] NZCA 194",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Speight v Police [2019] NZHC 1919",
+        "case_name": "Speight v Police",
+        "neutral_citation": "[2019] NZHC 1919",
+        "court": "NZHC",
+        "year": 2019
+      },
+      {
+        "verbatim": "Bielawski v Police [2014] NZHC 2653",
+        "case_name": "Bielawski v Police",
+        "neutral_citation": "[2014] NZHC 2653",
+        "court": "NZHC",
+        "year": 2014
+      },
+      {
+        "verbatim": "Le Gros v R [2016] NZCA 586",
+        "case_name": "Le Gros v R",
+        "neutral_citation": "[2016] NZCA 586",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350 (CA)",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305 at [201]",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Erasmus v R [2017] NZCA 222 at [72]",
+        "case_name": "Erasmus v R",
+        "neutral_citation": "[2017] NZCA 222",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Reti [2020] NZSC 16 at [85]—[86]",
+        "case_name": "R v Reti",
+        "neutral_citation": "[2020] NZSC 16",
+        "court": "NZSC",
+        "year": 2020
+      }
+    ],
+    "precedent_application": "Court applied Laugalis principle that it is not reasonable to proceed with warrantless search where warrant could have been sought. Court cited Hamed, Erasmus and Reti for proposition that nature and quality of evidence (important and cogent, exclusion would defeat Crown case) favours admission. Court distinguished Speight where warrantless search was upheld.",
+    "specific_reasoning": "Court distinguished Speight on basis that in that case police had immediate grounds (public report of theft, item pointed to in bush, disbelief of explanation), whereas here 36 hours had passed, Mr Mellas had given plausible explanation about phone location, and there was time to verify or obtain warrant."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Drugs found in warrantless search (cocaine, MDMA, cannabis)",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety under s 30 EA. Search unlawful as police lacked reasonable grounds to believe stolen phone was in car. Police conduct careless and cavalier, alternative investigatory techniques available, no alternative remedies, and need for effective and credible system of justice justifies exclusion.",
+        "quote": "We are of the view that, after balancing all the above factors, the evidence of the drugs should be excluded."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved two separate sets of charges (drugs and family violence) to be tried separately. Appeal only concerned drug charges due to jurisdictional limits. Court noted outcome would likely be influential on parallel admissibility issues in family violence proceeding. Search was ostensibly for stolen phone related to family violence charges but yielded drugs. Court engaged in detailed analysis of whether 'reasonable grounds to believe' threshold met, distinguishing from lower 'reasonable grounds to suspect' standard.",
+    "reasoning_summary": "Court of Appeal reversed District Court, finding warrantless search unlawful as police lacked reasonable grounds to believe stolen phone was in appellant's car 36 hours after alleged theft, where appellant had plausibly stated phone was at his residence, and police had 24 hours to verify or obtain warrant. Court found police conduct careless and cavalier, particularly failure to consider warrant and non-compliance with s 133 SSA notification requirements. While evidence was important and would defeat Crown case, and offence generally serious, Court found specific quantity at lowest end of spectrum making seriousness neutral. Balancing all factors, Court found exclusion proportionate, emphasizing need to maintain high standards for warrantless searches and that effective and credible system of justice justified exclusion."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very clear judgment with explicit analysis of each s 30(3) factor and clear statement of directions. Court's treatment of urgency and apprehended danger as 'neutral' based on their absence is notable - coded as engaged/neutral rather than not engaged, as court explicitly addressed these factors.",
+    "processed_date": "2026-07-30T16:33:47.734497",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:33:47.734954",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1707,
+          "end_position": 1710,
+          "parsed_value": 2.0,
+          "context": "ing family violence charges and drug charges. The >>>two<<< sets of charges are to\nbe heard separately. He is"
+        },
+        {
+          "text": "seven",
+          "start_position": 4951,
+          "end_position": 4956,
+          "parsed_value": 7.0,
+          "context": " of the SSA. That provision\nrequired them, within >>>seven<<< days, to provide to Mr Mellas both a written noti"
+        },
+        {
+          "text": "one",
+          "start_position": 14430,
+          "end_position": 14433,
+          "parsed_value": 1.0,
+          "context": "nlawful search and seizure is an important right; >>>one<<< that is confirmed by s\n21 of the New Zealand Bill"
+        },
+        {
+          "text": "ten",
+          "start_position": 16476,
+          "end_position": 16479,
+          "parsed_value": 10.0,
+          "context": "is not activated unless the quantity possessed is >>>ten<<< times as much (5 grams). 25\nHe suggested that the"
+        },
+        {
+          "text": "three",
+          "start_position": 20029,
+          "end_position": 20034,
+          "parsed_value": 3.0,
+          "context": "b): possession of Class B drug — maximum penalty: >>>three<<< months' imprisonment\nand/or $500 fine.\n3\nSection "
+        },
+        {
+          "text": "three",
+          "start_position": 20150,
+          "end_position": 20155,
+          "parsed_value": 3.0,
+          "context": "b): possession of Class C drug — maximum penalty: >>>three<<< months' imprisonment\nand/or $500 fine.\n4\nR v Mell"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Healy v R",
+    "year": 2012,
+    "citation": "[2012] NZCA 495",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Arnold J (delivering judgment of the Court, with Andrews J and Dobson J)",
+    "counsel_prosecution": "A M Toohey; Crown Law Office, Wellington",
+    "counsel_defence": "P H B Hall"
+  },
+  "charges_context": {
+    "nature_of_charges": "Arson",
+    "offence_categories": [
+      "property"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for leave to appeal dismissed; District Court ruling that security camera footage was admissible was not disturbed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Security camera footage from premises adjacent to Auto Repair Centre showing vehicle and two people",
+    "evidence_categories": [
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Privacy interests allegedly engaged by security camera footage",
+        "quote": "to the extent that the New Zealand Bill of Rights Act 1990 (NZBORA) protects privacy interests, such interests are unlikely to exist in relation to activities visible from a public place and, in any event, the images were captured by a private citizen, not the police or any other state agency, so it is doubtful that NZBORA applies"
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "Court found NZBORA unlikely to apply because (1) privacy interests unlikely to exist for activities visible from public place, and (2) images captured by private citizen not state agency"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Whether or not the Privacy Commissioner's Guidelines were complied with when the security camera was mounted by Micron Securities on the exterior of its premises cannot, in our view, determine the admissibility of any footage of events in public view in the present case. First, the Guidelines do not create legally enforceable rights. Second, to the extent that the New Zealand Bill of Rights Act 1990 (NZBORA) protects privacy interests, such interests are unlikely to exist in relation to activities visible from a public place and, in any event, the images were captured by a private citizen, not the police or any other state agency, so it is doubtful that NZBORA applies.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so s 30(3) factors not engaged"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so s 30(3) factors not engaged"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so s 30(3) factors not engaged"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so s 30(3) factors not engaged"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so s 30(3) factors not engaged"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "Court found no impropriety, so s 30(3) factors not engaged"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so s 30(3) factors not engaged"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so s 30(3) factors not engaged"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety so did not reach s 30(2)(b) balancing exercise"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Leonard [2007] NZCA 452, [2008] 2 NZLR 218",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Deo v R [2012] NZCA 484",
+        "case_name": "Deo v R",
+        "neutral_citation": "[2012] NZCA 484",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      }
+    ],
+    "precedent_application": "R v Leonard applied for factors relevant to granting leave to appeal prior to trial. Deo v R cited for distinction between resemblance evidence and visual identification evidence. Hamed v R cited for proposition that privacy interests unlikely to exist for activities visible from public place.",
+    "specific_reasoning": "Court distinguished security camera footage from identification evidence, treating it as circumstantial evidence analogous to resemblance evidence. Court relied on Hamed v R to conclude privacy interests unlikely engaged for activities in public view, and noted NZBORA inapplicable where images captured by private citizen rather than state agency."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Security camera footage from adjacent premises",
+        "admissible": true,
+        "reason": "Evidence not improperly obtained; no privacy interests engaged for activities visible from public place; footage captured by private citizen not state agency; footage circumstantial evidence not identification evidence; relevance and prejudice appropriately managed by jury directions",
+        "quote": "In the result, we are satisfied that the proposed appeal is without merit."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved security camera footage captured by a private security company (Micron Securities) rather than by police or state agency. The defence argued the footage was taken in breach of Privacy Commissioner's Guidelines. The Court held these Guidelines do not create legally enforceable rights and that NZBORA likely did not apply both because activities were visible from public place and because images were captured by private citizen. The Court also distinguished the footage from identification evidence, treating it as circumstantial evidence analogous to resemblance evidence.",
+    "reasoning_summary": "Court of Appeal dismissed application for leave to appeal District Court ruling admitting security camera footage. Court found no impropriety in obtaining evidence because: (1) Privacy Commissioner's Guidelines do not create legally enforceable rights; (2) privacy interests unlikely to exist for activities visible from public place; (3) images captured by private citizen not state agency so NZBORA likely inapplicable. Court rejected characterization of footage as identification evidence, treating it instead as circumstantial evidence analogous to resemblance evidence. Court held any prejudice could be addressed through appropriate jury directions. Application for leave dismissed as proposed appeal without merit."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a leave to appeal application rather than a full appeal, so the Court's analysis is focused on whether the proposed appeal has merit rather than conducting a full s 30 analysis. The Court found no impropriety so did not engage with s 30(2)(b) or s 30(3) factors. The case is notable for addressing privacy interests in footage captured by private security cameras of activities in public view.",
+    "processed_date": "2026-07-30T12:37:17.308027",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.61,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:37:17.308957",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 985,
+          "end_position": 988,
+          "parsed_value": 2.0,
+          "context": " building to ARC that showed vehicle stopping and >>>two<<< people walking in\ndirection of ARC's premises at "
+        },
+        {
+          "text": "six",
+          "start_position": 3588,
+          "end_position": 3591,
+          "parsed_value": 6.0,
+          "context": "or arson. 1 As their applications\nwere filed some >>>six<<< months out of time, they also seek an extension o"
+        },
+        {
+          "text": "two",
+          "start_position": 4769,
+          "end_position": 4772,
+          "parsed_value": 2.0,
+          "context": "g of the fire, he and Ms\nHealy left home in their >>>two<<<-tone (blue/silver) Nissan Mistral four wheel driv"
+        },
+        {
+          "text": "four",
+          "start_position": 4807,
+          "end_position": 4811,
+          "parsed_value": 4.0,
+          "context": "me in their two-tone (blue/silver) Nissan Mistral >>>four<<< wheel drive vehicle and went to the\nStock Exchang"
+        },
+        {
+          "text": "two",
+          "start_position": 6011,
+          "end_position": 6014,
+          "parsed_value": 2.0,
+          "context": "uto Repair Centre's premises. The footage shows a >>>two<<<-tone four wheel drive\nvehicle stop behind a dairy"
+        },
+        {
+          "text": "four",
+          "start_position": 6020,
+          "end_position": 6024,
+          "parsed_value": 4.0,
+          "context": "r Centre's premises. The footage shows a two-tone >>>four<<< wheel drive\nvehicle stop behind a dairy on the co"
+        },
+        {
+          "text": "Two",
+          "start_position": 6114,
+          "end_position": 6117,
+          "parsed_value": 2.0,
+          "context": " on the corner of Byron Street at about 10.45 pm. >>>Two<<< people\nemerge from the vehicle and walk in the di"
+        },
+        {
+          "text": "One",
+          "start_position": 9479,
+          "end_position": 9482,
+          "parsed_value": 1.0,
+          "context": "rial were set out by this Court\nin R v Leonard. 3 >>>One<<< of the factors that counts against the granting o"
+        },
+        {
+          "text": "two",
+          "start_position": 9955,
+          "end_position": 9958,
+          "parsed_value": 2.0,
+          "context": "in another format.\n[15]\nBefore us, Mr Hall raised >>>two<<< principal arguments in support of his contention "
+        },
+        {
+          "text": "two",
+          "start_position": 10599,
+          "end_position": 10602,
+          "parsed_value": 2.0,
+          "context": "istinct to allow a positive identification of the >>>two<<< people who exited and later returned to it. What "
+        },
+        {
+          "text": "two",
+          "start_position": 11090,
+          "end_position": 11093,
+          "parsed_value": 2.0,
+          "context": "e is a Nissan Mistral) and\nthe circumstances that >>>two<<< people exited the vehicle at around 10.45 pm, wen"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

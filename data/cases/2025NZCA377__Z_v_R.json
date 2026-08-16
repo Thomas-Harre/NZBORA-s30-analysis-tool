@@ -1,0 +1,378 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Z v R",
+    "year": 2025,
+    "citation": "[2025] NZCA 377",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Downs J (French P, Lang J, Downs J)",
+    "counsel_prosecution": "A J Ewing; Te Tari Ture o te Karauna | Crown Law Office, Wellington",
+    "counsel_defence": "A J D Bamford"
+  },
+  "charges_context": {
+    "nature_of_charges": "Historical sexual offending against three daughters and historical violence against family",
+    "offence_categories": [
+      "sexual",
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against conviction only (not violence convictions). Three grounds: (a) police interview inadmissible; (b) inadequate propensity directions; (c) Crown misuse of counterintuitive evidence."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Police interview containing statements about complainant C",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "no"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(a)",
+        "description": "Right to be informed of reasons for arrest or detention",
+        "quote": "Z was not arrested or detained in connection with the interview, so no issue arises under s 23(1)(a) of the New Zealand Bill of Rights Act 1990, or that Act more generally."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "No NZBORA issue arose as Z was not arrested or detained; analysis confined to s 30(5) Evidence Act (unfair obtaining)"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "We consider the interview would be admissible even if it were improperly obtained for some reason",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no NZBORA breach and no impropriety, so did not engage with this factor"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "technical",
+      "direction": "favours_admission",
+      "quote": "Any infringement by Detective Rolton was, therefore, minor. Moreover, we emphasise what is implicit to our earlier reasoning that the evidence was not improperly obtained: Detective Rolton's conduct was not causative of Z's apparent admissions in connection with C.",
+      "note": "Court found even if there had been impropriety, it would have been minor and not causative"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Z's statements in connection with C were offered spontaneously",
+      "note": "Statements were unsolicited and spontaneous"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "C's allegations were not the focus of the interview; (b) those allegations were appreciably less serious than W's",
+      "note": "Court noted allegations relating to C were less serious than primary allegations"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Causation - whether police conduct caused the statements",
+        "direction": "favours_admission",
+        "quote": "Detective Rolton's conduct was not causative of Z's apparent admissions in connection with C."
+      },
+      {
+        "description": "Defendant's understanding of jeopardy",
+        "direction": "favours_admission",
+        "quote": "Z offered those statements knowing W had complained to police about his sexual abuse of her. So, Z understood his jeopardy."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Minor",
+      "quote": "Any infringement by Detective Rolton was, therefore, minor."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety but stated even if there had been, exclusion would not be proportionate given minor nature and lack of causation"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Del Corro v R [2022] NZCA 546",
+        "case_name": "Del Corro v R",
+        "neutral_citation": "[2022] NZCA 546",
+        "court": "NZCA",
+        "year": 2022
+      },
+      {
+        "verbatim": "Practice Note — Police Questioning (s 30(6) of the Evidence Act 2006) [2007] 3 NZLR 297",
+        "case_name": "Practice Note — Police Questioning",
+        "neutral_citation": "[2007] 3 NZLR 297",
+        "court": "other",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Hennessy [2009] NZCA 363",
+        "case_name": "R v Hennessy",
+        "neutral_citation": "[2009] NZCA 363",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Eddy [2013] NZHC 3163",
+        "case_name": "R v Eddy",
+        "neutral_citation": "[2013] NZHC 3163",
+        "court": "NZHC",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Slaimankhel [2014] NZHC 3056",
+        "case_name": "R v Slaimankhel",
+        "neutral_citation": "[2014] NZHC 3056",
+        "court": "NZHC",
+        "year": 2014
+      },
+      {
+        "verbatim": "Guo v R [2009] NZCA 612",
+        "case_name": "Guo v R",
+        "neutral_citation": "[2009] NZCA 612",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Mahomed v R [2011] NZSC 52, [2011] 3 NZLR 145",
+        "case_name": "Mahomed v R",
+        "neutral_citation": "[2011] NZSC 52",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Campbell [2007] EWCA Crim 1472, [2007] 1 WLR 2798",
+        "case_name": "R v Campbell",
+        "neutral_citation": "[2007] EWCA Crim 1472",
+        "court": "other_jurisdiction",
+        "year": 2007
+      },
+      {
+        "verbatim": "W (SC120/2022) v R [2023] NZSC 50",
+        "case_name": "W v R",
+        "neutral_citation": "[2023] NZSC 50",
+        "court": "NZSC",
+        "year": 2023
+      },
+      {
+        "verbatim": "BQ v The King [2024] HCA 29, (2024) 279 CLR 124",
+        "case_name": "BQ v The King",
+        "neutral_citation": "[2024] HCA 29",
+        "court": "other_jurisdiction",
+        "year": 2024
+      },
+      {
+        "verbatim": "Haunui v R [2020] NZSC 153, [2021] 1 NZLR 189",
+        "case_name": "Haunui v R",
+        "neutral_citation": "[2020] NZSC 153",
+        "court": "NZSC",
+        "year": 2020
+      },
+      {
+        "verbatim": "DH v R [2015] NZSC 35, [2015] 1 NZLR 625",
+        "case_name": "DH v R",
+        "neutral_citation": "[2015] NZSC 35",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Heke v R [2021] NZCA 34",
+        "case_name": "Heke v R",
+        "neutral_citation": "[2021] NZCA 34",
+        "court": "NZCA",
+        "year": 2021
+      },
+      {
+        "verbatim": "Nancarrow v R [2020] NZCA 636",
+        "case_name": "Nancarrow v R",
+        "neutral_citation": "[2020] NZCA 636",
+        "court": "NZCA",
+        "year": 2020
+      },
+      {
+        "verbatim": "T (CA449/2023) v R [2025] NZCA 136",
+        "case_name": "T v R",
+        "neutral_citation": "[2025] NZCA 136",
+        "court": "NZCA",
+        "year": 2025
+      }
+    ],
+    "precedent_application": "Court distinguished Del Corro on basis that in that case defendant misunderstood nature of jeopardy (believed consent was defence when it was not), whereas here Z understood his jeopardy. Court applied Practice Note clauses 2 and 4 regarding police questioning, finding clause 4 does not require police to outline all allegations at outset, only that substance be fairly explained when raised. Court applied Mahomed v R regarding propensity directions but found omission did not cause miscarriage on facts.",
+    "specific_reasoning": "Court held clause 4 of Practice Note does not require specific timing for disclosure of allegations: 'there is no requirement that the police must put their evidence to the defendant at any specific point of the interview, such as the beginning'. Distinguished Del Corro because unlike that case, Z 'understood his jeopardy' having been told W complained of sexual abuse. On propensity directions, applied Mahomed minority view that omission does not inevitably cause miscarriage where no appreciable danger evidence was misused."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Police interview statements",
+        "admissible": true,
+        "reason": "No impropriety found. Clause 2 of Practice Note complied with (Z was cautioned). Clause 4 does not require allegations to be outlined at specific time. Z's statements were spontaneous and unsolicited. Even if improperly obtained, any infringement was minor, not causative, and related to less serious allegations.",
+        "quote": "We consider the interview would be admissible even if it were improperly obtained for some reason, given: (a) C's allegations were not the focus of the interview; (b) those allegations were appreciably less serious than W's; and (c) Z's statements in connection with C were offered spontaneously."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This was an appeal against conviction, not a pre-trial admissibility ruling. The Court of Appeal reviewed trial court's implicit admission of police interview. Two charges relating to complainant C were dismissed by trial judge on sufficiency grounds, but evidence was admitted as propensity evidence. Appeal also raised issues about propensity directions and counterintuitive evidence, both rejected. Defendant was not arrested or detained during interview, so NZBORA not engaged.",
+    "reasoning_summary": "Court found no impropriety in police interview. Detective Rolton complied with Practice Note requirements by cautioning Z at outset. No requirement to outline all allegations at beginning of interview. Z's statements about C were spontaneous and unsolicited, made after he was already aware of serious allegations from W. Even assuming impropriety, any breach was minor, not causative of statements, and related to less serious allegations than main charges. Court distinguished Del Corro where defendant misunderstood his jeopardy. Appeal dismissed on all grounds including separate challenges to propensity directions and use of counterintuitive evidence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case is primarily about whether police interview was improperly obtained under s 30(5)(c) (unfairly obtained), not about NZBORA breach. Court found no impropriety but conducted hypothetical s 30 balancing analysis. The s 30(3) factors were only engaged in the alternative analysis ('even if improperly obtained'). Court's primary finding was that evidence was NOT improperly obtained.",
+    "processed_date": "2026-07-30T20:12:48.308222",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.75,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:12:48.308714",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 1010,
+          "end_position": 1015,
+          "parsed_value": 3.0,
+          "context": "guilty of historical sexual offending against his >>>three<<< daughters, and historical violence\nagainst his fa"
+        },
+        {
+          "text": "four",
+          "start_position": 1766,
+          "end_position": 1770,
+          "parsed_value": 4.0,
+          "context": " in Blenheim. Z was then married to J. There\nwere >>>four<<< children: two daughters, W and S; and two boys. I"
+        },
+        {
+          "text": "two",
+          "start_position": 1781,
+          "end_position": 1784,
+          "parsed_value": 2.0,
+          "context": " was then married to J. There\nwere four children: >>>two<<< daughters, W and S; and two boys. In 1972, a thir"
+        },
+        {
+          "text": "two",
+          "start_position": 1809,
+          "end_position": 1812,
+          "parsed_value": 2.0,
+          "context": "e\nwere four children: two daughters, W and S; and >>>two<<< boys. In 1972, a third daughter was born: P.\n[4]\n"
+        },
+        {
+          "text": "five",
+          "start_position": 2204,
+          "end_position": 2208,
+          "parsed_value": 5.0,
+          "context": "e of his daughters.\n[5]\nFrom 1970 when W was aged >>>five<<<, Z would enter her bedroom, touch her genitals an"
+        },
+        {
+          "text": "one",
+          "start_position": 2654,
+          "end_position": 2657,
+          "parsed_value": 1.0,
+          "context": "ved in 1977. S said it was daily for a decade.\nOn >>>one<<< occasion, W and S saw P sucking Z's penis. P was "
+        },
+        {
+          "text": "two",
+          "start_position": 2712,
+          "end_position": 2715,
+          "parsed_value": 2.0,
+          "context": "sion, W and S saw P sucking Z's penis. P was then >>>two<<<.\n[7]\nIn or about 1979, W and S told another famil"
+        },
+        {
+          "text": "two",
+          "start_position": 3561,
+          "end_position": 3564,
+          "parsed_value": 2.0,
+          "context": "lty of all charges.\n[11]\nJudge D C Ruth dismissed >>>two<<< charges at the end of the prosecution case in rel"
+        },
+        {
+          "text": "five",
+          "start_position": 4686,
+          "end_position": 4690,
+          "parsed_value": 5.0,
+          "context": " to her, telling us that between t-, when she was >>>five<<< to about 12 years old that you sexually\n\nZ v R, ["
+        },
+        {
+          "text": "seven",
+          "start_position": 9118,
+          "end_position": 9123,
+          "parsed_value": 7.0,
+          "context": "f law, for\nour determination. As to that, we make >>>seven<<< points.\n[19]\nFirst, Z was not arrested or detaine"
+        },
+        {
+          "text": "one",
+          "start_position": 13720,
+          "end_position": 13723,
+          "parsed_value": 1.0,
+          "context": "ropensity evidence, given it was being\noffered as >>>one<<< item of circumstantial evidence only. 12\n\nZ v R, "
+        },
+        {
+          "text": "five",
+          "start_position": 15791,
+          "end_position": 15795,
+          "parsed_value": 5.0,
+          "context": "ity evidence (as to which, see [28]). But\nwe make >>>five<<< points.\n[33]\nFirst, the Judge's summary of the pa"
+        },
+        {
+          "text": "three",
+          "start_position": 16731,
+          "end_position": 16736,
+          "parsed_value": 3.0,
+          "context": "rkedly less serious than those\nin relation to Z's >>>three<<< daughters. It might also have reflected that C's "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

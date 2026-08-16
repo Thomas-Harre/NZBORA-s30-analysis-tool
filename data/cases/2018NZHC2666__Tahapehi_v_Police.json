@@ -1,0 +1,494 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Tahapehi v Police",
+    "year": 2018,
+    "citation": "[2018] NZHC 2666",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Nicholas Davidson J",
+    "counsel_prosecution": "C J Boshier",
+    "counsel_defence": "K L Chalmers"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of ammunition and possession of a knife in a public place",
+    "offence_categories": [
+      "firearms",
+      "other"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "affirmed",
+    "note": "Appeal against conviction dismissed; appeal against sentence allowed and sentence reduced"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical items seized from vehicle search: knife, ammunition, and other items",
+    "evidence_categories": [
+      "firearms_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "NZBORA - freedom of movement and unlawful detention",
+        "description": "Unlawful continued detention after legitimate LTA purpose was exhausted",
+        "quote": "Ms Chalmers submits that balancing test favours exclusion of the evidence, as three rights were breached: the right of freedom of movement, the right not to be arbitrarily detained, and the right not to be unreasonably searched."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Judge found unlawful detention occurred between ascertaining driver details and discovery of knife, but characterized it as minor impropriety"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The detention between the details of the driver being ascertained and the subsequent discovery of the knife on the back seat was, in my view, unlawful.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_exclusion",
+      "quote": "To be free of unlawful detention is a vital right but the impropriety in this case was of the most minor kind. The detention I find to be unlawful was only for a few minutes, sandwiched between two lawful periods of detention.",
+      "note": "Court acknowledged importance of right but found intrusion minimal"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "There was no bad faith on the part of the Police, who stopped the car for the lawful purpose of serving the LTA notice on the owner of the car.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained following the unlawful detention is vital for the prosecution, and there are no issues as to its reliability.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "While the charges against Ms Tahapehi are not particularly serious in themselves, they are together sinister, but this is only one factor.",
+      "note": "Court acknowledged charges not particularly serious but had sinister aspect"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Defence counsel mentioned visual identification as alternative but court did not engage with this factor"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Defence counsel argued no urgency but court did not engage with this factor"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Most minor kind",
+      "quote": "To be free of unlawful detention is a vital right but the impropriety in this case was of the most minor kind. The detention I find to be unlawful was only for a few minutes, sandwiched between two lawful periods of detention."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Despite an unlawful detention, the balancing test in s 30 strongly favours the evidence being admitted. Exclusion of the evidence would be disproportionate to the impropriety, taking into account the need for an effective and credible system of justice."
+    },
+    "note": "Court concluded exclusion would be out of all proportion to the impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "McGarrett v R [2017] NZCA 204",
+        "case_name": "McGarrett v R",
+        "neutral_citation": "[2017] NZCA 204",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Baylis v R [2018] NZCA 271",
+        "case_name": "Baylis v R",
+        "neutral_citation": "[2018] NZCA 271",
+        "court": "NZCA",
+        "year": 2018
+      },
+      {
+        "verbatim": "Kalekale v R [2016] NZCA 259",
+        "case_name": "Kalekale v R",
+        "neutral_citation": "[2016] NZCA 259",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Jeffries [1994] 1 NZLR 290 (CA)",
+        "case_name": "R v Jeffries",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Roper v Police [1984] 1 NZLR 48 (CA)",
+        "case_name": "Roper v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1984
+      },
+      {
+        "verbatim": "R v Goodwin (No 2) [1993] 2 NZLR 390 (CA)",
+        "case_name": "R v Goodwin (No 2)",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Ellmers v Police HC Gisborne AP 18/87, 10 February 1988",
+        "case_name": "Ellmers v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1988
+      },
+      {
+        "verbatim": "Park v Police AP 86/93, 24 August 1993",
+        "case_name": "Park v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1993
+      }
+    ],
+    "precedent_application": "Court distinguished McGarrett on basis that here there was a genuine LTA purpose (demerit points notice) when car was stopped, unlike McGarrett where LTA power was used as pretext. Court applied Roper v Police principle that detention ends once information sought is obtained. Court cited Kalekale for proposition that where offending is serious and evidence reliable, and impropriety more oversight than egregious breach, evidence more likely admitted.",
+    "specific_reasoning": "Court held that having a non-LTA interest in a vehicle does not disqualify Police from stopping it once legitimate LTA reason arises. Distinguished from McGarrett where there was no genuine LTA purpose. Applied Roper to find continued detention after LTA purpose exhausted was unlawful. Applied s 30 balancing test finding minor impropriety, no bad faith, vital and reliable evidence, and charges having sinister aspect together warranted admission."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical items from vehicle search (knife, ammunition, other items)",
+        "admissible": true,
+        "reason": "Despite unlawful detention, s 30 balancing test strongly favoured admission as impropriety was minor, no bad faith, evidence vital and reliable, and exclusion would be disproportionate",
+        "quote": "The evidence was admissible under s 30 Evidence Act."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved dual purposes for vehicle stop - non-LTA surveillance interest and legitimate LTA purpose (demerit points notice) that arose during surveillance. Court found initial stop lawful but continued detention after LTA purpose exhausted was unlawful. Unlawful detention period was brief (few minutes) and sandwiched between lawful detention periods.",
+    "reasoning_summary": "High Court on appeal found District Court correct to admit evidence despite unlawful continued detention. Initial stop was lawful as Police had genuine LTA purpose (serving demerit points notice) even though they were also interested in occupants for non-LTA reasons. However, continued detention after driver details obtained and before knife discovered was unlawful. Under s 30, impropriety was minor (few minutes only, no bad faith), evidence was vital and reliable, and exclusion would be disproportionate to impropriety. Appeal against conviction dismissed. Sentence appeal allowed and sentence reduced from 5 months to 3 months 2 weeks home detention."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear s 30 analysis with explicit finding of unlawful detention but admission of evidence. Court engaged expressly with factors (a), (b), (c), (d) and both limbs of s 30(2)(b). Defence raised factors (e) and (h) but court did not engage with them in its reasoning. Sentence appeal also addressed but extraction focused on admissibility issues.",
+    "processed_date": "2026-07-30T16:00:15.093260",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.88,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:00:15.094295",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1123,
+          "end_position": 1126,
+          "parsed_value": 1.0,
+          "context": "i was convicted at trial in the District Court on >>>one<<< charge of possession of ammunition and\none charge"
+        },
+        {
+          "text": "one",
+          "start_position": 1166,
+          "end_position": 1169,
+          "parsed_value": 1.0,
+          "context": "urt on one charge of possession of ammunition and\n>>>one<<< charge of possession of a knife. 1 The Judge sent"
+        },
+        {
+          "text": "five",
+          "start_position": 1232,
+          "end_position": 1236,
+          "parsed_value": 5.0,
+          "context": "ssession of a knife. 1 The Judge sentenced her to >>>five<<< months home detention. 2\n[2]\nShe appeals against "
+        },
+        {
+          "text": "One",
+          "start_position": 4886,
+          "end_position": 4889,
+          "parsed_value": 1.0,
+          "context": "e unable to identify them and followed their car. >>>One<<< of the officers made\nenquiries about the car thro"
+        },
+        {
+          "text": "One",
+          "start_position": 5126,
+          "end_position": 5129,
+          "parsed_value": 1.0,
+          "context": "ce and, on that basis, they stopped the car.\n[12]\n>>>One<<< of the constables spoke to the driver. The person"
+        },
+        {
+          "text": "two",
+          "start_position": 5217,
+          "end_position": 5220,
+          "parsed_value": 2.0,
+          "context": ". The person of interest at the address which the >>>two<<< persons\nin the car had left was a woman whose nam"
+        },
+        {
+          "text": "two",
+          "start_position": 6531,
+          "end_position": 6534,
+          "parsed_value": 2.0,
+          "context": "9\n[15]\nAs to the knife, the Judge said there were >>>two<<< possibilities. Either it was in the car before th"
+        },
+        {
+          "text": "one",
+          "start_position": 7029,
+          "end_position": 7032,
+          "parsed_value": 1.0,
+          "context": " it was easily within her reach in the car.\nIssue >>>one<<<: The car stop\n[16]\nMs Chalmers for the appellant "
+        },
+        {
+          "text": "three",
+          "start_position": 9180,
+          "end_position": 9185,
+          "parsed_value": 3.0,
+          "context": "ancing test favours exclusion of the evidence, as >>>three<<< rights were breached: the right of freedom of\nmov"
+        },
+        {
+          "text": "one",
+          "start_position": 10301,
+          "end_position": 10304,
+          "parsed_value": 1.0,
+          "context": "ar.\n[23]\nMs Boshier for the Crown points out that >>>one<<< constable said he would not have stopped the car "
+        },
+        {
+          "text": "three",
+          "start_position": 11964,
+          "end_position": 11969,
+          "parsed_value": 3.0,
+          "context": "s the offences are “reasonably serious”, carrying >>>three<<< and four year maximum\nsentences. She refers to Ka"
+        },
+        {
+          "text": "four",
+          "start_position": 11974,
+          "end_position": 11978,
+          "parsed_value": 4.0,
+          "context": "nces are “reasonably serious”, carrying three and >>>four<<< year maximum\nsentences. She refers to Kalekale v "
+        },
+        {
+          "text": "two",
+          "start_position": 17879,
+          "end_position": 17882,
+          "parsed_value": 2.0,
+          "context": " submission on behalf of the Police that they had\n>>>two<<< powers in mind - the LTA power, and the Search an"
+        },
+        {
+          "text": "one",
+          "start_position": 22998,
+          "end_position": 23001,
+          "parsed_value": 1.0,
+          "context": "lief that they are being\ndetained is a reasonable >>>one<<<. 17\n[45]\nThe Police did not disabuse the occupant"
+        },
+        {
+          "text": "two",
+          "start_position": 23850,
+          "end_position": 23853,
+          "parsed_value": 2.0,
+          "context": "ul was only for a few minutes, sandwiched between >>>two<<< lawful\nperiods of detention. There was no bad fai"
+        },
+        {
+          "text": "one",
+          "start_position": 24291,
+          "end_position": 24294,
+          "parsed_value": 1.0,
+          "context": "ves, they are together sinister, but this is only >>>one<<< factor. To exclude the evidence in such\ncircumsta"
+        },
+        {
+          "text": "two",
+          "start_position": 24459,
+          "end_position": 24462,
+          "parsed_value": 2.0,
+          "context": "nce was admissible under\ns 30 Evidence Act.\nIssue >>>two<<<: Possession of a knife in a public place\n[49]\nThe"
+        },
+        {
+          "text": "two",
+          "start_position": 26774,
+          "end_position": 26777,
+          "parsed_value": 2.0,
+          "context": "the knife in that it was\nwithin easy reach. Where >>>two<<< or more people have a degree of control over some"
+        },
+        {
+          "text": "one",
+          "start_position": 28058,
+          "end_position": 28061,
+          "parsed_value": 1.0,
+          "context": "al\nThe Judge's decision\n[57]\nThe Judge identified >>>one<<< aggravating feature only of the offending, that t"
+        },
+        {
+          "text": "three",
+          "start_position": 29028,
+          "end_position": 29033,
+          "parsed_value": 3.0,
+          "context": "arting point of 10\nmonths, and the defence sought >>>three<<< months. The Judge adopted a nine month starting p"
+        },
+        {
+          "text": "nine",
+          "start_position": 29062,
+          "end_position": 29066,
+          "parsed_value": 9.0,
+          "context": " defence sought three months. The Judge adopted a >>>nine<<< month starting point, uplifted\nby one month for t"
+        },
+        {
+          "text": "one",
+          "start_position": 29101,
+          "end_position": 29104,
+          "parsed_value": 1.0,
+          "context": " adopted a nine month starting point, uplifted\nby >>>one<<< month for the knife charge.\n[60]\nThe Judge recogn"
+        },
+        {
+          "text": "five",
+          "start_position": 29309,
+          "end_position": 29313,
+          "parsed_value": 5.0,
+          "context": "ry. His Honour was of the view that a sentence of >>>five<<< months home detention\nwas appropriate.\n\nTahapehi "
+        },
+        {
+          "text": "two",
+          "start_position": 30907,
+          "end_position": 30910,
+          "parsed_value": 2.0,
+          "context": "parole when Police arrived at his house and found >>>two<<< rifle bolts and 366 rounds of\nammunition. 25 The "
+        },
+        {
+          "text": "four",
+          "start_position": 31154,
+          "end_position": 31158,
+          "parsed_value": 4.0,
+          "context": "In Tamepo v Police the offender was found to\nhave >>>four<<< .22 rounds of ammunition in a shoulder bag. An en"
+        },
+        {
+          "text": "seven",
+          "start_position": 31222,
+          "end_position": 31227,
+          "parsed_value": 7.0,
+          "context": " ammunition in a shoulder bag. An end sentence of >>>seven<<< months imprisonment\nwas imposed, cumulative on ot"
+        },
+        {
+          "text": "nine",
+          "start_position": 31636,
+          "end_position": 31640,
+          "parsed_value": 9.0,
+          "context": "cited and the facts proved, the starting point of >>>nine<<< months was too high.\nGiven the paucity of directl"
+        },
+        {
+          "text": "two",
+          "start_position": 32126,
+          "end_position": 32129,
+          "parsed_value": 2.0,
+          "context": "in isolation. A clear differentiation between the >>>two<<< types of offending is needed to reflect\nthe gravi"
+        },
+        {
+          "text": "one",
+          "start_position": 32536,
+          "end_position": 32539,
+          "parsed_value": 1.0,
+          "context": " in the car for a nefarious purpose,\nfor example, >>>one<<< associated with a firearm. I agree that it cannot"
+        },
+        {
+          "text": "four",
+          "start_position": 32936,
+          "end_position": 32940,
+          "parsed_value": 4.0,
+          "context": "on made was that the overall sentence, made\nup of >>>four<<< separate cumulative sentences, was too high in li"
+        },
+        {
+          "text": "six",
+          "start_position": 33876,
+          "end_position": 33879,
+          "parsed_value": 6.0,
+          "context": "ar offending where a firearm is also involved, is >>>six<<< months imprisonment.\nWith the one month uplift fo"
+        },
+        {
+          "text": "one",
+          "start_position": 33910,
+          "end_position": 33913,
+          "parsed_value": 1.0,
+          "context": "so involved, is six months imprisonment.\nWith the >>>one<<< month uplift for possession of a knife that resul"
+        },
+        {
+          "text": "seven",
+          "start_position": 33992,
+          "end_position": 33997,
+          "parsed_value": 7.0,
+          "context": "of a knife that results in an overall sentence of >>>seven<<< months\nimprisonment.\n[69]\nThe Judge made no error"
+        },
+        {
+          "text": "three",
+          "start_position": 34234,
+          "end_position": 34239,
+          "parsed_value": 3.0,
+          "context": "quately meets that objective. A final\nsentence of >>>three<<< months two weeks home detention is the appropriat"
+        },
+        {
+          "text": "two",
+          "start_position": 34247,
+          "end_position": 34250,
+          "parsed_value": 2.0,
+          "context": " that objective. A final\nsentence of three months >>>two<<< weeks home detention is the appropriate outcome.\n"
+        },
+        {
+          "text": "one",
+          "start_position": 34448,
+          "end_position": 34451,
+          "parsed_value": 1.0,
+          "context": "llowed. The sentence is\nquashed and replaced with >>>one<<< of three months two weeks home detention.\nAll Cit"
+        },
+        {
+          "text": "three",
+          "start_position": 34455,
+          "end_position": 34460,
+          "parsed_value": 3.0,
+          "context": " The sentence is\nquashed and replaced with one of >>>three<<< months two weeks home detention.\nAll Citations\n[2"
+        },
+        {
+          "text": "two",
+          "start_position": 34468,
+          "end_position": 34471,
+          "parsed_value": 2.0,
+          "context": " is\nquashed and replaced with one of three months >>>two<<< weeks home detention.\nAll Citations\n[2018] NZHC 2"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

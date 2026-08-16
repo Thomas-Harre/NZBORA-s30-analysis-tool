@@ -1,0 +1,396 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Dickson v R",
+    "year": 2015,
+    "citation": "[2015] NZCA 286",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "White J, Venning J, Williams J",
+    "counsel_prosecution": "M J Thomas and S N McKenzie",
+    "counsel_defence": "J R Rapley for Appellant Dickson; C M Ruane for Appellant Mains; F E Guy Kidd for Appellant Grant; P J Shamy for Appellant Payne"
+  },
+  "charges_context": {
+    "nature_of_charges": "Various offences relating to the cultivation and possession of cannabis for supply",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeals against pre-trial rulings by Mander J in the High Court; leave to appeal granted by Court of Appeal"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Multiple categories: (a) covert surveillance image of vehicle number plate; (b) and (c) incoming and outgoing call data from cell phones; (d) intercepted private communications",
+    "evidence_categories": [
+      "surveillance_video",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - covert surveillance without proper warrant; unlawful search warrant applications for call data; interception warrant",
+        "quote": "the subjects of the surveillance had limited reasonable expectations of privacy; they had no connection with the private land; unlike the police, they had accessed the land without any authority, implied or otherwise; they were effectively trespassers; and, as pure trespassers on property for unlawful purposes they had no entitlement to claim a remedy under s 21 of the New Zealand Bill of Rights Act 1990"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "High Court found breaches of s 21 in relation to covert surveillance and call data obtained under defective warrant; appellants had limited standing to claim remedies where their own rights not breached or where they were trespassers"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "In the High Court Mander J decided, on the basis of the Supreme Court decision in Hamed v R delivered in September 2011, that the search was an unlawful one because while the warrants could provide permission to enter the land they could not authorise the covert surveillance... In the High Court Mander J had little difficulty in deciding that in these circumstances there was insufficient justification to issue a warrant to search text message data relating to Mr Anderson's cell phone and that the information was therefore improperly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "While the expectation of privacy of communications was high, the text message material that was obtained had significant probative value... Mr Anderson's expectation of privacy in those text messages was high",
+      "note": "Court acknowledged high privacy expectations in communications but also noted limited privacy expectations for trespassers on land used for illegal purposes"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "the police acted in good faith because they were entitled to act in accordance with law as it had been declared by this Court at the time... the Judge correctly assessed the officer's omission of the evidential foundation relating to Mr Anderson as 'careless' and not indicating bad faith or recklessness... the police officer's description of the masked man was open to misinterpretation, but not deliberately misleading... the police acted in good faith in applying for the interception warrant",
+      "note": "Multiple instances of impropriety characterized as careless oversight or good faith reliance on law as understood at the time, not deliberate or reckless"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the image of the registration number was evidence central to the prosecution because it was a key piece of information linking Mr Payne and, through him, other individuals to the cannabis cultivation... the text message material that was obtained had significant probative value. The information was central to the police case, providing indisputable proof of Mr Anderson's participation in cannabis dealing and leading to the identification and prosecution of the appellants... the evidence obtained from the interception warrant of Messrs Payne and McCarthy's communications is highly probative against all of the appellants in these proceedings",
+      "note": "Court repeatedly emphasized centrality and high probative value of evidence"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "While the alleged offending involving the commercial cultivation of cannabis was not at the highest level of drug offending, it was still serious and would attract a significant term of imprisonment... The commercial cultivation and distribution of cannabis is not the most serious in the hierarchy of drug offending, but it involves organisational offending for financial gain and would attract significant periods of imprisonment for the offenders more centrally involved... the charges faced were serious, even though they were less serious against Messrs Dickson and Grant",
+      "note": "Court acknowledged varying levels of culpability among co-accused but found offending serious overall"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In terms of alternative investigatory techniques available to the police, it was apparent that the cultivation was in an isolated area where other means of surveillance risked detection. Electronic surveillance was the only means by which the plot could be under constant observation because the police had no way of knowing when the cultivators would tend to the cannabis plot... there were no other investigative techniques than interception of communications practically open to the police",
+      "note": "Court found no practical alternatives available to police"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "Not discussed by the Court"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed by the Court"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed by the Court"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Appellants' lack of standing to claim NZBORA remedies where rights of third parties breached",
+        "direction": "favours_admission",
+        "quote": "As Mr Anderson's privacy interests were breached, not those of the appellants, they cannot rely on the breaches to claim personal remedies under NZBORA. The weight that can be afforded to the appellant's complaint is therefore considerably diminished... While the appellants were still entitled to apply under the EVA for the exclusion of the improperly obtained evidence, but the connection (or lack of it) to the alleged breach of NZBORA is an appropriate factor to be taken into account"
+      },
+      {
+        "description": "Appellants' status as trespassers on land used for illegal purposes",
+        "direction": "favours_admission",
+        "quote": "the subjects of the surveillance had limited reasonable expectations of privacy; they had no connection with the private land; unlike the police, they had accessed the land without any authority, implied or otherwise; they were effectively trespassers; and, as pure trespassers on property for unlawful purposes they had no entitlement to claim a remedy under s 21 of the New Zealand Bill of Rights Act 1990"
+      },
+      {
+        "description": "Police reliance on law as understood at the time (pre-Hamed)",
+        "direction": "favours_admission",
+        "quote": "the search was unlawful, it may nonetheless have been reasonable because: the warrant, insofar as it permitted entry onto the land, was lawful; the unauthorised installation of the cameras was at least motivated by knowledge of the illegal cannabis plot that had already been found; and the police acted in a way that was in accordance with the law as it was understood before the Supreme Court decision in Hamed"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Impropriety acknowledged but mitigated by good faith, inadvertence, and limited privacy expectations of trespassers",
+      "quote": "the impropriety was 'by no means minor' because the intrusion involved the seizure and viewing of personal communications and the inadequacy of the warrant application was, regrettably, the result of 'a lack of care and attention' on the part of the police... Gross carelessness on the part of the police in preparing a search warrant would ordinarily result in the exclusion of the evidence, notwithstanding the police acted in good faith"
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted detailed balancing exercise across multiple categories of evidence, consistently finding exclusion would not be proportionate despite acknowledging impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Cutfield [2013] NZCA 653",
+        "case_name": "R v Cutfield",
+        "neutral_citation": "[2013] NZCA 653",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Hunt v R [2010] NZCA 264, [2011] 2 NZLR 499",
+        "case_name": "Hunt v R",
+        "neutral_citation": "[2010] NZCA 264",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Tye v R [2012] NZCA 382",
+        "case_name": "Tye v R",
+        "neutral_citation": "[2012] NZCA 382",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Duncan v R [2010] NZCA 318",
+        "case_name": "Duncan v R",
+        "neutral_citation": "[2010] NZCA 318",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Lethborg [2008] NZCA 236",
+        "case_name": "R v Lethborg",
+        "neutral_citation": "[2008] NZCA 236",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Shirtliff v R [2012] NZCA 336",
+        "case_name": "Shirtliff v R",
+        "neutral_citation": "[2012] NZCA 336",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Hoete v R [2013] NZCA 432",
+        "case_name": "Hoete v R",
+        "neutral_citation": "[2013] NZCA 432",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "MacKenzie v R [2013] NZSC 143",
+        "case_name": "MacKenzie v R",
+        "neutral_citation": "[2013] NZSC 143",
+        "court": "NZSC",
+        "year": 2013
+      },
+      {
+        "verbatim": "Lin v R [2014] NZCA 47",
+        "case_name": "Lin v R",
+        "neutral_citation": "[2014] NZCA 47",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "F v R [2014] NZCA 313",
+        "case_name": "F v R",
+        "neutral_citation": "[2014] NZCA 313",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Holdem v R [2014] NZCA 546",
+        "case_name": "Holdem v R",
+        "neutral_citation": "[2014] NZCA 546",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Davies [1995] 3 NZLR 530 (CA)",
+        "case_name": "R v Davies",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "Saggers v R [2009] NZCA 164",
+        "case_name": "Saggers v R",
+        "neutral_citation": "[2009] NZCA 164",
+        "court": "NZCA",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "Court applied Hamed to determine covert surveillance was unlawful. Applied R v Williams line of authority on standing and third party rights. Applied Tye v R and subsequent Court of Appeal cases supporting consideration of centrality of evidence despite contrary view of Tipping J in Hamed. Applied R v Davies on meaning of 'organised criminal enterprise'.",
+    "specific_reasoning": "Court followed established Court of Appeal approach that centrality of evidence is relevant to s 30 balancing despite Tipping J's contrary view in Hamed, citing line of authority including Shirtliff, Tye, Hoete, Lin, F v R and Holdem. Court applied Williams principle that appellants cannot claim NZBORA remedies for breaches of third party rights. Court applied Hamed principle that police acting in accordance with law as understood at time is relevant to good faith assessment."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Image of number plate FKC419 from covert surveillance camera (1 April 2011)",
+        "admissible": true,
+        "reason": "Exclusion would not be proportionate response: police acted in good faith in accordance with law as understood pre-Hamed; appellants were trespassers with limited privacy expectations; evidence central to prosecution; offending serious; no practical alternative investigatory techniques",
+        "quote": "In terms of s 30(2)(b) of the Evidence Act 2006 (the EVA), the Judge determined, however, that the exclusion of the improperly obtained evidence would not be a proportionate response"
+      },
+      {
+        "evidence_category": "Incoming and outgoing call data from 28 July 2011 warrant (Mr Payne and Mr Anderson's phones)",
+        "admissible": true,
+        "reason": "Exclusion would not be proportionate response: appellants relying on breach of third party (Mr Anderson's) rights which diminishes weight of complaint; evidence had significant probative value and central to case; offending serious",
+        "quote": "In terms of s 30(2)(b) of the EVA, the Judge determined, however, that the exclusion of the improperly obtained evidence would not be a proportionate response"
+      },
+      {
+        "evidence_category": "Incoming and outgoing call data from 20 December 2011 warrant (Mr Payne and Mr McCarthy's phones)",
+        "admissible": true,
+        "reason": "Evidence not improperly obtained - sufficient evidential foundation for warrant based on contact between phones and other information",
+        "quote": "Having concluded that the search warrant was properly granted, the Judge did not need to consider the balancing exercise required by s 30... As we agree the search warrant was properly granted, the evidence was not improperly obtained and there is therefore no need to consider s 30"
+      },
+      {
+        "evidence_category": "Private communications of Messrs Payne and McCarthy from 5 April 2012 interception warrant",
+        "admissible": true,
+        "reason": "Interception warrant properly granted with sufficient evidential foundation; to extent reliant on improperly obtained text messages, exclusion would not be proportionate: police acted in good faith; evidence highly probative; charges serious; no other investigative techniques available",
+        "quote": "The Judge therefore concluded that the evidence obtained under the 5 April 2012 interception warrant was admissible"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Multiple categories of evidence challenged in single appeal; appellants were trespassers on land used for illegal cannabis cultivation; some evidence obtained in breach of third party rights (Mr Anderson) rather than appellants' own rights; police acted in accordance with law as understood before Supreme Court decision in Hamed changed the legal landscape; complex interplay between search warrants, call data and interception warrants",
+    "reasoning_summary": "Court of Appeal dismissed appeals against High Court pre-trial rulings admitting four categories of evidence. For covert surveillance image and call data from 28 July 2011 warrant, Court found evidence improperly obtained but exclusion not proportionate given police good faith, limited privacy expectations of trespassers, centrality of evidence, seriousness of offending, and lack of alternatives. For call data from 20 December 2011 warrant and intercepted communications, Court found evidence properly obtained with sufficient evidential foundation. Court emphasized appellants' limited standing to challenge breaches of third party rights and their status as trespassers. Court followed established Court of Appeal line of authority that centrality of evidence is relevant factor despite contrary Supreme Court dicta."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "s30_3_factors.a_right_importance.intrusion_seriousness"
+    ],
+    "reviewer_notes": "Court dealt with four separate categories of evidence with different impropriety findings and different s 30 analyses. For two categories (number plate image and 28 July call data) evidence was improperly obtained but admitted after s 30 balancing. For two categories (20 December call data and interception warrant) evidence found properly obtained so no s 30 analysis required. Factors (f), (g), (h) expressly noted as not requiring consideration by Court. Standing/third party rights issue was significant 'other factor' weighing heavily in favour of admission.",
+    "processed_date": "2026-07-30T14:02:26.374578",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.91,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:02:26.375701",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 277,
+          "end_position": 282,
+          "parsed_value": 3.0,
+          "context": "Williams J\nSynopsis\nUnsuccessful appeals by D and >>>three<<< co-offenders (‘D’) against pre-trial rulings; D c"
+        },
+        {
+          "text": "four",
+          "start_position": 3520,
+          "end_position": 3524,
+          "parsed_value": 4.0,
+          "context": "leave to appeal against the rulings in respect of >>>four<<< items:\n(a)\nan image of number plate FKC419 of Mr "
+        },
+        {
+          "text": "two",
+          "start_position": 3764,
+          "end_position": 3767,
+          "parsed_value": 2.0,
+          "context": "ing and outgoing call data from and to Mr Payne's >>>two<<< cell phone numbers obtained\nunder a search warran"
+        },
+        {
+          "text": "four",
+          "start_position": 4604,
+          "end_position": 4608,
+          "parsed_value": 4.0,
+          "context": "lenges to the pre-trial rulings in respect of the >>>four<<< items separately.\nNumber plate FKC419 (1 April 20"
+        },
+        {
+          "text": "one",
+          "start_position": 6061,
+          "end_position": 6064,
+          "parsed_value": 1.0,
+          "context": "September 2011, 3 that the search was an unlawful >>>one<<< because while the warrants could provide\npermissi"
+        },
+        {
+          "text": "one",
+          "start_position": 16522,
+          "end_position": 16525,
+          "parsed_value": 1.0,
+          "context": "ould have justified the application,\nrather it is >>>one<<< where the officer had information which, if inclu"
+        },
+        {
+          "text": "three",
+          "start_position": 18076,
+          "end_position": 18081,
+          "parsed_value": 3.0,
+          "context": "n. I can't — I can't tell you what I was thinking >>>three<<< years.\nQ Was that your approach back then to —\nA "
+        },
+        {
+          "text": "eight",
+          "start_position": 23444,
+          "end_position": 23449,
+          "parsed_value": 8.0,
+          "context": " cultivation of cannabis. 33 That information was >>>eight<<< years old.\n[38]\nHaving concluded that the search "
+        },
+        {
+          "text": "ten",
+          "start_position": 26673,
+          "end_position": 26676,
+          "parsed_value": 10.0,
+          "context": "ere\non 7 November 2011 at 1317 hours. An hour and >>>ten<<< minutes later Mr Payne's phone\npolled from Wallac"
+        },
+        {
+          "text": "one",
+          "start_position": 28106,
+          "end_position": 28109,
+          "parsed_value": 1.0,
+          "context": "tion of 3\nor more persons having as its object or >>>one<<< of its objects the acquisition of substantial inc"
+        },
+        {
+          "text": "one",
+          "start_position": 28839,
+          "end_position": 28842,
+          "parsed_value": 1.0,
+          "context": "a Anderson. The constable stated he was confident >>>one<<< of the masked\npersons in surveillance images capt"
+        },
+        {
+          "text": "one",
+          "start_position": 33506,
+          "end_position": 33509,
+          "parsed_value": 1.0,
+          "context": "as relevant and French J would not\nhave put it to >>>one<<< side. The police were acting in bad faith.\n(b)\nTh"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

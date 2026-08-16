@@ -1,0 +1,495 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Kennelly v Police",
+    "year": 2024,
+    "citation": "[2024] NZHC 2349",
+    "court": "NZHC",
+    "court_location": "Timaru",
+    "judge_name": "Osborne J",
+    "counsel_prosecution": "A-M McRae; Crown Solicitor, Timaru",
+    "counsel_defence": "A S P Tobeck, Barrister, Otautau"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol content under the Land Transport Act 1998",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court conviction following trial before Judge Savage"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood specimen analysis certificate showing 123 ± 6 milligrams of alcohol per 100 millilitres of blood",
+    "evidence_categories": [
+      "biological_forensic",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 22",
+        "description": "Right not to be arbitrarily arrested or detained - alleged arbitrary detention due to 97-minute period before blood sample taken",
+        "quote": "Section 22 of the New Zealand Bill of Rights Act 1990 (NZBORA) provides that '[e]veryone has the right not to be arbitrarily arrested or detained'."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Judge found the detention was not arbitrary: the Constable had not acted in a capricious or unreasoned way, so as to render the detention arbitrary in terms of s 22 of NZBORA. The appellant, having been detained lawfully, continued to be detained appropriately because the Constable was taking a reasonable time to have a blood specimen taken from the appellant."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I conclude the Judge correctly found on this first ground the appellant's detention had not been longer than reasonably necessary. There had accordingly not been a breach of s 114(3) of the Act. It also follows the Constable had not acted in a capricious or unreasoned way, so as to render the detention arbitrary in terms of s 22 of NZBORA.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach occurred, so did not engage in s 30 analysis"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the relative seriousness of drink-driving (without lights) at night-time in rural New Zealand",
+      "note": "This was mentioned in the hypothetical s 30 balancing exercise at [102], though the court did not need to reach it"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the Constable's good faith in the context of a night-time stop in a geographically isolated area, with the need for the procedure to be completed promptly",
+      "note": "Mentioned in hypothetical s 30 balancing at [102]"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Good faith of officer",
+        "direction": "favours_admission",
+        "quote": "the Constable's good faith in the context of a night-time stop in a geographically isolated area"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "modest improprieties if established",
+      "quote": "The improprieties involved if established (slightly too long a detention and some modest departure from normal medical procedures) had to be measured against the Constable's good faith in the context of a night-time stop in a geographically isolated area, with the need for the procedure to be completed promptly, and the relative seriousness of drink-driving (without lights) at night-time in rural New Zealand."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted hypothetical s 30 balancing at [100]-[102] but did not need to reach it as no impropriety was found. Court stated it would readily have concluded balancing favoured admission had any impropriety been established."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Sena v Police [2019] NZSC 55, [2019] 1 NZLR 575",
+        "case_name": "Sena v Police",
+        "neutral_citation": "[2019] NZSC 55",
+        "court": "NZSC",
+        "year": 2019
+      },
+      {
+        "verbatim": "Chadderton v R [2014] NZCA 528",
+        "case_name": "Chadderton v R",
+        "neutral_citation": "[2014] NZCA 528",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Neilsen v Attorney-General [2001] 3 NZLR 433 (CA)",
+        "case_name": "Neilsen v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "New Zealand Police v Eades CRN 2006-083-009557 District Court Whanganui 4 October 2006",
+        "case_name": "Police v Eades",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 2006
+      },
+      {
+        "verbatim": "Gullery v Police [2013] NZHC 3014",
+        "case_name": "Gullery v Police",
+        "neutral_citation": "[2013] NZHC 3014",
+        "court": "NZHC",
+        "year": 2013
+      },
+      {
+        "verbatim": "Curle v Police HC Auckland CRI-2011-404-176, 19 July 2011",
+        "case_name": "Curle v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Carpenter v Police [2006] DCR 440 (HC)",
+        "case_name": "Carpenter v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "Mabee v Police [2017] NZHC 2015",
+        "case_name": "Mabee v Police",
+        "neutral_citation": "[2017] NZHC 2015",
+        "court": "NZHC",
+        "year": 2017
+      },
+      {
+        "verbatim": "Mabee v Police [2017] NZCA 570",
+        "case_name": "Mabee v Police",
+        "neutral_citation": "[2017] NZCA 570",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Clayton v Police HC Christchurch CRI-2004-409-47, 12 May 2004",
+        "case_name": "Clayton v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2004
+      },
+      {
+        "verbatim": "Auckland City Council v Bostock HC Auckland M390/80, 3 June 1980",
+        "case_name": "Auckland City Council v Bostock",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1980
+      },
+      {
+        "verbatim": "Tebbs v R [2013] NZCA 523",
+        "case_name": "Tebbs v R",
+        "neutral_citation": "[2013] NZCA 523",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Phillips [1991] 3 NZLR 175 (CA)",
+        "case_name": "R v Phillips",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1991
+      }
+    ],
+    "precedent_application": "Court applied Chadderton v R principles on arbitrary detention, finding detention must be reasonable in light of statutory purpose and is fact-dependent. Applied Gullery v Police on meaning of 'normal medical procedures' requiring only use of needle and syringe. Distinguished Bostock on basis that no appreciable quantity of blood was obtained in unsuccessful attempts. Applied Curle v Police on what constitutes a blood specimen.",
+    "precedent_application_specific": "The Court extensively applied Chadderton's seven principles on arbitrary detention in the context of blood alcohol testing. It distinguished Police v Eades as an urban case not applicable to rural policing context. It applied the 'narrow' interpretation of 'normal medical procedures' from Gullery, focusing on the physical extraction method rather than ancillary matters. It distinguished Bostock on the facts, finding no appreciable quantity of blood was obtained in the unsuccessful attempts."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood specimen analysis certificate",
+        "admissible": true,
+        "reason": "No impropriety found. Detention was not arbitrary or longer than reasonably necessary. Blood specimen was taken in accordance with normal medical procedures. Chain of custody was adequate.",
+        "quote": "The appellant was apprehended. He failed a breath screening test. He was unable to provide a breath specimen. He was detained for a reasonable amount of time for the taking of a blood specimen. That blood specimen was taken using normal medical procedures. That specimen was handled in accordance with police practice and delivered to the laboratory in a condition that enabled proper analysis. The certificate of analysis is admissible as evidence against the defendant."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Rural policing context with limited medical resources. Multiple unsuccessful attempts to obtain blood specimen by first nurse. Storage of specimen in cool locker rather than refrigerator. Geographic isolation requiring travel between Tekapo, Fairlie, Geraldine and Timaru.",
+    "reasoning_summary": "The High Court dismissed the appeal, finding the District Court Judge had correctly determined that: (1) the 97-minute detention period was not arbitrary or longer than reasonably necessary given the rural context and practical difficulties in locating available medical personnel; (2) the Constable acted reasonably in choosing to go to Timaru Hospital where sampling was confirmed available rather than attempting to locate practitioners in Geraldine; (3) the blood specimen was taken in accordance with normal medical procedures, with unsuccessful attempts not constituting 'blood specimens' as no appreciable quantity was obtained; (4) the Constable's presence during the procedure did not breach normal medical procedures; (5) police were not required to call the first nurse as evidence; (6) only two specimens were taken (by the second nurse); and (7) storage in a cool locker was adequate and the ESR certificate confirmed no deterioration. The Court noted that even if impropriety had been found, the s 30 balancing would have favoured admission given the modest nature of any breach, the officer's good faith, the rural context, and the seriousness of drink-driving."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_3_factors.d_seriousness_of_offence.engaged",
+      "s30_3_factors.h_urgency.engaged"
+    ],
+    "reviewer_notes": "The court engaged in a hypothetical s 30 balancing exercise at [100]-[102] even though it found no impropriety. I have marked factors d and h as 'engaged: true' based on this discussion, though technically the court did not need to reach s 30. The court's primary finding was that no impropriety occurred, so most s 30(3) factors were not engaged in the actual decision. The seriousness of offence and urgency factors were only mentioned in the hypothetical balancing.",
+    "processed_date": "2026-07-30T20:05:06.848763",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.72,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:05:06.849570",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2116,
+          "end_position": 2119,
+          "parsed_value": 1.0,
+          "context": " Constable attempted to arrange the attendance of >>>one<<< of two Fairlie doctors who\ncustomarily take blood"
+        },
+        {
+          "text": "two",
+          "start_position": 2123,
+          "end_position": 2126,
+          "parsed_value": 2.0,
+          "context": "ble attempted to arrange the attendance of one of >>>two<<< Fairlie doctors who\ncustomarily take blood sample"
+        },
+        {
+          "text": "two",
+          "start_position": 2225,
+          "end_position": 2228,
+          "parsed_value": 2.0,
+          "context": "es at Fairlie. Neither were available. Similarly, >>>two<<< nurses the Constable\ntried to arrange to take a b"
+        },
+        {
+          "text": "two",
+          "start_position": 2907,
+          "end_position": 2910,
+          "parsed_value": 2.0,
+          "context": "n the journey to Timaru as the appellant required >>>two<<< more\ncomfort stops on a journey of less than one "
+        },
+        {
+          "text": "one",
+          "start_position": 2956,
+          "end_position": 2959,
+          "parsed_value": 1.0,
+          "context": " two more\ncomfort stops on a journey of less than >>>one<<< hour.\n[10]\nUpon arrival at Timaru Hospital, an at"
+        },
+        {
+          "text": "two",
+          "start_position": 7274,
+          "end_position": 7277,
+          "parsed_value": 2.0,
+          "context": "w interpretation\nof ‘blood specimen’), being only >>>two<<< by the second nurse and no viable specimens\nby th"
+        },
+        {
+          "text": "two",
+          "start_position": 10191,
+          "end_position": 10194,
+          "parsed_value": 2.0,
+          "context": "from the first nurse material?\n(e)\nWere more than >>>two<<< blood specimens taken from the appellant?\n(f)\nWas"
+        },
+        {
+          "text": "three",
+          "start_position": 14943,
+          "end_position": 14948,
+          "parsed_value": 3.0,
+          "context": "ing failed to complete a breath screening test\non >>>three<<< occasions and having on 16 occasions failed to pr"
+        },
+        {
+          "text": "two",
+          "start_position": 15282,
+          "end_position": 15285,
+          "parsed_value": 2.0,
+          "context": "there was the driving from\nFairlie to Timaru, the >>>two<<< stops for the appellant to urinate, the waiting p"
+        },
+        {
+          "text": "one",
+          "start_position": 18089,
+          "end_position": 18092,
+          "parsed_value": 1.0,
+          "context": "rpose of his own. Again, the issue will likely\nbe >>>one<<< of reasonableness.\n(f)\nThe time reasonably requir"
+        },
+        {
+          "text": "one",
+          "start_position": 26826,
+          "end_position": 26829,
+          "parsed_value": 1.0,
+          "context": "(a)\nthe nurse tried to take a blood specimen from >>>one<<< arm;\n(b)\nshe then tried to take a blood specimen "
+        },
+        {
+          "text": "two",
+          "start_position": 27272,
+          "end_position": 27275,
+          "parsed_value": 2.0,
+          "context": "ond nurse agreed in cross-examination that, after >>>two<<< (unsuccessful) attempts\nto take blood from a pers"
+        },
+        {
+          "text": "two",
+          "start_position": 28138,
+          "end_position": 28141,
+          "parsed_value": 2.0,
+          "context": "e, Mr Tobeck submitted there had accordingly been\n>>>two<<< departures from “normal medical procedures”. Firs"
+        },
+        {
+          "text": "two",
+          "start_position": 28235,
+          "end_position": 28238,
+          "parsed_value": 2.0,
+          "context": ". First, through the first nurse making more than >>>two<<<\nattempts to obtain a blood specimen before transf"
+        },
+        {
+          "text": "four",
+          "start_position": 28675,
+          "end_position": 28679,
+          "parsed_value": 4.0,
+          "context": "15 Ms McRae\nobserved that in Curle there had been >>>four<<< unsuccessful attempts before a final, successful "
+        },
+        {
+          "text": "three",
+          "start_position": 29398,
+          "end_position": 29403,
+          "parsed_value": 3.0,
+          "context": " the finding it was.”\n[63]\nMs McRae submitted the >>>three<<< (unsuccessful) attempts in this case to obtain a "
+        },
+        {
+          "text": "three",
+          "start_position": 31085,
+          "end_position": 31090,
+          "parsed_value": 3.0,
+          "context": " the patient's needs.”\nDiscussion — first nurse's >>>three<<< attempts\n[66]\nIn considering Mr Tobeck's submissi"
+        },
+        {
+          "text": "three",
+          "start_position": 31174,
+          "end_position": 31179,
+          "parsed_value": 3.0,
+          "context": "obeck's submissions relating to the first nurse's >>>three<<< attempts, the Judge expressly\nfavoured what he re"
+        },
+        {
+          "text": "one",
+          "start_position": 32362,
+          "end_position": 32365,
+          "parsed_value": 1.0,
+          "context": "Gullery.\n[68]\nPut another way, it makes sense for >>>one<<< nurse who has repeatedly failed to obtain a blood"
+        },
+        {
+          "text": "five",
+          "start_position": 33899,
+          "end_position": 33903,
+          "parsed_value": 5.0,
+          "context": "\npart of the blood-taking process”. He identified >>>five<<< reasons for that submission:\n“(a)\nthe first nurse"
+        },
+        {
+          "text": "three",
+          "start_position": 34451,
+          "end_position": 34456,
+          "parsed_value": 3.0,
+          "context": "s and the\nreasons for attempts to take blood from >>>three<<< different sites; and\n(e)\nthe first nurse could ha"
+        },
+        {
+          "text": "two",
+          "start_position": 35946,
+          "end_position": 35949,
+          "parsed_value": 2.0,
+          "context": "cimen was obtained.\nIssue 4: were there more than >>>two<<< blood specimens taken from the appellant?\nStatuto"
+        },
+        {
+          "text": "two",
+          "start_position": 36723,
+          "end_position": 36726,
+          "parsed_value": 2.0,
+          "context": "the legislation authorises only the extraction of >>>two<<< specimens. 22 Mahon\nJ found that “[a]ny appreciab"
+        },
+        {
+          "text": "two",
+          "start_position": 36972,
+          "end_position": 36975,
+          "parsed_value": 2.0,
+          "context": "estion had extracted blood\non each of their first >>>two<<< procedures (albeit less than one cc), each of tho"
+        },
+        {
+          "text": "one",
+          "start_position": 37005,
+          "end_position": 37008,
+          "parsed_value": 1.0,
+          "context": "h of their first two procedures (albeit less than >>>one<<< cc), each of those samples of blood constituted\na"
+        },
+        {
+          "text": "two",
+          "start_position": 37270,
+          "end_position": 37273,
+          "parsed_value": 2.0,
+          "context": " feature of Bostock was that on each of\nthe first >>>two<<< attempts, appreciable quantities of blood were ob"
+        },
+        {
+          "text": "one",
+          "start_position": 38009,
+          "end_position": 38012,
+          "parsed_value": 1.0,
+          "context": "defendant. The Constable indicated\nhe was at most >>>one<<<-and-a-half metres distant from where the first nu"
+        },
+        {
+          "text": "two",
+          "start_position": 40626,
+          "end_position": 40629,
+          "parsed_value": 2.0,
+          "context": "of this submission turned on a difference between >>>two<<< guidelines, which Mr Tobeck had\nexplored in the c"
+        },
+        {
+          "text": "one",
+          "start_position": 43019,
+          "end_position": 43022,
+          "parsed_value": 1.0,
+          "context": "e police station?\nA. That can happen, yes, that's >>>one<<< of the options.\nQ. And then there's a process whe"
+        },
+        {
+          "text": "one",
+          "start_position": 43296,
+          "end_position": 43299,
+          "parsed_value": 1.0,
+          "context": "d specimen is kept in a fridge, you said, ‘that's >>>one<<< option’.\nWhat do you consider to be the other opt"
+        },
+        {
+          "text": "one",
+          "start_position": 45569,
+          "end_position": 45572,
+          "parsed_value": 1.0,
+          "context": " The variation\nin guidelines is not evidence that >>>one<<< of the means of storage is the only appropriate m"
+        },
+        {
+          "text": "three",
+          "start_position": 47969,
+          "end_position": 47974,
+          "parsed_value": 3.0,
+          "context": "and Transport Act 1998, s 56(2) — maximum penalty >>>three<<< months'\nimprisonment or $4,500 fine.\n2\nI refer in"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

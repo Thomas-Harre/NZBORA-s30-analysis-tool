@@ -1,0 +1,304 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Herlund v Police",
+    "year": 2015,
+    "citation": "[2015] NZHC 1767",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Whata J",
+    "counsel_prosecution": "J V Barry; Meredith Connell, Crown Solicitors, Auckland",
+    "counsel_defence": "P H H Tomlinson"
+  },
+  "charges_context": {
+    "nature_of_charges": "Various drug related offences, including possession of a class A drug namely methamphetamine for the purpose of supply, precursor substances, and equipment and other materials used in the production of methamphetamine",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against pre-trial ruling admitting evidence obtained through search of motel unit"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence obtained from search of motel room including electronic scales, laptop, removable hard drives, SIM cards, bong, and methamphetamine",
+    "evidence_categories": [
+      "drugs_physical",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - unlawful entry into motel room",
+        "quote": "The breach in this case was not a mere technical breach. Rather it is more substantial, namely that the grounds for entry did not exist and the appellant's rights under s 21 of the New Zealand Bill of Rights Act 1990 were breached."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Unlawful entry constituting breach of s 21 NZBORA, though officers acted in good faith with honest but ill-founded belief"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "In my view there must be at least some cogent information upon which to support the suspicion that 'an emergency response' is required. In the present case, the constable conceded under cross-examination that he in fact had no information as to the whereabouts of the female and in particular no information that she was in fact in the appellant's motel unit. On the contrary, he had the advice of a neighbour that she had in fact left the premises. It is difficult, therefore, to say that the constable had reasonable grounds for a suspicion that there was a risk to the life and/or safety of the female requiring an emergency response... In those circumstances, I respectfully disagree with Judge Ronayne's conclusion that the police officers had a reasonable basis to suspect that the female's safety and welfare needed to be assessed by way of entry into the appellant's unit. The entry was accordingly unlawful.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_exclusion",
+      "quote": "I accept that Mr Herlund enjoyed a reasonable expectation of privacy in his motel room, though of a lesser kind that one might expect at their usual residential address. This is an important factor to be weighed... I do not consider that the intrusion was serious — it was search of the property was brief and did not involve highly invasive investigative techniques — the evidence obtained was readily observable.",
+      "note": "Court found the right important but the intrusion not serious, creating a mixed picture under this factor"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "The constable was acting in good faith and in furtherance of a legitimate purpose, namely his concern about the well-being of the unknown female. Unlike the facts in R v Hjelmstrom cited by Mr Tomlinson, this is not a case of deliberate misleading conduct about the proper legal basis for entry. The constable held a genuine belief that entry was necessary to secure the safety of the female and that this provided a proper basis for entry. If he had been factually right about that, he could have lawfully entered the premises. He was, it transpires, wrong about this, but that was a factual error and was only misleading to the extent of the honest misapprehension as to the facts. The nature of the impropriety was therefore low.",
+      "note": "Court characterized this as good faith with factual error, not deliberate or reckless conduct"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As Mr Tomlinson observed, the evidence is important to the police case.",
+      "note": "Court acknowledged evidence was important to prosecution case"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The alleged offending is serious — while it is at the lower end of the spectrum of offending of this type, probably at the top of Band 1 or bottom of Band 2 of Fatu, possession of methamphetamine for supply attracts a maximum sentence of life imprisonment reflecting deep societal concerns about it.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I do not think that given the circumstances there was an alternative available to the Police in a context where the constable held a genuine belief that the female was injured and may have needed urgent assistance.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "Appellant submitted there was no alternative remedy and had already been in custody for six months, but court did not expressly address this factor"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "While objectively assessed, urgent entry was not necessary, as noted I am satisfied that the Constable genuinely believed it was necessary to enter to provide urgent assistance to the unknown female.",
+      "note": "Court found officer genuinely believed entry necessary to avoid danger to female, though objectively it was not"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "While objectively assessed, urgent entry was not necessary, as noted I am satisfied that the Constable genuinely believed it was necessary to enter to provide urgent assistance to the unknown female.",
+      "note": "Same analysis as factor (g) - subjective belief in urgency though objectively not urgent"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Low weight given to impropriety due to good faith and factual error",
+      "quote": "In my view the exclusion of the evidence would be disproportionate to the impropriety in this case."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted balancing exercise and concluded exclusion would be disproportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Ashby v R CA 455/2013 [2013] NZCA 631",
+        "case_name": "Ashby v R",
+        "neutral_citation": "[2013] NZCA 631",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Hjelmstrom (2003) 20 CRNZ 208 (CA)",
+        "case_name": "R v Hjelmstrom",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Nouri v R [2012] NZCA 35",
+        "case_name": "Nouri v R",
+        "neutral_citation": "[2012] NZCA 35",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Fatu [2006] 2 NZLR 72 (CA)",
+        "case_name": "R v Fatu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Tawhiri [2013] DCR 421",
+        "case_name": "R v Tawhiri",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 2013
+      },
+      {
+        "verbatim": "Police v Ngaitai [2013] DCR 193",
+        "case_name": "Police v Ngaitai",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 2013
+      }
+    ],
+    "precedent_application": "Court applied Williams for test of reasonable grounds to suspect; Ashby for threshold of emergency response under s 14; Nouri for reduced privacy expectation in motel rooms; Fatu for sentencing bands for methamphetamine offending; distinguished Hjelmstrom as involving deliberate misleading conduct unlike present case",
+    "specific_reasoning": "Court distinguished this case from Hjelmstrom on basis that officer here held genuine belief in lawful basis for entry, whereas Hjelmstrom involved deliberate misleading conduct. Court also distinguished Hamed, Tawhiri and Ngaitai as factually too removed to provide assistance."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from motel room search including drugs and drug-related items",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to impropriety - low nature of impropriety (good faith, factual error), serious offending, important evidence, no alternative techniques available, officer's genuine belief in urgency and danger",
+        "quote": "In those circumstances, I endorse the conclusion reached by the District Court Judge, namely that the evidence ought to be admitted. The impropriety of the search is not such as to warrant exclusion of the evidence in terms of s 30(1) of the Evidence Act 2006."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved warrantless entry under s 14 Search and Surveillance Act 2012 based on emergency response powers. Officer had genuine but objectively unreasonable belief that female was injured in room requiring emergency entry. Information available to officer (that female had left premises) contradicted basis for emergency entry. Court found reduced privacy expectation in motel room compared to residential address.",
+    "reasoning_summary": "High Court found entry unlawful as officer lacked reasonable grounds to suspect emergency requiring entry, given information that female had left premises. However, evidence admitted as exclusion would be disproportionate: officer acted in good faith with genuine (though mistaken) belief in emergency; intrusion not serious; offending serious; no alternative techniques available; nature of impropriety low (factual error not deliberate misconduct)."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed s 30 analysis. Court explicitly addressed most s 30(3) factors. Factor (f) alternative remedies was raised by appellant but not expressly addressed by court in its analysis. Court did not expressly invoke 'effective and credible system of justice' language from s 30(2)(b) second limb.",
+    "processed_date": "2026-07-30T14:16:46.564346",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.96,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:16:46.564800",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 3632,
+          "end_position": 3635,
+          "parsed_value": 2.0,
+          "context": " information that a female was being\nassaulted by >>>two<<< other females outside the same motel. On arriving"
+        },
+        {
+          "text": "two",
+          "start_position": 4200,
+          "end_position": 4203,
+          "parsed_value": 2.0,
+          "context": "utside and that this female had been assaulted by >>>two<<< other unknown females.\nHe then said that a neighb"
+        },
+        {
+          "text": "one",
+          "start_position": 5286,
+          "end_position": 5289,
+          "parsed_value": 1.0,
+          "context": "d that there was no female there and there was no >>>one<<< injured at the room at\nthe time.”\n[6]\nThe constab"
+        },
+        {
+          "text": "one",
+          "start_position": 6375,
+          "end_position": 6378,
+          "parsed_value": 1.0,
+          "context": "er that he wanted “to make sure that there was no >>>one<<<\nin there that was hurt or injured as a result of "
+        },
+        {
+          "text": "six",
+          "start_position": 10995,
+          "end_position": 10998,
+          "parsed_value": 6.0,
+          "context": "and the appellant has already been in custody for >>>six<<<\nmonths in regard to the charges. There was no eme"
+        },
+        {
+          "text": "two",
+          "start_position": 12239,
+          "end_position": 12242,
+          "parsed_value": 2.0,
+          "context": "lt taking place at the time against\nthe female by >>>two<<< females.\n(b)\nThe motel was very quiet when the of"
+        },
+        {
+          "text": "three",
+          "start_position": 13843,
+          "end_position": 13848,
+          "parsed_value": 3.0,
+          "context": "racting a starting point for that charge alone of >>>three<<< to four years'\nimprisonment.\n(e)\nThere was no rea"
+        },
+        {
+          "text": "four",
+          "start_position": 13852,
+          "end_position": 13856,
+          "parsed_value": 4.0,
+          "context": " starting point for that charge alone of three to >>>four<<< years'\nimprisonment.\n(e)\nThere was no realistic a"
+        },
+        {
+          "text": "two",
+          "start_position": 15208,
+          "end_position": 15211,
+          "parsed_value": 2.0,
+          "context": "per threshold test relevant to this case requires >>>two<<< elements to be established namely:\n(a)\nThat there"
+        },
+        {
+          "text": "one",
+          "start_position": 20502,
+          "end_position": 20505,
+          "parsed_value": 1.0,
+          "context": "y in his motel room, though of a\nlesser kind that >>>one<<< might expect at their usual residential address. "
+        },
+        {
+          "text": "two",
+          "start_position": 23383,
+          "end_position": 23386,
+          "parsed_value": 2.0,
+          "context": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305; and >>>two<<< District Court\ndecisions, R v Tawhiri [2013] DCR "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "He v Police",
+    "year": 2022,
+    "citation": "[2022] NZHC 2618",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Jagose J",
+    "counsel_prosecution": "P J O'Boyle; Meredith Connell, Auckland",
+    "counsel_defence": "C Mitchell"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood-alcohol (146 milligrams of alcohol per 100 millilitres of blood)",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court conviction; High Court dismissed appeal and affirmed admission of blood test evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood specimen showing 146 milligrams of alcohol per 100 millilitres of blood",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay and to be informed of that right",
+        "quote": "At issue was if the blood test was admissible, if obtained without prefatory breath tests; in breach of Mr He's rights to legal counsel on detention; or under threat of arrest without advice of the availability of bail."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Judge found that Mr He was afforded opportunity to consult with a solicitor in private, and that the right to legal counsel inherently being to consult in private was satisfied"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Judge Bonnar was satisfied the breath tests were conducted on and failed by Mr He; the right to legal counsel inherently being to consult in private, he was afforded opportunity to consult with a solicitor in private; and the blood test was not 'improperly obtained'.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach occurred, so did not assess importance or seriousness of intrusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "technical",
+      "direction": "favours_admission",
+      "quote": "In Mr He's circumstances, the sergeant's secondary and essentially supportive role in the test procedure administration, taken together with Mr He's subsequent access to legal counsel, makes any impropriety insubstantial.",
+      "note": "Court considered hypothetically that even if there was impropriety, it would be insubstantial"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There is no dispute with the blood testing procedure or result.",
+      "note": "Evidence was reliable and properly obtained procedurally"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "And driving with excess blood-alcohol levels is serious offending under the Land Transport Act, with significant safety and social consequences.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Consequences of refusal to take blood test equivalent to offence itself",
+        "direction": "favours_admission",
+        "quote": "That particularly is so in terms of s 30(3)'s factors when 'a refusal to take a blood test [has] the same consequences as driving with excess blood alcohol'."
+      },
+      {
+        "description": "Lack of causative link between police conduct and consent to blood sample",
+        "direction": "favours_admission",
+        "quote": "There is therefore no reasonable basis to contend for any 'causative link' between the sergeant's behaviour and Mr He's compliance in providing a blood sample. The circumstances do not raise any case for unfairness."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Insubstantial; any impropriety would be slight",
+      "quote": "In Mr He's circumstances, the sergeant's secondary and essentially supportive role in the test procedure administration, taken together with Mr He's subsequent access to legal counsel, makes any impropriety insubstantial."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Even if there was a causative link between police conduct and Mr He's consent to give a blood sample, his apprehension of arrest would only have relied on so slight an impropriety by police as to be unable to overcome the countervailing weight of a reliable and workable justice system."
+    },
+    "note": "Court conducted hypothetical balancing exercise even though it found no impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Ellicock v Courtney (1992) 8 CRNZ 390 (HC) at 398",
+        "case_name": "Ellicock v Courtney",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Noble (1986) 2 CRNZ 583 (HC)",
+        "case_name": "R v Noble",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1986
+      },
+      {
+        "verbatim": "Misa v R [2019] NZSC 134, [2020] 1 NZLR 85",
+        "case_name": "Misa v R",
+        "neutral_citation": "[2019] NZSC 134",
+        "court": "NZSC",
+        "year": 2019
+      },
+      {
+        "verbatim": "R v Sungsuwan [2005] NZSC 57, [2006] 1 NZLR 730",
+        "case_name": "R v Sungsuwan",
+        "neutral_citation": "[2005] NZSC 57",
+        "court": "NZSC",
+        "year": 2005
+      },
+      {
+        "verbatim": "Matenga v R [2009] NZSC 18, [2009] 3 NZLR 145",
+        "case_name": "Matenga v R",
+        "neutral_citation": "[2009] NZSC 18",
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Wiley v R [2016] NZCA 28, [2016] 3 NZLR 1",
+        "case_name": "Wiley v R",
+        "neutral_citation": "[2016] NZCA 28",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Sena v Police [2019] NZSC 55, [2019] 1 NZLR 575",
+        "case_name": "Sena v Police",
+        "neutral_citation": "[2019] NZSC 55",
+        "court": "NZSC",
+        "year": 2019
+      },
+      {
+        "verbatim": "Otis v Police [2019] NZCA 231",
+        "case_name": "Otis v Police",
+        "neutral_citation": "[2019] NZCA 231",
+        "court": "NZCA",
+        "year": 2019
+      },
+      {
+        "verbatim": "McAllister v R [2014] NZCA 175, [2014] 2 NZLR 764",
+        "case_name": "McAllister v R",
+        "neutral_citation": "[2014] NZCA 175",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Murdoch v Police [2019] NZCA 366",
+        "case_name": "Murdoch v Police",
+        "neutral_citation": "[2019] NZCA 366",
+        "court": "NZCA",
+        "year": 2019
+      },
+      {
+        "verbatim": "Williams v R [2020] NZCA 666",
+        "case_name": "Williams v R",
+        "neutral_citation": "[2020] NZCA 666",
+        "court": "NZCA",
+        "year": 2020
+      },
+      {
+        "verbatim": "Auckland City Council v Dixon [1985] 2 NZLR 489 (CA)",
+        "case_name": "Auckland City Council v Dixon",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1985
+      },
+      {
+        "verbatim": "Langton v Police [1993] 1 NZLR 655 (CA)",
+        "case_name": "Langton v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Goodwin [1993] 2 NZLR 153 (CA)",
+        "case_name": "R v Goodwin",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Re Securitibank (No 31) (1984) 1 PRNZ 514 (HC)",
+        "case_name": "Re Securitibank (No 31)",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1984
+      },
+      {
+        "verbatim": "Police v Bishop [1991] 2 NZLR 388 (CA)",
+        "case_name": "Police v Bishop",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1991
+      },
+      {
+        "verbatim": "Police v Kohler [1993] 3 NZLR 129 (CA)",
+        "case_name": "Police v Kohler",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      }
+    ],
+    "precedent_application": "Court applied Ellicock v Courtney test requiring prosecution to negate unfairness as a reasonable possibility where credible narrative supports conclusion consent was obtained unfairly. Court distinguished between inducing consent by threat of arrest versus warning of consequences of refusal, citing Langton v Police. Applied Dixon principle that if arrest is mentioned, bail must also be mentioned to avoid misrepresentation.",
+    "specific_reasoning": "Court found no credible narrative of unfairness because: (1) no evidence any officer threatened arrest; (2) constable could not recall mention of arrest; (3) Mr He's own evidence did not suggest threat of arrest, only that he felt threatened by sergeant's behaviour; (4) video showed sergeant calm though moderately firm; (5) Mr He appeared heated and argumentative, not fearful. Court concluded circumstances did not raise case for unfairness requiring prosecution to negate, and therefore Ellicock test not triggered."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood specimen test result",
+        "admissible": true,
+        "reason": "Not improperly obtained; no breach of right to counsel; no unfairness in obtaining consent; even if slight impropriety, exclusion would not be proportionate given insubstantial nature of any impropriety and seriousness of offence",
+        "quote": "Mr He's blood sample accordingly is admissible. No miscarriage of justice has occurred, still less on the Judge's assessment of the evidence. The Judge did not err."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved question of whether failure to mention bail when arrest was raised (or perceived) vitiated consent to blood test. Court conducted hypothetical s 30 analysis even though it found no impropriety. Appeal characterized as 'fishing expedition' looking for rather than at evidence. Sergeant who interceded was not called as witness by prosecution.",
+    "reasoning_summary": "High Court dismissed appeal from District Court conviction for excess blood-alcohol. Court found no impropriety in obtaining blood sample because: (1) no evidence police threatened arrest; (2) appellant's subjective fear of arrest not based on police conduct but his own understanding; (3) appellant had access to legal counsel after sergeant's intercession; (4) video evidence showed sergeant calm and appellant argumentative, not fearful. Court held even if slight impropriety existed, exclusion would not be proportionate given insubstantial nature of any breach, reliability of evidence, seriousness of offence, and that refusal to provide sample carries same consequences as the offence itself. No miscarriage of justice occurred."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court conducted hypothetical s 30 balancing even though it found no impropriety. The s 30(3) factors engaged reflect this hypothetical analysis. The characterization of any impropriety as 'insubstantial' and 'slight' is clear from paragraphs 19-20. Court's discussion of seriousness of offence and nature/quality of evidence are explicit.",
+    "processed_date": "2026-07-30T17:37:26.399226",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.8,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:37:26.400063",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1066,
+          "end_position": 1069,
+          "parsed_value": 2.0,
+          "context": "00 millilitres of blood.\nBackground\n[2]\nMr He and >>>two<<< passengers were stopped in his car at a police ch"
+        },
+        {
+          "text": "one",
+          "start_position": 2835,
+          "end_position": 2838,
+          "parsed_value": 1.0,
+          "context": "idence given at trial by the constable, Mr He and >>>one<<< of his\npassengers — including a 15-second video c"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

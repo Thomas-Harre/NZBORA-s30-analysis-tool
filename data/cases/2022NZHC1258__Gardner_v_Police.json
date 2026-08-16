@@ -1,0 +1,485 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Gardner v Police",
+    "year": 2022,
+    "citation": "[2022] NZHC 1258",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Isac J",
+    "counsel_prosecution": "H Farquhar; Crown Solicitor, Luke Cunningham Clere, Wellington",
+    "counsel_defence": "E Hall"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of a firearm and possession of ammunition pursuant to s 45(1) of the Arms Act 1983",
+    "offence_categories": [
+      "firearms"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal from District Court pre-trial decision admitting evidence. High Court reversed and excluded evidence."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Modified starter pistol and magazine containing six rounds of live ammunition",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure",
+        "quote": "the degree of intrusion into the right, as the District Court found, was serious"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The s 21 right 'holds a constitutional balance between the state and citizens by preserving space for individual freedom and protection against unlawful and arbitrary intrusion by state agents'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "before the District Court and this Court, police accepted the exercise of warrantless powers of search was unlawful because the vehicle was secure and a search warrant could have been obtained once the folding knife had been located",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "the degree of intrusion into the right, as the District Court found, was serious. Police undertook an extensive and thorough going search of the vehicle lasting almost 45 minutes, finding evidence of potential offences on four separate occasions.",
+      "note": "Judge found the intrusion serious and this weighed in favour of exclusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_exclusion",
+      "quote": "So, I accept this was a serious breach of its type and, clearly, as I have indicated, must be considered reckless and was an invasion into the defendant's privacy, which should have been avoided.",
+      "note": "This quote is from the District Court judgment but adopted by the High Court"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There is no argument that the unlawful search obtained real and compelling evidence in support of the firearms charges. This factor clearly weighs in favour of admission.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Overall, the relevant circumstances do not fall at the higher end of seriousness. The alleged offending is, at most, moderately serious.",
+      "note": "High Court found District Court erred in treating offending as serious. High Court found it moderately serious, which appears to be treated as neutral rather than favouring admission"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "police accepted the exercise of warrantless powers of search was unlawful because the vehicle was secure and a search warrant could have been obtained once the folding knife had been located",
+      "note": "A search warrant was available but not used"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There is no evidence to explain the failure by police to obtain a warrant or why they made a decision to continue with a warrantless search in circumstances where there was no urgency and the vehicle was secure at the police station.",
+      "note": "Absence of urgency favoured exclusion"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "serious breach requiring exclusion",
+      "quote": "Exclusion of the evidence is proportionate having regard both to the impropriety and the need for an effective and credible system of justice."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Exclusion of the evidence is proportionate having regard both to the impropriety and the need for an effective and credible system of justice."
+    },
+    "note": "High Court found exclusion proportionate, albeit by a narrow margin"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Ngan [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "R v Ngan",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312, [2017] 2 NZLR 433",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Tuato v R [2011] NZCA 278",
+        "case_name": "Tuato v R",
+        "neutral_citation": "[2011] NZCA 278",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "Holdem v R [2014] NZCA 546",
+        "case_name": "Holdem v R",
+        "neutral_citation": "[2014] NZCA 546",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Casey v R [2021] NZCA 29",
+        "case_name": "Casey v R",
+        "neutral_citation": "[2021] NZCA 29",
+        "court": "NZCA",
+        "year": 2021
+      },
+      {
+        "verbatim": "R v Waterfield [1964] 1 QB 164",
+        "case_name": "R v Waterfield",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1964
+      },
+      {
+        "verbatim": "R v Iti [2012] NZHC 1130",
+        "case_name": "R v Iti",
+        "neutral_citation": "[2012] NZHC 1130",
+        "court": "NZHC",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Richardson CA450/02, 25 March 2003",
+        "case_name": "R v Richardson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "R v Corner CA291/87, CA329/87, 17 March 1988",
+        "case_name": "R v Corner",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1988
+      },
+      {
+        "verbatim": "Roberts v Police (1993) 10 CRNZ 451",
+        "case_name": "Roberts v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350 (CA)",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Wichman [2015] NZSC 198, [2016] 1 NZLR 753",
+        "case_name": "R v Wichman",
+        "neutral_citation": "[2015] NZSC 198",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Reti [2020] NZSC 16, [2020] 1 NZLR 108",
+        "case_name": "R v Reti",
+        "neutral_citation": "[2020] NZSC 16",
+        "court": "NZSC",
+        "year": 2020
+      }
+    ],
+    "precedent_application": "The High Court applied Underwood v R's approach requiring assessment of seriousness under s 30(3)(d) based on specific facts rather than inherent nature of charge. The Court also engaged extensively with inventory search authorities (Ngan, Tuato, Holdem, Casey) but expressed disagreement with the current state of law, stating it would have found the initial inventory search unlawful had it been open to do so.",
+    "specific_reasoning": "The Court found the District Court erred by treating firearms offences as inherently serious without assessing the specific circumstances. Following Underwood, the Court considered factors including: type of firearm (pistol), circumstances of possession (unloaded, in bag in rear seat, not readily accessible), reason for possession (protection from gang threats), and context (on bail for drug charges but firearm not related to drug dealing). This led to a finding of moderate rather than high seriousness."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Modified starter pistol and ammunition",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety. Moderately serious offending, serious intrusion into s 21 right, search warrant available but not used, no urgency, reckless breach.",
+        "quote": "Balancing the relevant s 30(3) factors, I consider the evidence of the search ought to be excluded, albeit by a narrow margin."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case contains significant obiter dicta on inventory searches. The judge expressed the view that, had it been open to him, he would have found the initial inventory search itself unlawful, which would have made the breach even more fundamental. The judge was critical of the expansion of inventory search powers beyond the Supreme Court's decision in R v Ngan and questioned whether s 96 of the Land Transport Act actually authorizes routine inventory searches of impounded vehicles.",
+    "reasoning_summary": "The High Court allowed the appeal and excluded the evidence. The Court found the District Court erred in two key respects: (1) treating firearms offences as inherently serious without assessing the specific circumstances, and (2) giving determinative weight to general deterrence. Applying the correct approach, the Court found the offending was moderately serious, the intrusion into s 21 was serious, a search warrant was available but not used, and there was no urgency. On balance, albeit narrowly, exclusion was proportionate. The Court also expressed significant reservations about the current state of law on inventory searches, suggesting the initial entry may itself have been unlawful."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The case contains extensive obiter dicta on inventory searches that the judge was bound by Court of Appeal authority to follow but disagreed with. The judge's alternative view (that the initial inventory search was unlawful) is clearly stated but was not the basis of the decision. The seriousness factor is coded as 'neutral' because while the Court found the offending 'moderately serious', this appears to have been treated as not favouring admission (unlike the District Court's finding of seriousness which favoured admission).",
+    "processed_date": "2026-07-30T17:34:00.686536",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.95,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:34:00.687304",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 1881,
+          "end_position": 1885,
+          "parsed_value": 4.0,
+          "context": "e charges arose from another routine traffic stop >>>four<<< months earlier, on 4 September\n2020. 2\n[4]\nOn sto"
+        },
+        {
+          "text": "six",
+          "start_position": 3282,
+          "end_position": 3285,
+          "parsed_value": 6.0,
+          "context": "stol together with a separate\nmagazine containing >>>six<<< rounds of live ammunition. It is unclear whether "
+        },
+        {
+          "text": "one",
+          "start_position": 7784,
+          "end_position": 7787,
+          "parsed_value": 1.0,
+          "context": "tems.”\nGrounds of appeal\n[16]\nMr Gardner advanced >>>one<<< principal challenge. He says in admitting the evi"
+        },
+        {
+          "text": "four",
+          "start_position": 12050,
+          "end_position": 12054,
+          "parsed_value": 4.0,
+          "context": "charges, Ms Hall points to the maximum penalty of >>>four<<< years'\nimprisonment, the likelihood of a starting"
+        },
+        {
+          "text": "four",
+          "start_position": 12308,
+          "end_position": 12312,
+          "parsed_value": 4.0,
+          "context": "f\nseriousness based on a likely starting point of >>>four<<< years' imprisonment is no longer good law, 14 Ms\n"
+        },
+        {
+          "text": "three",
+          "start_position": 15004,
+          "end_position": 15009,
+          "parsed_value": 3.0,
+          "context": "g the place of general deterrence.\n[31]\nThere are >>>three<<< critical s 30(3) factors engaged by Mr Gardner's "
+        },
+        {
+          "text": "one",
+          "start_position": 16302,
+          "end_position": 16305,
+          "parsed_value": 1.0,
+          "context": "sment, 20 unlawful possession of a firearm is\nnot >>>one<<< of them. With respect, I prefer the approach adva"
+        },
+        {
+          "text": "four",
+          "start_position": 16930,
+          "end_position": 16934,
+          "parsed_value": 4.0,
+          "context": "cing starting point would be materially less than >>>four<<< years. For example, small-scale\ncommercial cultiv"
+        },
+        {
+          "text": "One",
+          "start_position": 17333,
+          "end_position": 17336,
+          "parsed_value": 1.0,
+          "context": "kely to be a better\nindicator of the seriousness. >>>One<<< such consideration is offending that involves a t"
+        },
+        {
+          "text": "five",
+          "start_position": 18439,
+          "end_position": 18443,
+          "parsed_value": 5.0,
+          "context": "of this case, the respective maximum\npenalties of >>>five<<< years and four years' imprisonment do not provide"
+        },
+        {
+          "text": "four",
+          "start_position": 18454,
+          "end_position": 18458,
+          "parsed_value": 4.0,
+          "context": "he respective maximum\npenalties of five years and >>>four<<< years' imprisonment do not provide a complete bas"
+        },
+        {
+          "text": "one",
+          "start_position": 24047,
+          "end_position": 24050,
+          "parsed_value": 1.0,
+          "context": "ssion of seriousness in Underwood, deterrence, as >>>one<<< aspect\nof seriousness, must be treated as just an"
+        },
+        {
+          "text": "one",
+          "start_position": 25689,
+          "end_position": 25692,
+          "parsed_value": 1.0,
+          "context": " breach of s 21. Thereafter, the police error was >>>one<<< of process.\nThey could have obtained a search war"
+        },
+        {
+          "text": "one",
+          "start_position": 31743,
+          "end_position": 31746,
+          "parsed_value": 1.0,
+          "context": "nt on to suggest that: 43\n“An excessive search or >>>one<<< conducted for an ulterior purpose, in order, for "
+        },
+        {
+          "text": "one",
+          "start_position": 32914,
+          "end_position": 32917,
+          "parsed_value": 1.0,
+          "context": "e\nendeavoured to show, a true inventory search is >>>one<<< carried out for the benefit of the owner of\nthe p"
+        },
+        {
+          "text": "one",
+          "start_position": 36487,
+          "end_position": 36490,
+          "parsed_value": 1.0,
+          "context": "rmine the purpose of the common law duty to allow >>>one<<< party, albeit the\nowner of the property, to exert"
+        },
+        {
+          "text": "one",
+          "start_position": 36702,
+          "end_position": 36705,
+          "parsed_value": 1.0,
+          "context": "vehicle gives rise to a bailment\nrelationship. On >>>one<<< view, it does not because there is no element of "
+        },
+        {
+          "text": "one",
+          "start_position": 37797,
+          "end_position": 37800,
+          "parsed_value": 1.0,
+          "context": "r of relegating breaches of fundamental rights to >>>one<<< consideration amongst\nothers informing the admiss"
+        },
+        {
+          "text": "one",
+          "start_position": 39265,
+          "end_position": 39268,
+          "parsed_value": 1.0,
+          "context": "\n[75]\nRegardless, the position following Ngan was >>>one<<< of qualified acceptance of inventory searches, pr"
+        },
+        {
+          "text": "four",
+          "start_position": 42279,
+          "end_position": 42283,
+          "parsed_value": 4.0,
+          "context": "inutes, finding evidence of potential offences on >>>four<<< separate occasions.\nExcept for the initial search"
+        },
+        {
+          "text": "six",
+          "start_position": 43901,
+          "end_position": 43904,
+          "parsed_value": 6.0,
+          "context": "ellant was indefinitely disqualified from driving >>>six<<< years earlier, on 22 April 2015, on a charge\nof d"
+        },
+        {
+          "text": "four",
+          "start_position": 44003,
+          "end_position": 44007,
+          "parsed_value": 4.0,
+          "context": "driving while disqualified.\n4\nMaximum sentence of >>>four<<< years' imprisonment.\n5\nEvidence Act 2006, s 30(2)"
+        },
+        {
+          "text": "four",
+          "start_position": 44787,
+          "end_position": 44791,
+          "parsed_value": 4.0,
+          "context": "]. The Court of Appeal in Williams noted that the >>>four<<< year starting point may\nnot apply in offences inv"
+        },
+        {
+          "text": "two",
+          "start_position": 45862,
+          "end_position": 45865,
+          "parsed_value": 2.0,
+          "context": " in a criminal group were the more serious of the >>>two<<< types of charges. He described the\ncharges under "
+        },
+        {
+          "text": "four",
+          "start_position": 46000,
+          "end_position": 46004,
+          "parsed_value": 4.0,
+          "context": "us nature, as reflected in the maximum penalty of >>>four<<<\nyears, but in the scale of things such charges ar"
+        },
+        {
+          "text": "one",
+          "start_position": 46587,
+          "end_position": 46590,
+          "parsed_value": 1.0,
+          "context": "n size, easily capable of being held and fired in >>>one<<< hand, and easily able to be\nconcealed and hidden’"
+        },
+        {
+          "text": "two",
+          "start_position": 47250,
+          "end_position": 47253,
+          "parsed_value": 2.0,
+          "context": "nishable by imprisonment, and serious in that the >>>two<<<\nmilitary-style semi-automatic weapons were unlawf"
+        },
+        {
+          "text": "one",
+          "start_position": 48121,
+          "end_position": 48124,
+          "parsed_value": 1.0,
+          "context": " at [40]: charges for possession of a shotgun and >>>one<<< shotgun\nshell were serious when viewed in the wid"
+        },
+        {
+          "text": "one",
+          "start_position": 51125,
+          "end_position": 51128,
+          "parsed_value": 1.0,
+          "context": "and in some cases it will be necessary to balance >>>one<<< right against another in\nconsidering whether ther"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

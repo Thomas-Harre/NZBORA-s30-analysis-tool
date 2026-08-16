@@ -1,0 +1,360 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Department of Internal Affairs v Dalton",
+    "year": 2008,
+    "citation": "DC Christchurch CRN08009501980, 18 December 2008",
+    "court": "NZDC",
+    "court_location": "Christchurch",
+    "judge_name": "Judge P R Kellar",
+    "counsel_prosecution": "S Poore; Raymond Donnelly & Co., Solicitors",
+    "counsel_defence": "J Rapley; White Fox & Jones, Solicitors"
+  },
+  "charges_context": {
+    "nature_of_charges": "18 charges of possessing objectionable publications without lawful excuse or reasonable authority, knowing or having reasonable cause to believe that the publications were objectionable",
+    "offence_categories": [
+      "sexual",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial application challenging admissibility of evidence obtained pursuant to search warrant and seeking stay of proceedings"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Computer hard drive, computer discs containing objectionable images, and video-recorded interview admissions",
+    "evidence_categories": [
+      "digital_electronic",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "Accordingly, the defendant submitted that the search was unlawful and unreasonable in terms of s 21 of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court examined whether the search warrant application met statutory requirements and whether any breach of s 21 NZBORA occurred"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Hence, on the balance of probabilities I do not consider that the evidence was improperly obtained. It is therefore unnecessary to carry out the balancing exercise contained within s 30(2)(b) of the Evidence Act.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Whilst conceding that the right to privacy is an important right, and any intrusion into it, characterised as serious, counsel for the informant submitted that the nature of the impropriety was neither deliberate, reckless nor done in bad faith.",
+      "note": "This was discussed in the context of the hypothetical balancing exercise, though the court ultimately found no impropriety"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "neutral",
+      "quote": "The defendant did not advance the case on the basis that bad faith was involved but rather the application was characterised by counsel for the defendant as 'reckless'. ... counsel for the informant submitted that the nature of the impropriety was neither deliberate, reckless nor done in bad faith.",
+      "note": "Defence characterised as reckless; prosecution denied this; court ultimately found no impropriety so did not resolve this characterisation"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence is undoubtedly probative of an allegation that objectionable material was at the address and is critical to the prosecution. The informant submits that the evidence obtained is real evidence of high quality in that it depicts children involved in sexually explicit activities with other children and with adults.",
+      "note": "Discussed in context of hypothetical balancing exercise"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In terms of categorisation of seriousness counsel for the defendant submits the current charges are not serious. In Campbell it was held that similar offending was considered serious offending because of the public interest in protecting children. The informant submits that upon conviction a starting point for the offending would be in vicinity of four years imprisonment before the application of mitigating factors relevant to the offending or to the offender. As such the offending would come within the definition of 'serious crime' as described in Williams.",
+      "note": "Discussed in context of hypothetical balancing exercise; maximum penalty noted as 5 years imprisonment or $50,000 fine"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Counsel for the defendant submits that the informant did not make any inquiries with neighbours to find out if the defendant lived at the address. No inquiries were made to determine whether there were computers on the premises. No inquiries were made to see whether the user name was still operating and still sharing objectionable material.",
+      "note": "Discussed in context of hypothetical balancing exercise"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Finally, counsel submitted that there was no urgency associated with the application.",
+      "note": "Discussed in context of hypothetical balancing exercise and delay issue"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Delay in applying for search warrant (approximately 11-12 months between obtaining ISP information and applying for warrant)",
+        "direction": "favours_exclusion",
+        "quote": "The defence submits that applicants must explain any delay in applying for a warrant ... The application for the warrant was applied for approximately 12 months later. The defence submits that the judicial officer could have been misled into believing that the ISP search warrant information identifying the address occurred recently."
+      },
+      {
+        "description": "Connection between warrant and admissions (whether admissions were tainted by any impropriety in warrant)",
+        "direction": "favours_admission",
+        "quote": "The informant submits that the accused made admissions when interviewed by Inspector Wilson prior to seizure of his computer. Accordingly it is submitted those admissions are not tainted by any subsequent impropriety that may be found in respect of the search warrant or the seizure of the computer."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety so did not reach the balancing exercise: 'Hence, on the balance of probabilities I do not consider that the evidence was improperly obtained. It is therefore unnecessary to carry out the balancing exercise contained within s 30(2)(b) of the Evidence Act.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] 3 NZLR 207",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Poelman (2004) 21 CRNZ 69, (CA)",
+        "case_name": "R v Poelman",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Fox CA292/02, 4 November 2002",
+        "case_name": "R v Fox",
+        "neutral_citation": "CA292/02",
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Rock [2008] NZCA 81",
+        "case_name": "R v Rock",
+        "neutral_citation": "[2008] NZCA 81",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Bryham v Department of Internal Affairs HC Whangarei CRI 2007-488-39, 22 August 2007",
+        "case_name": "Bryham v Department of Internal Affairs",
+        "neutral_citation": "HC Whangarei CRI 2007-488-39",
+        "court": "NZHC",
+        "year": 2007
+      },
+      {
+        "verbatim": "McColl (1999) 17 CRNZ 136; 5 HRNZ 256 (CA)",
+        "case_name": "McColl",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "W v R (1998) 16 CRNZ 33",
+        "case_name": "W v R",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1998
+      }
+    ],
+    "precedent_application": "The court applied the principles from R v Williams extensively, particularly regarding the requirements for search warrant applications, the test of 'reasonable grounds to believe', the need to explain delays, and the requirement to identify sources of information. The court also applied Williams regarding when an unlawful search may nevertheless be reasonable (technical or inconsequential procedural breach).",
+    "specific_reasoning": "The court adopted a 'realistic approach' from R v Fox, noting that 'reasonable grounds are to be looked at in all the circumstances and in a common sense way'. The court applied R v Rock regarding reliability of information obtained through electronic means. The court distinguished McColl on delay, noting that unlike McColl where information was two and half months old and not disclosed, here the delay was disclosed but unexplained, and the nature of computer-stored evidence meant it was likely still reliable despite the delay."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Computer hard drive, computer discs, and physical items seized pursuant to search warrant",
+        "admissible": true,
+        "reason": "Search warrant application provided sufficient information for issuing officer to have reasonable grounds to believe evidence would be found at the address; evidence not improperly obtained",
+        "quote": "The evidence, which was obtained by execution of the search warrant, was not improperly obtained."
+      },
+      {
+        "evidence_category": "Video-recorded interview and admissions",
+        "admissible": true,
+        "reason": "Admissions made prior to seizure of computer and not tainted by any impropriety in warrant",
+        "quote": "The informant submits that the accused made admissions when interviewed by Inspector Wilson prior to seizure of his computer. Accordingly it is submitted those admissions are not tainted by any subsequent impropriety that may be found in respect of the search warrant or the seizure of the computer."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved a challenge to a search warrant application for child pornography offences where the warrant was sought approximately 11-12 months after the DIA obtained information identifying the defendant's address from an ISP. The defendant also sought a stay of proceedings for undue delay. The court found the delay in applying for the warrant was unexplained but not fatal because computer-stored evidence is likely to remain available and reliable. The court also rejected the stay application, finding the delay from warrant execution to charging (18 months) was not such as to prejudice the defendant's right to a fair trial.",
+    "reasoning_summary": "The court conducted a detailed paragraph-by-paragraph analysis of the search warrant application affidavit, finding that while it had deficiencies (conclusory statements, failure to name the inspector, typographical error in date, lack of detail in some areas), when read as a whole it provided sufficient information for the issuing officer to have reasonable grounds to believe evidence would be found at the defendant's address. The court emphasized that applications should be read with common sense and in context. The court found the 11-12 month delay in applying for the warrant, while unexplained, did not render the information unreliable given the nature of computer-stored evidence. The court distinguished cases where delay was fatal, noting those involved concealment of delay or different types of evidence. Having found no impropriety, the court did not need to conduct the s 30(2)(b) balancing exercise, though it had received submissions on the s 30(3) factors."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The court discussed s 30(3) factors in detail even though it ultimately found no impropriety and did not reach the balancing exercise. I have recorded these as 'engaged: true' because the court did discuss them, though in the context of a hypothetical balancing exercise. The court's ultimate finding was that no impropriety occurred, so the s30_2a_impropriety_finding is 'no'. The stay application for undue delay was also dismissed.",
+    "processed_date": "2026-07-30T10:50:22.698162",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.84,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[6].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Christchurch CRN08009501980, 18 December 2008'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:50:22.698819",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 3356,
+          "end_position": 3359,
+          "parsed_value": 1.0,
+          "context": "t service provider (“ISP”). Mr Peacock identified >>>one<<< of the users as\nbeing KazaaliteK++@KaZaA. Mr Peac"
+        },
+        {
+          "text": "Four",
+          "start_position": 3482,
+          "end_position": 3486,
+          "parsed_value": 4.0,
+          "context": "ailable from that user name and viewed\nthe files. >>>Four<<< of the files depicted a pre-pubescent girl posing"
+        },
+        {
+          "text": "one",
+          "start_position": 4949,
+          "end_position": 4952,
+          "parsed_value": 1.0,
+          "context": "he Papanui\nPolice Station. He was interviewed for >>>one<<< hour.\n[12]\nDuring the interview, Mrs Wilson expla"
+        },
+        {
+          "text": "ten",
+          "start_position": 5889,
+          "end_position": 5892,
+          "parsed_value": 10.0,
+          "context": "hat he would have images of children younger than >>>ten<<< years of age;\nf)\nHe employed the search terms “10"
+        },
+        {
+          "text": "ten",
+          "start_position": 6966,
+          "end_position": 6969,
+          "parsed_value": 10.0,
+          "context": "s room.\n[15]\nThe exhibits were not examined until >>>ten<<< months later on 19 October 2007. Mr Sturgeon bega"
+        },
+        {
+          "text": "one",
+          "start_position": 7326,
+          "end_position": 7329,
+          "parsed_value": 1.0,
+          "context": " and noted that the hard drive had a fault.\nAlso, >>>one<<< of the computer chips was unusually hot. It requi"
+        },
+        {
+          "text": "one",
+          "start_position": 31511,
+          "end_position": 31514,
+          "parsed_value": 1.0,
+          "context": "till lived at the 181 Queensbury St, Christchurch >>>one<<< year later. The defence submits\nthat the delay of"
+        },
+        {
+          "text": "four",
+          "start_position": 35280,
+          "end_position": 35284,
+          "parsed_value": 4.0,
+          "context": "g point for the\noffending would be in vicinity of >>>four<<< years imprisonment before the application of miti"
+        },
+        {
+          "text": "one",
+          "start_position": 39351,
+          "end_position": 39354,
+          "parsed_value": 1.0,
+          "context": "ation for the search warrant can be safely put to\n>>>one<<< side and the questions and answers given by the d"
+        },
+        {
+          "text": "one",
+          "start_position": 41202,
+          "end_position": 41205,
+          "parsed_value": 1.0,
+          "context": " the application that inspectors (of which she is >>>one<<<) perform “duties”.\n\nDepartment of Internal Affair"
+        },
+        {
+          "text": "one",
+          "start_position": 43289,
+          "end_position": 43292,
+          "parsed_value": 1.0,
+          "context": "uggestive of objectionable\npublications\n[88]\nWhen >>>one<<< views the conclusions in paragraphs 5, 6 and 7 ag"
+        },
+        {
+          "text": "one",
+          "start_position": 45968,
+          "end_position": 45971,
+          "parsed_value": 1.0,
+          "context": "ce such file names are objectionable. The name of >>>one<<< of the files includes a reference to\n“angela01 … "
+        },
+        {
+          "text": "four",
+          "start_position": 48871,
+          "end_position": 48875,
+          "parsed_value": 4.0,
+          "context": "ading of Ms Wilson's affidavit as a whole reveals >>>four<<< general matters: First that\non 19 January 2006 an"
+        },
+        {
+          "text": "one",
+          "start_position": 49957,
+          "end_position": 49960,
+          "parsed_value": 1.0,
+          "context": "ause to suspect commission of an offence inclines >>>one<<<\nto the view the issuing officer may have adopted "
+        },
+        {
+          "text": "two",
+          "start_position": 51170,
+          "end_position": 51173,
+          "parsed_value": 2.0,
+          "context": "ng officer that the information had been\nsupplied >>>two<<< and half months earlier. The Court found that tha"
+        },
+        {
+          "text": "three",
+          "start_position": 54104,
+          "end_position": 54109,
+          "parsed_value": 3.0,
+          "context": "8. From\nhis first appearance there was a delay of >>>three<<< months until a fixture on 15 September 2008.\n[105"
+        },
+        {
+          "text": "one",
+          "start_position": 54693,
+          "end_position": 54696,
+          "parsed_value": 1.0,
+          "context": "nly some of the counts were stayed in relation\nto >>>one<<< complainant. The defence submits that the case is"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

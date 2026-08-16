@@ -1,0 +1,455 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Razouk v Police",
+    "year": 2022,
+    "citation": "[2022] NZHC 28",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Edwards J",
+    "counsel_prosecution": "J G L Garden for Respondent; Luke Cunningham Clere (Office of the Crown Solicitor), Wellington",
+    "counsel_defence": "K F Preston for Appellant"
+  },
+  "charges_context": {
+    "nature_of_charges": "Three charges of receiving stolen property over $1,000",
+    "offence_categories": [
+      "property",
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from pre-trial ruling by Judge N J Sainsbury in District Court"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Stolen property found in warrantless searches of person, car, and storage unit",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "The warrantless search of the car breached the right to be free from unreasonable search and seizure described in s 21 of the NZBORA."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The search of the car was unlawful and unreasonable, breaching s 21 NZBORA. The search of the storage unit also breached s 21 NZBORA."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "This conclusion renders the evidence obtained during this search 'improperly obtained' within the meaning of s 30 of the EA.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The warrantless search of the car breached the right to be free from unreasonable search and seizure described in s 21 of the NZBORA. There is no doubt that it is an important right. However, the expectation of privacy is less for a car than it is for residential property or person. The extent of the invasion into the right is correspondingly less also... The combination of these factors weighs in favour of exclusion of the evidence.",
+      "note": "Court also considered breach of s 133 SSA and IPP 11 Privacy Act in relation to storage unit"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_exclusion",
+      "quote": "The police did not act recklessly or in bad faith in searching the car. Nor can it be said that they were cavalier in their approach... However, at a more general level, the fact that these frontline police officers did not know how to make an oral application for a warrant is seriously concerning... The failure to ensure police officers receive the necessary training regarding oral applications for search warrants means these provisions are deprived of their force and effect. That directly undermines the effectiveness and credibility of the justice system and weighs in favour of exclusion of the evidence... The nature of the impropriety weighs in both directions, but on balance, I consider it favours exclusion of the evidence.",
+      "note": "Court found no bad faith or recklessness but was seriously concerned about lack of training on oral warrant applications"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained as a result of the search forms the basis of some, but not all, of the charges faced by Mr Razouk. This weighs in favour of the admission of the evidence.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The seriousness of the offences in this case is reflected in the maximum penalty for receiving of seven years' imprisonment. The value of the items found in the car had an estimated value of $22,000. An effective and credible system of justice requires those who offend to be held to account. I consider this factor to favour admission of the evidence.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In terms of other investigatory techniques available the most obvious was obtaining a warrant. This factor favours exclusion.",
+      "note": "Court found oral warrant application was available and practicable"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There are no alternative remedies to the exclusion of evidence that would provide effective redress to Mr Razouk.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no physical danger to police or others. I consider this factor favours exclusion also.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "As discussed, I do not consider the circumstances faced by the police were so urgent that an oral application for a warrant could not have been made. The threat of the defendants concealing or destroying evidence was not imminent. This factor favours exclusion.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Whether a warrant would have been granted if sought",
+        "direction": "favours_admission",
+        "quote": "I consider a warrant would have been granted if sought, and this factor favours admission."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant due to lack of training undermining statutory protections, but mitigated by absence of bad faith",
+      "quote": "The significance of the failure to ensure police officers are properly trained to make an oral application for a warrant would be clearly signalled if the evidence was ruled inadmissible. However, in the absence of any bad faith or recklessness by police, and given a warrant would likely have been granted, I cannot be satisfied that exclusion of the evidence obtained from the car would be proportionate in the circumstances of this case."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "An effective and credible system of justice requires those who offend to be held to account."
+    },
+    "note": "Court conducted separate balancing exercises for car search and storage unit search, reaching same conclusion for both"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Lethbridge v New Zealand Police [2018] NZHC 2240",
+        "case_name": "Lethbridge v Police",
+        "neutral_citation": "[2018] NZHC 2240",
+        "court": "NZHC",
+        "year": 2018
+      },
+      {
+        "verbatim": "Hall v R [2018] NZCA 279, [2019] 2 NZLR 325",
+        "case_name": "Hall v R",
+        "neutral_citation": "[2018] NZCA 279",
+        "court": "NZCA",
+        "year": 2018
+      },
+      {
+        "verbatim": "R v Sanders [1994] 3 NZLR 450 (CA)",
+        "case_name": "R v Sanders",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Bailey [2017] NZCA 211",
+        "case_name": "R v Bailey",
+        "neutral_citation": "[2017] NZCA 211",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Mellas v R [2020] NZCA 418",
+        "case_name": "Mellas v R",
+        "neutral_citation": "[2020] NZCA 418",
+        "court": "NZCA",
+        "year": 2020
+      },
+      {
+        "verbatim": "R v Alsford [2017] NZSC 42, [2017] 1 NZLR 710",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2017] NZSC 42",
+        "court": "NZSC",
+        "year": 2017
+      },
+      {
+        "verbatim": "Robinson v R [2017] NZCA 347",
+        "case_name": "Robinson v R",
+        "neutral_citation": "[2017] NZCA 347",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Power (1999) 17 CRNZ 662 (CA)",
+        "case_name": "R v Power",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      }
+    ],
+    "precedent_application": "Court applied Lethbridge framework for assessing lawfulness and reasonableness of searches. Applied R v Alsford on Privacy Act breaches. Followed Williams and Hamed on s 30 balancing test.",
+    "specific_reasoning": "Court emphasized warrant preference rule from Hall v R and applied Sanders test for 'reasonable grounds to believe'. Distinguished District Court's approach by finding lack of training on oral warrants cannot justify reliance on warrantless powers."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Search of person (rub-down)",
+        "admissible": true,
+        "reason": "Search was lawful and reasonable under s 85 SSA - no s 30 analysis required",
+        "quote": "Both the handcuffing and rub-down search were 'entirely justified' and 'represented sound police practice'. There was, therefore, no need to consider s 30 of the Evidence Act 2006 (EA)."
+      },
+      {
+        "evidence_category": "Search of car",
+        "admissible": true,
+        "reason": "Evidence improperly obtained but exclusion not proportionate to impropriety",
+        "quote": "However, in the absence of any bad faith or recklessness by police, and given a warrant would likely have been granted, I cannot be satisfied that exclusion of the evidence obtained from the car would be proportionate in the circumstances of this case. The evidence is ruled admissible at trial."
+      },
+      {
+        "evidence_category": "Search of storage unit",
+        "admissible": true,
+        "reason": "Evidence improperly obtained but exclusion not proportionate to impropriety",
+        "quote": "As with the evidence from the car, in the particular circumstances of this case, I consider that excluding the evidence would not be proportionate to the impropriety involved with the search. The evidence obtained is admissible, and this ground of appeal is dismissed."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Court was highly critical of police lack of training on oral warrant applications, stating 'The whole purpose of providing for warrants to be obtained in this way is to ensure that the right to be free from unreasonable search and seizure in s 21 of the NZBORA is protected. That right is not to be undermined by a lack of awareness and training on how to go about obtaining a warrant by phone.' Court also considered breach of Privacy Act IPP 11 in relation to storage unit information.",
+    "reasoning_summary": "High Court reversed District Court's finding that searches were lawful, holding that lack of training on oral warrant applications cannot justify reliance on warrantless powers. However, despite finding searches unlawful and unreasonable, admitted all evidence under s 30 balancing test due to absence of bad faith, likelihood warrant would have been granted, and seriousness of offences. Court emphasized that factors were 'finely balanced' but exclusion would not be proportionate."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court conducted detailed separate analyses for car and storage unit searches but reached same conclusion for both. The 'other factor' regarding whether warrant would have been granted was heavily weighted in favour of admission and appears to have been determinative in both balancing exercises.",
+    "processed_date": "2026-07-30T19:15:50.277506",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 1.0,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:15:50.277988",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 386,
+          "end_position": 391,
+          "parsed_value": 3.0,
+          "context": "s was\nadmissible at his trial; R was charged with >>>three<<< counts of receiving stolen property over $1,000; "
+        },
+        {
+          "text": "three",
+          "start_position": 475,
+          "end_position": 480,
+          "parsed_value": 3.0,
+          "context": "ty over $1,000; property had\nbeen found following >>>three<<< warrantless searches; R and Ms Ingham (‘I’) had b"
+        },
+        {
+          "text": "three",
+          "start_position": 3914,
+          "end_position": 3919,
+          "parsed_value": 3.0,
+          "context": "DGMENT OF EDWARDS J\nEdwards J\n[1]\nMr Razouk faces >>>three<<< charges of receiving stolen property over $1,000."
+        },
+        {
+          "text": "two",
+          "start_position": 4991,
+          "end_position": 4994,
+          "parsed_value": 2.0,
+          "context": " PSO allowed police to detain Mr Razouk for\nup to >>>two<<< hours. The officers placed handcuffs on Mr Razouk"
+        },
+        {
+          "text": "two",
+          "start_position": 6810,
+          "end_position": 6813,
+          "parsed_value": 2.0,
+          "context": "use police resources were stretched with at least >>>two<<< other incidents unfolding in the city and other\ni"
+        },
+        {
+          "text": "five",
+          "start_position": 7325,
+          "end_position": 7329,
+          "parsed_value": 5.0,
+          "context": "me the warrantless search was invoked, there were >>>five<<< officers on\nthe scene.\n[10]\nConstables Skinner an"
+        },
+        {
+          "text": "One",
+          "start_position": 7461,
+          "end_position": 7464,
+          "parsed_value": 1.0,
+          "context": "e at around 1.40 pm. Several syringes were found.\n>>>One<<< was full of liquid. Ms Ingham said it was “rinse”"
+        },
+        {
+          "text": "two",
+          "start_position": 9345,
+          "end_position": 9348,
+          "parsed_value": 2.0,
+          "context": " arrived shortly before the search commenced, and >>>two<<< other police officers (Constables\nCraven and Cram"
+        },
+        {
+          "text": "three",
+          "start_position": 10364,
+          "end_position": 10369,
+          "parsed_value": 3.0,
+          "context": "propriety.”\n[18]\nMr Razouk challenged each of the >>>three<<< searches undertaken by police.\n[19]\nAs to the sea"
+        },
+        {
+          "text": "one",
+          "start_position": 11090,
+          "end_position": 11093,
+          "parsed_value": 1.0,
+          "context": "ief and suspicion\nthat was relevant as he was the >>>one<<< undertaking the search. The Judge considered ther"
+        },
+        {
+          "text": "one",
+          "start_position": 15243,
+          "end_position": 15246,
+          "parsed_value": 1.0,
+          "context": " considered a warrant would have been granted had >>>one<<< been sought.\nThat factor weighed heavily in favou"
+        },
+        {
+          "text": "three",
+          "start_position": 19939,
+          "end_position": 19944,
+          "parsed_value": 3.0,
+          "context": "\nWith those principles in mind, I turn now to the >>>three<<< searches challenged on appeal.\nWas the search of "
+        },
+        {
+          "text": "two",
+          "start_position": 22189,
+          "end_position": 22192,
+          "parsed_value": 2.0,
+          "context": " between Mr Razouk and Ms Ingram. There\nwere only >>>two<<< officers on the scene at this time, and Constable"
+        },
+        {
+          "text": "one",
+          "start_position": 25127,
+          "end_position": 25130,
+          "parsed_value": 1.0,
+          "context": "erned\nthat if the car was left unattended, either >>>one<<< of these defendants would likely interfere with a"
+        },
+        {
+          "text": "one",
+          "start_position": 26362,
+          "end_position": 26365,
+          "parsed_value": 1.0,
+          "context": "rant which takes a decent amount of time. I wrote >>>one<<< three days ago and it\nprobably took five hours to"
+        },
+        {
+          "text": "three",
+          "start_position": 26366,
+          "end_position": 26371,
+          "parsed_value": 3.0,
+          "context": " which takes a decent amount of time. I wrote one >>>three<<< days ago and it\nprobably took five hours to write"
+        },
+        {
+          "text": "five",
+          "start_position": 26402,
+          "end_position": 26406,
+          "parsed_value": 5.0,
+          "context": ". I wrote one three days ago and it\nprobably took >>>five<<< hours to write it, but it depends on the complexi"
+        },
+        {
+          "text": "one",
+          "start_position": 26705,
+          "end_position": 26708,
+          "parsed_value": 1.0,
+          "context": " and so you have to do\nmultiple documents for the >>>one<<< search warrant then find someone who is available"
+        },
+        {
+          "text": "five",
+          "start_position": 28525,
+          "end_position": 28529,
+          "parsed_value": 5.0,
+          "context": "mately 1.30 pm on a Tuesday afternoon. There were >>>five<<<\nofficers at the scene. Each of the defendants wer"
+        },
+        {
+          "text": "seven",
+          "start_position": 38019,
+          "end_position": 38024,
+          "parsed_value": 7.0,
+          "context": "reflected in the maximum penalty for receiving of >>>seven<<<\nyears' imprisonment. The value of the items found"
+        },
+        {
+          "text": "two",
+          "start_position": 42805,
+          "end_position": 42808,
+          "parsed_value": 2.0,
+          "context": "it while police were\npresent. There were at least >>>two<<< police officers at the scene. It would have been "
+        },
+        {
+          "text": "one",
+          "start_position": 42871,
+          "end_position": 42874,
+          "parsed_value": 1.0,
+          "context": "ers at the scene. It would have been possible for >>>one<<< officer\nto stand guard at the storage unit (invok"
+        },
+        {
+          "text": "one",
+          "start_position": 43104,
+          "end_position": 43107,
+          "parsed_value": 1.0,
+          "context": "ot occur was because Sergeant Burger was the only >>>one<<< in his team who knew\nhow to apply for a warrant o"
+        },
+        {
+          "text": "one",
+          "start_position": 45422,
+          "end_position": 45425,
+          "parsed_value": 1.0,
+          "context": "non-compliance is necessary — is\na relatively low >>>one<<<. All that may be required is an indication of why"
+        },
+        {
+          "text": "one",
+          "start_position": 48402,
+          "end_position": 48405,
+          "parsed_value": 1.0,
+          "context": "chsliff) is troubling. A lack of training is only >>>one<<< step removed from ignorance of the law and is\nnot"
+        },
+        {
+          "text": "one",
+          "start_position": 49359,
+          "end_position": 49362,
+          "parsed_value": 1.0,
+          "context": "ld mean there was no evidence to support\nat least >>>one<<< of the charges of receiving. This favours admissi"
+        },
+        {
+          "text": "one",
+          "start_position": 50945,
+          "end_position": 50948,
+          "parsed_value": 1.0,
+          "context": " power of\nsearch due to a lack of training on the >>>one<<< hand, with the lack of bad faith and the fact tha"
+        },
+        {
+          "text": "seven",
+          "start_position": 51823,
+          "end_position": 51828,
+          "parsed_value": 7.0,
+          "context": "imes Act 1961, s 246. Maximum penalty (s 247(a)): >>>seven<<< years' imprisonment. Mr Razouk is jointly\ncharged"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

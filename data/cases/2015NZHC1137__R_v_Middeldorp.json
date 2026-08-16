@@ -1,0 +1,423 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Middeldorp",
+    "year": 2015,
+    "citation": "[2015] NZHC 1137",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Mallon J",
+    "counsel_prosecution": "G J Burston, P W Gardyne and M J Ferrier",
+    "counsel_defence": "J Bioletti for Mr Middeldorp; B Hunt and A Courtney for Ms Banton"
+  },
+  "charges_context": {
+    "nature_of_charges": "Dishonestly reproducing documents with intent to cause loss",
+    "offence_categories": [
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Post-conviction ruling on admissibility challenge to covert search following judge-alone trial"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Electronic records cloned from computer devices during covert search on 22 August 2012 and subsequent overt search on 24 October 2012",
+    "evidence_categories": [
+      "digital_electronic",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - covert search warrant executed simultaneously with overt cannabis warrant, misleading occupants about authority to be on property",
+        "quote": "I am uneasy about the covert search that was undertaken here... When the officers arrived at Mr Middeldorp and Ms Banton's home they were misled about the authority which had been granted to the police to be on their property."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court expressed unease about the covert search but did not make a definitive finding that s 21 was breached, stating: 'It is not, however, necessary to reach a firm view on whether these matters meant that the search was unreasonable in breach of s 21 of the New Zealand Bill of Rights Act 1990 (NZBORA).'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "not_determined",
+    "basis": "unclear",
+    "quote": "It is not, however, necessary to reach a firm view on whether these matters meant that the search was unreasonable in breach of s 21 of the New Zealand Bill of Rights Act 1990 (NZBORA). That is because of the view I have reached about the effect of any such breach on the downstream evidence which I now discuss.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The cloning of electronic records from computers in a private home: '… raise[s] special privacy concerns, because of the nature and extent of information that they hold, and which searchers must examine, if a search is to be effective.'",
+      "note": "Court noted special privacy concerns with electronic records but did not reach final balancing because evidence was found not tainted"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court did not characterise the nature of any impropriety as it did not make a final finding on whether the search was improper"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court did not reach the s 30 balancing exercise because it found no real and substantial connection between any breach and the evidence relied upon at trial"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hodgkinson v R [2010] NZCA 457",
+        "case_name": "Hodgkinson v R",
+        "neutral_citation": "[2010] NZCA 457",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Dotcom v Attorney-General [2014] NZSC 199",
+        "case_name": "Dotcom v Attorney-General",
+        "neutral_citation": "[2014] NZSC 199",
+        "court": "NZSC",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v D (CA287/2010) [2011] NZCA 69",
+        "case_name": "R v D",
+        "neutral_citation": "[2011] NZCA 69",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Pou [2002] 3 NZLR 637 (CA)",
+        "case_name": "R v Pou",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      }
+    ],
+    "precedent_application": "The court applied the test from R v Williams for whether evidence is tainted by an earlier breach: whether there is a real and substantial connection between the breach and the evidence relied upon. The court found that even if the August covert search was improper, the October search evidence would have been obtained regardless, so there was no real and substantial connection.",
+    "specific_reasoning": "The court found that the October search warrant would have been granted based on the other information in the application even without the information from the August covert search. The application contained substantial independent grounds including intercepted communications, complainant information, and other evidence linking the defendants to fraudulent advertising. Therefore, applying Williams, the evidence from the October search was not tainted by any impropriety in the August search."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Electronic evidence from 22 August 2012 covert search",
+        "admissible": true,
+        "reason": "Crown did not rely on this evidence at trial",
+        "quote": "The Crown had not relied on evidence obtained from the 22 August 2012 search at the trial and that I had not relied on evidence from that search in my reasons for my verdicts."
+      },
+      {
+        "evidence_category": "Electronic evidence from 24 October 2012 search",
+        "admissible": true,
+        "reason": "No real and substantial connection to any impropriety in August search; evidence would have been obtained regardless",
+        "quote": "I am satisfied that there is no real and substantial connection between any breach of s 21 in respect of the 22 August 2012 search and the evidence obtained from the 24 October 2012 search. The evidence from the October search would have been obtained regardless of the August search. The evidence obtained from the 24 October 2012 search was not tainted by the 22 August 2012 search. It was therefore not 'improperly obtained'."
+      },
+      {
+        "evidence_category": "Video interview of Ms Banton",
+        "admissible": true,
+        "reason": "No prejudice arose from references to August search; Crown did not adduce those portions; defendant knew she was under arrest and her rights",
+        "quote": "I consider there was no prejudice to Ms Banton as claimed. To the extent that information from the August search was put to Ms Banton, the Crown did not seek to adduce that evidence."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a covert search warrant executed simultaneously with an overt cannabis search warrant, where the occupants were misled about the full scope of police authority. The court expressed concern about the lack of conditions on the covert warrant regarding access to cloned electronic information and protections for privileged/private information. However, the court ultimately found no taint because the evidence relied upon at trial came from a subsequent independent search that would have occurred regardless.",
+    "reasoning_summary": "The court declined to make a definitive finding on whether the August 2012 covert search breached s 21 NZBORA, expressing unease about the procedure but finding it unnecessary to decide the issue. The key reasoning was that even if the covert search was improper, it did not taint the October 2012 search evidence because: (1) the October search was always intended; (2) the October warrant application contained sufficient independent grounds without the August search information; and (3) there was no real and substantial connection between any breach and the evidence actually relied upon at trial. The court applied the Williams test for downstream taint and found the connection too attenuated."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_2a_impropriety_finding.improperly_obtained"
+    ],
+    "reviewer_notes": "The court explicitly declined to make a final determination on whether the evidence was improperly obtained, instead finding that even if it was, there was no taint of the downstream evidence. This is coded as 'not_determined' for the impropriety finding. The s 30(3) factors were largely not engaged because the court did not reach the balancing exercise. Only factor (a) regarding importance of rights was discussed in the context of expressing concern about the covert search procedure.",
+    "processed_date": "2026-07-30T14:13:01.669951",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.6,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:13:01.671130",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 3485,
+          "end_position": 3488,
+          "parsed_value": 1.0,
+          "context": "conversation\nbetween Mr Middeldorp and Mr Hendon (>>>one<<< of the other targets of the investigation) that M"
+        },
+        {
+          "text": "three",
+          "start_position": 7304,
+          "end_position": 7309,
+          "parsed_value": 3.0,
+          "context": "use upside down as he would show the officers the >>>three<<< places where the cannabis\nwas located, which he p"
+        },
+        {
+          "text": "two",
+          "start_position": 7443,
+          "end_position": 7446,
+          "parsed_value": 2.0,
+          "context": "Mr Middeldorp and Ms Banton left the\naddress with >>>two<<< officers.\n[11]\nDetective Andrews was one of the o"
+        },
+        {
+          "text": "one",
+          "start_position": 7484,
+          "end_position": 7487,
+          "parsed_value": 1.0,
+          "context": "ess with two officers.\n[11]\nDetective Andrews was >>>one<<< of the officers conducting the search. His role w"
+        },
+        {
+          "text": "Twenty",
+          "start_position": 8538,
+          "end_position": 8544,
+          "parsed_value": 20.0,
+          "context": "\nsuspected fraudulent advertising operation.\n[13]\n>>>Twenty<<< three cannabis plants and nine cuttings were loca"
+        },
+        {
+          "text": "three",
+          "start_position": 8545,
+          "end_position": 8550,
+          "parsed_value": 3.0,
+          "context": "ted fraudulent advertising operation.\n[13]\nTwenty >>>three<<< cannabis plants and nine cuttings were located in"
+        },
+        {
+          "text": "nine",
+          "start_position": 8571,
+          "end_position": 8575,
+          "parsed_value": 9.0,
+          "context": " operation.\n[13]\nTwenty three cannabis plants and >>>nine<<< cuttings were located in the search. This was les"
+        },
+        {
+          "text": "five",
+          "start_position": 10472,
+          "end_position": 10476,
+          "parsed_value": 5.0,
+          "context": "tails. In summary:\n(a)\nCloning was carried out of >>>five<<< devices described as the “XP desktop computer”, “"
+        },
+        {
+          "text": "one",
+          "start_position": 10641,
+          "end_position": 10644,
+          "parsed_value": 1.0,
+          "context": "partment 3”. 11\n(b)\nThere was complete cloning of >>>one<<< location in the “XP desktop computer” device, bei"
+        },
+        {
+          "text": "one",
+          "start_position": 10851,
+          "end_position": 10854,
+          "parsed_value": 1.0,
+          "context": " that computer.\n(c)\nThere was complete cloning of >>>one<<< location in the “graphics-department-3” device, b"
+        },
+        {
+          "text": "two",
+          "start_position": 11109,
+          "end_position": 11112,
+          "parsed_value": 2.0,
+          "context": "ork connection.\n(d)\nThere was complete cloning of >>>two<<< locations in the “nolene-pc” device, being the “u"
+        },
+        {
+          "text": "three",
+          "start_position": 11441,
+          "end_position": 11446,
+          "parsed_value": 3.0,
+          "context": "l hard\ndrive.\n(f)\nThere was incomplete cloning of >>>three<<< locations in the “server-qmi” device, being the\n“"
+        },
+        {
+          "text": "Two",
+          "start_position": 15298,
+          "end_position": 15301,
+          "parsed_value": 2.0,
+          "context": "at were obtained from the proceeds of crime.\n[21]\n>>>Two<<< police employees travelled to the SFO's offices i"
+        },
+        {
+          "text": "One",
+          "start_position": 15962,
+          "end_position": 15965,
+          "parsed_value": 1.0,
+          "context": "raudulent advertising investigation\nin July 2012. >>>One<<< of her tasks was to prepare the applications for "
+        },
+        {
+          "text": "one",
+          "start_position": 16185,
+          "end_position": 16188,
+          "parsed_value": 1.0,
+          "context": "hese in either late\nJuly or early August. She was >>>one<<< of the officers who attended the search on 22 Aug"
+        },
+        {
+          "text": "four",
+          "start_position": 17862,
+          "end_position": 17866,
+          "parsed_value": 4.0,
+          "context": "n the 22 August 2012 covert search was set out in >>>four<<<\nparagraphs of a 357 paragraph application. These "
+        },
+        {
+          "text": "one",
+          "start_position": 20609,
+          "end_position": 20612,
+          "parsed_value": 1.0,
+          "context": "thorise any constable at any time or times within\n>>>one<<< month from the date thereof to enter and search t"
+        },
+        {
+          "text": "one",
+          "start_position": 21350,
+          "end_position": 21353,
+          "parsed_value": 1.0,
+          "context": "e by day or by night.\n(8)\nIt is the duty of every >>>one<<< executing any search warrant to have it with him\n"
+        },
+        {
+          "text": "one",
+          "start_position": 21998,
+          "end_position": 22001,
+          "parsed_value": 1.0,
+          "context": "overt search\nwarrant at the same time as an overt >>>one<<<. In such a case the searching officers actively m"
+        },
+        {
+          "text": "three",
+          "start_position": 22292,
+          "end_position": 22297,
+          "parsed_value": 3.0,
+          "context": "s in respect of that search.\n[30]\nThe Crown makes >>>three<<< submissions about why this distinction is not val"
+        },
+        {
+          "text": "one",
+          "start_position": 28028,
+          "end_position": 28031,
+          "parsed_value": 1.0,
+          "context": "etween Mr Middeldorp and Mr Hendon. Mr\nHendon was >>>one<<< of the subjects of the investigation. The applica"
+        },
+        {
+          "text": "one",
+          "start_position": 28374,
+          "end_position": 28377,
+          "parsed_value": 1.0,
+          "context": "don during the surveillance period. Mr Hendon was >>>one<<< of Mr Middeldorp's top 10 contacts\nduring the sur"
+        },
+        {
+          "text": "one",
+          "start_position": 29422,
+          "end_position": 29425,
+          "parsed_value": 1.0,
+          "context": "een Mr Middeldorp and Mr Samut. Mr\nSamut was also >>>one<<< of Mr Middeldorp's top 10 contacts. Mr Samut was "
+        },
+        {
+          "text": "two",
+          "start_position": 29685,
+          "end_position": 29688,
+          "parsed_value": 2.0,
+          "context": "]\nThe application also provided information about >>>two<<< complainants who had received invoices which\nthey"
+        },
+        {
+          "text": "One",
+          "start_position": 29780,
+          "end_position": 29783,
+          "parsed_value": 1.0,
+          "context": "ich\nthey had referred to the Commerce Commission. >>>One<<< of those complainants had received invoices in\nre"
+        },
+        {
+          "text": "One",
+          "start_position": 30099,
+          "end_position": 30102,
+          "parsed_value": 1.0,
+          "context": " this publication to Mr Middeldorp and Ms Banton. >>>One<<< of these was an email address\nwhich was known to "
+        },
+        {
+          "text": "one",
+          "start_position": 30250,
+          "end_position": 30253,
+          "parsed_value": 1.0,
+          "context": " on 22 August 2012. However,\nputting that link to >>>one<<< side, the invoices were also linked to Mr Middeld"
+        },
+        {
+          "text": "two",
+          "start_position": 36913,
+          "end_position": 36916,
+          "parsed_value": 2.0,
+          "context": " evidence was that the photographs were taken for >>>two<<< reasons. First, they served as\na record of the pr"
+        },
+        {
+          "text": "one",
+          "start_position": 39271,
+          "end_position": 39274,
+          "parsed_value": 1.0,
+          "context": "arch that are absent in a covert search (that is, >>>one<<< deliberately undertaken without the\nknowledge of "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

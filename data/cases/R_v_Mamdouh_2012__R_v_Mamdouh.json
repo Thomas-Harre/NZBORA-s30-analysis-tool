@@ -1,0 +1,249 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Mamdouh",
+    "year": 2012,
+    "citation": "DC Wellington CRI-2011-085-1629, 30 August 2012",
+    "court": "NZDC",
+    "court_location": "Wellington",
+    "judge_name": "Judge I G Mill",
+    "counsel_prosecution": "Ms Ewing",
+    "counsel_defence": "Ms Hunt"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possessing morphine sulphate tablets for the purpose of supply; offering to supply drugs through cellphone messages",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Three morphine sulphate tablets and a cellphone",
+    "evidence_categories": [
+      "drugs_physical",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "If I am wrong about the lawfulness of the arrest I still find that in the circumstances of this case a search being conducted at the Police Station was not unreasonable in terms of s 21 of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court considered whether taking the accused to the Police Station for search was unreasonable under s 21 NZBORA, but found it was not unreasonable in the circumstances"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I find that the search was lawful and the items discovered are admissible in evidence.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found search lawful, so did not engage in s 30 balancing"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found search lawful, so did not engage in s 30 balancing"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court found search lawful, so did not engage in s 30 balancing"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Furthermore in the circumstances, such as the lawfulness of the search in the first instance, his attempt to hide drugs at the TAB prior to the search, the seriousness of the offending and the extent of the impropriety of taking him to the Police Station, that the evidence would be admissible as exclusion of the evidence would be disproportionate to the impropriety alleged.",
+      "note": "This was discussed in the alternative, in case the court was wrong about lawfulness"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Accused's attempt to hide drugs prior to search",
+        "direction": "favours_admission",
+        "quote": "Furthermore in the circumstances, such as the lawfulness of the search in the first instance, his attempt to hide drugs at the TAB prior to the search, the seriousness of the offending and the extent of the impropriety of taking him to the Police Station, that the evidence would be admissible as exclusion of the evidence would be disproportionate to the impropriety alleged."
+      },
+      {
+        "description": "Extent of the impropriety of taking him to the Police Station",
+        "direction": "favours_admission",
+        "quote": "Furthermore in the circumstances, such as the lawfulness of the search in the first instance, his attempt to hide drugs at the TAB prior to the search, the seriousness of the offending and the extent of the impropriety of taking him to the Police Station, that the evidence would be admissible as exclusion of the evidence would be disproportionate to the impropriety alleged."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Limited extent of impropriety",
+      "quote": "Furthermore in the circumstances, such as the lawfulness of the search in the first instance, his attempt to hide drugs at the TAB prior to the search, the seriousness of the offending and the extent of the impropriety of taking him to the Police Station, that the evidence would be admissible as exclusion of the evidence would be disproportionate to the impropriety alleged."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The s 30 analysis was conducted in the alternative, in case the court was wrong about the lawfulness of the search. The primary finding was that the search was lawful."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [],
+    "precedent_application": "No precedents cited in the judgment",
+    "specific_reasoning": "The court relied on statutory interpretation of s 18 Misuse of Drugs Act 1975 and s 21 NZBORA, finding that the power to detain for search includes the power to detain in a suitable place for the search to be conducted"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Morphine sulphate tablets and cellphone",
+        "admissible": true,
+        "reason": "Search was lawful under s 18 Misuse of Drugs Act 1975; Detective Dunn had reasonable grounds for belief; detention to Police Station was authorized; subsequent arrest for obstruction was justified",
+        "quote": "I find that the search was lawful and the items discovered are admissible in evidence."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved extensive covert surveillance and confidential informant information over several months. The court found that the power to detain under s 18(3) Misuse of Drugs Act includes the power to take a person to a suitable location (Police Station) for the search to be conducted, particularly where the initial location was a public place (TAB). The accused's attempts to hide evidence during the detention led to an arrest for obstruction before the search was completed.",
+    "reasoning_summary": "The court found Detective Dunn had reasonable grounds to believe the accused possessed controlled drugs based on: (1) confidential information from six sources over several months; (2) text message analysis showing drug dealing; (3) surveillance observations of meetings between the accused and Christopher Bunn; and (4) observation of a meeting on the day of the search. The court held that detention under s 18(3) includes taking a person to a suitable location for search. Even if this was wrong, the search would not be unreasonable under s 21 NZBORA, and in the alternative, exclusion would be disproportionate given the seriousness of offending and limited extent of any impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_3_factors.d_seriousness_of_offence",
+      "s30_2b_balance"
+    ],
+    "reviewer_notes": "The s 30 analysis appears only in paragraph 42 as an alternative finding in case the court was wrong about lawfulness. The primary finding was that the search was lawful, so technically s 30 balancing was not required. However, the court did engage with some s 30 factors in the alternative. The seriousness of offending and extent of impropriety were discussed together in a single sentence as part of the proportionality assessment.",
+    "processed_date": "2026-07-30T12:54:22.703396",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.56,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'DC Wellington CRI-2011-085-1629, 30 August 2012'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:54:22.703731",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 917,
+          "end_position": 922,
+          "parsed_value": 3.0,
+          "context": " of Drugs Act 1975.\n[2]\nAs a result of the search >>>three<<< morphine sulphate tablets were found together wit"
+        },
+        {
+          "text": "five",
+          "start_position": 2141,
+          "end_position": 2145,
+          "parsed_value": 5.0,
+          "context": "d signed evidence of Detective Dunn together with >>>five<<< affidavits sworn and filed by him.\nFour of these "
+        },
+        {
+          "text": "Four",
+          "start_position": 2181,
+          "end_position": 2185,
+          "parsed_value": 4.0,
+          "context": "ther with five affidavits sworn and filed by him.\n>>>Four<<< of these affidavits were sworn for the purpose of"
+        },
+        {
+          "text": "four",
+          "start_position": 2746,
+          "end_position": 2750,
+          "parsed_value": 4.0,
+          "context": "t is a\ncollection of all the information from the >>>four<<< prior affidavits together with additional materia"
+        },
+        {
+          "text": "Two",
+          "start_position": 3772,
+          "end_position": 3775,
+          "parsed_value": 2.0,
+          "context": " - redacted).\n[9]\nAs a result of information from >>>Two<<< Degrees Mobile received by Detective Dunn on 7 Ja"
+        },
+        {
+          "text": "Three",
+          "start_position": 4118,
+          "end_position": 4123,
+          "parsed_value": 3.0,
+          "context": "ext offers to sell drugs of various descriptions. >>>Three<<< texts on 11 December 2010\nrevealed that the user "
+        },
+        {
+          "text": "four",
+          "start_position": 4819,
+          "end_position": 4823,
+          "parsed_value": 4.0,
+          "context": "sing the\nname “Steve” or “Oz” on 28 occasions. On >>>four<<< occasions the user used the name “Sanjay”.\n[13]\nF"
+        },
+        {
+          "text": "six",
+          "start_position": 5428,
+          "end_position": 5431,
+          "parsed_value": 6.0,
+          "context": "ed).\n[14]\nThis confidential information came from >>>six<<< different sources and covered the period from Feb"
+        },
+        {
+          "text": "three",
+          "start_position": 12777,
+          "end_position": 12782,
+          "parsed_value": 3.0,
+          "context": " accused tried to secrete a small blister pack of\n>>>three<<< morphine sulphate tablets behind him. Detective P"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

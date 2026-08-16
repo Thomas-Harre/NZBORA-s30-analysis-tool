@@ -1,0 +1,419 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Briggs",
+    "year": 2020,
+    "citation": "[2020] NZDC 11392",
+    "court": "NZDC",
+    "court_location": "Auckland",
+    "judge_name": "Judge R J Collins",
+    "counsel_prosecution": "B Bosomworth",
+    "counsel_defence": "A Haskett"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result showing 889 micrograms of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "Having advised [Senior Constable A] that she had both consumed alcohol and had been driving she was required to undergo a breath screening test. She failed that test. She was required to accompany [Senior Constable A] to the Ellerslie Police Station for an evidential breath test or blood test or both. She did so accompany. ... I find Ms [Briggs] asked to ring her father, was told that she could not and that she could call a duty lawyer, which is what happened."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breach of right to consult lawyer of choice at critical stage of blood test election"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "It follows that we accept Mr Haskett's submission that the evidence was improperly obtained for the purposes of s 30.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Given the fundamental importance of the right breached and the serious intrusion upon it, we consider that the evidence ought to have been excluded.",
+      "note": "Court quoted from Ahuja v New Zealand Police regarding the importance of the right to consult a lawyer"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There is no effective remedy for the breach other than exclusion of the evidence.",
+      "note": "Court quoted from Ahuja finding no alternative remedy available"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The stance adopted by the constable could not be justified on the grounds of urgency.",
+      "note": "Court quoted from Ahuja noting absence of urgency"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious breach at critical stage",
+      "quote": "Although the combination of facts in Ahuja might make for a more compelling case for exclusion there is no material difference here nor principled basis to distinguish such that I could decline to follow the approach in Ahuja."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court applied Ahuja balancing approach and found exclusion proportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Ahuja v New Zealand Police [2019] NZCA 643",
+        "case_name": "Ahuja v New Zealand Police",
+        "neutral_citation": "[2019] NZCA 643",
+        "court": "NZCA",
+        "year": 2019
+      },
+      {
+        "verbatim": "Ministry of Transport v Noort",
+        "case_name": "Ministry of Transport v Noort",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      },
+      {
+        "verbatim": "Rae v Police",
+        "case_name": "Rae v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "Police v Hendy",
+        "case_name": "Police v Hendy",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      },
+      {
+        "verbatim": "Patel v Police",
+        "case_name": "Patel v Police",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      },
+      {
+        "verbatim": "Tolich v New Zealand Police HC Auckland (10 December 2002) Chambers J A175/02",
+        "case_name": "Tolich v New Zealand Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2002
+      },
+      {
+        "verbatim": "New Zealand Police v Gagas [2015] NZDC 25831",
+        "case_name": "New Zealand Police v Gagas",
+        "neutral_citation": "[2015] NZDC 25831",
+        "court": "NZDC",
+        "year": 2015
+      },
+      {
+        "verbatim": "New Zealand Police v [Kusek] [2019] NZDC 14473",
+        "case_name": "New Zealand Police v Kusek",
+        "neutral_citation": "[2019] NZDC 14473",
+        "court": "NZDC",
+        "year": 2019
+      },
+      {
+        "verbatim": "New Zealand Police v Dezpot [2015] NZDC 20922",
+        "case_name": "New Zealand Police v Dezpot",
+        "neutral_citation": "[2015] NZDC 20922",
+        "court": "NZDC",
+        "year": 2015
+      },
+      {
+        "verbatim": "New Zealand Police v Tolcher [2016] NZDC 11890",
+        "case_name": "New Zealand Police v Tolcher",
+        "neutral_citation": "[2016] NZDC 11890",
+        "court": "NZDC",
+        "year": 2016
+      },
+      {
+        "verbatim": "New Zealand Police v Brodie [2016] NZDC 11797",
+        "case_name": "New Zealand Police v Brodie",
+        "neutral_citation": "[2016] NZDC 11797",
+        "court": "NZDC",
+        "year": 2016
+      },
+      {
+        "verbatim": "New Zealand Police v Mumford [2016] NZDC 13408",
+        "case_name": "New Zealand Police v Mumford",
+        "neutral_citation": "[2016] NZDC 13408",
+        "court": "NZDC",
+        "year": 2016
+      },
+      {
+        "verbatim": "New Zealand Police v Wynyard [2016] NZDC 18766",
+        "case_name": "New Zealand Police v Wynyard",
+        "neutral_citation": "[2016] NZDC 18766",
+        "court": "NZDC",
+        "year": 2016
+      },
+      {
+        "verbatim": "New Zealand Police v Durkin [2017] NZDC 5138",
+        "case_name": "New Zealand Police v Durkin",
+        "neutral_citation": "[2017] NZDC 5138",
+        "court": "NZDC",
+        "year": 2017
+      },
+      {
+        "verbatim": "New Zealand Police v King [2017] NZDC 15166",
+        "case_name": "New Zealand Police v King",
+        "neutral_citation": "[2017] NZDC 15166",
+        "court": "NZDC",
+        "year": 2017
+      },
+      {
+        "verbatim": "New Zealand Police v Hipkins [2018] NZDC 4465",
+        "case_name": "New Zealand Police v Hipkins",
+        "neutral_citation": "[2018] NZDC 4465",
+        "court": "NZDC",
+        "year": 2018
+      },
+      {
+        "verbatim": "Scown v Police [2015] NZHC 106",
+        "case_name": "Scown v Police",
+        "neutral_citation": "[2015] NZHC 106",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1993
+      },
+      {
+        "verbatim": "Birchler v Police [2010] NZSC 109",
+        "case_name": "Birchler v Police",
+        "neutral_citation": "[2010] NZSC 109",
+        "court": "NZSC",
+        "year": 2010
+      }
+    ],
+    "precedent_application": "Court applied Ahuja v New Zealand Police directly, finding no material difference in facts and no principled basis to distinguish. Court also relied on Tolich for the proposition that s 77(3) admissibility is not discretionary. Court distinguished its own earlier decision in Gagas, acknowledging error in failing to address the two-tier offence regime.",
+    "specific_reasoning": "The court found that the refusal to allow the defendant to phone her father to obtain the name of a lawyer she should call was a breach of the right to consult a lawyer of choice at the critical stage of blood test election. Following Ahuja, the court held this breach made the evidence improperly obtained and that exclusion was proportionate given the fundamental importance of the right and serious intrusion upon it, with no effective alternative remedy."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": false,
+        "reason": "NZBORA breach - denial of right to consult lawyer of choice at critical stage",
+        "quote": "Therefore on that basis the charge will be and is dismissed."
+      },
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": false,
+        "reason": "Failure to comply with s 77(3A) Land Transport Act - used word 'prosecution' instead of 'conviction'",
+        "quote": "Therefore the charge against Ms [Briggs] is also dismissed on account of this factor because the result of the evidential breath test is inadmissible on account of the failure of the police officer to have complied the s 77(3) and (3A) of the Land Transport Act."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved two independent grounds for exclusion: (1) NZBORA breach regarding right to consult lawyer of choice, and (2) statutory non-compliance with Land Transport Act s 77(3A) regarding the wording of the blood test election advice. The court found the police had made a conscious policy decision to use 'prosecution' instead of 'conviction' in their procedure sheet, and refused to find reasonable compliance under s 64(2).",
+    "reasoning_summary": "The court dismissed the charge on two independent grounds. First, following Ahuja v New Zealand Police, the court found that denying the defendant's request to phone her father to obtain the name of a lawyer breached her right to consult a lawyer of choice at the critical stage of blood test election, and exclusion was proportionate. Second, the court found that the police use of the word 'prosecution' instead of 'conviction' in the Block J advice materially failed to comply with s 77(3A) of the Land Transport Act, particularly given the two-tier offence regime that distinguishes between infringement notices and convictions. The court refused to find reasonable compliance given the police had made a conscious policy decision to use different wording than Parliament required."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The court's s 30 analysis was conducted primarily by applying Ahuja v New Zealand Police. The judgment also addressed a separate statutory ground for inadmissibility under the Land Transport Act. The s 30(3) factors were not extensively discussed individually because the court followed the Ahuja precedent directly.",
+    "processed_date": "2026-07-30T16:38:46.241687",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.72,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[1].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[3].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[4].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[17].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:38:46.242284",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 8888,
+          "end_position": 8891,
+          "parsed_value": 1.0,
+          "context": "ake this finding fully cognisant of the fact\nthat >>>one<<< of the participants was affected by alcohol and t"
+        },
+        {
+          "text": "two",
+          "start_position": 9301,
+          "end_position": 9304,
+          "parsed_value": 2.0,
+          "context": "dismissed. The charge is to be dismissed\nbased on >>>two<<< of the reasons advanced by Mr Haskett. I therefor"
+        },
+        {
+          "text": "one",
+          "start_position": 15293,
+          "end_position": 15296,
+          "parsed_value": 1.0,
+          "context": "enied.”\n[21]\nIn this case the defendant requested >>>one<<< phone call to her father to ascertain the name of"
+        },
+        {
+          "text": "One",
+          "start_position": 15620,
+          "end_position": 15623,
+          "parsed_value": 1.0,
+          "context": "o take her home. He was contactable by cellphone. >>>One<<< call to him for that purpose would have taken\njus"
+        },
+        {
+          "text": "One",
+          "start_position": 15884,
+          "end_position": 15887,
+          "parsed_value": 1.0,
+          "context": "make a decision on whether to elect a blood\ntest. >>>One<<< phone call to her father was all that was needed "
+        },
+        {
+          "text": "One",
+          "start_position": 22153,
+          "end_position": 22156,
+          "parsed_value": 1.0,
+          "context": " between Block J and the\nrequirement of s 77(3A). >>>One<<< of those decisions is a decision of mine in New Z"
+        },
+        {
+          "text": "two",
+          "start_position": 22402,
+          "end_position": 22405,
+          "parsed_value": 2.0,
+          "context": "viction. In that decision I failed to address the >>>two<<<-tier offence regime which now\napplies in terms of"
+        },
+        {
+          "text": "two",
+          "start_position": 22704,
+          "end_position": 22707,
+          "parsed_value": 2.0,
+          "context": "soning I adopted in Gagas. Importantly, given the >>>two<<<-tier offence regime there\nis a legal and practica"
+        },
+        {
+          "text": "two",
+          "start_position": 23699,
+          "end_position": 23702,
+          "parsed_value": 2.0,
+          "context": "self draws that\ndistinction in the wording of the >>>two<<< separate warnings. The section separately deals w"
+        },
+        {
+          "text": "One",
+          "start_position": 24904,
+          "end_position": 24907,
+          "parsed_value": 1.0,
+          "context": "itizens. Parliament has built-in safeguards.\n[33]\n>>>One<<< of the reasons for safeguards are the presumption"
+        },
+        {
+          "text": "two",
+          "start_position": 25786,
+          "end_position": 25789,
+          "parsed_value": 2.0,
+          "context": "ds, for a distinction. But, at the very least the >>>two<<<-tier offence regime produces a\nmaterial differenc"
+        },
+        {
+          "text": "six",
+          "start_position": 26351,
+          "end_position": 26354,
+          "parsed_value": 6.0,
+          "context": "d from\nholding or obtaining a drivers licence for >>>six<<< months.\n[37]\nTherefore in the absence of the word"
+        },
+        {
+          "text": "one",
+          "start_position": 28809,
+          "end_position": 28812,
+          "parsed_value": 1.0,
+          "context": "Act balancing test. 20\n[43]\nThe issue here is not >>>one<<< of inadvertence. It is not a situation of an inex"
+        },
+        {
+          "text": "two",
+          "start_position": 29080,
+          "end_position": 29083,
+          "parsed_value": 2.0,
+          "context": "lock J, have persisted with that despite at least >>>two<<< decisions of the District\nCourt dismissing charge"
+        },
+        {
+          "text": "two",
+          "start_position": 29208,
+          "end_position": 29211,
+          "parsed_value": 2.0,
+          "context": " s 77(3A), and the police have not appealed those >>>two<<<\ndecisions. In those circumstances I am not prepar"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

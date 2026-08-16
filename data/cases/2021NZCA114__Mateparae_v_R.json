@@ -1,0 +1,240 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Mateparae v R",
+    "year": 2021,
+    "citation": "[2021] NZCA 114",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Brewer J (Miller J, Brewer J, Dunningham J)",
+    "counsel_prosecution": "R K Thomson; Crown Law Office, Wellington",
+    "counsel_defence": "AGV Rogers and FRE Dash"
+  },
+  "charges_context": {
+    "nature_of_charges": "Three charges of money laundering",
+    "offence_categories": [
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court decision of Judge JM Jelas on 9 November 2020 declining application to exclude evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Answers given by defendant to police questions after asserting right to silence",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(4)",
+        "description": "Right to refrain from making any statement",
+        "quote": "Mr Mateparae considers that Detective Phillips's actions breached his right to silence."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court found no impropriety and stated: 'There was no impropriety in Detective Phillips's questioning of Mr Mateparae. Mr Mateparae knew his rights and chose not to give a formal statement (participate in a full interview) to Detective Phillips. He then elected to answer some questions.'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "There was no impropriety in Detective Phillips's questioning of Mr Mateparae.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety, so s 30 balancing exercise was not required. Court stated: 'For these reasons we would invoke s 30 if it were necessary to do so.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Ormsby CA493/04, 8 April 2005",
+        "case_name": "R v Ormsby",
+        "neutral_citation": "CA493/04",
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "Perry v R [2015] NZCA 530",
+        "case_name": "Perry v R",
+        "neutral_citation": "[2015] NZCA 530",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Perry [2015] NZSC 199",
+        "case_name": "R v Perry",
+        "neutral_citation": "[2015] NZSC 199",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Neho CA84/03, 26 March 2003",
+        "case_name": "R v Neho",
+        "neutral_citation": "CA84/03",
+        "court": "NZCA",
+        "year": 2003
+      }
+    ],
+    "precedent_application": "The Court applied the principles from R v Ormsby that there is no absolute prohibition on questioning by police after the right to silence is asserted, and that an evaluative approach is to be applied to determining whether a waiver is informed and voluntary. The Court distinguished Perry v R on the basis that in this case there was no persistent questioning or cajoling, and Mr Mateparae chose which questions to answer.",
+    "specific_reasoning": "The Court held: 'It is clear from the decisions in this Court in Ormsby and Perry that a police officer does not have to be silent once a defendant has stated their decision to exercise their right to silence. If a police officer does ask questions of a defendant knowing the defendant has exercised their right to silence, then the admissibility in evidence of any answers given to the questions will depend on the relevant context of the questioning and the giving of answers.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Answers to police questions",
+        "admissible": true,
+        "reason": "No impropriety found; defendant knew his rights and elected to answer some questions; questioning was brief and not coercive",
+        "quote": "There was no impropriety in Detective Phillips's questioning of Mr Mateparae. Mr Mateparae knew his rights and chose not to give a formal statement (participate in a full interview) to Detective Phillips. He then elected to answer some questions. The questioning by the Detective was relatively brief and did not amount to impermissible cross-examination. Mr Mateparae chose which questions to answer and which questions not to answer."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved a methodical questioning process where the detective wrote each question in his notebook in front of the defendant before reading it aloud, giving the defendant time to consider whether to answer. The defendant had previous dealings with police and was familiar with his rights. The interaction was described as convivial.",
+    "reasoning_summary": "The Court of Appeal dismissed the appeal, finding no impropriety in the police questioning. The Court emphasized that asserting the right to silence does not create an absolute prohibition on further questioning, and that the admissibility of any answers depends on context. Here, the defendant knew his rights, the questioning was brief and not coercive, and the defendant chose which questions to answer. The Court agreed with the District Court Judge's findings that there was no overbearing conduct, no arrangement that questioning would cease, and the defendant exercised his right to silence when he wanted to by saying 'nothing to say' or 'no comment' to certain questions."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "The Court found no impropriety, so the s 30 balancing exercise was not engaged. The Court stated it 'would invoke s 30 if it were necessary to do so' but did not actually conduct the s 30(2)(b) balancing test. The case primarily turned on whether there was any impropriety in the first place, which the Court found there was not.",
+    "processed_date": "2026-07-30T16:58:07.872510",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.53,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:58:07.873223",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 1825,
+          "end_position": 1830,
+          "parsed_value": 3.0,
+          "context": "ion\n[1]\nOn 7 August 2019, following his arrest on >>>three<<< charges of money laundering, Mr Mateparae told\nDe"
+        },
+        {
+          "text": "seven",
+          "start_position": 5801,
+          "end_position": 5806,
+          "parsed_value": 7.0,
+          "context": "ince I was 12 and have only caught\nup in the last >>>seven<<< to eight months. I needed something to do for my "
+        },
+        {
+          "text": "eight",
+          "start_position": 5810,
+          "end_position": 5815,
+          "parsed_value": 8.0,
+          "context": "s 12 and have only caught\nup in the last seven to >>>eight<<< months. I needed something to do for my mental\nhe"
+        },
+        {
+          "text": "three",
+          "start_position": 9905,
+          "end_position": 9910,
+          "parsed_value": 3.0,
+          "context": "ght to silence\nby having a series of no more than >>>three<<< to five allegations, fully supported by\ninformati"
+        },
+        {
+          "text": "five",
+          "start_position": 9914,
+          "end_position": 9918,
+          "parsed_value": 5.0,
+          "context": "lence\nby having a series of no more than three to >>>five<<< allegations, fully supported by\ninformation obtai"
+        },
+        {
+          "text": "one",
+          "start_position": 10024,
+          "end_position": 10027,
+          "parsed_value": 1.0,
+          "context": "rough your investigation. Be prepared to put each >>>one<<<\nindividually to the suspect’. It is submitted tha"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

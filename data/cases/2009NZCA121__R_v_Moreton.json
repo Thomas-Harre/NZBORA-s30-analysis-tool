@@ -1,0 +1,330 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Moreton",
+    "year": 2009,
+    "citation": "[2009] NZCA 121",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "William Young P, Chisholm J, Heath J",
+    "counsel_prosecution": "M E Ball for Crown; Crown Law Office, Wellington",
+    "counsel_defence": "K S Holden for Appellant"
+  },
+  "charges_context": {
+    "nature_of_charges": "Two counts of possession of cannabis for supply, one count of selling cannabis and one count of possession of methamphetamine",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against pre-trial ruling by Judge Wilson QC on 17 November 2008"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence including methamphetamine pipe, cannabis tinnies, tick list, cash, cellphones with text messages, and items from house search",
+    "evidence_categories": [
+      "drugs_physical",
+      "documentary",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure - continued search of vehicle",
+        "quote": "We agree with that concession and find the search breached s 21 of the Bill of Rights Act."
+      },
+      {
+        "provision": "s 22",
+        "description": "Right not to be arbitrarily arrested or detained - stopping and detention of vehicle",
+        "quote": "we see the arrest of the appellant as being lawful and not in breach of s 22 of the New Zealand Bill of Rights Act."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The continued search of the vehicle breached s 21 NZBORA but the arrest of the appellant did not breach s 22 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "So the methamphetamine pipe was improperly obtained evidence and so too was any evidence directly located as a result of that discovery, including the contents of the metal thermos and the cellphones.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The entitlement to be free of unlawful search is, of course, of great significance albeit that the privacy expectations associated with vehicles are less than in the case of personal searches or searches of domestic premises. Importantly, the practical scope of any relevant privacy expectations was compromised by the implausibility of the assumption that the police would have permitted Mr Bishop to drive off in an unsearched car and by their entitlement to stop him doing so by arresting him for burglary.",
+      "note": "Court acknowledged importance but found it qualified by lower privacy expectations in vehicles and availability of alternative police powers"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "The relevant improprieties (the stopping and detention of the car and the continued search) were not deliberate, reckless or characterised by bad faith.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The evidence is of high materiality to the charges against the appellant. If the evidence is excluded, one at least of the cannabis charges would fail and possibly the other one would too.",
+      "note": "Court noted high materiality which typically favours admission, but framed in terms of consequences of exclusion"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The charges against the appellant are moderately serious.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There were other investigatory techniques available to the police (being those identified at [38] above) but given that these would have enabled the car to be searched, this factor does not tell against admissibility.",
+      "note": "Court identified alternative techniques that would have led to same result"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There are no remedies other than exclusion of the evidence that would provide redress to the appellant.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The continued search was not necessary to avoid apprehended physical danger (which is effectively why it was unlawful).",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The police officers had good reasons for the initial search of the car given its apparent association with the burglary and the belief of Sergeant Frost that the thermos was a weapon. Everything was happening reasonably quickly with the police, under pressure of events, being required to decide what steps they should take without the opportunity for careful reflection or checking. The concession that the stopping and detention were not authorised and our conclusion that the continued search was not lawful are based on processes of reasoning that are rather more obvious in a courtroom than when dealing with unco-operative suspected burglars on the side of the road at night. In those circumstances and taking a broad view of the s 30(2)(h) criterion, we think that there was relevant urgency.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Availability of alternative police powers and what would have happened if investigation had proceeded differently",
+        "direction": "favours_admission",
+        "quote": "On this basis, and particularly given the availability of alternative police powers (primarily associated with s 317A), what would have happened if the investigation into the burglary had not been diverted (as noted in [36]) and the exigencies of the situation, we conclude that exclusion of the evidence would be disproportionate to the relevant improprieties."
+      },
+      {
+        "description": "Inevitability of discovery through lawful means",
+        "direction": "favours_admission",
+        "quote": "This would have immobilised the car which inevitably would have been searched once the evidence on Mr Moreton was discovered."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded exclusion would be disproportionate but did not expressly invoke the two limbs of s 30(2)(b)"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Koroheke CA193/2000 7 September 2000",
+        "case_name": "R v Koroheke",
+        "neutral_citation": "CA193/2000",
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "R v Abraham and Pugh-Sylvia CA253/05 30 August 2005",
+        "case_name": "R v Abraham and Pugh-Sylvia",
+        "neutral_citation": "CA253/05",
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Loh (1997) 14 CRNZ 649",
+        "case_name": "R v Loh",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1997
+      }
+    ],
+    "precedent_application": "Koroheke applied to determine that s 114 Land Transport Act could only be exercised for purposes associated with enforcement of that Act. Abraham and Pugh-Sylvia cited for proposition that illegality may be of little significance given availability of alternative police powers. Loh cited regarding situations where there is danger to safety.",
+    "specific_reasoning": "Court distinguished Koroheke on basis that in that case police conceded primary purpose for stopping vehicle was to search it, whereas here purpose extended to driver's licence check albeit also for other police purposes"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence found on appellant's person (tick list, cash, straw, methamphetamine)",
+        "admissible": true,
+        "reason": "Obtained by lawful search of arrested person",
+        "quote": "The evidence found on the appellant was obtained by a lawful search and was thus properly obtained"
+      },
+      {
+        "evidence_category": "Evidence from house search",
+        "admissible": true,
+        "reason": "Search warrant properly obtained based on evidence found on appellant",
+        "quote": "The evidence obtained as the appellant's house was also properly obtained. This is because, as a result of what was found on the appellant, there would have been more than enough evidence to obtain a search warrant of the appellant's house",
+        "note": null
+      },
+      {
+        "evidence_category": "Evidence from continued car search (thermos contents, cellphones)",
+        "admissible": true,
+        "reason": "Though improperly obtained, exclusion would be disproportionate to impropriety",
+        "quote": "we conclude that exclusion of the evidence would be disproportionate to the relevant improprieties.",
+        "note": "This evidence was improperly obtained but admitted after s 30 balancing"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved complex interaction between multiple statutory powers (s 114 Land Transport Act, s 202B Crimes Act, s 315 Crimes Act, s 317A Crimes Act). Court engaged in detailed analysis of what would have happened if police had proceeded differently, finding evidence would inevitably have been discovered through lawful means. Crown made significant concessions regarding unlawfulness of stopping and continued search.",
+    "reasoning_summary": "Court found stopping and continued search unlawful but arrest lawful. Evidence from continued search (pipe, thermos contents, cellphones) was improperly obtained. However, evidence on appellant's person and from house search was properly obtained. For improperly obtained evidence, court applied s 30 balancing and found exclusion disproportionate given: impropriety not deliberate/reckless/bad faith; urgency and exigencies of roadside situation; availability of alternative police powers; inevitability of discovery through lawful means; and moderate seriousness of offences."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court's treatment of factor (c) nature and quality of evidence is somewhat ambiguous - it discusses materiality which typically favours admission but frames it in terms of consequences of exclusion. Coded as favours_exclusion based on context but could be interpreted as neutral or favouring admission depending on perspective.",
+    "processed_date": "2026-07-30T11:11:37.918606",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.92,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[2].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:11:37.919280",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 373,
+          "end_position": 376,
+          "parsed_value": 1.0,
+          "context": "ng burglary\nstopped car in which M was passenger; >>>one<<< officer believed there was weapon at M’s feet; wh"
+        },
+        {
+          "text": "two",
+          "start_position": 952,
+          "end_position": 955,
+          "parsed_value": 2.0,
+          "context": "tamine; further search of car resulted in seizing >>>two<<< cellphones on which were text messages\nconsistent"
+        },
+        {
+          "text": "two",
+          "start_position": 1265,
+          "end_position": 1268,
+          "parsed_value": 2.0,
+          "context": "re incriminatory material located; M charged with >>>two<<< counts of possession of cannabis for supply, one "
+        },
+        {
+          "text": "one",
+          "start_position": 1314,
+          "end_position": 1317,
+          "parsed_value": 1.0,
+          "context": " two counts of possession of cannabis for supply, >>>one<<< count\nof selling cannabis and one count of posses"
+        },
+        {
+          "text": "one",
+          "start_position": 1348,
+          "end_position": 1351,
+          "parsed_value": 1.0,
+          "context": "bis for supply, one count\nof selling cannabis and >>>one<<< count of possession of methamphetamine; pre-trial"
+        },
+        {
+          "text": "One",
+          "start_position": 4424,
+          "end_position": 4427,
+          "parsed_value": 1.0,
+          "context": "hicle in which Mr Graham Moreton was a passenger.\n>>>One<<< of the police officers involved believed that the"
+        },
+        {
+          "text": "two",
+          "start_position": 5228,
+          "end_position": 5231,
+          "parsed_value": 2.0,
+          "context": "ther search of the car resulted in the seizing of >>>two<<<\ncellphones on which were located text messages th"
+        },
+        {
+          "text": "two",
+          "start_position": 5661,
+          "end_position": 5664,
+          "parsed_value": 2.0,
+          "context": "hat was found the appellant has been charged with >>>two<<< counts of possession of cannabis\nfor supply, one "
+        },
+        {
+          "text": "one",
+          "start_position": 5710,
+          "end_position": 5713,
+          "parsed_value": 1.0,
+          "context": " two counts of possession of cannabis\nfor supply, >>>one<<< count of selling cannabis and one count of posses"
+        },
+        {
+          "text": "one",
+          "start_position": 5744,
+          "end_position": 5747,
+          "parsed_value": 1.0,
+          "context": "bis\nfor supply, one count of selling cannabis and >>>one<<< count of possession of methamphetamine.\n[4]\nIn an"
+        },
+        {
+          "text": "two",
+          "start_position": 8886,
+          "end_position": 8889,
+          "parsed_value": 2.0,
+          "context": "s (or might be)\na weapon was a metal thermos. The >>>two<<< police officers, however, continued to search for"
+        },
+        {
+          "text": "five",
+          "start_position": 12937,
+          "end_position": 12941,
+          "parsed_value": 5.0,
+          "context": " driver and the arrival of\nSergeant Frost (around >>>five<<< minutes) was more than was necessary to obtain th"
+        },
+        {
+          "text": "five",
+          "start_position": 14600,
+          "end_position": 14604,
+          "parsed_value": 5.0,
+          "context": "b) information. Given\nthat only a period of about >>>five<<< minutes had passed, the questioning may have been"
+        },
+        {
+          "text": "one",
+          "start_position": 28764,
+          "end_position": 28767,
+          "parsed_value": 1.0,
+          "context": "ainst the appellant. If the evidence\nis excluded, >>>one<<< at least of the cannabis charges would fail and p"
+        },
+        {
+          "text": "one",
+          "start_position": 28835,
+          "end_position": 28838,
+          "parsed_value": 1.0,
+          "context": "annabis charges would fail and possibly the other >>>one<<<\nwould too.\n(d)\nThe charges against the appellant "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

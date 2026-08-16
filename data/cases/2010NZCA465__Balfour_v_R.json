@@ -1,0 +1,270 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Balfour v R",
+    "year": 2010,
+    "citation": "[2010] NZCA 465",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "O'Regan P, Stevens J, Simon France J",
+    "counsel_prosecution": "S B Edwards and P L Murray; Crown Law Office, Wellington",
+    "counsel_defence": "E J Forster for David Balfour; J G Turnbull for Daryl Balfour"
+  },
+  "charges_context": {
+    "nature_of_charges": "Four indictably-laid charges under the Animal Welfare Act 1999",
+    "offence_categories": [
+      "regulatory"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for extension of time to apply for leave to appeal against District Court decision of 15 December 2009 dismissed; application for leave to appeal against District Court decision of 18 May 2010 dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Film footage, photographs, and written and oral evidence of officers obtained during search of property where 161 cats and 87 dogs were found",
+    "evidence_categories": [
+      "surveillance_video",
+      "documentary",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "Judge Garland held that the search warrant was invalid and the search itself was unlawful and unreasonable in terms of s 21 of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The search was unlawful and unreasonable; serious infringement on the right to be free from unreasonable search and seizure; significant infringement of privacy rights"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Judge Garland held that the search warrant was invalid and the search itself was unlawful and unreasonable in terms of s 21 of the New Zealand Bill of Rights Act 1990.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "the search was a serious infringement on the right to be free from unreasonable search and seizure; there was a significant infringement of the privacy rights of the applicants, particularly in so far as the search related to their home",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "the conduct of the SPCA in obtaining the warrant was careless and sloppy",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the Judge balanced the importance of the evidence to the prosecution case (without it the prosecution would fail)",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "the charges were not particularly serious",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the fact that the SPCA could have entered the property for the purposes of carrying out an inspection under s 127 of the Animal Welfare Act",
+      "note": "District Court Judge described this as 'neutral'; Court of Appeal disagreed and saw it as 'a positive factor, favouring admission of the evidence obtained from the search (apart from the search of the dwelling)'"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "excluding the evidence was the only available remedy that could provide redress to the applicants",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Privacy interest in areas other than home was less significant",
+        "direction": "favours_admission",
+        "quote": "the privacy interest in the areas other than the applicants' home was less significant than that relating to the home itself"
+      },
+      {
+        "description": "Delay between September 2006 search and warrant application in March 2007",
+        "direction": "favours_exclusion",
+        "quote": "Judge Garland was critical of the SPCA for allowing such a long delay between the police officer's report and the search"
+      },
+      {
+        "description": "Presence of TVNZ cameraman for publicity purposes",
+        "direction": "favours_exclusion",
+        "quote": "He saw the presence of the cameraman as predominantly a means to attract publicity, and not for a legitimate law enforcement purpose. The cameraman was not an 'assistant' for the purposes of the Act."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "District Court Judge crafted a remedy excluding some evidence (TVNZ footage and evidence from dwelling) but admitting other evidence (evidence from areas outside dwelling)"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Pollard v R [2010] NZCA 294 at [23]",
+        "case_name": "Pollard v R",
+        "neutral_citation": "[2010] NZCA 294",
+        "court": "NZCA",
+        "year": 2010
+      }
+    ],
+    "precedent_application": "Court of Appeal noted that Pollard v R recited the requirement that availability of other investigatory techniques be considered in s 30 balancing exercise, but found it did not provide particular support for the proposed appeal",
+    "specific_reasoning": "Court distinguished the s 127 inspection power from an 'alternative investigative technique' under s 30(3)(e), characterizing it instead as 'in essence a search power' with a different legal authorization process"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Film footage taken by TVNZ cameraman",
+        "admissible": false,
+        "reason": "Presence of cameraman was predominantly for publicity, not legitimate law enforcement purpose; cameraman was not an 'assistant' under s 133(c) of Animal Welfare Act",
+        "quote": "the Judge determined that the film footage taken by the TVNZ cameraman should not be admitted as evidence"
+      },
+      {
+        "evidence_category": "Evidence obtained in applicants' home (film footage, photographs, written and oral evidence)",
+        "admissible": false,
+        "reason": "Significant privacy interest in home; search warrant invalid; no alternative inspection power available for dwelling",
+        "quote": "He also excluded the evidence obtained in the applicants' home, including the film footage, photographs and written and oral evidence of the officers"
+      },
+      {
+        "evidence_category": "Evidence from property outside dwelling (observations of officers)",
+        "admissible": true,
+        "reason": "Privacy interest less significant; SPCA could have exercised inspection power under s 127 for non-dwelling areas",
+        "quote": "However, he did not exclude the remainder of the evidence, such as the evidence of the officers as to what they observed at the property (other than the home). In part he was influenced in that by the fact that the privacy interest in the areas other than the applicants' home was less significant than that relating to the home itself, and also the fact that the SPCA could have exercised the right of inspection under s 127."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved Animal Welfare Act search powers; presence of media cameraman for publicity purposes; alternative inspection power under s 127 that did not extend to dwelling; all animals (161 cats and 87 dogs) were euthanized, removed, or rehomed by conclusion of search",
+    "reasoning_summary": "District Court Judge found search unlawful due to invalid warrant (delay undermined reasonable grounds; hearsay in affidavit) and unlawful presence of TVNZ cameraman. Judge crafted nuanced remedy excluding evidence from dwelling and all TVNZ footage, but admitting evidence from non-dwelling areas where alternative s 127 inspection power could have been used. Court of Appeal dismissed application for extension of time to appeal, finding no merit in argument that availability of s 127 power should favour exclusion rather than admission."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a Court of Appeal decision reviewing a District Court s 30 ruling. The substantive s 30 analysis was conducted by Judge Garland in the District Court. The Court of Appeal's role was limited to reviewing one narrow aspect (the s 30(3)(e) factor regarding alternative investigatory techniques). The s 30 factors extracted reflect Judge Garland's findings as summarized by the Court of Appeal.",
+    "processed_date": "2026-07-30T11:55:29.311706",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.82,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:55:29.312616",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 455,
+          "end_position": 459,
+          "parsed_value": 4.0,
+          "context": "peal against DC decision of 18 May 2010; Bs faced >>>four<<< charges\nunder Animal Welfare Act 1999; charges re"
+        },
+        {
+          "text": "four",
+          "start_position": 2488,
+          "end_position": 2492,
+          "parsed_value": 4.0,
+          "context": "tion\n[1]\nThe applicants, Mr and Mrs Balfour, face >>>four<<< indictably-laid charges under the Animal Welfare "
+        },
+        {
+          "text": "two",
+          "start_position": 2864,
+          "end_position": 2867,
+          "parsed_value": 2.0,
+          "context": "l difficulties as a result of this.\n[2]\nThere are >>>two<<< applications before this Court. The first, CA340/"
+        },
+        {
+          "text": "three",
+          "start_position": 3525,
+          "end_position": 3530,
+          "parsed_value": 3.0,
+          "context": "ppeal should be allowed. We heard argument on all >>>three<<< of those issues.\n[3]\nThe second application, CA34"
+        },
+        {
+          "text": "one",
+          "start_position": 4357,
+          "end_position": 4360,
+          "parsed_value": 1.0,
+          "context": " Background\n[4]\nApplication CA340/2010 relates to >>>one<<< narrow aspect of Judge Garland's decision, which "
+        },
+        {
+          "text": "two",
+          "start_position": 4766,
+          "end_position": 4769,
+          "parsed_value": 2.0,
+          "context": "r 2006,\nexecuted by the police in order to locate >>>two<<< allegedly stolen dogs.\n[5]\nAfter the September 20"
+        },
+        {
+          "text": "two",
+          "start_position": 6734,
+          "end_position": 6737,
+          "parsed_value": 2.0,
+          "context": "ge Garland found that the search was unlawful for >>>two<<< reasons. The first was that the search warrant\nwa"
+        },
+        {
+          "text": "five",
+          "start_position": 6885,
+          "end_position": 6889,
+          "parsed_value": 5.0,
+          "context": "mber 2006 search and the warrant application some\n>>>five<<< months later. The Judge found that, given the del"
+        },
+        {
+          "text": "four",
+          "start_position": 13164,
+          "end_position": 13168,
+          "parsed_value": 4.0,
+          "context": "Thomson Reuters.\n5\n[19]\nThe application was about >>>four<<< and a half months outside the 10 day period provi"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

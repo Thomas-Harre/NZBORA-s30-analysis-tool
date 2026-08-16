@@ -1,0 +1,207 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "McGrath v Police",
+    "year": 2013,
+    "citation": "[2013] NZSC 47",
+    "court": "NZSC",
+    "court_location": null,
+    "judge_name": "Elias CJ, William Young J, Chambers J",
+    "counsel_prosecution": "A Markham and M R L Davie; Crown Law Office, Wellington",
+    "counsel_defence": "A J Haskett; Legal Defence Service Ltd, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol contrary to s 56(2) Land Transport Act 1998",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for leave to appeal from Court of Appeal decision dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood specimen certificate under s 75(2) Land Transport Act 1998",
+    "evidence_categories": [
+      "biological_forensic",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search or seizure - blood specimen taken in booze bus at police checkpoint where privacy inadequately respected",
+        "quote": "The seizure was said to be unreasonable because the blood specimen was taken in a 'booze bus' parked at a police checkpoint in circumstances where Mr McGrath's entitlement to privacy was inadequately respected."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "This again is no more than a factual dispute as to what happened."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "not_determined",
+    "basis": "na",
+    "quote": null,
+    "extraction_confidence": 0.9
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Supreme Court dismissed leave application without reaching s 30 analysis on merits"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Police v McGrath [2013] NZCA 3",
+        "case_name": "Police v McGrath",
+        "neutral_citation": "[2013] NZCA 3",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Gallichan v Police [2009] NZCA 79 at [12]—[20]",
+        "case_name": "Gallichan v Police",
+        "neutral_citation": "[2009] NZCA 79",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Birchler v Police [2010] NZSC 109, [2011] 1 NZLR 169 at [19] and [21]",
+        "case_name": "Birchler v Police",
+        "neutral_citation": "[2010] NZSC 109",
+        "court": "NZSC",
+        "year": 2010
+      }
+    ],
+    "precedent_application": "Court noted that had there been an objection at trial on s 30 grounds, prosecution would have called the nurse for admissibility hearing, citing Gallichan v Police as qualified by Birchler v Police",
+    "specific_reasoning": "Court of Appeal decision carefully considered evidence and rejected both factual arguments regarding normal medical procedures and Bill of Rights argument. Supreme Court found proposed grounds did not raise matters of general or public importance."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood specimen certificate",
+        "admissible": true,
+        "reason": "Leave to appeal dismissed; Court of Appeal ruling affirmed",
+        "quote": "The application for leave to appeal is dismissed."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This was a leave application to the Supreme Court, not a substantive appeal. The Court declined leave on the basis that the proposed grounds did not raise matters of general or public importance and were essentially factual disputes. No objection to evidence was taken at trial on s 30 grounds. Defendant did not give notice under s 79 to challenge the certificate in advance of hearing.",
+    "reasoning_summary": "Supreme Court dismissed leave application finding both proposed grounds of appeal (normal medical procedures and s 21 NZBORA breach) were factual disputes that did not raise matters of general or public importance. Court noted no s 30 objection was taken at trial and that had there been one, prosecution would have called the nurse. Court was not satisfied substantial miscarriage of justice might occur if appeal not heard."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a leave application decision, not a substantive s 30 ruling. The Supreme Court did not engage with s 30 analysis on the merits, only assessed whether the proposed grounds raised matters of general or public importance. The Court of Appeal decision (Police v McGrath [2013] NZCA 3) would contain the substantive s 30 analysis if one was conducted.",
+    "processed_date": "2026-07-30T13:28:27.943779",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.53,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Numerical discrepancies detected - manual review recommended",
+      "High numerical discrepancy in additional_context.reasoning_summary: 'one' vs original 'None'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:28:27.944875",
+    "numerical_validation": {
+      "numerical_discrepancies": [
+        {
+          "field_path": "additional_context.reasoning_summary",
+          "field_text": "one",
+          "field_value": 1.0,
+          "original_text": null,
+          "original_value": null,
+          "ratio": null,
+          "severity": "high",
+          "context": "No related number found in original text"
+        }
+      ],
+      "extracted_numbers": [],
+      "confidence_flags": [
+        "Numerical discrepancies detected - manual review recommended"
+      ],
+      "requires_review": true
+    }
+  }
+}

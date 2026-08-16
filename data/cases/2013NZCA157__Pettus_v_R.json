@@ -1,0 +1,495 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Pettus v R",
+    "year": 2013,
+    "citation": "[2013] NZCA 157",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "MacKenzie J (French J, Mallon J concurring)",
+    "counsel_prosecution": "M J Lillico and K J Cooper; Crown Law Office, Wellington",
+    "counsel_defence": "M I Koya for Appellant Pettus; R M Mansfield for Appellant Smith"
+  },
+  "charges_context": {
+    "nature_of_charges": "Manufacturing methamphetamine; possession of materials and equipment for manufacture; ill treatment or neglect of children",
+    "offence_categories": [
+      "drugs",
+      "other"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeals against pre-trial decision of Judge Mathers in District Court admitting evidence obtained from search warrants and hair sample analysis"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidence from search warrants and hair sample analysis of children",
+    "evidence_categories": [
+      "drugs_physical",
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search of the person (children)",
+        "quote": "In the case of a suspect, the taking of bodily samples for forensic testing may constitute a breach of the right in s 21 of the New Zealand Bill of Rights Act 1990 to be secure against unreasonable search of the person."
+      },
+      {
+        "provision": "non-NZBORA",
+        "description": "Guardianship rights of parents under Children, Young Persons, and Their Families Act 1989",
+        "quote": "The actions taken by police and CYF, on the assumption that these were not authorised by the legislation, constituted a breach of the guardianship rights of the parents."
+      },
+      {
+        "provision": "non-NZBORA",
+        "description": "Rights of children under Children, Young Persons, and Their Families Act 1989",
+        "quote": "We consider that the authorisation and conduct of the medical examination was a relatively significant breach of the rights of the children."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found breaches of children's rights and parents' guardianship rights, with the breach of children's rights being the most significant consideration in the s 30 balancing exercise"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "For these reasons we find that the children were not placed in the custody of the chief executive under s 42, so s 53 did not apply to the children. The medical examination of the children, including the taking of the hair samples, was not authorised under s 53. It necessarily follows that evidence obtained from the hair samples was unlawfully obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The first and, in this case, most important consideration listed in s 30(3) is the importance of any right breached by the impropriety and the seriousness of the intrusion on it... We consider that the authorisation and conduct of the medical examination was a relatively significant breach of the rights of the children... In the case of a suspect, the taking of bodily samples for forensic testing may constitute a breach of the right in s 21 of the New Zealand Bill of Rights Act 1990 to be secure against unreasonable search of the person. The breach of that right will often be a very important consideration, entitled to considerable weight in the balancing exercise. In this case though, the children's right to be protected against unreasonable search of the person does not carry significant weight in assessing the admissibility of the evidence against the appellants.",
+      "note": "Court distinguished between breach of children's rights (relatively significant) and breach of parents' rights (subsidiary and entitled to less weight). The court found the breach of children's s 21 rights did not carry significant weight in assessing admissibility against the appellants."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "neutral",
+      "quote": "There is no doubt that the actions of Detective Smith in making arrangements which would lead to the taking of samples were deliberate on his part. There was at the least a lack of certainty as to the legal position of which he must have been aware. However, his evidence showed that considerable efforts, short of obtaining legal advice, were made to get the procedure correct. We therefore would not describe the conduct as reckless. There is no evidence of any bad faith.",
+      "note": "Court found conduct deliberate but not reckless or in bad faith, with efforts made to get procedure correct"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "For the purposes of the balancing exercise, it is relevant to note that nothing in the impropriety by which the hair samples were taken affects the quality of the evidence. The taking of the hair samples was done by a medical practitioner, and the analysis was conducted by a qualified analyst, in exactly the same manner as would have occurred if the taking of the samples was authorised. To the extent that the probative value of the evidence is relevant to the s 30 assessment, we consider that the hair sample evidence has some, but not high, probative value on the methamphetamine charges, and quite high probative value on the neglect charges.",
+      "note": "Quality unaffected by impropriety; probative value moderate on methamphetamine charges, high on neglect charges"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The seriousness of the offence with which the appellants are charged is a relevant consideration. Possession of material and equipment for the manufacture of methamphetamine, and manufacturing methamphetamine, is very serious offending. Ill treatment or neglect of children is also serious offending.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "A potentially relevant matter is whether other investigatory techniques were available but not used. The surveillance and search for which the warrants were obtained were available and were used. The taking of the hair samples was not the only investigatory technique used. The evidence obtained from the hair sample analysis is intended to supplement the evidence obtained by those other investigatory techniques. There were no further investigatory techniques known to be available but not used.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": null,
+      "quote": "The next potentially relevant factor is whether there are alternative remedies to the exclusion of the evidence which can adequately provide redress to the appellants. It is relevant that, as we have noted, the most serious breach of rights is of the rights of the children, not of the appellants. Exclusion of the evidence would not be an appropriate remedy for the breach of the children's rights. It would in our assessment be a disproportionate remedy for the limited breach of the rights of the appellants.",
+      "note": "Court found exclusion would not be appropriate remedy for breach of children's rights and would be disproportionate for breach of appellants' rights"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The further factors mentioned in s 30(3), the avoidance of apprehended physical danger and urgency, do not arise for consideration.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The further factors mentioned in s 30(3), the avoidance of apprehended physical danger and urgency, do not arise for consideration.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Exigencies of the situation requiring care arrangements for children while parents were arrested",
+        "direction": "favours_admission",
+        "quote": "The actions of police in arranging for a social worker to be present and taking the children with the social worker to the CYF premises was a reasonable response to the situation which police anticipated and encountered... the exigencies of the situation mitigate the seriousness of any breach of the children's rights which might be involved. Their removal into the temporary care of CYF extended through the day, overnight and into the next day. That was significant, but it must be seen in the context that the arrest of their caregivers meant that some care arrangement for that period was required."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant breach of children's rights but limited breach of appellants' rights",
+      "quote": "We attach significant weight to the consideration that the breach of the appellants' rights was not at a high level. The exclusion of the evidence would be a disproportionate remedy for the breach of their rights. Exclusion would be an inappropriate remedy for the more significant breach of the children's rights."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded exclusion would be disproportionate despite finding relatively significant breach of children's rights, because exclusion would not be appropriate remedy for children's rights and would be disproportionate for limited breach of appellants' rights"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Kissling [2008] NZCA 559, [2009] 1 NZLR 641",
+        "case_name": "R v Kissling",
+        "neutral_citation": "[2008] NZCA 559",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "A Firm of Solicitors v District Court at Auckland [2006] 1 NZLR 586 (CA)",
+        "case_name": "A Firm of Solicitors v District Court at Auckland",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "DE v Chief Executive of the Ministry of Social Development [2007] NZCA 453, [2008] NZFLR 85",
+        "case_name": "DE v Chief Executive of the Ministry of Social Development",
+        "neutral_citation": "[2007] NZCA 453",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Murphy HC Hamilton CRI-2009-039-796, 30 June 2010",
+        "case_name": "R v Murphy",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Nielson CA53/93, 15 June 1993",
+        "case_name": "R v Nielson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "New Zealand Police v Smith CA196/93, 13 July 1993",
+        "case_name": "New Zealand Police v Smith",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Hsu [2008] NZCA 468",
+        "case_name": "R v Hsu",
+        "neutral_citation": "[2008] NZCA 468",
+        "court": "NZCA",
+        "year": 2008
+      }
+    ],
+    "precedent_application": "Court applied R v Williams guidance on considering whether defaults may have led to warrants being refused and whether misleading matters were of peripheral significance. Court also applied R v Williams and R v Hsu principle that s 30(5)(a) is not confined to breaches of defendant's rights.",
+    "specific_reasoning": "The court followed Williams in assessing whether the misleading statements in warrant applications would have led to warrants being refused. The court applied Williams and Hsu to consider breaches of children's rights as well as appellants' rights in the s 30 balancing exercise."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence from search warrants",
+        "admissible": true,
+        "reason": "Warrants were properly obtained; defaults in warrant applications would not have led to warrants being refused",
+        "quote": "She held that the threshold in s 198 of the Summary Proceedings Act was properly crossed and that 'the defaults, in the singular or plural' would not have led to the warrants being refused."
+      },
+      {
+        "evidence_category": "Hair sample evidence",
+        "admissible": true,
+        "reason": "Although unlawfully obtained, exclusion would be disproportionate to the impropriety under s 30 balancing test",
+        "quote": "It is necessary to weigh the matters discussed to determine whether or not the exclusion of the evidence is proportionate to the impropriety. We have concluded that its exclusion would be disproportionate."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved the rights of children who were not the defendants, creating a complex balancing exercise where the most serious breach was of the children's rights rather than the appellants' rights. The court found that exclusion would not be an appropriate remedy for the breach of the children's rights and would be disproportionate for the limited breach of the appellants' rights.",
+    "reasoning_summary": "The Court of Appeal dismissed the appeals, finding that while the hair sample evidence was unlawfully obtained (as s 42 and s 53 of the Children, Young Persons, and Their Families Act did not apply), exclusion would be disproportionate. The court distinguished between the relatively significant breach of the children's rights and the more limited breach of the appellants' guardianship rights. Key factors favouring admission included: the serious nature of the offending, the quality and probative value of the evidence (particularly on neglect charges), the deliberate but not reckless nature of the impropriety with no bad faith, and the fact that exclusion would not be an appropriate remedy for the breach of the children's rights. The search warrant evidence was found to be properly obtained."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a complex case involving multiple categories of evidence and multiple rights-holders. The court's analysis carefully distinguished between breaches of children's rights versus parents' rights, and found that the primary breach (of children's rights) would not be remedied by exclusion of evidence against the parents. The s 30 balancing exercise is thorough and engages most statutory factors.",
+    "processed_date": "2026-07-30T13:07:00.447189",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.97,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:07:00.448056",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 5031,
+          "end_position": 5034,
+          "parsed_value": 2.0,
+          "context": "t or neglect of children. 1 The appeals relate to >>>two<<< categories of evidence\nruled admissible by the Ju"
+        },
+        {
+          "text": "three",
+          "start_position": 5264,
+          "end_position": 5269,
+          "parsed_value": 3.0,
+          "context": "e obtained as a result of hair sample analysis of >>>three<<< children of the appellants.\n[2]\nThe appellants we"
+        },
+        {
+          "text": "three",
+          "start_position": 5816,
+          "end_position": 5821,
+          "parsed_value": 3.0,
+          "context": " information, the police applied for and obtained >>>three<<< search warrants. The\nfirst, issued on 1 September"
+        },
+        {
+          "text": "two",
+          "start_position": 5924,
+          "end_position": 5927,
+          "parsed_value": 2.0,
+          "context": "10, related to text message content attributed to >>>two<<< cellphone numbers\nassociated with the appellants."
+        },
+        {
+          "text": "two",
+          "start_position": 6266,
+          "end_position": 6269,
+          "parsed_value": 2.0,
+          "context": "earch warrant to obtain text\nmessage data for the >>>two<<< cellphone numbers, for a period after the expiry "
+        },
+        {
+          "text": "five",
+          "start_position": 7108,
+          "end_position": 7112,
+          "parsed_value": 5.0,
+          "context": "nearly 16 years, and\npart of that team for nearly >>>five<<< years. His role in the search team was to assist "
+        },
+        {
+          "text": "two",
+          "start_position": 7343,
+          "end_position": 7346,
+          "parsed_value": 2.0,
+          "context": " application, was that Mr Smith and\nMs Pettus had >>>two<<< children, a five year old girl and a three year o"
+        },
+        {
+          "text": "five",
+          "start_position": 7359,
+          "end_position": 7363,
+          "parsed_value": 5.0,
+          "context": "s that Mr Smith and\nMs Pettus had two children, a >>>five<<< year old girl and a three year old boy. In prepar"
+        },
+        {
+          "text": "three",
+          "start_position": 7384,
+          "end_position": 7389,
+          "parsed_value": 3.0,
+          "context": "ttus had two children, a five year old girl and a >>>three<<< year old boy. In preparation for the search,\nDete"
+        },
+        {
+          "text": "three",
+          "start_position": 7631,
+          "end_position": 7636,
+          "parsed_value": 3.0,
+          "context": "ht all the people out of the house. Ms Pettus and >>>three<<<\nchildren who were with her were taken to Detectiv"
+        },
+        {
+          "text": "three",
+          "start_position": 8940,
+          "end_position": 8945,
+          "parsed_value": 3.0,
+          "context": "Act 1989. He filled out the names and ages of the >>>three<<< children,\nas given to him by Ms Pettus. The two y"
+        },
+        {
+          "text": "two",
+          "start_position": 8990,
+          "end_position": 8993,
+          "parsed_value": 2.0,
+          "context": "three children,\nas given to him by Ms Pettus. The >>>two<<< younger children were the children of Mr Smith an"
+        },
+        {
+          "text": "one",
+          "start_position": 9530,
+          "end_position": 9533,
+          "parsed_value": 1.0,
+          "context": " not consent to a medical examination by deleting >>>one<<< option.\nThat part of the form was not completed. "
+        },
+        {
+          "text": "two",
+          "start_position": 9746,
+          "end_position": 9749,
+          "parsed_value": 2.0,
+          "context": "e the children were handed over to Ms Hopkins\nand >>>two<<< other social workers. Ms Hopkins had been tasked "
+        },
+        {
+          "text": "three",
+          "start_position": 9827,
+          "end_position": 9832,
+          "parsed_value": 3.0,
+          "context": "pkins had been tasked with responsibility for the >>>three<<< children\nin the care of CYF that day.\n[10]\nThe se"
+        },
+        {
+          "text": "two",
+          "start_position": 11726,
+          "end_position": 11729,
+          "parsed_value": 2.0,
+          "context": " charges.\n[13]\nThe hair samples each consisted of >>>two<<< bundles of hair cut from the scalp. The analyst's"
+        },
+        {
+          "text": "two",
+          "start_position": 12066,
+          "end_position": 12069,
+          "parsed_value": 2.0,
+          "context": "ironment that leads to frequent exposure. Several >>>two<<< cm segments, each representing approximately\ntwo "
+        },
+        {
+          "text": "two",
+          "start_position": 12115,
+          "end_position": 12118,
+          "parsed_value": 2.0,
+          "context": " two cm segments, each representing approximately\n>>>two<<< months' growth, were cut from each sample. The se"
+        },
+        {
+          "text": "three",
+          "start_position": 12995,
+          "end_position": 13000,
+          "parsed_value": 3.0,
+          "context": "s, the appellants\nchallenged the admissibility of >>>three<<< categories of evidence:\n(a)\nevidence obtained as "
+        },
+        {
+          "text": "three",
+          "start_position": 13373,
+          "end_position": 13378,
+          "parsed_value": 3.0,
+          "context": "ed as a result of the hair sample analysis of the >>>three<<< children.\n[15]\nJudge Mathers ruled that none of t"
+        },
+        {
+          "text": "two",
+          "start_position": 16455,
+          "end_position": 16458,
+          "parsed_value": 2.0,
+          "context": ". Detective Smith said the other D\nSmith had died >>>two<<< years earlier and he doubted there was any confus"
+        },
+        {
+          "text": "one",
+          "start_position": 16840,
+          "end_position": 16843,
+          "parsed_value": 1.0,
+          "context": "ained that the affidavit did\nnot say that all but >>>one<<< of the charges was later withdrawn. Judge Mathers"
+        },
+        {
+          "text": "two",
+          "start_position": 19669,
+          "end_position": 19672,
+          "parsed_value": 2.0,
+          "context": "ing at the property. Mr Smith said that there are >>>two<<<\nhouses on the property. The appellants lived in o"
+        },
+        {
+          "text": "one",
+          "start_position": 19721,
+          "end_position": 19724,
+          "parsed_value": 1.0,
+          "context": "o\nhouses on the property. The appellants lived in >>>one<<< and Mr Smith's sister in the other. S had lived i"
+        },
+        {
+          "text": "one",
+          "start_position": 20705,
+          "end_position": 20708,
+          "parsed_value": 1.0,
+          "context": "t certain information was misleading, and that on >>>one<<< issue, the outcome\nof the earlier charges, there "
+        },
+        {
+          "text": "two",
+          "start_position": 26346,
+          "end_position": 26349,
+          "parsed_value": 2.0,
+          "context": "his evidence. He said that he based his belief on >>>two<<< things. The first was\nthe surveillance evidence. "
+        },
+        {
+          "text": "two",
+          "start_position": 26452,
+          "end_position": 26455,
+          "parsed_value": 2.0,
+          "context": " second was the finding of the lab equipment with >>>two<<< layered liquids\nsuggesting that there had been so"
+        },
+        {
+          "text": "three",
+          "start_position": 26993,
+          "end_position": 26998,
+          "parsed_value": 3.0,
+          "context": "it was critically necessary to further\ndetain the >>>three<<< children pursuant to section 42(1)(b) of the Chil"
+        },
+        {
+          "text": "one",
+          "start_position": 27357,
+          "end_position": 27360,
+          "parsed_value": 1.0,
+          "context": "d at the address, that\nit was my firm belief that >>>one<<< or both of these people were involved in making m"
+        },
+        {
+          "text": "four",
+          "start_position": 32283,
+          "end_position": 32287,
+          "parsed_value": 4.0,
+          "context": "we have serious doubts as to its validity. We see >>>four<<< matters as problematical. First, it was\nDetective"
+        },
+        {
+          "text": "one",
+          "start_position": 33648,
+          "end_position": 33651,
+          "parsed_value": 1.0,
+          "context": "appropriate type of medical examination should be >>>one<<< made by the medical practitioner in the best\ninte"
+        },
+        {
+          "text": "two",
+          "start_position": 34693,
+          "end_position": 34696,
+          "parsed_value": 2.0,
+          "context": "the seriousness of the intrusion on it. There are >>>two<<< sets of rights to be\nconsidered: those of the chi"
+        },
+        {
+          "text": "two",
+          "start_position": 34866,
+          "end_position": 34869,
+          "parsed_value": 2.0,
+          "context": "ildren, their rights were potentially affected in >>>two<<< broad ways:\n(a)\nby being removed from the searche"
+        },
+        {
+          "text": "two",
+          "start_position": 41544,
+          "end_position": 41547,
+          "parsed_value": 2.0,
+          "context": "ples indicated an exposure to methamphetamine\nfor >>>two<<< of the children in the months prior to the search"
+        },
+        {
+          "text": "two",
+          "start_position": 42796,
+          "end_position": 42799,
+          "parsed_value": 2.0,
+          "context": "r the s 30 balancing exercise on this ground, for >>>two<<< main reasons. First,\nthe fact that the children w"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

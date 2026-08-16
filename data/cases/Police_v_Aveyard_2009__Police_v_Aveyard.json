@@ -1,0 +1,279 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Aveyard",
+    "year": 2009,
+    "citation": "DC Wellington CRI-2008-085-6302, 27 April 2009",
+    "court": "NZDC",
+    "court_location": "Wellington",
+    "judge_name": "Judge T J Broadmore",
+    "counsel_prosecution": "Sergeant M McClure",
+    "counsel_defence": "Ms L Ord"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol (510 micrograms per litre of breath)",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "First instance admissibility hearing in District Court"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result showing 510 micrograms of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Right to be advised of unconditional entitlement to free legal advice under the Police Detention Legal Assistance Scheme",
+        "quote": "By August 2007, the law clearly required suspects to be advised that they were unconditionally entitled to free legal advice. Moreover, the practical reality is that, whether or not required by law, free legal advice is unconditionally available under the Scheme."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The right to free legal advice is an important evolution of the right to legal advice guaranteed by the New Zealand Bill of Rights Act and must be treated seriously"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "Ms Aveyard's consent to undertaking the evidential breath test was therefore unfairly and improperly obtained. That appears to me to be the case regardless of whether Ms Aveyard was entitled to be offered free legal advice as a matter of law.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "It is necessary to recognise that the precise impropriety identified in this case is not one that is guaranteed under the New Zealand Bill of Rights Act. Nevertheless it is a right which has received careful consideration in recent years by the Court of Appeal, including detailed surveys of the position in other countries; and is now, as I have concluded, recognised under the Practice Note. In my view, it constitutes an important evolution of the right to legal advice guaranteed by the New Zealand Bill of Rights Act and must be treated seriously. The intrusion into the right was also serious, because it led directly to Ms Aveyard's failure to seek legal advice.",
+      "note": "Court found the intrusion serious because it led directly to failure to seek legal advice, which would likely have resulted in a blood test request"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "neutral",
+      "quote": "As to the nature of the impropriety, there is no suggestion that Constable Swadel was acting deliberately, recklessly or in bad faith: he was simply relying on a printed form. On the other hand, the absence of those considerations does not add weight to an argument for admissibility: Shaheed, paragraph [149].",
+      "note": "Court found the impropriety inadvertent but noted this does not favour admission"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the evidence was that, if admitted into evidence, it is decisive of the charge.",
+      "note": "Evidence was decisive but court did not indicate this favoured admission; coded as favours_admission based on standard interpretation of decisive evidence"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "As to the seriousness of the offence, the consequence of a conviction would have been that, as a first offender in positive personal circumstances, who had committed no other motoring offence, Ms Aveyard would have been fined, at least by me, $500; and she would have been disqualified from driving for six months. Her offending, if convicted, was at the lower end of the scale both in comparison with drink-driving offending in particular and criminal offending in general. Exclusion of the evidence in those circumstances would not shake public confidence in the justice system.",
+      "note": "Court found offence at lower end of scale and exclusion would not shake public confidence"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There were no other investigatory techniques available",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "there are no alternative remedies to the exclusion of the evidence which could adequately provide redress to Ms Aveyard.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Further, the breach of the right was not necessary to avoid apprehended physical danger to the police or others",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "there was no urgency attaching to the matter.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Ease of remedying the shortcoming in the advice",
+        "direction": "favours_exclusion",
+        "quote": "The shortcoming which I have identified in the advice given to Ms Aveyard can easily be remedied; and indeed if the Commissioner of Police is taking heed of the views expressed by the Court of Appeal in Gallichan, is probably even now being addressed."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Considerable importance",
+      "quote": "In my judgment, the balance which must be reached in this case is between the importance of the right and the seriousness of the offence. I consider that the right is one of considerable importance and that the offence, whilst not trivial, is not of sufficient gravity to outweigh the importance of the right."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In those circumstances, the need for an effective and credible system of justice is not unduly limited by excluding the evidence."
+    },
+    "note": "Court explicitly balanced importance of right against seriousness of offence and found exclusion proportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Gallichan v Police (CRI 2008-404-00184, 1.10.08); [2009] NZCA 79 (16.3.09)",
+        "case_name": "Gallichan v Police",
+        "neutral_citation": "[2009] NZCA 79",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Tye [2007] NZCA 330, 3.8.07",
+        "case_name": "R v Tye",
+        "neutral_citation": "[2007] NZCA 330",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Alo [2007] NZCA 172, 3.5.07",
+        "case_name": "R v Alo",
+        "neutral_citation": "[2007] NZCA 172",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Shaheed, paragraph [149]",
+        "case_name": "Shaheed",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      }
+    ],
+    "precedent_application": "Court distinguished Gallichan on the basis that in that case the focus was on the words 'without charge' which were clear, whereas here the word 'may' was clear but wrong. Court found Gallichan reasoning not applicable because the defect was in the clarity of the advice itself, not in the defendant's understanding of clear advice.",
+    "specific_reasoning": "The principle from Gallichan is that where the words are clear, and a suspect affirms understanding and does not wish to consult a lawyer, misunderstanding is immaterial. However, the court distinguished this case: 'The problem here is different: the word \"may\" was clear but wrong. Ms Aveyard read the relevant sentence according to that clear meaning; and, on that basis, she chose not to seek legal advice because of cost considerations. She was thereby disadvantaged. It follows in my view that the reasoning in Gallichan is not applicable in this case.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": false,
+        "reason": "Evidence excluded following s 30 balancing process - importance of right to free legal advice outweighed seriousness of offence and exclusion proportionate to impropriety",
+        "quote": "I therefore consider that the evidence of the breath test should be excluded, with the result that there is no admissible evidence before the court to support the charge."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Case turned on interpretation of the word 'may' in the Practice Note advice about free legal advice under the Police Detention Legal Assistance Scheme. Defendant was a credible, intelligent witness who genuinely misunderstood the conditional nature of free legal advice based on the word 'may'. Court found the Practice Note wording itself was defective and required redrafting. Court also noted difficulties with breath testing device showing rapidly decreasing readings (533, 525, 510 micrograms) which made blood test outcome uncertain.",
+    "reasoning_summary": "Court found evidence improperly obtained because use of word 'may' in advice about free legal advice incorrectly suggested conditional availability when free advice was unconditionally available. Distinguished Gallichan where words 'without charge' were clear - here the word 'may' was clear but wrong. Applied s 30(3) balancing: right to free legal advice was important and intrusion serious; impropriety inadvertent but this neutral; evidence decisive; offence at lower end of scale; no alternative techniques or remedies; no danger or urgency; shortcoming easily remedied. Balanced importance of right against seriousness of offence and found exclusion proportionate and would not undermine effective and credible justice system. Charge dismissed."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "s30_3_factors.c_nature_quality_of_evidence.direction"
+    ],
+    "reviewer_notes": "Court found evidence decisive but did not explicitly state whether this favoured admission or exclusion. Standard interpretation is that decisive evidence favours admission, but court's overall reasoning suggests this was not determinative. The Shaheed reference at paragraph [66] lacks full citation details.",
+    "processed_date": "2026-07-30T11:33:34.894687",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.99,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[3].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Wellington CRI-2008-085-6302, 27 April 2009'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:33:34.896018",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 3054,
+          "end_position": 3057,
+          "parsed_value": 2.0,
+          "context": "er evidence was that, during the evening, she had >>>two<<< glasses of sparkling wine,\nfinishing the second g"
+        },
+        {
+          "text": "ten",
+          "start_position": 11495,
+          "end_position": 11498,
+          "parsed_value": 10.0,
+          "context": " her of her\nrights at 10.38 pm, and commenced the >>>ten<<< minute period at 10.40 pm.\n[24]\nMs Aveyard, for h"
+        },
+        {
+          "text": "two",
+          "start_position": 12351,
+          "end_position": 12354,
+          "parsed_value": 2.0,
+          "context": " challenge the result of the breath test, for the >>>two<<< associated reasons that she doubted the\naccuracy "
+        },
+        {
+          "text": "one",
+          "start_position": 13941,
+          "end_position": 13944,
+          "parsed_value": 1.0,
+          "context": "ated\nto me I shouldn't take a blood sample and no >>>one<<< had told me — neither of the officers had told\nme"
+        },
+        {
+          "text": "two",
+          "start_position": 16774,
+          "end_position": 16777,
+          "parsed_value": 2.0,
+          "context": "”\nwas, Ms Ord argued, relevant and controlling at >>>two<<< stages — first when Constable Swadel gave formal\n"
+        },
+        {
+          "text": "two",
+          "start_position": 20376,
+          "end_position": 20379,
+          "parsed_value": 2.0,
+          "context": "onally uses “may” in its primary sense. There are >>>two<<<\nreasons for that. First, it would be odd, at the "
+        },
+        {
+          "text": "two",
+          "start_position": 28723,
+          "end_position": 28726,
+          "parsed_value": 2.0,
+          "context": "ditional right to obtain free legal assistance at >>>two<<< stages —\nbefore she agreed to provide a breath sa"
+        },
+        {
+          "text": "one",
+          "start_position": 29452,
+          "end_position": 29455,
+          "parsed_value": 1.0,
+          "context": "recise impropriety identified in this case is\nnot >>>one<<< that is guaranteed under the New Zealand Bill of "
+        },
+        {
+          "text": "six",
+          "start_position": 31563,
+          "end_position": 31566,
+          "parsed_value": 6.0,
+          "context": "she would have been disqualified from driving for >>>six<<<\nmonths. Her offending, if convicted, was at the l"
+        },
+        {
+          "text": "one",
+          "start_position": 32480,
+          "end_position": 32483,
+          "parsed_value": 1.0,
+          "context": "ness of the offence. I consider that the right is >>>one<<< of considerable importance and that\nthe offence, "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

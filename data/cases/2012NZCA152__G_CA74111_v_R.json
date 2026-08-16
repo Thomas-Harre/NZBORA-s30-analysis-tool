@@ -1,0 +1,268 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "G (CA741/11) v R",
+    "year": 2012,
+    "citation": "[2012] NZCA 152",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Arnold J, Potter J, Simon France J",
+    "counsel_prosecution": "M E Ball, Crown Law Office, Wellington",
+    "counsel_defence": "R W Ord"
+  },
+  "charges_context": {
+    "nature_of_charges": "10 counts of knowingly possessing objectionable material (child pornography)",
+    "offence_categories": [
+      "sexual",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Leave to appeal granted and appeal dismissed on same day"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Computer files containing child pornography obtained from appellant's computer during warrantless search",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - warrantless seizure of computer",
+        "quote": "the computer was unlawfully seized. It follows that the subsequent forensic analysis which unearthed the only images concerning which charges have been laid, was also unauthorised... The evidence to be led at trial has been obtained in breach of s 21 of the NZBORA."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breach of s 21 NZBORA through warrantless seizure of computer"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The evidence to be led at trial has been obtained in breach of s 21 of the NZBORA. It is therefore improperly obtained as defined by s 30(5) of the Evidence Act 2006",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "One must accord a private computer significant weight. As we have said, it has the potential to contain private material of a personal nature both in terms of correspondence (for example, emails) and personal records (for example, accounts, banking information and the like)... the privacy interest under consideration is only the computer... In Durham, above n 3 at [71], this Court described the privacy interest in personal computers as high.",
+      "note": "Court explicitly recognized high privacy interest in personal computers"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "We do not accept that the evidence supports any suggestion of bad faith... This was an error but it was not a case of bad faith or even recklessness. Section 108 is not a provision the officer would deal with on a daily basis and this is simply an example of a mistake being made. No further more pejorative label is merited... The circumstances surrounding the seizure itself do not aggravate the situation. This is because the officer was lawfully in the room and the computer was in plain view, so its seizure was not prefaced by any form of search.",
+      "note": "Court rejected characterization of bad faith or recklessness, finding it was an honest mistake"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Real evidence proving such offending is not lightly to be excluded.",
+      "note": "Court emphasized the evidential value of the material"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The alleged offending, involving objectionable images of children, is serious and the offences which G is charged with are each punishable by up to five years imprisonment.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Although we do not consider there was bad faith, we cannot agree with the District Court that the exigencies of the situation, or resourcing issues, justified not obtaining a warrant. There were two police officers present. If the concern was the current whereabouts of G, and the likelihood of his returning to the house, a phone call could have been made. That would have established that return was unlikely. Further, if the Senior Constable did not want to leave the female officer on her own, then she could have been sent to obtain the warrant. The point is that there were options and the fact that the options are not seen by the officer as optimal is not enough to justify non-compliance with the law.",
+      "note": "Court found warrant could and should have been obtained"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court rejected urgency arguments but did not treat this as a formal s 30(3)(h) factor"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Inevitability of lawful seizure - warrant would inevitably have been obtained",
+        "direction": "favours_admission",
+        "quote": "Next, it can be observed that there were ample grounds on which to obtain a warrant. This is an argument that should not be taken too far, since the obvious point is that police should therefore get the warrant. But in terms of assessing the seriousness of the breach of privacy, it is legitimate to observe that given what had been discovered, a search of the computer by one lawful means or another was inevitable... the circumstances existing meant that it was inevitable the computer would eventually be seized and searched."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Impropriety limited to seizure without aggravating features",
+      "quote": "The impropriety involved only the seizure without any aggravating features and the circumstances existing meant that it was inevitable the computer would eventually be seized and searched."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted balancing exercise and concluded exclusion would be disproportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Durham [2011] NZCA 69",
+        "case_name": "R v Durham",
+        "neutral_citation": "[2011] NZCA 69",
+        "court": "NZCA",
+        "year": 2011
+      }
+    ],
+    "precedent_application": "Court distinguished Durham where computer was seized pursuant to wrongly issued warrants and evidence was excluded",
+    "specific_reasoning": "Court noted that Durham involved features not present in this case: police actions described as grossly careless, basis for warrant not strong, application incomplete and partially misleading. In contrast, this case involved an honest mistake without bad faith or recklessness."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Computer files containing objectionable material",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to the impropriety - impropriety involved only seizure without aggravating features, inevitable that computer would be seized lawfully, no bad faith, serious offending",
+        "quote": "Standing back, we consider exclusion of the evidence would be a disproportionate response to the impropriety in this case. The impropriety involved only the seizure without any aggravating features and the circumstances existing meant that it was inevitable the computer would eventually be seized and searched. It was not a situation that required a special process to be set up to govern the analysis of the computer and there was no bad faith. The alleged offending, involving objectionable images of children, is serious and the offences which G is charged with are each punishable by up to five years imprisonment. Real evidence proving such offending is not lightly to be excluded. Weighing these factors we consider exclusion would be disproportionate."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Court found that s 108 Films, Videos, and Publications Classification Act 1993 did not authorize seizure of computer itself, only objectionable publications discovered in plain view. Computer is not itself a publication but houses publications (files). Warrant should have been obtained. However, despite finding unlawful seizure and NZBORA breach, evidence admitted as exclusion would be disproportionate.",
+    "reasoning_summary": "Court of Appeal granted leave and dismissed appeal. Found District Court erred in holding computer was a publication under s 108 FVPCA and that seizure was unlawful, breaching s 21 NZBORA. However, applying s 30 Evidence Act, found exclusion would be disproportionate given: (1) high privacy interest in computer but impropriety limited to seizure without aggravating features; (2) honest mistake, not bad faith or recklessness; (3) warrant inevitable given ample grounds; (4) serious offending; (5) real evidence not lightly excluded. Distinguished Durham which involved grossly careless conduct."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed s 30 analysis. Court explicitly found impropriety but admitted evidence. All key factors clearly addressed in judgment. High confidence in extraction accuracy.",
+    "processed_date": "2026-07-30T12:27:55.424571",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.88,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:27:55.425115",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 719,
+          "end_position": 722,
+          "parsed_value": 2.0,
+          "context": "rls as well\nas covert video camera footage of her >>>two<<< daughters playing; E called police and material w"
+        },
+        {
+          "text": "two",
+          "start_position": 5099,
+          "end_position": 5102,
+          "parsed_value": 2.0,
+          "context": " garage on a property owned by Ms E. Ms E and her >>>two<<< young daughters\nlived in a house on the property,"
+        },
+        {
+          "text": "two",
+          "start_position": 5853,
+          "end_position": 5856,
+          "parsed_value": 2.0,
+          "context": "rls as well as covert video camera footage of her >>>two<<< daughters playing. She called\n\nG (CA741/11) v R, "
+        },
+        {
+          "text": "two",
+          "start_position": 6601,
+          "end_position": 6604,
+          "parsed_value": 2.0,
+          "context": "ly agitated state. Senior Constable Hart spoke to >>>two<<< members of the CIB sexual abuse team\nat Nelson be"
+        },
+        {
+          "text": "two",
+          "start_position": 11012,
+          "end_position": 11015,
+          "parsed_value": 2.0,
+          "context": "rder in\nrelation to Ms E's address. (These latter >>>two<<< points were not known to Senior Constable Hart at"
+        },
+        {
+          "text": "two",
+          "start_position": 11285,
+          "end_position": 11288,
+          "parsed_value": 2.0,
+          "context": "be taken at any time. Further: 2\n“There were only >>>two<<< police officers available, and the practicalities"
+        },
+        {
+          "text": "one",
+          "start_position": 11440,
+          "end_position": 11443,
+          "parsed_value": 1.0,
+          "context": "the security of the complainant, and also leaving >>>one<<< other constable\nalone as well with the complainan"
+        },
+        {
+          "text": "One",
+          "start_position": 19751,
+          "end_position": 19754,
+          "parsed_value": 1.0,
+          "context": "nterest under consideration is only the computer. >>>One<<< must accord\na private computer significant weight"
+        },
+        {
+          "text": "one",
+          "start_position": 20637,
+          "end_position": 20640,
+          "parsed_value": 1.0,
+          "context": " had been discovered, a search of the computer by >>>one<<< lawful means or another was inevitable.\n[32]\nWe d"
+        },
+        {
+          "text": "one",
+          "start_position": 21646,
+          "end_position": 21649,
+          "parsed_value": 1.0,
+          "context": "t, but there was no basis at that stage to obtain >>>one<<<. The only images he had\nseen were, in his view, n"
+        },
+        {
+          "text": "two",
+          "start_position": 22355,
+          "end_position": 22358,
+          "parsed_value": 2.0,
+          "context": "es, justified not obtaining a warrant. There were >>>two<<< police\nofficers present. If the concern was the c"
+        },
+        {
+          "text": "five",
+          "start_position": 24164,
+          "end_position": 24168,
+          "parsed_value": 5.0,
+          "context": "ch G is charged with are each punishable by up to >>>five<<< years imprisonment.\nReal evidence proving such of"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

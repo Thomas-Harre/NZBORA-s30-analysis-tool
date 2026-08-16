@@ -1,0 +1,1646 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Wichman",
+    "year": 2015,
+    "citation": "[2015] NZSC 198",
+    "court": "NZSC",
+    "court_location": null,
+    "judge_name": "William Young J (with Arnold and O'Regan JJ); Elias CJ (dissenting); Glazebrook J (dissenting)",
+    "counsel_prosecution": "A Markham and P D Marshall; Crown Law Office, Wellington",
+    "counsel_defence": "P V C Paino and S M M Bolland; Paino & Robinson, Upper Hutt"
+  },
+  "charges_context": {
+    "nature_of_charges": "Manslaughter and causing grievous bodily harm with reckless disregard for safety",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "allowed",
+    "note": "High Court admitted evidence; Court of Appeal excluded evidence; Supreme Court allowed Crown appeal and ruled evidence admissible"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Confession obtained through undercover 'Mr Big' operation",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23",
+        "description": "Rights of persons arrested or detained - not directly engaged as respondent was not in custody",
+        "quote": "The respondent was not in custody and the police view that, prior to the Mr Big interview, there was insufficient evidence to justify prosecution, has not been challenged. At least on the assumption that the police view was correct, cls 2 and 5 were not engaged until, at the earliest, towards the end of the Mr Big interview."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "NZBORA rights not directly engaged as respondent was not detained or in custody"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "The Judge was nonetheless left with misgivings, in particular about the approach taken in the second Cameron judgment... He considered that: '... an ordinary New Zealander properly informed of all relevant circumstances would not expect the police to engage in lies, deception and blatantly misleading conduct of the kind that occurred in this case.' ... Collins J did not need to undertake the balancing exercise required under s 30(2), but he indicated that, given the seriousness of the charges, the quality of the evidence and the fact that all other investigative techniques had been exhausted, he would have admitted the confession.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The rights effectively circumvented by the operation to obtain the admissions were fundamental to the criminal justice system. Obtaining self-conscripted confessional evidence by deception is particularly serious in that context.",
+      "note": "Elias CJ and Glazebrook J found rights were circumvented; majority found no breach of rights"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "In light of the two Cameron cases and overseas authority, the police had reason to believe that the scenario technique was lawful and acceptable... This shows that there was no bad faith on the part of the police.",
+      "note": "Majority found police believed they were acting lawfully; dissenting judges found deliberate circumvention of rights"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the confession is relevant and, if reliable, strongly probative of guilt. The Crown case is said to depend on it... There is no doubt that the recording is accurate.",
+      "note": "High probative value; recorded confession"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "homicide is always very serious, mitigating circumstances notwithstanding",
+      "note": "Manslaughter charge involving death of infant"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The [Mr Big] technique was evidently used as a last resort... all other investigative techniques had been exhausted",
+      "note": "Police had conducted formal interviews but reached an impasse"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Risk of unreliability inherent in Mr Big technique",
+        "direction": "favours_exclusion",
+        "quote": "the combination of substantial inducements and interrogation also raises serious doubts about the confession's reliability"
+      },
+      {
+        "description": "Circumvention of Practice Note requirements",
+        "direction": "favours_exclusion",
+        "quote": "the element of undermining rights... the police, knowing that the suspect has exercised his right to silence, use an undercover interview to interrogate or otherwise actively elicit information"
+      },
+      {
+        "description": "Degree of unfairness in obtaining evidence",
+        "direction": "favours_exclusion",
+        "quote": "the degree of unfairness, the risk of unreliability, and the element of undermining rights"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Majority found no impropriety; dissenting judges found substantial impropriety",
+      "quote": "Substantial though they are, the considerations favouring the confession's admission are outweighed, in the particular circumstances of this case, by the degree of unfairness, the risk of unreliability, and the element of undermining rights."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the statements were 'obtained lawfully', their admission was 'consistent with an effective and credible system of justice'",
+      "note": "Majority view; dissenting judges disagreed"
+    },
+    "note": "Court of Appeal found exclusion proportionate; Supreme Court majority reversed, finding no impropriety and thus no need for balancing test"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Cameron [2007] NZCA 564",
+        "case_name": "R v Cameron",
+        "neutral_citation": "[2007] NZCA 564",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Cameron [2009] NZCA 87",
+        "case_name": "R v Cameron",
+        "neutral_citation": "[2009] NZCA 87",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Hart 2014 SCC 52, [2014] 2 SCR 544",
+        "case_name": "R v Hart",
+        "neutral_citation": "2014 SCC 52",
+        "court": "other_jurisdiction",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Mack 2014 SCC 58, [2014] 3 SCR 3",
+        "case_name": "R v Mack",
+        "neutral_citation": "2014 SCC 58",
+        "court": "other_jurisdiction",
+        "year": 2014
+      },
+      {
+        "verbatim": "Tofilau v The Queen [2007] HCA 39, (2007) 231 CLR 396",
+        "case_name": "Tofilau v The Queen",
+        "neutral_citation": "[2007] HCA 39",
+        "court": "other_jurisdiction",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Grandinetti 2005 SCC 5, [2005] 1 SCR 27",
+        "case_name": "R v Grandinetti",
+        "neutral_citation": "2005 SCC 5",
+        "court": "other_jurisdiction",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Swaffield [1998] HCA 1, (1998) 192 CLR 159",
+        "case_name": "R v Swaffield",
+        "neutral_citation": "[1998] HCA 1",
+        "court": "other_jurisdiction",
+        "year": 1998
+      },
+      {
+        "verbatim": "Regina v Christou [1992] QB 979 (CA)",
+        "case_name": "Regina v Christou",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Bow Street Magistrates' Court, ex parte Proulx [2001] 1 All ER 57 (QB)",
+        "case_name": "R v Bow Street Magistrates' Court, ex parte Proulx",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2001
+      },
+      {
+        "verbatim": "R v Fatu [1989] 3 NZLR 419 (CA)",
+        "case_name": "R v Fatu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1989
+      },
+      {
+        "verbatim": "R v Kumar [2015] NZSC 124",
+        "case_name": "R v Kumar",
+        "neutral_citation": "[2015] NZSC 124",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Barlow (1995) 14 CRNZ 9 (CA)",
+        "case_name": "R v Barlow",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Meyers (1985) 1 CRNZ 656 (CA)",
+        "case_name": "R v Meyers",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1985
+      }
+    ],
+    "precedent_application": "Majority relied heavily on Cameron decisions from Court of Appeal as establishing that Mr Big technique was not inherently unfair. Distinguished Canadian approach in Hart which created new exclusionary rule. Dissenting judges distinguished Cameron and aligned more closely with Hart approach, emphasizing need to protect against unreliable confessions and circumvention of rights.",
+    "specific_reasoning": "Majority found that if measured against standards in Canada and Australia, the operation was not objectionable and indeed 'difficult to conceive of a Mr Big operation that could both succeed and be less objectionable.' Dissenting judges found the technique inherently problematic due to risks of false confession, circumvention of Practice Note requirements, and coercive nature of inducements offered."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "statement_confession",
+        "admissible": true,
+        "reason": "Majority found no impropriety under s 30; statement reliable under s 28; probative value not outweighed by prejudicial effect under s 8",
+        "quote": "The appeal is allowed and the evidence in question is ruled to be admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "First Supreme Court case on 'Mr Big' undercover technique in New Zealand. Involved elaborate five-month operation with 21 scenarios designed to extract confession. Significant split decision (3-2) with detailed dissenting judgments from Chief Justice and Glazebrook J. Case involved death of premature infant with complex medical evidence. Operation cost substantial resources and involved fake criminal organization.",
+    "reasoning_summary": "Majority (William Young, Arnold, O'Regan JJ) found evidence admissible, holding that: (1) statement was reliable under s 28 despite inducements, given correlation with medical evidence and earlier admissions; (2) no impropriety under s 30 as Practice Note did not apply to undercover officers and operation did not improperly circumvent interrogation constraints; (3) technique not inherently unfair when properly conducted without violence or extreme pressure. Dissenting judges (Elias CJ, Glazebrook J) would have excluded evidence, finding: (1) circumstances raised significant risk of false confession under s 28; (2) evidence unfairly obtained under s 30 due to breach of Practice Note spirit, coercive inducements, and circumvention of fundamental rights; (3) exclusion proportionate to impropriety. Case establishes that Mr Big technique is permissible in New Zealand but with important limitations and safeguards."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "s30_2a_impropriety_finding.improperly_obtained",
+      "s30_3_factors.a_right_importance.direction"
+    ],
+    "reviewer_notes": "Complex case with 3-2 split decision. Majority found no impropriety so s 30 balancing test not technically engaged, but dissenting judges conducted full s 30 analysis. Court of Appeal had found evidence unfairly obtained and excluded it. Extracted majority view for outcome but noted dissenting analysis in factors. Practice Note application was key point of disagreement. Case involves novel policing technique with limited New Zealand precedent.",
+    "processed_date": "2026-07-30T14:36:06.466061",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.89,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:36:06.466782",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "five",
+          "start_position": 3035,
+          "end_position": 3039,
+          "parsed_value": 5.0,
+          "context": "e:\n(a)\nThe respondent, then 17, assaulted T, then >>>five<<< months, 4 on 4 March 2009 and on at\nleast one ear"
+        },
+        {
+          "text": "one",
+          "start_position": 3082,
+          "end_position": 3085,
+          "parsed_value": 1.0,
+          "context": "en five months, 4 on 4 March 2009 and on at\nleast >>>one<<< earlier occasion.\n(b)\nIn the aftermath of the 4 M"
+        },
+        {
+          "text": "three",
+          "start_position": 3552,
+          "end_position": 3557,
+          "parsed_value": 3.0,
+          "context": "ies.\n[5]\nThe police interviewed the respondent on >>>three<<< occasions, on 6 March (at the hospital), 11 March"
+        },
+        {
+          "text": "two",
+          "start_position": 3643,
+          "end_position": 3646,
+          "parsed_value": 2.0,
+          "context": "tal), 11 March\nand 5 November 2009. On the latter >>>two<<< occasions he was legally represented. At all inte"
+        },
+        {
+          "text": "two",
+          "start_position": 3885,
+          "end_position": 3888,
+          "parsed_value": 2.0,
+          "context": "consciousness and stopped breathing. At the first >>>two<<< interviews he\nacknowledged that he had shaken T b"
+        },
+        {
+          "text": "one",
+          "start_position": 5074,
+          "end_position": 5077,
+          "parsed_value": 1.0,
+          "context": "en severely assaulted on that day and on at\nleast >>>one<<< earlier occasion. She was in the care of the resp"
+        },
+        {
+          "text": "two",
+          "start_position": 5903,
+          "end_position": 5906,
+          "parsed_value": 2.0,
+          "context": "ent told the\nundercover police officers, operates >>>two<<< small businesses. The respondent was working for "
+        },
+        {
+          "text": "four",
+          "start_position": 6256,
+          "end_position": 6260,
+          "parsed_value": 4.0,
+          "context": " of his participation in the survey, he had won a >>>four<<< wheel drive adventure.\nWhen taking up this prize "
+        },
+        {
+          "text": "one",
+          "start_position": 11659,
+          "end_position": 11662,
+          "parsed_value": 1.0,
+          "context": "fficers.\n[15]\nInterestingly the present appeal is >>>one<<< of three we have heard this year involving such s"
+        },
+        {
+          "text": "three",
+          "start_position": 11666,
+          "end_position": 11671,
+          "parsed_value": 3.0,
+          "context": ".\n[15]\nInterestingly the present appeal is one of >>>three<<< we have heard this year involving such scenarios."
+        },
+        {
+          "text": "three",
+          "start_position": 14187,
+          "end_position": 14192,
+          "parsed_value": 3.0,
+          "context": "d. 12 Canadian Mr Big operations have taken up to >>>three<<< years. In one operation\nmore than 40 undercover o"
+        },
+        {
+          "text": "one",
+          "start_position": 14203,
+          "end_position": 14206,
+          "parsed_value": 1.0,
+          "context": "r Big operations have taken up to three years. In >>>one<<< operation\nmore than 40 undercover officers, civil"
+        },
+        {
+          "text": "1 million",
+          "start_position": 14448,
+          "end_position": 14457,
+          "parsed_value": 1000000.0,
+          "context": "anada are reported to\nhave cost in excess of CAD $>>>1 million<<< 15 and one is reported to have cost CAD $4 millio"
+        },
+        {
+          "text": "one",
+          "start_position": 14465,
+          "end_position": 14468,
+          "parsed_value": 1.0,
+          "context": "d to\nhave cost in excess of CAD $1 million 15 and >>>one<<< is reported to have cost CAD $4 million. 16 Some "
+        },
+        {
+          "text": "4 million",
+          "start_position": 14499,
+          "end_position": 14508,
+          "parsed_value": 4000000.0,
+          "context": " million 15 and one is reported to have cost CAD $>>>4 million<<<. 16 Some Mr\nBig operations have encompassed extre"
+        },
+        {
+          "text": "seven",
+          "start_position": 15369,
+          "end_position": 15374,
+          "parsed_value": 7.0,
+          "context": "nario Undercover Technique” and an account of the\n>>>seven<<< occasions (including the operation in issue in th"
+        },
+        {
+          "text": "One",
+          "start_position": 15469,
+          "end_position": 15472,
+          "parsed_value": 1.0,
+          "context": "in this appeal) on which it has been deployed. 20 >>>One<<< of\nthese was not an orthodox Mr Big operation and"
+        },
+        {
+          "text": "one",
+          "start_position": 15546,
+          "end_position": 15549,
+          "parsed_value": 1.0,
+          "context": "hodox Mr Big operation and we therefore put it to >>>one<<< side. All of the six remaining\nMr Big operations "
+        },
+        {
+          "text": "six",
+          "start_position": 15567,
+          "end_position": 15570,
+          "parsed_value": 6.0,
+          "context": "n and we therefore put it to one side. All of the >>>six<<< remaining\nMr Big operations involved suspected ho"
+        },
+        {
+          "text": "one",
+          "start_position": 15631,
+          "end_position": 15634,
+          "parsed_value": 1.0,
+          "context": "Mr Big operations involved suspected homicide. In >>>one<<< instance the Mr Big interview produced no\nadmissi"
+        },
+        {
+          "text": "five",
+          "start_position": 15845,
+          "end_position": 15849,
+          "parsed_value": 5.0,
+          "context": "is of admissions made to a third party. The other >>>five<<< operations (including the one\nagainst the respond"
+        },
+        {
+          "text": "one",
+          "start_position": 15876,
+          "end_position": 15879,
+          "parsed_value": 1.0,
+          "context": "d party. The other five operations (including the >>>one<<<\nagainst the respondent) resulted in admissions. T"
+        },
+        {
+          "text": "Two",
+          "start_position": 15928,
+          "end_position": 15931,
+          "parsed_value": 2.0,
+          "context": "e\nagainst the respondent) resulted in admissions. >>>Two<<< of these operations have resulted in convictions "
+        },
+        {
+          "text": "three",
+          "start_position": 16003,
+          "end_position": 16008,
+          "parsed_value": 3.0,
+          "context": "ave resulted in convictions for\nmurder. The other >>>three<<< cases (including the case against the respondent)"
+        },
+        {
+          "text": "four",
+          "start_position": 18297,
+          "end_position": 18301,
+          "parsed_value": 4.0,
+          "context": "n apparent participant.\n[22]\nWe will refer to the >>>four<<< concerns just discussed as involving unreliabilit"
+        },
+        {
+          "text": "three",
+          "start_position": 18621,
+          "end_position": 18626,
+          "parsed_value": 3.0,
+          "context": "pects by the police is controlled primarily 23 in >>>three<<< ways:\nunder (a) the New Zealand Bill of Rights Ac"
+        },
+        {
+          "text": "five",
+          "start_position": 29960,
+          "end_position": 29964,
+          "parsed_value": 5.0,
+          "context": "engaged\nthe respondent in simulated crimes over a >>>five<<<-month period. He was pressed as to involvement in"
+        },
+        {
+          "text": "two",
+          "start_position": 31017,
+          "end_position": 31020,
+          "parsed_value": 2.0,
+          "context": "preme Court revisited the Grandinetti approach in >>>two<<< cases which were decided last year: R v\nHart 35 a"
+        },
+        {
+          "text": "four",
+          "start_position": 31285,
+          "end_position": 31289,
+          "parsed_value": 4.0,
+          "context": "ercover police officers posing as criminals. Over >>>four<<<\nmonths, they involved him in 63 scenarios and he "
+        },
+        {
+          "text": "one",
+          "start_position": 31391,
+          "end_position": 31394,
+          "parsed_value": 1.0,
+          "context": "s paid more than CAD $15,000 for his services.\nOn >>>one<<< occasion, they showed him CAD $175,000 cash. The "
+        },
+        {
+          "text": "one",
+          "start_position": 31648,
+          "end_position": 31651,
+          "parsed_value": 1.0,
+          "context": "h honesty and loyalty. The suspect allegedly made >>>one<<< unprompted bald admission to one\nof the undercove"
+        },
+        {
+          "text": "one",
+          "start_position": 31681,
+          "end_position": 31684,
+          "parsed_value": 1.0,
+          "context": "t allegedly made one unprompted bald admission to >>>one<<<\nof the undercover police officers to the effect t"
+        },
+        {
+          "text": "two",
+          "start_position": 31888,
+          "end_position": 31891,
+          "parsed_value": 2.0,
+          "context": "e later confessed during his Mr Big interview and\n>>>two<<< days later went to the scene of the supposed murd"
+        },
+        {
+          "text": "one",
+          "start_position": 33744,
+          "end_position": 33747,
+          "parsed_value": 1.0,
+          "context": "ied for a bright-line\nrule to apply. But there is >>>one<<< guideline that can be suggested. Mr. Big operatio"
+        },
+        {
+          "text": "two",
+          "start_position": 34545,
+          "end_position": 34548,
+          "parsed_value": 2.0,
+          "context": "te … .\n[117]\nViolence and threats of violence are >>>two<<< forms of unacceptable coercion. But Mr.\nBig opera"
+        },
+        {
+          "text": "Four",
+          "start_position": 37245,
+          "end_position": 37249,
+          "parsed_value": 4.0,
+          "context": "w\nZealand context from [69] below.\nAustralia\n[42]\n>>>Four<<< cases from Victoria in which Mr Big evidence resu"
+        },
+        {
+          "text": "two",
+          "start_position": 38746,
+          "end_position": 38749,
+          "parsed_value": 2.0,
+          "context": " proximity to the victim when he disappeared were >>>two<<< men who each had criminal records\nencompassing ab"
+        },
+        {
+          "text": "One",
+          "start_position": 38847,
+          "end_position": 38850,
+          "parsed_value": 1.0,
+          "context": "abduction of, and sexual offending against, boys. >>>One<<< of them was Mr Cowan. He and\nthe other man were n"
+        },
+        {
+          "text": "one",
+          "start_position": 43354,
+          "end_position": 43357,
+          "parsed_value": 1.0,
+          "context": " in the courts.\n[47]\nThe English cases were, with >>>one<<< exception, decided under, or by reference to, s 7"
+        },
+        {
+          "text": "two",
+          "start_position": 46709,
+          "end_position": 46712,
+          "parsed_value": 2.0,
+          "context": "iteley: 64\n“It seems to this Court that there are >>>two<<< main situations where such evidence obtained by a"
+        },
+        {
+          "text": "two",
+          "start_position": 48204,
+          "end_position": 48207,
+          "parsed_value": 2.0,
+          "context": " operation carried out in England by the RCMP and >>>two<<< English police forces in\nconnection with a suspec"
+        },
+        {
+          "text": "one",
+          "start_position": 50195,
+          "end_position": 50198,
+          "parsed_value": 1.0,
+          "context": "ge against self-incrimination as a principle that\n>>>one<<< looks to find generally recognised throughout the"
+        },
+        {
+          "text": "five",
+          "start_position": 50945,
+          "end_position": 50949,
+          "parsed_value": 5.0,
+          "context": "hnique has been used by the New Zealand police on >>>five<<< other\noccasions. It has previously been considere"
+        },
+        {
+          "text": "three",
+          "start_position": 55844,
+          "end_position": 55849,
+          "parsed_value": 3.0,
+          "context": " this\ncomment. It was of the view that there were >>>three<<< incentives to lie: membership of a “family”, mate"
+        },
+        {
+          "text": "three",
+          "start_position": 61508,
+          "end_position": 61513,
+          "parsed_value": 3.0,
+          "context": " in very different circumstances. It is true that >>>three<<< years had\npassed since the last interview, but th"
+        },
+        {
+          "text": "two",
+          "start_position": 73832,
+          "end_position": 73835,
+          "parsed_value": 2.0,
+          "context": "roximity to the victim just before he disappeared >>>two<<< men (that is the other man and the murderer) with"
+        },
+        {
+          "text": "one",
+          "start_position": 79369,
+          "end_position": 79372,
+          "parsed_value": 1.0,
+          "context": "s rise to a range of possible\ninterpretations. On >>>one<<<, only the tendency of the relevant circumstances "
+        },
+        {
+          "text": "one",
+          "start_position": 85802,
+          "end_position": 85805,
+          "parsed_value": 1.0,
+          "context": "hip with T's mother and lived with, and worked in >>>one<<< of his father's businesses.\nThere was nothing in "
+        },
+        {
+          "text": "one",
+          "start_position": 87904,
+          "end_position": 87907,
+          "parsed_value": 1.0,
+          "context": "\nconfess, whether or not he was innocent”. 128 In >>>one<<< of the six New Zealand cases referred to at [19] "
+        },
+        {
+          "text": "six",
+          "start_position": 87915,
+          "end_position": 87918,
+          "parsed_value": 6.0,
+          "context": "hether or not he was innocent”. 128 In one of the >>>six<<< New Zealand cases referred to at [19] the\nsuspect"
+        },
+        {
+          "text": "one",
+          "start_position": 92057,
+          "end_position": 92060,
+          "parsed_value": 1.0,
+          "context": "d by the Judge as to admissibility under s 28 was >>>one<<< which was\nopen to him, this given the nature of t"
+        },
+        {
+          "text": "two",
+          "start_position": 96021,
+          "end_position": 96024,
+          "parsed_value": 2.0,
+          "context": "8]\nWe address this aspect of the case in terms of >>>two<<< overlapping issues which come down to whether a M"
+        },
+        {
+          "text": "one",
+          "start_position": 103279,
+          "end_position": 103282,
+          "parsed_value": 1.0,
+          "context": "o into that question and express no opinion on it >>>one<<< way or the other. The Judge found that\nthe underc"
+        },
+        {
+          "text": "One",
+          "start_position": 105776,
+          "end_position": 105779,
+          "parsed_value": 1.0,
+          "context": "8]\nThere are a number of ways of looking at this. >>>One<<< view is that the use of the Mr Big technique is a"
+        },
+        {
+          "text": "three",
+          "start_position": 118658,
+          "end_position": 118663,
+          "parsed_value": 3.0,
+          "context": " will already be apparent, we have had to address >>>three<<< cases this year which have involved significant\ni"
+        },
+        {
+          "text": "five",
+          "start_position": 123495,
+          "end_position": 123499,
+          "parsed_value": 5.0,
+          "context": "e officer. The interview was the final\nstage of a >>>five<<< month police undercover operation designed to obt"
+        },
+        {
+          "text": "three",
+          "start_position": 123634,
+          "end_position": 123639,
+          "parsed_value": 3.0,
+          "context": "e\nrespondent for the death of his infant daughter >>>three<<< years before.\n[133]\nThe policing technique involv"
+        },
+        {
+          "text": "one",
+          "start_position": 123777,
+          "end_position": 123780,
+          "parsed_value": 1.0,
+          "context": "this case is relatively new to New\nZealand. It is >>>one<<< in which a suspect is drawn into what is an appar"
+        },
+        {
+          "text": "two",
+          "start_position": 128264,
+          "end_position": 128267,
+          "parsed_value": 2.0,
+          "context": " made by inducements (promises or threats). These >>>two<<< bases of exclusion of statements\nby an accused ar"
+        },
+        {
+          "text": "four",
+          "start_position": 133175,
+          "end_position": 133179,
+          "parsed_value": 4.0,
+          "context": "in May 2009 with pneumococcal meningitis and died >>>four<<< months later, in September 2009.\nThe cause of dea"
+        },
+        {
+          "text": "three",
+          "start_position": 134685,
+          "end_position": 134690,
+          "parsed_value": 3.0,
+          "context": "]\nThe respondent was interviewed by the police on >>>three<<< occasions. The first was a brief interview at the"
+        },
+        {
+          "text": "two",
+          "start_position": 134766,
+          "end_position": 134769,
+          "parsed_value": 2.0,
+          "context": "a brief interview at the\nhospital on 6 March. The >>>two<<< more formal interviews took place in the presence"
+        },
+        {
+          "text": "two",
+          "start_position": 134892,
+          "end_position": 134895,
+          "parsed_value": 2.0,
+          "context": "wyer on 11 March and 5 November 2009. Each of the >>>two<<< later interviews resulted in signed\nstatements.\n["
+        },
+        {
+          "text": "two",
+          "start_position": 134963,
+          "end_position": 134966,
+          "parsed_value": 2.0,
+          "context": "resulted in signed\nstatements.\n[150]\nIn the first >>>two<<< interviews, on 6 March and 11 March, the responde"
+        },
+        {
+          "text": "two",
+          "start_position": 136640,
+          "end_position": 136643,
+          "parsed_value": 2.0,
+          "context": "t only after the respondent's counsel objected to >>>two<<< questions suggesting that\nthe respondent did not "
+        },
+        {
+          "text": "three",
+          "start_position": 136927,
+          "end_position": 136932,
+          "parsed_value": 3.0,
+          "context": "r police operation was launched in December 2012, >>>three<<< years after the last police\ninterview in November"
+        },
+        {
+          "text": "Twenty-one",
+          "start_position": 137148,
+          "end_position": 137158,
+          "parsed_value": 21.0,
+          "context": "nd described in outline at\nparagraph [133] above. >>>Twenty-one<<< staged scenarios were employed targeting the resp"
+        },
+        {
+          "text": "five",
+          "start_position": 137328,
+          "end_position": 137332,
+          "parsed_value": 5.0,
+          "context": " 2015 WL 9685566\n © Thomson Reuters.\n39\nperiod of >>>five<<< months. As is usual in such operations, the targe"
+        },
+        {
+          "text": "Two",
+          "start_position": 142594,
+          "end_position": 142597,
+          "parsed_value": 2.0,
+          "context": " isolate him\nfrom his family and social contacts. >>>Two<<< days before the interview, the respondent had par"
+        },
+        {
+          "text": "three",
+          "start_position": 146387,
+          "end_position": 146392,
+          "parsed_value": 3.0,
+          "context": "e values of the\norganisation. They boiled down to >>>three<<< words. Because of the preparation the respondent "
+        },
+        {
+          "text": "eight",
+          "start_position": 150059,
+          "end_position": 150064,
+          "parsed_value": 8.0,
+          "context": "g in Auckland. This conversation went on for some >>>eight<<< pages of transcript until\nScott brought the preli"
+        },
+        {
+          "text": "one",
+          "start_position": 153880,
+          "end_position": 153883,
+          "parsed_value": 1.0,
+          "context": " that he would always maintain the confidence. No >>>one<<<\nwould hear about it from him. He explained he wou"
+        },
+        {
+          "text": "two",
+          "start_position": 155346,
+          "end_position": 155349,
+          "parsed_value": 2.0,
+          "context": "u in relation to … the death of a kid, I think in >>>two<<<\nthousand and nine, back in the Hutt”. As Scott re"
+        },
+        {
+          "text": "thousand",
+          "start_position": 155350,
+          "end_position": 155358,
+          "parsed_value": 1000.0,
+          "context": " relation to … the death of a kid, I think in two\n>>>thousand<<< and nine, back in the Hutt”. As Scott reminded hi"
+        },
+        {
+          "text": "nine",
+          "start_position": 155363,
+          "end_position": 155367,
+          "parsed_value": 9.0,
+          "context": "… the death of a kid, I think in two\nthousand and >>>nine<<<, back in the Hutt”. As Scott reminded him, this w"
+        },
+        {
+          "text": "five",
+          "start_position": 156202,
+          "end_position": 156206,
+          "parsed_value": 5.0,
+          "context": "ct the discussion but let the respondent talk\nfor >>>five<<< pages of transcript. The respondent suggested tha"
+        },
+        {
+          "text": "five",
+          "start_position": 158186,
+          "end_position": 158190,
+          "parsed_value": 5.0,
+          "context": "ng with a pillow. The respondent\nsaid it was only >>>five<<< seconds, and “[j]ust a bit of a shake to try and "
+        },
+        {
+          "text": "five",
+          "start_position": 159218,
+          "end_position": 159222,
+          "parsed_value": 5.0,
+          "context": "od shake, but wasn't, wasn't long”. “[M]aybe like >>>five<<< seconds,\nyou know just to try and wake her, wake "
+        },
+        {
+          "text": "one",
+          "start_position": 159687,
+          "end_position": 159690,
+          "parsed_value": 1.0,
+          "context": "this is the point where … from you I need, I need >>>one<<< hundred\npercent honesty. Because mate I don't car"
+        },
+        {
+          "text": "hundred",
+          "start_position": 159691,
+          "end_position": 159698,
+          "parsed_value": 100.0,
+          "context": " is the point where … from you I need, I need one >>>hundred<<<\npercent honesty. Because mate I don't care, I don"
+        },
+        {
+          "text": "five",
+          "start_position": 160559,
+          "end_position": 160563,
+          "parsed_value": 5.0,
+          "context": "e reply that the “pretty good shake” had been for\n>>>five<<< seconds or less. At that point Scott asked about "
+        },
+        {
+          "text": "two",
+          "start_position": 167762,
+          "end_position": 167765,
+          "parsed_value": 2.0,
+          "context": "\n[198]\nIn the High Court Collins J identified the >>>two<<< questions for him as being: 177\n(a)\nwhether the s"
+        },
+        {
+          "text": "seven",
+          "start_position": 172501,
+          "end_position": 172506,
+          "parsed_value": 7.0,
+          "context": "spondent's] answers.”\n[205]\nThe Judge identified “>>>seven<<< other factors” (although they seem to be eight) w"
+        },
+        {
+          "text": "eight",
+          "start_position": 172548,
+          "end_position": 172553,
+          "parsed_value": 8.0,
+          "context": "d “seven other factors” (although they seem to be >>>eight<<<) which caused him to be\nsatisfied on the balance "
+        },
+        {
+          "text": "one",
+          "start_position": 194691,
+          "end_position": 194694,
+          "parsed_value": 1.0,
+          "context": "he person in authority test “is not a categorical >>>one<<<”. 228 Rather, it\ntook the view that “absent unusu"
+        },
+        {
+          "text": "two",
+          "start_position": 195852,
+          "end_position": 195855,
+          "parsed_value": 2.0,
+          "context": "art that suspect\nconfessions had been obtained in >>>two<<< cases where the policing technique had been used."
+        },
+        {
+          "text": "two",
+          "start_position": 196381,
+          "end_position": 196384,
+          "parsed_value": 2.0,
+          "context": "[ing]” 234 the concept of abuse of process, in a “>>>two<<<-pronged” approach. This new\napproach was justifie"
+        },
+        {
+          "text": "four",
+          "start_position": 204931,
+          "end_position": 204935,
+          "parsed_value": 4.0,
+          "context": "nder the orders\nof a superior”). 249\n[246]\nIn the >>>four<<< cases considered by the High Court in Tofilau, th"
+        },
+        {
+          "text": "one",
+          "start_position": 205869,
+          "end_position": 205872,
+          "parsed_value": 1.0,
+          "context": "f protection for suspects in Mr Big cases. In\nthe >>>one<<< case of the four considered in Tofilau where the "
+        },
+        {
+          "text": "four",
+          "start_position": 205885,
+          "end_position": 205889,
+          "parsed_value": 4.0,
+          "context": " suspects in Mr Big cases. In\nthe one case of the >>>four<<< considered in Tofilau where the discretionary gro"
+        },
+        {
+          "text": "one",
+          "start_position": 208576,
+          "end_position": 208579,
+          "parsed_value": 1.0,
+          "context": " herself, a person in authority (as distinct\nfrom >>>one<<< able to pull the levers of authority) restricts t"
+        },
+        {
+          "text": "one",
+          "start_position": 211098,
+          "end_position": 211101,
+          "parsed_value": 1.0,
+          "context": "ing been cautioned, as required by a provision in >>>one<<< of the\nPACE Codes (which in the United Kingdom ap"
+        },
+        {
+          "text": "one",
+          "start_position": 219844,
+          "end_position": 219847,
+          "parsed_value": 1.0,
+          "context": "nfession. It followed, rather, an indication\nfrom >>>one<<< co-accused that the police “knew what had happene"
+        },
+        {
+          "text": "two",
+          "start_position": 231825,
+          "end_position": 231828,
+          "parsed_value": 2.0,
+          "context": "cation of s 28(2).\nThat was the view expressed by >>>two<<< members of this Court in their reasoning in Bain "
+        },
+        {
+          "text": "one",
+          "start_position": 236429,
+          "end_position": 236432,
+          "parsed_value": 1.0,
+          "context": "llins J was wrong to treat the s 28(2) inquiry as >>>one<<<\ninto the actual reliability of the statements. Th"
+        },
+        {
+          "text": "two",
+          "start_position": 243286,
+          "end_position": 243289,
+          "parsed_value": 2.0,
+          "context": "s the\nperson with the authority to deliver on the >>>two<<< promises held out to the respondent: membership o"
+        },
+        {
+          "text": "one",
+          "start_position": 244662,
+          "end_position": 244665,
+          "parsed_value": 1.0,
+          "context": " Police officers in uniform\n(CJ in body armour in >>>one<<< scenario and the officer who called on the respon"
+        },
+        {
+          "text": "two",
+          "start_position": 248292,
+          "end_position": 248295,
+          "parsed_value": 2.0,
+          "context": "blished”. 295\n[302]\nScott promised the respondent >>>two<<< things if he could be assured of his loyalty and "
+        },
+        {
+          "text": "five",
+          "start_position": 248724,
+          "end_position": 248728,
+          "parsed_value": 5.0,
+          "context": "at had been created in the respondent's life over >>>five<<< months. Although the respondent did not\nunderstan"
+        },
+        {
+          "text": "one",
+          "start_position": 257088,
+          "end_position": 257091,
+          "parsed_value": 1.0,
+          "context": "also reported an occasion when she had been woken >>>one<<< night by a “thumping” noise when the\nrespondent w"
+        },
+        {
+          "text": "two",
+          "start_position": 259504,
+          "end_position": 259507,
+          "parsed_value": 2.0,
+          "context": "t\nhad earlier given interviews to the police, the >>>two<<< earlier formal interviews had been in the presenc"
+        },
+        {
+          "text": "three",
+          "start_position": 261091,
+          "end_position": 261096,
+          "parsed_value": 3.0,
+          "context": "l said, the scenarios used offered the respondent >>>three<<< such\nreasons: membership of a “family”, material "
+        },
+        {
+          "text": "five",
+          "start_position": 276999,
+          "end_position": 277003,
+          "parsed_value": 5.0,
+          "context": "manipulation of the respondent over the preceding >>>five<<<\nmonths. It is highly significant in this assessme"
+        },
+        {
+          "text": "four",
+          "start_position": 280541,
+          "end_position": 280545,
+          "parsed_value": 4.0,
+          "context": "\ndisproportionate response to the impropriety for >>>four<<< reasons: the statement was “crucial to the\nprosec"
+        },
+        {
+          "text": "two",
+          "start_position": 287922,
+          "end_position": 287925,
+          "parsed_value": 2.0,
+          "context": "ncluding Mr Wichman) were\ninterviewed on at least >>>two<<< occasions in 2009. In a police interview on 11 Ma"
+        },
+        {
+          "text": "two",
+          "start_position": 288856,
+          "end_position": 288859,
+          "parsed_value": 2.0,
+          "context": "view with Scott, Mr Wichman admitted shaking T on >>>two<<< occasions and said his earlier\nstatement to the p"
+        },
+        {
+          "text": "two",
+          "start_position": 290031,
+          "end_position": 290034,
+          "parsed_value": 2.0,
+          "context": "\nrepeated episodes of child abuse. There had been >>>two<<< head injuries, as well as injury to T's ribs 336 "
+        },
+        {
+          "text": "five",
+          "start_position": 291773,
+          "end_position": 291777,
+          "parsed_value": 5.0,
+          "context": "esponsive. He said that he panicked and shook her >>>five<<< times: “a couple of little\nones to start and then"
+        },
+        {
+          "text": "ten",
+          "start_position": 294310,
+          "end_position": 294313,
+          "parsed_value": 10.0,
+          "context": "xact same stuff”.\n[366]\nThere was then a break of >>>ten<<< minutes. After the interview resumed, Mr Wichman "
+        },
+        {
+          "text": "five",
+          "start_position": 294372,
+          "end_position": 294376,
+          "parsed_value": 5.0,
+          "context": " After the interview resumed, Mr Wichman answered >>>five<<<\nquestions relating to whether the monitor had bee"
+        },
+        {
+          "text": "two",
+          "start_position": 294639,
+          "end_position": 294642,
+          "parsed_value": 2.0,
+          "context": " then (understandably) objected to the content of >>>two<<< further questions put by the\npolice interviewer a"
+        },
+        {
+          "text": "one",
+          "start_position": 295760,
+          "end_position": 295763,
+          "parsed_value": 1.0,
+          "context": "me more and more clearly criminal, culminating in >>>one<<< of the last scenarios in Dunedin\non 30 April 2013"
+        },
+        {
+          "text": "one",
+          "start_position": 296611,
+          "end_position": 296614,
+          "parsed_value": 1.0,
+          "context": " from $1,000 to\n$16,000, to count. He was also at >>>one<<< point given a firearm to hold. 344 Mr Wichman was"
+        },
+        {
+          "text": "Two",
+          "start_position": 296740,
+          "end_position": 296743,
+          "parsed_value": 2.0,
+          "context": "r his involvement in the various scenarios.\n[370]\n>>>Two<<< of the earlier scenarios are of particular signif"
+        },
+        {
+          "text": "three",
+          "start_position": 298235,
+          "end_position": 298240,
+          "parsed_value": 3.0,
+          "context": "kground to interview with “Scott”\n[373]\nThere are >>>three<<< aspects of the interview with Scott that are of r"
+        },
+        {
+          "text": "one",
+          "start_position": 301011,
+          "end_position": 301014,
+          "parsed_value": 1.0,
+          "context": "ure of the organisation which Mr Wichman said was >>>one<<< of the things\nthat attracted him. 355 Scott then "
+        },
+        {
+          "text": "one",
+          "start_position": 303279,
+          "end_position": 303282,
+          "parsed_value": 1.0,
+          "context": "ologised for lying.\n[380]\nMr Wichman said that no->>>one<<< knew about this, including his partner: “She woul"
+        },
+        {
+          "text": "one",
+          "start_position": 306101,
+          "end_position": 306104,
+          "parsed_value": 1.0,
+          "context": "d as a result of the Mr Big scenario technique is >>>one<<< of public and\n\nR v Wichman, [2015] NZSC 198 (2015"
+        },
+        {
+          "text": "One",
+          "start_position": 307420,
+          "end_position": 307423,
+          "parsed_value": 1.0,
+          "context": "ation when talking\nto his father and partner. 365 >>>One<<< could justifiably be sceptical about his suggesti"
+        },
+        {
+          "text": "one",
+          "start_position": 308001,
+          "end_position": 308004,
+          "parsed_value": 1.0,
+          "context": "s. The non-violent\nnature of the organisation was >>>one<<< of the reasons Mr Wichman gave to Scott for being"
+        },
+        {
+          "text": "one",
+          "start_position": 310951,
+          "end_position": 310954,
+          "parsed_value": 1.0,
+          "context": "cumstances, people may make false confessions. In >>>one<<< well known experiment an experimenter\naccused par"
+        },
+        {
+          "text": "one",
+          "start_position": 311515,
+          "end_position": 311518,
+          "parsed_value": 1.0,
+          "context": "y be thought not as easy to convince oneself that >>>one<<< had made a\nmistake (that is, pressed the Alt key "
+        },
+        {
+          "text": "two",
+          "start_position": 312353,
+          "end_position": 312356,
+          "parsed_value": 2.0,
+          "context": "as mental health issues. 383\n[398]\nThere are also >>>two<<< structural factors that may cause false confessio"
+        },
+        {
+          "text": "one",
+          "start_position": 313172,
+          "end_position": 313175,
+          "parsed_value": 1.0,
+          "context": "less also productive of false confessions. 388 In >>>one<<< experiment it was found that minimisation,\njust l"
+        },
+        {
+          "text": "six",
+          "start_position": 313586,
+          "end_position": 313589,
+          "parsed_value": 6.0,
+          "context": "the rate of false confessions also increased from >>>six<<< per cent to 18 per cent of\ninnocent participants."
+        },
+        {
+          "text": "one",
+          "start_position": 314243,
+          "end_position": 314246,
+          "parsed_value": 1.0,
+          "context": "even when there are good reasons to do so. 394 In >>>one<<< experiment mock jurors were presented\nwith a conf"
+        },
+        {
+          "text": "two",
+          "start_position": 316894,
+          "end_position": 316897,
+          "parsed_value": 2.0,
+          "context": "L 9685566\n © Thomson Reuters.\n86\nCourt devised a “>>>two<<<-pronged approach”; one dealing with balancing pro"
+        },
+        {
+          "text": "one",
+          "start_position": 316917,
+          "end_position": 316920,
+          "parsed_value": 1.0,
+          "context": "uters.\n86\nCourt devised a “two-pronged approach”; >>>one<<< dealing with balancing probative value and prejud"
+        },
+        {
+          "text": "three",
+          "start_position": 319625,
+          "end_position": 319630,
+          "parsed_value": 3.0,
+          "context": "lity in the context of s 30, said that there were\n>>>three<<< incentives for Mr Wichman to lie: “membership of "
+        },
+        {
+          "text": "one",
+          "start_position": 330914,
+          "end_position": 330917,
+          "parsed_value": 1.0,
+          "context": " requirement\nturned the inquiry into a subjective >>>one<<< based on the particular accused. This meant that "
+        },
+        {
+          "text": "one",
+          "start_position": 331125,
+          "end_position": 331128,
+          "parsed_value": 1.0,
+          "context": "t meant that\neven strong inducements (such as the >>>one<<< in Fatu) could be held not to be operative in the"
+        },
+        {
+          "text": "one",
+          "start_position": 332800,
+          "end_position": 332803,
+          "parsed_value": 1.0,
+          "context": "sible interpretation of s 28(2), however, is that >>>one<<< way the Crown can prove on the balance\nof probabi"
+        },
+        {
+          "text": "one",
+          "start_position": 339912,
+          "end_position": 339915,
+          "parsed_value": 1.0,
+          "context": " confession (and particularly\na bare admission or >>>one<<< sketchy in detail) will almost certainly to be to"
+        },
+        {
+          "text": "One",
+          "start_position": 346081,
+          "end_position": 346084,
+          "parsed_value": 1.0,
+          "context": "parently accorded to the paedophile, Craig.\n[448]\n>>>One<<< of the other reasons Collins J gave (and the Crow"
+        },
+        {
+          "text": "one",
+          "start_position": 360580,
+          "end_position": 360583,
+          "parsed_value": 1.0,
+          "context": "tice Note is not a limit on s 30(5)(c) but merely >>>one<<< consideration.\nThe Practice Note\n[469]\nThe Practi"
+        },
+        {
+          "text": "two",
+          "start_position": 361284,
+          "end_position": 361287,
+          "parsed_value": 2.0,
+          "context": "en considering the Practice Note.\n[470]\nThe first >>>two<<< rules in the Practice Note are: 557\n“1.\nA member "
+        },
+        {
+          "text": "two",
+          "start_position": 368561,
+          "end_position": 368564,
+          "parsed_value": 2.0,
+          "context": "tralia in R v Swaffield. 579 The appeal\nconcerned >>>two<<< respondents, Messrs Swaffield and Pavic, who had "
+        },
+        {
+          "text": "One",
+          "start_position": 370316,
+          "end_position": 370319,
+          "parsed_value": 1.0,
+          "context": "was primarily considering the voluntariness rule. >>>One<<<\ndefendant only in Tofilau, like Mr Pavic, argued "
+        },
+        {
+          "text": "one",
+          "start_position": 375871,
+          "end_position": 375874,
+          "parsed_value": 1.0,
+          "context": "y elicited (contrary to rule 2) may not always be >>>one<<< that can be drawn\neasily. However, those undercov"
+        },
+        {
+          "text": "one",
+          "start_position": 376749,
+          "end_position": 376752,
+          "parsed_value": 1.0,
+          "context": "on of the Practice Note in this case, rather than >>>one<<< of principle. 601\nWas there sufficient evidence t"
+        },
+        {
+          "text": "one",
+          "start_position": 377872,
+          "end_position": 377875,
+          "parsed_value": 1.0,
+          "context": " evidence from Mr Wichman's partner that she woke >>>one<<< night to the sound of T\nscreaming. She heard a lo"
+        },
+        {
+          "text": "one",
+          "start_position": 390504,
+          "end_position": 390507,
+          "parsed_value": 1.0,
+          "context": "isk\nof unreliability inherent in the technique is >>>one<<< factor to be considered in deciding whether state"
+        },
+        {
+          "text": "One",
+          "start_position": 390880,
+          "end_position": 390883,
+          "parsed_value": 1.0,
+          "context": "o the balancing test (as the Crown\nacknowledges). >>>One<<< of the factors to be considered by the Court was "
+        },
+        {
+          "text": "Three",
+          "start_position": 391267,
+          "end_position": 391272,
+          "parsed_value": 3.0,
+          "context": " another section (s 28). 642\nOther concerns\n[512]\n>>>Three<<< other aspects of the operation cause me concern. "
+        },
+        {
+          "text": "two",
+          "start_position": 396827,
+          "end_position": 396830,
+          "parsed_value": 2.0,
+          "context": "vidence not being excluded.\n[520]\nIn light of the >>>two<<< Cameron cases and overseas authority, the police "
+        },
+        {
+          "text": "two",
+          "start_position": 397389,
+          "end_position": 397392,
+          "parsed_value": 2.0,
+          "context": " fact that the police were acting on the basis of >>>two<<< Court of Appeal decisions\ndoes, however, make thi"
+        },
+        {
+          "text": "One",
+          "start_position": 406712,
+          "end_position": 406715,
+          "parsed_value": 1.0,
+          "context": "sion was made\nadversely affected its reliability. >>>One<<< way of proving this is to show that the confessio"
+        },
+        {
+          "text": "one",
+          "start_position": 412003,
+          "end_position": 412006,
+          "parsed_value": 1.0,
+          "context": " innocent may seem\nillogical at first glance, but >>>one<<< must try to put oneself in the place of the accus"
+        },
+        {
+          "text": "four",
+          "start_position": 414443,
+          "end_position": 414447,
+          "parsed_value": 4.0,
+          "context": " her twin brother were born prematurely and spent >>>four<<< months in hospital after their birth. As at 4\nMar"
+        },
+        {
+          "text": "six",
+          "start_position": 414553,
+          "end_position": 414556,
+          "parsed_value": 6.0,
+          "context": "9, they had been in their parents' care for about >>>six<<< weeks.\n5\nThe respondent's position is that what t"
+        },
+        {
+          "text": "One",
+          "start_position": 421867,
+          "end_position": 421870,
+          "parsed_value": 1.0,
+          "context": "ourt, ex parte Proulx [2001] 1 All ER 57 (QB).\n66\n>>>One<<< uncommon feature was that the suspect was encoura"
+        },
+        {
+          "text": "one",
+          "start_position": 421969,
+          "end_position": 421972,
+          "parsed_value": 1.0,
+          "context": "aged to develop romantic ambitions in relation to\n>>>one<<< of the supposed members of the gang who was an un"
+        },
+        {
+          "text": "two",
+          "start_position": 422496,
+          "end_position": 422499,
+          "parsed_value": 2.0,
+          "context": "rios that took place on 14 separate days across a >>>two<<<-month period. We say “apparently” because of\nthe "
+        },
+        {
+          "text": "Three",
+          "start_position": 423373,
+          "end_position": 423378,
+          "parsed_value": 3.0,
+          "context": "81—582.\n101\nRichard A Leo and Steven A Drizin“The >>>Three<<< Errors: Pathways to False Confession and Wrongful"
+        },
+        {
+          "text": "one",
+          "start_position": 424552,
+          "end_position": 424555,
+          "parsed_value": 1.0,
+          "context": "n).\n107\nSee below at [413]—[425]\n108\nFor instance >>>one<<< which resulted in the location of the remains of "
+        },
+        {
+          "text": "one",
+          "start_position": 424760,
+          "end_position": 424763,
+          "parsed_value": 1.0,
+          "context": "1\nSee below at [429] and n 468.\n112\nFor instance, >>>one<<< which leads to the location of the remains of a m"
+        },
+        {
+          "text": "one",
+          "start_position": 425905,
+          "end_position": 425908,
+          "parsed_value": 1.0,
+          "context": "apment (Springer, New York, 2004) 265 at\n268. For >>>one<<< way of measuring these traits, see Gudjonsson, ab"
+        },
+        {
+          "text": "two",
+          "start_position": 444476,
+          "end_position": 444479,
+          "parsed_value": 2.0,
+          "context": "e summary of facts, the “Asian” gang consisted of >>>two<<< “Asian” men and a “huge\nMaori man”.\n344\nSupposedl"
+        },
+        {
+          "text": "one",
+          "start_position": 444574,
+          "end_position": 444577,
+          "parsed_value": 1.0,
+          "context": "osedly, a Desert Eagle, a .50 calibre handgun and >>>one<<< of the most powerful semi-automatic handguns\nin t"
+        },
+        {
+          "text": "two",
+          "start_position": 444772,
+          "end_position": 444775,
+          "parsed_value": 2.0,
+          "context": "e\npurported theft of numerous firearms, including >>>two<<< AK47s and a small machine gun.\n345\nThis is taken "
+        },
+        {
+          "text": "one",
+          "start_position": 445854,
+          "end_position": 445857,
+          "parsed_value": 1.0,
+          "context": "s partner said that “if worse comes to worse” and >>>one<<< of them was\ncharged, they could just “[l]eave the"
+        },
+        {
+          "text": "one",
+          "start_position": 448991,
+          "end_position": 448994,
+          "parsed_value": 1.0,
+          "context": " that the gang was “violent\nand ruthless and that >>>one<<< can get beaten up, if not worse, when one lies to"
+        },
+        {
+          "text": "one",
+          "start_position": 449033,
+          "end_position": 449036,
+          "parsed_value": 1.0,
+          "context": "nd that one can get beaten up, if not worse, when >>>one<<< lies to them”. A similar beating of\nanother membe"
+        },
+        {
+          "text": "Five",
+          "start_position": 451814,
+          "end_position": 451818,
+          "parsed_value": 5.0,
+          "context": " the case colloquially known as the “Central Park >>>Five<<<”. In 1989, a\nfemale jogger was raped, beaten and "
+        },
+        {
+          "text": "five",
+          "start_position": 451986,
+          "end_position": 451990,
+          "parsed_value": 5.0,
+          "context": "emember anything from the attack, within 72 hours >>>five<<< adolescent boys confessed to the assault. Solely\n"
+        },
+        {
+          "text": "Thirteen",
+          "start_position": 452176,
+          "end_position": 452184,
+          "parsed_value": 13.0,
+          "context": "rroneous, the boys were\nconvicted and imprisoned. >>>Thirteen<<< years later, a convicted rapist and murderer admi"
+        },
+        {
+          "text": "five",
+          "start_position": 452422,
+          "end_position": 452426,
+          "parsed_value": 5.0,
+          "context": "elonged to him, meant that the convictions of the >>>five<<< boys were overturned: see at 25—26.\n376\nThe exper"
+        },
+        {
+          "text": "one",
+          "start_position": 455178,
+          "end_position": 455181,
+          "parsed_value": 1.0,
+          "context": "09) 27 Behaviour Sciences\nand the Law 381.\n392\nIn >>>one<<< study, despite being less able to distinguish a f"
+        },
+        {
+          "text": "one",
+          "start_position": 455259,
+          "end_position": 455262,
+          "parsed_value": 1.0,
+          "context": "ble to distinguish a false confession from a true >>>one<<< than the student\nparticipants, the confidence of "
+        },
+        {
+          "text": "One",
+          "start_position": 455473,
+          "end_position": 455476,
+          "parsed_value": 1.0,
+          "context": " R Norwick “‘I'd Know a False Confession if I Saw >>>One<<<’: A Comparative\nStudy of College Students and Pol"
+        },
+        {
+          "text": "two",
+          "start_position": 458595,
+          "end_position": 458598,
+          "parsed_value": 2.0,
+          "context": "a separate judgment concurred with the majority's >>>two<<<-pronged approach: at [152].\nKarakatsanis J wrote "
+        },
+        {
+          "text": "two",
+          "start_position": 469222,
+          "end_position": 469225,
+          "parsed_value": 2.0,
+          "context": "\nthe Law Commission recorded that there have been >>>two<<< other unreported cases in which similar comments\n"
+        },
+        {
+          "text": "one",
+          "start_position": 469559,
+          "end_position": 469562,
+          "parsed_value": 1.0,
+          "context": "ssed at [82] of William Young J's reasons and the >>>one<<< favoured in his\nreasons: see at [83]—[84]. I woul"
+        },
+        {
+          "text": "one",
+          "start_position": 476830,
+          "end_position": 476833,
+          "parsed_value": 1.0,
+          "context": "dge said\nthat, in his discussion with the “boss”, >>>one<<< of the appellants, Mr Clarke, was “hectored and h"
+        },
+        {
+          "text": "One",
+          "start_position": 477880,
+          "end_position": 477883,
+          "parsed_value": 1.0,
+          "context": "r every\nyear, upgraded, like a nice car too”.\n501\n>>>One<<< of the scenarios introduced Mr Wichman to another"
+        },
+        {
+          "text": "one",
+          "start_position": 480744,
+          "end_position": 480747,
+          "parsed_value": 1.0,
+          "context": "on Reuters.\n133\n519\nFor example, Scott said “[n]o->>>one<<< will ever hear anything from me” and went on to s"
+        },
+        {
+          "text": "One",
+          "start_position": 481164,
+          "end_position": 481167,
+          "parsed_value": 1.0,
+          "context": "nces: see his judgment at [86]—[87] and [92].\n522\n>>>One<<< possible exception might be the explanation for t"
+        },
+        {
+          "text": "two",
+          "start_position": 481880,
+          "end_position": 481883,
+          "parsed_value": 2.0,
+          "context": "528\nAnd it is to be noted that Mr Wichman's first >>>two<<< statements to the police in March 2009 were made "
+        },
+        {
+          "text": "one",
+          "start_position": 482565,
+          "end_position": 482568,
+          "parsed_value": 1.0,
+          "context": ")(b). The old common law rule was an exclusionary >>>one<<<. This means, as the Law Commission\npointed out, c"
+        },
+        {
+          "text": "three",
+          "start_position": 483221,
+          "end_position": 483226,
+          "parsed_value": 3.0,
+          "context": "nnot be the sole test for unfairness.\nThis is for >>>three<<< reasons. First, it is inherently difficult to gau"
+        },
+        {
+          "text": "one",
+          "start_position": 487772,
+          "end_position": 487775,
+          "parsed_value": 1.0,
+          "context": "“[t]hroughout the web of the English Criminal Law >>>one<<< golden thread is always to be seen, that it is th"
+        },
+        {
+          "text": "one",
+          "start_position": 497520,
+          "end_position": 497523,
+          "parsed_value": 1.0,
+          "context": "cover operation than in\nan operation, such as the >>>one<<< in Kumar, above n 553, where the sole object of t"
+        },
+        {
+          "text": "two",
+          "start_position": 498273,
+          "end_position": 498276,
+          "parsed_value": 2.0,
+          "context": "dy of non-accidental head injury in infants under >>>two<<< years (1988—1998), the resuscitation claim\nwas ma"
+        },
+        {
+          "text": "six",
+          "start_position": 498332,
+          "end_position": 498335,
+          "parsed_value": 6.0,
+          "context": " (1988—1998), the resuscitation claim\nwas made in >>>six<<< out of 39 cases: Patrick Kelly, Judith MacCormick"
+        },
+        {
+          "text": "one",
+          "start_position": 501514,
+          "end_position": 501517,
+          "parsed_value": 1.0,
+          "context": "tice Note is not\na limit on s 30(5)(c) but merely >>>one<<< consideration.\n622\nAs a result, I disagree with t"
+        },
+        {
+          "text": "one",
+          "start_position": 504774,
+          "end_position": 504777,
+          "parsed_value": 1.0,
+          "context": "the Latin maxim nemo debet prodere se ipsum — “no >>>one<<< can be\nrequired to be his own betrayer”) and seco"
+        },
+        {
+          "text": "two",
+          "start_position": 507573,
+          "end_position": 507576,
+          "parsed_value": 2.0,
+          "context": "ons over and over again,\nsometimes for as long as >>>two<<< years. In some cases the operatives also become g"
+        },
+        {
+          "text": "two",
+          "start_position": 508155,
+          "end_position": 508158,
+          "parsed_value": 2.0,
+          "context": "at he had a conversation with Mr\nWichman's father >>>two<<< days after Mr Wichman's arrest. Those notes recor"
+        },
+        {
+          "text": "two",
+          "start_position": 508401,
+          "end_position": 508404,
+          "parsed_value": 2.0,
+          "context": "xample the case of Jason Dix who, as a suspect in >>>two<<< execution-style killings, was the subject of\na 13"
+        },
+        {
+          "text": "ten",
+          "start_position": 510786,
+          "end_position": 510789,
+          "parsed_value": 10.0,
+          "context": "atsanis J in Hart, above n 407, at [213] sets out >>>ten<<< factors to be taken into account in evaluating Mr"
+        },
+        {
+          "text": "one",
+          "start_position": 511364,
+          "end_position": 511367,
+          "parsed_value": 1.0,
+          "context": "om Law Commission report suggests that fewer than >>>one<<< third of cases of child\nhomicide or serious injur"
+        },
+        {
+          "text": "one",
+          "start_position": 513660,
+          "end_position": 513663,
+          "parsed_value": 1.0,
+          "context": "he real evidence (the murder weapon).\n667\nThis is >>>one<<< of the considerations in s 30(3). In my view natu"
+        },
+        {
+          "text": "one",
+          "start_position": 514679,
+          "end_position": 514682,
+          "parsed_value": 1.0,
+          "context": "us, may not have reached the level of seriousness >>>one<<< might expect\nfor an operation of this kind to hav"
+        },
+        {
+          "text": "one",
+          "start_position": 516774,
+          "end_position": 516777,
+          "parsed_value": 1.0,
+          "context": "f dubious reliability must be less\nprobative than >>>one<<< of obvious reliability.\n681\nSee above at [401].\n6"
+        },
+        {
+          "text": "one",
+          "start_position": 518223,
+          "end_position": 518226,
+          "parsed_value": 1.0,
+          "context": "ce between William\nYoung J's approach and mine is >>>one<<< of application rather than principle.\n690\nSee abo"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Li v R",
+    "year": 2022,
+    "citation": "[2022] NZCA 35",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Kós P, Peters J, Palmer J",
+    "counsel_prosecution": "M R L Davie; Crown Law Office, Wellington",
+    "counsel_defence": "S R Lack"
+  },
+  "charges_context": {
+    "nature_of_charges": "Importing methamphetamine",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal against High Court pre-trial decision to admit evidential interview; Court of Appeal reversed and excluded the evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential interview with customs officers",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "no"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23",
+        "description": "Right to silence and right to consult and instruct a lawyer",
+        "quote": "In this case, the repeated and misleading insistence on a right to question, regardless of the assertion of the right to silence and the assertion of the right to meet with counsel before making any statement, undermined both rights."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The rights in issue are fundamental rights; the right to silence and right to counsel were undermined by customs officers' false assertion that they were required to put questions to Mr Li"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The answers given in the ensuing interview were improperly obtained, and their admission at trial must therefore depend on an evaluation under s 30 of the Evidence Act.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The right in issue, the right to silence, is a fundamental right.",
+      "note": "Court adopted the High Court Judge's s 30 analysis which explicitly characterized the right to silence as fundamental"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_exclusion",
+      "quote": "There was an incorrect impression given to Mr Li by the Customs Officers that they were required to put their questions to him. The conveyance of such an impression was reckless, as it ought to have been known to experienced Customs Officers that they had no obligation to do so.",
+      "note": "Court adopted the High Court Judge's characterization of the impropriety as reckless"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Further and importantly, I do not understand the content of the interview to be particularly crucial to the Crown's case. Most, if not all, of the inculpatory statements by Mr Li can be drawn from the earlier statements he gave to the Customs Officers while at the Address.",
+      "note": "Court adopted the High Court Judge's finding that the evidence was not particularly crucial to the Crown's case"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "The Court of Appeal did not discuss the seriousness of the offence in its s 30 analysis"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Availability of other evidence from earlier statements and text messages",
+        "direction": "favours_exclusion",
+        "quote": "I acknowledge [counsel for the respondent's] submission that the answers given by Mr Li in the DVD interview reinforce his association with Mr Zhang, and the nature of that association, including in relation to cigarettes. However, the fact that Mr Li has an association with Mr Zhang, and the nature of that association, can no doubt largely be drawn from the content of the various text messages between Mr Li and Mr Zhang in any event."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The Court of Appeal adopted the High Court Judge's s 30 analysis without separately articulating the balancing exercise under s 30(2)(b)"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Perry v R [2015] NZCA 530",
+        "case_name": "Perry v R",
+        "neutral_citation": "[2015] NZCA 530",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Perry [2016] NZSC 102",
+        "case_name": "R v Perry",
+        "neutral_citation": "[2016] NZSC 102",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Wallace v R [2007] NZCA 265",
+        "case_name": "Wallace v R",
+        "neutral_citation": "[2007] NZCA 265",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Ormsby CA493/04, 8 April 2005",
+        "case_name": "R v Ormsby",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Singh [2007] 3 SCR 405 (SCC)",
+        "case_name": "R v Singh",
+        "neutral_citation": "[2007] 3 SCR 405",
+        "court": "other_jurisdiction",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Goodwin [1993] 2 NZLR 153 (CA)",
+        "case_name": "R v Goodwin",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Leonard [2007] NZCA 452, [2008] 2 NZLR 218",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Li [2021] NZHC 3005",
+        "case_name": "R v Li",
+        "neutral_citation": "[2021] NZHC 3005",
+        "court": "NZHC",
+        "year": 2021
+      }
+    ],
+    "precedent_application": "The Court applied the principles from Perry v R regarding when continued questioning after assertion of right to silence is permissible, and when rights are undermined. The Court emphasized that there is no absolute prohibition on further questioning after the right to silence is asserted, but legitimate means of persuasion must be used and any waiver must be informed and voluntary.",
+    "specific_reasoning": "The Court held that where law enforcement officers directly mislead an arrested suspect as to their right to interrogate and the suspect's right not to be interviewed, the asserted right to silence is likely to be inappropriately undermined. The Court found that merely restating that the suspect need not answer, while insisting on presenting questions that invite answers, does not correct the misapprehension created by officers as to the suspect's rights not to submit to interview. The false assertion of a right to continue questioning undermined both the right to silence and its supposed waiver."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential interview",
+        "admissible": false,
+        "reason": "Evidence improperly obtained through undermining of rights to silence and counsel; exclusion proportionate under s 30 given fundamental nature of rights breached, reckless nature of impropriety, and availability of other evidence",
+        "quote": "The evidential interview of the appellant is inadmissible at trial."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved customs officers rather than police; the officers falsely asserted they were required to put questions to the appellant despite his assertion of right to silence and request to speak to lawyer in person before making any statement; the appellant had two telephone consultations with his lawyer but wanted to meet in person before making a statement; the case underscores the importance of law enforcement officers not misleading suspects as to their limited powers of inquisition",
+    "reasoning_summary": "The Court of Appeal reversed the High Court's finding that the evidence was not improperly obtained. The Court held that the customs officers' repeated and misleading insistence that they were required to put questions to Mr Li, despite his assertion of his right to silence and his request to meet with counsel in person before making any statement, undermined both his right to silence and right to counsel. The Court found that the answers given were not voluntary and informed waivers of those rights. The Court adopted the High Court Judge's s 30 analysis, which would have excluded the evidence had impropriety been found, on the basis that: (1) the right to silence is fundamental; (2) the impropriety was reckless; and (3) the evidence was not crucial to the Crown's case as most inculpatory statements could be drawn from earlier statements and text messages."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The Court of Appeal did not conduct its own s 30 balancing analysis but rather adopted the High Court Judge's analysis at paragraph [52] of the lower court judgment. The s 30(3) factors extracted are therefore those identified by the High Court Judge, which the Court of Appeal expressly endorsed. The Court of Appeal's own analysis focused on whether the evidence was improperly obtained, finding that it was on the basis that the customs officers' false assertion of a right to question undermined the rights to silence and counsel.",
+    "processed_date": "2026-07-30T17:24:44.987304",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.75,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:24:44.988130",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 786,
+          "end_position": 791,
+          "parsed_value": 3.0,
+          "context": " rights under New Zealand Bill of\nRights Act 1990 >>>three<<< times, including once before interview and unders"
+        },
+        {
+          "text": "Three",
+          "start_position": 6120,
+          "end_position": 6125,
+          "parsed_value": 3.0,
+          "context": "located in a bedroom at the rear of the premises. >>>Three<<<\nother occupants were also found in those premises"
+        },
+        {
+          "text": "thousand",
+          "start_position": 6771,
+          "end_position": 6779,
+          "parsed_value": 1000.0,
+          "context": " and an air rifle and cash (“not much maybe a few >>>thousand<<<”) in his\nroom. SCO Qi spoke with Mr Li, but it is"
+        },
+        {
+          "text": "two",
+          "start_position": 7386,
+          "end_position": 7389,
+          "parsed_value": 2.0,
+          "context": "'s job sheet records show that\nduring the search, >>>two<<< different white powders had been located in Mr Li"
+        },
+        {
+          "text": "three",
+          "start_position": 8254,
+          "end_position": 8259,
+          "parsed_value": 3.0,
+          "context": "ddress, cellphone number and email address. About >>>three<<< minutes into the interview, Mr Li was\nagain provi"
+        },
+        {
+          "text": "one",
+          "start_position": 13575,
+          "end_position": 13578,
+          "parsed_value": 1.0,
+          "context": "your phones we can see,\nI just have an example of >>>one<<< of the imports that you guys attempted to bring i"
+        },
+        {
+          "text": "three",
+          "start_position": 15189,
+          "end_position": 15194,
+          "parsed_value": 3.0,
+          "context": "d. 7 Mr Li had been informed\nof his NZBORA rights >>>three<<< times, including once just before the interview. "
+        },
+        {
+          "text": "two",
+          "start_position": 19177,
+          "end_position": 19180,
+          "parsed_value": 2.0,
+          "context": " right to counsel was not infringed,\nMr Li having >>>two<<< conversations by telephone with his lawyer. Nor w"
+        },
+        {
+          "text": "one",
+          "start_position": 21729,
+          "end_position": 21732,
+          "parsed_value": 1.0,
+          "context": " provided the waiver is an informed\nand voluntary >>>one<<<.\n(c)\nIn determining whether there has been an inf"
+        },
+        {
+          "text": "one",
+          "start_position": 26980,
+          "end_position": 26983,
+          "parsed_value": 1.0,
+          "context": "t intend this list of factors\nto be an exhaustive >>>one<<<.\n[70]\nPlainly police officers have to be aware th"
+        },
+        {
+          "text": "three",
+          "start_position": 30488,
+          "end_position": 30493,
+          "parsed_value": 3.0,
+          "context": "aiver.\n[33]\nHere the Customs Officers insisted on >>>three<<< occasions they were bound to put their questions "
+        },
+        {
+          "text": "two",
+          "start_position": 31144,
+          "end_position": 31147,
+          "parsed_value": 2.0,
+          "context": "g a statement. The Officers' response to that was >>>two<<<-\nfold. First, to acknowledge the right not to mak"
+        },
+        {
+          "text": "one",
+          "start_position": 32702,
+          "end_position": 32705,
+          "parsed_value": 1.0,
+          "context": "t, which the Judge acknowledged to be a troubling >>>one<<<, we reach a different conclusion\nfrom her. The an"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

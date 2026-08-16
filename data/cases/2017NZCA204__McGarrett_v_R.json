@@ -1,0 +1,351 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "McGarrett v R",
+    "year": 2017,
+    "citation": "[2017] NZCA 204",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Duffy J (French J, Mallon J, Duffy J)",
+    "counsel_prosecution": "M H Cooke (Crown Law Office, Wellington)",
+    "counsel_defence": "A M Simperingham and M A Terekia (Woodward Chrisp, Gisborne)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possessing a Class A controlled drug (methamphetamine) for supply",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Leave to appeal granted but appeal dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "28 grams of methamphetamine, digital scales, cell phones, $2,200 in cash, and data extracted from cell phones",
+    "evidence_categories": [
+      "drugs_physical",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search",
+        "quote": "An unlawful search is typically also an unreasonable search in terms of s 21 of NZBORA."
+      },
+      {
+        "provision": "s 22",
+        "description": "Arbitrary detention",
+        "quote": "An unlawful detention is an arbitrary detention in terms of s 22 of the NZBORA."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Accordingly, we found police breached Mr McGarrett's right to be free from unreasonable search and his right not to be arbitrarily detained."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Accordingly, we found police breached Mr McGarrett's right to be free from unreasonable search and his right not to be arbitrarily detained. Thus, the evidence was improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "First, Mr McGarrett's rights to be free from arbitrary detention and unlawful search and seizure were breached. The importance of these rights favoured exclusion of the evidence. However, an unlawful search of a motor vehicle is less intrusive than the search of a home.",
+      "note": "Court acknowledged importance of rights but noted lower intrusion for vehicle search compared to home search"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "The police did not act in bad faith or recklessly in breaching Mr McGarrett's rights. The impropriety here was not serious. It flowed from: (a) mistakes on the part of Sergeant Chalmers; (b) a genuine misunderstanding of how to obtain warrants (for example the erroneous belief that only a police officer with direct knowledge of the police informant could attest to the reliability of the informant information); and (c) realistic operational concerns about a lone officer's safety and ability to carry out a potentially risky task, namely detaining and searching the vehicle for drugs, on his own. The fact that the impropriety was not serious favoured admission of the evidence.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The search of the vehicle and of Mr McGarrett divulged the classic indicia of a methamphetamine dealer. The resulting reliable evidence is central to the Crown prosecution, a factor in favour of admitting the evidence.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Possession of methamphetamine (a Class A controlled drug) for supply is a serious offence, which generally points towards inclusion of the evidence due to the public interest in securing convictions for serious crimes.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There were alternative investigatory techniques available to the police that would have allowed the detention and search of the vehicle to be carried out lawfully. There was enough to obtain a warrant, given the evidence that the informant information was 'quite reliable'. However, given it was just after midnight when the search was carried out, it may not have been practicable to obtain a warrant even using s 117 of the SSA, in which case a warrantless search would have been lawful. The absence of evidence before Judge Cathcart on this issue may have been no more than an oversight on the part of police. The fact lawful investigatory techniques were available favoured admission in the particular circumstances of this case.",
+      "note": "Court noted alternative techniques were available but found this favoured admission in the particular circumstances, given possible impracticability at time of search"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Officer safety concerns were mentioned in relation to nature of impropriety but not as a separate s 30(3)(g) factor"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "appropriate weight given to impropriety",
+      "quote": "To make this determination, appropriate weight must be given to the impropriety and proper account taken of the need for an effective and credible system of justice."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "To make this determination, appropriate weight must be given to the impropriety and proper account taken of the need for an effective and credible system of justice. There is no formulaic approach to be taken to the balancing exercise. On balance we found exclusion of the evidence would not be proportionate to the impropriety here."
+    },
+    "note": "Court expressly invoked both limbs of s 30(2)(b) and concluded exclusion would not be proportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Jones v Attorney-General [2003] UKPC 48, [2004] 1 NZLR 433",
+        "case_name": "Jones v Attorney-General",
+        "neutral_citation": "[2003] UKPC 48",
+        "court": "UKPC",
+        "year": 2003
+      },
+      {
+        "verbatim": "Baker v Ministry of Transport (1988) 3 CRNZ 169 (HC)",
+        "case_name": "Baker v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1988
+      },
+      {
+        "verbatim": "R v Jefferies [1994] 1 NZLR 290 (CA)",
+        "case_name": "R v Jefferies",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Bainbridge (1999) 5 HRNZ 317 (CA)",
+        "case_name": "R v Bainbridge",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Koroheke CA193/00, 7 September 2000",
+        "case_name": "R v Koroheke",
+        "neutral_citation": "CA193/00",
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Everitt v Attorney-General [2002] 1 NZLR 82 (CA)",
+        "case_name": "Everitt v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Thompson v Attorney-General [2016] NZCA 215, [2016] 3 NZLR 206",
+        "case_name": "Thompson v Attorney-General",
+        "neutral_citation": "[2016] NZCA 215",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Hughes v R [2011] NZCA 661",
+        "case_name": "Hughes v R",
+        "neutral_citation": "[2011] NZCA 661",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "Swain v R [2014] NZCA 194",
+        "case_name": "Swain v R",
+        "neutral_citation": "[2014] NZCA 194",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Holdem v R [2014] NZCA 546",
+        "case_name": "Holdem v R",
+        "neutral_citation": "[2014] NZCA 546",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312, [2016] 2 NZLR 433",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      }
+    ],
+    "precedent_application": "Court applied R v Williams on pretext use of Land Transport Act powers and practicability of obtaining warrants. Applied Hamed v R on importance of rights, nature and quality of evidence, and the balancing exercise. Applied Thompson v Attorney-General on arbitrary detention. Applied Hughes v R on when warrants are required.",
+    "specific_reasoning": "Court relied on R v Williams to find that Land Transport Act powers cannot be used as a pretext for drug searches, and that regard must be had to practicalities of policing in assessing whether obtaining a warrant was reasonable. Court applied Hamed v R framework for s 30 balancing exercise, including that appropriate weight must be given to impropriety AND proper account taken of need for effective and credible justice (interpreting 'and' not 'but')."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "28 grams of methamphetamine, digital scales, cell phones, $2,200 in cash, and data extracted from cell phones",
+        "admissible": true,
+        "reason": "Although evidence was improperly obtained through unlawful detention and search, exclusion was not proportionate to the impropriety given the non-serious nature of the impropriety, the reliable and central nature of the evidence, and the seriousness of the offence",
+        "quote": "On balance we found exclusion of the evidence would not be proportionate to the impropriety here. Accordingly, we granted leave to appeal but dismissed the appeal."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved multiple failures by police to obtain a warrant when they had sufficient information and time to do so. Court found police had genuine but erroneous belief about who could attest to reliability of informant information. Officer safety concerns led to use of Land Transport Act powers as a pretext. Court found no evidence about why s 117 SSA (securing vehicle for up to 6 hours while obtaining warrant) was not used, and placed onus on police to provide such evidence.",
+    "reasoning_summary": "Court of Appeal found evidence was improperly obtained through unlawful detention and search breaching ss 21 and 22 NZBORA. Police failed to obtain warrant when they had sufficient information and time, and used Land Transport Act powers as a pretext. However, impropriety was not serious - it flowed from mistakes, genuine misunderstanding about warrant applications, and legitimate officer safety concerns. Evidence was reliable and central to prosecution of serious offence. On balance, exclusion was not proportionate to impropriety. Appeal dismissed."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment with detailed analysis of both impropriety finding and s 30 balancing exercise. Court expressly engaged both limbs of s 30(2)(b). Factor (e) on alternative investigatory techniques is interesting - court found this favoured admission in the particular circumstances despite techniques being available, due to possible impracticability at time of search and absence of evidence being potentially just an oversight.",
+    "processed_date": "2026-07-30T15:07:40.083099",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.88,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:07:40.083703",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2755,
+          "end_position": 2758,
+          "parsed_value": 1.0,
+          "context": "(Given by Duffy J)\nDuffy J\n[1]\nMr McGarrett faces >>>one<<< charge of possessing a Class A controlled drug (m"
+        },
+        {
+          "text": "one",
+          "start_position": 5700,
+          "end_position": 5703,
+          "parsed_value": 1.0,
+          "context": "2599711\n © Thomson Reuters.\n3\nConstable McMillan, >>>one<<< of the officers on the night shift, was deployed "
+        },
+        {
+          "text": "one",
+          "start_position": 5967,
+          "end_position": 5970,
+          "parsed_value": 1.0,
+          "context": "the suspect vehicle. At 12.05 am he stopped it on >>>one<<< of the two\nmain northern routes to enter Gisborne"
+        },
+        {
+          "text": "two",
+          "start_position": 5978,
+          "end_position": 5981,
+          "parsed_value": 2.0,
+          "context": " vehicle. At 12.05 am he stopped it on one of the >>>two<<<\nmain northern routes to enter Gisborne.\n[7]\nSenio"
+        },
+        {
+          "text": "Four",
+          "start_position": 6129,
+          "end_position": 6133,
+          "parsed_value": 4.0,
+          "context": "a radio that he had detained the suspect vehicle.\n>>>Four<<< more officers, including Sergeant Pepere, promptl"
+        },
+        {
+          "text": "three",
+          "start_position": 6270,
+          "end_position": 6275,
+          "parsed_value": 3.0,
+          "context": "stable\nMcMillan left on his own for approximately >>>three<<< to four minutes until this backup arrived. During"
+        },
+        {
+          "text": "four",
+          "start_position": 6279,
+          "end_position": 6283,
+          "parsed_value": 4.0,
+          "context": "Millan left on his own for approximately three to >>>four<<< minutes until this backup arrived. During this\nti"
+        },
+        {
+          "text": "Two",
+          "start_position": 7121,
+          "end_position": 7124,
+          "parsed_value": 2.0,
+          "context": "blish a holding pattern until backup arrived.\n[9]\n>>>Two<<< other officers arrived at the scene and began tal"
+        },
+        {
+          "text": "two",
+          "start_position": 11997,
+          "end_position": 12000,
+          "parsed_value": 2.0,
+          "context": "9]\nThe Crown argued Senior Constable McMillan had >>>two<<< powers in mind, each of which was lawfully\navaila"
+        },
+        {
+          "text": "one",
+          "start_position": 12959,
+          "end_position": 12962,
+          "parsed_value": 1.0,
+          "context": "nce additional police officers arrived as backup, >>>one<<< of them, Sergeant Pepere, advised Mr McGarrett\nth"
+        },
+        {
+          "text": "six",
+          "start_position": 18324,
+          "end_position": 18327,
+          "parsed_value": 6.0,
+          "context": "ve allowed police to secure the vehicle\nfor up to >>>six<<< hours and then obtain a warrant, which in turn me"
+        },
+        {
+          "text": "six",
+          "start_position": 19126,
+          "end_position": 19129,
+          "parsed_value": 6.0,
+          "context": "1\n © Thomson Reuters.\n7\nsearched at 12.10 am, the >>>six<<< hour period would have expired just after 6 am on"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

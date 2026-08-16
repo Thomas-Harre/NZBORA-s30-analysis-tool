@@ -1,0 +1,415 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Vennell",
+    "year": 2022,
+    "citation": "[2022] NZHC 536",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Ellis J",
+    "counsel_prosecution": "A G McCluskey; Crown Solicitor, Wellington",
+    "counsel_defence": "S W O Campbell; Campbell Legal, Wellington"
+  },
+  "charges_context": {
+    "nature_of_charges": "Burglary",
+    "offence_categories": [
+      "property"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "allowed",
+    "note": "High Court reversed District Court's exclusion of GPS data and admission evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "GPS tracking data from electronic monitoring and subsequent admission",
+    "evidence_categories": [
+      "digital_electronic",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search - District Court found disclosure of GPS data was unreasonable search; High Court found no search occurred",
+        "quote": "In the District Court, Mr Vennell successfully argued that the request for, and the disclosure of, the GPS data was an unreasonable search under s 21 of the New Zealand Bill of Rights Act"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "High Court found that s 15A(2) of Parole Act negated reasonable expectation of privacy, therefore no search occurred"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "It follows from my conclusion that there was no search that it cannot be said that the evidence (in the form of the GPS data) was improperly obtained in terms of s 30 of the Evidence Act.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "High Court did not reach s 30 analysis; District Court found importance 'moderately high' but this was reversed on appeal"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "High Court did not reach s 30 analysis; District Court found neither recklessness nor bad faith but suspected routine practice"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "High Court did not reach s 30 analysis; District Court found probative quality 'relatively high'"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "High Court did not reach s 30 analysis; District Court found burglary 'moderately serious within the range of burglaries'"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "High Court did not reach s 30 analysis; District Court found other techniques clearly available (production order)"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "High Court did not reach s 30 analysis; District Court found no remedy apart from exclusion"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "High Court did not reach s 30 analysis; District Court found impropriety not necessary to avoid physical danger"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "High Court did not reach s 30 analysis; District Court found no urgency"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "High Court found no search occurred, therefore did not reach s 30 balancing. District Court had engaged with effective and credible justice but this was reversed on appeal."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v R [2015] NZHC 713",
+        "case_name": "R v R",
+        "neutral_citation": "[2015] NZHC 713",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v R [2015] NZCA 165",
+        "case_name": "R v R",
+        "neutral_citation": "[2015] NZCA 165",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Alsford [2017] NZSC 42",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2017] NZSC 42",
+        "court": "NZSC",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Patterson [2017] NZCA 66",
+        "case_name": "R v Patterson",
+        "neutral_citation": "[2017] NZCA 66",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Woods v Police [2020] NZSC 141",
+        "case_name": "Woods v Police",
+        "neutral_citation": "[2020] NZSC 141",
+        "court": "NZSC",
+        "year": 2020
+      },
+      {
+        "verbatim": "Hall v R [2018] NZCA 279",
+        "case_name": "Hall v R",
+        "neutral_citation": "[2018] NZCA 279",
+        "court": "NZCA",
+        "year": 2018
+      },
+      {
+        "verbatim": "R v Jannsen",
+        "case_name": "R v Jannsen",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      }
+    ],
+    "precedent_application": "High Court distinguished R v Alsford (which concerned electricity usage data) from GPS tracking data. Court applied R v R's finding that s 15A(2) of Parole Act authorises use of GPS data for detecting offences. Court followed Woods v Police on difficulties of 'co-opting' Parole Act provisions into Sentencing Act.",
+    "specific_reasoning": "High Court held that s 15A(2) of Parole Act, though not expressly incorporated into Sentencing Act, must be co-opted because otherwise electronic monitoring conditions under s 93 would be 'toothless' - no enforcement action could be taken even by Corrections for non-compliance. Court found s 15A(2) authorises disclosure to and use by Police, negating reasonable expectation of privacy."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "GPS tracking data",
+        "admissible": true,
+        "reason": "No search occurred because s 15A(2) of Parole Act negated reasonable expectation of privacy in GPS data",
+        "quote": "It follows from my conclusion that there was no search that it cannot be said that the evidence (in the form of the GPS data) was improperly obtained in terms of s 30 of the Evidence Act."
+      },
+      {
+        "evidence_category": "Subsequent admission",
+        "admissible": true,
+        "reason": "Exclusion order quashed following reversal of GPS data exclusion",
+        "quote": "the order excluding the evidence yielded by the GPS data and Mr Vennell's subsequent admission is quashed; the evidence is admissible at trial"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved complex statutory interpretation of whether s 15A of Parole Act (which expressly permits use of GPS data for detecting offences) applies to electronic monitoring conditions imposed under s 93 of Sentencing Act (which contains no equivalent provision). High Court found s 15A must be 'co-opted' despite lack of express incorporation, otherwise electronic monitoring conditions would be unenforceable. Judge noted legislative drafting 'seems far from satisfactory' and concluded with call for 'legislative clarity'.",
+    "reasoning_summary": "High Court reversed District Court's exclusion of GPS data. District Court had found: (1) there was a search because defendant had reasonable expectation of privacy in GPS data; (2) search was unreasonable because no warrant obtained; (3) evidence should be excluded under s 30. High Court disagreed, holding s 15A(2) of Parole Act applies to electronic monitoring conditions under Sentencing Act and authorises disclosure to Police for detecting offences, negating reasonable expectation of privacy. Therefore no search occurred and s 30 analysis unnecessary. Court acknowledged drafting difficulties but found s 15A must apply or electronic monitoring would be 'toothless'."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is an appeal case where the High Court reversed the District Court's s 30 exclusion by finding no search occurred. The District Court had engaged with all s 30 factors, but the High Court did not reach s 30 analysis. I have coded the s 30 factors as not engaged by the High Court (the final decision-maker), though the District Court's analysis is preserved in notes. The case turns on complex statutory interpretation regarding whether s 15A of Parole Act applies to Sentencing Act conditions.",
+    "processed_date": "2026-07-30T19:19:24.543674",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.64,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:19:24.544260",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 3179,
+          "end_position": 3182,
+          "parsed_value": 2.0,
+          "context": " the release of an offender serving a\nsentence of >>>two<<< years or less (referred to as a short-term senten"
+        },
+        {
+          "text": "two",
+          "start_position": 4520,
+          "end_position": 4523,
+          "parsed_value": 2.0,
+          "context": " 2004 Amendment). The Bill was later divided into >>>two<<< separate amendment Acts, passed at\nthe same time."
+        },
+        {
+          "text": "three",
+          "start_position": 4609,
+          "end_position": 4614,
+          "parsed_value": 3.0,
+          "context": "the same time.\n[10]\nThe Parole Act was amended in >>>three<<< material ways.\n\nPolice v Vennell, [2022] NZHC 536"
+        },
+        {
+          "text": "one",
+          "start_position": 12621,
+          "end_position": 12624,
+          "parsed_value": 1.0,
+          "context": "tion where:\n“the disclosure of the information is >>>one<<< of the purposes in connection with which the\ninfo"
+        },
+        {
+          "text": "two",
+          "start_position": 14731,
+          "end_position": 14734,
+          "parsed_value": 2.0,
+          "context": "nders released from a\nsentence of imprisonment of >>>two<<< years or less, but to retain the prohibition on a"
+        },
+        {
+          "text": "two",
+          "start_position": 16079,
+          "end_position": 16082,
+          "parsed_value": 2.0,
+          "context": "he matter reached the Court of Appeal) subject to >>>two<<< special release conditions,\none of which was elec"
+        },
+        {
+          "text": "one",
+          "start_position": 16111,
+          "end_position": 16114,
+          "parsed_value": 1.0,
+          "context": "ppeal) subject to two special release conditions,\n>>>one<<< of which was electronic monitoring and the other "
+        },
+        {
+          "text": "one",
+          "start_position": 16789,
+          "end_position": 16792,
+          "parsed_value": 1.0,
+          "context": "uirement\nthat such condition be designed to serve >>>one<<< or more of the purposes in s 93(3),\nmeaning that "
+        },
+        {
+          "text": "one",
+          "start_position": 16891,
+          "end_position": 16894,
+          "parsed_value": 1.0,
+          "context": " the condition must exhibit a rational nexus with >>>one<<< of those purposes.\n[16]\nHowever, it is settled th"
+        },
+        {
+          "text": "five",
+          "start_position": 17350,
+          "end_position": 17354,
+          "parsed_value": 5.0,
+          "context": "rinciples in s 8 of the Sentencing Act, the first >>>five<<< of which\n(those in paragraphs (a) — (e)) require "
+        },
+        {
+          "text": "One",
+          "start_position": 18024,
+          "end_position": 18027,
+          "parsed_value": 1.0,
+          "context": "usual sentence disproportionately severe: s\n8(h). >>>One<<< of the purposes of conditions on release is, more"
+        },
+        {
+          "text": "four",
+          "start_position": 20935,
+          "end_position": 20939,
+          "parsed_value": 4.0,
+          "context": "r's safety. So,\nwhat I will do is sentence you to >>>four<<< months' imprisonment. That is essentially time\nse"
+        },
+        {
+          "text": "six",
+          "start_position": 21009,
+          "end_position": 21012,
+          "parsed_value": 6.0,
+          "context": "t. That is essentially time\nserved. There will be >>>six<<< months release conditions. The special conditions"
+        },
+        {
+          "text": "six",
+          "start_position": 21076,
+          "end_position": 21079,
+          "parsed_value": 6.0,
+          "context": "e conditions. The special conditions will run\nfor >>>six<<< months from the sentence expiry date. There are s"
+        },
+        {
+          "text": "six",
+          "start_position": 21128,
+          "end_position": 21131,
+          "parsed_value": 6.0,
+          "context": "x months from the sentence expiry date. There are >>>six<<< of them which I will read\nto you now.\n(a)\nTo atte"
+        },
+        {
+          "text": "two",
+          "start_position": 22966,
+          "end_position": 22969,
+          "parsed_value": 2.0,
+          "context": " on private property. It is said to have involved >>>two<<< men, who were\ninterrupted by the arrival of the o"
+        },
+        {
+          "text": "one",
+          "start_position": 23410,
+          "end_position": 23413,
+          "parsed_value": 1.0,
+          "context": "cer formed the view that Mr\nVennell may have been >>>one<<< of the two men involved. Knowing that Mr Vennell "
+        },
+        {
+          "text": "two",
+          "start_position": 23421,
+          "end_position": 23424,
+          "parsed_value": 2.0,
+          "context": "the view that Mr\nVennell may have been one of the >>>two<<< men involved. Knowing that Mr Vennell was on post"
+        },
+        {
+          "text": "one",
+          "start_position": 23823,
+          "end_position": 23826,
+          "parsed_value": 1.0,
+          "context": "rs on\n17/01/2021.\nI believe that Chase VENNELL is >>>one<<< of the suspects for this burglary and was on a GP"
+        },
+        {
+          "text": "one",
+          "start_position": 25611,
+          "end_position": 25614,
+          "parsed_value": 1.0,
+          "context": "he determination of that question is a contextual >>>one<<<, requiring\na consideration of the particular circ"
+        },
+        {
+          "text": "Two",
+          "start_position": 30426,
+          "end_position": 30429,
+          "parsed_value": 2.0,
+          "context": "lied with in the circumstances of\nthis case.\n[77]\n>>>Two<<< state agencies have acted in a way which infringe"
+        },
+        {
+          "text": "one",
+          "start_position": 30519,
+          "end_position": 30522,
+          "parsed_value": 1.0,
+          "context": "h infringes the defendant's rights to\nprivacy and >>>one<<< of those agencies now seeks to use the evidence u"
+        },
+        {
+          "text": "one",
+          "start_position": 33542,
+          "end_position": 33545,
+          "parsed_value": 1.0,
+          "context": " can be expected to have\nunderstood. Accordingly, >>>one<<< might conclude the request would constitute a fur"
+        },
+        {
+          "text": "two",
+          "start_position": 37217,
+          "end_position": 37220,
+          "parsed_value": 2.0,
+          "context": "toring conditions imposed\nunder s 15 and that the >>>two<<< provisions are, in that sense, meant to be read a"
+        },
+        {
+          "text": "one",
+          "start_position": 40061,
+          "end_position": 40064,
+          "parsed_value": 1.0,
+          "context": "e. But unlike him, I am unable to put s 15A(2) to >>>one<<< side. In my view that provision does apply and\nit"
+        },
+        {
+          "text": "six",
+          "start_position": 43676,
+          "end_position": 43679,
+          "parsed_value": 6.0,
+          "context": "The conditions and special conditions applied for >>>six<<< months after his sentence expiry date and, self-\n"
+        },
+        {
+          "text": "one",
+          "start_position": 44119,
+          "end_position": 44122,
+          "parsed_value": 1.0,
+          "context": "The inquiry is both a subjective and an objective >>>one<<<.\n27\nAt [63].\n28\nAt [64].\n29\nPolice v Vennell, abo"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

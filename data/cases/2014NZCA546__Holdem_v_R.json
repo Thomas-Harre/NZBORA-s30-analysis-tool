@@ -1,0 +1,381 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Holdem v R",
+    "year": 2014,
+    "citation": "[2014] NZCA 546",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "White J (with France J and Asher J)",
+    "counsel_prosecution": "K Laurenson; Crown Law Office, Wellington",
+    "counsel_defence": "T W Fournier"
+  },
+  "charges_context": {
+    "nature_of_charges": "Dealing in Class A controlled drug, possession of Class A controlled drug for supply, possession of utensils, possession of offensive weapon, driving whilst suspended",
+    "offence_categories": [
+      "drugs",
+      "traffic"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Pre-trial appeal against District Court admissibility rulings"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Methamphetamine, digital scales, cash, plastic snap lock bags, drug paraphernalia, pipe, folding knife, knuckle dusters found in backpack; previous conviction for conspiring to supply methamphetamine",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure",
+        "quote": "In terms of s 21 of the NZBORA, the police officer's search was done reasonably to ascertain ownership."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Court found search was reasonable and not in breach of s 21 NZBORA; alternatively, even if there had been a breach, it would have been minor"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Judge Kellar held that the search of the backpack was lawful because it was within the powers of the police under s 96(4) of the Land Transport Act and the general powers and duties of the police at common law to protect property and life. In terms of s 21 of the NZBORA, the police officer's search was done reasonably to ascertain ownership.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "The right under s 21 of NZBORA to be secure against unreasonable search and seizure is an important right, but search of a backpack on the back seat of a motor vehicle is less intrusive than a search of a person or a home. As this Court said in R v Iwihora, the intrusion into privacy when a vehicle is being impounded is 'very low down the scale of seriousness'.",
+      "note": "Court acknowledged importance of right but emphasized low level of intrusion in this context"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "technical",
+      "direction": "favours_admission",
+      "quote": "Any impropriety was minor. No bad faith or deliberate or knowing 'misconduct' on the part of the police officers has been alleged or established.",
+      "note": "Court characterized any potential impropriety as minor, not deliberate"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence is reliable and highly probative. It is crucial to the prosecution.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Mr Holdem faces serious Class A drugs charges, especially the offence of dealing in methamphetamine for which the maximum sentence is life imprisonment.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Other techniques for identifying the owner of the backpack were not readily available.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Given the urgency inherent in the situation, no warrant will be required.",
+      "note": "Urgency related to need to ascertain owner before vehicle towed away"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Appellant's lack of standing - disavowal of ownership of backpack",
+        "direction": "favours_admission",
+        "quote": "Mr Holdem had disavowed any claim to ownership of the backpack at the time of the search. His privacy interest in the backpack at that time was therefore minimal. This Court has confirmed that an appellant's lack of standing in relation to a breach of rights is a relevant factor in favour of admission under the s 30 balancing test."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Having followed the process required by s 30(2)(b) of the Evidence Act, we are satisfied that the exclusion of the evidence would be disproportionate to the impropriety.",
+      "note": "Court applied s 30(2)(b) balancing test in alternative analysis"
+    },
+    "note": "Court conducted s 30 analysis as alternative basis, having found search lawful"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Holdem DC Christchurch CRI-2014-009-458, 6 August 2014",
+        "case_name": "R v Holdem",
+        "neutral_citation": null,
+        "court": "NZDC",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Ngan [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "R v Ngan",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Tuato v R [2011] NZCA 278",
+        "case_name": "Tuato v R",
+        "neutral_citation": "[2011] NZCA 278",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Iwihora [2007] NZCA 2",
+        "case_name": "R v Iwihora",
+        "neutral_citation": "[2007] NZCA 2",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Lorigan v R [2012] NZCA 264, (2012) 25 CRNZ 729",
+        "case_name": "Lorigan v R",
+        "neutral_citation": "[2012] NZCA 264",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Tye v R [2012] NZCA 382",
+        "case_name": "Tye v R",
+        "neutral_citation": "[2012] NZCA 382",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Hoete v R [2013] NZCA 432, (2013) 26 CRNZ 429",
+        "case_name": "Hoete v R",
+        "neutral_citation": "[2013] NZCA 432",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Mahomed v R [2011] NZSC 52, [2011] 3 NZLR 145",
+        "case_name": "Mahomed v R",
+        "neutral_citation": "[2011] NZSC 52",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Abercrombie v R [2014] NZCA 132",
+        "case_name": "Abercrombie v R",
+        "neutral_citation": "[2014] NZCA 132",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Ashby v R [2013] NZCA 685, (2013) 26 CRNZ 685",
+        "case_name": "Ashby v R",
+        "neutral_citation": "[2013] NZCA 685",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "[F] v R [2014] NZCA 313",
+        "case_name": "[F] v R",
+        "neutral_citation": "[2014] NZCA 313",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Latifi v R [2014] NZCA 11",
+        "case_name": "Latifi v R",
+        "neutral_citation": "[2014] NZCA 11",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Grimshaw v R [2013] NZCA 22",
+        "case_name": "Grimshaw v R",
+        "neutral_citation": "[2013] NZCA 22",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Luang-Saysy v R [2014] NZCA 301",
+        "case_name": "Luang-Saysy v R",
+        "neutral_citation": "[2014] NZCA 301",
+        "court": "NZCA",
+        "year": 2014
+      }
+    ],
+    "precedent_application": "Court applied established authorities on police powers to search vehicles during impoundment under s 96 Land Transport Act. Applied Hamed framework for s 30 balancing test. Distinguished Grimshaw on basis of different factual circumstances regarding quantities of drugs.",
+    "specific_reasoning": "Court held that S&S Act 2012 did not codify law so as to overrule established authorities on police powers under s 96 LTA. Relied on R v Ngan and Tuato v R for proposition that police entitled to search impounded vehicles to ascertain owner and inventory property. Applied Hamed approach to s 30 balancing. Distinguished propensity evidence cases on factual basis."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from backpack (drugs, paraphernalia, weapons)",
+        "admissible": true,
+        "reason": "Search was lawful under s 96 LTA and common law powers; alternatively, even if improperly obtained, exclusion would be disproportionate under s 30",
+        "quote": "For the following reasons, we agree with Judge Kellar that the police search of the backpack found on the back seat of the vehicle driven by Mr Holdem was lawful."
+      },
+      {
+        "evidence_category": "Previous conviction for conspiring to supply methamphetamine",
+        "admissible": true,
+        "reason": "Admissible as propensity evidence under s 43 Evidence Act - showed tendency to deal in small quantities of methamphetamine with snap lock bags; probative value outweighed prejudicial effect",
+        "quote": "For the reasons given, we agree with Judge Kellar's pre-trial rulings in respect of the admissibility of the evidence of the contents of the backpack and the circumstances of Mr Holdem's 2009 conviction."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved both s 30 analysis of physical evidence and s 43 propensity evidence analysis. Court addressed whether Search and Surveillance Act 2012 had codified law to overrule common law and statutory powers under Land Transport Act. Appellant had disavowed ownership of backpack containing evidence.",
+    "reasoning_summary": "Court held search lawful under s 96 LTA and common law powers to identify owner and inventory property during vehicle impoundment. S&S Act 2012 did not codify law to overrule these powers. Alternatively, even if search unlawful, evidence admissible under s 30 because: intrusion was low, impropriety minor, evidence highly probative and reliable, offences serious, no alternative techniques readily available, and appellant had minimal privacy interest having disavowed ownership. Previous conviction admissible as propensity evidence showing tendency to deal in small quantities of methamphetamine in snap lock bags."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court found search lawful, so s 30 analysis was alternative/obiter. All s 30(3) factors engaged in that alternative analysis. Court did not expressly invoke 'effective and credible system of justice' language but applied s 30(2)(b) balancing test.",
+    "processed_date": "2026-07-30T13:39:10.898628",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.88,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:39:10.899435",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 4716,
+          "end_position": 4719,
+          "parsed_value": 2.0,
+          "context": "\nfindings he made after hearing evidence from the >>>two<<< police officers who had apprehended Mr Holdem\nand"
+        },
+        {
+          "text": "two",
+          "start_position": 5014,
+          "end_position": 5017,
+          "parsed_value": 2.0,
+          "context": "icle being driven by Mr Holdem was stopped by the >>>two<<< police officers because they\nhad seen that it did"
+        },
+        {
+          "text": "One",
+          "start_position": 6145,
+          "end_position": 6148,
+          "parsed_value": 1.0,
+          "context": "t his possession of the vehicle and\nits contents. >>>One<<< of the officers, who coincidentally had dealt wit"
+        },
+        {
+          "text": "one",
+          "start_position": 6728,
+          "end_position": 6731,
+          "parsed_value": 1.0,
+          "context": "spare tyre and cap, but not a blue backpack which\n>>>one<<< of the officers had seen on the back seat of the "
+        },
+        {
+          "text": "one",
+          "start_position": 6912,
+          "end_position": 6915,
+          "parsed_value": 1.0,
+          "context": "ledge of the backpack.\n[8]\nIn these circumstances >>>one<<< of the police officers explained to Mr Holdem tha"
+        },
+        {
+          "text": "four",
+          "start_position": 7869,
+          "end_position": 7873,
+          "parsed_value": 4.0,
+          "context": "digital scales, the backpack was found to contain >>>four<<< bags containing 74, 413,\n422 and 499 mg of metham"
+        },
+        {
+          "text": "One",
+          "start_position": 9127,
+          "end_position": 9130,
+          "parsed_value": 1.0,
+          "context": "concealed in books for supply to unknown inmates. >>>One<<< of the books was intercepted. It contained\n1.5 gr"
+        },
+        {
+          "text": "three",
+          "start_position": 9315,
+          "end_position": 9320,
+          "parsed_value": 3.0,
+          "context": "gs.\nMr Holdem pleaded guilty and was sentenced to >>>three<<< years' imprisonment cumulative on his existing\nse"
+        },
+        {
+          "text": "One",
+          "start_position": 13569,
+          "end_position": 13572,
+          "parsed_value": 1.0,
+          "context": "ehicle is a stolen vehicle\nor has been converted. >>>One<<< of the reasons for this is that the registered ow"
+        },
+        {
+          "text": "five",
+          "start_position": 19823,
+          "end_position": 19827,
+          "parsed_value": 5.0,
+          "context": " in methamphetamine in 2009 discloses that over a >>>five<<< month period while he was a serving\nprisoner he r"
+        },
+        {
+          "text": "three",
+          "start_position": 22273,
+          "end_position": 22278,
+          "parsed_value": 3.0,
+          "context": "tamine in snap lock bags, Mr Holdem is found over >>>three<<< years later in possession of a similar\namount, in"
+        },
+        {
+          "text": "two",
+          "start_position": 23071,
+          "end_position": 23074,
+          "parsed_value": 2.0,
+          "context": "amine found in the possession of the\ndefendant on >>>two<<< different occasions. 36\n[38]\nOn the other hand, w"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

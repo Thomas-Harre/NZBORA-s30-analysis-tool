@@ -1,0 +1,327 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Newport",
+    "year": 2012,
+    "citation": "DC Auckland CRI-2011-004-15695, 5 October 2012",
+    "court": "NZDC",
+    "court_location": "Auckland",
+    "judge_name": "Judge D M Wilson QC",
+    "counsel_prosecution": "S McMullan",
+    "counsel_defence": "S Bonnar"
+  },
+  "charges_context": {
+    "nature_of_charges": "One count of supplying the Class A Controlled Drug methamphetamine",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Crown application for admissibility of evidence obtained from search"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence seized from search of accused and vehicle including methamphetamine, cash, cellphones, scales, syringes, point bags",
+    "evidence_categories": [
+      "drugs_physical",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "I accept that proposition. Accordingly the evidence seized from the accused was improperly obtained in breach of the Evidence Act 2006 in consequence of a breach of section 22 of the New Zealand Bill of Rights Act 1990."
+      },
+      {
+        "provision": "s 22",
+        "description": "Arbitrary detention",
+        "quote": "Accordingly the accused was arbitrarily detained in breach of section 22 of the New Zealand Bill of Rights Act and the evidence obtained was improperly obtained."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breaches of important rights against unreasonable search and seizure and the right not to be arbitrarily detained"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I accept that proposition. Accordingly the evidence seized from the accused was improperly obtained in breach of the Evidence Act 2006 in consequence of a breach of section 22 of the New Zealand Bill of Rights Act 1990.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "I hold however that the evidence should be excluded because there were breaches of the important rights of the accused against unreasonable search and seizure and the right not to be arbitrarily detained.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "I find the actions of police were a deliberate turning over of the car and its occupants (section 30(3)(d)).",
+      "note": "The judge cited s 30(3)(d) but appears to have meant s 30(3)(b) based on context"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "The judgment mentions the maximum penalty is life imprisonment but does not weigh this factor in the balancing exercise"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There is no realistic alternative remedy to exclusion.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Crown submitted drugs could have been quickly disposed of while warrant sought, but court did not engage with this argument"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded exclusion was proportionate but did not expressly engage with the two limbs of the s 30(2)(b) balancing process"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Light Body v Police 1",
+        "case_name": "Light Body v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Bradley",
+        "case_name": "R v Bradley",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": null
+      },
+      {
+        "verbatim": "R v Hjelmstrom CA 85/03, 24 July 2003",
+        "case_name": "R v Hjelmstrom",
+        "neutral_citation": "CA 85/03",
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "R v Rogers CA 65/06, 29 May 2006",
+        "case_name": "R v Rogers",
+        "neutral_citation": "CA 65/06",
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Anderson (2005) 21 CRNZ 393",
+        "case_name": "R v Anderson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "Collins v Police High Court Auckland CRI-2006-404-000152 8 November 2006 per Cooper J",
+        "case_name": "Collins v Police",
+        "neutral_citation": "High Court Auckland CRI-2006-404-000152",
+        "court": "NZHC",
+        "year": 2006
+      }
+    ],
+    "precedent_application": "Court applied Light Body v Police and R v Bradley on implied licence for police to enter private property for legitimate business purposes. Applied R v Hjelmstrom and R v Rogers on requirements for informed consent to search. Applied R v Anderson on unlawfulness of searches based on suspicion alone. Applied Collins v Police on nervousness as weak indicator of reasonable grounds.",
+    "specific_reasoning": "Court found police had no legitimate business requiring entry onto private property, relying on Light Body v Police. Found consent was not informed consent as required by R v Hjelmstrom and R v Rogers. Rejected police reliance on suspicion alone, citing R v Anderson. Treated nervousness as weak indicator per Collins v Police."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All evidence seized from search of accused and vehicle",
+        "admissible": false,
+        "reason": "Evidence excluded due to breaches of important NZBORA rights (ss 21 and 22), deliberate nature of impropriety, and absence of alternative remedies",
+        "quote": "I hold however that the evidence should be excluded because there were breaches of the important rights of the accused against unreasonable search and seizure and the right not to be arbitrarily detained. I find the actions of police were a deliberate turning over of the car and its occupants (section 30(3)(d)). There is no realistic alternative remedy to exclusion. The Crown's application to lead this evidence is refused."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Court found officer's evidence inconsistent and not credible regarding sequence of events and basis for search. Officer claimed search was 'all consensual' which court found 'frankly incredible'. Officer had no statutory authority for questioning and detention. Court rejected officer's claim he was helping people or checking if they needed help.",
+    "reasoning_summary": "Judge found police officer had no legitimate business to enter private property and question occupants of vehicle in carport. Officer unlawfully detained Mr McKenzie and required him to turn out pockets without reasonable grounds under s 18 Misuse of Drugs Act. This constituted arbitrary detention (s 22 NZBORA) and unreasonable search (s 21 NZBORA). Evidence was improperly obtained. Court excluded evidence finding breaches of important rights, deliberate nature of impropriety, and no alternative remedies available."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [
+      "s30_3_factors.b_nature_of_impropriety.quote"
+    ],
+    "reviewer_notes": "The judge appears to have made an error in citing s 30(3)(d) when discussing the deliberate nature of the impropriety - this factor relates to seriousness of offence, not nature of impropriety which is s 30(3)(b). The quote has been recorded verbatim as it appears in the judgment, but the characterisation field correctly identifies this as relating to deliberate conduct.",
+    "processed_date": "2026-07-30T12:50:28.200549",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.69,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'DC Auckland CRI-2011-004-15695, 5 October 2012'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:50:28.201015",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1069,
+          "end_position": 1072,
+          "parsed_value": 1.0,
+          "context": "2011 is admissible at his trial. Mr Newport faces >>>one<<< count of supplying\nthe Class A Controlled Drug me"
+        },
+        {
+          "text": "two",
+          "start_position": 2475,
+          "end_position": 2478,
+          "parsed_value": 2.0,
+          "context": "Grey Lynn. A person\nsat at the driver's seat with >>>two<<< people in the back. He observed the car for some "
+        },
+        {
+          "text": "five",
+          "start_position": 2558,
+          "end_position": 2562,
+          "parsed_value": 5.0,
+          "context": "ed the car for some minutes from 7.05am,\nat least >>>five<<<, and not as many as ten, from a position directly"
+        },
+        {
+          "text": "ten",
+          "start_position": 2583,
+          "end_position": 2586,
+          "parsed_value": 10.0,
+          "context": "es from 7.05am,\nat least five, and not as many as >>>ten<<<, from a position directly across the road. The oc"
+        },
+        {
+          "text": "two",
+          "start_position": 5971,
+          "end_position": 5974,
+          "parsed_value": 2.0,
+          "context": "as\nnot exhibited. He said Mr McKenzie had dropped >>>two<<< point bags in the course of emptying his pockets."
+        },
+        {
+          "text": "two",
+          "start_position": 6644,
+          "end_position": 6647,
+          "parsed_value": 2.0,
+          "context": "nue to empty his pockets when Mr McKenzie dropped >>>two<<< point\nbags on the ground and stood on them.\n[15]\n"
+        },
+        {
+          "text": "three",
+          "start_position": 7033,
+          "end_position": 7038,
+          "parsed_value": 3.0,
+          "context": "n error in the notebook. He\ndenied that on seeing >>>three<<< people in the carport he decided to “turn them ov"
+        },
+        {
+          "text": "two",
+          "start_position": 7332,
+          "end_position": 7335,
+          "parsed_value": 2.0,
+          "context": "y speaking to Mr\nMcKenzie and there were at least >>>two<<< other officers with him by then. The senior const"
+        },
+        {
+          "text": "one",
+          "start_position": 7400,
+          "end_position": 7403,
+          "parsed_value": 1.0,
+          "context": " with him by then. The senior constable said that\n>>>one<<< of his reasons for approaching the group was to s"
+        },
+        {
+          "text": "three",
+          "start_position": 7877,
+          "end_position": 7882,
+          "parsed_value": 3.0,
+          "context": " him that searches were needed\nof the vehicle and >>>three<<< occupants under the Misuse of Drugs Act, which he"
+        },
+        {
+          "text": "four",
+          "start_position": 8879,
+          "end_position": 8883,
+          "parsed_value": 4.0,
+          "context": "shoulder bag ($315.00) and other\nitems, including >>>four<<< cellphones, two black scales, numerous syringes a"
+        },
+        {
+          "text": "two",
+          "start_position": 8896,
+          "end_position": 8899,
+          "parsed_value": 2.0,
+          "context": "5.00) and other\nitems, including four cellphones, >>>two<<< black scales, numerous syringes and alcohol pads "
+        },
+        {
+          "text": "six",
+          "start_position": 10072,
+          "end_position": 10075,
+          "parsed_value": 6.0,
+          "context": "use of Drugs Act warrantless\nsearch. He said from >>>six<<< or seven metres away he could see Constable Foote"
+        },
+        {
+          "text": "seven",
+          "start_position": 10079,
+          "end_position": 10084,
+          "parsed_value": 7.0,
+          "context": "Drugs Act warrantless\nsearch. He said from six or >>>seven<<< metres away he could see Constable Foote searchin"
+        },
+        {
+          "text": "two",
+          "start_position": 12949,
+          "end_position": 12952,
+          "parsed_value": 2.0,
+          "context": "o turn out his pockets which apparently contained >>>two<<< point\nbags, stretches credulity unacceptably.\n[28"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

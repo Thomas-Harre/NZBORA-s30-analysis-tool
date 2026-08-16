@@ -1,0 +1,380 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "W v R",
+    "year": 2017,
+    "citation": "[2017] NZCA 522",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Clifford J (Winkelmann J, Brown J concurring)",
+    "counsel_prosecution": "B J Horsley and M H Cooke; Crown Law Office, Wellington",
+    "counsel_defence": "K H Cook"
+  },
+  "charges_context": {
+    "nature_of_charges": "Eight counts of making an intimate visual recording",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Second pre-trial appeal; District Court and High Court both admitted evidence; Court of Appeal affirmed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Two images from SD card and six images from USB stick; videos showing women using toilet and changing clothes",
+    "evidence_categories": [
+      "digital_electronic",
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - warrantless search of SD card by Detective Shields and Senior Constable Parfitt",
+        "quote": "Dobson J concluded the searches by Detective Shields and Senior Constable Parfitt were unreasonable."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "High Court found initial searches by Mr Heath and Detective Sergeant Bruning reasonable, but subsequent searches by Detective Shields and Senior Constable Parfitt unreasonable as there was sufficient information to support warrant application"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Dobson J concluded the searches by Detective Shields and Senior Constable Parfitt were unreasonable. By the time of those searches, there was sufficient information to support an application for a search warrant.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The information accessed was private. Although that included images alleged to have been collected during the commission of a crime, the breach was rendered no less serious because of the nature of the material discovered.",
+      "note": "Court found privacy interests in electronic devices are high and not lessened by discovery of illegal activity"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "The degree of impropriety is moderate: there is no suggestion of bad faith.",
+      "note": "Court found no bad faith but police could have obtained warrant"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained is central to the prosecution.",
+      "note": "High Court found evidence would be 'absolutely critical' to prosecution"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offending identified is in our view serious, notwithstanding that the maximum sentence for a person convicted of making an intimate visual recording is three years' imprisonment. As noted in Underwood v R, penalty is not always a reliable guide to seriousness. The facts involved in the offending may make it serious. That is the case here. W took films of his children's caregivers when those caregivers were at his home. He took films of his colleagues whilst they were working at their shared work place. In both situations, the breaches of privacy and trust are considerable.",
+      "note": "Court applied Underwood approach that seriousness is evaluative and fact-specific"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "there was no urgency and the police could have obtained a warrant with the information they had",
+      "note": "Court found warrant was available but not used"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "there was no urgency and the police could have obtained a warrant with the information they had",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "moderate",
+      "quote": "The degree of impropriety is moderate: there is no suggestion of bad faith. However, there was no urgency and the police could have obtained a warrant with the information they had."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found exclusion would be disproportionate to the impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312, [2017] 2 NZLR 433",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Patrick 2009 SCC 17, [2009] 1 SCR 579",
+        "case_name": "R v Patrick",
+        "neutral_citation": "2009 SCC 17",
+        "court": "other_jurisdiction",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Grant 2009 SCC 32, [2009] 2 SCR 353",
+        "case_name": "R v Grant",
+        "neutral_citation": "2009 SCC 32",
+        "court": "other_jurisdiction",
+        "year": 2009
+      },
+      {
+        "verbatim": "Ngan v R [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "Ngan v R",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied Underwood v R's analysis of s 30(3)(d) seriousness factor, confirming that seriousness generally favours admission but must be evaluated in context. Court also applied R v Williams and R v Patrick principles that privacy interests are not lessened by discovery of illegal activity.",
+    "specific_reasoning": "Court corrected High Court's apparent misunderstanding of Underwood, clarifying that seriousness does favour admission but must be balanced against other factors. Court emphasized that privacy interests must be assessed objectively without reference to criminal activity discovered, following R v Williams and Canadian Supreme Court authorities."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Two images from SD card",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to the impropriety despite unreasonable search",
+        "quote": "As the courts below found, exclusion of that evidence would be disproportionate to the (assumed) impropriety involved in the way the police obtained it."
+      },
+      {
+        "evidence_category": "Six images from USB stick",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to the impropriety despite unreasonable search",
+        "quote": "As the courts below found, exclusion of that evidence would be disproportionate to the (assumed) impropriety involved in the way the police obtained it."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved lost property handed to police; questions about privacy interests in PIN-locked devices versus unlocked SD cards; whether privacy interests are reduced when evidence shows breach of others' privacy. Court clarified that illegal activity discovered does not reduce privacy interests.",
+    "reasoning_summary": "Court of Appeal dismissed appeal, affirming admission of evidence. While searches were unreasonable (no warrant obtained when one was available), impropriety was moderate with no bad faith. Offending was serious despite relatively low maximum penalty due to breaches of privacy and trust involved. Evidence was central to prosecution. Balancing all factors, exclusion would be disproportionate. Court provided important guidance that privacy interests are assessed objectively and not reduced by discovery of illegal activity."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court adopted High Court's finding of impropriety without reconsideration, focusing appeal on narrow questions about privacy interests and whether High Court erred in s 30 balancing. Court corrected High Court's apparent misunderstanding of Underwood but reached same ultimate conclusion on proportionality.",
+    "processed_date": "2026-07-30T15:14:03.557193",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.9,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:14:03.559433",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "eight",
+          "start_position": 1192,
+          "end_position": 1197,
+          "parsed_value": 8.0,
+          "context": "oduction\n[1]\nThe appellant, W, is facing trial on >>>eight<<< counts of making an intimate visual recording. 1 "
+        },
+        {
+          "text": "two",
+          "start_position": 1276,
+          "end_position": 1279,
+          "parsed_value": 2.0,
+          "context": " visual recording. 1 The Crown\nintends to rely on >>>two<<< images from an unlocked micro secure digital card"
+        },
+        {
+          "text": "six",
+          "start_position": 1456,
+          "end_position": 1459,
+          "parsed_value": 6.0,
+          "context": "homson Reuters.\n2\nlocked electronic tablet and on >>>six<<< images from a USB stick found at his home. The co"
+        },
+        {
+          "text": "two",
+          "start_position": 1738,
+          "end_position": 1741,
+          "parsed_value": 2.0,
+          "context": "ch of the SD card was unlawful and that\nthe first >>>two<<< images were therefore improperly obtained. Given "
+        },
+        {
+          "text": "one",
+          "start_position": 2579,
+          "end_position": 2582,
+          "parsed_value": 1.0,
+          "context": "ectronic device that is PIN locked higher than in >>>one<<<\nthat is not?\n(d)\nIs the privacy interest in a SD "
+        },
+        {
+          "text": "One",
+          "start_position": 6221,
+          "end_position": 6224,
+          "parsed_value": 1.0,
+          "context": "sing to use the toilet or changing their clothes.\n>>>One<<< further video is an “up-the-skirt” recording.\nDis"
+        },
+        {
+          "text": "two",
+          "start_position": 6789,
+          "end_position": 6792,
+          "parsed_value": 2.0,
+          "context": "ely on was improperly obtained, because the first >>>two<<< images had been\nobtained by an unreasonable searc"
+        },
+        {
+          "text": "six",
+          "start_position": 7006,
+          "end_position": 7009,
+          "parsed_value": 6.0,
+          "context": " and because that impropriety tainted the further >>>six<<<\nimages found on the USB stick. Exclusion of all e"
+        },
+        {
+          "text": "eight",
+          "start_position": 7058,
+          "end_position": 7063,
+          "parsed_value": 8.0,
+          "context": "x\nimages found on the USB stick. Exclusion of all >>>eight<<< images was the proportionate response.\n[11]\nJudge"
+        },
+        {
+          "text": "six",
+          "start_position": 7991,
+          "end_position": 7994,
+          "parsed_value": 6.0,
+          "context": "int the later search\nof W's address, and that the >>>six<<< images located on the USB stick were also not imp"
+        },
+        {
+          "text": "six",
+          "start_position": 8995,
+          "end_position": 8998,
+          "parsed_value": 6.0,
+          "context": "idence\nobtained from the USB stick, so that those >>>six<<< images were also improperly obtained.\n[17]\nAs to "
+        },
+        {
+          "text": "one",
+          "start_position": 12423,
+          "end_position": 12426,
+          "parsed_value": 1.0,
+          "context": "riousness of the alleged offending is the\ncorrect >>>one<<<.\n…\n[57]\nI adopt the Court of Appeal's approach fr"
+        },
+        {
+          "text": "one",
+          "start_position": 15129,
+          "end_position": 15132,
+          "parsed_value": 1.0,
+          "context": "s.\n6\n[24]\nIn granting leave, this Court said only >>>one<<< of those alleged errors could produce questions o"
+        },
+        {
+          "text": "four",
+          "start_position": 17349,
+          "end_position": 17353,
+          "parsed_value": 4.0,
+          "context": "rdingly, we do not do so.\nSubmissions\n[28]\nOn the >>>four<<< questions on which leave was given, there was lit"
+        },
+        {
+          "text": "one",
+          "start_position": 19912,
+          "end_position": 19915,
+          "parsed_value": 1.0,
+          "context": "tter so far,\nour task here is a relatively narrow >>>one<<<. We must first decide whether we agree with the a"
+        },
+        {
+          "text": "four",
+          "start_position": 20366,
+          "end_position": 20370,
+          "parsed_value": 4.0,
+          "context": "t, we agree with counsel's answers to each of the >>>four<<< questions submitted.\n[35]\nIn R v Williams, this C"
+        },
+        {
+          "text": "two",
+          "start_position": 20466,
+          "end_position": 20469,
+          "parsed_value": 2.0,
+          "context": "is Court addressed the issues raised by the first >>>two<<< of those questions in some detail,\nalbeit in the "
+        },
+        {
+          "text": "three",
+          "start_position": 26553,
+          "end_position": 26558,
+          "parsed_value": 3.0,
+          "context": "that the answers proposed by counsel to questions >>>three<<< and\nfour go, in the abstract, as far as is practi"
+        },
+        {
+          "text": "four",
+          "start_position": 26563,
+          "end_position": 26567,
+          "parsed_value": 4.0,
+          "context": "nswers proposed by counsel to questions three and\n>>>four<<< go, in the abstract, as far as is practicable. As"
+        },
+        {
+          "text": "one",
+          "start_position": 29315,
+          "end_position": 29318,
+          "parsed_value": 1.0,
+          "context": "ood for as regards the s 30(3)(d) criterion. Only >>>one<<< of the three available meanings\nwas correct: that"
+        },
+        {
+          "text": "three",
+          "start_position": 29326,
+          "end_position": 29331,
+          "parsed_value": 3.0,
+          "context": "regards the s 30(3)(d) criterion. Only one of the >>>three<<< available meanings\nwas correct: that is, the “s 3"
+        },
+        {
+          "text": "four",
+          "start_position": 31002,
+          "end_position": 31006,
+          "parsed_value": 4.0,
+          "context": "ely starting point being materially less than the >>>four<<<\nyears' imprisonment “trigger” recognised in R v W"
+        },
+        {
+          "text": "three",
+          "start_position": 32537,
+          "end_position": 32542,
+          "parsed_value": 3.0,
+          "context": "nvicted of making an intimate visual recording is >>>three<<< years' imprisonment. 51 As noted in\nUnderwood v R"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,880 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Wilson v R",
+    "year": 2015,
+    "citation": "[2015] NZSC 189",
+    "court": "NZSC",
+    "court_location": null,
+    "judge_name": "William Young, Glazebrook, Arnold and Blanchard JJ (majority); Elias CJ (dissenting in part)",
+    "counsel_prosecution": "M D Downs and Z R Hamill; Crown Law Office, Wellington",
+    "counsel_defence": "K H Cook and G Ghahraman"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession, supply and sale of cannabis, party pills and LSD",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal against conviction following guilty plea; convictions quashed without retrial. The case primarily concerned stay of prosecution for abuse of process rather than s 30 admissibility, though s 30 was engaged at an earlier stage by Collins J."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidence gathered during undercover police operation involving false search warrant, false prosecution, and court involvement",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 25(a)",
+        "description": "Right to a fair and public hearing by an independent and impartial court",
+        "quote": "Minimum standards of criminal procedure under the New Zealand Bill of Rights Act include 'the right to a fair and public hearing by an independent and impartial court'."
+      },
+      {
+        "provision": "s 27",
+        "description": "Right to justice and observance of principles of natural justice",
+        "quote": "The 'Right to justice' recognised by s 27 is a right 'to the observance of the principles of natural justice by any tribunal … which has the power to make a determination in respect of that person's rights, obligations, or interests protected or recognised by law'."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The case involved serious compromise of fundamental requirements of independence and impartiality of the judiciary, and minimum standards of criminal procedure"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Collins J dealt with those applications in two decisions dated 20 February 2015 and 11 March 2015 respectively. In the first, the Judge found that evidence obtained as a result of the scenario in relation to charges which were not serious should be excluded.",
+    "extraction_confidence": 0.85
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "The case focused on abuse of process and stay rather than s 30 analysis. Collins J engaged s 30 factors but the Supreme Court judgment does not detail the s 30(3)(a) analysis."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "The Crown accepts that the scenario, which ran for around nine months from late May 2010, involved serious misconduct by the police... Although the misconduct was serious, in general the factors identified above in [91]—[92] indicate that this is not one of those rare cases where a stay should be granted. There is no evidence of a systemic problem, there was no bad faith, there is no likelihood of a repetition of the conduct at issue",
+      "note": "The court found serious misconduct but not bad faith. The police 'acted in good faith, but consider that they should have done more to obtain a proper appreciation of the values and interests at stake.'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed in the Supreme Court's analysis"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The seriousness of the offending. We assess the offending as being moderately serious... The appellant's offending was relatively minor, particularly the three charges relating to the class C drugs (cannabis and party pills). Those counts essentially concerned supply or potential supply to friends or acquaintances rather than being part of a commercial operation",
+      "note": "The court assessed the offending as 'moderately serious' overall but noted the appellant's specific offending was 'relatively minor'"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Urgency. While it may be that the police needed to take action to shore up the credibility of the undercover officers among the Red Devils, there is no indication that the situation was urgent — other responses to the perceived threat are likely to have been available.",
+      "note": "The court found other responses were likely available"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": "Exclusion of evidence for less serious charges",
+      "quote": null,
+      "note": "The court found that Collins J's exclusion of evidence for less serious charges was a sufficient alternative remedy"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Urgency. While it may be that the police needed to take action to shore up the credibility of the undercover officers among the Red Devils, there is no indication that the situation was urgent — other responses to the perceived threat are likely to have been available.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Systemic nature of misconduct",
+        "direction": "favours_admission",
+        "quote": "Attitude of police. There was no evidence that the police misconduct was systemic, in the sense of being simply one example of such misconduct among many. Rather, it seems to have been a 'one off' incident, which will generally be less threatening to the integrity of the criminal justice system than ingrained or regularised misconduct."
+      },
+      {
+        "description": "Impact of scenario - 'fruit of the poisoned tree' analysis",
+        "direction": "favours_admission",
+        "quote": "The impact of the scenario. The scenario did not cause the Red Devils to offend, as in an entrapment case, nor did it involve any breach of the protected rights of the Red Devils. Rather, the scenario, at best, enabled the police to continue to gather evidence of the Red Devils' offending. To that extent, this is, like Warren, a 'fruit of the poison tree' case."
+      },
+      {
+        "description": "Lack of legal advice sought by police",
+        "direction": "favours_exclusion",
+        "quote": "It is surprising, given the nature of what was involved, that the police did not seek legal advice about the scenario before it was put into operation."
+      },
+      {
+        "description": "Absence of statutory authority",
+        "direction": "favours_exclusion",
+        "quote": "However, the existence of statutory provisions such as these simply reinforces the concerns we have expressed. Absent explicit statutory authorisation, conduct such as the use of bogus search warrants and the institution of bogus prosecutions is unacceptable, as Mr Downs readily acknowledged."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious misconduct that undermined important legal values but not sufficient to warrant stay",
+      "quote": "We reiterate what we have already made plain, namely that conduct of the type that occurred in this case is unacceptable and constitutes serious misconduct. We well understand that the police face difficulties in investigating certain types of offending, including organised drug offending. But that cannot justify preparing and using bogus search warrants or bringing bogus prosecutions in the courts. If the public are to have confidence in the rule of law, they must have confidence in the independence of the judiciary and the genuineness of court processes. The bogus warrant/bogus prosecution scenario had the capacity to undermine that confidence significantly."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "On balance, we conclude, in agreement with the Court of Appeal, that no stay should have been granted. Although the misconduct was serious, in general the factors identified above in [91]—[92] indicate that this is not one of those rare cases where a stay should be granted. There is no evidence of a systemic problem, there was no bad faith, there is no likelihood of a repetition of the conduct at issue, the scenario simply facilitated the continued gathering of evidence of offending which occurred independently of the police misconduct and a remedy has been granted (albeit that it is limited to the non-serious offending)."
+    },
+    "note": "The case primarily concerned abuse of process and stay rather than s 30 balancing. The Supreme Court majority concluded stay was not warranted but quashed convictions on other grounds due to the unusual procedural history."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Horseferry Road Magistrates' Court, Ex parte Bennett [1994] 1 AC 42 (HL)",
+        "case_name": "R v Horseferry Road Magistrates' Court, Ex parte Bennett",
+        "neutral_citation": null,
+        "court": "UKHL",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Maxwell [2010] UKSC 48, [2011] 1 WLR 1837",
+        "case_name": "R v Maxwell",
+        "neutral_citation": "[2010] UKSC 48",
+        "court": "UKSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Warren v Attorney-General for Jersey [2011] UKPC 10, [2012] 1 AC 22",
+        "case_name": "Warren v Attorney-General for Jersey",
+        "neutral_citation": "[2011] UKPC 10",
+        "court": "UKPC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Latif [1996] 1 WLR 104 (HL)",
+        "case_name": "R v Latif",
+        "neutral_citation": null,
+        "court": "UKHL",
+        "year": 1996
+      },
+      {
+        "verbatim": "R v Looseley [2001] UKHL 53, [2001] 1 WLR 2060",
+        "case_name": "R v Looseley",
+        "neutral_citation": "[2001] UKHL 53",
+        "court": "UKHL",
+        "year": 2001
+      },
+      {
+        "verbatim": "R v Babos 2014 SCC 16, [2014] 1 SCR 309",
+        "case_name": "R v Babos",
+        "neutral_citation": "2014 SCC 16",
+        "court": "other_jurisdiction",
+        "year": 2014
+      },
+      {
+        "verbatim": "Fox v Attorney-General [2002] 3 NZLR 62 (CA)",
+        "case_name": "Fox v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Moevao v Department of Labour [1980] 1 NZLR 464 (CA)",
+        "case_name": "Moevao v Department of Labour",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1980
+      },
+      {
+        "verbatim": "R v Antonievic [2013] NZCA 483, [2013] 3 NZLR 806",
+        "case_name": "R v Antonievic",
+        "neutral_citation": "[2013] NZCA 483",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Grant [2005] EWCA Crim 1089, [2006] QB 60",
+        "case_name": "R v Grant",
+        "neutral_citation": "[2005] EWCA Crim 1089",
+        "court": "other_jurisdiction",
+        "year": 2005
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Le Page [2005] 2 NZLR 845 (CA)",
+        "case_name": "R v Le Page",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Togher [2001] 3 All ER 463 (CA)",
+        "case_name": "R v Togher",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2001
+      },
+      {
+        "verbatim": "R v Chalkley [1998] QB 848 (CA)",
+        "case_name": "R v Chalkley",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1998
+      }
+    ],
+    "precedent_application": "The Supreme Court extensively reviewed UK and Canadian authorities on abuse of process and stay of prosecution. The majority distinguished Maxwell and Warren on the basis that this was a 'fruit of the poisoned tree' case where the misconduct facilitated evidence gathering but did not cause the offending. The court rejected reliance on R v Grant which had been disapproved. The court applied the balancing approach from Latif but concluded stay was not warranted, though convictions were quashed on other grounds.",
+    "specific_reasoning": "The court adopted the integrity rationale over a disciplinary rationale for stays, following UK authorities. It held that causation ('but for' connection) is relevant but not determinative. The court emphasized that stay is an extreme remedy requiring clear cases. While the police misconduct was serious and involved co-option of the court into the investigation, the court found this was not one of the rare cases warranting stay given: no systemic problem, no bad faith, no repetition likely, alternative remedy available (exclusion of evidence for less serious charges), and the scenario only facilitated evidence gathering of independent offending."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidence obtained during undercover operation scenario (less serious charges)",
+        "admissible": false,
+        "reason": "Collins J excluded evidence obtained between 1 June 2010 and 11 March 2011 relating to charges not characterised as serious",
+        "quote": "In the second decision, the Judge identified those charges that crossed the threshold of being 'serious' and ordered that evidence obtained by the police between 1 June 2010 and 11 March 2011 (ie, while the scenario was operating) relating to the charges not characterised as serious be excluded."
+      },
+      {
+        "evidence_category": "Evidence obtained during undercover operation scenario (serious charges)",
+        "admissible": true,
+        "reason": "Collins J permitted evidence to be led in relation to more serious charges, which the Supreme Court majority considered a sufficient response",
+        "quote": "In the present case, Collins J excluded evidence obtained during the operation of the scenario in relation to the less serious charges but permitted it to be led in relation to the more serious charges. This would, in our view, have been a sufficient response based on the need to preserve the integrity of the justice system and the courts' processes."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved highly unusual police misconduct including: (1) creation and execution of a false search warrant; (2) bringing false charges against an undercover officer; (3) informal approach to the Chief District Court Judge seeking approval for the bogus prosecution. The case had an unusual procedural history with the appellant pleading guilty before the stay application was determined, then seeking to withdraw the plea after co-defendants were granted a stay. The Supreme Court ultimately quashed convictions not because stay should have been granted, but because of the unfairness of the appellant's position given that co-defendants charged with more serious offending had their prosecutions stayed and the Crown did not appeal that decision.",
+    "reasoning_summary": "The majority held that while the police misconduct was serious and unacceptable, it did not warrant a stay of prosecution. The misconduct was a 'one-off' incident without bad faith, alternative remedies were available, and the scenario only facilitated evidence gathering rather than causing the offending. However, the convictions were quashed because it would be unfair to maintain them when co-defendants facing more serious charges had their prosecutions stayed. Elias CJ dissented, holding that the stay should have been granted because the co-option of the court into the police investigation compromised fundamental requirements of judicial independence and impartiality, striking at basic values in the criminal justice system. She considered this an unqualified 'strong right' that required stay without further balancing."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.75,
+    "uncertain_fields": [
+      "s30_3_factors.a_right_importance",
+      "s30_3_factors.c_nature_quality_of_evidence",
+      "s30_2b_balance.proportionality_determination"
+    ],
+    "reviewer_notes": "This case is primarily about abuse of process and stay of prosecution rather than s 30 Evidence Act admissibility. The s 30 analysis was conducted by Collins J in the High Court but is not the focus of the Supreme Court judgment. The Supreme Court majority concluded no stay should have been granted but quashed convictions on other grounds (unfairness given co-defendants' stay). Elias CJ would have granted stay. The s 30 factors are discussed in the context of the abuse of process analysis but not in a traditional s 30(2)(b) balancing framework. Confidence is reduced because the judgment does not follow the standard s 30 structure and some factors are discussed only tangentially.",
+    "processed_date": "2026-07-30T14:34:58.293313",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.75,
+    "completeness_score": 0.9,
+    "confidence_score": 0.75
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "f_alternative_remedies: engaged but no supporting quote"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:34:58.294335",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 713,
+          "end_position": 716,
+          "parsed_value": 1.0,
+          "context": "ce became concerned about exposure of\nidentity of >>>one<<< officer (‘MW’) might be exposed, they (a) created"
+        },
+        {
+          "text": "three",
+          "start_position": 2431,
+          "end_position": 2436,
+          "parsed_value": 3.0,
+          "context": "anted, and\napproach the matter on its merits; all >>>three<<< separate identified elements of undercover operat"
+        },
+        {
+          "text": "five",
+          "start_position": 7615,
+          "end_position": 7619,
+          "parsed_value": 5.0,
+          "context": "as the Red Devils,\nthe appellant was charged with >>>five<<< counts relating to the possession, supply and sal"
+        },
+        {
+          "text": "Nine",
+          "start_position": 7705,
+          "end_position": 7709,
+          "parsed_value": 9.0,
+          "context": "supply and sale of cannabis, party\npills and LSD. >>>Nine<<< others were also charged with a variety of offenc"
+        },
+        {
+          "text": "nine",
+          "start_position": 8607,
+          "end_position": 8611,
+          "parsed_value": 9.0,
+          "context": "n accepts that the scenario,\nwhich ran for around >>>nine<<< months from late May 2010, involved serious misco"
+        },
+        {
+          "text": "two",
+          "start_position": 9183,
+          "end_position": 9186,
+          "parsed_value": 2.0,
+          "context": " sentenced by\nMacKenzie J to an effective term of >>>two<<< and a half years' imprisonment. 4 Subsequently, o"
+        },
+        {
+          "text": "nine",
+          "start_position": 10071,
+          "end_position": 10075,
+          "parsed_value": 9.0,
+          "context": " allowed that appeal and substituted sentences of\n>>>nine<<< months' home detention on each charge for the sen"
+        },
+        {
+          "text": "two",
+          "start_position": 10134,
+          "end_position": 10137,
+          "parsed_value": 2.0,
+          "context": "home detention on each charge for the sentence of >>>two<<< and a half years' imprisonment. 7\n\nWilson v R, [2"
+        },
+        {
+          "text": "two",
+          "start_position": 10952,
+          "end_position": 10955,
+          "parsed_value": 2.0,
+          "context": " 2006.\nCollins J dealt with those applications in >>>two<<< decisions dated 20 February 2015 and 11 March 201"
+        },
+        {
+          "text": "two",
+          "start_position": 12547,
+          "end_position": 12550,
+          "parsed_value": 2.0,
+          "context": "ing the stay. Mr Downs advised us that there were >>>two<<< reasons for this. First, the Crown\nconsidered tha"
+        },
+        {
+          "text": "one",
+          "start_position": 13901,
+          "end_position": 13904,
+          "parsed_value": 1.0,
+          "context": " we will refer to him as “MW”). In early May 2010 >>>one<<< man associated with the Red Devils\nconfronted MW "
+        },
+        {
+          "text": "three",
+          "start_position": 14360,
+          "end_position": 14365,
+          "parsed_value": 3.0,
+          "context": "this involved a number of\nsteps, we will focus on >>>three<<<, namely:\n(a)\nthe creation and execution of a fals"
+        },
+        {
+          "text": "two",
+          "start_position": 16442,
+          "end_position": 16445,
+          "parsed_value": 2.0,
+          "context": "s Act 1975. Shortly after\nthis decision was made, >>>two<<< officers visited the then Chief District Court Ju"
+        },
+        {
+          "text": "one",
+          "start_position": 17594,
+          "end_position": 17597,
+          "parsed_value": 1.0,
+          "context": " of undercover officers.\nOn Saturday 29 May 2010, >>>one<<< of the undercover agents was arrested during an\no"
+        },
+        {
+          "text": "five",
+          "start_position": 18884,
+          "end_position": 18888,
+          "parsed_value": 5.0,
+          "context": "erintendent Drew said that the meeting lasted for >>>five<<< to ten minutes. The Chief Judge\nasked “a couple o"
+        },
+        {
+          "text": "ten",
+          "start_position": 18892,
+          "end_position": 18895,
+          "parsed_value": 10.0,
+          "context": "ent Drew said that the meeting lasted for five to >>>ten<<< minutes. The Chief Judge\nasked “a couple of quest"
+        },
+        {
+          "text": "one",
+          "start_position": 19736,
+          "end_position": 19739,
+          "parsed_value": 1.0,
+          "context": "ice”. Detective Superintendent Drew recalled only >>>one<<< other example\nthat had taken place in 2002.\n[19]\n"
+        },
+        {
+          "text": "two",
+          "start_position": 24002,
+          "end_position": 24005,
+          "parsed_value": 2.0,
+          "context": "ing with a genuine case. 20\nIssues\n[25]\nThere are >>>two<<< issues before the Court. The first is whether a s"
+        },
+        {
+          "text": "three",
+          "start_position": 24737,
+          "end_position": 24742,
+          "parsed_value": 3.0,
+          "context": "l's decision, in that Collins J has delivered the >>>three<<<\ndecisions referred to above at [6] and [7], the l"
+        },
+        {
+          "text": "two",
+          "start_position": 24896,
+          "end_position": 24899,
+          "parsed_value": 2.0,
+          "context": "on\nto the more serious alleged offending.\n[27]\nIn >>>two<<< recent decisions which we will discuss in more de"
+        },
+        {
+          "text": "one",
+          "start_position": 25385,
+          "end_position": 25388,
+          "parsed_value": 1.0,
+          "context": "urt is whether the decision made by the judge was >>>one<<< that was\nreasonably open to him or her, all relev"
+        },
+        {
+          "text": "two",
+          "start_position": 26019,
+          "end_position": 26022,
+          "parsed_value": 2.0,
+          "context": "proach articulated in Maxwell\nand Warren. We make >>>two<<< points. First, where the members of an appellate "
+        },
+        {
+          "text": "one",
+          "start_position": 27432,
+          "end_position": 27435,
+          "parsed_value": 1.0,
+          "context": "racter of the admissibility assessment, which was >>>one<<<\nof law. Such an analysis in the present context w"
+        },
+        {
+          "text": "three",
+          "start_position": 27942,
+          "end_position": 27947,
+          "parsed_value": 3.0,
+          "context": "its merits.\nNature of the police conduct\n[30]\nThe >>>three<<< elements of the undercover operation which we hav"
+        },
+        {
+          "text": "two",
+          "start_position": 30156,
+          "end_position": 30159,
+          "parsed_value": 2.0,
+          "context": " the Chief Judge are\nparticularly concerning, for >>>two<<< reasons. The first reason concerns the misuse of "
+        },
+        {
+          "text": "three",
+          "start_position": 36589,
+          "end_position": 36594,
+          "parsed_value": 3.0,
+          "context": "police misuse of their investigatory powers under >>>three<<< headings:\n(a)\nthe underlying rationale of the pow"
+        },
+        {
+          "text": "three",
+          "start_position": 36866,
+          "end_position": 36871,
+          "parsed_value": 3.0,
+          "context": "minal Proceeding Professor Andrew Choo identifies\n>>>three<<< possible rationales for granting a stay for abuse"
+        },
+        {
+          "text": "two",
+          "start_position": 38272,
+          "end_position": 38275,
+          "parsed_value": 2.0,
+          "context": "indicate. Accordingly, we will focus on the other >>>two<<< possible\nrationales — the deterrence rationale (w"
+        },
+        {
+          "text": "two",
+          "start_position": 38803,
+          "end_position": 38806,
+          "parsed_value": 2.0,
+          "context": "Court,\nEx parte Bennett Lord Lowry identified the >>>two<<< categories of case where the court had a discreti"
+        },
+        {
+          "text": "one",
+          "start_position": 40887,
+          "end_position": 40890,
+          "parsed_value": 1.0,
+          "context": "n by agreement. 55 The defendant was charged\nwith >>>one<<< count under the Crimes Act and three counts under"
+        },
+        {
+          "text": "three",
+          "start_position": 40922,
+          "end_position": 40927,
+          "parsed_value": 3.0,
+          "context": "s charged\nwith one count under the Crimes Act and >>>three<<< counts under the Arms Act. Following discussions\n"
+        },
+        {
+          "text": "two",
+          "start_position": 41073,
+          "end_position": 41076,
+          "parsed_value": 2.0,
+          "context": "imes Act count was reduced to a lesser charge and >>>two<<< of\n\nWilson v R, [2015] NZSC 189 (2015)\n[2016] 1 N"
+        },
+        {
+          "text": "two",
+          "start_position": 41638,
+          "end_position": 41641,
+          "parsed_value": 2.0,
+          "context": "e re-laid. The police accepted his advice and the >>>two<<< withdrawn Arms Act charges were re-laid.\nThe ques"
+        },
+        {
+          "text": "one",
+          "start_position": 46307,
+          "end_position": 46310,
+          "parsed_value": 1.0,
+          "context": "hasised that whereas the imperative in a\ncategory >>>one<<< case is avoiding unfairness to the defendant, the"
+        },
+        {
+          "text": "two",
+          "start_position": 46383,
+          "end_position": 46386,
+          "parsed_value": 2.0,
+          "context": "rness to the defendant, the concern in a category >>>two<<< case is with\nwhether the court's sense of justice"
+        },
+        {
+          "text": "one",
+          "start_position": 47542,
+          "end_position": 47545,
+          "parsed_value": 1.0,
+          "context": "ty and convicting and punishing the guilty on the >>>one<<< hand and the public interest\nin the rule of law a"
+        },
+        {
+          "text": "three",
+          "start_position": 48228,
+          "end_position": 48233,
+          "parsed_value": 3.0,
+          "context": "d is the same for\nboth categories and consists of >>>three<<< requirements:\n(1)\nThere must be prejudice to the "
+        },
+        {
+          "text": "three",
+          "start_position": 48940,
+          "end_position": 48945,
+          "parsed_value": 3.0,
+          "context": "oldaver J then discussed the application of these >>>three<<< requirements to the two categories of abuse\ncase."
+        },
+        {
+          "text": "two",
+          "start_position": 48966,
+          "end_position": 48969,
+          "parsed_value": 2.0,
+          "context": "he application of these three requirements to the >>>two<<< categories of abuse\ncase. Our present interest is"
+        },
+        {
+          "text": "one",
+          "start_position": 49559,
+          "end_position": 49562,
+          "parsed_value": 1.0,
+          "context": " so troublesome that having a trial — even a fair >>>one<<< — will leave the impression that\nthe justice syst"
+        },
+        {
+          "text": "two",
+          "start_position": 50861,
+          "end_position": 50864,
+          "parsed_value": 2.0,
+          "context": "is alleged, the court is asked to decide\nwhich of >>>two<<< options better protects the integrity of the syst"
+        },
+        {
+          "text": "two",
+          "start_position": 55391,
+          "end_position": 55394,
+          "parsed_value": 2.0,
+          "context": "ther had been convicted in 1998 of the robbery of >>>two<<< elderly\nbrothers and the murder of one. In 2009, "
+        },
+        {
+          "text": "one",
+          "start_position": 55430,
+          "end_position": 55433,
+          "parsed_value": 1.0,
+          "context": "robbery of two elderly\nbrothers and the murder of >>>one<<<. In 2009, the Court of Appeal of England and Wale"
+        },
+        {
+          "text": "One",
+          "start_position": 56304,
+          "end_position": 56307,
+          "parsed_value": 1.0,
+          "context": "of giving evidence. The\ntruth was very different. >>>One<<< of the Judges in the minority, Lord Brown, summar"
+        },
+        {
+          "text": "one",
+          "start_position": 57131,
+          "end_position": 57134,
+          "parsed_value": 1.0,
+          "context": "uments presented a false picture of the facts, on >>>one<<< occasion actually forging\na custody record when i"
+        },
+        {
+          "text": "two",
+          "start_position": 57402,
+          "end_position": 57405,
+          "parsed_value": 2.0,
+          "context": "he appellant's conviction and, in the case of the >>>two<<< senior\nofficers who gave evidence to the Court of"
+        },
+        {
+          "text": "one",
+          "start_position": 58075,
+          "end_position": 58078,
+          "parsed_value": 1.0,
+          "context": "hrough the subsequent investigation,\nnot a single >>>one<<< of the many police officers involved has since be"
+        },
+        {
+          "text": "one",
+          "start_position": 59959,
+          "end_position": 59962,
+          "parsed_value": 1.0,
+          "context": "tating against a retrial; but it was no more than >>>one<<< of a\nnumber of relevant factors to be taken into "
+        },
+        {
+          "text": "one",
+          "start_position": 68763,
+          "end_position": 68766,
+          "parsed_value": 1.0,
+          "context": "ng exercise and the decision to refuse a stay was >>>one<<< that was reasonably open. 98\n[77]\nLord Brown, who"
+        },
+        {
+          "text": "two",
+          "start_position": 69015,
+          "end_position": 69018,
+          "parsed_value": 2.0,
+          "context": ". Lord Brown explained the\ndifference between the >>>two<<< cases as he saw it as follows:\n“[76]\nIn the Board"
+        },
+        {
+          "text": "two",
+          "start_position": 69569,
+          "end_position": 69572,
+          "parsed_value": 2.0,
+          "context": "e ‘but for’ category. The distinction between the >>>two<<< cases\nis this: the defendant in R v Maxwell, but "
+        },
+        {
+          "text": "One",
+          "start_position": 70530,
+          "end_position": 70533,
+          "parsed_value": 1.0,
+          "context": "onduct, a stay will almost inevitably be granted. >>>One<<< example is where an accused is facing\ntrial only "
+        },
+        {
+          "text": "four",
+          "start_position": 72188,
+          "end_position": 72192,
+          "parsed_value": 4.0,
+          "context": "in\nthe following way: 101\n“[67]\nIn my assessment, >>>four<<< key pieces of evidence that were before me signif"
+        },
+        {
+          "text": "three",
+          "start_position": 74581,
+          "end_position": 74586,
+          "parsed_value": 3.0,
+          "context": "g firmly establishes that the police achieved all >>>three<<< objectives of the\nfalse warrant and prosecution s"
+        },
+        {
+          "text": "twenty-one",
+          "start_position": 77727,
+          "end_position": 77737,
+          "parsed_value": 21.0,
+          "context": "iption to apply to\nthe charges being faced by all >>>twenty-one<<< listed in the intitulment to this ruling.”\n[84]\nH"
+        },
+        {
+          "text": "four",
+          "start_position": 81268,
+          "end_position": 81272,
+          "parsed_value": 4.0,
+          "context": "ed in exchange for giving evidence.”\n[88]\nWe make >>>four<<< comments about these extracts:\n(a)\nFirst, while w"
+        },
+        {
+          "text": "one",
+          "start_position": 83596,
+          "end_position": 83599,
+          "parsed_value": 1.0,
+          "context": "Court of Appeal's decision to order a retrial was >>>one<<< that was reasonably open\nto it in the circumstanc"
+        },
+        {
+          "text": "one",
+          "start_position": 86316,
+          "end_position": 86319,
+          "parsed_value": 1.0,
+          "context": "onduct was systemic, in the\nsense of being simply >>>one<<< example of such misconduct among many. Rather, it"
+        },
+        {
+          "text": "one",
+          "start_position": 86392,
+          "end_position": 86395,
+          "parsed_value": 1.0,
+          "context": "duct among many. Rather, it seems to\nhave been a “>>>one<<< off” incident, which will generally be less threa"
+        },
+        {
+          "text": "two",
+          "start_position": 87560,
+          "end_position": 87563,
+          "parsed_value": 2.0,
+          "context": "ance in the authorities that a stay in a category >>>two<<<\ncase is an extreme remedy which should be given o"
+        },
+        {
+          "text": "One",
+          "start_position": 87775,
+          "end_position": 87778,
+          "parsed_value": 1.0,
+          "context": " which adequately\naddress the interests at stake. >>>One<<< of the surprising features in Maxwell was that no"
+        },
+        {
+          "text": "one",
+          "start_position": 88668,
+          "end_position": 88671,
+          "parsed_value": 1.0,
+          "context": "fied above in [91]—[92] indicate that\nthis is not >>>one<<< of those rare cases where a stay should be grante"
+        },
+        {
+          "text": "three",
+          "start_position": 90605,
+          "end_position": 90610,
+          "parsed_value": 3.0,
+          "context": " examples.”\n[97]\nPanckhurst J went on to identify >>>three<<< broad situations in which a miscarriage of justic"
+        },
+        {
+          "text": "one",
+          "start_position": 91076,
+          "end_position": 91079,
+          "parsed_value": 1.0,
+          "context": "usly the appellant could not bring himself within >>>one<<< of these three broad categories. Mr Cook\nargued t"
+        },
+        {
+          "text": "three",
+          "start_position": 91089,
+          "end_position": 91094,
+          "parsed_value": 3.0,
+          "context": "llant could not bring himself within one of these >>>three<<< broad categories. Mr Cook\nargued that the law as "
+        },
+        {
+          "text": "three",
+          "start_position": 91366,
+          "end_position": 91371,
+          "parsed_value": 3.0,
+          "context": "ity of\nthe criminal justice process. He relied on >>>three<<< decisions of the English courts — R v Mullen, 124"
+        },
+        {
+          "text": "two",
+          "start_position": 92487,
+          "end_position": 92490,
+          "parsed_value": 2.0,
+          "context": "nstructive. The appellants were each charged with >>>two<<< drug offences, which\nfor case management reasons "
+        },
+        {
+          "text": "one",
+          "start_position": 92589,
+          "end_position": 92592,
+          "parsed_value": 1.0,
+          "context": " were to be tried separately. They stood trial on >>>one<<< offence and were\nconvicted. They then sought to a"
+        },
+        {
+          "text": "one",
+          "start_position": 97937,
+          "end_position": 97940,
+          "parsed_value": 1.0,
+          "context": "guilty pleas was not,\ntherefore, a fully informed >>>one<<<.\n[106]\nBy contrast, the appellant in the present "
+        },
+        {
+          "text": "three",
+          "start_position": 98902,
+          "end_position": 98907,
+          "parsed_value": 3.0,
+          "context": " offending was relatively minor, particularly the >>>three<<< charges relating\nto the class C drugs (cannabis a"
+        },
+        {
+          "text": "two",
+          "start_position": 99294,
+          "end_position": 99297,
+          "parsed_value": 2.0,
+          "context": "hered between June 2010 and March 2011. The other >>>two<<< charges related to the possession\nand supply of L"
+        },
+        {
+          "text": "one",
+          "start_position": 109572,
+          "end_position": 109575,
+          "parsed_value": 1.0,
+          "context": "e rise to concern about fair trial. Rather, it is >>>one<<< where it is said that to hold\na trial at all woul"
+        },
+        {
+          "text": "two",
+          "start_position": 111059,
+          "end_position": 111062,
+          "parsed_value": 2.0,
+          "context": "d that “[d]ifferent tests are applicable to these >>>two<<< decisions”. 157\n[127]\nIn Latif the taint said to "
+        },
+        {
+          "text": "one",
+          "start_position": 111996,
+          "end_position": 111999,
+          "parsed_value": 1.0,
+          "context": "Thomson Reuters.\n33\nextreme positions leaves only >>>one<<< principled solution. The court has a discretion: "
+        },
+        {
+          "text": "two",
+          "start_position": 113435,
+          "end_position": 113438,
+          "parsed_value": 2.0,
+          "context": "he balancing referred to by Lord Steyn is between >>>two<<< important public policies: the public interest in"
+        },
+        {
+          "text": "three",
+          "start_position": 117094,
+          "end_position": 117099,
+          "parsed_value": 3.0,
+          "context": "ntegrity of the system\n[134]\nIn the present case, >>>three<<< steps taken by the police to bolster the credibil"
+        },
+        {
+          "text": "two",
+          "start_position": 118674,
+          "end_position": 118677,
+          "parsed_value": 2.0,
+          "context": "the officer appearing under a false name entailed\n>>>two<<< senior police officers attending on the Chief Jud"
+        },
+        {
+          "text": "one",
+          "start_position": 124833,
+          "end_position": 124836,
+          "parsed_value": 1.0,
+          "context": "\nThe Court of Appeal considered that the case was >>>one<<<, like R v Grant, 182 where “past misconduct by\nth"
+        },
+        {
+          "text": "one",
+          "start_position": 135233,
+          "end_position": 135236,
+          "parsed_value": 1.0,
+          "context": "ed lightly”, and the act of issuing a warrant “is >>>one<<< to which it is\nnecessary to bring a judicial mind"
+        },
+        {
+          "text": "Three",
+          "start_position": 135949,
+          "end_position": 135954,
+          "parsed_value": 3.0,
+          "context": "rs Commonwealth (Latimer House) Principles on the >>>Three<<< Branches\nof Government (April 2004) at 10.\n38\nJud"
+        },
+        {
+          "text": "nine",
+          "start_position": 143674,
+          "end_position": 143678,
+          "parsed_value": 9.0,
+          "context": "J).\n138\nMr Wilson was named on an indictment with >>>nine<<< others. The charges against the other 11 defendan"
+        },
+        {
+          "text": "one",
+          "start_position": 146138,
+          "end_position": 146141,
+          "parsed_value": 1.0,
+          "context": " presence of a “but for” linkage was no more than >>>one<<<\nof the relevant factors in the overall decision w"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

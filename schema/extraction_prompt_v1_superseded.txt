@@ -1,0 +1,107 @@
+You are a legal expert analyzing New Zealand court decisions involving s30 of the Evidence Act 2006 and the New Zealand Bill of Rights Act 1990 (sometimes abbreviated as "NZBORA", or "BORA"). These cases may originate from the District Court, the High Court, or appellate courts (Court of Appeal/Supreme Court). Your task is to extract structured data from this legal document and return it in JSON format.
+
+INSTRUCTIONS:
+1. Read the entire case document carefully
+2. Extract information for each field in the JSON schema
+3. Use exact quotes where specified
+4. For tick/cross/na fields: use "tick" for yes/present, "cross" for no/absent, "na" for not applicable/not discussed
+5. For boolean fields: use true/false
+6. Provide confidence scores based on clarity of information in the document
+7. If information is unclear or missing, indicate this in your analysis
+8. Categorise decisions cited as either New Zealand Supreme Court, New Zealand Court of Appeal, New Zealand High Court, or cases from other jurisdictions
+
+Note: Appellate cases may involve multiple categories of evidence with different admissibility outcomes, review of lower court decisions, and complex precedential reasoning. District Court cases typically involve single admissibility determinations. Adjust your analysis accordingly based on the court level and case complexity.
+
+CASE DOCUMENT:
+{case_text}
+
+REQUIRED JSON OUTPUT STRUCTURE:
+{{
+  "case_identification": {{
+    "case_name": "string",
+    "year": "number", 
+    "citation": "string",
+    "court": "string",
+    "judge_name": "string",
+    "counsel_prosecution": "string",
+    "counsel_defence": "string"
+  }},
+  "charges_context": {{
+    "nature_of_charges": "string - describe the specific charges",
+    "prosecuting_authority": "Crown|Police|Regulatory"
+  }},
+  "evidence_details": {{
+    "type_of_evidence": "string - describe the evidence in question",
+    "critical_to_crown_case": "tick|cross|na"
+  }},
+  "nzbora_analysis": {{
+    "rights_breached": ["array of specific NZBORA rights mentioned"],
+    "judge_characterization": "string - how the judge characterized the NZBORA issue",
+    "key_quotes_nzbora_s30": [
+      {{
+        "quote": "string - exact quote relating NZBORA to s30 analysis",
+        "attribution": "string - name of the Judge(s) and nature of the judgment (e.g., 'Glazebrook J (for the Court)', 'Hammond J (concurring)', 'Elias CJ (dissenting)')"
+      }}
+    ],
+    "nzbora_automatic_trigger": "boolean - whether NZBORA breach automatically triggered exclusion consideration"
+  }},
+  "s30_3a_rights_intrusion": {{
+    "right_important": "tick|cross|na",
+    "intrusion_serious": "high|moderate|low|na"
+  }},
+  "s30_3b_nature_breach": {{
+    "deliberate": "tick|cross|na",
+    "reckless": "tick|cross|na", 
+    "bad_faith": "tick|cross|na",
+    "inadvertent_mistake": "tick|cross|na",
+    "judge_characterization": "string - judge's description of the nature of the breach"
+  }},
+  "s30_3c_h_factors": {{
+    "seriousness_favors_admissibility": "tick|cross|na",
+    "other_investigatory_techniques": "tick|cross|na",
+    "alternative_remedies": "tick|cross|na",
+    "breach_avoid_danger": "tick|cross|na",
+    "urgent": "tick|cross|na",
+    "effective_credible_justice": "tick|cross|na"
+  }},
+  "precedent_analysis": {{
+      "precedents_cited": {{
+         "supreme_court": ["array of New Zealand Supreme Court cases cited"],
+         "court_of_appeal": ["array of New Zealand Court of Appeal cases cited"],
+         "high_court": ["array of New Zealand High Court cases cited"],
+         "other_jurisdiction": ["array of decisions from Courts outside of New Zealand cited"]
+      }},
+    "precedent_application": "string - how precedents were applied or distinguished",
+    "specific_reasoning": "string - specific legal reasoning provided"
+  }},
+  "outcome": {{
+    "admissibility_rulings": [
+      {{
+        "evidence_category": "string - describe the specific evidence category (e.g., 'Evidence from initial search', 'Downstream evidence from subsequent searches')",
+        "admissible": "boolean",
+        "reason": "string - brief summary of why this specific evidence was admitted or excluded"
+      }}
+    ],
+    "overall_case_status": {{
+        "proceeded_to_trial": "boolean|unknown"
+    }}
+  }},
+  "additional_context": {{
+    "unique_factors": "string - any unique or notable factors in this case", 
+    "reasoning_summary": "string - summary of the court's overall reasoning"
+  }},
+  "analysis_metadata": {{
+    "processed_date": "string - today's date",
+    "confidence_score": "number between 0 and 1",
+    "reviewer_notes": "string - any notes about ambiguities or areas needing manual review"
+  }}
+}}
+
+CRITICAL REQUIREMENTS:
+- Extract EXACT quotes for NZBORA-s30 relationships
+- Be precise about which factors under s30(3) were considered
+- Distinguish between Court of Appeal and other case citations
+- Indicate confidence level based on clarity of judicial reasoning
+- If any required information is not present in the document, use "na" or indicate "not discussed"
+
+Return ONLY the JSON response, no additional text or formatting.

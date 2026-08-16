@@ -1,0 +1,262 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Whalley",
+    "year": 2012,
+    "citation": "CRI-2010-042-4353",
+    "court": "NZDC",
+    "court_location": "Nelson",
+    "judge_name": "Judge A A Zohrab",
+    "counsel_prosecution": "Sergeant G Eden",
+    "counsel_defence": "G P Barkle"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol contrary to Land Transport Act 1998, s 56(2)",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "First instance District Court hearing on admissibility of blood test evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood test result showing 134 milligrams of alcohol per 100 millilitres of blood",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 22",
+        "description": "Right not to be arbitrarily arrested or detained",
+        "quote": "the detention of the defendant became arbitrary and unlawful"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The detention became arbitrary and unlawful after a reasonable period had passed and at the latest when the third and unlawful requirement was made to return to the booze bus"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "the defendant could not lawfully be required to accompany the constable to a third place back to the 'booze bus'... the arbitrary and unlawful nature of the detention of the defendant on the facts of this case",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The importance of the right not to be detained is of high value.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "It is accepted that the police officer did not act deliberately with impropriety or that he was acting recklessly or in bad faith.",
+      "note": "Court also noted 'Whilst I accept that there was no bad faith on the part of the officer dealing with the defendant'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence is critical to the police case.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Any charge is a serious one but the charge of drinking with an excess blood alcohol level is not at the highest level of seriousness.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Better planning by the police could have avoided the lack of an authorised person to take blood at the 'booze bus', and remaining at the hospital would have mean that no unlawful requirement would have been made.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Apart from the exclusion of the evidence, there are no alternate remedies available.",
+      "remedy_identified": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The impropriety was not necessary to avoid any danger to the police or others.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was not urgency in the situation requiring the unlawful detention.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Length of detention period",
+        "direction": "favours_exclusion",
+        "quote": "the defendant effectively detained from 20.06 to, at the very least, 21.48, meaning a period of one hour 42 minutes"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Sufficient to warrant exclusion despite lack of bad faith",
+      "quote": "Even if I were to apply the balancing exercise in s 30 of the Act, I am quite satisfied that the appropriate response to the arbitrary and unlawful detention would be to exclude the evidence of the blood test."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded exclusion was appropriate based on the arbitrary and unlawful detention, despite acknowledging no bad faith by the officer"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Johnston v Police HC Auckland AP239/95, 8 December 1995",
+        "case_name": "Johnston v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1995
+      },
+      {
+        "verbatim": "Police v Anderson [1972] NZLR 233 (CA)",
+        "case_name": "Police v Anderson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1972
+      },
+      {
+        "verbatim": "Tere v Police HC Auckland A209/99, 7 March 2000",
+        "case_name": "Tere v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2000
+      },
+      {
+        "verbatim": "Police v Tolich (2003) 20 CRNZ 150 (CA)",
+        "case_name": "Police v Tolich",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "R v O'Callaghan (No 2) [1985] 1 NZLR 208 (CA)",
+        "case_name": "R v O'Callaghan (No 2)",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1985
+      },
+      {
+        "verbatim": "Auckland City Council v Larsen [1987] 2 NZLR 583 (HC)",
+        "case_name": "Auckland City Council v Larsen",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1987
+      },
+      {
+        "verbatim": "Neilsan v Attorney-General [2001] 3 NZLR 433 (CA)",
+        "case_name": "Neilsan v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      }
+    ],
+    "precedent_application": "The court applied Johnston v Police by analogy, finding that the singular form of 'place' in s 72(3) must be taken as deliberate legislative choice, meaning only one further requirement to accompany could be made. The court also applied Neilsan v Attorney-General on the test for arbitrary detention.",
+    "specific_reasoning": "The court held that the language of s 72(3) replicates s 69(2), meaning the situation virtually mirrors Johnston. The choice of singular 'place' was deliberate, prohibiting a third requirement to accompany. The reasonable compliance provision could not override this clear legislative intention or confer a power the officer did not have."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood test result",
+        "admissible": false,
+        "reason": "Evidence excluded due to unlawful third requirement to accompany officer and arbitrary detention. Police failed to establish it was not practicable to take blood at hospital. Even applying s 30 balancing, exclusion was proportionate to the arbitrary and unlawful detention.",
+        "quote": "I do not think it is appropriate to have resort to s 30 EA, given that the police failed to ask establish it was not practicable to take blood at the Nelson Hospital, and given that even if it had been proven there was a statutory basis to make a further request to accompany the officer back to the 'booze bus', and also the arbitrary and unlawful nature of the detention of the defendant on the facts of this case."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a statutory interpretation issue regarding whether police could require a defendant to accompany them to a third location for blood testing. The court found this exceeded statutory powers under s 72(3) Land Transport Act 1998, which uses the singular 'place'. The detention lasted 1 hour 42 minutes.",
+    "reasoning_summary": "The court found the evidence was improperly obtained because: (1) police failed to establish it was not practicable to take blood at the hospital; (2) the third requirement to accompany the officer back to the booze bus was unlawful as s 72(3) only permits one further requirement using singular 'place'; (3) the detention became arbitrary and unlawful. The reasonable compliance provision could not confer a power the officer did not have. Even applying s 30 balancing, exclusion was proportionate given the arbitrary detention of 1 hour 42 minutes, despite the officer's good faith. The charge was dismissed."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "The court's analysis of s 30 factors appears in defence counsel's submissions at [33], which the court appears to have adopted given its conclusion at [40]. The court did not explicitly work through each factor separately but stated it would exclude even if applying the s 30 balancing exercise. The characterisation of the impropriety as 'inadvertent' is based on the court's acceptance that there was no bad faith, deliberate conduct, or recklessness.",
+    "processed_date": "2026-07-30T13:02:05.756617",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.91,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'CRI-2010-042-4353'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:02:05.757246",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 9808,
+          "end_position": 9811,
+          "parsed_value": 1.0,
+          "context": ", 2012 WL 2018256\n © Thomson Reuters.\n5\nthat only >>>one<<< attempt be made, the legislature's intention was "
+        },
+        {
+          "text": "five",
+          "start_position": 11939,
+          "end_position": 11943,
+          "parsed_value": 5.0,
+          "context": "requesting a\nnurse to take blood and, after about >>>five<<< minutes, was advised that no nurse was available."
+        },
+        {
+          "text": "three",
+          "start_position": 12124,
+          "end_position": 12129,
+          "parsed_value": 3.0,
+          "context": " available, and thought that there\nmight be up to >>>three<<< nurses on the list.\n[18]\nGiven the advice that no"
+        },
+        {
+          "text": "one",
+          "start_position": 19995,
+          "end_position": 19998,
+          "parsed_value": 1.0,
+          "context": " © Thomson Reuters.\n8\n(d)\nAny charge is a serious >>>one<<< but the charge of drinking with an excess blood a"
+        },
+        {
+          "text": "one",
+          "start_position": 23534,
+          "end_position": 23537,
+          "parsed_value": 1.0,
+          "context": "to, at the very\nleast, 21.48, meaning a period of >>>one<<< hour 42 minutes. Even if I were to apply the bala"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

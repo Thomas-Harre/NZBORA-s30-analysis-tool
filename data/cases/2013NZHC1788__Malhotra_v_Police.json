@@ -1,0 +1,236 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Malhotra v Police",
+    "year": 2013,
+    "citation": "[2013] NZHC 1788",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Venning J",
+    "counsel_prosecution": "K Francis; Crown Solicitor, Auckland",
+    "counsel_defence": "Z K Mohamed"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol and driving while disqualified",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against conviction for driving with excess breath alcohol; appeal against driving while disqualified was abandoned"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test results",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23",
+        "description": "Right to consult and instruct a lawyer without delay and to be informed of that right",
+        "quote": "Mr Mohamed submitted first the results of the evidential breath test were obtained in breach of the appellant's rights under the New Zealand Bill of Rights Act."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The High Court found no breach of NZBORA rights, stating: 'I do not consider that such a reference can be said to be in breach of the appellant's right under the New Zealand Bill of Rights Act. The officer was entitled to tell the appellant he was required to \"blow\" and if not he would be required to supply a blood sample.'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I do not consider that such a reference can be said to be in breach of the appellant's right under the New Zealand Bill of Rights Act. The officer was entitled to tell the appellant he was required to 'blow' and if not he would be required to supply a blood sample.",
+    "extraction_confidence": 0.85
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": null,
+      "direction": "favours_exclusion",
+      "quote": "While on the appellant's case the importance of the right, namely overriding or challenging the advice given by the solicitor is an important one",
+      "note": "Court acknowledged importance of the right in the hypothetical scenario where there was a breach, but found no actual breach occurred"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "it is clear, as the Judge found, that the officer's actions were not intentional. What at most was confusion on the appellant's part arose because of his misunderstanding of the advice given by the lawyer",
+      "note": "Court found actions were not intentional even in the hypothetical breach scenario"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the evidence obtained is strong and conclusive.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "While the offence is itself not serious, as that phrase is used or discussed by the Court of Appeal in R v Williams nevertheless as Fogarty J acknowledged, this type of offending is of concern.",
+      "note": "Court found offence not serious in technical sense but acknowledged it is of concern"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Ultimately the issue for the Court must be whether the exclusion of the evidence in this case would be proportionate to the impropriety in this case. I am quite satisfied that the exclusion of the evidence would be out of proportion to any impropriety on the part of the officer in this case, and its effect on the appellant's rights, having proper account of the need for an effective and credible system of justice."
+    },
+    "note": "Court conducted s 30 analysis hypothetically, assuming arguendo there was a breach, but ultimately found no breach occurred"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Young v Police HC Auckland M1750/84, 22 February 1985",
+        "case_name": "Young v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1985
+      },
+      {
+        "verbatim": "O'Connor v Police [2010] NZAR 50 (HC)",
+        "case_name": "O'Connor v Police",
+        "neutral_citation": "[2010] NZAR 50",
+        "court": "NZHC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Manihera v Police HC Rotorua AP82/93, 27 September 1993",
+        "case_name": "Manihera v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1993
+      },
+      {
+        "verbatim": "Keni v Police (1992) 9 CRNZ 374 (HC)",
+        "case_name": "Keni v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "The Court distinguished Young v Police, finding that unlike Young where there was a gap in evidence that the officer tried to plug by saying 'trust me', in this case there was a record of the procedure and direct evidence from the officer. The Court applied Manihera v Police to find that a police officer cannot be criticised for using the exact language of the Act when requiring a breath test.",
+    "specific_reasoning": "The Court relied on Manihera v Police and the reasoning of Blanchard J that 'a police officer cannot be criticised for using the exact language of the Act' when telling a person they are 'required' to undergo an evidential breath test. The Court distinguished Young v Police on the basis that there was no gap in the evidence in this case - there was a record of the procedure and the officer gave direct evidence, whereas in Young the officer had failed to complete requisite forms and asked the court to trust him."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test results",
+        "admissible": true,
+        "reason": "No breach of NZBORA found; officer entitled to use statutory language requiring breath test; even if there had been a breach, exclusion would be disproportionate given strong and conclusive evidence and unintentional nature of any impropriety",
+        "quote": "I do not consider that such a reference can be said to be in breach of the appellant's right under the New Zealand Bill of Rights Act. The officer was entitled to tell the appellant he was required to 'blow' and if not he would be required to supply a blood sample."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved uncertainty about whether the District Court Judge actually found a NZBORA breach or was conducting a hypothetical s 30 analysis. The High Court clarified that no breach occurred. The case also involved interpretation of whether telling a suspect they 'must' blow or are 'required' to blow constitutes compulsion in breach of NZBORA when the officer is using statutory language.",
+    "reasoning_summary": "The High Court found that the police officer was entitled to tell the appellant he was 'required' to undergo an evidential breath test as this reflected the statutory obligation under s 69(4) of the Land Transport Act 1998. The officer's shorthand note that the appellant 'must' blow was an abbreviation of the full statutory requirement. There was no gap in the evidence as in Young v Police. Even assuming arguendo there was a breach, the s 30 balancing exercise favoured admission given the strong and conclusive evidence, the unintentional nature of any impropriety, and the need for an effective and credible system of justice, despite the importance of the right to follow legal advice."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_2a_impropriety_finding.improperly_obtained",
+      "nzbora_analysis.rights_breached"
+    ],
+    "reviewer_notes": "There is some ambiguity about whether the District Court Judge found a breach or was conducting a hypothetical s 30 analysis. The High Court noted this ambiguity but ultimately found no breach occurred. The s 30 analysis was conducted hypothetically ('even if') but the ultimate finding was no breach. I have coded improperly_obtained as 'no' based on the High Court's clear finding, though the District Court position was less clear. The s 30(3) factors were engaged in the hypothetical analysis conducted by the High Court.",
+    "processed_date": "2026-07-30T13:18:45.778801",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.8,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:18:45.779491",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2626,
+          "end_position": 2629,
+          "parsed_value": 1.0,
+          "context": "ct\nCourt at Waitakere found Mr Malhotra guilty of >>>one<<< charge of driving with excess breath alcohol and\n"
+        },
+        {
+          "text": "one",
+          "start_position": 2679,
+          "end_position": 2682,
+          "parsed_value": 1.0,
+          "context": " charge of driving with excess breath alcohol and\n>>>one<<< charge of driving while disqualified. Mr Malhotra"
+        },
+        {
+          "text": "two",
+          "start_position": 8085,
+          "end_position": 8088,
+          "parsed_value": 2.0,
+          "context": "xchange, the constable was asked to read the last >>>two<<< lines on the check list:\n“A.\nI've written that wh"
+        },
+        {
+          "text": "one",
+          "start_position": 16549,
+          "end_position": 16552,
+          "parsed_value": 1.0,
+          "context": "the advice given\nby the solicitor is an important >>>one<<<, it is clear, as the Judge found, that the office"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

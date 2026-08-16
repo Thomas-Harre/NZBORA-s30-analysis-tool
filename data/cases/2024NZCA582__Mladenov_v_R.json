@@ -1,0 +1,358 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Mladenov v R",
+    "year": 2024,
+    "citation": "[2024] NZCA 582",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Walker J (Courtney J, Mander J, Walker J)",
+    "counsel_prosecution": "R D Smith for Respondent in CA480/2023 and CA481/2023; Crown Law Office | Te Tari Ture o te Karauna, Wellington for Respondent",
+    "counsel_defence": "R M Mansfield KC and H R Smith for Applicant in CA480/2023; G H Vear and M J Scally for Applicant in CA481/2023; Lateral Lawyers, Auckland for Applicant in CA480/2023; Public Defence Service | Ratonga Wawao ā-Ture Tūmatanui, Dunedin for Appellant in CA481/2023"
+  },
+  "charges_context": {
+    "nature_of_charges": "Mr Burch faces charges of cultivating cannabis jointly with others, possession of cannabis oil for the purpose of supply, supply of cannabis oil and possession of ammunition without lawful purpose. Mr Mladenov faces charges of cultivating cannabis jointly with others, obstructing the course of justice and failing to fulfil obligations in relation to a computer system search.",
+    "offence_categories": [
+      "drugs",
+      "firearms",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Applications for leave to appeal declined. District Court found search lawful and evidence admissible. Court of Appeal declined leave to appeal."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence obtained from search warrant execution including cannabis plants, grow rooms, cannabis oil, and ammunition",
+    "evidence_categories": [
+      "drugs_physical",
+      "firearms"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search",
+        "quote": "The starting point is an individual's rights to be secure against an unreasonable search and the high privacy value attaching to a private dwelling."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court acknowledged s 21 rights and the high privacy value of a private dwelling, but found the search warrant was validly issued and the search lawful."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "The Judge held that the factual errors in the warrant application were not matters of substance, nor were they material; the requirements of ss 6 and 98 of the SSA were satisfied; and the search was lawful.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "an unlawful search of a person's home involved an intrusion of the highest degree",
+      "note": "This was the District Court Judge's finding in the hypothetical s 30 balancing exercise. The Court of Appeal endorsed this characterization."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_admission",
+      "quote": "the errors in the application for the warrant were careless but did not detract from the strength of the application",
+      "note": "District Court Judge found errors were careless. Court of Appeal noted 'Mr Mansfield concedes that the alleged breaches were careless rather than the product of bad faith' and Judge found 'the alleged breaches were the result of drafting carelessness'."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the evidence obtained was highly probative, inherently reliable and central to the prosecution case",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the charges and facts of the offending were serious with a maximum available sentence of eight years' imprisonment and it could be inferred from the estimated yield that it was a commercial operation on a sizeable scale",
+      "note": "Court of Appeal noted that in Watson v R, similar cannabis cultivation offending was treated as neutral. The Court stated 'Even if we were minded to regard the seriousness of the offending as a neutral factor' but did not expressly overturn the District Court's characterization."
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "there were no alternative investigatory techniques available other than through execution of a search warrant",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "there were no alternatives to exclusion which would adequately provide redress to the defendants (a neutral factor in the Judge's view)",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "no apprehended physical danger to police or others",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "no urgency in the investigation",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Low weight given to impropriety due to careless nature and lack of material impact on warrant validity",
+      "quote": "the alleged breaches were the result of drafting carelessness and had the correct position been conveyed it would not have detracted from the strength of the warrant"
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Balancing those factors and having regard to the 'need for an effective and credible system of justice', the Judge concluded that the balancing exercise came down in favour of admission and exclusion of the evidence would be disproportionate to any impropriety.",
+      "note": null
+    },
+    "note": "The District Court Judge conducted the s 30 balancing exercise hypothetically, having found the search lawful. The Court of Appeal endorsed this analysis."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "W (CA624/22) v R [2023] NZCA 397, [2024] 2 NZLR 61",
+        "case_name": "W v R",
+        "neutral_citation": "[2023] NZCA 397",
+        "court": "NZCA",
+        "year": 2023
+      },
+      {
+        "verbatim": "Watson v R [2024] NZCA 28",
+        "case_name": "Watson v R",
+        "neutral_citation": "[2024] NZCA 28",
+        "court": "NZCA",
+        "year": 2024
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Williams v R [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "Williams v R",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Reti [2020] NZSC 16, [2020] 1 NZLR 108",
+        "case_name": "R v Reti",
+        "neutral_citation": "[2020] NZSC 16",
+        "court": "NZSC",
+        "year": 2020
+      },
+      {
+        "verbatim": "R v Alsford [2015] NZCA 628",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2015] NZCA 628",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Bowman v R [2013] NZCA 459",
+        "case_name": "Bowman v R",
+        "neutral_citation": "[2013] NZCA 459",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Collett v R [2013] NZCA 158",
+        "case_name": "Collett v R",
+        "neutral_citation": "[2013] NZCA 158",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Steeman v R [2011] NZCA 553",
+        "case_name": "Steeman v R",
+        "neutral_citation": "[2011] NZCA 553",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "Reid v R [2012] NZCA 201",
+        "case_name": "Reid v R",
+        "neutral_citation": "[2012] NZCA 201",
+        "court": "NZCA",
+        "year": 2012
+      }
+    ],
+    "precedent_application": "The Court distinguished Watson v R on its facts, noting that the power usage information in Watson suffered from more significant deficiencies than in the present case. The Court applied W v R's guidance that challenges to police searches frequently have slight prospects of excluding evidence. The Court applied the cumulative approach to warrant validity from Collett v R, Steeman v R and Reid v R.",
+    "specific_reasoning": "The Court found Watson v R factually distinguishable because: (1) the power usage information in the present case was current and related to the period of occupation; (2) it was the collocation of data (high usage and timing relative to equipment purchases) that provided reasonable grounds; (3) the deficiencies in Watson (no comparative data, no information on likely usage for cannabis growing, outdated information, property changed hands) were not present here. The Court applied the principle from Collett, Steeman and Reid that it is the cumulative effect of all relevant factors rather than individual dissection of specific matters which is to be considered."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from search warrant execution (cannabis plants, grow rooms, cannabis oil, ammunition)",
+        "admissible": true,
+        "reason": "Search warrant validly issued, search lawful, evidence not improperly obtained. Even if improperly obtained, s 30 balancing exercise favoured admission.",
+        "quote": "The Judge held that the factual errors in the warrant application were not matters of substance, nor were they material; the requirements of ss 6 and 98 of the SSA were satisfied; and the search was lawful. The evidence obtained in the execution of the search warrant was therefore admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This was a leave to appeal application rather than a substantive appeal. The Court of Appeal declined leave on the basis that there was no realistic prospect of successfully challenging the lawfulness of the search warrant. The case involved a large-scale cannabis cultivation operation at a former psychiatric hospital property. The warrant application contained some factual errors (misdescription of products purchased, incorrect conviction details) but the Court found these were not material to the validity of the warrant when considered cumulatively with other information.",
+    "reasoning_summary": "The Court of Appeal declined leave to appeal, finding no realistic prospect of success. The Court held that despite shortcomings in the warrant application (factual errors about products purchased, omission of floor area, unverified Crime Stoppers information), the cumulative effect of the information provided reasonable grounds to suspect cannabis cultivation offending. The Court distinguished Watson v R on its facts and found the power usage data, equipment purchases, and association between the occupiers provided sufficient grounds. The Court endorsed the District Court's hypothetical s 30 balancing exercise which favoured admission based on the careless (not bad faith) nature of errors, highly probative evidence, seriousness of offending, and absence of alternative investigatory techniques, outweighing the high intrusion on privacy rights."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_3_factors.d_seriousness_of_offence.direction"
+    ],
+    "reviewer_notes": "The seriousness of offence factor is somewhat ambiguous. The District Court Judge treated it as favouring admission, but the Court of Appeal noted that in Watson v R similar offending was treated as neutral and stated 'Even if we were minded to regard the seriousness of the offending as a neutral factor' they would still have agreed with the Judge's conclusion. I have coded it as favouring admission based on the District Court's express finding which the Court of Appeal did not overturn, but this could be reviewed. The s 30 analysis was conducted hypothetically by the District Court Judge after finding the search lawful, and endorsed by the Court of Appeal.",
+    "processed_date": "2026-07-30T19:51:11.746388",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.96,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:51:11.746782",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 4350,
+          "end_position": 4353,
+          "parsed_value": 2.0,
+          "context": "ole shareholder. It recorded that Mr Mladenov had >>>two<<<\ncriminal convictions but neither were drug-relate"
+        },
+        {
+          "text": "six",
+          "start_position": 4789,
+          "end_position": 4792,
+          "parsed_value": 6.0,
+          "context": "dix\ndescribed the Property as comprising at least >>>six<<< separate large outbuildings on 38,414m 2 of land,"
+        },
+        {
+          "text": "One",
+          "start_position": 6125,
+          "end_position": 6128,
+          "parsed_value": 1.0,
+          "context": "ceived from\nanonymous sources in 2017 and 2020. 7 >>>One<<< such piece of information recorded that an employ"
+        },
+        {
+          "text": "one",
+          "start_position": 6184,
+          "end_position": 6187,
+          "parsed_value": 1.0,
+          "context": "piece of information recorded that an employee of\n>>>one<<< of Mr Mladenov's businesses was arrested carrying"
+        },
+        {
+          "text": "one",
+          "start_position": 6378,
+          "end_position": 6381,
+          "parsed_value": 1.0,
+          "context": "police records also indicated that an employee of >>>one<<< of\nMr Mladenov's businesses had been arrested boa"
+        },
+        {
+          "text": "Seven",
+          "start_position": 7340,
+          "end_position": 7345,
+          "parsed_value": 7.0,
+          "context": " by police to sell such hydroponic\nequipment.\n(b)\n>>>Seven<<< items were imported by Mr Mladenov between 3 Octo"
+        },
+        {
+          "text": "Two",
+          "start_position": 8939,
+          "end_position": 8942,
+          "parsed_value": 2.0,
+          "context": "tial material relating to that offence. 10 ”\n[14]\n>>>Two<<< police officers, one of whom had prepared the war"
+        },
+        {
+          "text": "one",
+          "start_position": 8960,
+          "end_position": 8963,
+          "parsed_value": 1.0,
+          "context": "g to that offence. 10 ”\n[14]\nTwo police officers, >>>one<<< of whom had prepared the warrant application, wer"
+        },
+        {
+          "text": "eight",
+          "start_position": 10520,
+          "end_position": 10525,
+          "parsed_value": 8.0,
+          "context": "were serious with a maximum available sentence\nof >>>eight<<< years' imprisonment and it could be inferred from"
+        },
+        {
+          "text": "two",
+          "start_position": 18695,
+          "end_position": 18698,
+          "parsed_value": 2.0,
+          "context": " while they executed the search warrant,\nalthough >>>two<<< “employees” of Mr Mladenov arrived at the propert"
+        },
+        {
+          "text": "four",
+          "start_position": 22234,
+          "end_position": 22238,
+          "parsed_value": 4.0,
+          "context": "; and\n(e)\nthe power supply information was around >>>four<<< months old and the property had\nchanged hands sin"
+        },
+        {
+          "text": "one",
+          "start_position": 23932,
+          "end_position": 23935,
+          "parsed_value": 1.0,
+          "context": "ht on the Crime Stopper information was an unsafe >>>one<<<. 39\n[38]\nWe accept information should be verified"
+        },
+        {
+          "text": "one",
+          "start_position": 24208,
+          "end_position": 24211,
+          "parsed_value": 1.0,
+          "context": " Stoppers information, namely that an employee of >>>one<<< of Mr Mladenov's businesses was\ninvolved in traff"
+        },
+        {
+          "text": "two",
+          "start_position": 27490,
+          "end_position": 27493,
+          "parsed_value": 2.0,
+          "context": "ious” given it\nwarranted a starting point of over >>>two<<< years' imprisonment. 48\n[47]\nEven if we were mind"
+        },
+        {
+          "text": "one",
+          "start_position": 29867,
+          "end_position": 29870,
+          "parsed_value": 1.0,
+          "context": "ance Act respectively.\n6\nIn fact, Mr Mladenov has >>>one<<<, not two convictions and incorrect reference was "
+        },
+        {
+          "text": "two",
+          "start_position": 29876,
+          "end_position": 29879,
+          "parsed_value": 2.0,
+          "context": "respectively.\n6\nIn fact, Mr Mladenov has one, not >>>two<<< convictions and incorrect reference was made to M"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

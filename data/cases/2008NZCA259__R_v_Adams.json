@@ -1,0 +1,273 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Adams",
+    "year": 2008,
+    "citation": "[2008] NZCA 259",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Wild J (Robertson J, Wild J, Heath J)",
+    "counsel_prosecution": "S B Edwards for Crown; Crown Law Office, Wellington",
+    "counsel_defence": "P H B Hall for Appellant"
+  },
+  "charges_context": {
+    "nature_of_charges": "Cultivating cannabis, possession of cannabis for sale, and selling cannabis",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Leave to appeal granted but appeal dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "599 cannabis plants from house, 37 plants from garage, $3,220 cash, laptop computer with incriminating e-mails",
+    "evidence_categories": [
+      "drugs_physical",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure",
+        "quote": "a 'moderate to major' breach by the Police of the right guaranteed to Mr Adams by s 21 New Zealand Bill of Rights Act 1990, to be secure against unreasonable search or seizure"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "moderate to major breach of s 21 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "This appeal is best dealt with by our assuming, without deciding, that the search and seizure by the Police in executing the search warrant on 23 April was unlawful. ... if the Police search and seizure was unlawful, the evidence it yielded was improperly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The Police unlawfully entered a private home twice, on the first occasion looking through personal papers in the kitchen and in a wardrobe in a bedroom. ... We accept as accurate Mr Hall's categorisation of this as a 'moderate to major' breach by the Police of the right guaranteed to Mr Adams by s 21 New Zealand Bill of Rights Act 1990, to be secure against unreasonable search or seizure.",
+      "note": "Court accepted defence counsel's characterisation as 'moderate to major' breach"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_admission",
+      "quote": "The unlawful search by Sergeant Robertson, although deliberate, was not made in bad faith. Although the Sergeant clearly did not invoke the powers available to him under s 18(2) Misuse of Drugs Act 1975 to search the house without a warrant, we do not understand why he did not. If anything, his conduct in withdrawing from the house after confirming the neighbour's observations that cannabis was being cultivated there, and the Police returning with a search warrant, reflect favourably rather than badly on the Police.",
+      "note": "Court found deliberate but not bad faith, and viewed conduct as reflecting favourably on police"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Highly cogent evidence was obtained without which a prosecution could not proceed, or at least would not succeed.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Serious offending was involved: cultivating and dealing in the Class C drug cannabis. Mr Adams faces a maximum sentence of eight years imprisonment if convicted.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Searching the house was the only way the Police could obtain evidence of these crimes: no other investigatory techniques were available.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "No remedy short of exclusion of the evidence appropriately redresses the breach of Mr Adams' rights and privacy which occurred here. In short, the options are to admit or exclude the evidence.",
+      "note": "Court found no alternative remedy available"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Although it cannot be said that there was any urgency in obtaining the improperly obtained evidence, Sergeant Robertson must have been concerned as to whether anything was amiss inside the house. Two windows had been broken, and he found the one in the left rear bedroom wide open. Then he found the front door was unlocked. Although the Sergeant may well have had mixed reasons for going into the house, including a suspicion that cannabis was being grown there, his job sheet records that he had gone to the property 'to ascertain if occupants are home and if premises secure'.",
+      "note": "Court found no urgency in obtaining improperly obtained evidence but acknowledged officer's concern about security"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Police belief that house was unoccupied",
+        "direction": "favours_admission",
+        "quote": "In accepting Mr Hall's categorisation we take into account that the Police believed the house was not occupied at the time, and had not been for some weeks at least. Those were the observations the neighbour had passed on to Sergeant Robertson before he went onto the property, and subsequently inside the house."
+      },
+      {
+        "description": "Officer could have searched lawfully under s 18(2) Misuse of Drugs Act",
+        "direction": "favours_admission",
+        "quote": "Our point is that Sergeant Robertson could have searched the house lawfully. What he saw would have provided an unassailable foundation to apply for a search warrant."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "moderate to major breach but mitigated by circumstances",
+      "quote": "The Police unlawfully entered a private home twice, on the first occasion looking through personal papers in the kitchen and in a wardrobe in a bedroom. ... We accept as accurate Mr Hall's categorisation of this as a 'moderate to major' breach by the Police of the right guaranteed to Mr Adams by s 21 New Zealand Bill of Rights Act 1990, to be secure against unreasonable search or seizure."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted balancing exercise listing factors 'in this order of weight' and concluded decisively in favour of admission"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Grayson & Taylor [1997] 1 NZLR 399",
+        "case_name": "R v Grayson & Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      }
+    ],
+    "precedent_application": "Court avoided deciding whether the 'excision' approach from Grayson & Taylor survives Williams, stating this should be decided by the permanent Court if necessary",
+    "specific_reasoning": "Court assumed without deciding that search was unlawful and proceeded directly to s 30 balancing exercise"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Cannabis plants and related evidence seized pursuant to search warrant",
+        "admissible": true,
+        "reason": "Balancing of s 30 factors came down decisively in favour of admission despite impropriety",
+        "quote": "The required balancing of these factors comes down decisively in favour of admitting the improperly obtained evidence in Mr Adams' trial."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Court noted that officer could have searched lawfully under s 18(2) Misuse of Drugs Act 1975 but did not invoke those powers. Court viewed officer's conduct in withdrawing and obtaining warrant as reflecting favourably on police despite the unlawful initial entry.",
+    "reasoning_summary": "Court assumed search was unlawful and evidence improperly obtained. Balanced s 30 factors including: moderate to major s 21 breach (favouring exclusion), highly cogent evidence critical to prosecution (favouring admission), serious offending (favouring admission), deliberate but not bad faith conduct (favouring admission), no alternative investigatory techniques (favouring admission), no alternative remedies (favouring exclusion). Balance came down decisively in favour of admission. Appeal dismissed though on different reasoning than District Court."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court explicitly assumed unlawfulness without deciding it, proceeding directly to s 30 balancing. The court listed factors 'in this order of weight' which is unusual phrasing but appears to refer to the order of presentation rather than relative weighting. Court did not expressly invoke 'effective and credible system of justice' language from s 30(2)(b).",
+    "processed_date": "2026-07-30T10:39:41.474134",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.94,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:39:41.474780",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 3328,
+          "end_position": 3333,
+          "parsed_value": 3.0,
+          "context": "ugh he had not seen anyone at the house for about\n>>>three<<< weeks. He had seen a vehicle come up the drive ev"
+        },
+        {
+          "text": "one",
+          "start_position": 3472,
+          "end_position": 3475,
+          "parsed_value": 1.0,
+          "context": "the neighbour noticed another broken window, this >>>one<<< in a room at the back of the\nhouse. Concerned, he"
+        },
+        {
+          "text": "one",
+          "start_position": 3548,
+          "end_position": 3551,
+          "parsed_value": 1.0,
+          "context": "of the\nhouse. Concerned, he went next door but no->>>one<<< answered his knock on the front door. He telephon"
+        },
+        {
+          "text": "two",
+          "start_position": 4229,
+          "end_position": 4232,
+          "parsed_value": 2.0,
+          "context": "e walked around to the\nproperty. He looked at the >>>two<<< broken windows and also got no answer to a knock "
+        },
+        {
+          "text": "Three",
+          "start_position": 4383,
+          "end_position": 4388,
+          "parsed_value": 3.0,
+          "context": "cked and went inside the house and looked around. >>>Three<<< separate rooms\nin the house had been converted fo"
+        },
+        {
+          "text": "one",
+          "start_position": 4695,
+          "end_position": 4698,
+          "parsed_value": 1.0,
+          "context": "n and a scuba diving certificate in a wardrobe in >>>one<<< of the bedrooms,\nboth in the name of W. Adams.\n[8"
+        },
+        {
+          "text": "three",
+          "start_position": 5183,
+          "end_position": 5188,
+          "parsed_value": 3.0,
+          "context": "zed 599 cannabis plants of various sizes from the >>>three<<< growing rooms in the house,\nand a further 37 plan"
+        },
+        {
+          "text": "two",
+          "start_position": 7732,
+          "end_position": 7735,
+          "parsed_value": 2.0,
+          "context": "warrant on 23 April was unlawful. We say that for >>>two<<< main reasons. First,\nit avoids the issue whether "
+        },
+        {
+          "text": "eight",
+          "start_position": 9703,
+          "end_position": 9708,
+          "parsed_value": 8.0,
+          "context": "ug cannabis.\nMr Adams faces a maximum sentence of >>>eight<<< years imprisonment if convicted.\n•\nThe unlawful s"
+        },
+        {
+          "text": "Two",
+          "start_position": 10965,
+          "end_position": 10968,
+          "parsed_value": 2.0,
+          "context": "s to whether anything\nwas amiss inside the house. >>>Two<<< windows had been broken, and he found the one in\n"
+        },
+        {
+          "text": "one",
+          "start_position": 11011,
+          "end_position": 11014,
+          "parsed_value": 1.0,
+          "context": "se. Two windows had been broken, and he found the >>>one<<< in\nthe left rear bedroom wide open. Then he found"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

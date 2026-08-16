@@ -1,0 +1,506 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Underwood v R",
+    "year": 2016,
+    "citation": "[2016] NZCA 312",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Miller J (Harrison J, Winkelmann J concurring)",
+    "counsel_prosecution": "D J Boldt and K A Courteney for Respondent; Crown Law Office, Wellington for Respondent",
+    "counsel_defence": "J G Krebs and G C Gotlieb for Appellant; Gifford Devine, Hastings for Appellant"
+  },
+  "charges_context": {
+    "nature_of_charges": "Three representative charges of possessing objectionable material, being indecent images of children under s 131A(1) Films, Videos and Publications Classification Act 1993",
+    "offence_categories": [
+      "sexual",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Pre-trial appeal from District Court ruling on admissibility; leave to appeal granted but appeal dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Digital images found on electronic devices (iPad Mini, iPhone, storage device) seized pursuant to search warrant; over 1,650 thumbnail images and originals of naked girls",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search - warrant issued by Deputy Registrar without proper authority (authority lay with judge)",
+        "quote": "The charges were laid under s 131A(1) of the Films, Videos and Publications Classification Act 1993 (the FVPC Act), and two of them are the fruits of a search warrant that a Deputy Registrar issued under that Act, acting in the mistaken belief that as an issuing officer under the Search and Surveillance Act 2012 she had the necessary authority. Authority actually lay with a judge."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Impropriety by Deputy Registrar issuing warrant without proper authority; privacy expectations in the home are high"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Judge Harvey nonetheless ruled the images admissible under s 30 of the Evidence Act 2006, reasoning that their exclusion from the evidence at trial would not be proportionate to the impropriety.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Judge Harvey accepted, citing Williams, that privacy expectations in the home are high, but he saw the impropriety as the more important consideration. ... The warrant authorised a serious incursion upon an important privacy interest, but the Judge recognised that.",
+      "note": "Court acknowledged high privacy expectations in home and serious incursion, but this was outweighed by other factors, particularly that warrant would have issued lawfully"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "Judge Harvey found that neither the police officer who sought the warrant nor the Deputy Registrar who processed it appreciated that it required a judge's authority. They acted in good faith. He also found that their respective internal guidelines failed to identify the jurisdictional constraint. ... He found that those involved acted in good faith and their errors were not gross or reckless, resulting rather from misleading information and the inelegant drafting of s 109A. ... For these reasons, the impropriety here was not serious. This is a weighty consideration in the balancing exercise.",
+      "note": "Court found good faith, no gross or reckless conduct, errors due to misleading guidelines and drafting error in statute"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The images are cogent evidence of the offence, and the Crown case depends on them to the extent that if they are excluded two of the three charges will fail for want of evidence. ... the warrant was justified and necessary — no other investigative techniques were available — and the evidence is real and cogent.",
+      "note": "Evidence described as real and cogent; essential to prosecution case"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Accordingly, we think that Judge Harvey correctly characterised the appellant's offences as intrinsically serious albeit the images are not the worst of their kind. We record that he would have been sentencing the appellant, but he was not. Seriousness of the offence should be accorded low to moderate weight in the balancing exercise. ... the offence is intrinsically serious and the scale of the offending, regardless of category, makes the particular offences at least moderately serious. That is so for three principal reasons. First, the objectionable images comprise child pornography, meaning that each image represents a vulnerable victim. We do not know just how many, but there are more than 1,650 images, which invites the inference that the number of victims is substantial. Second, there is a market for images of this kind, and the public interest requires that it be vigorously suppressed to constrain consumer demand for yet more victims. Third, the community is increasingly aware of the scale of such offending and its impact, as evidenced by the subsequent increase in the maximum penalty.",
+      "note": "Offences characterised as intrinsically serious; low to moderate weight accorded in balancing exercise. Court extensively discussed and departed from Williams four-year guideline, preferring evaluative approach"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the warrant was justified and necessary — no other investigative techniques were available",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Warrant would have issued lawfully if proper authority had been sought - no appreciable difference in result",
+        "direction": "favours_admission",
+        "quote": "The important countervailing consideration is that the loss of privacy is not attributable to the impropriety; there were grounds to issue a warrant and it would have issued lawfully, the appellant's privacy interests in his home and devices notwithstanding, had the application been put before a judge. ... It is not now in dispute that, as Judge Harvey found, this evidence supplied good cause for a warrant. We infer that a Judge would have issued the warrant if asked."
+      },
+      {
+        "description": "Institutional errors in guidelines and training materials, though individuals acted reasonably",
+        "direction": "neutral",
+        "quote": "Individual good faith and diligence do not excuse institutional errors in the guidelines and training materials, which ought to be correct. However, the errors here are understandable; we have accepted that the drafter made a mistake in s 109A(1), risking confusion even among legal advisors.",
+        "note": "Court acknowledged institutional failures but found errors understandable given statutory drafting error"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Not serious; weighty consideration favouring admission",
+      "quote": "For these reasons, the impropriety here was not serious. This is a weighty consideration in the balancing exercise."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The balance firmly favours admission. ... Judge Harvey nonetheless ruled the images admissible under s 30 of the Evidence Act 2006, reasoning that their exclusion from the evidence at trial would not be proportionate to the impropriety.",
+      "note": "Court affirmed District Court's balancing exercise"
+    },
+    "note": "Court conducted full balancing exercise and affirmed District Court's conclusion that exclusion would be disproportionate to impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Collins [1987] 1 SCR 265",
+        "case_name": "R v Collins",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1987
+      },
+      {
+        "verbatim": "R v Grant 2009 SCC 32, [2009] 2 SCR 353",
+        "case_name": "R v Grant",
+        "neutral_citation": "2009 SCC 32",
+        "court": "other_jurisdiction",
+        "year": 2009
+      },
+      {
+        "verbatim": "Dotcom v Attorney-General [2014] NZSC 199, [2015] 1 NZLR 745",
+        "case_name": "Dotcom v Attorney-General",
+        "neutral_citation": "[2014] NZSC 199",
+        "court": "NZSC",
+        "year": 2014
+      },
+      {
+        "verbatim": "Thompson v Police [2012] NZHC 2029",
+        "case_name": "Thompson v Police",
+        "neutral_citation": "[2012] NZHC 2029",
+        "court": "NZHC",
+        "year": 2012
+      },
+      {
+        "verbatim": "Wilson v R [2015] NZSC 189",
+        "case_name": "Wilson v R",
+        "neutral_citation": "[2015] NZSC 189",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      }
+    ],
+    "precedent_application": "Court extensively analysed Williams and Hamed regarding assessment of seriousness of offence under s 30(3)(d). Departed from Williams four-year starting point guideline, preferring evaluative approach consistent with Hamed's emphasis on discretion. Court held that seriousness should be treated as evaluative consideration; penalty need not be used to gauge seriousness though judges may find it appropriate. When penalty is used, starting point is ordinarily better guide than maximum sentence.",
+    "specific_reasoning": "Court conducted detailed analysis of how to assess seriousness of offence, concluding Williams four-year guideline should no longer be used. Reasoned that s 30(3) factors are evaluative, may point in different directions, and must be weighed against each other. Emphasized that seriousness cannot take primacy, does not justify admission where breach causes unfair trial, and grave breach of important right may justify exclusion even where evidence would not result in unfair trial. Applied long-term systemic perspective from Grant and Hamed."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Digital images from iPad Mini, iPhone and storage device",
+        "admissible": true,
+        "reason": "Exclusion not proportionate to impropriety; impropriety not serious (good faith, institutional errors understandable); warrant would have issued lawfully; evidence real and cogent; no alternative investigatory techniques; offences intrinsically serious though low to moderate weight accorded",
+        "quote": "The balance firmly favours admission."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved drafting error in s 109A(1) FVPC Act which stated 'issuing officer' could issue warrant when legislature intended to confer authority on District Court judges. Deputy Registrar and police officer both acted in good faith relying on defective institutional guidelines. Court extensively discussed and departed from Williams four-year guideline for assessing seriousness, preferring evaluative approach. Court emphasized that warrant would have issued lawfully if proper authority sought, making impropriety non-causative of privacy loss.",
+    "reasoning_summary": "Court of Appeal dismissed pre-trial appeal, affirming District Court's admission of digital images. While acknowledging high privacy expectations in home and serious intrusion, Court found impropriety not serious due to good faith, understandable institutional errors, and statutory drafting error. Critically, warrant would have issued lawfully if judge had been asked. Evidence was real, cogent and essential. Offences intrinsically serious (child pornography involving 1,650+ images) though accorded low to moderate weight. Balance firmly favoured admission. Court took opportunity to depart from Williams four-year guideline, preferring evaluative approach to seriousness consistent with Hamed's emphasis on judicial discretion."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a significant precedent case that departed from the Williams four-year guideline for assessing seriousness of offence. The Court's extensive discussion of s 30(3)(d) methodology spans paragraphs [11]-[53]. The case also illustrates the 'cuts both ways' principle - while offence was serious, this did not override other factors, particularly the non-serious nature of the impropriety and the fact that warrant would have issued lawfully.",
+    "processed_date": "2026-07-30T14:47:28.283705",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.9,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:47:28.284157",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 391,
+          "end_position": 396,
+          "parsed_value": 3.0,
+          "context": "admissibility of images; U\nscheduled for trial on >>>three<<< representative charges possessing objectionable i"
+        },
+        {
+          "text": "three",
+          "start_position": 3065,
+          "end_position": 3070,
+          "parsed_value": 3.0,
+          "context": " J)\nMiller J\nIntroduction\n[1]\nThe appellant faces >>>three<<< representative charges of possessing objectionabl"
+        },
+        {
+          "text": "two",
+          "start_position": 3287,
+          "end_position": 3290,
+          "parsed_value": 2.0,
+          "context": "tions\nClassification Act 1993 (the FVPC Act), and >>>two<<< of them are the fruits of a search warrant that a"
+        },
+        {
+          "text": "one",
+          "start_position": 3815,
+          "end_position": 3818,
+          "parsed_value": 1.0,
+          "context": "ipal question on this pre-trial appeal is whether >>>one<<< of the statutory criteria for admissibility,\n“the"
+        },
+        {
+          "text": "five",
+          "start_position": 3993,
+          "end_position": 3997,
+          "parsed_value": 5.0,
+          "context": " admission or exclusion.\nThe maximum sentence was >>>five<<< years' imprisonment at the time and is now 10, bu"
+        },
+        {
+          "text": "seven",
+          "start_position": 4410,
+          "end_position": 4415,
+          "parsed_value": 7.0,
+          "context": "thumbnail images of naked girls,\nsome as young as >>>seven<<< or eight. We are told that the children were phot"
+        },
+        {
+          "text": "eight",
+          "start_position": 4419,
+          "end_position": 4424,
+          "parsed_value": 8.0,
+          "context": " images of naked girls,\nsome as young as seven or >>>eight<<<. We are told that the children were photographed "
+        },
+        {
+          "text": "two",
+          "start_position": 7747,
+          "end_position": 7750,
+          "parsed_value": 2.0,
+          "context": "s on them\nto the extent that if they are excluded >>>two<<< of the three charges will fail for want of eviden"
+        },
+        {
+          "text": "three",
+          "start_position": 7758,
+          "end_position": 7763,
+          "parsed_value": 3.0,
+          "context": "o the extent that if they are excluded two of the >>>three<<< charges will fail for want of evidence. The other"
+        },
+        {
+          "text": "three",
+          "start_position": 7894,
+          "end_position": 7899,
+          "parsed_value": 3.0,
+          "context": "the Sony phone.\nThe appeal\n[10]\nThe appeal raises >>>three<<< questions:\n\nUnderwood v R, [2016] NZCA 312 (2016)"
+        },
+        {
+          "text": "four",
+          "start_position": 8550,
+          "end_position": 8554,
+          "parsed_value": 4.0,
+          "context": "starting point is likely to be in the vicinity of >>>four<<<\nyears' imprisonment: 8\n“[135]\nAs a guideline, an "
+        },
+        {
+          "text": "four",
+          "start_position": 8802,
+          "end_position": 8806,
+          "parsed_value": 4.0,
+          "context": "levant\naccused is likely to be in the vicinity of >>>four<<< years imprisonment and over. This would\nhave to b"
+        },
+        {
+          "text": "four",
+          "start_position": 9262,
+          "end_position": 9266,
+          "parsed_value": 4.0,
+          "context": "en if the sentencing starting\npoint was less than >>>four<<< years, as where the offence threatened public saf"
+        },
+        {
+          "text": "four",
+          "start_position": 9602,
+          "end_position": 9606,
+          "parsed_value": 4.0,
+          "context": "ply Williams on occasion. 12 He characterised the >>>four<<<-year rule of thumb as arbitrary\nand invited us to"
+        },
+        {
+          "text": "one",
+          "start_position": 12086,
+          "end_position": 12089,
+          "parsed_value": 1.0,
+          "context": "in different\ndirections, and they must be weighed >>>one<<< against the other. In the result, different judge"
+        },
+        {
+          "text": "two",
+          "start_position": 12257,
+          "end_position": 12260,
+          "parsed_value": 2.0,
+          "context": "Faced with such a standard, appellate courts have >>>two<<< options as a general proposition; they can treat\n"
+        },
+        {
+          "text": "five",
+          "start_position": 12779,
+          "end_position": 12783,
+          "parsed_value": 5.0,
+          "context": "ht to\nrefine the test for admission by addressing >>>five<<< areas of uncertainty and inconsistency, one of wh"
+        },
+        {
+          "text": "one",
+          "start_position": 12824,
+          "end_position": 12827,
+          "parsed_value": 1.0,
+          "context": "sing five areas of uncertainty and inconsistency, >>>one<<< of which was\nhow the Shaheed balancing exercise s"
+        },
+        {
+          "text": "four",
+          "start_position": 15236,
+          "end_position": 15240,
+          "parsed_value": 4.0,
+          "context": "p. 21 These offences carried maximum sentences\nof >>>four<<< and five years' imprisonment respectively. Differ"
+        },
+        {
+          "text": "five",
+          "start_position": 15245,
+          "end_position": 15249,
+          "parsed_value": 5.0,
+          "context": "se offences carried maximum sentences\nof four and >>>five<<< years' imprisonment respectively. Different major"
+        },
+        {
+          "text": "one",
+          "start_position": 18116,
+          "end_position": 18119,
+          "parsed_value": 1.0,
+          "context": " offending, treating the maximum sentence as just >>>one<<<\nconsideration. It is also consistent with William"
+        },
+        {
+          "text": "four",
+          "start_position": 19254,
+          "end_position": 19258,
+          "parsed_value": 4.0,
+          "context": "d to Williams in this context, rejecting both the >>>four<<<-year rule of thumb\nand the sentencing starting po"
+        },
+        {
+          "text": "one",
+          "start_position": 19422,
+          "end_position": 19425,
+          "parsed_value": 1.0,
+          "context": " exercise\nis comparative in nature and forms only >>>one<<< dimension of the balancing exercise, an indicatio"
+        },
+        {
+          "text": "three",
+          "start_position": 21341,
+          "end_position": 21346,
+          "parsed_value": 3.0,
+          "context": "Reuters.\n8\n[29]\nLamer J divided the criteria into >>>three<<< groups according to how they affect the repute of"
+        },
+        {
+          "text": "one",
+          "start_position": 22418,
+          "end_position": 22421,
+          "parsed_value": 1.0,
+          "context": "gislature followed the Court's lead closely. Only >>>one<<< of the Collins criteria\nwas not adopted; that was"
+        },
+        {
+          "text": "three",
+          "start_position": 28370,
+          "end_position": 28375,
+          "parsed_value": 3.0,
+          "context": "e metaphor “cuts both ways” stands for. It offers\n>>>three<<< potential meanings: other exclusionary considerat"
+        },
+        {
+          "text": "one",
+          "start_position": 30786,
+          "end_position": 30789,
+          "parsed_value": 1.0,
+          "context": "t matter on the facts. By contrast, under s 30(2) >>>one<<< or more features may\nsufficiently qualify an offe"
+        },
+        {
+          "text": "four",
+          "start_position": 32130,
+          "end_position": 32134,
+          "parsed_value": 4.0,
+          "context": "cing\nstarting point would be materially less than >>>four<<< years. For example, small-scale commercial cultiv"
+        },
+        {
+          "text": "three",
+          "start_position": 32657,
+          "end_position": 32662,
+          "parsed_value": 3.0,
+          "context": "y find it appropriate. It is necessary to compare\n>>>three<<< options: the maximum sentence, the starting point"
+        },
+        {
+          "text": "one",
+          "start_position": 34816,
+          "end_position": 34819,
+          "parsed_value": 1.0,
+          "context": "be made where the actual offence is not a serious >>>one<<< of its kind.\n[47]\nWe see no advantage in using th"
+        },
+        {
+          "text": "four",
+          "start_position": 36380,
+          "end_position": 36384,
+          "parsed_value": 4.0,
+          "context": "ard.\n[49]\nFor these reasons, we conclude that the >>>four<<<-year starting point adopted in Williams as a stan"
+        },
+        {
+          "text": "one",
+          "start_position": 38131,
+          "end_position": 38134,
+          "parsed_value": 1.0,
+          "context": "He submitted that the images fall within category >>>one<<< in the guidelines.\n[52]\nAs it happens, we do not "
+        },
+        {
+          "text": "two",
+          "start_position": 38287,
+          "end_position": 38290,
+          "parsed_value": 2.0,
+          "context": "starting point would be a\nshort sentence of, say, >>>two<<< years' imprisonment, 83 but the offence is intrin"
+        },
+        {
+          "text": "three",
+          "start_position": 38486,
+          "end_position": 38491,
+          "parsed_value": 3.0,
+          "context": "ences at least moderately serious. That\nis so for >>>three<<< principal reasons. First, the objectionable image"
+        },
+        {
+          "text": "four",
+          "start_position": 43987,
+          "end_position": 43991,
+          "parsed_value": 4.0,
+          "context": " [2007] NZCA 580 at [55] this Court said that the >>>four<<<-year period is a useful guideline but the\nassessm"
+        },
+        {
+          "text": "one",
+          "start_position": 51721,
+          "end_position": 51724,
+          "parsed_value": 1.0,
+          "context": "ed\nimproperly obtained evidence primarily because >>>one<<< breach was minor and the other was not causative "
+        },
+        {
+          "text": "five",
+          "start_position": 52479,
+          "end_position": 52483,
+          "parsed_value": 5.0,
+          "context": "n using this figure, which depends in part on the >>>five<<<-year maximum applicable at the time, we are not t"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

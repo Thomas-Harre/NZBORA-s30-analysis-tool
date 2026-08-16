@@ -1,0 +1,349 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Pope",
+    "year": 2012,
+    "citation": "DC Blenheim CRI-2011-006-856, 22 November 2012",
+    "court": "NZDC",
+    "court_location": "Blenheim",
+    "judge_name": "Judge S M Harrop",
+    "counsel_prosecution": "Mr E L McGuinniety",
+    "counsel_defence": "Mr R A Harrison"
+  },
+  "charges_context": {
+    "nature_of_charges": "Being a party to burglary and receiving stolen property (chainsaw and sub-woofer)",
+    "offence_categories": [
+      "property",
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "na",
+    "note": "Judge Walker had previously excluded the evidence in a reserved judgment on 2 March 2012 relating to an invalid warrant. Judge Harrop considered the matter independently in case that decision was wrong."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Chainsaw and Sony Xplod sub-woofer (stolen property)",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure",
+        "quote": "As a result of this finding of an unreasonable search, s 21 of the New Zealand Bill of Rights Act has been breached and the evidence resulting was improperly obtained."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The manner in which the search warrant was executed was unreasonable, constituting a breach of s 21 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "As a result of this finding of an unreasonable search, s 21 of the New Zealand Bill of Rights Act has been breached and the evidence resulting was improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "As I have already highlighted, the right to be free from an unreasonable search is an important right and the breach here occurred in the context of a forcible search of the home where Mr Pope was apparently staying. The dog was shot several times and killed. In addition a shot which missed the dog, entered the house in circumstances where the police did not know who may have been inside at the time the shot was fired... I conclude that overall there was a serious intrusion of Mr Pope's right to be free from unreasonable search and seizure. I conclude that this factor points towards exclusion.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_exclusion",
+      "quote": "As I have already concluded, the search warrant was executed using excessive force... No attempt was made to do this and it appears that was decided before the police ever reached the property. Frankly there are concerns as to why the extent of the police presence and force used was necessary to execute a search warrant looking for a stolen laptop, some clothes and (pursuant to the other warrant) a few cannabis plants. This factor points towards exclusion.",
+      "note": "Judge also refers to 'a degree of recklessness' in paragraph [51]"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained consists of a chainsaw and sub-woofer. This is real evidence and is inherently reliable. It has clear probative value at least in relation to the two receiving charges on the question of possession. This factor points towards inclusion of the evidence.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "While burglary carries a maximum penalty of 10 years imprisonment, it appears that the police accept that Mr Pope was a party rather than directly involved in the burglary... Overall the burglary can only be said to be of moderate seriousness and Mr Pope's role in it was not as a primary offender who entered the property. The two receiving charges are minor. This factor therefore weighs in favour of exclusion.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Mr Harrison points out that given that the dog was known to be a particular concern well in advance, the police could have engaged the assistance of a dog control officer. While I agree that ought to have been considered, the more obvious step would have been to knock on the door and ascertain whether the owner would assist with restraining the dog or at least to find out where the dog was and whether it was already secured. This factor, too, favours exclusion.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There are no alternative remedies available realistically; exclusion if the only way of vindicating the breach of Mr Pope's rights. This factor favours exclusion.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "As I have noted, I accept that the degree of force used by Senior Constable Tribe (at least prior to the shooting through the bathroom window) was clearly defensible in a situation of danger to a fellow officer... However, as I have earlier emphasised, the situation that Senior Constable Tribe had to deal with could well have been avoided by a more conventional approach to the execution of the warrant. On balance this factor weighs, albeit fairly modestly, in favour of exclusion.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no urgency about this search and this factor too weighs in favour of exclusion.",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "I have of course not overlooked the requirement under s 30(2)(b) to take account of the need for an effective and credible system of justice. In my view excluding evidence in this case may assist in reinforcing for the police that its officers must conduct themselves properly and reasonably when executing search warrants rather than using a degree of recklessness and significant force, particularly where a residential property is involved and there is no great urgency or apparent reason why the level of force was required or thought possibly to be required.",
+      "note": null
+    },
+    "note": null
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101 at [162]",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Grayson & Taylor [1997] 1 NZLR 399 at 407",
+        "case_name": "R v Grayson & Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "Hamed, supporting this approach, Blanchard J said at [172]",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 at [24]",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "The court applied Hamed v R for the test of unreasonableness under s 21 NZBORA, requiring consideration of the nature of the place searched, degree of intrusiveness, and reasons for the search. Applied R v Grayson & Taylor for the proposition that a search is unreasonable if carried out in an unreasonable manner, and that police must generally 'knock and announce' before entering residential premises. Applied R v Williams for the principle that only in rare cases will a search under a lawfully-issued warrant be held unreasonable.",
+    "specific_reasoning": "The court found this was one of those rare cases where a lawfully-issued warrant was executed unreasonably. The failure to 'knock and announce', the excessive force (10 officers, armed police, 2 dogs), and the disproportionate response to a search for minor stolen items all contributed to unreasonableness."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Chainsaw and sub-woofer (stolen property)",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety - unreasonable execution of search warrant breaching s 21 NZBORA",
+        "quote": "I have come to the clear view that the balancing process in s 30(3) mandates that the evidence is excluded as that is proportionate to the impropriety by the police in obtaining the evidence. Almost all of the factors mentioned in s 30(3) point in favour of exclusion... I therefore decline the Crown's application to admit the evidence obtained as a result of the search."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The evidence had already been excluded by Judge Walker in an earlier ruling on 2 March 2012 based on an invalid warrant. Judge Harrop considered the matter independently in case that decision was wrong. The case involved the shooting and killing of a dog during the search execution, with one bullet missing the dog and entering the house. The search was for a stolen laptop and clothing (shoplifting charge) but uncovered different stolen property (chainsaw and sub-woofer from a burglary).",
+    "reasoning_summary": "Judge Harrop found the execution of the search warrant unreasonable despite it being lawfully issued. The police failed to 'knock and announce', used excessive force (10 officers, armed police, 2 dogs) for a minor shoplifting investigation, and killed a dog that may have been controllable through conventional approaches. All s 30(3) factors except the nature and quality of evidence favoured exclusion. The judge emphasized that excluding evidence would reinforce proper police conduct when executing search warrants at residential properties."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "The judgment is comprehensive and clear. Judge Harrop systematically addressed all s 30(3) factors. Note that this was the second ruling on admissibility - Judge Walker had already excluded the evidence based on an invalid warrant, but Judge Harrop considered the matter independently based on unreasonable execution of the (otherwise valid) warrant.",
+    "processed_date": "2026-07-30T12:48:43.585798",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.88,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'DC Blenheim CRI-2011-006-856, 22 November 2012'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:48:43.586441",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 1478,
+          "end_position": 1483,
+          "parsed_value": 3.0,
+          "context": " a result, Mr Pope faces an indictment containing >>>three<<< counts: being a party to the burglary and\nreceivi"
+        },
+        {
+          "text": "two",
+          "start_position": 2809,
+          "end_position": 2812,
+          "parsed_value": 2.0,
+          "context": "not in dispute. A total of 10 police officers and >>>two<<< police dogs were involved in executing\nthe warran"
+        },
+        {
+          "text": "two",
+          "start_position": 3838,
+          "end_position": 3841,
+          "parsed_value": 2.0,
+          "context": "sher\nfailed to work. Senior Constable Tribe fired >>>two<<< shots which hit the dog in the flank and the shou"
+        },
+        {
+          "text": "three",
+          "start_position": 4262,
+          "end_position": 4267,
+          "parsed_value": 3.0,
+          "context": "dog as still being at risk of attacking and fired >>>three<<< further shots. Two shots entered the dog's chest "
+        },
+        {
+          "text": "Two",
+          "start_position": 4283,
+          "end_position": 4286,
+          "parsed_value": 2.0,
+          "context": " risk of attacking and fired three further shots. >>>Two<<< shots entered the dog's chest but\none missed and "
+        },
+        {
+          "text": "one",
+          "start_position": 4321,
+          "end_position": 4324,
+          "parsed_value": 1.0,
+          "context": "ther shots. Two shots entered the dog's chest but\n>>>one<<< missed and went through the wall of the house and"
+        },
+        {
+          "text": "one",
+          "start_position": 5280,
+          "end_position": 5283,
+          "parsed_value": 1.0,
+          "context": "nt\npurposes). Indeed he said that it was probably >>>one<<< of the most upsetting things he had ever had to d"
+        },
+        {
+          "text": "two",
+          "start_position": 6842,
+          "end_position": 6845,
+          "parsed_value": 2.0,
+          "context": "and excluded by Judge Walker. Although there were >>>two<<< search warrants, they\nwere executed at the same t"
+        },
+        {
+          "text": "one",
+          "start_position": 6918,
+          "end_position": 6921,
+          "parsed_value": 1.0,
+          "context": "were executed at the same time and there was only >>>one<<< search. Given that the evidence obtained from\ntha"
+        },
+        {
+          "text": "one",
+          "start_position": 7133,
+          "end_position": 7136,
+          "parsed_value": 1.0,
+          "context": "I am wrong, I will put Judge Walker's decision to >>>one<<< side and consider the matter\nindependently.\nDiscu"
+        },
+        {
+          "text": "one",
+          "start_position": 7904,
+          "end_position": 7907,
+          "parsed_value": 1.0,
+          "context": "otherwise.\n[14]\nThe next question, and a critical >>>one<<< here, is: was the search unreasonable? In R v Gra"
+        },
+        {
+          "text": "one",
+          "start_position": 8940,
+          "end_position": 8943,
+          "parsed_value": 1.0,
+          "context": "ly in rare cases that\na search conducted, as this >>>one<<< was, under a lawfullyissued warrant will be held "
+        },
+        {
+          "text": "one",
+          "start_position": 10926,
+          "end_position": 10929,
+          "parsed_value": 1.0,
+          "context": "se of the visit.Senioor Copnstable Wilson was the\n>>>one<<< with the warrant so it can be inferred that no ot"
+        },
+        {
+          "text": "one",
+          "start_position": 13156,
+          "end_position": 13159,
+          "parsed_value": 1.0,
+          "context": "icers, assisted by firearms and police dogs, than >>>one<<< would expect for\nthe execution of a straightforwa"
+        },
+        {
+          "text": "three",
+          "start_position": 15053,
+          "end_position": 15058,
+          "parsed_value": 3.0,
+          "context": " $500) may only have carried a maximum\npenalty of >>>three<<< months' imprisonment. Despite this, ten police of"
+        },
+        {
+          "text": "ten",
+          "start_position": 15095,
+          "end_position": 15098,
+          "parsed_value": 10.0,
+          "context": "alty of three months' imprisonment. Despite this, >>>ten<<< police officers, one of whom was armed, and\ntwo p"
+        },
+        {
+          "text": "one",
+          "start_position": 15116,
+          "end_position": 15119,
+          "parsed_value": 1.0,
+          "context": " imprisonment. Despite this, ten police officers, >>>one<<< of whom was armed, and\ntwo police dogs attended. "
+        },
+        {
+          "text": "two",
+          "start_position": 15143,
+          "end_position": 15146,
+          "parsed_value": 2.0,
+          "context": ", ten police officers, one of whom was armed, and\n>>>two<<< police dogs attended. The search was of a residen"
+        },
+        {
+          "text": "two",
+          "start_position": 20203,
+          "end_position": 20206,
+          "parsed_value": 2.0,
+          "context": "clear probative value at least in relation to the >>>two<<< receiving charges on the question of\npossession.\n"
+        },
+        {
+          "text": "two",
+          "start_position": 21009,
+          "end_position": 21012,
+          "parsed_value": 2.0,
+          "context": "\na primary offender who entered the property. The >>>two<<< receiving charges are minor.\n[42]\nThis factor the"
+        },
+        {
+          "text": "three",
+          "start_position": 24201,
+          "end_position": 24206,
+          "parsed_value": 3.0,
+          "context": "now accept that Mr Pope\nmust be discharged on all >>>three<<< counts. That would certainly seem to be so in res"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

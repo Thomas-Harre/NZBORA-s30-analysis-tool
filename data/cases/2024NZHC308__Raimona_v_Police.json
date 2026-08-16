@@ -1,0 +1,267 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Raimona v Police",
+    "year": 2024,
+    "citation": "[2024] NZHC 308",
+    "court": "NZHC",
+    "court_location": "Rotorua",
+    "judge_name": "Powell J",
+    "counsel_prosecution": "M H Tutton-Harris",
+    "counsel_defence": "N Hartigan"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of cannabis for supply and sale of cannabis",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court pre-trial ruling by Judge L M Bidois"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence from search (cannabis, plants, packaging, cash, cell phone) and admissions in interview",
+    "evidence_categories": [
+      "drugs_physical",
+      "digital_electronic",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "Mr Raimona's fundamental right to be free from unreasonable search and seizure was seriously breached by the search on 26 January 2023."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Invalid search warrant constituted breach of s 21 NZBORA right to be free from unreasonable search and seizure"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Having ruled the search warrant invalid, Judge Bidois ruled that the evidence obtained as a result of the search was nonetheless admissible under s 30 of the Evidence Act 2006.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "There is a high expectation of privacy in a residential dwelling and a strong public interest in protecting privacy in one's own home.",
+      "note": "Defence submission accepted as part of the analysis"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "Judge Bidois also found that the Police did not act in bad faith and that there were grounds, given their observation of an ongoing drug sale, for a warrantless search. Judge Bidois said it was understandable why the Police had relied on the search warrant",
+      "note": "Court found lack of bad faith despite defence submission of 'gross carelessness'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In this case the evidence obtained as a result of the search has a high probative value as not only was physical evidence obtained that was critical for the prosecution against Mr Raimona, but also, and notwithstanding an appropriate caution, significant admissions were, as noted, also given to Police in the aftermath of the search of the property.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "the moderate seriousness of the alleged offending",
+      "note": "Characterised as 'moderate' seriousness"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "there were grounds, given their observation of an ongoing drug sale, for a warrantless search",
+      "note": "Court found warrantless search powers were available based on observation of drug transaction"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Explanation for delay in applying for warrant (resourcing challenges during Christmas/New Year period)",
+        "direction": "favours_admission",
+        "quote": "Judge Bidois also noted that the delay in applying for a warrant would normally work against the Police, but found that the resourcing challenges during the Christmas/New Year period provided some explanation for the one-month delay."
+      },
+      {
+        "description": "Police entitlement to be at location and observe drug transaction",
+        "direction": "favours_admission",
+        "quote": "there was no impropriety on the part of the Police in approaching Mr Raimona's home. It follows the Police were entitled to be able to rely on their observations of the drug deal as it unfolded in front of them."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I am satisfied that the exclusion of evidence would have, as Judge Bidois correctly concluded, been entirely disproportionate to the impropriety, and would have significantly failed to take account of the need for an effective and credible system of justice."
+    },
+    "note": "Court found exclusion would be disproportionate to the impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, [2010] 3 NZLR 734 at [49]—[53]",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Austin, Nichols & Co Inc v Stichting Lodestar [2007] NZSC 103, [2008] 2 NZLR 141 at [16]",
+        "case_name": "Austin, Nichols & Co Inc v Stichting Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Johnson v R [2020] NZCA 404 at [28]",
+        "case_name": "Johnson v R",
+        "neutral_citation": "[2020] NZCA 404",
+        "court": "NZCA",
+        "year": 2020
+      },
+      {
+        "verbatim": "Best v R [2023] NZCA 101",
+        "case_name": "Best v R",
+        "neutral_citation": "[2023] NZCA 101",
+        "court": "NZCA",
+        "year": 2023
+      }
+    ],
+    "precedent_application": "Court distinguished Johnson v R (where evidence was excluded due to gross carelessness) on the basis that police did not act in bad faith and had alternative grounds for warrantless search. Applied Best v R principle that existence of alternative lawful search powers is relevant to s 30 balancing exercise even if not relied upon at the time.",
+    "specific_reasoning": "Court applied Best v R to hold that the existence of warrantless search powers based on observation of drug transaction was relevant to the balancing exercise, even though police did not expressly invoke those powers at the time. Distinguished Johnson v R on basis that this case involved inadvertent error rather than gross carelessness, and alternative lawful grounds existed."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All evidence from search and subsequent interview",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to impropriety given lack of bad faith, existence of warrantless search grounds, high probative value of evidence, and need for effective and credible system of justice",
+        "quote": "I am satisfied that the exclusion of evidence would have, as Judge Bidois correctly concluded, been entirely disproportionate to the impropriety, and would have significantly failed to take account of the need for an effective and credible system of justice."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved invalid search warrant but police observed drug transaction in progress while approaching to execute warrant, giving rise to alternative warrantless search powers. Court found police entitled to rely on observations despite being present due to invalid warrant. Delay in warrant application partially explained by Christmas/New Year resourcing constraints.",
+    "reasoning_summary": "High Court dismissed appeal and upheld District Court admission of evidence. Despite invalid search warrant breaching s 21 NZBORA, exclusion was disproportionate because: (1) police did not act in bad faith; (2) police observed drug transaction giving grounds for warrantless search; (3) evidence had high probative value including physical evidence and admissions; (4) offending was moderately serious; (5) exclusion would undermine effective and credible justice system. Court distinguished Johnson v R and applied Best v R principle regarding relevance of alternative lawful search powers."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed reasoning. All key factors explicitly addressed. High confidence in extraction accuracy.",
+    "processed_date": "2026-07-30T20:06:35.048892",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.88,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:06:35.049241",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1573,
+          "end_position": 1576,
+          "parsed_value": 1.0,
+          "context": "e clear that whether the evidence is important to >>>one<<< of the\nparties is a significant factor in whether"
+        },
+        {
+          "text": "two",
+          "start_position": 2564,
+          "end_position": 2567,
+          "parsed_value": 2.0,
+          "context": " and found:\n“(a)\n58.4 grams of cannabis head;\n(b)\n>>>two<<< live one-metre cannabis plants;\n(c)\na large amoun"
+        },
+        {
+          "text": "one",
+          "start_position": 2573,
+          "end_position": 2576,
+          "parsed_value": 1.0,
+          "context": "d:\n“(a)\n58.4 grams of cannabis head;\n(b)\ntwo live >>>one<<<-metre cannabis plants;\n(c)\na large amount of pack"
+        },
+        {
+          "text": "two",
+          "start_position": 3097,
+          "end_position": 3100,
+          "parsed_value": 2.0,
+          "context": "elling cannabis\nfrom the address for the previous >>>two<<< months and sold about an ounce per day.\n[7]\nFollo"
+        },
+        {
+          "text": "one",
+          "start_position": 3481,
+          "end_position": 3484,
+          "parsed_value": 1.0,
+          "context": "regarding the location of\nthe cannabis; and\n(b)\na >>>one<<<-month delay between the police receiving their in"
+        },
+        {
+          "text": "one",
+          "start_position": 4851,
+          "end_position": 4854,
+          "parsed_value": 1.0,
+          "context": "New Year period provided some\nexplanation for the >>>one<<<-month delay.\n[13]\nAccordingly, taking all the cir"
+        },
+        {
+          "text": "one",
+          "start_position": 6239,
+          "end_position": 6242,
+          "parsed_value": 1.0,
+          "context": "a strong public\ninterest in protecting privacy in >>>one<<<'s own home.”\n[16]\nMs Hartigan went on to submit:\n"
+        },
+        {
+          "text": "one",
+          "start_position": 8917,
+          "end_position": 8920,
+          "parsed_value": 1.0,
+          "context": "he time appreciate this, it appears that at least >>>one<<< of the officers may have been\naware that there we"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

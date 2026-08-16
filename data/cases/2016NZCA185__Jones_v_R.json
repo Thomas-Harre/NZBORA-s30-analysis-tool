@@ -1,0 +1,327 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Jones v R",
+    "year": 2016,
+    "citation": "[2016] NZCA 185",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Clifford J (Wild J, Brewer J concurring)",
+    "counsel_prosecution": "A J Ewing (Crown Law Office, Wellington)",
+    "counsel_defence": "R J Stevens and R M Gibbs (Public Defence Service, Auckland)"
+  },
+  "charges_context": {
+    "nature_of_charges": "89 charges: 86 dishonesty charges (obtaining $6,111.59), 1 sexual violation by unlawful sexual connection (digital penetration), 2 indecent assault",
+    "offence_categories": [
+      "sexual",
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "allowed",
+    "note": "High Court excluded DVD interview statements but admitted statements made on 17 September 2014. Court of Appeal reversed the admission of the 17 September statements."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Oral statements made to police during arrest for breach of bail conditions on 17 September 2014, allegedly concerning washing the complainant's 'fanny' area",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "unclear"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "Chief Justice's Practice Note (s 30(6) reference)",
+        "description": "Failure to comply with Practice Note requirements for recording statements: officers did not give defendant opportunity to review written statements, correct errors, or sign as correct",
+        "quote": "the police's lack of compliance with the Practice Note was more extensive than the Judge acknowledged"
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "Breach of Chief Justice's Practice Note on Police Questioning, assessed under s 30(5)(c) and (6) as unfair obtaining"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "By our assessment, therefore, the evidence that the non-complying written records constitutes has, in terms of the Practice Note, been improperly obtained. Relative to the procedures required by the Practice Note, as evidence those written records can be said to be defective.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court did not expressly address this factor"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "neutral",
+      "quote": "The Judge went on, however, to consider under the s 30 balancing test what the outcome would have been if he had reached the opposite conclusion. Any criticism of the officers was confined to their failure to have Mr Jones sign their notes. Both of them had recorded the comments made by Mr Jones and had read back the notes they had made to him. They had not acted deliberately, recklessly or in bad faith.",
+      "note": "High Court found officers did not act deliberately, recklessly or in bad faith. Court of Appeal did not expressly adopt or reject this characterisation but found more extensive non-compliance than High Court acknowledged."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "the breach of the Practice Note, the impropriety, has affected the quality, the credibility and reliability of the evidence",
+      "note": "Court found the impropriety affected quality, credibility and reliability of evidence"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Sexual violation was a serious offence.",
+      "note": "High Court finding, quoted by Court of Appeal in context of s 30 balancing"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Impropriety affected quality, credibility and reliability of evidence; created impediment to due process",
+      "quote": "As there, the question is raised as to why, if indeed the truth has been told, such simple precautions as those called for by the Practice Note were not taken."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court of Appeal shifted analysis from s 30 balancing to ss 7 and 8 analysis (relevance and probative value versus unfair prejudice), finding those issues more logically dealt with under that framework than s 30 balancing"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Antonio [2009] NZCA 359",
+        "case_name": "R v Antonio",
+        "neutral_citation": "[2009] NZCA 359",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Jones [2015] NZHC 3056",
+        "case_name": "R v Jones",
+        "neutral_citation": "[2015] NZHC 3056",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Practice Note — Police Questioning (s 30(6) of the Evidence Act 2006) [2007] 3 NZLR 297",
+        "case_name": "Practice Note — Police Questioning",
+        "neutral_citation": "[2007] 3 NZLR 297",
+        "court": "other",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied R v Antonio principle that departures from Practice Note are to be deplored and create grave impediment to due process, compelling credibility assessments the Practice Note was designed to obviate",
+    "specific_reasoning": "Court quoted R v Antonio: 'Departures from that practice are to be deplored. When the preferred video procedure cannot feasibly be complied with, there are equally obvious reasons for complying with the final three sentences. Failure to do so places a grave impediment in the way of due process, compelling judges of first instance to make factual findings as to the credibility of police officers and appellate courts to reflect on why, if the truth has been told, such simple precautions were not taken.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Statements made to Detective Constables Fleischanderl and Khanna on 17 September 2014 regarding 'washing' incident",
+        "admissible": false,
+        "reason": "Evidence improperly obtained due to breach of Practice Note; impropriety affected quality, credibility and reliability; limited probative value (whether as lie or truth) outweighed by unfair prejudice and risk of prejudice to proceedings",
+        "quote": "The police evidence of what he is alleged to have said to Detective Constables Fleischanderl and Khanna on 17 September with regards to the 'washing' incident, is excluded at his trial."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Court shifted from s 30 balancing analysis to ss 7 and 8 analysis (relevance, probative value versus unfair prejudice), finding those provisions more logically addressed the quality/reliability issues arising from Practice Note breach. Court found evidence had limited probative value whether advanced as a lie (to create innocent explanation) or as truth (propensity evidence), but high unfair prejudice and risk of creating 'side show' at trial requiring complex lies direction and alternative propensity analysis.",
+    "reasoning_summary": "Court of Appeal found more extensive non-compliance with Practice Note than High Court acknowledged: DC Fleischanderl did not read notes back to defendant, could not produce notebook, did not give defendant opportunity to review/correct/sign; DC Khanna claimed to read notes back but this was first mentioned in evidence, not recorded in notebook or statement, and he could not recall when cross-examined. Non-compliance created defective evidence affecting quality, credibility and reliability. Court found impropriety issues more logically addressed under ss 7-8 than s 30 balancing. Evidence had limited probative value (whether as lie or truth) but high unfair prejudice, placing defendant in bad light and risking trial becoming 'side show' with complex directions. Unfair prejudice outweighed limited probative value."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_2b_balance.effective_credible_justice"
+    ],
+    "reviewer_notes": "Court explicitly shifted analysis from s 30 balancing to ss 7-8 analysis, stating impropriety issues 'are more logically dealt with in a ss 7 and 8 analysis (relevance, and probative value versus unfair prejudice) than they are under a s 30 balancing exercise.' This is unusual and may warrant attention. The s 30 factors recorded reflect both High Court findings (quoted by CA) and CA's own analysis. High Court conducted s 30 balancing hypothetically (having found no impropriety); CA found impropriety but then moved to ss 7-8 framework.",
+    "processed_date": "2026-07-30T14:41:30.131360",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.74,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:41:30.132824",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 278,
+          "end_position": 281,
+          "parsed_value": 2.0,
+          "context": " against District Court (‘DC’) determination that >>>two<<< statements he made to Police when\narrested for br"
+        },
+        {
+          "text": "Eighty-six",
+          "start_position": 4404,
+          "end_position": 4414,
+          "parsed_value": 86.0,
+          "context": "t whilst caregiver to a married couple (P and C).\n>>>Eighty-six<<< of those charges involve allegations of dishonest"
+        },
+        {
+          "text": "three",
+          "start_position": 4616,
+          "end_position": 4621,
+          "parsed_value": 3.0,
+          "context": " not relate to those charges. Mr Jones also\nfaces >>>three<<< charges of sexual offending against the female co"
+        },
+        {
+          "text": "one",
+          "start_position": 4685,
+          "end_position": 4688,
+          "parsed_value": 1.0,
+          "context": "xual offending against the female complainant, C: >>>one<<< of sexual violation by\nunlawful sexual connection"
+        },
+        {
+          "text": "two",
+          "start_position": 4779,
+          "end_position": 4782,
+          "parsed_value": 2.0,
+          "context": "onnection (digital penetration of genitalia); and >>>two<<< of indecent assault. It is to those\ncharges that "
+        },
+        {
+          "text": "two",
+          "start_position": 5126,
+          "end_position": 5129,
+          "parsed_value": 2.0,
+          "context": "lined Mr Jones' challenge to the admissibility of >>>two<<< other statements made to the\npolice approximately"
+        },
+        {
+          "text": "one",
+          "start_position": 5180,
+          "end_position": 5183,
+          "parsed_value": 1.0,
+          "context": "other statements made to the\npolice approximately >>>one<<< week later. Mr Jones now applies for leave to app"
+        },
+        {
+          "text": "three",
+          "start_position": 6065,
+          "end_position": 6070,
+          "parsed_value": 3.0,
+          "context": "terview on the 30th of that month. As regards the >>>three<<< charges of sexual offending,\nthe Crown claims tha"
+        },
+        {
+          "text": "two",
+          "start_position": 6584,
+          "end_position": 6587,
+          "parsed_value": 2.0,
+          "context": "o hold his penis and to rub it whilst he inserted >>>two<<< fingers into her vagina.\nIt is also alleged that "
+        },
+        {
+          "text": "one",
+          "start_position": 6647,
+          "end_position": 6650,
+          "parsed_value": 1.0,
+          "context": "nto her vagina.\nIt is also alleged that he kissed >>>one<<< of her breasts.\n[5]\nOn 10 September 2014 Mr Jones"
+        },
+        {
+          "text": "one",
+          "start_position": 7561,
+          "end_position": 7564,
+          "parsed_value": 1.0,
+          "context": " things” they were doing. He said further that on >>>one<<< occasion the\ncomplainants had called him into the"
+        },
+        {
+          "text": "two",
+          "start_position": 8995,
+          "end_position": 8998,
+          "parsed_value": 2.0,
+          "context": "ransferred to the station, that Mr Jones made the >>>two<<<\nstatements that are at issue here. Moore J record"
+        },
+        {
+          "text": "two",
+          "start_position": 9766,
+          "end_position": 9769,
+          "parsed_value": 2.0,
+          "context": "rs.\n4\nof Detective Constable [Fleischanderl]. The >>>two<<< men were seated in Mr Jones' car.\nApparently due "
+        },
+        {
+          "text": "three",
+          "start_position": 11816,
+          "end_position": 11821,
+          "parsed_value": 3.0,
+          "context": "tion.\nAfter leaving the car at Mr Jones' home the >>>three<<< men carried on to the Manukau\nPolice Station. Det"
+        },
+        {
+          "text": "one",
+          "start_position": 12165,
+          "end_position": 12168,
+          "parsed_value": 1.0,
+          "context": "This [led] the officer to ask Mr Jones if\nhe knew >>>one<<< of his bail conditions was not to access a comput"
+        },
+        {
+          "text": "five",
+          "start_position": 20654,
+          "end_position": 20658,
+          "parsed_value": 5.0,
+          "context": " 185 (2016)\n2016 WL 2957152\n © Thomson Reuters.\n7\n>>>five<<< requirements are stipulated. The first four of th"
+        },
+        {
+          "text": "four",
+          "start_position": 20698,
+          "end_position": 20702,
+          "parsed_value": 4.0,
+          "context": "rs.\n7\nfive requirements are stipulated. The first >>>four<<< of those prevent unfairness in the way police que"
+        },
+        {
+          "text": "three",
+          "start_position": 21950,
+          "end_position": 21955,
+          "parsed_value": 3.0,
+          "context": "ally obvious reasons for complying with the final >>>three<<<\nsentences. Failure to do so places a grave impedi"
+        },
+        {
+          "text": "ten",
+          "start_position": 24921,
+          "end_position": 24924,
+          "parsed_value": 10.0,
+          "context": "hereafter they drove\nin silence for a while. Some >>>ten<<< minutes later, DC Khanna said that “all of a sudd"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

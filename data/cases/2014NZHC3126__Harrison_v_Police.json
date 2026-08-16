@@ -1,0 +1,624 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Harrison v Police",
+    "year": 2014,
+    "citation": "[2014] NZHC 3126",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Whata J",
+    "counsel_prosecution": "K B Bell; Raymond Donnelly & Co, Christchurch",
+    "counsel_defence": "C S Withnall QC; C & F Legal Limited, Nelson"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol causing death (s 61(1)(b) and (3AA) LTA); driving with excess blood alcohol (s 56(2) LTA)",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "High Court allowed appeal against conviction on basis blood specimen was unlawfully obtained; conviction set aside"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood specimen analysis showing 144 milligrams of alcohol per 100 millilitres of blood",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure - blood taken without proper statutory authority",
+        "quote": "the taking of blood without lawful authority is an acute violation of personal integrity, actionable in tort, criminal law and in public law insofar as it infringed the right to be free from unreasonable search and seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The taking of blood without lawful authority is an acute violation of personal integrity, actionable in tort, criminal law and in public law insofar as it infringed the right to be free from unreasonable search and seizure"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Dr Weaver's acceptance that he did not take over from Dr Kuang until between 10.30 pm - 11 pm meant that he was not the medical practitioner in fact 'in immediate charge' of the appellant at the time the blood sample was taken. Dr Weaver was also unsure what his role was at that time and he could not recall how he was located as the doctor to take the blood. Therefore the blood sample was not taken in compliance with s 73(3).",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "the taking of blood without lawful authority is an acute violation of personal integrity, actionable in tort, criminal law and in public law insofar as it infringed the right to be free from unreasonable search and seizure.",
+      "note": "Court emphasized the seriousness of taking blood without proper authority, though also noted that consent mitigated the intrusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "The absence of bad faith, testing error, serious injustice or risk of harm significantly mitigates the seriousness of the non-compliance.",
+      "note": "Court found no bad faith in the non-compliance"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In my view there is no real possibility that the defendant has been prejudiced by the non-compliance. Dr Weaver was clearly aware of the care requirements for the defendant. He had examined him and was satisfied that the taking of the blood specimen would not be prejudicial to his proper care and treatment",
+      "note": "District Court Judge found no doubt about correctness of result; High Court agreed there was no testing error"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not discussed in the s 30 analysis"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Consent to blood taking - mitigated the rights infringement",
+        "direction": "favours_admission",
+        "quote": "in assessing the seriousness of the infringement of Mr Harrison's rights, it is relevant, as I understand it, that he consented to the taking of the blood. While he was obliged to permit the taking of the blood pursuant to s 73(1), this is not a case of non-consensual violation. His right to be secure against unreasonable search was not therefore fully engaged. Conversely, the absence of consent would have heightened the overt need for strict compliance, aggravated the unreasonableness of the non compliant taking and in my view, abrogated the right to be secure against unreasonable search."
+      },
+      {
+        "description": "Degree of non-compliance - whether low or fundamental",
+        "direction": "favours_exclusion",
+        "quote": "I am unable to accept that the non-compliance was low in law or fact. Dr Weaver was not the medical practitioner in immediate charge and he was unable to recall why he was the doctor assigned to take the blood. This meant that a fundamental aspect of s 73 was not complied with at all... where, as here, the central requirement for the taking of blood is not met, the non-compliance cannot be described as low.",
+        "note": "High Court disagreed with District Court's characterization of the non-compliance as 'low'"
+      },
+      {
+        "description": "Whether precondition to statutory power was met - application of O'Callaghan principle",
+        "direction": "favours_exclusion",
+        "quote": "the requirement that the medical practitioner in immediate charge must take the blood is an essential precondition that must be satisfied before embarking on the blood taking process... It is however difficult to reconcile the legislative policy of the LTA as recently expressed by the Supreme Court in Aylwin with the strict application of the principle of legality undertaken in O'Callaghan.",
+        "note": "Court applied O'Callaghan principle that breach of essential precondition cannot be saved by reasonable compliance provision"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court did not reach s 30(2)(b) balancing because it found s 64(2) LTA (reasonable compliance provision) did not apply to save the breach, following O'Callaghan. Court stated: 'I consider therefore that I remain bound to apply the reasoning of the majority in R v O'Callaghan and to maintain comity with High Court authority that has applied it.' The judgment proceeded on statutory interpretation grounds rather than conducting a full s 30 balancing exercise."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v O'Callaghan (No 2) [1985] 1 NZLR 208 (CA)",
+        "case_name": "R v O'Callaghan",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1985
+      },
+      {
+        "verbatim": "Aylwin v Police [2008] NZSC 113, [2009] 2 NZLR 1",
+        "case_name": "Aylwin v Police",
+        "neutral_citation": "[2008] NZSC 113",
+        "court": "NZSC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Aylwin [2008] NZCA 154, (2008) 24 CRNZ 87",
+        "case_name": "R v Aylwin",
+        "neutral_citation": "[2008] NZCA 154",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Birchler v Police [2010] NZSC 109, [2011] 1 NZLR 169",
+        "case_name": "Birchler v Police",
+        "neutral_citation": "[2010] NZSC 109",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Cameron CA46/98, 15 June 1998",
+        "case_name": "R v Cameron",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1998
+      },
+      {
+        "verbatim": "R v Ten Bohmer [2000] 3 NZLR 605 (CA)",
+        "case_name": "R v Ten Bohmer",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "Alexander v Police (1998) 4 HRNZ 632 (CA)",
+        "case_name": "Alexander v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1998
+      },
+      {
+        "verbatim": "Police v Irwin HC Napier AP18/94, 22 September 1994",
+        "case_name": "Police v Irwin",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1994
+      },
+      {
+        "verbatim": "Police v Kotzikas HC Christchurch M409/84, 23 May 1985",
+        "case_name": "Police v Kotzikas",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1985
+      },
+      {
+        "verbatim": "Chadderton v R [2014] NZCA 528",
+        "case_name": "Chadderton v R",
+        "neutral_citation": "[2014] NZCA 528",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Ministry of Transport v Noort [1992] 3 NZLR 260 (CA)",
+        "case_name": "Ministry of Transport v Noort",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      }
+    ],
+    "precedent_application": "Court applied O'Callaghan principle that breach of essential precondition to statutory power cannot be saved by reasonable compliance provision. Court distinguished Supreme Court decisions in Aylwin and Birchler as not directly on point regarding s 73 blood taking requirements. Court maintained comity with High Court authority applying O'Callaghan.",
+    "specific_reasoning": "The Court held that the requirement for the medical practitioner in immediate charge to take blood is an essential precondition that must be satisfied before embarking on the blood taking process, following O'Callaghan. The Court stated: 'By parity of reasoning, the requirement that the medical practitioner in immediate charge must take the blood is an essential precondition that must be satisfied before embarking on the blood taking process.' The Court acknowledged tension with Supreme Court's policy statements in Aylwin but felt bound by O'Callaghan: 'It is however difficult to reconcile the legislative policy of the LTA as recently expressed by the Supreme Court in Aylwin with the strict application of the principle of legality undertaken in O'Callaghan. Nevertheless the Supreme Court decisions of Aylwin and Birchler are not directly on point... I consider therefore that I remain bound to apply the reasoning of the majority in R v O'Callaghan and to maintain comity with High Court authority that has applied it.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood specimen analysis",
+        "admissible": false,
+        "reason": "Blood specimen not taken in compliance with s 73(3) LTA - Dr Weaver was not the medical practitioner in immediate charge. Essential precondition to statutory power not met, cannot be saved by reasonable compliance provision applying O'Callaghan principle.",
+        "quote": "The blood specimen was obtained unlawfully and no blood specimen was taken for the purposes of s 73(3), applying the authority of R v O'Callaghan. On that basis the essential ingredient of a charge under s 56 and/or s 61 was not established. The conviction must therefore be set aside."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a shift change at hospital where Dr Weaver took blood during handover period when Dr Kuang was still technically the medical practitioner in immediate charge. Court noted that had it been able to apply s 64(2) reasonable compliance provision, it would have found reasonable compliance and admitted the evidence. Court also noted that consent to blood taking mitigated the rights infringement. The judgment contains extensive obiter on reasonable compliance and alternative outcome had O'Callaghan not applied. Court also dealt with separate issues regarding identification of driver and causation, finding sufficient evidence on those points.",
+    "reasoning_summary": "The High Court excluded blood evidence because it was not taken by the medical practitioner in immediate charge as required by s 73(3) LTA. Following O'Callaghan, the Court held this was an essential precondition to the statutory power that could not be saved by the reasonable compliance provision in s 64(2). The Court acknowledged tension with Supreme Court policy statements favouring admission in drink-driving cases, but felt bound by Court of Appeal authority. The Court emphasized that taking blood without lawful authority is an acute violation of personal integrity and NZBORA s 21 rights. However, the Court noted that consent mitigated the rights infringement, and stated that had it been able to apply s 64(2), reasonable compliance would have been established given the absence of bad faith, testing error, or prejudice to the defendant. The conviction was set aside as blood alcohol level was an essential ingredient of the charges."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_2b_balance.proportionality_determination"
+    ],
+    "reviewer_notes": "This case is unusual because the Court did not conduct a full s 30 Evidence Act balancing exercise. Instead, it proceeded on the basis that s 64(2) LTA (the reasonable compliance provision) did not apply to save the breach, following O'Callaghan. The Court did discuss factors relevant to reasonable compliance (bad faith, testing error, prejudice) which overlap with s 30(3) factors, but these were discussed in the context of whether s 64(2) could apply, not as part of a s 30(2)(b) proportionality balancing. The judgment contains extensive obiter on what the outcome would have been had s 64(2) applied. The Court was clearly troubled by the tension between O'Callaghan and more recent Supreme Court authority but felt bound by precedent. Note also that this decision was subsequently reversed by the Court of Appeal (as indicated in the KeyCite flag).",
+    "processed_date": "2026-07-30T13:50:48.254905",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.78,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:50:48.255687",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1110,
+          "end_position": 1113,
+          "parsed_value": 1.0,
+          "context": "ATA J\nWhata J\n[1]\nMr Harrison was found guilty on >>>one<<< charge of driving with excess blood alcohol, caus"
+        },
+        {
+          "text": "two",
+          "start_position": 1222,
+          "end_position": 1225,
+          "parsed_value": 2.0,
+          "context": "eath\nof Mr Richard Preston. 1 He was sentenced to >>>two<<< years, four months' imprisonment, disqualified fr"
+        },
+        {
+          "text": "four",
+          "start_position": 1233,
+          "end_position": 1237,
+          "parsed_value": 4.0,
+          "context": "Richard Preston. 1 He was sentenced to two years, >>>four<<< months' imprisonment, disqualified from\nholding o"
+        },
+        {
+          "text": "two",
+          "start_position": 1334,
+          "end_position": 1337,
+          "parsed_value": 2.0,
+          "context": "g or obtaining a driver's licence for a period of >>>two<<< years and ordered to pay reparation in the sum\nof"
+        },
+        {
+          "text": "two",
+          "start_position": 1422,
+          "end_position": 1425,
+          "parsed_value": 2.0,
+          "context": "n in the sum\nof $5,000 to the victims, namely the >>>two<<< daughters of Mr Preston. 2\n\nHarrison v Police, [2"
+        },
+        {
+          "text": "three",
+          "start_position": 1676,
+          "end_position": 1681,
+          "parsed_value": 3.0,
+          "context": "f appeal against\nconviction, there are in essence >>>three<<< key issues, namely:\n(a)\nWas Mr Harrison's blood t"
+        },
+        {
+          "text": "two",
+          "start_position": 2968,
+          "end_position": 2971,
+          "parsed_value": 2.0,
+          "context": " alcohol per 100 millimetres. He was charged\nwith >>>two<<< counts in the alternative:\n(a)\nThat on 23 Decembe"
+        },
+        {
+          "text": "two",
+          "start_position": 6454,
+          "end_position": 6457,
+          "parsed_value": 2.0,
+          "context": "sed and the defendant were at the hotel for about\n>>>two<<< hours 15 minutes or something similar. He spoke t"
+        },
+        {
+          "text": "two",
+          "start_position": 6780,
+          "end_position": 6783,
+          "parsed_value": 2.0,
+          "context": "r told the police that they were at the hotel for >>>two<<< hours, 10 minutes and\nhad not mentioned the furth"
+        },
+        {
+          "text": "one",
+          "start_position": 6904,
+          "end_position": 6907,
+          "parsed_value": 1.0,
+          "context": "ton thought that they were at the hotel for about >>>one<<< and half to two hours and\nthat they left at appro"
+        },
+        {
+          "text": "two",
+          "start_position": 6920,
+          "end_position": 6923,
+          "parsed_value": 2.0,
+          "context": " they were at the hotel for about one and half to >>>two<<< hours and\nthat they left at approximately 6.00 pm"
+        },
+        {
+          "text": "five",
+          "start_position": 7055,
+          "end_position": 7059,
+          "parsed_value": 5.0,
+          "context": "s toilets. She\nsaw them drive out of the car park >>>five<<< minutes later.\nMr Guyton thought that they were a"
+        },
+        {
+          "text": "two",
+          "start_position": 7147,
+          "end_position": 7150,
+          "parsed_value": 2.0,
+          "context": " they were at the hotel for an hour and a half to >>>two<<< hours. He\nrecalls that they drove out of the car "
+        },
+        {
+          "text": "two",
+          "start_position": 7383,
+          "end_position": 7386,
+          "parsed_value": 2.0,
+          "context": "tnesses were certain of the precise time that the >>>two<<< men left\nthe hotel.\n(c)\nDriving Past the Fish and"
+        },
+        {
+          "text": "six",
+          "start_position": 8194,
+          "end_position": 8197,
+          "parsed_value": 6.0,
+          "context": "cene. She estimate that there was a time\nlapse of >>>six<<< to seven minutes, possibly less, from seeing the "
+        },
+        {
+          "text": "seven",
+          "start_position": 8201,
+          "end_position": 8206,
+          "parsed_value": 7.0,
+          "context": "he estimate that there was a time\nlapse of six to >>>seven<<< minutes, possibly less, from seeing the white uti"
+        },
+        {
+          "text": "two",
+          "start_position": 8581,
+          "end_position": 8584,
+          "parsed_value": 2.0,
+          "context": "nce if it can be said with\nany certainty that the >>>two<<< men left the hotel at approximately 6.00 pm, i.e."
+        },
+        {
+          "text": "two",
+          "start_position": 9938,
+          "end_position": 9941,
+          "parsed_value": 2.0,
+          "context": "e namely, in\nsummary: 5\n(a)\nThe witnesses saw the >>>two<<< men leave the hotel and that the defendant was dr"
+        },
+        {
+          "text": "two",
+          "start_position": 10092,
+          "end_position": 10095,
+          "parsed_value": 2.0,
+          "context": "et, headed in the direction of the farm where the\n>>>two<<< men worked and lived and to reach their destinati"
+        },
+        {
+          "text": "two",
+          "start_position": 11726,
+          "end_position": 11729,
+          "parsed_value": 2.0,
+          "context": "senger seat, blowing\nin the wind. Given that only >>>two<<< persons were in the utility it is reasonable to c"
+        },
+        {
+          "text": "two",
+          "start_position": 12433,
+          "end_position": 12436,
+          "parsed_value": 2.0,
+          "context": "was driving the deceased's white utility when\nthe >>>two<<< men left the Waiau township.”\n[12]\nHe then observ"
+        },
+        {
+          "text": "Ten",
+          "start_position": 17043,
+          "end_position": 17046,
+          "parsed_value": 10.0,
+          "context": " was bound by the Court of Appeal decision in R v >>>Ten<<< Bohmer. 7 It was stated in that case:\n“[32]\nWe th"
+        },
+        {
+          "text": "one",
+          "start_position": 19423,
+          "end_position": 19426,
+          "parsed_value": 1.0,
+          "context": "4)\n2014 WL 6879176\n © Thomson Reuters.\n8\nHe noted >>>one<<< person was tragically killed. He referred to Mr P"
+        },
+        {
+          "text": "three",
+          "start_position": 19746,
+          "end_position": 19751,
+          "parsed_value": 3.0,
+          "context": "s he considered that\na starting point sentence of >>>three<<< years was appropriate. 15 He then examined factor"
+        },
+        {
+          "text": "eight",
+          "start_position": 21446,
+          "end_position": 21451,
+          "parsed_value": 8.0,
+          "context": "n the Judge's mind, a reduction of 20 per cent or >>>eight<<< months\nfrom the starting point.\nJurisdiction\n[27]"
+        },
+        {
+          "text": "three",
+          "start_position": 21931,
+          "end_position": 21936,
+          "parsed_value": 3.0,
+          "context": " merits. 18\nIssues\n[28]\nI consider that there are >>>three<<< key issues in this case, namely those referred to"
+        },
+        {
+          "text": "two",
+          "start_position": 36166,
+          "end_position": 36169,
+          "parsed_value": 2.0,
+          "context": "e has been seen as\ninvolving the consideration of >>>two<<< questions, as set out in Soutar v Ministry of\nTra"
+        },
+        {
+          "text": "one",
+          "start_position": 37332,
+          "end_position": 37335,
+          "parsed_value": 1.0,
+          "context": " In any event, in\nterms of this approach, save in >>>one<<< respect, I perceive no error in the Judge's reaso"
+        },
+        {
+          "text": "four",
+          "start_position": 40017,
+          "end_position": 40021,
+          "parsed_value": 4.0,
+          "context": "\n[62]\nMr Withnall submits that the Judge erred in >>>four<<< key respects:\n(a)\nThe Judge could not exclude the"
+        },
+        {
+          "text": "seven",
+          "start_position": 40637,
+          "end_position": 40642,
+          "parsed_value": 7.0,
+          "context": "at it had not been delivered to an analyst within\n>>>seven<<< days of it being taken, as required by s 74(4) of"
+        },
+        {
+          "text": "three",
+          "start_position": 42196,
+          "end_position": 42201,
+          "parsed_value": 3.0,
+          "context": "pears to have inferred\nfrom the evidence that the >>>three<<< witnesses who saw the appellant driving the decea"
+        },
+        {
+          "text": "two",
+          "start_position": 42783,
+          "end_position": 42786,
+          "parsed_value": 2.0,
+          "context": "that there was an up to 30 minute gap between\nthe >>>two<<< sightings. To illustrate, I will briefly summaris"
+        },
+        {
+          "text": "Three",
+          "start_position": 42877,
+          "end_position": 42882,
+          "parsed_value": 3.0,
+          "context": " summarise the evidence on timing of events.\n[67]\n>>>Three<<< witnesses saw Mr Harrison and Mr Preston leave th"
+        },
+        {
+          "text": "two",
+          "start_position": 43168,
+          "end_position": 43171,
+          "parsed_value": 2.0,
+          "context": "arrison were at the hotel for “probably just over >>>two<<< hour,\ntwo hour mark, two hour 15 or something som"
+        },
+        {
+          "text": "two",
+          "start_position": 43178,
+          "end_position": 43181,
+          "parsed_value": 2.0,
+          "context": "re at the hotel for “probably just over two hour,\n>>>two<<< hour mark, two hour 15 or something something sim"
+        },
+        {
+          "text": "two",
+          "start_position": 43193,
+          "end_position": 43196,
+          "parsed_value": 2.0,
+          "context": " for “probably just over two hour,\ntwo hour mark, >>>two<<< hour 15 or something something similar, it's a wh"
+        },
+        {
+          "text": "two",
+          "start_position": 43723,
+          "end_position": 43726,
+          "parsed_value": 2.0,
+          "context": "ey may have been\nin the tavern for “approximately >>>two<<< hours 10 minutes”. Though he also said that he wa"
+        },
+        {
+          "text": "two",
+          "start_position": 44120,
+          "end_position": 44123,
+          "parsed_value": 2.0,
+          "context": "e bar while she was\nthere for “an hour and a half >>>two<<< hours” and that they left “approximately probably"
+        },
+        {
+          "text": "two",
+          "start_position": 44452,
+          "end_position": 44455,
+          "parsed_value": 2.0,
+          "context": "e\ntavern by the back door. He said that “probably >>>two<<< or three minutes after I left and went out throug"
+        },
+        {
+          "text": "three",
+          "start_position": 44459,
+          "end_position": 44464,
+          "parsed_value": 3.0,
+          "context": "n by the back door. He said that “probably two or >>>three<<< minutes after I left and went out through\nthe fro"
+        },
+        {
+          "text": "two",
+          "start_position": 45702,
+          "end_position": 45705,
+          "parsed_value": 2.0,
+          "context": "drive home on Iverachs Road where she would about >>>two<<<\nor three minutes later notice the accident. She s"
+        },
+        {
+          "text": "three",
+          "start_position": 45709,
+          "end_position": 45714,
+          "parsed_value": 3.0,
+          "context": "ome on Iverachs Road where she would about two\nor >>>three<<< minutes later notice the accident. She saw Mr Har"
+        },
+        {
+          "text": "seven",
+          "start_position": 45925,
+          "end_position": 45930,
+          "parsed_value": 7.0,
+          "context": "ion she accepted that she worked\nout it was about >>>seven<<< minutes between her call at the fish and chip sho"
+        },
+        {
+          "text": "one",
+          "start_position": 51536,
+          "end_position": 51539,
+          "parsed_value": 1.0,
+          "context": "efore\nunable to conclude for the purpose of trial >>>one<<< way or another that Mr Harrison in fact has no me"
+        },
+        {
+          "text": "Ten",
+          "start_position": 52085,
+          "end_position": 52088,
+          "parsed_value": 10.0,
+          "context": ".\nAs was made plain by the Court of Appeal in R v >>>Ten<<< Bohmer, 41 there is no requirement for the\nCrown "
+        },
+        {
+          "text": "one",
+          "start_position": 53609,
+          "end_position": 53612,
+          "parsed_value": 1.0,
+          "context": "find that the error, to the extent that\nthere was >>>one<<<, warrants exclusion of the blood specimen evidenc"
+        },
+        {
+          "text": "one",
+          "start_position": 56052,
+          "end_position": 56055,
+          "parsed_value": 1.0,
+          "context": "er to accept guilt, including an\nhonest belief in >>>one<<<'s innocence or, relevantly in this case, the clai"
+        },
+        {
+          "text": "two",
+          "start_position": 57597,
+          "end_position": 57600,
+          "parsed_value": 2.0,
+          "context": "rse. In the result, an end sentence of 27 months (>>>two<<< years, three months) would have been\nappropriate."
+        },
+        {
+          "text": "three",
+          "start_position": 57608,
+          "end_position": 57613,
+          "parsed_value": 3.0,
+          "context": " result, an end sentence of 27 months (two years, >>>three<<< months) would have been\nappropriate.\nResult\n[92]\n"
+        },
+        {
+          "text": "Ten",
+          "start_position": 58193,
+          "end_position": 58196,
+          "parsed_value": 10.0,
+          "context": "014)\n2014 WL 6879176\n © Thomson Reuters.\n20\n7\nR v >>>Ten<<< Bohmer [2000] 3 NZLR 605 (CA).\n8\nSubstantive Deci"
+        },
+        {
+          "text": "Ten",
+          "start_position": 63781,
+          "end_position": 63784,
+          "parsed_value": 10.0,
+          "context": "cident because he had short hair at trial.\n41\nR v >>>Ten<<< Bohmer, above n 7.\n42\nR v O'Callaghan, above n 24"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

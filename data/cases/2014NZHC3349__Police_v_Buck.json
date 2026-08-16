@@ -1,0 +1,317 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Buck",
+    "year": 2014,
+    "citation": "[2014] NZHC 3349",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Clifford J",
+    "counsel_prosecution": "I R Murray and A R van Echten; Crown Solicitor, Wellington",
+    "counsel_defence": "K Jefferies; Jefferies Law, Wellington"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal by way of case stated from District Court decision dismissing charge; High Court allowed appeal and remitted matter to District Court for further consideration"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood test results showing 245 milligrams of alcohol per 100 millilitres of blood",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay and to be informed of that right",
+        "quote": "the respondent, Darin Buck, due to his intoxication, had not made an informed voluntary waiver of his right to speak to a lawyer prior to the carrying out of the blood test"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "District Court Judge found breach; High Court found no breach on appeal"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Therefore, in my view the Judge was wrong to dismiss the charge against Mr Buck.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "High Court found no breach occurred, so s 30 analysis not required"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "High Court found no breach occurred"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "High Court found no impropriety occurred, so s 30 balancing exercise was not required. Court noted District Court Judge erred in not undertaking s 30 analysis after finding breach, but this was not reached on appeal as no breach was found."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Police v Kohler [1993] 3 NZLR 129 (CA)",
+        "case_name": "Police v Kohler",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Miranda v Arizona 384 US 436 (1966)",
+        "case_name": "Miranda v Arizona",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1966
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528 (CA)",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Aylwin v Police [2008] NZSC 113, [2009] 2 NZLR 1",
+        "case_name": "Aylwin v Police",
+        "neutral_citation": "[2008] NZSC 113",
+        "court": "NZSC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Mohl SKQB, 9 January 1985",
+        "case_name": "R v Mohl",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1985
+      },
+      {
+        "verbatim": "R v Mohl [1987] 4 WWR 31 (SKCA)",
+        "case_name": "R v Mohl",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1987
+      },
+      {
+        "verbatim": "R v Mohl [1989] 1 SCR 1389",
+        "case_name": "R v Mohl",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1989
+      },
+      {
+        "verbatim": "Litten v Police (1996) 13 CRNZ 604 (HC)",
+        "case_name": "Litten v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1996
+      },
+      {
+        "verbatim": "Rae v Police [2003] 3 NZLR 452 (CA)",
+        "case_name": "Rae v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "Police v Buck [2014] NZHC 2102",
+        "case_name": "Police v Buck",
+        "neutral_citation": "[2014] NZHC 2102",
+        "court": "NZHC",
+        "year": 2014
+      }
+    ],
+    "precedent_application": "Court applied R v Mallinson principle that police entitled to take statements at face value. Distinguished District Court's reliance on Kohler/Miranda regarding voluntary, knowing and intelligent waiver. Applied Canadian Supreme Court decision in R v Mohl regarding self-induced intoxication not providing remedy. Applied Rae v Police regarding continuing right to counsel and facilitation duties.",
+    "specific_reasoning": "Court held that police were entitled to take Buck's statement 'let's get on with it' at face value, particularly as he had already consulted a lawyer and exercised his rights. Court rejected proposition that intoxication alone vitiated waiver, citing Canadian authority that self-induced intoxication should not provide remedy. Court found Buck had demonstrated understanding of rights by previously choosing and consulting lawyer, so no rational basis to question his subsequent waiver."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood test results",
+        "admissible": true,
+        "reason": "No breach of s 23(1)(b) NZBORA found; defendant had previously consulted lawyer and demonstrated understanding of rights; police entitled to take statement 'let's get on with it' at face value",
+        "quote": "Therefore, in my view the Judge was wrong to dismiss the charge against Mr Buck."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved intoxicated defendant with blood alcohol three times legal limit. District Court Judge found defendant too intoxicated to make intelligent waiver without expert evidence. High Court found defendant had already exercised right to counsel before second advisement, demonstrating understanding. Case raises issue of whether self-induced intoxication can vitiate waiver of rights in drink-driving context.",
+    "reasoning_summary": "High Court allowed prosecution appeal, finding District Court Judge erred in concluding defendant's intoxication prevented valid waiver of right to counsel. Court held: (1) Judge reached conclusion about effect of intoxication without expert evidence; (2) facts showed defendant had already consulted lawyer, demonstrating understanding; (3) police entitled to take defendant's statement at face value in circumstances; (4) Judge also erred in not conducting s 30 balancing exercise after finding breach. Matter remitted to District Court for further consideration rather than entering conviction directly."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "High Court found no impropriety occurred, so s 30 analysis was not required or conducted. Court noted District Court Judge erred in not undertaking s 30 analysis after finding breach, but this became moot on appeal. All s 30(3) factors marked as not engaged because High Court found no breach. Matter remitted to District Court, so ultimate disposition on conviction/sentence not determined by this judgment.",
+    "processed_date": "2026-07-30T13:52:19.497874",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.56,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:52:19.498762",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 3731,
+          "end_position": 3735,
+          "parsed_value": 4.0,
+          "context": "f having drunk alcohol and admitted to having had >>>four<<<\nor five bottles of beer.\n4.\nAt 9.04 pm Senior Con"
+        },
+        {
+          "text": "five",
+          "start_position": 3739,
+          "end_position": 3743,
+          "parsed_value": 5.0,
+          "context": " drunk alcohol and admitted to having had four\nor >>>five<<< bottles of beer.\n4.\nAt 9.04 pm Senior Constable D"
+        },
+        {
+          "text": "three",
+          "start_position": 5676,
+          "end_position": 5681,
+          "parsed_value": 3.0,
+          "context": " a lawyer.\n21.\nThe defendant attempted to contact >>>three<<< lawyers but none were available.\n22.\nThe defendan"
+        },
+        {
+          "text": "three",
+          "start_position": 7004,
+          "end_position": 7009,
+          "parsed_value": 3.0,
+          "context": "gly,\nand intelligently’ and in my view a man with >>>three<<< times the blood alcohol level for\nlegal driving i"
+        },
+        {
+          "text": "two",
+          "start_position": 7934,
+          "end_position": 7937,
+          "parsed_value": 2.0,
+          "context": "sults of Mr Buck's blood test, the Judge had made >>>two<<< errors of law.\n[11]\nFirst, and in terms of R v Ma"
+        },
+        {
+          "text": "one",
+          "start_position": 9970,
+          "end_position": 9973,
+          "parsed_value": 1.0,
+          "context": "on Mr Buck's statement\n“let's get on with it” was >>>one<<< made in good faith and was a minor and technical "
+        },
+        {
+          "text": "one",
+          "start_position": 10553,
+          "end_position": 10556,
+          "parsed_value": 1.0,
+          "context": "t Mr Buck's waiver could\nnot be regarded as being >>>one<<< which was “informed and voluntary” or, in the wor"
+        },
+        {
+          "text": "one",
+          "start_position": 10674,
+          "end_position": 10677,
+          "parsed_value": 1.0,
+          "context": "Arizona adopted by the Court of Appeal in Kohler, >>>one<<< which was made “voluntarily, knowingly, and\nintel"
+        },
+        {
+          "text": "three",
+          "start_position": 11322,
+          "end_position": 11327,
+          "parsed_value": 3.0,
+          "context": "found that Mr Buck, who had a blood alcohol level >>>three<<< times the legal\nlimit for driving, was not capabl"
+        },
+        {
+          "text": "three",
+          "start_position": 12351,
+          "end_position": 12356,
+          "parsed_value": 3.0,
+          "context": "r all, if as the Judge concluded\na person who has >>>three<<< times the blood alcohol level for legal driving i"
+        },
+        {
+          "text": "three",
+          "start_position": 16240,
+          "end_position": 16245,
+          "parsed_value": 3.0,
+          "context": " Judge simply stated that “in my view” a man\nwith >>>three<<< times the blood alcohol level for driving is not "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Farrell",
+    "year": 2017,
+    "citation": "[2017] NZDC 25561",
+    "court": "NZDC",
+    "court_location": "Timaru",
+    "judge_name": "Judge J E Maze",
+    "counsel_prosecution": "A Williams",
+    "counsel_defence": "T Jackson"
+  },
+  "charges_context": {
+    "nature_of_charges": "Intentional damage of a sign belonging to the Waimate District Council",
+    "offence_categories": [
+      "property"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility ruling on surveillance camera footage"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Surveillance camera footage from a motion-activated camera mounted on a tree",
+    "evidence_categories": [
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Court found no breach of NZBORA as surveillance was on public land with no reasonable expectation of privacy",
+        "quote": "Because the surveillance camera was on public land, capturing what could be seen with the naked eye, and operating only over public land, it does not constitute a search for the purposes of the New Zealand Bill or Rights Act (NZBORA)."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "No NZBORA breach; no reasonable expectation of privacy in public space"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "The footage obtained from the camera mounted on a tree on public land and filming events occurring on public land was not obtained improperly or unfairly",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no rights were breached"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety occurred"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety, so balancing exercise under s 30 was not required. However, court provided obiter analysis at paragraph [11] indicating that even if impropriety had been found, the balancing would favour admission."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2012] 2NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2012
+      }
+    ],
+    "precedent_application": "Court applied Hamed principles regarding implied licence to enter property, reasonable expectations of privacy in public places, and the meaning of trespass surveillance",
+    "specific_reasoning": "Court relied on Hamed at paragraph [156]-[158] for implied licence analysis, and paragraph [167] for the principle that surveillance on public land capturing what could be seen with the naked eye does not constitute a search under NZBORA"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "surveillance_video",
+        "admissible": true,
+        "reason": "Footage obtained from camera on public land filming public space was not improperly or unfairly obtained; no breach of NZBORA or Search and Surveillance Act",
+        "quote": "The footage obtained from the camera mounted on a tree on public land and filming events occurring on public land was not obtained improperly or unfairly; and it is admissible evidence (as it is capable of being seen as relevant and probative) in the hearing of the charge of intentional damage."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved complex factual questions about whether camera was on public or private land, whether police officer's off-duty involvement constituted enforcement action, and whether brief potential trespass while installing camera on public land would constitute 'trespass surveillance' under s 45 Search and Surveillance Act. Court found camera was on public land, filming public space, and therefore no impropriety occurred. Court also provided obiter analysis that even if there had been minor trespass, it would not affect admissibility as it did not impact defendant's rights and occurred in public space.",
+    "reasoning_summary": "Judge found: (1) No trespass established on the evidence; (2) Camera was on public land filming public space; (3) Off-duty police officer was not acting as enforcement officer; (4) No breach of s 45 Search and Surveillance Act as this was not trespass surveillance; (5) No breach of NZBORA as no reasonable expectation of privacy in public space; (6) Therefore evidence not improperly obtained and s 30 balancing not required; (7) Obiter: even if minor trespass had occurred, balancing would favour admission given minimal intrusion and defendant's low need for redress."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a straightforward case where the court found no impropriety, so most s 30(3) factors were not engaged. The court's obiter comments at paragraph [11] about what would happen if impropriety had been found were not coded as engaged factors, as they were explicitly hypothetical. The case citation for Hamed does not include a neutral citation in the judgment text.",
+    "processed_date": "2026-07-30T15:22:58.209544",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.5,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[0].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:22:58.210134",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 820,
+          "end_position": 823,
+          "parsed_value": 1.0,
+          "context": "R S 78]\nJudge J E Maze\n[1]\n[Nathan Farrell] faces >>>one<<< charge of intentional damage of a sign belonging "
+        },
+        {
+          "text": "seven",
+          "start_position": 5820,
+          "end_position": 5825,
+          "parsed_value": 7.0,
+          "context": "ating to an offence punishable by\nimprisonment of >>>seven<<< years or more, or certain specified offences unde"
+        },
+        {
+          "text": "three",
+          "start_position": 6001,
+          "end_position": 6006,
+          "parsed_value": 3.0,
+          "context": "harge of intentional damage carrying a maximum of >>>three<<< months'\nimprisonment.\n(c)\n“Trespass surveillance”"
+        },
+        {
+          "text": "two",
+          "start_position": 12870,
+          "end_position": 12873,
+          "parsed_value": 2.0,
+          "context": " in theory have trespassed in either (or both) of >>>two<<<\nways: by trespassing on private land in order to "
+        },
+        {
+          "text": "two",
+          "start_position": 13623,
+          "end_position": 13626,
+          "parsed_value": 2.0,
+          "context": " correct in that\ninterpretation, then even if the >>>two<<< men had committed a trespass in the course of set"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

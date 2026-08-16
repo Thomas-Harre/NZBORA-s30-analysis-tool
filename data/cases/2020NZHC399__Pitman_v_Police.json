@@ -1,0 +1,375 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Pitman v Police",
+    "year": 2020,
+    "citation": "[2020] NZHC 399",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Osborne J",
+    "counsel_prosecution": "A Harvey for the Respondent; Crown Solicitor, Christchurch",
+    "counsel_defence": "M Cole for Appellant W J Pitman; J Bibby and N Pointer for Appellant J M Murray; Public Defence Service, Christchurch"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession offences and receiving",
+    "offence_categories": [
+      "firearms",
+      "drugs",
+      "property"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court decision admitting evidence; High Court affirmed admission but on different grounds (s 30 balancing rather than lawful search)"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical items found during warrantless search: stolen trailer, loaded shotgun, ammunition, cannabis, home-made taser, cannabis bong, methamphetamine pipe",
+    "evidence_categories": [
+      "drugs_physical",
+      "firearms",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - warrantless search of home without reasonable grounds to believe wanted person was present",
+        "quote": "The search was an infringement of s 21 New Zealand Bill of Rights Act 1990, which protects against unreasonable search and seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Serious breach of right to privacy in the home"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I conclude that the Judge erred in finding the test under s 7 of the Act was met. The evidence from the search was therefore improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "There is a significant expectation of privacy in a home. As the occupiers of that home, the appellants were entitled to their privacy. By entering that home without reasonable belief that Mr Wanihi would be found there, the police therefore committed a serious breach of the appellants' right to privacy.",
+      "note": "Court emphasized the importance of privacy in the home and characterized the breach as serious"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "In Hamed v R, Blanchard J found that the police 'took the risk that [their conduct] might be found to be unlawful'. In this case, the evidence the police had linking Mr Wanihi to the address was not strong. But at the same time there was no evidence that their actions were undertaken in bad faith. There was on the evidence no deliberate risk-taking.",
+      "note": "Court found no bad faith and no deliberate risk-taking, distinguishing from Hamed"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence here appears to be essential to the prosecution case. This is a factor in favour of its admission.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Judge Callaghan found the offences to be serious because they carry penalties between three months and seven years' imprisonment. He noted that the firearms matters are of particular concern to the courts. They carry penalties of up to four years' imprisonment. The offences the appellants were charged with as a result of the search are relatively serious... it was nevertheless appropriate that Judge Callaghan weighed the seriousness of the offences as a factor in favour of admitting the evidence.",
+      "note": "Court acknowledged Tipping J's observation in Hamed that this factor cuts both ways, but still weighed it in favour of admission"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was at least one significant investigatory technique available in that the police could have applied for a search warrant.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "There are no alternative remedies to the Court beyond ruling the evidence inadmissible.",
+      "note": "Court found no alternative remedies available"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There was some pressure of time given that Mr Wanihi was believed to be armed and dangerous.",
+      "note": "Considered together with urgency factor; Mr Wanihi was considered armed and dangerous"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Yet, the warrant for his arrest had been issued eight months prior to the search. His sale at the address had occurred more than a month prior to the search. The information regarding his partner came to light five days beforehand. In these circumstances the evidence is somewhat contradictory in relation to the degree of urgency confronting the police — the police approach appears to reflect the view that expedition rather than urgency was called for.",
+      "note": "Court found the urgency claim undermined by the timeline of events"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted balancing exercise but did not expressly invoke the language of s 30(2)(b) regarding weight to impropriety or effective and credible justice"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Criminal Procedure Act 2011, s 215, s 215(2)(a), s 216",
+        "case_name": "Criminal Procedure Act 2011",
+        "neutral_citation": null,
+        "court": "other",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Leonard [2007] NZCA 452, (2007) 23 CRNZ 624",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73, [2018] 2 NZLR 1",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, [2010] 3 NZLR 734",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Sanders [1994] 3 NZLR 450",
+        "case_name": "R v Sanders",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350 (CA)",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Hoete v R [2013] NZCA 432, (2013) 26 CRNZ 429",
+        "case_name": "Hoete v R",
+        "neutral_citation": "[2013] NZCA 432",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "Devich v R [2014] NZCA 386, (2014) 27 CRNZ 154",
+        "case_name": "Devich v R",
+        "neutral_citation": "[2014] NZCA 386",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Yeh [2007] NZCA 580",
+        "case_name": "R v Yeh",
+        "neutral_citation": "[2007] NZCA 580",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Harvey v Police [2017] NZHC 2283",
+        "case_name": "Harvey v Police",
+        "neutral_citation": "[2017] NZHC 2283",
+        "court": "NZHC",
+        "year": 2017
+      }
+    ],
+    "precedent_application": "Court applied Devich v R for the test of 'reasonable grounds to believe', requiring objective assessment based on whether a reasonable person with enforcement officer experience could reach the same conclusion. Applied Hamed v R for the proposition that seriousness of offence cuts both ways in the s 30 balancing exercise.",
+    "specific_reasoning": "Court found that even cumulatively, the factors relied on by police (partner seen in area, 30 unsuccessful searches, gang associations, sale of vehicle from address 6 weeks prior) could not elevate suspicion to the level of reasonable belief required under s 7 Search and Surveillance Act. Distinguished between 'suspicion' requiring medium likelihood and 'belief' requiring high or substantial likelihood."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All physical items found during search (stolen trailer, firearms, ammunition, drugs, paraphernalia)",
+        "admissible": true,
+        "reason": "Although improperly obtained, s 30 balancing favoured admission: evidence essential to prosecution, serious offences, no bad faith or deliberate risk-taking, no alternative remedies, danger posed by wanted person",
+        "quote": "On the balancing exercise that Judge Callaghan was required to undertake, I find that the evidence was properly admitted under s 30 Evidence Act."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved warrantless search for third party (wanted person) that yielded evidence against occupiers. Court found District Court Judge had misunderstood timing evidence regarding when wanted person had sold vehicle from address (6 weeks prior, not 1 week prior as Judge found). High Court reversed finding that search was lawful but affirmed admission of evidence under s 30.",
+    "reasoning_summary": "High Court found police lacked reasonable grounds to believe wanted person was at address, making search unlawful and evidence improperly obtained. However, on s 30 balancing: serious breach of privacy in home and availability of search warrant favoured exclusion, but essential nature of evidence, seriousness of firearms and drug offences, absence of bad faith, and danger posed by wanted person favoured admission. Court found issue 'finely balanced' but ultimately admitted evidence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_2b_balance.weight_given_to_impropriety",
+      "s30_2b_balance.effective_credible_justice"
+    ],
+    "reviewer_notes": "Court did not expressly invoke the s 30(2)(b) language about 'weight to impropriety' or 'effective and credible system of justice' but clearly conducted the balancing exercise. The 'finely balanced' comment suggests closer call than District Court found. Urgency factor coded as neutral because court found evidence 'contradictory' and characterized police approach as 'expedition rather than urgency'.",
+    "processed_date": "2026-07-30T16:51:57.399485",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.96,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[5].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:51:57.400260",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2661,
+          "end_position": 2664,
+          "parsed_value": 1.0,
+          "context": " charged with a number of possession\noffences and >>>one<<< charge of receiving. Those charges arose as the r"
+        },
+        {
+          "text": "two",
+          "start_position": 4320,
+          "end_position": 4323,
+          "parsed_value": 2.0,
+          "context": "d Neighbourhood\nCrips. The Constable had arrested >>>two<<< people at that address in the past. The Constable"
+        },
+        {
+          "text": "two",
+          "start_position": 5044,
+          "end_position": 5047,
+          "parsed_value": 2.0,
+          "context": " (2020)\n2020 WL 1621163\n © Thomson Reuters.\n3\n(c)\n>>>two<<< rounds of shotgun ammunition;\n(d)\n0.95 g of dried"
+        },
+        {
+          "text": "five",
+          "start_position": 6125,
+          "end_position": 6129,
+          "parsed_value": 5.0,
+          "context": "urch.\n(b)\nThe partner had not been seen for about >>>five<<< days.\n(c)\nMr Wanihi had an association with the a"
+        },
+        {
+          "text": "one",
+          "start_position": 8623,
+          "end_position": 8626,
+          "parsed_value": 1.0,
+          "context": "he admissibility of evidence that is important to >>>one<<<\nof the parties;\n(b)\nwhether the proposed grounds "
+        },
+        {
+          "text": "five",
+          "start_position": 9591,
+          "end_position": 9595,
+          "parsed_value": 5.0,
+          "context": "ith Mr Wanihi at that time. It was then a further >>>five<<<\ndays before police went to Saffron Street.\n[19]\nM"
+        },
+        {
+          "text": "five",
+          "start_position": 15146,
+          "end_position": 15150,
+          "parsed_value": 5.0,
+          "context": "excluded under s 30\nof the Evidence Act 2006, for >>>five<<< reasons:\n(a)\nthe impropriety in this case is towa"
+        },
+        {
+          "text": "one",
+          "start_position": 19984,
+          "end_position": 19987,
+          "parsed_value": 1.0,
+          "context": "n the week prior to 15\nJanuary”.\n[43]\nThis became >>>one<<< of the Judge's five specifically identified piece"
+        },
+        {
+          "text": "five",
+          "start_position": 20003,
+          "end_position": 20007,
+          "parsed_value": 5.0,
+          "context": " 15\nJanuary”.\n[43]\nThis became one of the Judge's >>>five<<< specifically identified pieces of evidence for fi"
+        },
+        {
+          "text": "six",
+          "start_position": 21249,
+          "end_position": 21252,
+          "parsed_value": 6.0,
+          "context": " at a very early point in December,\napproximately >>>six<<< weeks before the search.\n[49]\nIn the light of tha"
+        },
+        {
+          "text": "six",
+          "start_position": 23575,
+          "end_position": 23578,
+          "parsed_value": 6.0,
+          "context": " evidence linking Mr Wanihi to the address in the >>>six<<< weeks after the event. The\ndistinction between su"
+        },
+        {
+          "text": "three",
+          "start_position": 25475,
+          "end_position": 25480,
+          "parsed_value": 3.0,
+          "context": "o be serious because they carry penalties between >>>three<<< months and\nseven years' imprisonment. He noted th"
+        },
+        {
+          "text": "seven",
+          "start_position": 25492,
+          "end_position": 25497,
+          "parsed_value": 7.0,
+          "context": "use they carry penalties between three months and\n>>>seven<<< years' imprisonment. He noted that the firearms m"
+        },
+        {
+          "text": "four",
+          "start_position": 25625,
+          "end_position": 25629,
+          "parsed_value": 4.0,
+          "context": "cern to the courts.\nThey carry penalties of up to >>>four<<< years' imprisonment. The offences the appellants "
+        },
+        {
+          "text": "one",
+          "start_position": 27304,
+          "end_position": 27307,
+          "parsed_value": 1.0,
+          "context": "o deliberate risk-taking.\n[61]\nThere was at least >>>one<<< significant investigatory technique available in "
+        },
+        {
+          "text": "eight",
+          "start_position": 27572,
+          "end_position": 27577,
+          "parsed_value": 8.0,
+          "context": ". Yet, the warrant for his arrest had been issued >>>eight<<< months\nprior to the search. His sale at the addre"
+        },
+        {
+          "text": "five",
+          "start_position": 27734,
+          "end_position": 27738,
+          "parsed_value": 5.0,
+          "context": "e information regarding his partner came to light >>>five<<< days beforehand. In these circumstances the\nevide"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

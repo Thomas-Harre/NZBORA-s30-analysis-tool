@@ -1,0 +1,278 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Robertson v R",
+    "year": 2020,
+    "citation": "[2020] NZCA 658",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Gendall J (Kos P, Thomas J, Gendall J)",
+    "counsel_prosecution": "R M A McCoubrey; Meredith Connell, Auckland",
+    "counsel_defence": "L Freyer and C A Oxnam; Public Defence Service, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Four charges of sexual violation by unlawful sexual connection and one charge of indecent assault",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal against District Court pre-trial ruling admitting statement; Court of Appeal reversed and excluded the evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Statement recorded in police officer's notebook containing partial admissions to consensual sexual conduct",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "no"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(4)",
+        "description": "Right to silence",
+        "quote": "The right breached in this case is Mr Robertson's right to silence. This is a fundamental right enshrined in both the NZBORA and the Practice Note."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The rights to silence and to counsel are amongst the most important rights accorded to citizens."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "The proper procedures in rr 2 and 5 have been breached. The evidence of the defendant has therefore been improperly obtained pursuant to s 30(2)(a) of the [Evidence] Act.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The right breached in this case is Mr Robertson's right to silence. This is a fundamental right enshrined in both the NZBORA and the Practice Note. ... The rights to silence and to counsel are amongst the most important rights accorded to citizens.",
+      "note": "Court emphasized that exclusion is more likely where breach involves NZBORA rights"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_exclusion",
+      "quote": "As to the nature of the impropriety here, in our view it was serious. Whether or not the errors on the part of Detective Constable Wardlaw may have been deliberate does not require a finding from us. ... we are satisfied the officer, perhaps unwittingly, may have engineered a situation where Mr Robertson considered he was not giving a statement able to be used in evidence.",
+      "note": "Court found impropriety serious regardless of whether deliberate; characterized as potentially unwitting but still serious due to cumulative breaches"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "As to the quality of that evidence, we find that as a result of the breaches of the Practice Note rules, it is marginal at best. The failure by Detective Constable Wardlaw to record all evidence verbatim or to afford Mr Robertson an opportunity to correct any errors and sign the written record must draw into question the reliability of the bullet point notes made. And, although we accept here this evidence is relevant to the Crown case, it is not pivotal. Accordingly, this tends to favour exclusion.",
+      "note": "Quality marginal due to lack of verbatim recording and opportunity to review; not pivotal to Crown case"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Next, in considering the seriousness of the offences with which Mr Robertson is charged, we accept the charges of sexual violation in particular are serious and this might be seen as favouring admission.",
+      "note": "Court acknowledged seriousness favours admission but emphasized it cannot overtake all other considerations and does not justify admission where grave breach of important right occurs"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In terms of alternative investigatory techniques which could have been used here, the alternative for this experienced police officer was simply to re-caution Mr Robertson in accordance with r 2 to undertake an interview with Mr Robertson that complied with r 5. Their interactions took place in a police station equipped with the necessary resources and, it seems, under little time pressure. In these circumstances the rules were not difficult or onerous to follow. This should have occurred.",
+      "note": "Proper procedures were readily available and not difficult to follow"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "We agree with Judge Dawson that there are no available alternative remedies to exclusion of the evidence that can adequately provide redress to Mr Robertson.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Similarly, no issues of physical danger at the time arose here",
+      "note": "No physical danger present, so this factor does not support admission"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "nor was there any urgency in obtaining the improperly obtained evidence.",
+      "note": "No urgency present, so this factor does not support admission"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Cumulative effect of multiple breaches of Practice Note rules",
+        "direction": "favours_exclusion",
+        "quote": "The cumulative effect of the breaches we outline above is significant. As we see it, these breaches affect the outcome of the balancing exercise such that exclusion here is a proportionate response to the impropriety."
+      },
+      {
+        "description": "Officer's gratuitous and unnecessary decision to put allegations to defendant",
+        "direction": "favours_exclusion",
+        "quote": "First, it was a gratuitous and unnecessary step and ran the risk that a unilateral communication would become bilateral despite Mr Robertson's expressed wish not to make a statement and despite his significant medical condition. ... Given it was gratuitous and should not have happened at all, there is even less reason to admit the evidence here."
+      },
+      {
+        "description": "Systemic integrity considerations",
+        "direction": "favours_exclusion",
+        "quote": "the assessment [under s 30(3)(d)] requires a long-term perspective of the administration of justice, in which trials generally should be conducted on their merits but systemic integrity is paramount"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant cumulative effect of serious breaches",
+      "quote": "The cumulative effect of the breaches we outline above is significant. As we see it, these breaches affect the outcome of the balancing exercise such that exclusion here is a proportionate response to the impropriety."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "the assessment [under s 30(3)(d)] requires a long-term perspective of the administration of justice, in which trials generally should be conducted on their merits but systemic integrity is paramount; that being so, seriousness cannot take primacy over other considerations",
+      "note": "Court emphasized systemic integrity as paramount consideration"
+    },
+    "note": "Court concluded that considerations favouring exclusion plainly outweighed factors favouring admission"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Peters v R [2020] NZCA 120",
+        "case_name": "Peters v R",
+        "neutral_citation": "[2020] NZCA 120",
+        "court": "NZCA",
+        "year": 2020
+      },
+      {
+        "verbatim": "Lyttle v R [2017] NZCA 245",
+        "case_name": "Lyttle v R",
+        "neutral_citation": "[2017] NZCA 245",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312, [2017] 2 NZLR 433",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      }
+    ],
+    "precedent_application": "Court applied Chetty on objectives of Practice Note rule 5; Peters on importance of Practice Note rules; Lyttle and Hamed on importance of right to silence and counsel; Underwood on seriousness of offence not taking primacy over other considerations",
+    "specific_reasoning": "Court relied on Chetty to explain that rule 5 seeks to prevent dispute about whether admissions were made and the circumstances, and has prophylactic function. Applied Peters to reinforce importance of Practice Note rules and opportunity to review and add information. Used Lyttle/Hamed to establish that exclusion more likely where NZBORA rights breached. Applied Underwood to hold that seriousness cannot overtake all other considerations and systemic integrity is paramount."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Statement recorded in Detective Constable Wardlaw's notebook",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety under s 30 balancing exercise due to cumulative serious breaches of Practice Note rules, breach of fundamental right to silence, marginal quality of evidence, and availability of proper investigatory techniques",
+        "quote": "Exclusion of the evidence is, therefore, a proportionate response to the impropriety. The evidence of Mr Robertson's statement recorded in Detective Constable Wardlaw's notebook must be excluded pursuant to s 30(4) of the Evidence Act."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Multiple cumulative breaches of Chief Justice's Practice Note rules 2 and 5; officer's gratuitous decision to put allegations despite defendant's expressed wish not to make statement; failure to video record despite facilities being available; selective bullet-point recording rather than verbatim; failure to offer opportunity to review and sign; defendant's medical condition (diabetes requiring insulin) at time of interaction",
+    "reasoning_summary": "Court of Appeal reversed District Court and excluded statement. Found evidence improperly obtained through unfair breaches of Practice Note rules requiring caution, video/audio recording, and opportunity to review. Held cumulative breaches were serious despite possibly being unwitting. Right to silence is fundamental NZBORA right warranting strong protection. Quality of evidence marginal due to selective recording and lack of opportunity to review. While offences serious, this cannot override systemic integrity concerns. Proper procedures were readily available and should have been followed. No alternative remedies, urgency, or physical danger present. Exclusion proportionate response to impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very clear and detailed judgment with explicit engagement of s 30 factors. Court systematically addressed each factor and provided clear reasoning. Only minor uncertainty relates to whether District Court judge's reference to 'no bad faith' should be coded as engagement of factor (b) at District Court level, but this extraction focuses on Court of Appeal reasoning which supersedes.",
+    "processed_date": "2026-07-30T16:36:32.809257",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:36:32.809773",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 1441,
+          "end_position": 1445,
+          "parsed_value": 4.0,
+          "context": " faces trial in the District Court at Auckland on >>>four<<< charges of sexual violation by unlawful\nsexual co"
+        },
+        {
+          "text": "one",
+          "start_position": 1508,
+          "end_position": 1511,
+          "parsed_value": 1.0,
+          "context": "exual violation by unlawful\nsexual connection and >>>one<<< charge of indecent assault.\n\nRobertson v R, [2020"
+        },
+        {
+          "text": "two",
+          "start_position": 11582,
+          "end_position": 11585,
+          "parsed_value": 2.0,
+          "context": "second time at around 11.30 am that morning. Over >>>two<<< hours had elapsed since Mr Robertson\nwas given hi"
+        },
+        {
+          "text": "two",
+          "start_position": 13487,
+          "end_position": 13490,
+          "parsed_value": 2.0,
+          "context": "ral objectives. It seeks to prevent dispute about >>>two<<< matters — whether a\nsuspect did in fact make admi"
+        },
+        {
+          "text": "one",
+          "start_position": 14952,
+          "end_position": 14955,
+          "parsed_value": 1.0,
+          "context": "his is obvious\nwhere, as here, the record of just >>>one<<< part of a conversation may be misleading and requ"
+        },
+        {
+          "text": "one",
+          "start_position": 15672,
+          "end_position": 15675,
+          "parsed_value": 1.0,
+          "context": "with Mr Robertson is only a partial and selective >>>one<<<. It represents what the officer thought\nwas relev"
+        },
+        {
+          "text": "one",
+          "start_position": 16924,
+          "end_position": 16927,
+          "parsed_value": 1.0,
+          "context": " case was right to consider this breach a serious >>>one<<<, his suggestion that\nit was mitigated by the exte"
+        },
+        {
+          "text": "one",
+          "start_position": 18819,
+          "end_position": 18822,
+          "parsed_value": 1.0,
+          "context": "rules are designed to prevent. The aim is plainly >>>one<<< to protect detained persons\nin situations of seri"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

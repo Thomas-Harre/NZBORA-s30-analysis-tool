@@ -1,0 +1,315 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Hoete v R",
+    "year": 2013,
+    "citation": "[2013] NZCA 432",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "White J, Venning J, Courtney J",
+    "counsel_prosecution": "M D Downs and D M Robinson; Crown Solicitor, Auckland",
+    "counsel_defence": "M L Wotherspoon for Appellant Hoete; I D Tucker for Appellant Mackenzie; S Tait and J M Hudson for Appellant Bladon"
+  },
+  "charges_context": {
+    "nature_of_charges": "Manufacturing methamphetamine and various possession charges",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against District Court pre-trial ruling admitting evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Images from camera memory card showing methamphetamine manufacturing; physical drugs and equipment from vehicle search",
+    "evidence_categories": [
+      "drugs_physical",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search or seizure - seizure and examination of camera memory card",
+        "quote": "In terms of s 21 of NZBORA and the Supreme Court decision in Hamed v R, Mr Mackenzie's subjective expectation of privacy in respect of the card and society's recognition of the reasonableness of that expectation remained."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court accepted that Mr Mackenzie had an expectation of privacy in respect of the camera memory card and that society would be prepared to recognise that expectation as reasonable"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "We therefore conclude that in this case there was no reasonable basis for Constable Patten to examine the camera memory card without a search warrant. The evidence of the images on the card was unlawfully acquired. In terms of s 30(2)(a) of the Evidence Act, Judge Andrée Wiltens erred in not finding, on the balance of probabilities, that the evidence was improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "We recognise the importance of Mr Mackenzie's right to privacy in the images on his camera memory card and the seriousness of the intrusion on his right. But in our view his right to privacy in these photographic images is not as significant as his right of privacy to all his private information on any personal computer in his own home. We agree with Mr Downs that in New Zealand the courts have not adopted the notion of a 'biographical core' of personal information as in Canada. And here the strength of Mr Mackenzie's right to privacy in images showing a clandestine methamphetamine laboratory should be balanced against the important public interest in the investigation of crime.",
+      "note": "Court recognised importance but qualified it by comparing to other privacy rights and balancing against public interest"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_admission",
+      "quote": "While Constable Patten did proceed to examine the memory card deliberately, there is no evidence that he did so recklessly or in bad faith.",
+      "note": "Court found deliberate conduct but not reckless or bad faith, which favoured admission"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There is no doubt that the images on the camera memory card are of excellent quality and show methamphetamine actually in the process of being manufactured. The images also led directly to the identification and apprehension of Ms Hoete and Ms Bladon. The appellants have effectively been caught red-handed committing the offence.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There is no doubt that the offences are serious drug offences, especially the offence of manufacturing methamphetamine for which the maximum sentence is life imprisonment.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Apart from seeking a search warrant, which on the basis of Constable Patten's evidence would not have been obtained, there were no other investigatory techniques available.",
+      "note": "Court noted search warrant was available but would not have been obtained"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": null,
+      "quote": "No alternative remedies of this nature are available.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Not applicable.",
+      "note": "Court explicitly noted this factor was not applicable"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Not applicable.",
+      "note": "Court explicitly noted this factor was not applicable"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Centrality of evidence to prosecution case",
+        "direction": "favours_admission",
+        "quote": "As recognised in Hamed v R, the centrality or otherwise of the evidence may also be a relevant factor, despite its omission from the enactment of s 30 which largely codified the factors set out by this Court in R v Shaheed. Here the evidence is crucial for establishing the charges against the three appellants for manufacturing methamphetamine and possessing precursor substances, equipment and materials with the intention of manufacturing methamphetamine. Without the evidence, the prosecution for these charges would not be able to proceed."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Impropriety acknowledged but not sufficient to warrant exclusion",
+      "quote": "Having carried out the required balancing process, we are satisfied that the exclusion of the images on the camera memory card would not be proportionate to the impropriety involved in obtaining the evidence improperly."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In reaching this conclusion in this case we are satisfied that, taking into account the need for an effective and credible system of justice in the context of this case and in the longer term, the evidence should be admitted notwithstanding its provenance. The criterion 'cuts both ways'. New Zealand has departed from the prima facie exclusion rule, and, while the rule of law must be protected by ensuring that police impropriety when gathering evidence is not readily condoned, the lack of police bad faith means that exclusion is not required to respond to the impropriety in this case, and is not an appropriate response if an effective and credible system of justice is to be maintained."
+    },
+    "note": "Court conducted full balancing exercise and concluded admission was appropriate despite impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Caron 2011 BCCA 56, (2011) 269 CCC (3d) 15",
+        "case_name": "R v Caron",
+        "neutral_citation": "2011 BCCA 56",
+        "court": "other_jurisdiction",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350 (CA)",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Ngan [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "R v Ngan",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Hill v Attorney-General CA39/89, 13 July 1990",
+        "case_name": "Hill v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1990
+      },
+      {
+        "verbatim": "Lorigan v R [2012] NZCA 264, (2012) 25 CRNZ 729",
+        "case_name": "Lorigan v R",
+        "neutral_citation": "[2012] NZCA 264",
+        "court": "NZCA",
+        "year": 2012
+      }
+    ],
+    "precedent_application": "Court applied Hamed v R framework for assessing reasonable expectation of privacy under s 21 NZBORA. Distinguished R v Caron on facts regarding bad faith. Applied established principles from R v Laugalis and R v Williams regarding objective assessment of reasonable grounds for search. Distinguished R v Ngan as involving different circumstances (inventory of property after accident).",
+    "specific_reasoning": "Court relied heavily on Canadian authority R v Caron regarding expectation of privacy in camera memory cards, accepting the principle that such devices may contain biographical core personal information. However, distinguished R v Caron on the question of bad faith. Court applied Hamed v R's framework for s 21 analysis and s 30 balancing. Noted that centrality of evidence remains relevant factor despite omission from s 30(3), citing Hamed v R and R v Shaheed."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Images from camera memory card",
+        "admissible": true,
+        "reason": "Although improperly obtained, exclusion not proportionate to impropriety under s 30(2)(b) balancing test",
+        "quote": "In our view Judge Andrée Wiltens was therefore right to rule that the evidence was admissible in this case."
+      },
+      {
+        "evidence_category": "Physical evidence from vehicle search (methamphetamine, pipe, precursor chemicals)",
+        "admissible": true,
+        "reason": "Lawfully obtained under s 18(2) Misuse of Drugs Act warrantless search power",
+        "quote": "In this case the warrantless search was therefore authorised."
+      },
+      {
+        "evidence_category": "Items from person search (money, snaplock bags)",
+        "admissible": true,
+        "reason": "Lawfully seized following lawful arrest",
+        "quote": "In these circumstances it is accepted that the five $20 notes and three snaplock bags found in Mr Mackenzie's possession were lawfully seized and that evidence relating to them is admissible at Mr Mackenzie's trial on the charges of possession of methamphetamine, utensils and precursor substances."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved novel issue of privacy expectations in camera memory cards in New Zealand context. Court accepted Canadian authority on biographical core information but declined to fully adopt that concept. Court distinguished between different types of digital devices (memory cards vs cell phones) in terms of reasonable expectations that they would contain evidence of drug offending. Court found impropriety in examination of memory card but not in its initial seizure.",
+    "reasoning_summary": "Court found vehicle search lawful under s 18(2) MDA based on cumulative factors. However, found seizure and examination of camera memory card unlawful as police had no reasonable basis to believe it contained evidence of offending. Despite finding impropriety, Court admitted evidence under s 30 balancing test, emphasizing: excellent quality of evidence, seriousness of offences, lack of bad faith, centrality of evidence to prosecution, and need for effective justice system. Court rejected prima facie exclusion approach and found exclusion would not be proportionate response to impropriety in circumstances."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment with explicit s 30 analysis. Court addressed all statutory factors and conducted detailed balancing exercise. Only minor uncertainty relates to whether vehicle search evidence was technically subject to s 30 analysis or simply found lawful (treated as lawful, so s 30 not engaged for that evidence).",
+    "processed_date": "2026-07-30T13:11:49.610348",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:11:49.611782",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 4280,
+          "end_position": 4283,
+          "parsed_value": 2.0,
+          "context": "e\nMisuse of Drugs Act 1975. 2 The search revealed >>>two<<< plastic bags containing methamphetamine, a glass\n"
+        },
+        {
+          "text": "five",
+          "start_position": 4537,
+          "end_position": 4541,
+          "parsed_value": 5.0,
+          "context": "scene. Among the items\nfound on Mr Mackenzie were >>>five<<< $20 notes, three snaplock bags bearing traces of "
+        },
+        {
+          "text": "three",
+          "start_position": 4553,
+          "end_position": 4558,
+          "parsed_value": 3.0,
+          "context": " items\nfound on Mr Mackenzie were five $20 notes, >>>three<<< snaplock bags bearing traces of a white crystalli"
+        },
+        {
+          "text": "three",
+          "start_position": 5577,
+          "end_position": 5582,
+          "parsed_value": 3.0,
+          "context": "ged the admissibility of evidence gained from all >>>three<<< searches (vehicle, person,\nmemory card). In an ap"
+        },
+        {
+          "text": "three",
+          "start_position": 6296,
+          "end_position": 6301,
+          "parsed_value": 3.0,
+          "context": "on the card could be evidence\nof relevance to the >>>three<<< charges of possession of methamphetamine, utensil"
+        },
+        {
+          "text": "five",
+          "start_position": 10629,
+          "end_position": 10633,
+          "parsed_value": 5.0,
+          "context": "e. In these\ncircumstances it is accepted that the >>>five<<< $20 notes and three snaplock bags found in Mr Mac"
+        },
+        {
+          "text": "three",
+          "start_position": 10648,
+          "end_position": 10653,
+          "parsed_value": 3.0,
+          "context": "tances it is accepted that the five $20 notes and >>>three<<< snaplock bags found in Mr Mackenzie's\npossession "
+        },
+        {
+          "text": "one",
+          "start_position": 11294,
+          "end_position": 11297,
+          "parsed_value": 1.0,
+          "context": "ising its examination.\n[15]\nThe card was found in >>>one<<< of Mr Mackenzie's shirt pockets when he was searc"
+        },
+        {
+          "text": "one",
+          "start_position": 14234,
+          "end_position": 14237,
+          "parsed_value": 1.0,
+          "context": "the time of the activity and that expectation\nwas >>>one<<< that society is prepared to recognise as reasonab"
+        },
+        {
+          "text": "three",
+          "start_position": 29847,
+          "end_position": 29852,
+          "parsed_value": 3.0,
+          "context": " crucial for establishing the charges against the >>>three<<<\nappellants for manufacturing methamphetamine and "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

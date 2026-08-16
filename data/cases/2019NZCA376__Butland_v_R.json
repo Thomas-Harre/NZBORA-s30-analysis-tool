@@ -1,0 +1,499 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Butland v R",
+    "year": 2019,
+    "citation": "[2019] NZCA 376",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Katz J (Clifford J, Thomas J concurring)",
+    "counsel_prosecution": "R K Thomson; Crown Law Office, Wellington",
+    "counsel_defence": "H B Leabourn"
+  },
+  "charges_context": {
+    "nature_of_charges": "Sexual violation by rape and sexual violation by unlawful sexual connection",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court pre-trial admissibility ruling; leave to appeal granted"
+  },
+  "evidence_details": {
+    "type_of_evidence": "DNA profile obtained pursuant to suspect compulsion order in 2017",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Breach of s 36 of the Criminal Investigations (Bodily Samples) Act 1995 - failure to remove DNA profile from databank after withdrawal of consent",
+        "quote": "In this case, however, s 21 of NZBORA is not engaged. Mr Butland voluntarily provided a blood sample, in accordance with the processes set out in the CIBS Act (which includes comprehensive procedural protections)."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The Court distinguished this case from cases involving NZBORA breaches, noting that while privacy and self-incrimination values were engaged, there was no breach of s 21 NZBORA as the sample was voluntarily provided"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "As a consequence, it would be improperly obtained evidence in terms of s 30 of the Evidence Act, having been obtained 'in consequence of a breach of any enactment' (namely, the CIBS Act).",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Although a right to privacy is not expressly provided for in NZBORA, it is well recognised as a fundamental value in our society... The unauthorised retention of a DNA profile significantly undermines an individual's right to privacy... There can be no question that the right that has been breached in this case (to withdraw consent to retention of a DNA profile) is a very important one, and that the intrusion on it is extremely serious... In conclusion, the retention of Mr Butland's 2000 DNA profile contrary to the requirements of the CIBS Act involved a significant intrusion on an important right. The importance of the right breached, and the significance of the intrusion on it, weigh strongly in favour of exclusion of the DNA evidence.",
+      "note": "Court distinguished between unlawful taking of bodily sample (breach of s 21 NZBORA) and unlawful retention of lawfully obtained DNA profile, but found the latter still involved a very important right and extremely serious intrusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_exclusion",
+      "quote": "In this case, the Judge noted that there was no suggestion that the police acted deliberately or recklessly in not actioning Mr Butland's withdrawal of consent. Rather, the impropriety was inadvertent; a failure to 'join the dots' by picking up a withdrawal of consent that was included in a complaint about police conduct... Given this context, it is our view that the police failure to appreciate the significance of the relevant sentence in Mr Butland's letter, and their failure to action it, is impropriety falling at the very low end of the spectrum.",
+      "note": "Court found impropriety at very low end of spectrum - inadvertent failure to notice withdrawal of consent in complaint letter. Court noted this 'does not favour admission but rather weakens the argument for exclusion'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Judge Edwards observed that the DNA evidence is highly probative and that, if it is excluded, the prosecution is unlikely to proceed (the complainant was unable to identify her assailant). This was a factor identified as strongly favouring admission. We concur with that analysis... the DNA evidence is probative, reliable and central to the prosecution case. That is a factor that weights in favour of admission. Without the DNA evidence the prosecution will not be able to proceed.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The alleged offending in this case is extremely serious... In this case, the alleged offending is extremely serious, the DNA evidence is highly reliable and the impropriety on the part of the police is at the low end of the spectrum, in the nature of an oversight. In accordance with the case law we have set out above, this combination of factors supports the conclusion that the seriousness of the offending in this case is a factor that favours admission of the DNA evidence.",
+      "note": "Court acknowledged seriousness can cut both ways but found in this case, combined with reliable evidence and low-level impropriety, it favoured admission"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant intrusion on important right weighing heavily in favour of exclusion, but counterbalanced by very low level of police impropriety",
+      "quote": "We have found that the Judge was correct to draw a distinction between bodily samples obtained by compulsion (in breach of NZBORA) and DNA evidence lawfully obtained, but subsequently improperly retained. It is a matter of degree, however, and the retention of Mr Butland's 2000 DNA profile undoubtedly involved a significant intrusion on an important right. This is a factor that weighs heavily in favour of exclusion of the evidence."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Without the DNA evidence the prosecution will not be able to proceed. This would undermine the public interest in bringing offenders to justice. On the other hand, an effective and credible system of justice also requires that the courts not be seen to be condoning police impropriety, particularly where there has been a serious breach of rights committed deliberately, recklessly or in bad faith. That is not, however, the case here. The police impropriety was very low level. The administration of justice would not be brought into disrepute by admission of the evidence in this case."
+    },
+    "note": "Court conducted detailed balancing exercise, weighing significant intrusion on important right (favouring exclusion) against seriousness of offending, quality of evidence, and very low level of police impropriety (favouring admission)"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Birchler v Police [2010] NZSC 109, [2011] 1 NZLR 169",
+        "case_name": "Birchler v Police",
+        "neutral_citation": "[2010] NZSC 109",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Underwood v R [2016] NZCA 312, [2017] 2 NZLR 433",
+        "case_name": "Underwood v R",
+        "neutral_citation": "[2016] NZCA 312",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "W (CA597/2016) v R [2017] NZCA 522",
+        "case_name": "W v R",
+        "neutral_citation": "[2017] NZCA 522",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Kalekale v R [2016] NZCA 259",
+        "case_name": "Kalekale v R",
+        "neutral_citation": "[2016] NZCA 259",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Kuru [2015] NZCA 414, (2015) 27 CRNZ 777",
+        "case_name": "R v Kuru",
+        "neutral_citation": "[2015] NZCA 414",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Toki [2017] NZCA 513, [2018] 2 NZLR 36",
+        "case_name": "R v Toki",
+        "neutral_citation": "[2017] NZCA 513",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Maihi (2002) 19 CRNZ 453 (CA)",
+        "case_name": "R v Maihi",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "T (CA438/2015) v R [2016] NZCA 148",
+        "case_name": "T v R",
+        "neutral_citation": "[2016] NZCA 148",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Grant 2009 SCC 32, [2009] 2 SCR 353",
+        "case_name": "R v Grant",
+        "neutral_citation": "2009 SCC 32",
+        "court": "other_jurisdiction",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "Court extensively applied Shaheed as the leading case on DNA evidence obtained in breach of CIBS Act, but distinguished it on the basis that Shaheed involved unlawful compulsion to provide sample (breach of s 21 NZBORA) and police conduct that was grossly negligent almost to the point of recklessness, whereas this case involved lawful obtaining but improper retention and very low level inadvertent police impropriety. Court noted that even in Shaheed, two judges would have admitted the evidence, and those observations applied even more forcefully in this case.",
+    "specific_reasoning": "Court applied Hamed principles on balancing exercise and the dual nature of 'effective and credible system of justice'. Court followed Underwood, W v R, and Kalekale on how seriousness of offending can cut both ways but generally favours admission where evidence is reliable and impropriety is low-level oversight rather than egregious breach."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "2017 DNA profile",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to the impropriety - significant intrusion on important right outweighed by very low level of police impropriety, seriousness of offending, and highly probative and reliable nature of evidence critical to prosecution case",
+        "quote": "Taking all the matters we have outlined into account, we have concluded that the Judge was correct to find that exclusion of the DNA evidence would be disproportionate to the impropriety that occurred, taking proper account of the need for an effective and credible system of justice."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved improper retention of DNA profile after withdrawal of consent, rather than improper obtaining. Withdrawal of consent was contained in a single sentence on page 5 of a 7-page complaint letter sent to the independent Police Complaints Authority (not directly to Commissioner), as part of a larger bundle of documents. The complaint letter was primarily about police mistreatment during arrest, not about DNA. Court had to determine whether this constituted sufficient 'notice in writing to the Commissioner' under s 36 CIBS Act. District Court Judge incorrectly believed the Police Complaints Authority was a division of police in 2001, when it was actually an independent body since 1989.",
+    "reasoning_summary": "Court found DNA evidence was improperly obtained due to breach of CIBS Act (failure to remove profile after withdrawal of consent). However, Court distinguished between unlawful taking of bodily sample (involving NZBORA breach) and unlawful retention of lawfully obtained profile. While retention involved significant intrusion on important privacy and self-incrimination rights weighing heavily for exclusion, this was outweighed by: (1) very low level of police impropriety (inadvertent oversight in not noticing withdrawal in complaint letter); (2) extremely serious nature of alleged sexual offending; (3) highly probative and reliable DNA evidence critical to prosecution case. Court found administration of justice would not be brought into disrepute by admission given low-level nature of impropriety, and exclusion would be disproportionate. Court extensively compared to Shaheed, noting even stronger case for admission here given significantly lower level of impropriety and less invasive breach."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court's analysis was thorough and explicit on all key s 30 factors. The only minor uncertainty relates to whether the Crown's concession that evidence was improperly obtained was correct, given the Court's reservations about whether the complaint letter constituted sufficient notice to the Commissioner under s 36 CIBS Act. However, Court proceeded on basis of Crown's concession and focused on balancing exercise.",
+    "processed_date": "2026-07-30T16:10:50.744580",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.82,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:10:50.745293",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 6043,
+          "end_position": 6046,
+          "parsed_value": 2.0,
+          "context": "me into force in 1996 and has been the subject of >>>two<<< major amendments: one in 2003\nand a second in 200"
+        },
+        {
+          "text": "one",
+          "start_position": 6065,
+          "end_position": 6068,
+          "parsed_value": 1.0,
+          "context": "and has been the subject of two major amendments: >>>one<<< in 2003\nand a second in 2009. We set out the law "
+        },
+        {
+          "text": "three",
+          "start_position": 7578,
+          "end_position": 7583,
+          "parsed_value": 3.0,
+          "context": "tained\n[16]\nOn Christmas Day 2000, Mr Butland and >>>three<<< of his friends were apprehended by police on or a"
+        },
+        {
+          "text": "one",
+          "start_position": 7851,
+          "end_position": 7854,
+          "parsed_value": 1.0,
+          "context": "r. Mr McNeil's son, a friend of Mr Butland's,\nwas >>>one<<< of the four young men arrested.\n[17]\nCharges of b"
+        },
+        {
+          "text": "four",
+          "start_position": 7862,
+          "end_position": 7866,
+          "parsed_value": 4.0,
+          "context": "l's son, a friend of Mr Butland's,\nwas one of the >>>four<<< young men arrested.\n[17]\nCharges of burglary were"
+        },
+        {
+          "text": "four",
+          "start_position": 7942,
+          "end_position": 7946,
+          "parsed_value": 4.0,
+          "context": "Charges of burglary were laid against each of the >>>four<<< young men. Mr Butland pleaded guilty and agreed\nt"
+        },
+        {
+          "text": "Two",
+          "start_position": 8076,
+          "end_position": 8079,
+          "parsed_value": 2.0,
+          "context": "owing which he was discharged without conviction. >>>Two<<< of the other young\nmen also pleaded guilty. The b"
+        },
+        {
+          "text": "two",
+          "start_position": 10965,
+          "end_position": 10968,
+          "parsed_value": 2.0,
+          "context": " Authority, the Commissioner was required,\nwithin >>>two<<< months, to report to the Authority as to whether "
+        },
+        {
+          "text": "four",
+          "start_position": 12639,
+          "end_position": 12643,
+          "parsed_value": 4.0,
+          "context": "fter the criminal process had been completed. All >>>four<<< complaint letters were sent\nto the Authority, as "
+        },
+        {
+          "text": "four",
+          "start_position": 12815,
+          "end_position": 12819,
+          "parsed_value": 4.0,
+          "context": " signed\nhis covering letter as “Advocate” for the >>>four<<< young men and noted that “correspondence on all m"
+        },
+        {
+          "text": "two",
+          "start_position": 13130,
+          "end_position": 13133,
+          "parsed_value": 2.0,
+          "context": "andcuffs, unacceptable use of expletives, racism (>>>two<<< suspects were ethnic Indians), failure to provide"
+        },
+        {
+          "text": "seven",
+          "start_position": 13524,
+          "end_position": 13529,
+          "parsed_value": 7.0,
+          "context": "dded.)\n[26]\nThe annexed letter from Mr Butland is >>>seven<<< pages long. We do not have copies of the letters "
+        },
+        {
+          "text": "three",
+          "start_position": 13601,
+          "end_position": 13606,
+          "parsed_value": 3.0,
+          "context": " have copies of the letters of\ncomplaint from his >>>three<<< associates but assume that they were similar in l"
+        },
+        {
+          "text": "two",
+          "start_position": 13766,
+          "end_position": 13769,
+          "parsed_value": 2.0,
+          "context": "l's letter, together with witness statements from >>>two<<< other young men\nwho had been in the vicinity that"
+        },
+        {
+          "text": "five",
+          "start_position": 14053,
+          "end_position": 14057,
+          "parsed_value": 5.0,
+          "context": "custody. There is a fairly brief passage, on page\n>>>five<<<, regarding the taking of his blood sample. Mr But"
+        },
+        {
+          "text": "one",
+          "start_position": 15465,
+          "end_position": 15468,
+          "parsed_value": 1.0,
+          "context": "th the findings of DSS Savage on all issues. Only >>>one<<< relatively minor complaint was\nupheld. The compla"
+        },
+        {
+          "text": "four",
+          "start_position": 16116,
+          "end_position": 16120,
+          "parsed_value": 4.0,
+          "context": "o the complaint\nletters to the Authority from the >>>four<<< young men, Mr McNeil told him he was going to wri"
+        },
+        {
+          "text": "three",
+          "start_position": 16302,
+          "end_position": 16307,
+          "parsed_value": 3.0,
+          "context": "ved that Mr McNeil had drafted\nthat letter within >>>three<<< days of the incident and had sent it off to the C"
+        },
+        {
+          "text": "two",
+          "start_position": 16646,
+          "end_position": 16649,
+          "parsed_value": 2.0,
+          "context": "make such a request. He discussed the matter with >>>two<<< lawyers, ultimately accepting the\nadvice of the s"
+        },
+        {
+          "text": "five",
+          "start_position": 20173,
+          "end_position": 20177,
+          "parsed_value": 5.0,
+          "context": "ence to Mr Butland retracting his consent on page >>>five<<< of his complaint letter and\nacted upon it. 26 As "
+        },
+        {
+          "text": "seven",
+          "start_position": 23668,
+          "end_position": 23673,
+          "parsed_value": 7.0,
+          "context": "\ncodification of the principles set out by a full >>>seven<<<-member bench of this Court in R v Shaheed, a case"
+        },
+        {
+          "text": "one",
+          "start_position": 26909,
+          "end_position": 26912,
+          "parsed_value": 1.0,
+          "context": " information derived from\nit, is a very important >>>one<<<. Citizens ordinarily have the right not to have t"
+        },
+        {
+          "text": "one",
+          "start_position": 28241,
+          "end_position": 28244,
+          "parsed_value": 1.0,
+          "context": "o retention of a DNA profile) is a very important >>>one<<<, and that the intrusion on it is extremely seriou"
+        },
+        {
+          "text": "five",
+          "start_position": 32350,
+          "end_position": 32354,
+          "parsed_value": 5.0,
+          "context": "s DNA profile comprised a single sentence on page >>>five<<< of a seven-page\nletter of complaint sent to the A"
+        },
+        {
+          "text": "seven",
+          "start_position": 32360,
+          "end_position": 32365,
+          "parsed_value": 7.0,
+          "context": "ile comprised a single sentence on page five of a >>>seven<<<-page\nletter of complaint sent to the Authority (a"
+        },
+        {
+          "text": "three",
+          "start_position": 32502,
+          "end_position": 32507,
+          "parsed_value": 3.0,
+          "context": "s part of a larger bundle\nof documents comprising >>>three<<< other complaint letters, two witness statements, "
+        },
+        {
+          "text": "two",
+          "start_position": 32533,
+          "end_position": 32536,
+          "parsed_value": 2.0,
+          "context": "cuments comprising three other complaint letters, >>>two<<< witness statements, a medical report and Mr\nMcNei"
+        },
+        {
+          "text": "one",
+          "start_position": 34263,
+          "end_position": 34266,
+          "parsed_value": 1.0,
+          "context": " for each offence\nof 20 years imprisonment is but >>>one<<< gauge of the seriousness of sexual violation. The"
+        },
+        {
+          "text": "two",
+          "start_position": 39602,
+          "end_position": 39605,
+          "parsed_value": 2.0,
+          "context": "\nin favour of exclusion of the evidence.\n[73]\nThe >>>two<<< countervailing considerations, which both militat"
+        },
+        {
+          "text": "two",
+          "start_position": 41490,
+          "end_position": 41493,
+          "parsed_value": 2.0,
+          "context": "erious breaches that were found to have occurred,\n>>>two<<< members of the Shaheed Court (Gault and Anderson "
+        },
+        {
+          "text": "3 billion",
+          "start_position": 45104,
+          "end_position": 45113,
+          "parsed_value": 3000000000.0,
+          "context": "ntained in the DNA of an organism — approximately >>>3 billion<<< base pairs, written out in sequence). Rather,\nthe"
+        },
+        {
+          "text": "two",
+          "start_position": 45215,
+          "end_position": 45218,
+          "parsed_value": 2.0,
+          "context": "rofile consists of up to 42 numbers and (usually) >>>two<<< letters, constituting a virtually unique “barcode"
+        },
+        {
+          "text": "one",
+          "start_position": 46969,
+          "end_position": 46972,
+          "parsed_value": 1.0,
+          "context": "66, entered into force 23 March 1976) states: “No >>>one<<< shall be subjected to\narbitrary or unlawful inter"
+        },
+        {
+          "text": "three",
+          "start_position": 48755,
+          "end_position": 48760,
+          "parsed_value": 3.0,
+          "context": "9]—[190].\n58\nAt [213]—[215]. We further note that >>>three<<< of the seven-member panel (Gault, McGrath and And"
+        },
+        {
+          "text": "seven",
+          "start_position": 48768,
+          "end_position": 48773,
+          "parsed_value": 7.0,
+          "context": "At [213]—[215]. We further note that three of the >>>seven<<<-member panel (Gault, McGrath and Anderson JJ)\nwou"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

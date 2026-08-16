@@ -1,0 +1,289 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Dodd v R",
+    "year": 2021,
+    "citation": "[2021] NZCA 101",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Courtney J, Mallon J, Wylie J",
+    "counsel_prosecution": "JEL Carruthers; Crown Law Office, Wellington",
+    "counsel_defence": "J-A Kincade QC and D A Kemp"
+  },
+  "charges_context": {
+    "nature_of_charges": "One charge of aggravated robbery",
+    "offence_categories": [
+      "violence",
+      "property"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court ruling by Judge D J Harvey. Extension of time and leave to appeal both granted."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Video clip and text messages found on cell phone",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search or seizure - search of cell phone",
+        "quote": "The New Zealand Bill of Rights Act 1990 protects against unreasonable search or seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The District Court Judge found the search of the cell phone was unreasonable and therefore unlawful. The Court of Appeal affirmed that there was a high privacy interest in cell phones protected by s 21 NZBORA."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "the Judge went on to find that the level of inquiry or interrogation of the phone had to be limited to such as was necessary to ascertain or identify the owner of the device and that searching the video clips held on the phone was unreasonable and therefore unlawful.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "We have concluded that the privacy interest affected had a high value.",
+      "note": "The Court of Appeal found the District Court Judge did not place sufficiently high value on the privacy interest: 'We agree that the Judge did not place a sufficiently high value on the privacy interest engaged in this case.'"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "The Judge held that Constable Hall had not acted in bad faith in searching the cell phone... The level of impropriety is to be determined against the finding that Constable Hall was motivated only to identify the owner of the cell phone. In these circumstances we see the impropriety as being low.",
+      "note": "Both District Court and Court of Appeal found no bad faith or recklessness"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The probative value of the evidence was moderate... In our view the evidence is properly viewed as legitimate propensity evidence and, in the context of the case, has a moderate probative value.",
+      "note": "District Court Judge found evidence 'significant'. Court of Appeal assessed probative value as 'moderate' for both the video clip and text messages."
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The alleged offending was serious.",
+      "note": "Aggravated robbery charge"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There were other investigatory techniques available.",
+      "note": "District Court Judge found at [49] that there were other investigatory techniques available, specifically that Constable Hall could have looked at contact details or settings application to identify owner"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "There were no alternative remedies to exclusion.",
+      "note": "District Court Judge found at [51] there were no alternative remedies"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Low weight given to impropriety due to lack of bad faith or recklessness",
+      "quote": "However, the impropriety was low, given that there was neither bad faith nor recklessness."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "District Court Judge concluded: 'It is the manner of interrogation of the phone that caused me concern but, at worst, in this particular case, I can only classify it as unusual and that being the case, given the valuable nature of the evidence and the seriousness of the offending, I am of the view that s 30 of the Evidence Act cures the impropriety'. Court of Appeal concluded: 'We are satisfied that exclusion of the footage and the text messages would be disproportionate to the impropriety.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Ngan [2007] NZSC 105, [2008] 2 NZLR 48",
+        "case_name": "R v Ngan",
+        "neutral_citation": "[2007] NZSC 105",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Tuato v R [2011] NZCA 278",
+        "case_name": "Tuato v R",
+        "neutral_citation": "[2011] NZCA 278",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "Holdem v R [2014] NZCA 546",
+        "case_name": "Holdem v R",
+        "neutral_citation": "[2014] NZCA 546",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Maihi v R [2015] NZCA 438",
+        "case_name": "Maihi v R",
+        "neutral_citation": "[2015] NZCA 438",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "W v R [2017] NZCA 522",
+        "case_name": "W v R",
+        "neutral_citation": "[2017] NZCA 522",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Dotcom v Attorney-General [2014] NZSC 199, [2015] 1 NZLR 745",
+        "case_name": "Dotcom v Attorney-General",
+        "neutral_citation": "[2014] NZSC 199",
+        "court": "NZSC",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Fearon 2014 SCC 77, [2014] 3 SCR 621",
+        "case_name": "R v Fearon",
+        "neutral_citation": "2014 SCC 77",
+        "court": "other_jurisdiction",
+        "year": 2014
+      },
+      {
+        "verbatim": "Riley v California 573 US 373 (2014)",
+        "case_name": "Riley v California",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2014
+      },
+      {
+        "verbatim": "McLean v R [2015] NZCA 101",
+        "case_name": "McLean v R",
+        "neutral_citation": "[2015] NZCA 101",
+        "court": "NZCA",
+        "year": 2015
+      }
+    ],
+    "precedent_application": "The Court relied on R v Ngan and subsequent cases (Tuato, Holdem, Maihi) to establish that inventory searches of impounded vehicles are lawful when undertaken in good faith for the purpose of protecting property. The Court applied W v R and R v Williams regarding privacy interests in electronic devices, but departed from the District Court's application of W v R regarding the significance of lack of PIN protection. The Court drew on Dotcom v Attorney-General and the Canadian case R v Fearon to establish that cell phones have a high privacy interest regardless of password protection.",
+    "specific_reasoning": "The Court of Appeal conducted detailed analysis of the privacy interest in cell phones, concluding that 'the high privacy interest in cell phones is not significantly reduced by the lack of protection from unauthorised access.' This represented a correction of the District Court's approach. The Court emphasized that 'societal norms are such that a person's cell phone is now regarded as highly personal and not to be accessed without specific consent from the owner, even if not protected.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Video clip of burning vehicle found on cell phone",
+        "admissible": true,
+        "reason": "Despite unlawful search and high privacy interest, exclusion would be disproportionate to the impropriety given low level of impropriety, moderate probative value, and seriousness of offence",
+        "quote": "We are satisfied that exclusion of the footage and the text messages would be disproportionate to the impropriety."
+      },
+      {
+        "evidence_category": "Text messages found on cell phone",
+        "admissible": true,
+        "reason": "Despite unlawful search and high privacy interest, exclusion would be disproportionate to the impropriety given low level of impropriety, moderate probative value as propensity evidence, and seriousness of offence",
+        "quote": "We are satisfied that exclusion of the footage and the text messages would be disproportionate to the impropriety."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved detailed analysis of privacy interests in cell phones, particularly addressing whether lack of password protection reduces privacy expectations. The Court of Appeal provided important guidance that the high privacy interest in cell phones is not significantly reduced by lack of protection. The case also involved the intersection of inventory searches following vehicle impoundment and the search of digital devices found during such searches.",
+    "reasoning_summary": "The Court of Appeal dismissed the appeal, finding that while the District Court Judge had undervalued the privacy interest in the cell phone, the overall balancing exercise still favoured admission. The impropriety was low (inadvertent, no bad faith), the probative value was moderate, and the offence was serious. The Court emphasized that exclusion must be proportionate to the impropriety, and despite the high privacy interest affected, exclusion would be disproportionate in this case."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "The Court of Appeal's analysis corrected the District Court's approach to privacy interests in cell phones, finding the Judge had placed too little weight on privacy but still affirming admission. The case provides important precedent on privacy expectations in digital devices. All key factors and quotes have been extracted with high confidence.",
+    "processed_date": "2026-07-30T16:57:25.247448",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.91,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:57:25.248407",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1446,
+          "end_position": 1449,
+          "parsed_value": 1.0,
+          "context": "[1]\nCherish Dodd is for trial on 12 April 2021 on >>>one<<< charge of aggravated robbery. The Crown case incl"
+        },
+        {
+          "text": "three",
+          "start_position": 7186,
+          "end_position": 7191,
+          "parsed_value": 3.0,
+          "context": "Dodd generally. The Judge heard evidence from all >>>three<<< police\nofficers who attended that night. The alle"
+        },
+        {
+          "text": "one",
+          "start_position": 20388,
+          "end_position": 20391,
+          "parsed_value": 1.0,
+          "context": "ronic device that is PIN locked is higher\nthan in >>>one<<< that is not.\n[33]\nThe Court recorded counsel's ag"
+        },
+        {
+          "text": "one",
+          "start_position": 23686,
+          "end_position": 23689,
+          "parsed_value": 1.0,
+          "context": "en a passcode-\nprotected phone and an unprotected >>>one<<<; the failure to protect a cell phone from access "
+        },
+        {
+          "text": "one",
+          "start_position": 27429,
+          "end_position": 27432,
+          "parsed_value": 1.0,
+          "context": "own associate\non 30 April 2019 over the course of >>>one<<< minute and read:\n“‘We need an earn’. ‘Any males’."
+        },
+        {
+          "text": "one",
+          "start_position": 28371,
+          "end_position": 28374,
+          "parsed_value": 1.0,
+          "context": "ncy to act on those ideas. Further, there is only >>>one<<<\nset of messages rather than several showing a pat"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

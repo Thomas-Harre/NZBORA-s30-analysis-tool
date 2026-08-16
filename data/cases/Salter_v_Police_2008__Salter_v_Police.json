@@ -1,0 +1,370 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Salter v Police",
+    "year": 2008,
+    "citation": "HC Tauranga CRI-2008-470-18, 10 October 2008",
+    "court": "NZHC",
+    "court_location": "Tauranga",
+    "judge_name": "Allan J",
+    "counsel_prosecution": "H Wrigley (Crown Solicitor Tauranga)",
+    "counsel_defence": "Z Mohamed"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol and dangerous driving",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court convictions; both grounds of appeal dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test results",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "the appellant argues that, by reason of an alleged breach of his right to be informed of his entitlement to legal advice, guaranteed by s 23(1)(b) of the New Zealand Bill of Rights Act 1990 (BORA), evidence of the evidential breath test ought to have been ruled inadmissible"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "In my view there has been no breach of s 23"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "In my view there has been no breach of s 23, but even if that conclusion should be wrong, and the evidence was improperly obtained, it is to be excluded only if it cannot survive the balancing process required by s 30(2)(b) of the Evidence Act.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach occurred, so did not assess importance or seriousness"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety occurred"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Minimal - compliance with Practice Note",
+      "quote": "given the advice conveyed to the appellant complied precisely with the Practice Note, the exclusion of the breath test evidence would be disproportionate to the breach"
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted hypothetical s 30(2)(b) balancing in case it was wrong about finding no breach"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Alo [2008] 1 NZLR 168",
+        "case_name": "R v Alo",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Practice Note issued by the Chief Justice, pursuant to s 30(6) of the Evidence Act 2006: [2007] 3 NZLR 297",
+        "case_name": "Practice Note",
+        "neutral_citation": null,
+        "court": "other",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Gosney [1971] 2 QB 674",
+        "case_name": "R v Gosney",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1971
+      },
+      {
+        "verbatim": "Stratford v Ministry of Transport [1992] 1 NZLR 486",
+        "case_name": "Stratford v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1992
+      },
+      {
+        "verbatim": "Police v Chappell [1974] 1 NZLR 225",
+        "case_name": "Police v Chappell",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1974
+      },
+      {
+        "verbatim": "Police v Digby [1971] NZLR 918",
+        "case_name": "Police v Digby",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1971
+      }
+    ],
+    "precedent_application": "Court applied Mallinson's sequential steps for assessing adequacy of s 23 advice. Court noted that Alo majority decision had been effectively superseded by the Chief Justice's Practice Note requiring explicit advice about free legal assistance. Court applied the Practice Note caution requirements and found compliance. On dangerous driving, court applied Gosney and Stratford principles regarding fault and objective danger.",
+    "specific_reasoning": "The form of advice read to the appellant was identical to the language of the caution set out in r 2(b) of the Chief Justice's Practice Note. The court held there could be no criticism of the adequacy of the advice unless circumstances gave rise to police facilitation obligations (per Mallinson step 7 and Alo [70]-[71]). No such obligations arose because the appellant gave no indication he wished to consider legal advice and told police he did not want it."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test results",
+        "admissible": true,
+        "reason": "No breach of s 23 NZBORA; advice complied with Practice Note; even if improperly obtained, exclusion would be disproportionate",
+        "quote": "In my view there has been no breach of s 23, but even if that conclusion should be wrong, and the evidence was improperly obtained, it is to be excluded only if it cannot survive the balancing process required by s 30(2)(b) of the Evidence Act... given the advice conveyed to the appellant complied precisely with the Practice Note, the exclusion of the breath test evidence would be disproportionate to the breach."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved application of the Chief Justice's Practice Note issued under s 30(6) Evidence Act 2006, which post-dated the Court of Appeal's decision in R v Alo. The Practice Note made explicit the requirement to advise suspects that legal advice is available without charge under the Police Detention Legal Assistance Scheme. The court treated compliance with the Practice Note as determinative of the adequacy of s 23 advice.",
+    "reasoning_summary": "The High Court dismissed the appeal on both grounds. On the s 23 issue, the court found no breach because the advice given complied precisely with the Chief Justice's Practice Note and the appellant gave no indication he wished to obtain legal advice. The court held that ignorance of the PDLA scheme does not convert adequate s 23 advice into a breach. Even if there had been a breach, exclusion would be disproportionate given compliance with the Practice Note. On dangerous driving, the court found the conviction inevitable given the appellant was speeding through a well-lit checkpoint at night, failed to slow for an obvious hazard, was affected by alcohol, and struck multiple cones when no other vehicles had done so."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case is notable for its application of the Chief Justice's Practice Note under s 30(6) Evidence Act 2006. The court conducted a hypothetical s 30(2)(b) balancing exercise despite finding no breach occurred. The judgment primarily concerns s 23 NZBORA compliance rather than traditional s 30 impropriety analysis. The dangerous driving conviction was also appealed but did not involve evidence admissibility issues.",
+    "processed_date": "2026-07-30T10:56:43.231068",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.61,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[5].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[6].court: 'unknown'",
+      "Citation format may be incorrect: 'HC Tauranga CRI-2008-470-18, 10 October 2008'"
+    ],
+    "quality_score": 0.95,
+    "validation_date": "2026-07-30T10:56:43.231749",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 2448,
+          "end_position": 2452,
+          "parsed_value": 4.0,
+          "context": "driving under influence of alcohol, and (f) S hit >>>four<<< cones; Judge’s conclusion\nwell open to him and in"
+        },
+        {
+          "text": "eight",
+          "start_position": 4154,
+          "end_position": 4159,
+          "parsed_value": 8.0,
+          "context": "d and fined $1,400, disqualified from\ndriving for >>>eight<<< months, and then for a further concurrent period "
+        },
+        {
+          "text": "one",
+          "start_position": 4212,
+          "end_position": 4215,
+          "parsed_value": 1.0,
+          "context": "nths, and then for a further concurrent period of >>>one<<< year and one day, pursuant to\nthe provisions of s"
+        },
+        {
+          "text": "one",
+          "start_position": 4225,
+          "end_position": 4228,
+          "parsed_value": 1.0,
+          "context": "n for a further concurrent period of one year and >>>one<<< day, pursuant to\nthe provisions of s 63 of the Ac"
+        },
+        {
+          "text": "eight",
+          "start_position": 4401,
+          "end_position": 4406,
+          "parsed_value": 8.0,
+          "context": "\n$500 and disqualified for a concurrent period of >>>eight<<< months. He was also ordered to make reparation\nin"
+        },
+        {
+          "text": "four",
+          "start_position": 5230,
+          "end_position": 5234,
+          "parsed_value": 4.0,
+          "context": "a\nposition as to narrow the usable lanes to about >>>four<<< metres in width. The cones were deployed in a V\ns"
+        },
+        {
+          "text": "three",
+          "start_position": 5591,
+          "end_position": 5596,
+          "parsed_value": 3.0,
+          "context": "o wore reflecting jackets. Over a period of about >>>three<<< hours\ntraffic in either direction was processed w"
+        },
+        {
+          "text": "one",
+          "start_position": 9159,
+          "end_position": 9162,
+          "parsed_value": 1.0,
+          "context": "head I tend to\nquite often revert to the original >>>one<<< so I choose to read it now and have done ever sin"
+        },
+        {
+          "text": "one",
+          "start_position": 12736,
+          "end_position": 12739,
+          "parsed_value": 1.0,
+          "context": "sure would be available to you if you'd asked for >>>one<<<.\nA.\nBut if I'm not told how would I know.\nQ.\nSo t"
+        },
+        {
+          "text": "one",
+          "start_position": 13230,
+          "end_position": 13233,
+          "parsed_value": 1.0,
+          "context": "at any time you expressed\nany interest to talk to >>>one<<<.\nA.\nNo, he asked me if I wanted a lawyer and I co"
+        },
+        {
+          "text": "one",
+          "start_position": 16611,
+          "end_position": 16614,
+          "parsed_value": 1.0,
+          "context": "which s 23(1)(b) protects are the ascertaining of >>>one<<<'s legal rights and\nobligations and representation"
+        },
+        {
+          "text": "one",
+          "start_position": 16856,
+          "end_position": 16859,
+          "parsed_value": 1.0,
+          "context": "ed are\njeopardised. That includes not prejudicing >>>one<<<'s legal position by words or conduct\nwithout the "
+        },
+        {
+          "text": "three",
+          "start_position": 17899,
+          "end_position": 17904,
+          "parsed_value": 3.0,
+          "context": "able before any questioning begins.\n(4)\nThere are >>>three<<< elements of the protective right: the right to co"
+        },
+        {
+          "text": "one",
+          "start_position": 22521,
+          "end_position": 22524,
+          "parsed_value": 1.0,
+          "context": " his or her rights under s 23(1)(b)\n(particularly >>>one<<< who has also been given a list of lawyers and off"
+        },
+        {
+          "text": "four",
+          "start_position": 28716,
+          "end_position": 28720,
+          "parsed_value": 4.0,
+          "context": "3]\nThe police case was based upon the evidence of >>>four<<< police officers who were present at the scene. Sg"
+        },
+        {
+          "text": "six",
+          "start_position": 29606,
+          "end_position": 29609,
+          "parsed_value": 6.0,
+          "context": "© Thomson Reuters.\n10\nalso indicated that between >>>six<<< and eight people were standing outside the booze "
+        },
+        {
+          "text": "eight",
+          "start_position": 29614,
+          "end_position": 29619,
+          "parsed_value": 8.0,
+          "context": "n Reuters.\n10\nalso indicated that between six and >>>eight<<< people were standing outside the booze bus on the"
+        },
+        {
+          "text": "one",
+          "start_position": 34643,
+          "end_position": 34646,
+          "parsed_value": 1.0,
+          "context": "ably competent driver may be reached by more than >>>one<<< route.\nFirst, although the doctrine res ipsa loqu"
+        },
+        {
+          "text": "one",
+          "start_position": 35746,
+          "end_position": 35749,
+          "parsed_value": 1.0,
+          "context": "tions\nof that kind the Court may conclude that in >>>one<<< or more such respects, or in a combination of\nthe"
+        },
+        {
+          "text": "one",
+          "start_position": 36121,
+          "end_position": 36124,
+          "parsed_value": 1.0,
+          "context": "shed beyond reasonable\ndoubt. It is equivalent to >>>one<<< of the facta probanda. Proof of such a fact may i"
+        },
+        {
+          "text": "four",
+          "start_position": 38280,
+          "end_position": 38284,
+          "parsed_value": 4.0,
+          "context": "and\nwith faculties impaired.\nf)\nThe appellant hit >>>four<<< cones as he travelled through the check point. No"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

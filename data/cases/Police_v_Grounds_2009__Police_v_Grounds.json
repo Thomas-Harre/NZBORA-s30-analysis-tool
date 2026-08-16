@@ -1,0 +1,262 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Grounds",
+    "year": 2009,
+    "citation": "DC Kaitaia CRI-2008-029-580, 28 July 2009",
+    "court": "NZDC",
+    "court_location": "Kaitaia",
+    "judge_name": "Judge D M Wilson QC",
+    "counsel_prosecution": "Sergeant Ford",
+    "counsel_defence": "Hogan (with submissions by Winkler)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Excess breath alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Defended hearing with challenges to admissibility of certificate of compliance and disclosure issues"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result, certificate of compliance, and booze bus logbook",
+    "evidence_categories": [
+      "documentary",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 24(d)",
+        "description": "Right to be tried without undue delay",
+        "quote": "Given that the information arose on the 6th June 2008 and the defended hearing proceeded on 17 June 2009, and was then adjourned by consent for submissions to 29 July 2009, the question of delay arises under section 24 (d) of the New Zealand Bill of Rights Act 1990. But given, amongst other things, the consent of the defence to the adjournment, that delay is not excessive."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Delay not excessive given consent to adjournment"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "For the foregoing reasons I find the information proved",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court addressed s 24(d) NZBORA delay issue but found delay not excessive; no s 30 balancing undertaken as evidence not found improperly obtained"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found non-disclosure was an oversight but did not engage in s 30 balancing"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "No s 30 balancing undertaken. Court found evidence admissible on other grounds (Gallichan principle that once evidence admitted without objection there is no defence; s 75A(4) statutory presumption; non-disclosure was oversight with adequate explanation)"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Gallichan v Police [2009] NZCA 79",
+        "case_name": "Gallichan v Police",
+        "neutral_citation": "[2009] NZCA 79",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Ganley v Police",
+        "case_name": "Ganley v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": null
+      },
+      {
+        "verbatim": "Police v Hakaria",
+        "case_name": "Police v Hakaria",
+        "neutral_citation": "District Court, North Shore, CRN-4044019792 (8.06.2005)",
+        "court": "NZDC",
+        "year": 2005
+      },
+      {
+        "verbatim": "Ross v Police",
+        "case_name": "Ross v Police",
+        "neutral_citation": "High Court Auckland A85/02 Judgment 10 September 2002",
+        "court": "NZHC",
+        "year": 2002
+      },
+      {
+        "verbatim": "Allen v Police",
+        "case_name": "Allen v Police",
+        "neutral_citation": "High Court Auckland A114-98 Judgment 18 August 1998",
+        "court": "NZHC",
+        "year": 1998
+      },
+      {
+        "verbatim": "R v Pahau",
+        "case_name": "R v Pahau",
+        "neutral_citation": "(2001) 19 CRNZ 23",
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "Police v Hogan",
+        "case_name": "Police v Hogan",
+        "neutral_citation": "Morrinsville District Court CRI 2003-039-1972 reserved decision 12 February 2004",
+        "court": "NZDC",
+        "year": 2004
+      }
+    ],
+    "precedent_application": "Court applied Gallichan v Police as fatal to defence case, holding that once evidence admitted without objection there is no defence in law. Court distinguished Allen v Police line of cases on basis that R v Pahau held community interest in convicting guilty persons outweighs procedural defects that can be rectified by adjournment.",
+    "specific_reasoning": "The Court held at [17]: 'With respect I do not accept Mr Winkler's submission that the Gallichan decision has no application in this case. In my view the effect of attacking the certificate was to challenge the admissibility of the evidential breath test result which had already been admitted into evidence without objection.' And at [41]: 'In this part of the case too the decision in Gallichan v Police (op cit.) is an insurmountable barrier to the defence case. The real purpose of the disclosure point is to invite the court to rule inadmissible the printout of the breath test result. Once that was in without objection there was in law no defence.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Certificate of compliance",
+        "admissible": true,
+        "reason": "Section 75A(4) creates mandatory presumption that certified copy must be treated as such and is conclusive evidence of sufficiency of authority; Gallichan principle applies - once admitted without objection, no defence in law",
+        "quote": "In my view, the effect of s 75A (4) of the Land Transport Act 1998 is to make it mandatory to treat a certificate or certified copy as such, and that the certificate is conclusive evidence of the sufficiency of the authority of the person who signed the document."
+      },
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": true,
+        "reason": "Admitted without objection at hearing; under Gallichan, once admitted without objection there is no defence in law",
+        "quote": "In my view the effect of attacking the certificate was to challenge the admissibility of the evidential breath test result which had already been admitted into evidence without objection."
+      },
+      {
+        "evidence_category": "Booze bus logbook (non-disclosure)",
+        "admissible": true,
+        "reason": "Non-disclosure was oversight not deliberate; adequate explanation provided; appropriate remedy would be adjournment not dismissal; Gallichan principle applies",
+        "quote": "In my view there is adequate explanation for the non-disclosure. The provision of the logbook was overlooked. There was ample time for a further request to be made for it."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case turned on procedural point from Gallichan v Police that objections to admissibility must be raised before evidence is admitted. Court found that once breath test evidence admitted without objection, there was no defence in law. Disclosure issue regarding logbook was addressed but found not to warrant exclusion given it was oversight, adequate explanation provided, and appropriate remedy would be adjournment. Court also addressed s 92 Evidence Act argument about failure to cross-examine witness on certificate authority.",
+    "reasoning_summary": "Judge found information proved. Defence challenges failed on multiple grounds: (1) s 92 Evidence Act objection failed because witness could not reasonably be expected to respond to authority issue; (2) s 75A(4) creates mandatory presumption regarding certificate of compliance; (3) Gallichan principle fatal to defence - once evidence admitted without objection, no defence in law; (4) non-disclosure of logbook was oversight with adequate explanation, and R v Pahau held community interest in convicting guilty outweighs procedural defects rectifiable by adjournment. No s 30 balancing undertaken as evidence not found improperly obtained."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case did not involve a s 30 balancing exercise. The court found the evidence admissible on other grounds (statutory presumption under s 75A(4) and Gallichan procedural principle). The disclosure issue was addressed but not through s 30 framework. Court mentioned s 24(d) NZBORA delay but found it not excessive. All s 30(3) factors coded as not engaged because no s 30 analysis was undertaken.",
+    "processed_date": "2026-07-30T11:29:43.511918",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.53,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'DC Kaitaia CRI-2008-029-580, 28 July 2009'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:29:43.513301",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "fourteen",
+          "start_position": 10247,
+          "end_position": 10255,
+          "parsed_value": 14.0,
+          "context": "hs. The police\nreplied by 28 October 2008 listing >>>fourteen<<< items were attached and closed with the words “If"
+        },
+        {
+          "text": "one",
+          "start_position": 15733,
+          "end_position": 15736,
+          "parsed_value": 1.0,
+          "context": " there had been no, or no worthwhile explanation,\n>>>one<<< of the options has been the dismissal of the proc"
+        },
+        {
+          "text": "one",
+          "start_position": 16913,
+          "end_position": 16916,
+          "parsed_value": 1.0,
+          "context": "as deliberately declined. Here counsel raised the >>>one<<< missing relevant item from a list of\n59 at the cl"
+        },
+        {
+          "text": "two",
+          "start_position": 18286,
+          "end_position": 18289,
+          "parsed_value": 2.0,
+          "context": " the aggravating\ncircumstance alleged of at least >>>two<<< previous relevant convictions.\n[43]\nThe police ma"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

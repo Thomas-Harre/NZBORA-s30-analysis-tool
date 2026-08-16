@@ -1,0 +1,418 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Wind v R",
+    "year": 2024,
+    "citation": "[2024] NZHC 1907",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Grau J",
+    "counsel_prosecution": "M K Story; Crown Solicitor, Wellington",
+    "counsel_defence": "R E O'Hagan, Wellington"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of offensive weapon, unlawful possession of firearm, possession of methamphetamine for supply, possession of cannabis, possession of pipe, failing to carry out obligations in relation to computer search",
+    "offence_categories": [
+      "drugs",
+      "firearms",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "allowed",
+    "note": "District Court ruled initial stop and first two warrantless searches lawful, third search unlawful but evidence admissible. High Court reversed, finding all searches unlawful and evidence inadmissible."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical items seized during warrantless searches: hammer, knife, modified paintball gun, cannabis, methamphetamine, point bags, mobile phone, scales, cash, pipe",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - unlawful traffic stop and three unlawful warrantless searches",
+        "quote": "I find the initial stop was unlawful... I find the s 28 warrantless search was unlawful... I therefore find that the s 18 warrantless search for firearms was unlawful... the final search was unlawful."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Multiple breaches of s 21 NZBORA through unlawful stop and searches"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Given I have found that the initial stop was unlawful, as were the three warrantless searches that followed (one of which is not disputed), all of the evidence has been improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The breaches were serious: I assess this matter on a compounding basis as Ms O'Hagan suggests. I am not satisfied that Mr Wind was stopped for a genuine LTA purpose. Three warrantless searches then followed, all of which I have found to be unlawful. While it is the case that an unlawful search of a car is considered less intrusive than a search of a home, I agree with the submission for Mr Wind that this factor requires greater weight given the number and extent of the breaches of Mr Wind's right not to be subject to unreasonable search and seizure. This factor favours exclusion of the evidence.",
+      "note": "Court emphasized compounding nature of multiple breaches"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "The justifications the sergeant provided for not obtaining warrants cause me concern, as do the unsatisfactory accounts of all three officers involved in the initial traffic stop. There also appears to have been a lack of accurate record keeping, for example, the absence of any recording of what the flags on the police system against Mr Wind related to, or what the reason was to stop the car in the first place. Nor do I accept that the improprieties in the final two searches resulted from genuine resourcing concerns. I am not prepared to find recklessness or bad faith, however, despite Ms O'Hagan's urgings, given that I did not have the advantage of seeing and hearing the evidence. I would instead describe the police actions as, at the very least casual, or possibly careless. In my view, this factor also favours exclusion.",
+      "note": "Court characterized as 'casual' or 'careless' but not reckless or bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the evidence: This factor is self-evident. The evidence is central to the prosecution case. There is no case without it. This factor favours admission.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The seriousness of the offences: On the face of it, they are serious. However, a more nuanced assessment is required. For example, the offensive weapon is a hammer, not an inherently offensive weapon such as a large machete. The most serious charge, possession of methamphetamine for supply, has a maximum penalty of life imprisonment, but that is somewhat academic, when the reality is that the quantity of methamphetamine and the pipe found in the car point to street-level dealing, to fund an addiction. It is not an insignificant quantity, but it is not especially significant either. The presence of a firearm is concerning but it was a modified paintball gun, in the boot and thus not readily accessible to the driver, nor was it capable of being used, when no ammunition accompanied it. The quantity of methamphetamine would likely attract a starting point for sentence in the vicinity of two years' imprisonment with a modest uplift to reflect the presence of the weapons. I assess the seriousness as moderate at most.",
+      "note": "Court conducted nuanced assessment and concluded seriousness was 'moderate at most', which appears to have neutral weight in the balance"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Availability of other investigatory techniques: The obvious alternative was for police to obtain a warrant, in respect of the second and third searches. While it may have turned out not have been practicable to obtain a warrant during those hours, no attempt was made, or even seriously considered. In respect of the search for offensive weapons, police could have made enquiries of Mr Wind regarding the presence of the hammer. In respect of the initial stop, the reason for it remains unclear, but what is clear is that, if police were suspicious that Mr Wind was out at night dealing drugs, they could not use a traffic stop to obtain evidence of such offending. This ground favours exclusion.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "Alternative remedies to exclusion of evidence: there are none.",
+      "note": "Court found no alternative remedies available"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Apprehended physical danger to the police or others: I do not find that there was any apprehended physical danger in respect of any of the searches when Mr Wind was cooperative at the time he was stopped, then he was under arrest and handcuffed in the patrol car, and the car he was driving was moved as soon as the firearm was discovered. This factor also favours exclusion.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Urgency in obtaining the improperly obtained evidence: I do not consider there was any urgency.",
+      "note": "Court found no urgency, which favours exclusion given warrant preference rule"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant weight given to compounding nature of multiple breaches",
+      "quote": "I assess this matter on a compounding basis as Ms O'Hagan suggests... this factor requires greater weight given the number and extent of the breaches of Mr Wind's right not to be subject to unreasonable search and seizure."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted balancing exercise under s 30(2)(b) but did not expressly invoke the 'effective and credible system of justice' limb"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "W v R [2023] NZCA 397 at [52]",
+        "case_name": "W v R",
+        "neutral_citation": "[2023] NZCA 397",
+        "court": "NZCA",
+        "year": 2023
+      },
+      {
+        "verbatim": "Austin Nichols & Co Inc v Stitching Lodestar [2007] NZSC 103, [2008] 2 NZLR 141 at [3]—[5]",
+        "case_name": "Austin Nichols & Co Inc v Stitching Lodestar",
+        "neutral_citation": "[2007] NZSC 103",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Smith v Police [2019] NZHC 2371 at [23] citing R v Williams [2007] NZCA 52; [2007] 3 NZLR 207",
+        "case_name": "Smith v Police",
+        "neutral_citation": "[2019] NZHC 2371",
+        "court": "NZHC",
+        "year": 2019
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52; [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101; [2012] 2 NZLR 305 at [16] and [174]",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "McGarrett v R [2017] NZCA 204 at [18]",
+        "case_name": "McGarrett v R",
+        "neutral_citation": "[2017] NZCA 204",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v T CA301/01, 10 December 2001",
+        "case_name": "R v T",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "Tahapehi v Police [2018] NZHC 2666",
+        "case_name": "Tahapehi v Police",
+        "neutral_citation": "[2018] NZHC 2666",
+        "court": "NZHC",
+        "year": 2018
+      },
+      {
+        "verbatim": "Waite v Police [2019] NZHC 213 at [28]",
+        "case_name": "Waite v Police",
+        "neutral_citation": "[2019] NZHC 213",
+        "court": "NZHC",
+        "year": 2019
+      },
+      {
+        "verbatim": "Kearns v R [2017] NZCA 51",
+        "case_name": "Kearns v R",
+        "neutral_citation": "[2017] NZCA 51",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "McRae v Police [2017] NZHC 2255",
+        "case_name": "McRae v Police",
+        "neutral_citation": "[2017] NZHC 2255",
+        "court": "NZHC",
+        "year": 2017
+      },
+      {
+        "verbatim": "Faauli v R [2019] NZCA 652",
+        "case_name": "Faauli v R",
+        "neutral_citation": "[2019] NZCA 652",
+        "court": "NZCA",
+        "year": 2019
+      },
+      {
+        "verbatim": "Rimine v R [2010] NZCA 462",
+        "case_name": "Rimine v R",
+        "neutral_citation": "[2010] NZCA 462",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Dobson [2008] NZCA 359 at [38]",
+        "case_name": "R v Dobson",
+        "neutral_citation": "[2008] NZCA 359",
+        "court": "NZCA",
+        "year": 2008
+      }
+    ],
+    "precedent_application": "Court applied established principles regarding unlawful traffic stops (McGarrett v R), warrantless searches for offensive weapons (Kearns v R, Waite v Police), warrant preference rule (Smith v Police), and s 30 balancing exercise (Hamed v R, R v Williams)",
+    "specific_reasoning": "Court distinguished cases involving inherently offensive weapons (McRae v Police, Faauli v R) from multi-purpose items like hammers and craft knives (Kearns v R). Applied warrant preference rule strictly given availability of electronic/oral warrant applications and ability to secure vehicle under s 117 SSA. Emphasized compounding nature of multiple breaches in s 30 balancing."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All physical evidence from three warrantless searches (hammer, knife, modified paintball gun, cannabis, methamphetamine, point bags, mobile phone, scales, cash, pipe)",
+        "admissible": false,
+        "reason": "Evidence obtained through unlawful traffic stop and three unlawful warrantless searches; s 30 balancing exercise favoured exclusion given compounding breaches, casual/careless police conduct, availability of alternative investigatory techniques, no urgency or physical danger, and moderate seriousness of offending",
+        "quote": "I find on balance that the evidence obtained as a result of the three warrantless searches should be excluded under s 30 of the Evidence Act 2006."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved compounding unlawfulness across initial traffic stop and three sequential warrantless searches. Court emphasized lack of coherent police accounts, poor record-keeping, and failure to seriously consider warrant applications despite warrant preference rule. Court conducted nuanced assessment of offence seriousness, distinguishing between maximum penalties and likely sentencing outcomes for street-level drug dealing.",
+    "reasoning_summary": "High Court allowed appeal, reversing District Court's finding that initial stop and first two searches were lawful. Court found: (1) traffic stop unlawful as not for genuine LTA purpose; (2) s 28 search for offensive weapons unlawful as no reasonable grounds to suspect hammer intended for bodily harm; (3) s 18 firearms search unlawful as warrant should have been obtained once car secured at station; (4) s 20 drugs search unlawful (not disputed). In s 30 balancing, court emphasized compounding nature of breaches, casual/careless police conduct, availability of warrants and other techniques, absence of urgency or danger, and moderate seriousness of offending. Despite evidence being central to prosecution case, balance favoured exclusion."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment with detailed s 30 analysis. Court explicitly addressed each factor and provided clear direction. Only minor uncertainty is whether factor (d) seriousness of offence should be coded as 'neutral' or 'favours_admission' - coded as neutral given court's conclusion that seriousness was 'moderate at most' and did not appear to weigh in favour of admission in the overall balance.",
+    "processed_date": "2026-07-30T20:00:08.795957",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.99,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:00:08.796277",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 966,
+          "end_position": 971,
+          "parsed_value": 3.0,
+          "context": "e stopped a car Mr Wind was driving and conducted\n>>>three<<< sequential warrantless searches: first for offens"
+        },
+        {
+          "text": "four",
+          "start_position": 4648,
+          "end_position": 4652,
+          "parsed_value": 4.0,
+          "context": "tension of time\n[13]\nThe application to appeal is >>>four<<< days out of time. The Crown raised no objection t"
+        },
+        {
+          "text": "one",
+          "start_position": 7524,
+          "end_position": 7527,
+          "parsed_value": 1.0,
+          "context": "For Mr Wind it is contended that all aspects (bar >>>one<<<) 12 of the District Court's decision are erroneou"
+        },
+        {
+          "text": "three",
+          "start_position": 7742,
+          "end_position": 7747,
+          "parsed_value": 3.0,
+          "context": "poses and is therefore unlawful. Then each of the >>>three<<< subsequent warrantless searches\nwere unlawful. Th"
+        },
+        {
+          "text": "three",
+          "start_position": 8116,
+          "end_position": 8121,
+          "parsed_value": 3.0,
+          "context": " compounding\nunlawfulness and unreasonableness of >>>three<<< warrantless searches conducted after the initial "
+        },
+        {
+          "text": "two",
+          "start_position": 8510,
+          "end_position": 8513,
+          "parsed_value": 2.0,
+          "context": "ndard traffic stop, and in turn each of\nthe first >>>two<<< subsequent warrantless searches were lawful and r"
+        },
+        {
+          "text": "two",
+          "start_position": 8791,
+          "end_position": 8794,
+          "parsed_value": 2.0,
+          "context": "evidence obtained from that search (and the\nother >>>two<<< searches) is nevertheless admissible under s 30 o"
+        },
+        {
+          "text": "three",
+          "start_position": 10189,
+          "end_position": 10194,
+          "parsed_value": 3.0,
+          "context": "for stopping the car. I\nfound the evidence of the >>>three<<< officers involved was contradictory and no clear "
+        },
+        {
+          "text": "three",
+          "start_position": 12732,
+          "end_position": 12737,
+          "parsed_value": 3.0,
+          "context": "on of alcohol.\n[30]\nI find it concerning that the >>>three<<< officers involved did not have a consistent coher"
+        },
+        {
+          "text": "one",
+          "start_position": 13557,
+          "end_position": 13560,
+          "parsed_value": 1.0,
+          "context": "ecks does not retrospectively convert the stop to >>>one<<< with an LTA purpose.\n[32]\nAccordingly, I find the"
+        },
+        {
+          "text": "one",
+          "start_position": 14557,
+          "end_position": 14560,
+          "parsed_value": 1.0,
+          "context": "o\ncause bodily harm. The question of intention is >>>one<<< of inference to be formed from the circumstances\n"
+        },
+        {
+          "text": "two",
+          "start_position": 15646,
+          "end_position": 15649,
+          "parsed_value": 2.0,
+          "context": " to be made in\nevery case, it is notable that the >>>two<<< decisions the Judge relied on for that propositio"
+        },
+        {
+          "text": "two",
+          "start_position": 17010,
+          "end_position": 17013,
+          "parsed_value": 2.0,
+          "context": "about the flags recorded against Mr Wind that the >>>two<<< officers referred\nto when there was no evidence o"
+        },
+        {
+          "text": "three",
+          "start_position": 23775,
+          "end_position": 23780,
+          "parsed_value": 3.0,
+          "context": "d that the initial stop was unlawful, as were the >>>three<<< warrantless searches that followed\n(one of which "
+        },
+        {
+          "text": "one",
+          "start_position": 23817,
+          "end_position": 23820,
+          "parsed_value": 1.0,
+          "context": "ere the three warrantless searches that followed\n(>>>one<<< of which is not disputed), all of the evidence ha"
+        },
+        {
+          "text": "Three",
+          "start_position": 24291,
+          "end_position": 24296,
+          "parsed_value": 3.0,
+          "context": "at Mr Wind was stopped for a genuine LTA purpose.\n>>>Three<<< warrantless searches then followed, all of which "
+        },
+        {
+          "text": "three",
+          "start_position": 24890,
+          "end_position": 24895,
+          "parsed_value": 3.0,
+          "context": "concern, as do the unsatisfactory accounts of all >>>three<<<\nofficers involved in the initial traffic stop. Th"
+        },
+        {
+          "text": "two",
+          "start_position": 25230,
+          "end_position": 25233,
+          "parsed_value": 2.0,
+          "context": "r do I accept that the improprieties in the final >>>two<<< searches\nresulted from genuine resourcing concern"
+        },
+        {
+          "text": "two",
+          "start_position": 26753,
+          "end_position": 26756,
+          "parsed_value": 2.0,
+          "context": " a starting point for sentence in the vicinity of >>>two<<< years' imprisonment\nwith a modest uplift to refle"
+        },
+        {
+          "text": "three",
+          "start_position": 28202,
+          "end_position": 28207,
+          "parsed_value": 3.0,
+          "context": "nce that the evidence obtained as a result of the >>>three<<< warrantless searches should be\nexcluded under s 3"
+        },
+        {
+          "text": "three",
+          "start_position": 28324,
+          "end_position": 28329,
+          "parsed_value": 3.0,
+          "context": " Act 2006.\nResult\n[57]\nThe appeal is allowed. The >>>three<<< warrantless searches were unlawful and/or unreaso"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "T (CA438/2015) v R",
+    "year": 2016,
+    "citation": "[2016] NZCA 148",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Stevens J (Randerson J, Miller J concurring)",
+    "counsel_prosecution": "I R Murray; Crown Law Office, Wellington",
+    "counsel_defence": "N P Chisnall and A M Dawson for Appellant Mr T; M A Stevens and S L Baigent for Appellant Ms N"
+  },
+  "charges_context": {
+    "nature_of_charges": "Incest",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Second appeal - from High Court which upheld District Court admissibility ruling"
+  },
+  "evidence_details": {
+    "type_of_evidence": "DNA analysis from blood sample taken from deceased infant during post-mortem examination",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search or seizure - argued but rejected by Court",
+        "quote": "Mr Chisnall for Mr T, although not by Ms Stevens for Ms N, that there was a breach of s 21 of NZBORA, on the basis that there was a seizure by the police of O's blood... We accept the submission that NZBORA is limited in its application to natural (and legal) persons. This provides an insuperable difficulty for Mr Chisnall's argument which, in fairness, he did not press in oral argument."
+      },
+      {
+        "provision": "non-NZBORA",
+        "description": "Breach of Human Tissue Act 2008 - right to give informed consent to taking of human tissue sample",
+        "quote": "The right which the Crown accepts was breached in this case was the right of Mr T and/or Ms N to give informed consent as immediate family of O to the taking of a sample of human tissue."
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "Court found NZBORA did not apply as deceased infant was not a natural person with rights under NZBORA; breach was of statutory rights under Human Tissue Act 2008"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "For the purposes of the appeal, we accept the Crown concession that there was no lawful basis for taking the blood sample from O's body for the purpose of the police investigation... We will simply assume the evidence was improperly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The privacy and autonomy interests of individuals are regarded as important by the legislature in relation to the taking of human tissue or blood samples (whether from alive or dead persons)... However, in this case there was a lawfully conducted post-mortem to which the appellants consented. That post-mortem involved the taking, for the purposes of the post-mortem, of samples of spleen, liver and heart... The taking of a blood sample in this context may be viewed as a relatively minor intrusion compared with the intrusion of the body lawfully authorised by the Coroners Act in the context of a post-mortem, and consented to by the appellants... In the hierarchy of impropriety, the breach in this case is not of the highest order... Accordingly, at worst any assessment of the seriousness of any intrusion would be moderate.",
+      "note": "Court found right important but intrusion moderate given context of lawful post-mortem to which appellants consented"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "neutral",
+      "quote": "In the Courts below there was no finding of deliberateness or bad faith on behalf of the Police, Coroner or pathologist... The evidence in the District Court was that Detective Durant requested a blood sample in the belief that the Coroner could authorise such a sample to be obtained during the post-mortem procedure. He did not turn his mind to possible processes which might be required under the HTA or the Search and Surveillance Act 2012 (SSA)... There is no factual basis for such a finding [of recklessness] on the material before us... We consider that the nature of the impropriety involved here was at the lower end of the scale, particularly when the police were acting under such pressing time constraints. In particular, the nature of the impropriety was not deliberate, reckless, or done in bad faith. We agree with Mr Murray's submission that in the balancing process this factor is essentially neutral. We view it as more akin to the absence of a negative factor than one that positively supports admission.",
+      "note": "Court characterized as inadvertent, lower end of scale, essentially neutral - absence of negative rather than positive for admission"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence of the DNA analysis derived from the blood sample is undoubtedly high quality evidence. The evidence itself (the blood sample) is real evidence. The DNA analysis (derived from the blood sample) is technical scientific evidence that will be presented by an expert. The conclusions to be drawn (from the DNA analysis) are potentially decisive in terms of quality of proof, meaning it is highly probative evidence. In these circumstances, the nature and quality of the evidence supports its admission.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There is no real dispute between the parties about this factor. It is agreed the charge of incest should be regarded as of moderate seriousness. The fact the older child, S, was the product of incest is an aggravating factor about which the appellants were specifically warned when they were sentenced for that offending.",
+      "note": "Moderate seriousness, aggravated by prior conviction and warning"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Focussing specifically on the detective, in the relatively short timeframe within which the Coroner was required to release the body, he did not consider any other option was available to him... Given the complexities of the law in this area, as evidenced by the legal argument before us, it would be a counsel of perfection to expect the detective in the short time available to have recognised the need for or considered other options such as a search warrant... For the above reasons we treat this factor as either neutral or supportive of the admission of the impugned evidence to a modest extent.",
+      "note": "Court found criticism of police inappropriate given complexities and time constraints; treated as neutral or modestly supportive of admission"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "There is no dispute that the factors mentioned at s 30(3)(f) (alternative remedies to exclusion of the evidence) and (g) (whether the impropriety was necessary to avoid apprehended physical danger) are not relevant to the balancing process.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There is no dispute that the factors mentioned at s 30(3)(f) (alternative remedies to exclusion of the evidence) and (g) (whether the impropriety was necessary to avoid apprehended physical danger) are not relevant to the balancing process.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The balancing factors under the Evidence Act also include whether there was any urgency in obtaining the improperly obtained evidence. We are satisfied there was a relevant degree of urgency in this case. While it is feasible the police may have been able to obtain a warrant prior to the body being released back to the family, given the novelty of the situation and the potentially difficult legal issues involved, we consider criticism of the conduct of the police to be unwarranted... Such action would have served to cause further distress to the grieving family... We have accepted above that there was a degree of urgency, given the Coroners Act considerations already discussed. We have treated such urgency in this case as overlapping with and informing our assessment of the nature of the impropriety.",
+      "note": "Urgency present due to need to release body to family; overlaps with nature of impropriety assessment"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Importance of evidence to Crown case",
+        "direction": "favours_admission",
+        "quote": "There is no doubt the case against the appellants will be significantly weakened if the impugned evidence is not admitted. However, Mr Murray accepted the absence of this evidence would not necessarily spell the end of the case against Mr T and Ms N... We accept it can be difficult to assess the strength of any case until evidence is heard. It seems to us that, while there is an arguable case without the impugned evidence, conviction is not inevitable. In the balance we consider this factor supports admission to a moderate degree."
+      },
+      {
+        "description": "Appellants consented to post-mortem examination",
+        "direction": "favours_admission",
+        "quote": "Relevant to the assessment of the right breached in this case is the fact that, as described at [8] above, both Mr T and Ms N consented to the post-mortem because they wished to know what was the cause of O's death. Nowhere in their affidavits do they assert that there was any concern at that time about the taking of blood per se."
+      },
+      {
+        "description": "Availability per se of other investigatory techniques",
+        "direction": "neutral",
+        "quote": "In summary, there are no other investigatory techniques that might have been effectively utilised by the police at the time the blood sample was taken, even if they had been aware of their availability. In any event, we do not see this factor as carrying much weight one way or the other in terms of the overall balancing exercise."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "moderate weight, reduced by context of lawful post-mortem and consent",
+      "quote": "The critical point is that the appellants were asked whether they consented to a post-mortem examination. An affirmative answer was given by both to a procedure that inevitably involved significant invasion into the body of O. Other samples of human tissue were taken and preserved under the provisions of the Coroners Act. Compared with such invasion, the taking of a blood sample is in a much less significant or intrusive category."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We also refer to the statutory consideration in s 30(2)(b) requiring the Court to 'take proper account of the need for an effective and credible system of justice'. While this should not be treated as support for the end justifying the means, here the applicable factors suggest a credible system would favour the use of the impugned evidence in relation to the charges. In all the circumstances of this case we consider the balance comes down clearly in favour of admissibility."
+    },
+    "note": "Court found exclusion would be disproportionate to impropriety; balance clearly favoured admissibility"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Takamore v Clarke [2012] NZSC 116, [2013] 2 NZLR 733",
+        "case_name": "Takamore v Clarke",
+        "neutral_citation": "[2012] NZSC 116",
+        "court": "NZSC",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377, (2002) 19 CRNZ 165 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Wi v R [2009] NZSC 121, [2010] 2 NZLR 11",
+        "case_name": "Wi v R",
+        "neutral_citation": "[2009] NZSC 121",
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "T v S [Guardianship] [2005] NZFLR 466 (CA)",
+        "case_name": "T v S",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Grant [2009] 2 SCR 353, 2009 SCC 32",
+        "case_name": "R v Grant",
+        "neutral_citation": "2009 SCC 32",
+        "court": "other_jurisdiction",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "Court applied Hamed v R framework for s 30 balancing exercise. Distinguished NZBORA application based on Hamed's definition of search/seizure but found NZBORA inapplicable to deceased persons. Applied Takamore v Clarke regarding importance of proper treatment of human remains and cultural considerations. Referenced Shaheed regarding importance of evidence to Crown case as relevant factor.",
+    "specific_reasoning": "Court engaged extensively with Supreme Court judgments in Hamed regarding interpretation of s 30(3) factors, particularly: (1) whether 'nature and quality' of evidence includes importance to Crown case (following McGrath J's approach); (2) relevance of unavailability of other investigatory techniques (noting different views among Hamed judges); (3) treatment of urgency factor. Court also applied Takamore principles regarding cultural and spiritual significance of human remains, but found these considerations reduced in weight given appellants' consent to invasive post-mortem."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "DNA analysis from blood sample",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to impropriety - breach moderate given context of lawful consented post-mortem; impropriety inadvertent not deliberate; evidence high quality; offence moderately serious with aggravating factors; urgency present; no other realistic investigatory techniques available at time",
+        "quote": "Drawing all these threads together we consider that exclusion of the impugned evidence would be disproportionate to the gravity of the breach... In all the circumstances of this case we consider the balance comes down clearly in favour of admissibility."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Unusual case involving DNA evidence from deceased infant obtained during post-mortem examination; intersection of Coroners Act, Human Tissue Act and criminal investigation; cultural considerations regarding treatment of deceased child's remains; appellants had consented to post-mortem but not specifically to blood sample for police investigation; time pressure due to requirement to release body to family; previous conviction for same offence with judicial warning",
+    "reasoning_summary": "Court found evidence improperly obtained due to breach of Human Tissue Act consent requirements, but exclusion disproportionate. Key factors: (1) intrusion moderate given lawful invasive post-mortem to which appellants consented; (2) impropriety inadvertent, not deliberate or reckless, in context of time pressure and legal complexity; (3) evidence high quality and moderately important to Crown case; (4) offence moderately serious, aggravated by prior conviction and warning; (5) urgency present due to need to release body; (6) no realistic alternative investigatory techniques available at time. Cultural concerns acknowledged but reduced in weight given consent to post-mortem. Balance clearly favoured admission to support effective and credible system of justice."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "nzbora_analysis.rights_breached - Court rejected s 21 NZBORA breach but accepted statutory HTA breach; coded as non-NZBORA",
+      "s30_3_factors.b_nature_of_impropriety.direction - Court said 'essentially neutral' and 'absence of negative factor' rather than positive for admission; coded as neutral",
+      "s30_3_factors.e_other_investigatory_techniques.direction - Court said 'neutral or supportive of admission to modest extent'; coded as neutral given equivocation"
+    ],
+    "reviewer_notes": "Complex case with extensive discussion of whether NZBORA engaged (ultimately not). Court's treatment of nature of impropriety as 'essentially neutral' and 'absence of negative factor' is somewhat ambiguous - could be read as very weakly favouring admission but coded as neutral given court's explicit characterization. Court engaged with importance of evidence to Crown case as 'other factor' despite debate about whether it falls within s 30(3)(c). Cultural considerations discussed at length but ultimately given reduced weight due to consent to post-mortem.",
+    "processed_date": "2026-07-30T14:40:25.955610",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 1.0,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:40:25.955996",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 3984,
+          "end_position": 3987,
+          "parsed_value": 1.0,
+          "context": "lants, who must have committed incest on at least >>>one<<< further occasion\nsince the earlier conviction. An"
+        },
+        {
+          "text": "Three",
+          "start_position": 4081,
+          "end_position": 4086,
+          "parsed_value": 3.0,
+          "context": "on. An investigation into this was commenced.\n[2]\n>>>Three<<< months later, O was found dead at the home of Ms "
+        },
+        {
+          "text": "two",
+          "start_position": 7317,
+          "end_position": 7320,
+          "parsed_value": 2.0,
+          "context": "hether he had any\nchildren. Mr T said that he had >>>two<<< children, S and O, the latter being a baby born o"
+        },
+        {
+          "text": "five",
+          "start_position": 7547,
+          "end_position": 7551,
+          "parsed_value": 5.0,
+          "context": "ued prohibiting contact between Mr T and Ms N for >>>five<<< days. On returning to the police station\nSergeant"
+        },
+        {
+          "text": "ten",
+          "start_position": 9966,
+          "end_position": 9969,
+          "parsed_value": 10.0,
+          "context": " body necessary\nor desirable.”\n[11]\nApproximately >>>ten<<< minutes after receiving the formal direction from"
+        },
+        {
+          "text": "one",
+          "start_position": 10528,
+          "end_position": 10531,
+          "parsed_value": 1.0,
+          "context": "e or condition causing it”, Dr Hung recorded: “[n]>>>one<<< identified”.\n[12]\nDuring the post-mortem examinat"
+        },
+        {
+          "text": "three",
+          "start_position": 12649,
+          "end_position": 12654,
+          "parsed_value": 3.0,
+          "context": "rently held at the\nDunedin Hospital Mortuary. The >>>three<<< samples remain frozen and Dr Hung considered they"
+        },
+        {
+          "text": "three",
+          "start_position": 13008,
+          "end_position": 13013,
+          "parsed_value": 3.0,
+          "context": "\nInvestigations (Bodily Samples) Act 1995 and all >>>three<<< samples were submitted to the ESR for analysis.\nT"
+        },
+        {
+          "text": "one",
+          "start_position": 18311,
+          "end_position": 18314,
+          "parsed_value": 1.0,
+          "context": "ers Act only authorises the taking of samples for >>>one<<< of\nthe purposes listed in s 3 of the Coroners Act"
+        },
+        {
+          "text": "two",
+          "start_position": 29285,
+          "end_position": 29288,
+          "parsed_value": 2.0,
+          "context": "ct after the tangi hence the conversations at the\n>>>two<<< memorial meetings. The insult to his body and his"
+        },
+        {
+          "text": "one",
+          "start_position": 36934,
+          "end_position": 36937,
+          "parsed_value": 1.0,
+          "context": "ore akin to the\nabsence of a negative factor than >>>one<<< that positively supports admission.\nNature and qu"
+        },
+        {
+          "text": "one",
+          "start_position": 37139,
+          "end_position": 37142,
+          "parsed_value": 1.0,
+          "context": "of the Evidence Act is subject\nto some debate. On >>>one<<< view this factor is focussed on the evidence itse"
+        },
+        {
+          "text": "two",
+          "start_position": 44484,
+          "end_position": 44487,
+          "parsed_value": 2.0,
+          "context": "levant evidential material. Given the presence of >>>two<<< children at the house,\nS (known to be the child o"
+        },
+        {
+          "text": "three",
+          "start_position": 44816,
+          "end_position": 44821,
+          "parsed_value": 3.0,
+          "context": "ct that, after the completion of the post-mortem, >>>three<<< samples\nof human tissue were taken by Dr Hung for"
+        },
+        {
+          "text": "one",
+          "start_position": 45107,
+          "end_position": 45110,
+          "parsed_value": 1.0,
+          "context": " to be sought under the SSA to seize for analysis >>>one<<< or more of the samples of\nspleen, heart or liver."
+        },
+        {
+          "text": "three",
+          "start_position": 45382,
+          "end_position": 45387,
+          "parsed_value": 3.0,
+          "context": "e police had\nbecome aware of the existence of the >>>three<<< samples of human tissue.\n[62]\nMr Chisnall argues "
+        },
+        {
+          "text": "One",
+          "start_position": 47906,
+          "end_position": 47909,
+          "parsed_value": 1.0,
+          "context": "2016)\n2016 WL 2621631\n © Thomson Reuters.\n15\n[66]\n>>>One<<< further point. We record that at birth O had a Gu"
+        },
+        {
+          "text": "one",
+          "start_position": 48714,
+          "end_position": 48717,
+          "parsed_value": 1.0,
+          "context": "we do not see this factor as carrying much weight >>>one<<< way or the other in terms of the overall\nbalancin"
+        },
+        {
+          "text": "one",
+          "start_position": 51550,
+          "end_position": 51553,
+          "parsed_value": 1.0,
+          "context": "s propensity\nevidence. 75 Ms N made statements to >>>one<<< of the officers attending the domestic violence i"
+        },
+        {
+          "text": "nine",
+          "start_position": 61354,
+          "end_position": 61358,
+          "parsed_value": 9.0,
+          "context": "pm on the same day thus giving a window of around >>>nine<<< and a half hours for the police to\nmake decisions"
+        },
+        {
+          "text": "six",
+          "start_position": 62262,
+          "end_position": 62265,
+          "parsed_value": 6.0,
+          "context": "3)(c).\n58\nThe DNA analysis indicated that Mr T is >>>six<<< hundred thousand times more likely to be O's biol"
+        },
+        {
+          "text": "hundred",
+          "start_position": 62266,
+          "end_position": 62273,
+          "parsed_value": 100.0,
+          "context": ").\n58\nThe DNA analysis indicated that Mr T is six >>>hundred<<< thousand times more likely to be O's biological f"
+        },
+        {
+          "text": "thousand times",
+          "start_position": 62274,
+          "end_position": 62288,
+          "parsed_value": 1000.0,
+          "context": "e DNA analysis indicated that Mr T is six hundred >>>thousand times<<< more likely to be O's biological father\nthan anot"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

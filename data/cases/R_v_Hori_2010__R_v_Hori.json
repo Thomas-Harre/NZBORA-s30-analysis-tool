@@ -1,0 +1,293 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Hori",
+    "year": 2010,
+    "citation": "[2010] DCR 798",
+    "court": "NZDC",
+    "court_location": "Tauranga",
+    "judge_name": "Judge L M Bidois",
+    "counsel_prosecution": "S Simmers",
+    "counsel_defence": "R Plunkett"
+  },
+  "charges_context": {
+    "nature_of_charges": "Participation in a criminal group, possession of cannabis for supply, selling cannabis",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility hearing pursuant to s 344A application"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Statements made by the accused to Constable Akuhata on 9 January 2009 concerning the Tu Mana gang",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "The fundamental right breached was the failure to give Bill of Rights before engaging in social conversation."
+      },
+      {
+        "provision": "s 23(4)",
+        "description": "Right to refrain from making a statement",
+        "quote": "Everyone arrested has the right to be informed of the reason for arrest and to consult a lawyer without delay, and be informed of the right to refrain from making a statement, s 23(1) and (4) New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The accused was not a fully informed suspect. The failure to give Bill of Rights is an important breach."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "I am therefore of the view that on the balance of probabilities the statement taken at 10.45 am was unfairly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The fundamental right breached was the failure to give Bill of Rights before engaging in social conversation... The failure to give Bill of Rights is an important breach.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "I have no doubt that nothing that Constable Akuhata did was in bad faith. It just happened to be an evolving process with advice being given from the sideline.",
+      "note": "Court found no bad faith but criticized the interview process as poorly handled"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence sought to be admitted is important to the participation charge",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "While the accused was arrested for 'serious offence of possession for supply', the court did not weigh this in the s 30 balancing exercise"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "other investigatory techniques and other evidence could well establish the facts sought to be proved by this statement. If the accused is part of the Tu Mana gang then the Police would have access to a wide range of evidence to prove this e.g. association, sightings, wearing a patch, previous admissions, presence at address, etc.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Degree of involuntariness about the accused's conduct - accused was motivated to repair perceived damage to his president rather than making a free choice to speak",
+        "direction": "favours_exclusion",
+        "quote": "The accused was simply motivated to address some perceived wrongdoing to his president. The giving of such Bill of Rights had been overborne by the accused's need in his mind to repair such damage. Accordingly the accused was not a fully informed suspect... In this case there was a degree of involuntariness about the accused's conduct."
+      },
+      {
+        "description": "Poor handling of interview process - piecemeal rather than single comprehensive interview",
+        "direction": "favours_exclusion",
+        "quote": "The whole interview process should have been handled better. Constable Akuhata was fully briefed given the delay between incident and arrest. A single interview should have been conducted as opposed to one on a piecemeal basis."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded exclusion was appropriate remedy after balancing exercise"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Gebremichael (CA 19/06)",
+        "case_name": "R v Gebremichael",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Jones (CA 312/92)",
+        "case_name": "R v Jones",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Hawea CA 659/08",
+        "case_name": "R v Hawea",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Forester, High Court, Hamilton, CRI206/879/459",
+        "case_name": "R v Forester",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": null
+      },
+      {
+        "verbatim": "R v Ballard CA128/03",
+        "case_name": "R v Ballard",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "R v Collins, CA388/09",
+        "case_name": "R v Collins",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "Court distinguished R v Hawea on the facts, noting that in Hawea the accused wanted to make a statement whereas here there was a degree of involuntariness. Court applied R v Forester principle that law places duty on Police to facilitate exercise of rights. Court cited R v Collins regarding caution not being a ritual incantation but an important procedure to alert interviewee of constitutional rights.",
+    "specific_reasoning": "The court applied the three-tier approach from R v Hawea to confessional statements. It relied on R v Forester for the proposition that the law places a duty on Police to facilitate exercise of rights, not on individuals to positively assert them. The court distinguished Hawea because in that case the accused wanted to make a statement, whereas here there was involuntariness in the accused's conduct."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Notebook entries taken at 10.45 am concerning Tu Mana gang",
+        "admissible": false,
+        "reason": "Statement unfairly obtained due to failure to give Bill of Rights before social conversation; accused's engagement tainted by desire to repair perceived damage to president; degree of involuntariness; other investigatory techniques available",
+        "quote": "Accordingly I rule the notebook entries taken at 10.45 am are not admissible."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The case involved an unusual sequence where police engaged in an uncautioned 'social conversation' about gang membership, then attempted to formalize it by re-cautioning and re-interviewing. The accused's motivation to retract references to 'Rats the President' created a degree of involuntariness that tainted the subsequent formal statement. The court found the accused was not a fully informed suspect despite being given Bill of Rights at 10.45 am because his engagement was driven by desire to repair perceived damage from the earlier uncautioned conversation.",
+    "reasoning_summary": "The court found the statement unfairly obtained primarily because: (1) no Bill of Rights were given before the social conversation that generated the evidence; (2) the accused's subsequent formal statement was tainted by his motivation to retract gang-related comments rather than being a free choice to speak; (3) there was a degree of involuntariness in the accused's conduct; (4) the interview process was poorly handled in a piecemeal fashion. While the court acknowledged the officer acted in good faith and the evidence was important, it found exclusion proportionate given the important rights breach and availability of other investigatory techniques."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The court's s 30 analysis is relatively clear. The judge explicitly engaged in the balancing exercise and identified several factors. The finding of unfairness was based on the failure to give Bill of Rights before the social conversation and the resulting taint on the subsequent formal statement. The court's conclusion that exclusion was the appropriate remedy was clearly stated.",
+    "processed_date": "2026-07-30T12:07:43.970391",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.72,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: '[2010] DCR 798'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:07:43.971874",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 640,
+          "end_position": 645,
+          "parsed_value": 3.0,
+          "context": "S\nJudge L M Bidois\nCharge\n[1]\nThe accused faces a >>>three<<< count indictment, with Patrick McConnell, Sonny S"
+        },
+        {
+          "text": "two",
+          "start_position": 1671,
+          "end_position": 1674,
+          "parsed_value": 2.0,
+          "context": "ed's fingerprints were subsequently identified on >>>two<<< of the 17 tinnies found.\n\nR v Hori, DC Tauranga C"
+        },
+        {
+          "text": "seven",
+          "start_position": 3152,
+          "end_position": 3157,
+          "parsed_value": 7.0,
+          "context": " general conversation took place. At the end of a >>>seven<<< question and answer exchange at 10.39 am the\naccu"
+        },
+        {
+          "text": "six",
+          "start_position": 3330,
+          "end_position": 3333,
+          "parsed_value": 6.0,
+          "context": "sed was cautioned and\ngiven his Bill of Rights. A >>>six<<< question and answer exchange took place which was"
+        },
+        {
+          "text": "three",
+          "start_position": 9170,
+          "end_position": 9175,
+          "parsed_value": 3.0,
+          "context": "was of the view the legislative scheme revealed a >>>three<<< tier\napproach to confessional statements. If an e"
+        },
+        {
+          "text": "one",
+          "start_position": 9649,
+          "end_position": 9652,
+          "parsed_value": 1.0,
+          "context": "h the confessional statement was obtained becomes >>>one<<< of the number of balancing factors set out\nin s 3"
+        },
+        {
+          "text": "three",
+          "start_position": 11251,
+          "end_position": 11256,
+          "parsed_value": 3.0,
+          "context": "elay.”\nDecision:\n[25]\nThe accused was interviewed >>>three<<< and a half months after the seizure of cannabis t"
+        },
+        {
+          "text": "two",
+          "start_position": 11314,
+          "end_position": 11317,
+          "parsed_value": 2.0,
+          "context": "alf months after the seizure of cannabis tinnies, >>>two<<< of which\nhad his fingerprints on. Despite protest"
+        },
+        {
+          "text": "one",
+          "start_position": 14996,
+          "end_position": 14999,
+          "parsed_value": 1.0,
+          "context": "nterview should have been conducted as opposed to >>>one<<< on a piecemeal basis.\n\nR v Hori, DC Tauranga CRI-"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

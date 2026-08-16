@@ -1,0 +1,323 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Haliday v R",
+    "year": 2017,
+    "citation": "[2017] NZCA 108",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Miller J, Mallon J, Peters J",
+    "counsel_prosecution": "P D Marshall and C J Hurd; Crown Law Office, Wellington",
+    "counsel_defence": "E J Forster"
+  },
+  "charges_context": {
+    "nature_of_charges": "Two charges (including one representative charge) of supplying methamphetamine, possession of methamphetamine for supply, possession of a pipe for the purpose of smoking methamphetamine, and possession of cannabis for the purpose of sale",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Leave to appeal granted; appeal against pre-trial order of Judge Rea in Napier District Court declining to exclude evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "19.6 grams of methamphetamine, 34 grams of cannabis and $7,190 in cash",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right not to be subject to unreasonable search and seizure",
+        "quote": "The right breached was the right not to be subject to unreasonable search and seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The right breached was the right not to be subject to unreasonable search and seizure. This right protects a person's right to privacy."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Constable Wells informed Mr Haliday that he was going to be searched for stolen property. A constable is not empowered to conduct such a search. The search was unlawful and as a result the Judge determined that the evidence was obtained improperly within the meaning of s 30(2) of the Act",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "The right breached was the right not to be subject to unreasonable search and seizure. This right protects a person's right to privacy. That said, nothing in the manner in which the search was conducted was inappropriate and it does not appear to have extended beyond Mr Haliday's jacket pockets. Also, although conducted in a public place, there is no evidence that anyone else was present in the street other than the occupants of the vehicle.",
+      "note": "Court acknowledged importance of right but found intrusion limited in scope and manner"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "It is apparent from Constable Wells' evidence that he believed he was empowered to search for stolen property. He was mistaken in that respect. That said, there is nothing to suggest that he acted recklessly or in bad faith, or that he deliberately flouted the SSA.",
+      "note": "Officer made a mistake about his powers but did not act deliberately, recklessly or in bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained is of high quality and is probative.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The methamphetamine found in Mr Haliday's jacket pocket is relevant to and probative of the possession for supply charge. Such a charge is moderately serious. If convicted, Mr Haliday would be sentenced under 'band two' of the guidelines in R v Fatu. Band two is for possession of quantities between five and 250 grams of methamphetamine and, as a general rule, attracts a starting point of between three and nine years' imprisonment. The quantity involved in the present case would likely mean a starting point at the lower end of that range.",
+      "note": "Court characterized offence as 'moderately serious'"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The only alternative technique suggested is a search by consent. We agree with the Judge's assessment that consent was unlikely to be forthcoming.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "We accept the submission for Mr Haliday that there are no alternative remedies.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "We are divided on whether there was any reason to apprehend physical danger, but our decision does not turn on this point.",
+      "note": "Court was divided on this factor and did not rely on it"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Clearly any search was required to be conducted at the scene. Failing that, the evidence would have been lost.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Availability of lawful search power (s 27 SSA for offensive weapons) that could have been invoked",
+        "direction": "favours_admission",
+        "quote": "the balancing test needs to be applied in the context that in the circumstances Constable Wells would have had a legitimate right to search the defendant if he had told him he was looking for offensive weapons. In other words if he had enunciated his full reasons to the defendant there would have been a lawful basis for the search and the balancing considerations under s 30 would not need to be considered."
+      },
+      {
+        "description": "Manner in which search was conducted",
+        "direction": "favours_admission",
+        "quote": "nothing in the conduct of the search itself was improper"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Impropriety arose from mistake in invoking non-existent power, but conduct of search itself was proper",
+      "quote": "The impropriety in this case arises from the mistake in invoking a non-existent power to search. But nothing in the conduct of the search itself was improper"
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded exclusion would not be proportionate given nature of impropriety and seriousness of offending"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Rimine v R [2010] NZCA 462",
+        "case_name": "Rimine v R",
+        "neutral_citation": "[2010] NZCA 462",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Sanders [1994] 3 NZLR 450 (CA)",
+        "case_name": "R v Sanders",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Gillies v R [2016] NZCA 289",
+        "case_name": "Gillies v R",
+        "neutral_citation": "[2016] NZCA 289",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Fatu [2006] 2 NZLR 72 (CA)",
+        "case_name": "R v Fatu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Haliday [2016] NZDC 18193",
+        "case_name": "R v Haliday",
+        "neutral_citation": "[2016] NZDC 18193",
+        "court": "NZDC",
+        "year": 2016
+      }
+    ],
+    "precedent_application": "Court applied Rimine v R and Gillies v R to determine whether officer had reasonable grounds to suspect possession of offensive weapon. Court was divided on this issue, with majority finding circumstances more similar to Gillies (immediate concern based on clothing and behaviour) than Rimine (insufficient grounds for suspicion). Court applied R v Fatu sentencing guidelines to assess seriousness of offence.",
+    "specific_reasoning": "The majority (Miller and Mallon JJ) distinguished Rimine on basis that potential threat was more immediate in present case, and found circumstances more analogous to Gillies where defendant's clothing and behaviour gave rise to immediate concern. Peters J disagreed, finding circumstances insufficient to establish reasonable grounds to suspect possession of offensive weapon, noting that nervousness alone is insufficient per Rimine and nothing suggested intent to use item in pocket to cause bodily injury."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "19.6 grams of methamphetamine, 34 grams of cannabis and $7,190 in cash",
+        "admissible": true,
+        "reason": "Exclusion would not be proportionate response to impropriety which arose from mistake in invoking non-existent power, where conduct of search itself was proper and offending was serious",
+        "quote": "we do not consider that exclusion of the evidence would be a proportionate response to the impropriety"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Court was divided on whether officer had reasonable grounds to suspect possession of offensive weapon under s 27 SSA. Majority found grounds existed, which affected assessment of nature and extent of impropriety. District Court judge had found officer could have lawfully searched under s 27 if he had articulated correct grounds, which was relevant to proportionality assessment.",
+    "reasoning_summary": "Court of Appeal dismissed appeal against admission of evidence obtained in unlawful search. While search was improperly obtained because officer invoked non-existent power to search for stolen property, majority found officer had reasonable grounds to suspect possession of offensive weapon and could have lawfully searched under s 27 SSA. Impropriety arose from mistake about powers rather than improper conduct. Balancing factors under s 30(3) favoured admission: intrusion on privacy right was limited, impropriety was inadvertent mistake not deliberate wrongdoing, evidence was high quality and probative, offence was moderately serious, consent unlikely, no alternative remedies, and urgency existed. Exclusion would be disproportionate response to the impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [
+      "s30_3_factors.g_avoid_physical_danger.direction"
+    ],
+    "reviewer_notes": "Court was explicitly divided on factor (g) physical danger, with majority and Peters J disagreeing on whether officer had reasonable grounds to suspect possession of offensive weapon. This affected their assessment of the nature of the impropriety but not the ultimate outcome. Factor (g) coded as neutral because court stated decision did not turn on this point.",
+    "processed_date": "2026-07-30T15:04:37.916018",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.97,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:04:37.916396",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 2043,
+          "end_position": 2046,
+          "parsed_value": 2.0,
+          "context": "]\nMr Haliday faces trial in the District Court on >>>two<<< charges (including one representative charge) of\n"
+        },
+        {
+          "text": "one",
+          "start_position": 2066,
+          "end_position": 2069,
+          "parsed_value": 1.0,
+          "context": "l in the District Court on two charges (including >>>one<<< representative charge) of\nsupplying methamphetami"
+        },
+        {
+          "text": "two",
+          "start_position": 3393,
+          "end_position": 3396,
+          "parsed_value": 2.0,
+          "context": "e police as a suspicious vehicle. On arrival, the >>>two<<<\npeople who were in the vehicle told Constable Wel"
+        },
+        {
+          "text": "Two",
+          "start_position": 3565,
+          "end_position": 3568,
+          "parsed_value": 2.0,
+          "context": " was walking down the street towards the vehicle. >>>Two<<< other constables then arrived\nat the scene.\n[6]\nH"
+        },
+        {
+          "text": "one",
+          "start_position": 4410,
+          "end_position": 4413,
+          "parsed_value": 1.0,
+          "context": " the camouflage jacket matched the description of >>>one<<< worn\nby a male who the police believed had been i"
+        },
+        {
+          "text": "one",
+          "start_position": 8229,
+          "end_position": 8232,
+          "parsed_value": 1.0,
+          "context": "fensive weapons or disabling substances\n(4)\nEvery >>>one<<< is liable to imprisonment for a term not exceedin"
+        },
+        {
+          "text": "one",
+          "start_position": 10031,
+          "end_position": 10034,
+          "parsed_value": 1.0,
+          "context": " was wearing a jacket matching the description of >>>one<<< worn by a person\nbelieved to be involved in steal"
+        },
+        {
+          "text": "two",
+          "start_position": 10269,
+          "end_position": 10272,
+          "parsed_value": 2.0,
+          "context": "ay contrasted these facts with those appearing in >>>two<<< other relevant authorities:\nRimine v R and Gillie"
+        },
+        {
+          "text": "four",
+          "start_position": 14625,
+          "end_position": 14629,
+          "parsed_value": 4.0,
+          "context": "is pocket to cause bodily injury. The presence of >>>four<<< constables at the time of the search would have\nf"
+        },
+        {
+          "text": "two",
+          "start_position": 16484,
+          "end_position": 16487,
+          "parsed_value": 2.0,
+          "context": "victed, Mr Haliday would be sentenced\nunder “band >>>two<<<” of the guidelines in R v Fatu. 14 Band two is fo"
+        },
+        {
+          "text": "two",
+          "start_position": 16528,
+          "end_position": 16531,
+          "parsed_value": 2.0,
+          "context": "“band two” of the guidelines in R v Fatu. 14 Band >>>two<<< is for possession of quantities between\nfive and "
+        },
+        {
+          "text": "five",
+          "start_position": 16572,
+          "end_position": 16576,
+          "parsed_value": 5.0,
+          "context": " Band two is for possession of quantities between\n>>>five<<< and 250 grams of methamphetamine and, as a genera"
+        },
+        {
+          "text": "three",
+          "start_position": 16671,
+          "end_position": 16676,
+          "parsed_value": 3.0,
+          "context": "eneral rule, attracts a starting point of between >>>three<<<\n\nHaliday v R, [2017] NZCA 108 (2017)\n2017 WL 1330"
+        },
+        {
+          "text": "nine",
+          "start_position": 16756,
+          "end_position": 16760,
+          "parsed_value": 9.0,
+          "context": " (2017)\n2017 WL 1330637\n © Thomson Reuters.\n7\nand >>>nine<<< years' imprisonment. The quantity involved in the"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

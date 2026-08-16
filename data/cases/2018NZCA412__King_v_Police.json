@@ -1,0 +1,186 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "King v Police",
+    "year": 2018,
+    "citation": "[2018] NZCA 412",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Gilbert J, Mallon J, Dunningham J",
+    "counsel_prosecution": "K Peirse-O'Byrne; Crown Law Office, Wellington",
+    "counsel_defence": "A J Haskett"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol under s 56(1) of the Land Transport Act 1998",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "This is an application for leave to bring a second appeal to the Court of Appeal, following dismissal of appeal in the High Court. The application was declined."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Police officers' evidence about their dealings with Mr King concerning his right to consult a lawyer",
+    "evidence_categories": [
+      "statement_confession",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer",
+        "quote": "Mr Haskett contended at the hearing in the District Court that Mr King was deprived of his right to consult and instruct a lawyer of his choice."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The High Court found that the evidence of Mr King's dealings with the police officers on the issue of the provision of legal advice was not obtained unfairly, and that the evidence would have been admissible in any event applying the balancing test in s 30 of the Evidence Act 2006."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "the Judge found that the evidence of Mr King's dealings with the police officers on the issue of the provision of legal advice was not obtained unfairly.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "The Court of Appeal judgment does not discuss this factor."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "The Court of Appeal judgment does not discuss this factor."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "The Court of Appeal judgment does not discuss this factor."
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "The Court of Appeal judgment does not discuss this factor."
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "The Court of Appeal judgment does not discuss this factor."
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "The Court of Appeal judgment does not discuss this factor."
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "The Court of Appeal judgment does not discuss this factor."
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "The Court of Appeal judgment does not discuss this factor."
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The High Court found the evidence was not obtained unfairly, but stated it would have been admissible in any event applying the s 30 balancing test. The Court of Appeal judgment does not detail the s 30 analysis, only noting that the High Court applied it."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [],
+    "precedent_application": "No precedents cited in the Court of Appeal judgment.",
+    "specific_reasoning": "The Court of Appeal focused on the fact-specific nature of the issues and the existence of concurrent factual findings in the lower courts. The Court noted that it must not grant leave for a second appeal unless satisfied that the proposed appeal involves a matter of general or public importance or a miscarriage of justice has occurred, and that it will be slow to grant leave where the proposed appeal cannot succeed unless concurrent factual findings are disturbed."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Police officers' evidence about dealings with Mr King",
+        "admissible": true,
+        "reason": "High Court found evidence was not obtained unfairly and would have been admissible applying s 30 balancing test. District Court preferred police officers' evidence over Mr King's evidence.",
+        "quote": "the Judge found that the evidence of Mr King's dealings with the police officers on the issue of the provision of legal advice was not obtained unfairly. Further, the Judge found that the evidence would have been admissible in any event applying the balancing test in s 30 of the Evidence Act 2006."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a procedural breach of the Chief Justice's Practice Note on Police Questioning (failure to ask Mr King to sign notebook entries to confirm accuracy), but the High Court found this did not render the evidence unfairly obtained. The case also involved concurrent factual findings across two court levels preferring police evidence over the defendant's evidence.",
+    "reasoning_summary": "The Court of Appeal declined leave for a second appeal on the basis that the proposed appeal did not raise any matter of general or public importance, the issues were fact-specific, and there were concurrent factual findings in the courts below that were plainly available on the evidence. The Court found no indication of any risk that a miscarriage of justice had occurred."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_2b_balance.proportionality_determination"
+    ],
+    "reviewer_notes": "This is a Court of Appeal judgment on a leave application, not a full appeal decision. The judgment references the High Court's s 30 analysis but does not reproduce it in detail. The High Court found the evidence was not improperly obtained, so the s 30(3) factors were likely not engaged in detail (though the High Court stated it would have admitted the evidence under s 30 in any event). The Court of Appeal judgment itself does not engage with s 30 factors, focusing instead on the leave criteria under s 237(2) of the Criminal Procedure Act 2011.",
+    "processed_date": "2026-07-30T15:48:27.764409",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.59,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:48:27.765112",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 4544,
+          "end_position": 4547,
+          "parsed_value": 1.0,
+          "context": "so present.\nThe Judge put the notebook entries to >>>one<<< side in reaching his factual findings. 5\n[7]\nOn a"
+        },
+        {
+          "text": "two",
+          "start_position": 5504,
+          "end_position": 5507,
+          "parsed_value": 2.0,
+          "context": "e Ronayne was wrong to prefer the evidence of the >>>two<<< police\nofficers over that of Mr King. 10\n\nKing v "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

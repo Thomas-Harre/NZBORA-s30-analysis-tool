@@ -1,0 +1,1168 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Murray v R",
+    "year": 2016,
+    "citation": "[2016] NZCA 221",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Winkelmann J (reasons of the Court given by)",
+    "counsel_prosecution": "G J Burston for Respondent; Crown Law Office, Wellington for Respondent",
+    "counsel_defence": "C B Wilkinson-Smith for Appellant Murray; N P Chisnall and J C Harder for Appellant Yates; Public Defence Service, Wellington for Appellant Yates"
+  },
+  "charges_context": {
+    "nature_of_charges": "Methamphetamine-related offending including manufacturing methamphetamine, supplying methamphetamine, conspiracy to supply, offering to supply, possession of precursor substances and equipment",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "varied",
+    "note": "Frank Murray's appeal allowed in part (convictions on counts 37 and 39 quashed, retrial ordered, sentence reduced); Curtis Yates' appeal dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Multiple categories: items found during searches (2008, October 2012, November 2012), intercepted telephone conversations and text messages, admissions made on arrest, financial evidence of cash expenditure and deposits",
+    "evidence_categories": [
+      "drugs_physical",
+      "surveillance_video",
+      "statement_confession",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search - 2008 searches conducted without valid warrant or lawful authority; interception of telephone conversations beyond warrant authority",
+        "quote": "Here the breach of rights was not trivial. We consider that the search was an unreasonable search."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court found unreasonable searches in breach of s 21 NZBORA in relation to both the 2008 searches and the interception of conversations beyond warrant authority"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "This was an unlawful search of the particular conversations. An unlawful search is usually an unreasonable search for the purposes of s 21 of the New Zealand Bill of Rights Act 1990. Here the breach of rights was not trivial. We consider that the search was an unreasonable search.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "Both Betty Lloyd and Curtis Yates had reasonable expectations that their conversations conducted over a private telephone line would be private. The police interception of those conversations was an unauthorised invasion of their privacy... Weighing all of these matters, the nature of the rights breached moderately favours exclusion of the conversations to which Curtis Yates was party, much less so for those to which he was not party.",
+      "note": "Court distinguished between conversations where Curtis Yates was a party versus those where he was not"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_exclusion",
+      "quote": "There was no bad faith in the conduct of police. No evidence was drawn to our attention to suggest police had a consciousness that they were acting unlawfully in listening to and analysing the particular conversations. The police conduct is nevertheless properly regarded as careless in connection with this aspect of the execution of the surveillance warrant... We have considered whether the police conduct was so negligent as to be properly classified as reckless. We do not find it so... We are satisfied that while their conduct was negligent it falls well short of recklessness. This is a factor weighing moderately in favour of exclusion.",
+      "note": "Court found conduct careless/negligent but not reckless or in bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The evidence comprises recordings of conversations, and is in that sense reliable. We regard this factor as neutral as between inclusion and exclusion.",
+      "note": "Court also considered importance of evidence to prosecution case as favouring admission"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Curtis Yates was charged with and convicted of very serious offending. This factor also favours inclusion in the circumstances of this case... In this case we give significant weight to the seriousness of the offences with which Curtis Yates was charged (now convicted).",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "It is relevant however, that police could have sought a 'basket' warrant to authorise the interception they in fact undertook. They did not. This factor favours exclusion of the conversations.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Considerations of urgency do not apply on the facts of this case.",
+      "note": "Court addressed this together with urgency factor"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Considerations of urgency do not apply on the facts of this case.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Importance of evidence to prosecution case",
+        "direction": "favours_admission",
+        "quote": "We agree with the views of Blanchard and McGrath JJ that the importance of evidence to the prosecution case is a relevant consideration. It is a factor to be weighed along with the seriousness of the offending and on the facts of this case, we consider that it weighs in favour of admission of all three conversations."
+      },
+      {
+        "description": "Extent to which breach impinged on defendant's own privacy interests (as opposed to third parties)",
+        "direction": "favours_admission",
+        "quote": "Although a defendant may object to the admissibility of evidence on the grounds that it was obtained in breach of another's rights, the extent to which the defendant's own rights have been breached is central to the assessment of the seriousness of the intrusion. We consider that it is relevant that in one of the three conversations, the privacy interests engaged were not Curtis Yates' but rather those of Betty Lloyd and Raewyn Murray."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "moderate impropriety",
+      "quote": "In this case the method by which the evidence was obtained was both unlawful and unreasonable. We also take into account that police could have sought a basket warrant if they wished to have access to all calls on the line. Instead, they treated the personal warrant as if it were a basket warrant. However, although the police procedures were careless of the privacy interests of non-suspects, there was no bad faith or recklessness involved in their conduct. We assess this impropriety as moderate: more than trivial but nevertheless not properly categorised as a serious impropriety."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court concluded: 'Weighing all of these matters we have concluded that exclusion of the evidence of the three calls would be disproportionate to the impropriety.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Matenga [2009] NZSC 18, [2009] 3 NZLR 145",
+        "case_name": "R v Matenga",
+        "neutral_citation": "[2009] NZSC 18",
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Tranz Rail Ltd v Wellington District Court [2002] 3 NZLR 780 (CA)",
+        "case_name": "Tranz Rail Ltd v Wellington District Court",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Honan (1991) 7 CRNZ 473 (CA)",
+        "case_name": "R v Honan",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1991
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Fatu [2006] 2 NZLR 72 (CA)",
+        "case_name": "R v Fatu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "Dotcom v Attorney-General [2014] NZSC 199, [2015] 1 NZLR 745",
+        "case_name": "Dotcom v Attorney-General",
+        "neutral_citation": "[2014] NZSC 199",
+        "court": "NZSC",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Sanders [1994] 3 NZLR 450 (CA)",
+        "case_name": "R v Sanders",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Hoete v R [2013] NZCA 432, (2013) 26 CRNZ 429",
+        "case_name": "Hoete v R",
+        "neutral_citation": "[2013] NZCA 432",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Anderson [2013] NZCA 511",
+        "case_name": "R v Anderson",
+        "neutral_citation": "[2013] NZCA 511",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Menzies [1982] 1 NZLR 40 (CA)",
+        "case_name": "R v Menzies",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1982
+      }
+    ],
+    "precedent_application": "Court applied Matenga test for proviso under s 385(1); applied Hamed framework for s 30 balancing exercise; applied Honan distinction between personal and basket warrants; applied Tranz Rail requirement for specificity in warrants",
+    "specific_reasoning": "Court distinguished between evidence obtained in 2008 searches (excluded due to s 8 Evidence Act - probative value outweighed by prejudicial effect) and intercepted conversations (admitted under s 30 despite impropriety). Court applied Matenga proviso test to 2008 search evidence and found guilty verdict not inevitable on representative counts. For intercepted conversations, Court undertook fresh s 30 analysis and found exclusion disproportionate to moderate impropriety given seriousness of offending and limited breach of Curtis Yates' own privacy interests."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "2008 search evidence",
+        "admissible": false,
+        "reason": "Probative value outweighed by risk of unfairly prejudicial effect contrary to s 8 Evidence Act. Evidence should not have been before jury as it was wrongly admitted and directions could not counteract unfair prejudice.",
+        "quote": "We have concluded that the evidence of the 2008 searches should not have been placed before the jury. The admission of this evidence was an error of law because its probative value, if any, was far outweighed by the risk that it would have an illegitimate prejudicial effect on Frank Murray, contrary to s 8 of the Evidence Act."
+      },
+      {
+        "evidence_category": "October and November 2012 search evidence",
+        "admissible": true,
+        "reason": "Although warrants had defects in description, defects did not render warrants nullities and did not cause miscarriage of justice under s 204 Summary Proceedings Act 1957",
+        "quote": "It follows from the above that we do not consider the evidence gathered via the 16 October and 6 November 2012 warrants should have been ruled inadmissible. This ground of appeal must fail."
+      },
+      {
+        "evidence_category": "Voice identification evidence",
+        "admissible": true,
+        "reason": "Prosecution proved on balance of probabilities that circumstances of identifications produced reliable identifications as required by s 46 Evidence Act",
+        "quote": "We are therefore satisfied that the prosecution had proved to the required standard the matters under s 46 of the Evidence Act and the voice identification evidence of Sergeant Wood was therefore admissible."
+      },
+      {
+        "evidence_category": "Intercepted telephone conversations (Curtis Yates appeal)",
+        "admissible": true,
+        "reason": "Although improperly obtained (unlawful and unreasonable search), exclusion would be disproportionate to the moderate impropriety under s 30 Evidence Act given seriousness of offending and limited breach of defendant's privacy interests",
+        "quote": "Weighing all of these matters we have concluded that exclusion of the evidence of the three calls would be disproportionate to the impropriety. The trial Judge did not therefore err in allowing this evidence to be produced at trial and there was no error of law for the purposes of s 385 of the Crimes Act."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved multiple categories of evidence with different admissibility outcomes. Court distinguished between personal and basket surveillance warrants. Court applied s 204 Summary Proceedings Act 1957 to save defective search warrants from being nullities. Court undertook fresh s 30 analysis on appeal for intercepted conversations. Court applied Matenga proviso test and found guilty verdict not inevitable on representative counts due to wrongful admission of 2008 search evidence.",
+    "reasoning_summary": "Court of Appeal allowed Frank Murray's appeal in part, quashing convictions on representative counts 37 and 39 due to wrongful admission of 2008 search evidence which had probative value outweighed by prejudicial effect. Court found evidence from 2012 searches admissible despite warrant defects as defects did not cause miscarriage of justice. Voice identification evidence properly admitted under s 46. Intercepted conversations, though improperly obtained through unlawful search, were admissible under s 30 as exclusion would be disproportionate to moderate impropriety given serious offending and limited breach of Curtis Yates' privacy interests. Curtis Yates' appeal dismissed. Frank Murray re-sentenced to 15 years imprisonment with 7 year minimum."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a complex multi-issue appeal involving different categories of evidence with different admissibility outcomes. The s 30 analysis was undertaken afresh on appeal for the intercepted conversations (Curtis Yates appeal) but the 2008 search evidence was excluded on s 8 grounds rather than s 30. The Court's s 30 analysis for intercepted conversations is detailed and clear. Note that the majority and minority differed on whether RAPID numbers provided sufficient detail for search warrants, but agreed on the ultimate outcome.",
+    "processed_date": "2026-07-30T14:45:23.244145",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.95,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:45:23.245041",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "nine",
+          "start_position": 357,
+          "end_position": 361,
+          "parsed_value": 9.0,
+          "context": " of 19 years’ imprisonment with\nminimum period of >>>nine<<< years for methamphetamine-related offending; unsu"
+        },
+        {
+          "text": "seven",
+          "start_position": 4092,
+          "end_position": 4097,
+          "parsed_value": 7.0,
+          "context": "cted; sentence of 15 years with minimum period of >>>seven<<< years’ imprisonment substituted; while\nintercepti"
+        },
+        {
+          "text": "two",
+          "start_position": 4414,
+          "end_position": 4417,
+          "parsed_value": 2.0,
+          "context": " impinging on Y’s privacy interest concerned only >>>two<<< telephone calls and\nwas outweighed by seriousness"
+        },
+        {
+          "text": "nine",
+          "start_position": 6233,
+          "end_position": 6237,
+          "parsed_value": 9.0,
+          "context": "isonment with a minimum period of imprisonment of >>>nine<<< years is quashed.\nFrank Murray is re-sentenced to"
+        },
+        {
+          "text": "seven",
+          "start_position": 6352,
+          "end_position": 6357,
+          "parsed_value": 7.0,
+          "context": "isonment with a minimum period of\nimprisonment of >>>seven<<< years.\n\nMurray v R, [2016] NZCA 221 (2016)\n2016 W"
+        },
+        {
+          "text": "eight",
+          "start_position": 6976,
+          "end_position": 6981,
+          "parsed_value": 8.0,
+          "context": "etamine-related\noffending at the conclusion of an >>>eight<<<-week jury trial in the High Court at Auckland bef"
+        },
+        {
+          "text": "one",
+          "start_position": 7075,
+          "end_position": 7078,
+          "parsed_value": 1.0,
+          "context": "nd before Brewer\nJ. Curtis Yates was convicted of >>>one<<< count of manufacturing methamphetamine and one co"
+        },
+        {
+          "text": "one",
+          "start_position": 7122,
+          "end_position": 7125,
+          "parsed_value": 1.0,
+          "context": "of one count of manufacturing methamphetamine and >>>one<<< count of\nsupplying methamphetamine, and was sente"
+        },
+        {
+          "text": "nine",
+          "start_position": 7183,
+          "end_position": 7187,
+          "parsed_value": 9.0,
+          "context": "f\nsupplying methamphetamine, and was sentenced to >>>nine<<< years and six months' imprisonment with no\nminimu"
+        },
+        {
+          "text": "six",
+          "start_position": 7198,
+          "end_position": 7201,
+          "parsed_value": 6.0,
+          "context": "hamphetamine, and was sentenced to nine years and >>>six<<< months' imprisonment with no\nminimum period of im"
+        },
+        {
+          "text": "nine",
+          "start_position": 7463,
+          "end_position": 7467,
+          "parsed_value": 9.0,
+          "context": "isonment with\na minimum period of imprisonment of >>>nine<<< years. 2 Both appeal their convictions. At the he"
+        },
+        {
+          "text": "four",
+          "start_position": 8860,
+          "end_position": 8864,
+          "parsed_value": 4.0,
+          "context": "ained a warrant to intercept the conversations of >>>four<<<\nnamed suspects: the Murray brothers, Victoria Car"
+        },
+        {
+          "text": "four",
+          "start_position": 12136,
+          "end_position": 12140,
+          "parsed_value": 4.0,
+          "context": " as spent on assets or deposited in cash over\nthe >>>four<<< years from November 2008 to November 2012.\nGround"
+        },
+        {
+          "text": "one",
+          "start_position": 19097,
+          "end_position": 19100,
+          "parsed_value": 1.0,
+          "context": "rt Judge.\nQ. So it could have been done with this >>>one<<<?\nA. Yeah, look it could have been but in saying t"
+        },
+        {
+          "text": "one",
+          "start_position": 21374,
+          "end_position": 21377,
+          "parsed_value": 1.0,
+          "context": "example in the present case\nwhere the ocean is to >>>one<<< side. Some boundaries are unclear:\n“ … like this "
+        },
+        {
+          "text": "one",
+          "start_position": 22114,
+          "end_position": 22117,
+          "parsed_value": 1.0,
+          "context": "ined and there's someone else occupying\nthe other >>>one<<< then clearly we need a separate warrant for that."
+        },
+        {
+          "text": "one",
+          "start_position": 23848,
+          "end_position": 23851,
+          "parsed_value": 1.0,
+          "context": " access.\n1.8.\nA rural property may have more than >>>one<<< RAPID number indicating access at different\npoint"
+        },
+        {
+          "text": "one",
+          "start_position": 24388,
+          "end_position": 24391,
+          "parsed_value": 1.0,
+          "context": "mation New Zealand\nRecords, is allocated at least >>>one<<< additional RAPID number access point, namely 1066"
+        },
+        {
+          "text": "one",
+          "start_position": 24999,
+          "end_position": 25002,
+          "parsed_value": 1.0,
+          "context": "determinative:\n“[31]\nIn the present case at least >>>one<<<, if not more, of the Police officers executing th"
+        },
+        {
+          "text": "one",
+          "start_position": 27744,
+          "end_position": 27747,
+          "parsed_value": 1.0,
+          "context": "he extent of\nit. A single farm may have more than >>>one<<< RAPID number. In this case the land farmed\nby the"
+        },
+        {
+          "text": "one",
+          "start_position": 27861,
+          "end_position": 27864,
+          "parsed_value": 1.0,
+          "context": "rs around the area of Whangape Road had more than >>>one<<< RAPID\nnumber: it included land associated with RA"
+        },
+        {
+          "text": "one",
+          "start_position": 32910,
+          "end_position": 32913,
+          "parsed_value": 1.0,
+          "context": "nd Surveillance\nAct's requirements for detail. If >>>one<<< has regard to the rationale underpinning those re"
+        },
+        {
+          "text": "six",
+          "start_position": 36298,
+          "end_position": 36301,
+          "parsed_value": 6.0,
+          "context": "hangape Road, RAPID number 1084 is connected to a >>>six<<<-hectare block with certificate\nof title number NA"
+        },
+        {
+          "text": "two",
+          "start_position": 39849,
+          "end_position": 39852,
+          "parsed_value": 2.0,
+          "context": "nt Wood reviewed the intercepted messages and\nthe >>>two<<< of them would discuss those believed to be eviden"
+        },
+        {
+          "text": "eight",
+          "start_position": 40491,
+          "end_position": 40496,
+          "parsed_value": 8.0,
+          "context": "ersations in total.\n(e)\nHe usually worked at this >>>eight<<< hours a day over a period of several months. He b"
+        },
+        {
+          "text": "one",
+          "start_position": 40891,
+          "end_position": 40894,
+          "parsed_value": 1.0,
+          "context": "sion of the person he had attributed as being the >>>one<<< using the phone.\n[50]\nThe argument before Brewer "
+        },
+        {
+          "text": "one",
+          "start_position": 42536,
+          "end_position": 42539,
+          "parsed_value": 1.0,
+          "context": "s-examination he agreed that he had misattributed >>>one<<<\nvoice, although said that was possibly just a tra"
+        },
+        {
+          "text": "two",
+          "start_position": 43576,
+          "end_position": 43579,
+          "parsed_value": 2.0,
+          "context": "t inevitable that in satisfying himself as to the >>>two<<< issues arising under s 25 of the\nEvidence Act, th"
+        },
+        {
+          "text": "one",
+          "start_position": 47041,
+          "end_position": 47044,
+          "parsed_value": 1.0,
+          "context": "thstanding the many identifications he made, only >>>one<<< attribution was suggested\nto be inaccurate, and S"
+        },
+        {
+          "text": "one",
+          "start_position": 47127,
+          "end_position": 47130,
+          "parsed_value": 1.0,
+          "context": "inaccurate, and Sergeant Wood said that error was >>>one<<< of transcription rather than\nidentification.\n\nMur"
+        },
+        {
+          "text": "four",
+          "start_position": 48788,
+          "end_position": 48792,
+          "parsed_value": 4.0,
+          "context": "hangape area. On the evening of 23 November 2008, >>>four<<< police officers, together with the\ninformant, dro"
+        },
+        {
+          "text": "three",
+          "start_position": 49897,
+          "end_position": 49902,
+          "parsed_value": 3.0,
+          "context": " applied for and were granted search warrants for >>>three<<< locations: the scene of the original\nsearch and t"
+        },
+        {
+          "text": "two",
+          "start_position": 49951,
+          "end_position": 49954,
+          "parsed_value": 2.0,
+          "context": "e locations: the scene of the original\nsearch and >>>two<<< other locations mentioned by the informant. Polic"
+        },
+        {
+          "text": "six",
+          "start_position": 50387,
+          "end_position": 50390,
+          "parsed_value": 6.0,
+          "context": "second warrant is a place situated “approximately >>>six<<< kilometres uphill past No's 1328\nand 1337 Whangap"
+        },
+        {
+          "text": "One",
+          "start_position": 51228,
+          "end_position": 51231,
+          "parsed_value": 1.0,
+          "context": " to an area\nwhere items of interest were located. >>>One<<< of the police officers walked off the road onto p"
+        },
+        {
+          "text": "one",
+          "start_position": 51315,
+          "end_position": 51318,
+          "parsed_value": 1.0,
+          "context": " the road onto private property\nfor a distance of >>>one<<< to two metres, climbing a bank as he went. At the"
+        },
+        {
+          "text": "two",
+          "start_position": 51322,
+          "end_position": 51325,
+          "parsed_value": 2.0,
+          "context": "ad onto private property\nfor a distance of one to >>>two<<< metres, climbing a bank as he went. At the top of"
+        },
+        {
+          "text": "five",
+          "start_position": 51759,
+          "end_position": 51763,
+          "parsed_value": 5.0,
+          "context": "h site, the warrant obtained referred to an area “>>>five<<<\nkilometres uphill”, when the area was more like o"
+        },
+        {
+          "text": "one",
+          "start_position": 51812,
+          "end_position": 51815,
+          "parsed_value": 1.0,
+          "context": "e\nkilometres uphill”, when the area was more like >>>one<<< kilometre uphill.\n(b)\nIn relation to the warrantl"
+        },
+        {
+          "text": "six",
+          "start_position": 53484,
+          "end_position": 53487,
+          "parsed_value": 6.0,
+          "context": "d.”\nEvidence given at trial\n[74]\nThe Crown called >>>six<<< witnesses to give evidence before the jury in rel"
+        },
+        {
+          "text": "three",
+          "start_position": 53856,
+          "end_position": 53861,
+          "parsed_value": 3.0,
+          "context": "y, identifying various items\nfound at each of the >>>three<<< sites. He described finding toluene, large cookin"
+        },
+        {
+          "text": "two",
+          "start_position": 54218,
+          "end_position": 54221,
+          "parsed_value": 2.0,
+          "context": " searches and said he believed the\nitems at these >>>two<<< sites were related to “clan labs”. His evidence w"
+        },
+        {
+          "text": "three",
+          "start_position": 54506,
+          "end_position": 54511,
+          "parsed_value": 3.0,
+          "context": "ovember and that the following day he applied for >>>three<<< warrants relating to the\nareas of interest identi"
+        },
+        {
+          "text": "two",
+          "start_position": 54945,
+          "end_position": 54948,
+          "parsed_value": 2.0,
+          "context": "stable Wright gave evidence of attending the same >>>two<<< search sites with Detective\nSenior Sergeant Parme"
+        },
+        {
+          "text": "three",
+          "start_position": 55628,
+          "end_position": 55633,
+          "parsed_value": 3.0,
+          "context": " the 2008 searches.\n[75]\nIn addition to the first >>>three<<< chapters of exhibit 13, which contained photograp"
+        },
+        {
+          "text": "two",
+          "start_position": 55746,
+          "end_position": 55749,
+          "parsed_value": 2.0,
+          "context": "ound during\nthe 2008 searches and the aerial map, >>>two<<< further photograph booklets of the finds, exhibit"
+        },
+        {
+          "text": "one",
+          "start_position": 60307,
+          "end_position": 60310,
+          "parsed_value": 1.0,
+          "context": "ugh photographs and the comments of the Crown, to >>>one<<<\nof the brothers, Colin Murray. It is apparent fro"
+        },
+        {
+          "text": "four",
+          "start_position": 60796,
+          "end_position": 60800,
+          "parsed_value": 4.0,
+          "context": "16)\n2016 WL 3125479\n © Thomson Reuters.\n19\n“ … so >>>four<<< years before all of this happened, the police had"
+        },
+        {
+          "text": "One",
+          "start_position": 60996,
+          "end_position": 60999,
+          "parsed_value": 1.0,
+          "context": "ey found methamphetamine\nmanufacturing equipment. >>>One<<< of the bottles had Colin Murray's name on it.”\n[8"
+        },
+        {
+          "text": "one",
+          "start_position": 61813,
+          "end_position": 61816,
+          "parsed_value": 1.0,
+          "context": "t\ntime because it was on their property.”\n[85]\nAt >>>one<<< point the Crown case was described this way:\n“The"
+        },
+        {
+          "text": "one",
+          "start_position": 63739,
+          "end_position": 63742,
+          "parsed_value": 1.0,
+          "context": "time. This line of defence had some\nforce because >>>one<<< item found had been wrapped in a newspaper from A"
+        },
+        {
+          "text": "one",
+          "start_position": 63807,
+          "end_position": 63810,
+          "parsed_value": 1.0,
+          "context": " been wrapped in a newspaper from April 2008, and >>>one<<< in a 2007\n\nMurray v R, [2016] NZCA 221 (2016)\n201"
+        },
+        {
+          "text": "one",
+          "start_position": 64460,
+          "end_position": 64463,
+          "parsed_value": 1.0,
+          "context": "re not the areas searched in\n2008. Moreover, only >>>one<<< of the witnesses who gave evidence about the 2008"
+        },
+        {
+          "text": "one",
+          "start_position": 71920,
+          "end_position": 71923,
+          "parsed_value": 1.0,
+          "context": " had manufactured and supplied methamphetamine on >>>one<<< other occasion not captured by specific\ncounts in"
+        },
+        {
+          "text": "one",
+          "start_position": 72200,
+          "end_position": 72203,
+          "parsed_value": 1.0,
+          "context": " of the proviso, proof\nbeyond reasonable doubt of >>>one<<< manufacture and one supply was all that was requi"
+        },
+        {
+          "text": "one",
+          "start_position": 72220,
+          "end_position": 72223,
+          "parsed_value": 1.0,
+          "context": "of\nbeyond reasonable doubt of one manufacture and >>>one<<< supply was all that was required.\n[100]\nFurthermo"
+        },
+        {
+          "text": "one",
+          "start_position": 72867,
+          "end_position": 72870,
+          "parsed_value": 1.0,
+          "context": "e interception period which the\nCrown says proves >>>one<<< occasion of supply of methamphetamine by Frank Mu"
+        },
+        {
+          "text": "one",
+          "start_position": 72953,
+          "end_position": 72956,
+          "parsed_value": 1.0,
+          "context": "amine by Frank Murray in\nWellington, which is not >>>one<<< of those specifically charged. The Crown says tha"
+        },
+        {
+          "text": "one",
+          "start_position": 75728,
+          "end_position": 75731,
+          "parsed_value": 1.0,
+          "context": "we should therefore put\nthe financial evidence to >>>one<<< side as there is a conflict on the evidence as to"
+        },
+        {
+          "text": "nine",
+          "start_position": 77696,
+          "end_position": 77700,
+          "parsed_value": 9.0,
+          "context": "isonment with a minimum period of imprisonment of >>>nine<<< years, on the ground that the sentence\nimposed wa"
+        },
+        {
+          "text": "one",
+          "start_position": 78137,
+          "end_position": 78140,
+          "parsed_value": 1.0,
+          "context": "ment to the sentence is necessary, a reduction of >>>one<<<\nto two years. The Crown reasons as follows. Frank"
+        },
+        {
+          "text": "two",
+          "start_position": 78144,
+          "end_position": 78147,
+          "parsed_value": 2.0,
+          "context": " the sentence is necessary, a reduction of one\nto >>>two<<< years. The Crown reasons as follows. Frank Murray"
+        },
+        {
+          "text": "two",
+          "start_position": 78354,
+          "end_position": 78357,
+          "parsed_value": 2.0,
+          "context": "es' offending. Curtis Yates was sentenced\non only >>>two<<< charges: manufacturing roughly 340 grams of metha"
+        },
+        {
+          "text": "one",
+          "start_position": 78421,
+          "end_position": 78424,
+          "parsed_value": 1.0,
+          "context": "facturing roughly 340 grams of methamphetamine on >>>one<<< occasion, and\n\nMurray v R, [2016] NZCA 221 (2016)"
+        },
+        {
+          "text": "five",
+          "start_position": 78524,
+          "end_position": 78528,
+          "parsed_value": 5.0,
+          "context": "\n2016 WL 3125479\n © Thomson Reuters.\n24\nsupply of >>>five<<< ounces on another occasion. The Crown notes that "
+        },
+        {
+          "text": "four",
+          "start_position": 78841,
+          "end_position": 78845,
+          "parsed_value": 4.0,
+          "context": "Murray's offending now sits at the bottom of band >>>four<<< of the\nlead tariff case, R v Fatu, with a range b"
+        },
+        {
+          "text": "Three",
+          "start_position": 79259,
+          "end_position": 79264,
+          "parsed_value": 3.0,
+          "context": "as the driving force behind this offending.\n[115]\n>>>Three<<< occasions of manufacture produced a known amount "
+        },
+        {
+          "text": "two",
+          "start_position": 79555,
+          "end_position": 79558,
+          "parsed_value": 2.0,
+          "context": "d a starting point for sentence on the basis that\n>>>two<<< kilograms had been manufactured, effectively ascr"
+        },
+        {
+          "text": "four",
+          "start_position": 79806,
+          "end_position": 79810,
+          "parsed_value": 4.0,
+          "context": " years, which places it at the bottom\nend of band >>>four<<< of Fatu. Band four provides that for the manufact"
+        },
+        {
+          "text": "four",
+          "start_position": 79825,
+          "end_position": 79829,
+          "parsed_value": 4.0,
+          "context": "s it at the bottom\nend of band four of Fatu. Band >>>four<<< provides that for the manufacturing of very large"
+        },
+        {
+          "text": "two",
+          "start_position": 80034,
+          "end_position": 80037,
+          "parsed_value": 2.0,
+          "context": "priate. 39\n[117]\nWe then adopt the same uplift of >>>two<<< years as adopted by the trial Judge to reflect th"
+        },
+        {
+          "text": "seven",
+          "start_position": 80573,
+          "end_position": 80578,
+          "parsed_value": 7.0,
+          "context": "consider that\na minimum period of imprisonment of >>>seven<<< years (which is around the same percentage of the"
+        },
+        {
+          "text": "eight",
+          "start_position": 80862,
+          "end_position": 80867,
+          "parsed_value": 8.0,
+          "context": "conversations\n[119]\nCurtis Yates originally faced >>>eight<<< counts, but following trial was acquitted of six "
+        },
+        {
+          "text": "six",
+          "start_position": 80913,
+          "end_position": 80916,
+          "parsed_value": 6.0,
+          "context": "ight counts, but following trial was acquitted of >>>six<<< of those. The two\ncharges on which he was convict"
+        },
+        {
+          "text": "two",
+          "start_position": 80931,
+          "end_position": 80934,
+          "parsed_value": 2.0,
+          "context": "ollowing trial was acquitted of six of those. The >>>two<<<\ncharges on which he was convicted are:\n(a)\nthat h"
+        },
+        {
+          "text": "four",
+          "start_position": 81590,
+          "end_position": 81594,
+          "parsed_value": 4.0,
+          "context": "wyn Murray and Curtis Yates, to which none of the >>>four<<< suspects named in the surveillance warrants\nwas p"
+        },
+        {
+          "text": "three",
+          "start_position": 81813,
+          "end_position": 81818,
+          "parsed_value": 3.0,
+          "context": "mson Reuters.\n25\n[121]\nThe appeal revolves around >>>three<<< conversations: between Curtis Yates and Raewyn Mu"
+        },
+        {
+          "text": "two",
+          "start_position": 82127,
+          "end_position": 82130,
+          "parsed_value": 2.0,
+          "context": "joined\nby counsel for Curtis Yates) to the second >>>two<<< conversations. Mr Chisnall confirms that his clie"
+        },
+        {
+          "text": "three",
+          "start_position": 82223,
+          "end_position": 82228,
+          "parsed_value": 3.0,
+          "context": "is client now\nobjects to the admissibility of all >>>three<<< conversations. Because it does not involve Betty "
+        },
+        {
+          "text": "five",
+          "start_position": 82646,
+          "end_position": 82650,
+          "parsed_value": 5.0,
+          "context": " to Mr Yates. Ms Murray\nsaid ‘Hon, this is a long >>>five<<< minutes’ to which Mr Yates replied ‘Yeah-yeah I'm"
+        },
+        {
+          "text": "five",
+          "start_position": 84040,
+          "end_position": 84044,
+          "parsed_value": 5.0,
+          "context": "ous\nday: ‘Oh well, fucking Curt man. Aye, I'll be >>>five<<< minutes. Yeah five hours later.’ Ms\nMurray said ‘"
+        },
+        {
+          "text": "five",
+          "start_position": 84059,
+          "end_position": 84063,
+          "parsed_value": 5.0,
+          "context": "fucking Curt man. Aye, I'll be five minutes. Yeah >>>five<<< hours later.’ Ms\nMurray said ‘FM fucks up without"
+        },
+        {
+          "text": "one",
+          "start_position": 84452,
+          "end_position": 84455,
+          "parsed_value": 1.0,
+          "context": "yd said ‘Well it's still just\nsitting here and no->>>one<<<.’ Mr Yates said ‘I didn't wanna leave it just in "
+        },
+        {
+          "text": "one",
+          "start_position": 92485,
+          "end_position": 92488,
+          "parsed_value": 1.0,
+          "context": " telephones and it is anticipated he will talk\nto >>>one<<< of the named suspects, it should not be unlawful "
+        },
+        {
+          "text": "two",
+          "start_position": 93766,
+          "end_position": 93769,
+          "parsed_value": 2.0,
+          "context": " and resolved well in advance of\ntrial.\n[132]\nThe >>>two<<< situations described in s 57(1) are where the evi"
+        },
+        {
+          "text": "two",
+          "start_position": 94478,
+          "end_position": 94481,
+          "parsed_value": 2.0,
+          "context": "y using a surveillance device. That these are the >>>two<<< alternatives is also\napparent in and makes sense "
+        },
+        {
+          "text": "three",
+          "start_position": 95602,
+          "end_position": 95607,
+          "parsed_value": 3.0,
+          "context": "ty of all intercepted\ncommunications for at least >>>three<<< reasons:\n(a)\nthe way an interception device works"
+        },
+        {
+          "text": "one",
+          "start_position": 96345,
+          "end_position": 96348,
+          "parsed_value": 1.0,
+          "context": " the telephone was not going to be handed over to\n>>>one<<< of the named suspects, was unworkable in light of"
+        },
+        {
+          "text": "two",
+          "start_position": 99049,
+          "end_position": 99052,
+          "parsed_value": 2.0,
+          "context": "Sowter reviewed all of\nthe messages, and then the >>>two<<< of them would discuss which of the conversations "
+        },
+        {
+          "text": "nine",
+          "start_position": 99532,
+          "end_position": 99536,
+          "parsed_value": 9.0,
+          "context": " attributed the voices of the targets.\n(f)\nWithin >>>nine<<< days of the issue of the warrant (by at least 15 "
+        },
+        {
+          "text": "two",
+          "start_position": 100607,
+          "end_position": 100610,
+          "parsed_value": 2.0,
+          "context": " Court in R v Honan: 48\n“The statute contemplates >>>two<<< kinds of situation, and two kinds of warrant to d"
+        },
+        {
+          "text": "two",
+          "start_position": 100635,
+          "end_position": 100638,
+          "parsed_value": 2.0,
+          "context": " statute contemplates two kinds of situation, and >>>two<<< kinds of warrant to deal with them.\nOne is where "
+        },
+        {
+          "text": "One",
+          "start_position": 100675,
+          "end_position": 100678,
+          "parsed_value": 1.0,
+          "context": "tion, and two kinds of warrant to deal with them.\n>>>One<<< is where there is a suspect, identified by name a"
+        },
+        {
+          "text": "two",
+          "start_position": 101709,
+          "end_position": 101712,
+          "parsed_value": 2.0,
+          "context": "mises. Although the Schedule, by referring to the\n>>>two<<< kinds of warrant in the alternative, may suggest "
+        },
+        {
+          "text": "one",
+          "start_position": 102351,
+          "end_position": 102354,
+          "parsed_value": 1.0,
+          "context": "lthough the discussion in Honan is in relation to\n>>>one<<< of the Search and Surveillance Act's statutory pr"
+        },
+        {
+          "text": "three",
+          "start_position": 104522,
+          "end_position": 104527,
+          "parsed_value": 3.0,
+          "context": "nce. The evidence is of course the content of the >>>three<<< intercepted conversations. Police only arrived\nat"
+        },
+        {
+          "text": "three",
+          "start_position": 104926,
+          "end_position": 104931,
+          "parsed_value": 3.0,
+          "context": "line will be listened to, then the content of the >>>three<<< conversations is properly viewed\nas collected in "
+        },
+        {
+          "text": "two",
+          "start_position": 107222,
+          "end_position": 107225,
+          "parsed_value": 2.0,
+          "context": "such a hand-over, and the conversation is between >>>two<<< non-suspects,\nlistening activity should cease.\n[1"
+        },
+        {
+          "text": "one",
+          "start_position": 108297,
+          "end_position": 108300,
+          "parsed_value": 1.0,
+          "context": "rsations which did not\ninclude a named suspect as >>>one<<< of the participants. The process utilised in this"
+        },
+        {
+          "text": "one",
+          "start_position": 108861,
+          "end_position": 108864,
+          "parsed_value": 1.0,
+          "context": "entification, so that\nconversations not involving >>>one<<< of the suspects could be identified as such, and "
+        },
+        {
+          "text": "one",
+          "start_position": 111138,
+          "end_position": 111141,
+          "parsed_value": 1.0,
+          "context": "ase police may have\nto put those conversations to >>>one<<< side until they acquire sufficient information to"
+        },
+        {
+          "text": "two",
+          "start_position": 112005,
+          "end_position": 112008,
+          "parsed_value": 2.0,
+          "context": "sued?\n[158]\nFor completeness we address the other >>>two<<< preconditions to the application of s 57(2). Mr C"
+        },
+        {
+          "text": "two",
+          "start_position": 112994,
+          "end_position": 112997,
+          "parsed_value": 2.0,
+          "context": "es or Betty Lloyd. Evidence of offending by these >>>two<<< is therefore evidence relating to an\noffence othe"
+        },
+        {
+          "text": "seven",
+          "start_position": 114212,
+          "end_position": 114217,
+          "parsed_value": 7.0,
+          "context": "n offence punishable by a term of imprisonment\nof >>>seven<<< years or more. Its purpose is to ensure that evid"
+        },
+        {
+          "text": "two",
+          "start_position": 117990,
+          "end_position": 117993,
+          "parsed_value": 2.0,
+          "context": "at Curtis Yates has been acquitted of all but the >>>two<<< charges the subject of\nthis appeal.\nThe importanc"
+        },
+        {
+          "text": "one",
+          "start_position": 118822,
+          "end_position": 118825,
+          "parsed_value": 1.0,
+          "context": "usion. 57 We consider that it is relevant that in >>>one<<< of\nthe three conversations, the privacy interests"
+        },
+        {
+          "text": "three",
+          "start_position": 118833,
+          "end_position": 118838,
+          "parsed_value": 3.0,
+          "context": "e consider that it is relevant that in one of\nthe >>>three<<< conversations, the privacy interests engaged were"
+        },
+        {
+          "text": "one",
+          "start_position": 122506,
+          "end_position": 122509,
+          "parsed_value": 1.0,
+          "context": "roportionate to the impropriety\nand the impact of >>>one<<< way or another on the effectiveness and the credi"
+        },
+        {
+          "text": "three",
+          "start_position": 122621,
+          "end_position": 122626,
+          "parsed_value": 3.0,
+          "context": "e\njustice system … ”\n[179]\nThe Crown concedes the >>>three<<< conversations were highly probative and the best "
+        },
+        {
+          "text": "three",
+          "start_position": 123132,
+          "end_position": 123137,
+          "parsed_value": 3.0,
+          "context": "ider that it weighs in favour of admission of all >>>three<<< conversations.\nThe seriousness of the offence wit"
+        },
+        {
+          "text": "two",
+          "start_position": 125222,
+          "end_position": 125225,
+          "parsed_value": 2.0,
+          "context": "h impinge upon his privacy interests concern only >>>two<<< conversations.\nAgain we place this at the low to "
+        },
+        {
+          "text": "three",
+          "start_position": 125834,
+          "end_position": 125839,
+          "parsed_value": 3.0,
+          "context": "e concluded that exclusion of the evidence of the >>>three<<< calls would\nbe disproportionate to the impropriet"
+        },
+        {
+          "text": "nine",
+          "start_position": 126461,
+          "end_position": 126465,
+          "parsed_value": 9.0,
+          "context": "isonment with a\nminimum period of imprisonment of >>>nine<<< years is quashed. Frank Murray is re-sentenced to"
+        },
+        {
+          "text": "seven",
+          "start_position": 126580,
+          "end_position": 126585,
+          "parsed_value": 7.0,
+          "context": "isonment with a minimum period of imprisonment of >>>seven<<< years.\n[192]\nCurtis Yates' appeal against convict"
+        },
+        {
+          "text": "five",
+          "start_position": 127193,
+          "end_position": 127197,
+          "parsed_value": 5.0,
+          "context": "g notes].\n2\nAt [53] and [54]. He was convicted of >>>five<<< counts of manufacturing methamphetamine, one of w"
+        },
+        {
+          "text": "one",
+          "start_position": 127239,
+          "end_position": 127242,
+          "parsed_value": 1.0,
+          "context": " of five counts of manufacturing methamphetamine, >>>one<<< of which was\na representative count (count 37). H"
+        },
+        {
+          "text": "two",
+          "start_position": 127311,
+          "end_position": 127314,
+          "parsed_value": 2.0,
+          "context": "resentative count (count 37). He was convicted of >>>two<<< counts of supplying methamphetamine (one\na repres"
+        },
+        {
+          "text": "one",
+          "start_position": 127352,
+          "end_position": 127355,
+          "parsed_value": 1.0,
+          "context": "icted of two counts of supplying methamphetamine (>>>one<<<\na representative count: count 39); one count of c"
+        },
+        {
+          "text": "one",
+          "start_position": 127391,
+          "end_position": 127394,
+          "parsed_value": 1.0,
+          "context": "phetamine (one\na representative count: count 39); >>>one<<< count of conspiring to supply methamphetamine; tw"
+        },
+        {
+          "text": "two",
+          "start_position": 127442,
+          "end_position": 127445,
+          "parsed_value": 2.0,
+          "context": "ne count of conspiring to supply methamphetamine; >>>two<<< counts of\noffering to supply methamphetamine; one"
+        },
+        {
+          "text": "one",
+          "start_position": 127492,
+          "end_position": 127495,
+          "parsed_value": 1.0,
+          "context": "two counts of\noffering to supply methamphetamine; >>>one<<< count of supplying a Class B controlled drug, GHB"
+        },
+        {
+          "text": "one",
+          "start_position": 127547,
+          "end_position": 127550,
+          "parsed_value": 1.0,
+          "context": "ount of supplying a Class B controlled drug, GHB; >>>one<<< count\nof conspiring to supply a Class B drug; two"
+        },
+        {
+          "text": "two",
+          "start_position": 127597,
+          "end_position": 127600,
+          "parsed_value": 2.0,
+          "context": "one count\nof conspiring to supply a Class B drug; >>>two<<< counts of possession of a precursor substance; tw"
+        },
+        {
+          "text": "two",
+          "start_position": 127648,
+          "end_position": 127651,
+          "parsed_value": 2.0,
+          "context": "wo counts of possession of a precursor substance; >>>two<<< counts of\npossession of equipment to manufacture "
+        },
+        {
+          "text": "two",
+          "start_position": 127722,
+          "end_position": 127725,
+          "parsed_value": 2.0,
+          "context": " of equipment to manufacture methamphetamine; and >>>two<<< counts of possession of material to\nmanufacture m"
+        },
+        {
+          "text": "one",
+          "start_position": 129248,
+          "end_position": 129251,
+          "parsed_value": 1.0,
+          "context": "14 at [6] [Trial ruling 11].\n25\nThe Crown did ask >>>one<<< of the officers questions about the bach search, "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

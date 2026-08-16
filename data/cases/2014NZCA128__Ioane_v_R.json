@@ -1,0 +1,371 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Ioane v R",
+    "year": 2014,
+    "citation": "[2014] NZCA 128",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Stevens J (with Keane J and Andrews J)",
+    "counsel_prosecution": "P D Marshall (Crown Law Office, Wellington)",
+    "counsel_defence": "M J Inwood (Public Defence Service, Hawkes Bay)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Two representative counts: theft by a person in a special relationship, and wilfully and without reasonable excuse opening a postal item not addressed to him",
+    "offence_categories": [
+      "dishonesty",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for leave to appeal granted; appeal dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence (990 undelivered mail items found in garage, plus 747 items found in subsequent police search) and admissions made during interview",
+    "evidence_categories": [
+      "other",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - alleged breach in relation to NZ Post search",
+        "quote": null
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "Court held that NZ Post was not performing a public function when conducting the employment investigation, therefore s 21 NZBORA had no application"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "We are satisfied that there was nothing in the conduct by the NZ Post investigators in either the searches or the interview which would lead to a conclusion that the evidence was obtained unfairly. No unfairness of the type contemplated in the general discretion to exclude such evidence at common law was involved.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no NZBORA breach, so did not assess importance of right or seriousness of intrusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "We have no doubt that the balancing exercise under s 30(2) of the Evidence Act would clearly fall on the side of admissibility. Under s 30, exclusion of the evidence of the initial search, the interview and the warranted search would in each case be out of all proportion to any impropriety which was, at worst, of a minor nature.",
+      "note": "Court characterized any impropriety as 'at worst, of a minor nature' and noted there was 'no suggestion that NZ Post or the police acted in bad faith or recklessly'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence found was real evidence, as opposed to mere admissions against interest or confessions.",
+      "note": "Court emphasized the bulk of evidence was real evidence (physical mail items) rather than just admissions"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offending was significant in the context of the crime for which Mr Ioane is charged.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Context of employment investigation",
+        "direction": "favours_admission",
+        "quote": "The context of the search was an employment-related investigation into alleged irregularities in the employee's discharge of his employment obligations."
+      },
+      {
+        "description": "Consent given for search",
+        "direction": "favours_admission",
+        "quote": "The searches by the NZ Post investigators followed Mr Ioane giving his consent in the circumstances already described."
+      },
+      {
+        "description": "Location of evidence (garage vs dwelling)",
+        "direction": "favours_admission",
+        "quote": "The large bulk of items were found in the garage, as opposed to his dwelling-house, or any area to which significant personal privacy might attach."
+      },
+      {
+        "description": "Lack of entitlement to property",
+        "direction": "favours_admission",
+        "quote": "Mr Ioane had no entitlement to the property found. The 990 undelivered mail items were the property of the intended recipients."
+      },
+      {
+        "description": "Informed consent and opportunity for support",
+        "direction": "favours_admission",
+        "quote": "He had been informed that he was welcome to bring a representative or support person if he wished, but chose not to do so. Moreover, at the interview he was informed that he did not have to answer all of the questions if he did not wish to do so."
+      },
+      {
+        "description": "Police lack of knowledge of alleged impropriety",
+        "direction": "favours_admission",
+        "quote": "We accept that there is no evidence in this case that the police were aware of the specific circumstances that Mr Ioane now advances to contend that the search and the interview were unfair."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "minor at worst",
+      "quote": "exclusion of the evidence of the initial search, the interview and the warranted search would in each case be out of all proportion to any impropriety which was, at worst, of a minor nature."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We agree with the submission by Mr Marshall that exclusion in the present circumstances would be disproportionate to any impropriety."
+    },
+    "note": "Court conducted hypothetical s 30 balancing even though it found no impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Rodgers CA65/06, 29 May 2006",
+        "case_name": "R v Rodgers",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Roper [2012] NZHC 1855",
+        "case_name": "R v Roper",
+        "neutral_citation": "[2012] NZHC 1855",
+        "court": "NZHC",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Simanu [2011] NZCA 326",
+        "case_name": "R v Simanu",
+        "neutral_citation": "[2011] NZCA 326",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Holford [2001] 1 NZLR 385 (CA)",
+        "case_name": "R v Holford",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "Dabous v R [2014] NZCA 7",
+        "case_name": "Dabous v R",
+        "neutral_citation": "[2014] NZCA 7",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Fan v R [2012] NZCA 114, [2012] 3 NZLR 29",
+        "case_name": "Fan v R",
+        "neutral_citation": "[2012] NZCA 114",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Ransfield v Radio Network Ltd [2005] 1 NZLR 233 (HC)",
+        "case_name": "Ransfield v Radio Network Ltd",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2005
+      },
+      {
+        "verbatim": "Amalgamated Engineering Printing and Manufacturing Union Inc v Air New Zealand Ltd [2004] 1 ERNZ 614 (EmpC)",
+        "case_name": "Amalgamated Engineering Printing and Manufacturing Union Inc v Air New Zealand Ltd",
+        "neutral_citation": null,
+        "court": "other",
+        "year": 2004
+      },
+      {
+        "verbatim": "Federated Farmers of NZ Inc v NZ Post Ltd (1992) 3 NZBORR 339",
+        "case_name": "Federated Farmers of NZ Inc v NZ Post Ltd",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1992
+      }
+    ],
+    "precedent_application": "Court applied R v Rodgers on informed consent, distinguishing R v Roper and R v Simanu as involving different contexts (prison officer and police station). Court followed R v Holford approach to evidence obtained by private investigators, focusing on whether conduct was so outrageous as to warrant exclusion. Court applied Dabous v R regarding tainting of subsequent police investigation.",
+    "specific_reasoning": "Court held that consent is informed if the person understands what they are consenting to and that they have a choice (Rodgers). Distinguished cases involving inherently coercive environments (Roper, Simanu). Applied Holford principle that illegality alone is insufficient to establish unfairness warranting exclusion, and that outrageous conduct standard applies to private investigators. Following Dabous, held that technical breaches by private parties do not necessarily taint subsequent police investigation, especially where police unaware of alleged impropriety."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from NZ Post search (990 mail items)",
+        "admissible": true,
+        "reason": "Search conducted with valid consent; no NZBORA breach as NZ Post not performing public function; no common law unfairness",
+        "quote": "We are satisfied that the evidence obtained in the search and subsequent interview was admissible."
+      },
+      {
+        "evidence_category": "Admissions from NZ Post interview",
+        "admissible": true,
+        "reason": "Interview conducted with consent; appellant informed he could bring support person and did not have to answer questions; no unfairness",
+        "quote": "We are satisfied that there was nothing in the conduct by the NZ Post investigators in either the searches or the interview which would lead to a conclusion that the evidence was obtained unfairly."
+      },
+      {
+        "evidence_category": "Physical evidence from police search warrant (747 mail items)",
+        "admissible": true,
+        "reason": "Search warrant based on fairly obtained evidence; no tainting by any alleged impropriety in NZ Post investigation",
+        "quote": "We are satisfied that there was no proper basis upon which to conclude that the conduct of NZ Post in carrying out the search and the interview should taint the later use by the police of the evidence found in the search warrant application."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved evidence obtained by private employer (NZ Post) during employment investigation, raising novel question of whether postal operator performs public function when investigating mail delivery complaints. Court distinguished between NZ Post's general role as postal operator and its specific function when conducting employment investigation. Appellant changed position on appeal regarding NZBORA applicability.",
+    "reasoning_summary": "Court held NZ Post was conducting employment investigation, not performing public function, so NZBORA did not apply. Consent to search was informed and voluntary - appellant understood he could refuse but chose to consent to avoid police involvement and embarrassment to parents. No unfairness in NZ Post's conduct. Evidence was real evidence (physical mail items) not just admissions. Police unaware of any alleged impropriety. Even if there had been minor impropriety, exclusion would be disproportionate given nature of evidence, seriousness of offending, and lack of bad faith."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court conducted hypothetical s 30 balancing exercise at [56]-[57] even though it found no impropriety. The s 30(3) factors engaged reflect this hypothetical analysis. The case is primarily about whether NZBORA applied and whether consent was informed, rather than a traditional s 30 balancing exercise.",
+    "processed_date": "2026-07-30T13:29:37.328840",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.76,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[8].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:29:37.329984",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 4466,
+          "end_position": 4469,
+          "parsed_value": 2.0,
+          "context": "tion\n[1]\nThe applicant, Mr Ioane, is charged with >>>two<<< representative counts: theft by a person in a spe"
+        },
+        {
+          "text": "two",
+          "start_position": 5998,
+          "end_position": 6001,
+          "parsed_value": 2.0,
+          "context": "ne's address. By this time there had been, over a >>>two<<< month period, between 15 and\n\nIoane v R, [2014] N"
+        },
+        {
+          "text": "one",
+          "start_position": 13523,
+          "end_position": 13526,
+          "parsed_value": 1.0,
+          "context": "the issue involved an employment investigation of >>>one<<< employee. Any application of s 3 requires the\nack"
+        },
+        {
+          "text": "one",
+          "start_position": 14788,
+          "end_position": 14791,
+          "parsed_value": 1.0,
+          "context": " The existence of an alternative, even if that is >>>one<<<\nMr Ioane may not consider “agreeable”, does not a"
+        },
+        {
+          "text": "two",
+          "start_position": 16197,
+          "end_position": 16200,
+          "parsed_value": 2.0,
+          "context": "perty and the garage and the interview is made\non >>>two<<< bases: namely, an alleged breach of NZBOR Act and"
+        },
+        {
+          "text": "one",
+          "start_position": 18168,
+          "end_position": 18171,
+          "parsed_value": 1.0,
+          "context": " counsel submits that the\ndelivery of mail is not >>>one<<< of those public functions. Moreover, under s 52 d"
+        },
+        {
+          "text": "one",
+          "start_position": 19374,
+          "end_position": 19377,
+          "parsed_value": 1.0,
+          "context": "ut a public function when discharging its role as >>>one<<< of many postal operators under\nthe Postal Service"
+        },
+        {
+          "text": "one",
+          "start_position": 22615,
+          "end_position": 22618,
+          "parsed_value": 1.0,
+          "context": "rents\nto see him in that situation. The fact that >>>one<<< of the alternatives was not agreeable does not af"
+        },
+        {
+          "text": "Two",
+          "start_position": 24486,
+          "end_position": 24489,
+          "parsed_value": 2.0,
+          "context": "n to address whether or not NZ Post acted fairly. >>>Two<<< cases were relied\nupon by Ms Inwood: R v Roper an"
+        },
+        {
+          "text": "one",
+          "start_position": 26320,
+          "end_position": 26323,
+          "parsed_value": 1.0,
+          "context": "ncluding:\n“[21]\nNor do we accept that the case is >>>one<<< where, irrespective of the appellant's interest i"
+        },
+        {
+          "text": "one",
+          "start_position": 26792,
+          "end_position": 26795,
+          "parsed_value": 1.0,
+          "context": "nce a sensible response. Overall, the case is not >>>one<<<\nwhere the admission of the evidence would bring t"
+        },
+        {
+          "text": "two",
+          "start_position": 29195,
+          "end_position": 29198,
+          "parsed_value": 2.0,
+          "context": " landlord had entered his home without consent on >>>two<<< occasions, taking photographs of drug\nparaphernal"
+        },
+        {
+          "text": "one",
+          "start_position": 34023,
+          "end_position": 34026,
+          "parsed_value": 1.0,
+          "context": " 1986, sch 1, which lists New Zealand Post Ltd as >>>one<<< such State-Owned\nEnterprise. Section 4(1)(a) of t"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

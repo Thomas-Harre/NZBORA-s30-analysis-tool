@@ -1,0 +1,346 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Clark v Police",
+    "year": 2021,
+    "citation": "[2021] NZHC 3092",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Brewer J",
+    "counsel_prosecution": "C D Piho; Kayes Fletcher Walker (Manukau)",
+    "counsel_defence": "N J B Taylor; Castle Brown (Auckland)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Wilful trespass, carrying a firearm except for a lawful, proper and sufficient purpose, and possession of firearms without entitlement",
+    "offence_categories": [
+      "firearms",
+      "property"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court decision of Judge GT Winter finding evidence admissible. High Court dismissed appeal, affirming admissibility."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Firearms found during warrantless search of defendant's home",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure",
+        "quote": "The Judge also found the search to be unreasonable and therefore in breach of s 21 of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "High Court found search lawful and reasonable, disagreeing with District Court's finding of unreasonableness. High Court stated: 'I disagree with the Judge's conclusion that the search was unreasonable. I find that the search, under the imperative of protecting public safety, especially the safety of the complainant and his family, was a reasonable one.'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I find that the search of Mr Clark's house was both lawful and reasonable. It follows that the relevant evidence obtained in the search is admissible in his trial on the charges he faces.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "High Court found no breach occurred, so did not engage in s 30 analysis"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "High Court found no impropriety, so did not engage in s 30 analysis"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "High Court found no impropriety, so did not engage in s 30 analysis"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "High Court found no impropriety, so did not engage in s 30 analysis"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "High Court found no impropriety, so did not engage in s 30 analysis"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "High Court found no impropriety, so did not engage in s 30 analysis"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "High Court found no impropriety, so did not engage in s 30 analysis"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "High Court found no impropriety, so did not engage in s 30 analysis"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "High Court stated: 'With those conclusions, there is no need to consider the s 30 analysis.' The District Court had engaged in s 30 analysis, finding impropriety low in seriousness and exclusion disproportionate, but High Court overturned the finding of unreasonableness."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207, at [228]",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Collins [2009] NZCA 388, at [20]-[22]",
+        "case_name": "R v Collins",
+        "neutral_citation": "[2009] NZCA 388",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "SF v R [2014] NZCA 313, at [46]",
+        "case_name": "SF v R",
+        "neutral_citation": "[2014] NZCA 313",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350 (CA)",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "Smith v Police [2019] NZHC 2371",
+        "case_name": "Smith v Police",
+        "neutral_citation": "[2019] NZHC 2371",
+        "court": "NZHC",
+        "year": 2019
+      },
+      {
+        "verbatim": "McGarrett v R [2017] NZCA 204, at [32]",
+        "case_name": "McGarrett v R",
+        "neutral_citation": "[2017] NZCA 204",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Tui v Police [2019] NZHC 2778",
+        "case_name": "Tui v Police",
+        "neutral_citation": "[2019] NZHC 2778",
+        "court": "NZHC",
+        "year": 2019
+      }
+    ],
+    "precedent_application": "The High Court applied established principles that warrantless searches must be exercised reasonably, and that it is not reasonable for an officer who could readily have secured a search warrant to invoke a warrantless search power without good reason. The court cited authority that the onus of demonstrating that a search warrant could not be reasonably obtained is on the police, and that the standard is high but not impossibly so.",
+    "specific_reasoning": "The court distinguished this case from situations where police fail to obtain warrants when they could have done so. The court found that given the circumstances as the police believed them to be - including the late hour (after 9pm), the perceived urgency based on public safety concerns, and the time needed for operational planning - it was reasonable not to seek a search warrant. The court emphasized: 'It is necessary only to reflect on the response of national outrage which would have followed had the police adopted the \"let's wait until tomorrow\" approach and a tragedy had occurred overnight.'"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Firearms found during warrantless search",
+        "admissible": true,
+        "reason": "Search was both lawful under s 18(3) of the Search and Surveillance Act 2012 and reasonable under s 21 NZBORA. No impropriety found, therefore no s 30 analysis required.",
+        "quote": "I find that the search of Mr Clark's house was both lawful and reasonable. It follows that the relevant evidence obtained in the search is admissible in his trial on the charges he faces."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a reversal of a District Court finding of unreasonableness. The High Court emphasized public safety concerns and the potential for tragedy if police had delayed. The case involved security camera footage showing a person with a rifle approaching a residence at 4am, in the context of an ongoing neighbour dispute and existing trespass notice. The High Court found the police response reasonable given their assessment of risk to public safety.",
+    "reasoning_summary": "The High Court found the warrantless search was lawful under s 18(3) of the Search and Surveillance Act 2012 because police had reasonable grounds to suspect firearms were present in relation to a category 3 offence. The court also found the search reasonable under s 21 NZBORA, disagreeing with the District Court. Key factors were: the late hour (after 9pm), the perceived urgency based on security footage showing armed trespass at 4am, the history of disputes, police concerns about public safety, and the time required for operational planning. The court emphasized that waiting until morning could have resulted in tragedy. Because no impropriety was found, no s 30 analysis was required and the evidence was admissible."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a High Court appeal that reversed the District Court's finding of unreasonableness. The District Court had found the search unreasonable and conducted a s 30 analysis (finding exclusion disproportionate), but the High Court found no unreasonableness and therefore did not engage in s 30 analysis. The s 30 factors are all marked as not engaged because the High Court found no impropriety. The District Court's s 30 analysis is referenced in the notes but not extracted into the factor fields, as the extraction focuses on the final High Court decision.",
+    "processed_date": "2026-07-30T17:14:32.213305",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.64,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:14:32.214203",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "One",
+          "start_position": 1832,
+          "end_position": 1835,
+          "parsed_value": 1.0,
+          "context": "nt has a security camera focused on his driveway. >>>One<<< morning, at around 4 am,\nthe security camera film"
+        },
+        {
+          "text": "one",
+          "start_position": 2519,
+          "end_position": 2522,
+          "parsed_value": 1.0,
+          "context": "The\nconstable decided the complaint was a serious >>>one<<< and it should not have been treated as non-urgent"
+        },
+        {
+          "text": "two",
+          "start_position": 3093,
+          "end_position": 3096,
+          "parsed_value": 2.0,
+          "context": "rent firearms licence and was entitled to possess >>>two<<< of the firearms found by the\npolice. However, he "
+        },
+        {
+          "text": "two",
+          "start_position": 3184,
+          "end_position": 3187,
+          "parsed_value": 2.0,
+          "context": "However, he was also found to be in possession of >>>two<<< other firearms that he was not entitled\nto posses"
+        },
+        {
+          "text": "three",
+          "start_position": 6242,
+          "end_position": 6247,
+          "parsed_value": 3.0,
+          "context": "il a search warrant was\nobtained. There were some >>>three<<< hours between the tasking of the armed response\nt"
+        },
+        {
+          "text": "One",
+          "start_position": 7183,
+          "end_position": 7186,
+          "parsed_value": 1.0,
+          "context": "s largely unrelated to the reason for the search. >>>One<<< firearm is\nsaid by the police to resemble the fir"
+        },
+        {
+          "text": "six",
+          "start_position": 8478,
+          "end_position": 8481,
+          "parsed_value": 6.0,
+          "context": "nant said he had occupied his property for\naround >>>six<<< years “and has had issues with David pretty much "
+        },
+        {
+          "text": "five",
+          "start_position": 11567,
+          "end_position": 11571,
+          "parsed_value": 5.0,
+          "context": "t too far from where we are now is it, it's about >>>five<<< kilometres?\nA.\nYes, correct.\nQ.\nWhat did you do n"
+        },
+        {
+          "text": "one",
+          "start_position": 12162,
+          "end_position": 12165,
+          "parsed_value": 1.0,
+          "context": "\nSearch and surveillance search.\nQ.\nYou mentioned >>>one<<< of those options being getting a warrant, why did"
+        },
+        {
+          "text": "Forty",
+          "start_position": 14483,
+          "end_position": 14488,
+          "parsed_value": 40.0,
+          "context": "eone to sign\nthe search warrant or look at it.\nQ.\n>>>Forty<<< minutes, 50 minutes, is that true?\nA.\nNo.\nQ.\nHow "
+        },
+        {
+          "text": "eight",
+          "start_position": 15149,
+          "end_position": 15154,
+          "parsed_value": 8.0,
+          "context": " than enough time between, what was it, half past >>>eight<<< or 9\no'clock and 11 o'clock or just after 11 o'cl"
+        },
+        {
+          "text": "one",
+          "start_position": 15278,
+          "end_position": 15281,
+          "parsed_value": 1.0,
+          "context": "ed, to seek a search\nwarrant if you wanted to get >>>one<<<, is that true?\n\nClark v Police, [2021] NZHC 3092 "
+        },
+        {
+          "text": "two",
+          "start_position": 17746,
+          "end_position": 17749,
+          "parsed_value": 2.0,
+          "context": "t.\nQ.\nRight.\nA.\nBut yeah when it was shown to the >>>two<<< sergeants they both came to the conclusion\nthat i"
+        },
+        {
+          "text": "seven",
+          "start_position": 19920,
+          "end_position": 19925,
+          "parsed_value": 7.0,
+          "context": "rk.\n(b)\nThe disputes had reached the point where, >>>seven<<< months previously, a trespass notice\nhad been ser"
+        },
+        {
+          "text": "four",
+          "start_position": 22097,
+          "end_position": 22101,
+          "parsed_value": 4.0,
+          "context": "of the Arms Act 1983 and has a maximum penalty of >>>four<<< years' imprisonment. It is a\ncategory 3 offence a"
+        },
+        {
+          "text": "two",
+          "start_position": 23071,
+          "end_position": 23074,
+          "parsed_value": 2.0,
+          "context": "The evidence of Constable Steedman is that he and >>>two<<< police sergeants considered whether they had\ntime"
+        },
+        {
+          "text": "two",
+          "start_position": 23680,
+          "end_position": 23683,
+          "parsed_value": 2.0,
+          "context": "collective view of the police officers, including >>>two<<< sergeants, was that there was insufficient time t"
+        },
+        {
+          "text": "one",
+          "start_position": 24620,
+          "end_position": 24623,
+          "parsed_value": 1.0,
+          "context": " the complainant and his family, was a reasonable >>>one<<<.\nIt is necessary only to reflect on the response "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

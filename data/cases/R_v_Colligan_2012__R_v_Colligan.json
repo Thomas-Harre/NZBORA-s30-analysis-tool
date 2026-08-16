@@ -1,0 +1,335 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Colligan",
+    "year": 2012,
+    "citation": "DC Greymouth CRI-2008-086-388, 4 July 2012",
+    "court": "NZDC",
+    "court_location": "Greymouth",
+    "judge_name": "Judge R E Neave",
+    "counsel_prosecution": "B Hawes and N Robson",
+    "counsel_defence": "P Surridge and C Stevenson for Defendant Colligan; K Jeffries for Defendant S Saunders; T Stevens for Defendant Grant; R B Squire QC for Defendant Tobin; C Persson for Defendant Cain; P Norcross for Defendant Laidlaw; D Taffs for Defendant R Saunders; D Taffs for Defendant K Grant"
+  },
+  "charges_context": {
+    "nature_of_charges": "Cannabis cultivation, conspiracy to cultivate cannabis, and drug dealing offences including Class A drugs",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application and stay applications"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Covert video surveillance from cameras placed on private property without consent",
+    "evidence_categories": [
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - covert filming on private property without lawful authority",
+        "quote": "It is clear following the decision of R v Hamed that the placement of the cameras in this fashion was unlawful."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The placement of the cameras was unlawful and unreasonable, constituting a breach of s 21 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "It is clear following the decision of R v Hamed that the placement of the cameras in this fashion was unlawful. While subsequent legislation has limited the effect of the Supreme Court decision, it does not apply in this case as the legislation is not of retrospective application. Furthermore, although at the hearing Mr Hawes attempted to argue that the search whilst unlawful was nonetheless reasonable, I do not think that given the significance of the right breached, the significance of the breach, and the Supreme Court's decision, that such an argument is tenable. Accordingly it is necessary to determine whether or not the evidence obtained as a result of this unlawful and unreasonable search should nevertheless be admitted pursuant to s 30 of the Evidence Act 2006.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_admission",
+      "quote": "I fail to see how the appellants can have any reasonable expectation of privacy when they trespass on someone else's land for an unlawful purpose. The distinction between these accused and the appellants in Hamed is quite marked... it is one thing to say that there is a right to be free from observation in your own home regardless of the nature of the activities you are carrying out, it is quite another to say you have a right to be free from observation when you carry out an illegal activity on someone else's land... the privacy considerations are significantly reduced (if not non-existent) in this case... it is the rights of the owner of the land which have been breached most significantly, not the accused. On any view of the matter, the accused had no business being on the land for any purposes other than with the consent (express or implied) of the owner.",
+      "note": "Court found the right important but the intrusion less serious because accused were trespassers with no legitimate privacy interest in the land"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "I do not consider there was bad faith in this case. While the warrants in this case were anticipatory in nature they were nonetheless the subject of judicial sanction... the police had obtained legal advice that such warrants were available. This was not a case of them turning a blind eye and unlike Hamed, they specifically sought judicial authorisation for what they had done rather than attempting to float it past the judicial officer in an attempt to obtain some form of implicit authorisation for what they considered was probably unlawful... the fact that the legal advice obtained by the police has not been challenged as being in bad faith and, given the subsequent decision of the Court of Appeal, it shows it was clearly an argument on which more than one conclusion could reasonably be drawn.",
+      "note": "Police acted on legal advice, obtained judicial warrants, and their view was not unreasonable given subsequent Court of Appeal decision"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the improperly obtained evidence is extremely strong. It is direct evidence of the involvement of some of the accused and in respect of others, provides good quality circumstantial evidence linking them to the cultivation.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offences charged in the indictment carry serious penalties, indeed in respect of the Class A drug the maximum penalty is life imprisonment. The most serious matters however, are the cultivation of cannabis (to which the challenged evidence essentially relates) and seven years imprisonment is the maximum in respect of the cultivation and conspiracy charges... Suffice it to say that significant cultivation of cannabis over a number of years at a highly commercial level is always going to be regarded as serious offending.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "It cannot be said, at least at a technical level, that other investigatory techniques were unavailable. The police could, for example, have sought the consent of the landowner, which would have very quickly remedied any possible breach. On the other hand that always carries with it the risk that the accused will be unintentionally alerted as the more people become aware of the situation. In practical terms, short of stationing a police officer there permanently to wait and see whether somebody came to tend the plants, it is difficult to see what else could have been done.",
+      "note": "Court acknowledged alternatives existed technically but were impractical"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "In terms of alternative remedy, I doubt that in the circumstances of this case there is any alternative to exclusion as a possible remedy. To that end I note the comments of Blanchard J at paragraph [202]: '[202] The only one of the subs (3) matters which has not so far been mentioned is whether there are alternative remedies to exclusion of the evidence which can adequately provide redress to the appellants. For the reasons given in Shaheed, remedies such as a declaration or monetary damages, or even a reduced sentence if there were a conviction, would be inappropriate for offending of the seriousness which has been charged. It will be rare that, if exclusion were otherwise proportionate to an impropriety, a court could appropriately admit the evidence but compensate the accused for so doing. That would allow the prosecution in effect to 'purchase' the admissibility of the trained evidence.'",
+      "note": "Court found no adequate alternative remedy to exclusion"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Accused were trespassers on the land with no legitimate connection to it",
+        "direction": "favours_admission",
+        "quote": "I do not consider that the accused in this case had any legitimate connection with the land under observation at all... I fail to see how the appellants can have any reasonable expectation of privacy when they trespass on someone else's land for an unlawful purpose."
+      },
+      {
+        "description": "Surveillance was limited in scope to the area of illegal activity",
+        "direction": "favours_admission",
+        "quote": "It is also significant that the intrusion was minimised to focus solely on the area of illegal activity and was not a more generalised attempt to observe what was going on on Fairdown Farm's land."
+      },
+      {
+        "description": "Police obtained judicial sanction through warrants",
+        "direction": "favours_admission",
+        "quote": "Unlike Hamed, the District Court on several occasions expressly granted warrants for the placement of cameras... they expressly sought and received judicial sanction for their actions."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Appropriate weight given to impropriety but outweighed by other factors",
+      "quote": "I consider that the balancing exercise gives appropriate weight to the impropriety involved."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Bearing in mind to the full that an effective and credible system of justice, will protect the individual from illegal and unreasonable intrusion by the State, nonetheless I consider the balancing exercise on the facts of this case favour admission."
+    },
+    "note": "Court conducted full balancing exercise and concluded admission was appropriate despite unlawful search"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Hamed",
+        "case_name": "R v Hamed",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377, (2002) 19 CRNZ 165, 6 HRNZ 561 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Williams SC 61/2008; [2009] NZSC 41",
+        "case_name": "Williams",
+        "neutral_citation": "[2009] NZSC 41",
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "L v R [2012] NZCA 264",
+        "case_name": "L v R",
+        "neutral_citation": "[2012] NZCA 264",
+        "court": "NZCA",
+        "year": 2012
+      }
+    ],
+    "precedent_application": "Court distinguished R v Hamed on the basis that: (1) police obtained legal advice and judicial warrants; (2) accused were trespassers with no legitimate privacy interest in the land; (3) surveillance was limited to area of illegal activity; (4) no bad faith by police. Court applied Williams regarding stay applications and delay.",
+    "specific_reasoning": "The court found this case readily distinguishable from Hamed primarily because the accused were trespassers on land they had no legitimate connection to, whereas in Hamed the appellants had tribal connections to the land. The court also emphasized that police acted on legal advice and obtained judicial warrants, unlike in Hamed where police deliberately proceeded without authority."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Covert video surveillance evidence",
+        "admissible": true,
+        "reason": "While evidence was unlawfully and unreasonably obtained, exclusion would not be proportionate given: reduced privacy interests of trespassers; absence of bad faith by police who obtained legal advice and judicial warrants; high quality of evidence; seriousness of offending; and limited scope of surveillance",
+        "quote": "I am satisfied that this case is readily distinguishable from R v Hamed and for the reasons set out I consider that while the evidence was unlawfully and unreasonably obtained, exclusion would not be the appropriate remedy for the breach of such interests as may be involved in this case. I consider that the balancing exercise gives appropriate weight to the impropriety involved. Bearing in mind to the full that an effective and credible system of justice, will protect the individual from illegal and unreasonable intrusion by the State, nonetheless I consider the balancing exercise on the facts of this case favour admission. Accordingly the evidence is admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved accused who were trespassers on private land growing cannabis, distinguishing it from Hamed where appellants had legitimate tribal connections to the land. Police obtained judicial warrants and legal advice, though warrants were ultimately found to be anticipatory and invalid. The judgment also addressed stay applications based on delay, which were refused with indication that delay would be remedied through sentence reduction.",
+    "reasoning_summary": "Judge Neave admitted the covertly obtained video evidence despite finding it was unlawfully and unreasonably obtained in breach of s 21 NZBORA. The key distinguishing factor from R v Hamed was that the accused were trespassers with no legitimate privacy interest in the land being surveilled. The court also gave significant weight to the fact that police acted on legal advice, obtained judicial warrants, and limited surveillance to the area of illegal activity. The high quality of evidence and seriousness of the commercial cannabis cultivation operation also favoured admission. While acknowledging no alternative remedy to exclusion existed, the court found exclusion would not be proportionate to the impropriety in these specific circumstances."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a comprehensive judgment with detailed s 30 analysis. The court clearly engaged with all relevant factors and provided extensive reasoning. The distinction from Hamed based on trespasser status is a unique feature of this case. The judgment also addresses stay applications which are recorded separately but not in the s 30 analysis.",
+    "processed_date": "2026-07-30T12:58:25.333272",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.9,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'DC Greymouth CRI-2008-086-388, 4 July 2012'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:58:25.334058",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 3855,
+          "end_position": 3858,
+          "parsed_value": 1.0,
+          "context": "the issuing of search warrants\nsave in respect of >>>one<<< matter, which I will refer to below.\n[7]\nI should"
+        },
+        {
+          "text": "one",
+          "start_position": 4974,
+          "end_position": 4977,
+          "parsed_value": 1.0,
+          "context": "ngs on the matter, it did seem to me that even if >>>one<<< were\nto take the view that the material should no"
+        },
+        {
+          "text": "one",
+          "start_position": 7613,
+          "end_position": 7616,
+          "parsed_value": 1.0,
+          "context": "aced the cameras. On the face of the evidence, no->>>one<<<\nrelevant to this issue had permission to be there"
+        },
+        {
+          "text": "one",
+          "start_position": 15103,
+          "end_position": 15106,
+          "parsed_value": 1.0,
+          "context": "wn in\nissues of proprietary rights. However, when >>>one<<< is considering the importance of the right breach"
+        },
+        {
+          "text": "one",
+          "start_position": 17765,
+          "end_position": 17768,
+          "parsed_value": 1.0,
+          "context": "cupants of the land are concerned. However,\nit is >>>one<<< thing to say that there is a right to be free fro"
+        },
+        {
+          "text": "one",
+          "start_position": 19823,
+          "end_position": 19826,
+          "parsed_value": 1.0,
+          "context": "ept that the intrusion on the right was a serious >>>one<<<.”\nAnd for completeness it is worth noting the com"
+        },
+        {
+          "text": "two",
+          "start_position": 21724,
+          "end_position": 21727,
+          "parsed_value": 2.0,
+          "context": "f the charges.”\n[29]\nI recognise there are really >>>two<<< rights involved here, namely to be free from an i"
+        },
+        {
+          "text": "one",
+          "start_position": 21884,
+          "end_position": 21887,
+          "parsed_value": 1.0,
+          "context": "l behaviour on the part of the State. However, as >>>one<<< only gets to\nconsiderations under s 30(3) when yo"
+        },
+        {
+          "text": "one",
+          "start_position": 24124,
+          "end_position": 24127,
+          "parsed_value": 1.0,
+          "context": "ows it was clearly an argument on which more than\n>>>one<<< conclusion could reasonably be drawn. On the othe"
+        },
+        {
+          "text": "seven",
+          "start_position": 24872,
+          "end_position": 24877,
+          "parsed_value": 7.0,
+          "context": " the challenged evidence essentially relates) and >>>seven<<< years imprisonment is the\n\nR v Colligan, DC Greym"
+        },
+        {
+          "text": "one",
+          "start_position": 26348,
+          "end_position": 26351,
+          "parsed_value": 1.0,
+          "context": "f Blanchard J at paragraph [202]:\n“[202]\nThe only >>>one<<< of the subs (3) matters which has not so far been"
+        },
+        {
+          "text": "two",
+          "start_position": 27126,
+          "end_position": 27129,
+          "parsed_value": 2.0,
+          "context": "ot apply.\nConclusion\n[37]\nIt seems to me that the >>>two<<< key features in this case are the absence of any "
+        },
+        {
+          "text": "one",
+          "start_position": 27735,
+          "end_position": 27738,
+          "parsed_value": 1.0,
+          "context": "ights. However, it seems to me that the interests\n>>>one<<< can have in being free from surveillance in your "
+        },
+        {
+          "text": "two",
+          "start_position": 32465,
+          "end_position": 32468,
+          "parsed_value": 2.0,
+          "context": "n terms of the New Zealand Bill of Rights Act for >>>two<<< reasons.\nThe delay may first impinge on the accus"
+        },
+        {
+          "text": "four",
+          "start_position": 34208,
+          "end_position": 34212,
+          "parsed_value": 4.0,
+          "context": "which all counsel participated and which occupied >>>four<<< days between\n11 May and the ultimate committal fo"
+        },
+        {
+          "text": "two",
+          "start_position": 36704,
+          "end_position": 36707,
+          "parsed_value": 2.0,
+          "context": "s likewise been\neroded by the passage of time and >>>two<<< of the people he contemplated calling are no long"
+        },
+        {
+          "text": "three",
+          "start_position": 38159,
+          "end_position": 38164,
+          "parsed_value": 3.0,
+          "context": "g in\nthis case and the fact that if convicted the >>>three<<< main players in particular are likely to receive "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

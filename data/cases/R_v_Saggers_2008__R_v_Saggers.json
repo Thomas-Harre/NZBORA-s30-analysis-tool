@@ -1,0 +1,343 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Saggers",
+    "year": 2008,
+    "citation": "HC Auckland CRI-2008-090-4576, 18 December 2008",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Winkelmann J",
+    "counsel_prosecution": "K J Glubb for Crown; Crown solicitor, Auckland",
+    "counsel_defence": "DPH Jones QC for accused; DPH Jones QC, Barrister, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Methamphetamine manufacturing and supply, possession of controlled drugs, possession of restricted weapons and ammunition",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application by Crown under s 344A"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence seized during search warrant execution including methamphetamine, laboratory equipment, precursor substances, cash, weapons and ammunition",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure",
+        "quote": "If there were not reasonable grounds for the issue of the warrant then the search would have been unlawful. An unlawful search will normally be an unreasonable search (Williams [16]), except where the error is technical or minor or the error is not noticed before the search or seizure is undertaken."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found the warrant was validly issued, so no actual breach occurred. However, the court considered hypothetically that if the warrant had been invalid, the search would have been unlawful and unreasonable in breach of s 21 NZBORA."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "The warrant was properly issued under s 198 of the Summary Proceedings Act. The search of the Riverhead property was therefore lawful and reasonable.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "In this case, if the warrant was invalidly issued, it led, on this hypothesis, to the unlawful search of Mr Saggers' family home in breach of his right to be free of unreasonable search and seizure. Because the search was of a residential property, the breach of privacy was substantial: R v Williams at [113].",
+      "note": "This analysis was hypothetical as the court found the warrant was valid"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "But the breach did not arise from bad faith or recklessness on the part of the police. Rather it arose from oversight and error on their part. It could not be said that the police knew or must have known that there were insufficient grounds for the issue of a warrant.",
+      "note": "This analysis was hypothetical as the court found the warrant was valid"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained on the search of the Riverhead property is real and reliable evidence. I accept the Crown's submission that it is highly probative of the Crown allegations that Mr Saggers was involved in the charged offences.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offences with which Mr Saggers is charged are of course serious offences. The maximum sentence for the supply and manufacturing charges is life imprisonment. The large quantity of cash together with a cash counting machine suggests a large scale and on-going operation... I assess the alleged offending as serious, both as to type of offence, and the gravity of the particular offending. The evidence suggests a manufacturing and supply operation on a large scale.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Moderate weight given to hypothetical impropriety arising from oversight and error, not bad faith or recklessness",
+      "quote": "I weigh against this the seriousness of the impropriety associated with the collection of the evidence (hypothetical though it is): an unlawful and unreasonable search of Mr Saggers' family home, not associated however with any recklessness or bad faith on the part of the police."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The court conducted the s 30 balancing exercise hypothetically, having found the warrant was valid. The court concluded that even if the evidence had been improperly obtained, exclusion would be disproportionate."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Makutu v Police HC WN AP304/94 13 December 1994",
+        "case_name": "Makutu v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Crowe [1996] 3 NZLR 415",
+        "case_name": "R v Crowe",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1996
+      },
+      {
+        "verbatim": "R v McColl (1999) 17 CRNZ 136",
+        "case_name": "R v McColl",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Saggers & Ors HC AK CRI 2004-090-005245 5 May 2006",
+        "case_name": "R v Saggers & Ors",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      }
+    ],
+    "precedent_application": "The court applied R v Williams extensively for principles regarding search warrant applications and the s 30 balancing exercise. R v Crowe was applied to establish that tainted information should not be used in warrant applications. R v McColl was applied for the test of whether a warrant would have been issued without tainted material.",
+    "specific_reasoning": "The court followed Williams in requiring full disclosure in warrant applications and in conducting the s 30 balancing exercise. The court applied Crowe to find that the Lincoln Road search evidence was tainted and should not have been included in the affidavit. The court applied McColl's test by removing tainted material and assessing whether sufficient untainted material remained to support the warrant."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All evidence obtained from Riverhead property search",
+        "admissible": true,
+        "reason": "Warrant was validly issued on sufficient untainted material. Even if improperly obtained, exclusion would be disproportionate given the serious nature of offending, high probative value of evidence, and absence of bad faith or recklessness.",
+        "quote": "The warrant was properly issued under s 198 of the Summary Proceedings Act. The search of the Riverhead property was therefore lawful and reasonable. Even had I considered the warrant should not have issued if the tainted material were excluded, and the evidence was therefore improperly obtained I would have determined that the exclusion of the evidence was a disproportionate response to that impropriety."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "The court conducted a dual analysis: first finding the warrant was valid when tainted material was excluded, then conducting a hypothetical s 30 balancing exercise assuming the warrant had been invalid. The affidavit contained both incorrect information (false dishonesty convictions) and inadmissible material (evidence from a previous search ruled unlawful), but the court found these errors arose from oversight rather than bad faith.",
+    "reasoning_summary": "The court found that DS Paki's affidavit contained some tainted material (incorrect information about dishonesty convictions and inadmissible evidence from the Lincoln Road search ruled unlawful in a previous case). However, when this tainted material was removed, sufficient untainted evidence remained to support the warrant's issuance. The court found the errors arose from oversight and error, not bad faith or recklessness. The court then conducted a hypothetical s 30 analysis, concluding that even if the evidence had been improperly obtained, exclusion would be disproportionate given the serious nature of the offending, the highly probative nature of the real evidence, and the absence of deliberate or reckless misconduct."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case is unusual in that the court found no impropriety (warrant was valid) but then conducted a full hypothetical s 30 balancing exercise. The s 30(3) factors marked as 'engaged' reflect this hypothetical analysis. The court's treatment of the tainted material issue is thorough and provides clear reasoning for both the validity of the warrant and the hypothetical balancing exercise.",
+    "processed_date": "2026-07-30T10:53:05.708523",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.74,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[3].court: 'unknown'",
+      "Citation format may be incorrect: 'HC Auckland CRI-2008-090-4576, 18 December 2008'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:53:05.709279",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "One",
+          "start_position": 10712,
+          "end_position": 10715,
+          "parsed_value": 1.0,
+          "context": "cted at the Riverhead address be\nexcluded?”\nIssue >>>One<<<: Was the material contained in the affidavit misl"
+        },
+        {
+          "text": "two",
+          "start_position": 11103,
+          "end_position": 11106,
+          "parsed_value": 2.0,
+          "context": "eceived independent confidential information from >>>two<<< informants within a relatively\nclose timeframe. D"
+        },
+        {
+          "text": "two",
+          "start_position": 19789,
+          "end_position": 19792,
+          "parsed_value": 2.0,
+          "context": "ntained later in the same affidavit which\ndetails >>>two<<< occasions on which Mr Corbin had supplied the Bir"
+        },
+        {
+          "text": "one",
+          "start_position": 19893,
+          "end_position": 19896,
+          "parsed_value": 1.0,
+          "context": "dale address as his residential address\nincluding >>>one<<< occasion less than two months before the affidavi"
+        },
+        {
+          "text": "two",
+          "start_position": 19916,
+          "end_position": 19919,
+          "parsed_value": 2.0,
+          "context": "idential address\nincluding one occasion less than >>>two<<< months before the affidavit was sworn. It is argu"
+        },
+        {
+          "text": "one",
+          "start_position": 22431,
+          "end_position": 22434,
+          "parsed_value": 1.0,
+          "context": "e DS Paki swore his affidavit Mr\nSaggers had only >>>one<<< conviction and that was for drink driving in 1992"
+        },
+        {
+          "text": "one",
+          "start_position": 30246,
+          "end_position": 30249,
+          "parsed_value": 1.0,
+          "context": "ss supplied, or the information was supplied from >>>one<<< of the other Land Transport categories such\nas re"
+        },
+        {
+          "text": "two",
+          "start_position": 33434,
+          "end_position": 33437,
+          "parsed_value": 2.0,
+          "context": " address\nshould be occupied at different times by >>>two<<< men, both engaged in the methamphetamine trade, b"
+        },
+        {
+          "text": "one",
+          "start_position": 33512,
+          "end_position": 33515,
+          "parsed_value": 1.0,
+          "context": " methamphetamine trade, but with\nno connection to >>>one<<< another.\n[36]\nCounsel for Mr Saggers argued that "
+        },
+        {
+          "text": "two",
+          "start_position": 35165,
+          "end_position": 35168,
+          "parsed_value": 2.0,
+          "context": "under s 198 of the Summary Proceedings Act.\nIssue >>>two<<<: Was there sufficient material in the affidavit t"
+        },
+        {
+          "text": "one",
+          "start_position": 35882,
+          "end_position": 35885,
+          "parsed_value": 1.0,
+          "context": "In undertaking the exercise in this case I put to >>>one<<< side the incorrect information concerning dishone"
+        },
+        {
+          "text": "one",
+          "start_position": 36303,
+          "end_position": 36306,
+          "parsed_value": 1.0,
+          "context": " and supply, and involved activities at more than >>>one<<< address.\n[43]\nThe material contained in DS Paki's"
+        },
+        {
+          "text": "three",
+          "start_position": 38621,
+          "end_position": 38626,
+          "parsed_value": 3.0,
+          "context": ". The warrant was therefore validly issued.\nIssue >>>three<<<: If the warrant was invalid, was the search unlaw"
+        },
+        {
+          "text": "one",
+          "start_position": 39569,
+          "end_position": 39572,
+          "parsed_value": 1.0,
+          "context": "te grounds for the issue\nof a search warrant, but >>>one<<< was obtained through the use of tainted informati"
+        },
+        {
+          "text": "four",
+          "start_position": 39770,
+          "end_position": 39774,
+          "parsed_value": 4.0,
+          "context": " to it would have been\nimproperly obtained.\nIssue >>>four<<<: If improperly obtained, should the evidence by e"
+        },
+        {
+          "text": "one",
+          "start_position": 44554,
+          "end_position": 44557,
+          "parsed_value": 1.0,
+          "context": "as\na response to the impropriety, I should put to >>>one<<< side the methamphetamine supply and manufacturing"
+        },
+        {
+          "text": "two",
+          "start_position": 45634,
+          "end_position": 45637,
+          "parsed_value": 2.0,
+          "context": "methamphetamine\nwere found on search. So too were >>>two<<< small balances, each with methamphetamine residue"
+        },
+        {
+          "text": "one",
+          "start_position": 46376,
+          "end_position": 46379,
+          "parsed_value": 1.0,
+          "context": "ued that the manufacturing count should be put to >>>one<<< side because\nit duplicates another manufacturing "
+        },
+        {
+          "text": "one",
+          "start_position": 46851,
+          "end_position": 46854,
+          "parsed_value": 1.0,
+          "context": "cident\nthe subject of the other proceeding is not >>>one<<< of the alleged acts of manufacturing in the prese"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

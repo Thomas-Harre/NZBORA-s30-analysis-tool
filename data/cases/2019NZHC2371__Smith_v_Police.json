@@ -1,0 +1,484 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Smith v Police",
+    "year": 2019,
+    "citation": "[2019] NZHC 2371",
+    "court": "NZHC",
+    "court_location": "Napier",
+    "judge_name": "Cull J",
+    "counsel_prosecution": "M J M Mitchell; Elvidge & Partners, Napier",
+    "counsel_defence": "M J Phelps"
+  },
+  "charges_context": {
+    "nature_of_charges": "Two charges of unlawful possession of military-style semi-automatic firearms, cultivation of cannabis, and possession of cannabis",
+    "offence_categories": [
+      "firearms",
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "varied",
+    "note": "Appeal succeeded in part: firearms evidence admitted, cannabis evidence excluded"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Two military-style semi-automatic firearms and 39 cannabis plants and dried cannabis material",
+    "evidence_categories": [
+      "firearms",
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "I find for all the reasons above and the considerations I have already canvassed under urgency and s 6 considerations, that the s 18 warrantless search for firearms in these circumstances was unreasonable."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The search was unreasonable in breach of s 21 of the New Zealand Bill of Rights Act"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I have found the s 18 search to be unreasonable in breach of s 21 of the New Zealand Bill of Rights Act. The evidence, therefore, has been 'improperly obtained' under s 30 of the Evidence Act 2006.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The breach was serious: searches of residential property attract a high expectation of privacy. In this instance, there was forced entry of Mr Smith's home by 18 police officers including the Armed Offenders Squad.",
+      "note": "Court emphasized that residential property has the highest expectation of privacy"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "The nature of the impropriety: Senior Sergeant Fleming's decision was premised on a flawed legal basis that there was no legitimate basis for obtaining a search warrant under s 6 of SASA. It was not made in bad faith, or deliberate or reckless.",
+      "note": "Court found the impropriety was not deliberate, reckless or in bad faith, but based on a flawed legal understanding"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the evidence: the evidence is highly probative of the firearms offending. It forms the basis of the charges Mr Smith presently faces.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The seriousness of the offences: the offences are punishable by imprisonment, and serious in that the two military-style semi-automatic weapons were unlawfully possessed, were obtained contrary to Mr Smith's gun licence and pose a potential risk to public safety.",
+      "note": "For cannabis: 'Although cannabis cultivation is a relatively serious offence (punishable by maximum penalty of seven years' imprisonment), this was not a commercial situation and there is no suggestion the firearms were possessed as a means of protecting the plot. I assess it as low to moderate offending.'"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Availability of other investigatory techniques: the police could have obtained a warrant or, having served the notice of revocation on Mr Smith, they could have given him the opportunity to surrender his firearms. Thus far, he had been cooperative with the police.",
+      "note": "Court found warrant was readily obtainable and Mr Smith had been cooperative"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Alternative remedies to exclusion of evidence: there are none.",
+      "remedy_identified": null,
+      "note": "For cannabis: 'There were alternative remedies available to redress the impropriety, namely, obtaining a warrant.'"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Apprehended physical danger to the police or others: I reject the defence submission that there was none. I consider that there was some risk for the police but more particularly to the neighbours involved, particularly ML given the type of threats he received and the actions taken by Mr Smith to implement his threats, such as bulldozing ML's water supply.",
+      "note": "For cannabis: 'There was no apprehended physical danger to the police: Mr Smith and his partner were not at home. They were at the police station.'"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Urgency in obtaining the improperly obtained evidence: I have found that there was no urgency. Mr Smith was continuing to behave erratically and was sending irate text messages up to 21 December, the day prior to the search, but no search was undertaken until 22 December, when Mr Smith agreed to come to the police station.",
+      "note": "Court found five days elapsed between incident and search, with no exceptional or urgent circumstances"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Public safety concerns regarding unlawfully possessed military-style weapons",
+        "direction": "favours_admission",
+        "quote": "Weighing the above factors, I consider the seizure of the firearms in the circumstances was necessary in the interests of public safety. The police acted on the information from neighbours that Mr Smith, acting as he did and in possession of firearms, may be a danger to others. As a result of the search, the police found that Mr Smith possessed two military style semi-automatic weapons in breach of his licence. This latter fact exacerbates the safety concerns, particularly in light of Mr Smith's threats to his neighbours and the concern that he may resort to the use of unlawfully possessed firearms."
+      },
+      {
+        "description": "Warrant preference rule and availability of warrant under s 6 SASA",
+        "direction": "favours_exclusion",
+        "quote": "I am satisfied that the police could have, and so should have, obtained a search warrant under s 6 of SASA."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious breach of privacy but low seriousness in terms of nature of impropriety",
+      "quote": "The evidence was improperly obtained as the result of a serious breach of Mr Smith's right to privacy in his home. The nature of the impropriety was deliberate but misguided and therefore was low in terms of seriousness."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Applications for search warrants should be the rule of thumb for frontline police officers when there is no pressing urgency and issuing officers are readily available within the community, as SASA provides. Doing so maintains the warrant preference rule under SASA and ensures an effective and credible system of justice.",
+      "note": "Also: 'I find the evidence in relation to the firearms is admissible as it is in the interests of public safety that evidence of unlawfully possessed firearms, in breach of the Arms Act 1983 and Mr Smith's firearms licence, is admissible.'"
+    },
+    "note": "Different outcomes for firearms (admitted) and cannabis (excluded) based on different balancing of factors, particularly public safety concerns for firearms"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350 (CA)",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Collins [2009] NZCA 388",
+        "case_name": "R v Collins",
+        "neutral_citation": "[2009] NZCA 388",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Hall v R [2018] NZCA 279",
+        "case_name": "Hall v R",
+        "neutral_citation": "[2018] NZCA 279",
+        "court": "NZCA",
+        "year": 2018
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "SF v R [2014] NZCA 313",
+        "case_name": "SF v R",
+        "neutral_citation": "[2014] NZCA 313",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Kalekale v R [2016] NZCA 259",
+        "case_name": "Kalekale v R",
+        "neutral_citation": "[2016] NZCA 259",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Leonard [2007] NZCA 452, [2008] 2 NZLR 218",
+        "case_name": "R v Leonard",
+        "neutral_citation": "[2007] NZCA 452",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73, [2018] 2 NZLR 1",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Lethbridge v New Zealand Police [2018] NZHC 2240",
+        "case_name": "Lethbridge v New Zealand Police",
+        "neutral_citation": "[2018] NZHC 2240",
+        "court": "NZHC",
+        "year": 2018
+      }
+    ],
+    "precedent_application": "Court applied the R v Williams three-step approach to admissibility. Court relied heavily on warrant preference rule from R v Laugalis and subsequent cases. Court distinguished this case from the Law Commission's intended scope of warrantless firearms searches, finding no urgency or exceptional circumstances.",
+    "specific_reasoning": "Court found that where a warrant was readily obtainable and there was no urgency, the warrantless search may be lawful but unreasonable, following R v Laugalis. Court applied Hall v R principle that warrant preference rule is undermined regardless of whether omission to obtain warrant is deliberate or unintentional. Court emphasized that residential property has highest expectation of privacy, citing R v Williams and R v Collins."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "firearms",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate response given public safety concerns and seriousness of unlawfully possessed military-style weapons, despite unreasonable search",
+        "quote": "I find the evidence in relation to the firearms is admissible as it is in the interests of public safety that evidence of unlawfully possessed firearms, in breach of the Arms Act 1983 and Mr Smith's firearms licence, is admissible."
+      },
+      {
+        "evidence_category": "cannabis",
+        "admissible": false,
+        "reason": "Search under s 20 was unlawful and unreasonable; balancing factors weighed against admission given low to moderate seriousness of offending and availability of warrant",
+        "quote": "I find on balance that the evidence of cannabis should be excluded under s 30 of the Evidence Act 2006."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved two separate warrantless searches under different statutory provisions (s 18 for firearms and s 20 for drugs) with different outcomes. The court conducted detailed analysis of the warrant preference rule and the Law Commission's intent behind warrantless search powers. The case also involved consideration of whether police could have obtained a warrant under s 6 SASA, with court finding they had already obtained a production order under similar grounds. The timing issue was significant - five days elapsed between incident and search, undermining urgency claim.",
+    "reasoning_summary": "Court found s 18 search for firearms was unreasonable (though possibly lawful) because there was no urgency and a warrant could and should have been obtained. However, firearms evidence was admitted because exclusion would be disproportionate given public safety concerns about unlawfully possessed military-style weapons. Cannabis search under s 20 was found unlawful because police did not turn their minds to whether warrant was practicable or whether evidence would be compromised. Cannabis evidence was excluded because the offending was less serious and the impropriety could not be justified by public safety concerns."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a comprehensive judgment with detailed s 30 analysis for two different categories of evidence. The court's treatment of the warrant preference rule and urgency requirements is particularly thorough. The different outcomes for firearms and cannabis evidence demonstrate careful application of the proportionality balancing exercise.",
+    "processed_date": "2026-07-30T16:27:56.036096",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:27:56.036768",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1846,
+          "end_position": 1849,
+          "parsed_value": 2.0,
+          "context": " District Court. The evidence\nseized consisted of >>>two<<< military-style semi-automatic firearms and 39 can"
+        },
+        {
+          "text": "two",
+          "start_position": 2140,
+          "end_position": 2143,
+          "parsed_value": 2.0,
+          "context": "ded under s 30 of the Evidence Act 2006. He faces\n>>>two<<< charges of being unlawfully in possession of mili"
+        },
+        {
+          "text": "four",
+          "start_position": 7860,
+          "end_position": 7864,
+          "parsed_value": 4.0,
+          "context": "\n[10]\nConsequently, Mr Smith was charged with the >>>four<<< above-mentioned charges. Mr Smith pleaded not\ngui"
+        },
+        {
+          "text": "four",
+          "start_position": 8106,
+          "end_position": 8110,
+          "parsed_value": 4.0,
+          "context": "ion\n[11]\nMr Smith entered not guilty pleas to the >>>four<<< charges and challenged the admissibility of the e"
+        },
+        {
+          "text": "four",
+          "start_position": 8499,
+          "end_position": 8503,
+          "parsed_value": 4.0,
+          "context": " at the barbecue and his actions over the ensuing >>>four<<< days. The Judge was satisfied that Senior\nSergean"
+        },
+        {
+          "text": "one",
+          "start_position": 11206,
+          "end_position": 11209,
+          "parsed_value": 1.0,
+          "context": "he admissibility of evidence that is important to >>>one<<< of the parties. The Court cautioned that\nleave sh"
+        },
+        {
+          "text": "five",
+          "start_position": 14008,
+          "end_position": 14012,
+          "parsed_value": 5.0,
+          "context": "ms under s 18(2)(b)(i)\nof the Act on 22 December, >>>five<<< days after the original incident. In the course o"
+        },
+        {
+          "text": "two",
+          "start_position": 20907,
+          "end_position": 20910,
+          "parsed_value": 2.0,
+          "context": "ce in court.\n[35]\nI will deal with this appeal in >>>two<<< parts. First, I will examine the Judge's approach"
+        },
+        {
+          "text": "two",
+          "start_position": 33199,
+          "end_position": 33202,
+          "parsed_value": 2.0,
+          "context": "to the warrantless powers\nunder the Arms Act, for >>>two<<< reasons. First, the “rapidly evolving nature of t"
+        },
+        {
+          "text": "five",
+          "start_position": 35441,
+          "end_position": 35445,
+          "parsed_value": 5.0,
+          "context": "e\ndetection of criminal offences.\n[57]\nThere were >>>five<<< days from the time of the Glen Falls incident to "
+        },
+        {
+          "text": "one",
+          "start_position": 37571,
+          "end_position": 37574,
+          "parsed_value": 1.0,
+          "context": " the BBQ … ”“ … He said I'm\ngoing to stab you, no >>>one<<< hits my woman … ”. “ …\nasked him if he had a gun."
+        },
+        {
+          "text": "one",
+          "start_position": 38028,
+          "end_position": 38031,
+          "parsed_value": 1.0,
+          "context": "e has a firearm in his vehicle. States he carries >>>one<<< all\nthe time.\n“ … Ross said he was in the Israeli"
+        },
+        {
+          "text": "Three",
+          "start_position": 41781,
+          "end_position": 41786,
+          "parsed_value": 3.0,
+          "context": "heet of Detective Kemsley\ndated 19 December 2017. >>>Three<<< days before the execution of the warrantless sear"
+        },
+        {
+          "text": "four",
+          "start_position": 44369,
+          "end_position": 44373,
+          "parsed_value": 4.0,
+          "context": "ted there were reasonable\ngrounds to suspect that >>>four<<< offences had been committed and that the phone da"
+        },
+        {
+          "text": "five",
+          "start_position": 45512,
+          "end_position": 45516,
+          "parsed_value": 5.0,
+          "context": "9 WL 4571619\n © Thomson Reuters.\n16\n[63]\nOver the >>>five<<< days therefore between the barbecue on 17 Decembe"
+        },
+        {
+          "text": "four",
+          "start_position": 46658,
+          "end_position": 46662,
+          "parsed_value": 4.0,
+          "context": "quire an urgent response.\n[66]\nOver the period of >>>four<<< days, the police had conducted a thorough investi"
+        },
+        {
+          "text": "two",
+          "start_position": 50446,
+          "end_position": 50449,
+          "parsed_value": 2.0,
+          "context": "btain\na search warrant in these circumstances for >>>two<<< reasons. The first is that the police had already"
+        },
+        {
+          "text": "One",
+          "start_position": 50620,
+          "end_position": 50623,
+          "parsed_value": 1.0,
+          "context": "unds to suspect that offences had been\ncommitted. >>>One<<< of those offences was the offence of unlawful pos"
+        },
+        {
+          "text": "one",
+          "start_position": 50935,
+          "end_position": 50938,
+          "parsed_value": 1.0,
+          "context": " If the police could make such an\napplication for >>>one<<< purpose, it follows that they could also make suc"
+        },
+        {
+          "text": "five",
+          "start_position": 57225,
+          "end_position": 57229,
+          "parsed_value": 5.0,
+          "context": "aising with the police by text message during the >>>five<<<-day period and\nwas cooperative when they requeste"
+        },
+        {
+          "text": "four",
+          "start_position": 57760,
+          "end_position": 57764,
+          "parsed_value": 4.0,
+          "context": " that they had reasonable grounds to suspect that >>>four<<< offences had been\ncommitted, one of which was the"
+        },
+        {
+          "text": "one",
+          "start_position": 57794,
+          "end_position": 57797,
+          "parsed_value": 1.0,
+          "context": "to suspect that four offences had been\ncommitted, >>>one<<< of which was the unlawful possession of a firearm"
+        },
+        {
+          "text": "two",
+          "start_position": 60019,
+          "end_position": 60022,
+          "parsed_value": 2.0,
+          "context": "nishable by imprisonment, and\nserious in that the >>>two<<< military-style semi-automatic weapons were unlawf"
+        },
+        {
+          "text": "two",
+          "start_position": 62332,
+          "end_position": 62335,
+          "parsed_value": 2.0,
+          "context": " search, the police\nfound that Mr Smith possessed >>>two<<< military style semi-automatic weapons in breach o"
+        },
+        {
+          "text": "two",
+          "start_position": 66254,
+          "end_position": 66257,
+          "parsed_value": 2.0,
+          "context": "s. Mr Phelps submits, however, that the remaining >>>two<<< prerequisites were\nnot met, and therefore the war"
+        },
+        {
+          "text": "one",
+          "start_position": 68678,
+          "end_position": 68681,
+          "parsed_value": 1.0,
+          "context": "t,\nlet alone whether it was practicable to obtain >>>one<<<. Although Mr Phelps refers to police policy that "
+        },
+        {
+          "text": "five",
+          "start_position": 70301,
+          "end_position": 70305,
+          "parsed_value": 5.0,
+          "context": " brief s 30\nEvidence Act analysis. She considered >>>five<<< out of the eight factors in s 30(3). Mr Phelps su"
+        },
+        {
+          "text": "eight",
+          "start_position": 70317,
+          "end_position": 70322,
+          "parsed_value": 8.0,
+          "context": "ence Act analysis. She considered five out of the >>>eight<<< factors in s 30(3). Mr Phelps submits,\ntherefore,"
+        },
+        {
+          "text": "seven",
+          "start_position": 71800,
+          "end_position": 71805,
+          "parsed_value": 7.0,
+          "context": "serious offence (punishable by maximum\npenalty of >>>seven<<< years' imprisonment), this was not a commercial s"
+        },
+        {
+          "text": "three",
+          "start_position": 73284,
+          "end_position": 73289,
+          "parsed_value": 3.0,
+          "context": ".\n2\nArms Act 1983, s 50(1)(c); maximum penalty is >>>three<<< years' imprisonment or a fine of $4,000.\n3\nMisuse"
+        },
+        {
+          "text": "seven",
+          "start_position": 73386,
+          "end_position": 73391,
+          "parsed_value": 7.0,
+          "context": "use of Drugs Act 1975, s 9(1); maximum penalty is >>>seven<<< years' imprisonment.\n4\nMisuse of Drugs Act 1975, "
+        },
+        {
+          "text": "three",
+          "start_position": 73480,
+          "end_position": 73485,
+          "parsed_value": 3.0,
+          "context": " Act 1975, ss 7(1)(a) and (2); maximum penalty is >>>three<<< months' imprisonment or a fine\nof $500.\n5\nHall v "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

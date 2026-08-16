@@ -1,0 +1,340 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "O'Brien v R",
+    "year": 2022,
+    "citation": "[2022] NZCA 523",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Collins J (with Duffy J and Edwards J)",
+    "counsel_prosecution": "A L Mills; Crown Solicitor, Christchurch",
+    "counsel_defence": "E Huda"
+  },
+  "charges_context": {
+    "nature_of_charges": "Three offences under the Misuse of Drugs Act 1975 for unlawful possession of MDMA, cannabis and LSD; three offences under the Arms Act 1983 for unlawful possession of ammunition and two rifles",
+    "offence_categories": [
+      "drugs",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court pre-trial ruling; leave to appeal granted under s 217 Criminal Procedure Act 2011"
+  },
+  "evidence_details": {
+    "type_of_evidence": "25 grams of MDMA (ecstasy); 89.85 grams of cannabis; five LSD tablets; 25 rounds of .22 ammunition; one .303 rifle; one .308 rifle",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure",
+        "quote": "Judge Neave also ruled, however, the items were able to be adduced as evidence after he evaluated the criteria in s 30(3) of the Evidence Act 2006, which governs the admissibility of improperly obtained evidence."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "District Court Judge found breach of s 21 NZBORA; Court of Appeal found no breach: 'We are satisfied the police acted reasonably when they elected not to seek a search warrant in this case. Section 21 of the NZBORA was not breached.'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "We are satisfied the police acted reasonably when they elected not to seek a search warrant in this case. Section 21 of the NZBORA was not breached.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The right to be free from unlawful searches of one's private property is a foundation stone of our democracy. It is a right that must be carefully guarded by the courts. If the police had acted unlawfully, the breach of Mr O'Brien's right to privacy would be a factor that would weigh heavily in favour of excluding the seized items from Mr O'Brien's trial.",
+      "note": "Court of Appeal discussing hypothetical scenario if impropriety had been found; District Court found 'The unlawful intrusion into Mr O'Brien's home was a serious breach of his rights.'"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "technical",
+      "direction": "favours_admission",
+      "quote": "Any failure by the police to obtain a search warrant was at most a minor technical breach of s 18 of the SSA.",
+      "note": "District Court found 'There was no evidence the police had acted in bad faith or even negligently. The Judge thought the police simply failed to consider the statutory basis upon which they conducted the search.'"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "It is also significant that the items seized are essential for the trial. Absent those items, there can be no prosecution of Mr O'Brien.",
+      "note": "District Court found 'The evidence is essential to the Crown's case and there is no doubt about its quality.'"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The Judge described the offence as 'moderately serious at best'.",
+      "note": "Appellant submitted this was a neutral factor"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As we have explained, we also part company with the Judge and Mr Huda when assessing the reasonableness of the police deciding not to secure the property and obtain a search warrant before searching the property.",
+      "note": "District Court found 'Once the police cleared the house of its occupants, they could reasonably have obtained a search warrant.' Court of Appeal disagreed with this assessment."
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There were no other alternative remedies.",
+      "note": "District Court finding"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The police responded to a potentially very serious incident involving the presence of firearms. It was the early hours of the morning making it unlikely that an issuing officer would be available to obtain a search warrant even if an oral application could be made. They were uncertain of how many people were actually on the premises. Police resources were stretched. The circumstances required a prompt response to ensure the safety of all those involved.",
+      "note": "Court of Appeal emphasized safety concerns"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Police did contemplate obtaining a search warrant but considered that option was impracticable because of the urgency of the situation, the time of night, limited police resources and the inconvenience that would be caused to other occupants, including Ms Trebilco, if police decided not to exercise their warrantless search and seizure powers under s 18(3) of the SSA.",
+      "note": "Court of Appeal found urgency justified warrantless search; appellant argued no urgency once O'Brien in custody"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "minor technical breach at most",
+      "quote": "Any failure by the police to obtain a search warrant was at most a minor technical breach of s 18 of the SSA."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court of Appeal agreed with District Court conclusion: 'Ultimately, we agree with the Judge that excluding the items seized from Mr O'Brien's trial would be disproportionate to the impropriety that the Judge found in this case.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Reti [2020] NZSC 16, [2020] 1 NZLR 108",
+        "case_name": "R v Reti",
+        "neutral_citation": "[2020] NZSC 16",
+        "court": "NZSC",
+        "year": 2020
+      },
+      {
+        "verbatim": "R v Pou [2002] 3 NZLR 637 (CA)",
+        "case_name": "R v Pou",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Jefferies [1994] 1 NZLR 290 (CA)",
+        "case_name": "R v Jefferies",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Smith v Police [2019] NZHC 2371",
+        "case_name": "Smith v Police",
+        "neutral_citation": "[2019] NZHC 2371",
+        "court": "NZHC",
+        "year": 2019
+      },
+      {
+        "verbatim": "R v Ban-Abu CA444/03, 23 June 2004",
+        "case_name": "R v Ban-Abu",
+        "neutral_citation": "CA444/03",
+        "court": "NZCA",
+        "year": 2004
+      }
+    ],
+    "precedent_application": "Court applied Jefferies on s 21 values; Hamed on unreasonableness vs unlawfulness distinction; distinguished Smith v Police on urgency and practicability of obtaining warrant; applied Ban-Abu on possession concept",
+    "specific_reasoning": "Court distinguished Smith v Police where police had five days to obtain warrant and conducted search in middle of afternoon, contrasting with present case involving early morning domestic violence response with firearms present and uncertainty about occupants"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All seized items (drugs and firearms)",
+        "admissible": true,
+        "reason": "Court of Appeal found search lawful under s 18(3) SSA and did not breach s 21 NZBORA; alternatively, even if improperly obtained, exclusion would be disproportionate to impropriety",
+        "quote": "The application for leave to appeal is granted. The appeal is dismissed."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved interpretation of s 18 Search and Surveillance Act 2012 warrantless search powers; District Court misinterpreted s 18(1)(b) and (c) and failed to consider s 18(3); domestic violence context with firearms present; early morning response; multiple occupants on sprawling property; cooperative defendant who provided keys and safe code",
+    "reasoning_summary": "Court of Appeal reversed District Court's finding that search was unlawful, holding s 18(3) SSA authorized warrantless entry and search where police had reasonable grounds to suspect firearms present in respect of which Arms Act offence committed. Court found search reasonable under s 21 NZBORA given urgency, safety concerns, time of night, uncertainty about occupants, and limited police resources. Alternatively, even if improper, exclusion would be disproportionate given at most minor technical breach, essential nature of evidence, and reasonableness of police decision not to seek warrant in circumstances."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a Court of Appeal decision reversing District Court finding of impropriety. The s 30(3) factors are discussed both by District Court (assuming impropriety) and Court of Appeal (hypothetically, since CA found no impropriety). I have extracted both courts' analyses where relevant, noting the source. The Court of Appeal ultimately found no impropriety, so s30_2a_impropriety_finding is 'no', but the s 30(3) factors remain engaged because the Court discussed them hypothetically and in reviewing the District Court decision.",
+    "processed_date": "2026-07-30T17:26:48.957904",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 1.0,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:26:48.958402",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "five",
+          "start_position": 1756,
+          "end_position": 1760,
+          "parsed_value": 5.0,
+          "context": " MDMA (ecstasy);\n(b)\n89.85 grams of cannabis;\n(c)\n>>>five<<< LSD tablets;\n(d)\n25 rounds of .22 ammunition;\n(e)"
+        },
+        {
+          "text": "one",
+          "start_position": 1811,
+          "end_position": 1814,
+          "parsed_value": 1.0,
+          "context": "LSD tablets;\n(d)\n25 rounds of .22 ammunition;\n(e)\n>>>one<<< .303 rifle; and\n(f)\none .308 rifle.”\n[2]\nThe item"
+        },
+        {
+          "text": "one",
+          "start_position": 1835,
+          "end_position": 1838,
+          "parsed_value": 1.0,
+          "context": "ds of .22 ammunition;\n(e)\none .303 rifle; and\n(f)\n>>>one<<< .308 rifle.”\n[2]\nThe items were seized without wa"
+        },
+        {
+          "text": "three",
+          "start_position": 1949,
+          "end_position": 1954,
+          "parsed_value": 3.0,
+          "context": "g a search of premises occupied by Mr O'Brien and >>>three<<<\nother adults, including Ms Trebilco who, at the t"
+        },
+        {
+          "text": "six",
+          "start_position": 3709,
+          "end_position": 3712,
+          "parsed_value": 6.0,
+          "context": "n had firearms at the property.\n[7]\nApproximately >>>six<<< to eight police officers and a police dog were di"
+        },
+        {
+          "text": "eight",
+          "start_position": 3716,
+          "end_position": 3721,
+          "parsed_value": 8.0,
+          "context": "irearms at the property.\n[7]\nApproximately six to >>>eight<<< police officers and a police dog were dispatched "
+        },
+        {
+          "text": "two",
+          "start_position": 3904,
+          "end_position": 3907,
+          "parsed_value": 2.0,
+          "context": "arms licence.\n[8]\nThe property comprises a house, >>>two<<< garages, a sleepout and two caravans.\n[9]\nWhen po"
+        },
+        {
+          "text": "two",
+          "start_position": 3932,
+          "end_position": 3935,
+          "parsed_value": 2.0,
+          "context": "ty comprises a house, two garages, a sleepout and >>>two<<< caravans.\n[9]\nWhen police arrived at the property"
+        },
+        {
+          "text": "one",
+          "start_position": 5692,
+          "end_position": 5695,
+          "parsed_value": 1.0,
+          "context": "t [18].\n[14]\nThe rifles were found in the back of >>>one<<< of the garages towards the end of the search.\n[15"
+        },
+        {
+          "text": "one",
+          "start_position": 5862,
+          "end_position": 5865,
+          "parsed_value": 1.0,
+          "context": "in the house. A fourth person was also\nlocated in >>>one<<< of the caravans on the property approximately 40 "
+        },
+        {
+          "text": "three",
+          "start_position": 9171,
+          "end_position": 9176,
+          "parsed_value": 3.0,
+          "context": "e police later on 7 January and then charged with >>>three<<< offences under\nthe Misuse of Drugs Act 1975 for h"
+        },
+        {
+          "text": "three",
+          "start_position": 9318,
+          "end_position": 9323,
+          "parsed_value": 3.0,
+          "context": "have referred to at [1].\nHe was also charged with >>>three<<< offences under the Arms Act 1983 for having unlaw"
+        },
+        {
+          "text": "two",
+          "start_position": 9414,
+          "end_position": 9417,
+          "parsed_value": 2.0,
+          "context": "ing unlawful possession of\nthe ammunition and the >>>two<<< rifles.\n\nO'Brien v R, [2022] NZCA 523 (2022)\n2022"
+        },
+        {
+          "text": "three",
+          "start_position": 9670,
+          "end_position": 9675,
+          "parsed_value": 3.0,
+          "context": "cting Sergeant Taylor and Constable Cavanagh. All >>>three<<< officers were cross-\nexamined. Statements of evid"
+        },
+        {
+          "text": "one",
+          "start_position": 15918,
+          "end_position": 15921,
+          "parsed_value": 1.0,
+          "context": "]\nMr Huda submitted:\n“(a)\nThe right to privacy in >>>one<<<'s home is an important right. Citing the Supreme "
+        },
+        {
+          "text": "five",
+          "start_position": 23472,
+          "end_position": 23476,
+          "parsed_value": 5.0,
+          "context": " Mr Smith might have posed a risk with a\nfirearm, >>>five<<< days before the warrantless search was carried ou"
+        },
+        {
+          "text": "one",
+          "start_position": 25198,
+          "end_position": 25201,
+          "parsed_value": 1.0,
+          "context": "irmed when it took 40\nminutes to find an adult in >>>one<<< of the caravans.\n[53]\nWe are satisfied the police"
+        },
+        {
+          "text": "one",
+          "start_position": 25930,
+          "end_position": 25933,
+          "parsed_value": 1.0,
+          "context": "5]\nThe right to be free from unlawful searches of >>>one<<<'s private property is a foundation stone of our\nd"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

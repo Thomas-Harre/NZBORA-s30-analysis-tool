@@ -1,0 +1,255 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Westerman",
+    "year": 2012,
+    "citation": "DC Taupo CRI-2012-069-598, 27 August 2012",
+    "court": "NZDC",
+    "court_location": "Taupo",
+    "judge_name": "Judge J J Weir",
+    "counsel_prosecution": "Sergeant M McGahey",
+    "counsel_defence": "B Cooper"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol (third or subsequent) and refusing to accompany an enforcement officer",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Defended hearing at first instance"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result and certificate of compliance",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Failure to advise defendant of rights at roadside",
+        "quote": "That Senior Constable Godfrey failed to advise the defendant of his rights at the roadside pursuant to s 23(1)(b) New Zealand Bill of Rights Act 1990"
+      },
+      {
+        "provision": "s 23(5)",
+        "description": "Handcuffing at the scene",
+        "quote": "Breach of the defendant's rights, pursuant to s 23(5) New Zealand Bill of Rights Act, in that he was handcuffed at the scene"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court found no breach of rights, noting the defendant's uncooperative behaviour and that rights were given at the station within five minutes"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Even if I was to find that there had been a breach of his rights (which I do not), in my view, under s 30 Evidence Act, following the balancing test, the evidence is admissible.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The court found no breach occurred, but stated hypothetically that even if there had been a breach, the balancing test would favour admission. The s 30(3) factors were not individually discussed."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Auckland City Council v Dixon [1985] 2 NZLR 489",
+        "case_name": "Auckland City Council v Dixon",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1985
+      },
+      {
+        "verbatim": "George v Police HC Tauranga CRI-2009-470-8, 16 June 2009, per Lang J",
+        "case_name": "George v Police",
+        "neutral_citation": "HC Tauranga CRI-2009-470-8",
+        "court": "NZHC",
+        "year": 2009
+      },
+      {
+        "verbatim": "Park v Police HC Auckland CRI-2008-404-208, 22 September 2008, per Harrison J",
+        "case_name": "Park v Police",
+        "neutral_citation": "HC Auckland CRI-2008-404-208",
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Aylwin v Police [2008] NZSC 113",
+        "case_name": "Aylwin v Police",
+        "neutral_citation": "[2008] NZSC 113",
+        "court": "NZSC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Gallichan v Police [2009] NZCA 79",
+        "case_name": "Gallichan v Police",
+        "neutral_citation": "[2009] NZCA 79",
+        "court": "NZCA",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "The court cited George v Police and Park v Police for the approach to the s 30 balancing process, though did not apply it in detail as no breach was found. Aylwin v Police and Gallichan v Police were cited for the limited evidence required in drink-drive cases.",
+    "specific_reasoning": "The court applied Aylwin to establish that the prosecution need only prove: (a) breath screening test conducted; (b) evidential breath test conducted; (c) results of tests; and (d) defendant advised of right to blood test. All four criteria were found to be met."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result and certificate of compliance",
+        "admissible": true,
+        "reason": "No breach of rights found; defendant's uncooperative behaviour prevented rights being given at roadside but they were given at station within five minutes; even if breach had occurred, balancing test would favour admission",
+        "quote": "Even if I was to find that there had been a breach of his rights (which I do not), in my view, under s 30 Evidence Act, following the balancing test, the evidence is admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "The defendant's own uncooperative behaviour (over-talking the officer, refusing to provide breath sample) was found to be the reason rights could not be given at roadside. The court preferred the officer's evidence over the defendant's, finding the defendant evasive and his evidence flawed.",
+    "reasoning_summary": "The court found no breach of NZBORA rights occurred. The defendant's uncooperative behaviour prevented the officer from giving rights at roadside, but they were given at the station within approximately five minutes. The court found the defendant's evidence unreliable and preferred the officer's account. Even if a breach had occurred, the court indicated the s 30 balancing test would favour admission. The charge was proven based on the limited evidence required under Aylwin v Police. The defendant was convicted on both counts."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The court made a hypothetical statement about s 30 balancing but did not actually apply it because no breach was found. The s 30(3) factors were referenced generally but not individually discussed. The Dixon rule submission related to bail, not evidence admissibility per se.",
+    "processed_date": "2026-07-30T12:55:03.000349",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.5,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[0].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Taupo CRI-2012-069-598, 27 August 2012'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:55:03.000966",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 764,
+          "end_position": 767,
+          "parsed_value": 1.0,
+          "context": "eir Judge\n[1]\nThe defendant, Ian Westerman, faces >>>one<<< charge of driving with excess breath alcohol, hav"
+        },
+        {
+          "text": "one",
+          "start_position": 867,
+          "end_position": 870,
+          "parsed_value": 1.0,
+          "context": "ing been\nat least twice previously convicted, and >>>one<<< further charge of refusing to accompany an enforc"
+        },
+        {
+          "text": "one",
+          "start_position": 1044,
+          "end_position": 1047,
+          "parsed_value": 1.0,
+          "context": "ly 2012. By consent, the brief of evidence of\nthe >>>one<<< prosecution witness, Constable Stephen Godfrey, w"
+        },
+        {
+          "text": "two",
+          "start_position": 1136,
+          "end_position": 1139,
+          "parsed_value": 2.0,
+          "context": " Godfrey, was read by consent. The defence called >>>two<<<\nwitnesses, namely the defendant and his nephew, S"
+        },
+        {
+          "text": "five",
+          "start_position": 3776,
+          "end_position": 3780,
+          "parsed_value": 5.0,
+          "context": "Police Station, a trip which lasted approximately\n>>>five<<< minutes, he was immediately shown a form and was "
+        },
+        {
+          "text": "four",
+          "start_position": 5953,
+          "end_position": 5957,
+          "parsed_value": 4.0,
+          "context": "ised of his right to have a blood test.”\n[13]\nAll >>>four<<< of those criteria have been met by the evidence g"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Chadderton v Police",
+    "year": 2013,
+    "citation": "[2013] NZHC 2672",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Keane J",
+    "counsel_prosecution": "L M Mills; Crown Solicitor, Auckland",
+    "counsel_defence": "D H P Schellenberg"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against conviction; District Court Judge Dawson found no arbitrary detention and admitted evidence; High Court affirmed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test result showing 654 micrograms of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 22",
+        "description": "Right not to be arbitrarily arrested or detained",
+        "quote": "Section 22 NZBORA 1990 secures the liberty of the person. It affirms that 'everyone has the right not to be arbitrarily arrested or detained'"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The issue is whether Mr Chadderton's detention was 'capricious, unreasoned, without reasonable cause … (and) made without reference to an adequate determining principle or without following proper procedures'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I see then no error in the Judge's decision and I dismiss the appeal.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court discussed s 22 NZBORA but did not expressly weigh importance of right or seriousness of intrusion as a s 30(3)(a) factor"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "what is clear, as the Judge held, is that the officers were acting in good faith",
+      "note": "Court found officers acted in good faith, which would favour admission if impropriety had been found"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the officers had to stop to sort out any risk to road safety immediately confronting them. They would have been derelict otherwise.",
+      "note": "Court found officers had to respond to road safety hazard"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Whether delay prejudiced the defendant's evidential breath test",
+        "direction": "favours_admission",
+        "quote": "the delay entailed did not, when Mr Chadderton did undergo the evidential breath test, work to his disadvantage"
+      },
+      {
+        "description": "Whether delay was necessary to enforce policy of the Act",
+        "direction": "favours_admission",
+        "quote": "To resolve whether they were entitled to rely on the breath screening test result, the officers had also to ensure that Mr Chadderton had driven while in that state. Apart from what he said himself, they needed to know what the security guard had to say."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety, so did not reach s 30(2)(b) balancing exercise"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Auckland City Council v Larsen, Auckland City Council v Larson [1987] 2 NZLR 583 (HC)",
+        "case_name": "Auckland City Council v Larsen/Larson",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1987
+      },
+      {
+        "verbatim": "Mantell v Police HC Wellington AP95/01, 12 June 2001",
+        "case_name": "Mantell v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2001
+      },
+      {
+        "verbatim": "Neilsen v Attorney-General [2001] 3 NZLR 433 (CA)",
+        "case_name": "Neilsen v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "Zaoui v Attorney-General [2005] 1 NZLR 577 (CA)",
+        "case_name": "Zaoui v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "Rae v Police [2000] 3 NZLR 452 (CA)",
+        "case_name": "Rae v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "Police v Tolich (2003) 20 CRNZ 150",
+        "case_name": "Police v Tolich",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2003
+      },
+      {
+        "verbatim": "Birchler v Police [2010] NZSC 109",
+        "case_name": "Birchler v Police",
+        "neutral_citation": "[2010] NZSC 109",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Po v Ministry of Transport [1987] 2 NZLR 756 (CA)",
+        "case_name": "Po v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1987
+      }
+    ],
+    "precedent_application": "Court distinguished Larsen and Mantell cases where unreasonable detention was found. In those cases there was 'offhand disregard' and 'disregard of clearly defined rights' respectively. Court applied Birchler principle that failure to comply with s 69(1) means no lawful basis for evidential breath test unless there is reasonable compliance under s 64(2). Applied Po v Ministry of Transport principle that reasonableness is 'a matter of fact and degree in each case'.",
+    "specific_reasoning": "Court held that unlike Larsen and Mantell, the circumstances causing delay were not of police's making and officers were responding to road safety hazard. Court applied s 64(2) Land Transport Act saving provision liberally, finding reasonable compliance with s 69(1) despite delays. First delay of 5-10 minutes was reasonable to obtain witness statement. Second delay of 30 minutes at roadside was at the limit of reasonableness but officers acted in good faith and delay did not prejudice defendant."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test result",
+        "admissible": true,
+        "reason": "No arbitrary detention found; police complied reasonably with s 69(1) Land Transport Act 1998; delays were reasonable in the circumstances",
+        "quote": "I consider that it only just remained within tolerable grounds. As it is I see then no error in the Judge's decision and I dismiss the appeal."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved interaction between Land Transport Act 1998 statutory scheme (particularly s 64(2) reasonable compliance provision and s 69(1) detention power) and NZBORA s 22. Supreme Court authority in Birchler established that s 64(2) provides its own dispensation and s 30 Evidence Act cannot be used to admit evidence where there has not been reasonable compliance with Part 6 of Land Transport Act. Court found delays were at outer limit of reasonableness but just within tolerable bounds.",
+    "reasoning_summary": "Court held that detention must be assessed against s 69(1) Land Transport Act power and s 64(2) reasonable compliance provision. First delay of 5-10 minutes to obtain witness statement was reasonable and necessary to establish defendant had been driving. Second delay of 30 minutes responding to road safety hazard was more problematic - officers should have called for assistance - but was saved by good faith, lack of prejudice to defendant, and fact officers had duty to respond to immediate road safety risk. Had delay been much longer, detention would have become arbitrary and evidence inadmissible. Court emphasized this was 'a matter of fact and degree' and delay 'only just remained within tolerable grounds'."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_3_factors.b_nature_of_impropriety.engaged"
+    ],
+    "reviewer_notes": "Court did not find impropriety, so did not engage in full s 30 analysis. However, court did discuss good faith and lack of prejudice which would be relevant to s 30(3) factors if impropriety had been found. The case turned on whether there was reasonable compliance with Land Transport Act s 69(1) rather than s 30 Evidence Act balancing. Birchler authority establishes that s 30 cannot be used where there is no reasonable compliance with Part 6 of Land Transport Act.",
+    "processed_date": "2026-07-30T13:20:23.458672",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.69,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[5].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:20:23.459823",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "five",
+          "start_position": 448,
+          "end_position": 452,
+          "parsed_value": 5.0,
+          "context": "re; first instance of detention C referred to was >>>five<<<\nto 10 minutes immediately after he failed breath "
+        },
+        {
+          "text": "two",
+          "start_position": 708,
+          "end_position": 711,
+          "parsed_value": 2.0,
+          "context": " to 30 minutes on\nthe way to the centre while the >>>two<<< officers responded to road safety issue; District"
+        },
+        {
+          "text": "five",
+          "start_position": 1666,
+          "end_position": 1670,
+          "parsed_value": 5.0,
+          "context": " of fact and degree in each case’; first delay of >>>five<<< to\n10 minutes did not seem to have been unreasona"
+        },
+        {
+          "text": "six",
+          "start_position": 2885,
+          "end_position": 2888,
+          "parsed_value": 6.0,
+          "context": "2 May 2013 he was fined $500 and disqualified for >>>six<<< months.\n[2]\nOn this appeal against his conviction"
+        },
+        {
+          "text": "five",
+          "start_position": 3122,
+          "end_position": 3126,
+          "parsed_value": 5.0,
+          "context": "t happened, he contends, when he\nwas detained for >>>five<<< — ten minutes immediately after he failed the bre"
+        },
+        {
+          "text": "ten",
+          "start_position": 3129,
+          "end_position": 3132,
+          "parsed_value": 10.0,
+          "context": "ned, he contends, when he\nwas detained for five — >>>ten<<< minutes immediately after he failed the breath sc"
+        },
+        {
+          "text": "two",
+          "start_position": 3500,
+          "end_position": 3503,
+          "parsed_value": 2.0,
+          "context": "utes on the way to the policing centre, while the >>>two<<< officers\nresponded to a road safety issue.\n[3]\nIn"
+        },
+        {
+          "text": "one",
+          "start_position": 4853,
+          "end_position": 4856,
+          "parsed_value": 1.0,
+          "context": "g wheel. He saw empty beer bottles\nin the car and >>>one<<< between Mr Chadderton's legs. He smelt alcohol on"
+        },
+        {
+          "text": "two",
+          "start_position": 5216,
+          "end_position": 5219,
+          "parsed_value": 2.0,
+          "context": "uard refused to hand them\nover. Then, at 5.50 am, >>>two<<< constables arrived.\n[8]\nThe more senior constable"
+        },
+        {
+          "text": "five",
+          "start_position": 5748,
+          "end_position": 5752,
+          "parsed_value": 5.0,
+          "context": "ent and they did not leave the campus\nfor perhaps >>>five<<< — ten minutes. Then, though the policing centre w"
+        },
+        {
+          "text": "ten",
+          "start_position": 5755,
+          "end_position": 5758,
+          "parsed_value": 10.0,
+          "context": " they did not leave the campus\nfor perhaps five — >>>ten<<< minutes. Then, though the policing centre was onl"
+        },
+        {
+          "text": "two",
+          "start_position": 7055,
+          "end_position": 7058,
+          "parsed_value": 2.0,
+          "context": " that it was not.\n[12]\nThe Judge first identified >>>two<<< cases in which motorists had been held to have be"
+        },
+        {
+          "text": "one",
+          "start_position": 7157,
+          "end_position": 7160,
+          "parsed_value": 1.0,
+          "context": "een detained\nunreasonably, if not arbitrarily. In >>>one<<<, Auckland City Council v Larsen, 1 the officer, t"
+        },
+        {
+          "text": "two",
+          "start_position": 9165,
+          "end_position": 9168,
+          "parsed_value": 2.0,
+          "context": "s on\nwhether, in detaining Mr Chadderton in these >>>two<<< instances, the officers failed to comply strictly"
+        },
+        {
+          "text": "two",
+          "start_position": 9515,
+          "end_position": 9518,
+          "parsed_value": 2.0,
+          "context": "d in Neilsen v\nAttorney-General, 3 whether in the >>>two<<< instances identified Mr Chadderton's detention wa"
+        },
+        {
+          "text": "two",
+          "start_position": 10620,
+          "end_position": 10623,
+          "parsed_value": 2.0,
+          "context": "ay have exceeded his s 69(1) power in each of the >>>two<<< instances of which\nMr Chadderton complains. But t"
+        },
+        {
+          "text": "five",
+          "start_position": 13907,
+          "end_position": 13911,
+          "parsed_value": 5.0,
+          "context": "irst delay on which Mr Chadderton relies, at most >>>five<<< — ten minutes at the Massey Campus, does\nnot seem"
+        },
+        {
+          "text": "ten",
+          "start_position": 13914,
+          "end_position": 13917,
+          "parsed_value": 10.0,
+          "context": "lay on which Mr Chadderton relies, at most five — >>>ten<<< minutes at the Massey Campus, does\nnot seem to me"
+        },
+        {
+          "text": "two",
+          "start_position": 15248,
+          "end_position": 15251,
+          "parsed_value": 2.0,
+          "context": "tial breath test, work to his disadvantage. These\n>>>two<<< considerations, I consider, entitled the Judge to"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

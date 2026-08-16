@@ -1,0 +1,459 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Gosset",
+    "year": 2019,
+    "citation": "[2019] NZHC 183",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Mander J",
+    "counsel_prosecution": "P Currie and S Mallett",
+    "counsel_defence": "J Rapley QC and K Cook"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder (premeditated murder of Bradley Lomax)",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application by defendant to exclude recorded interview"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Electronically recorded statement/interview made by defendant to police on day of arrest",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Breach of Chief Justice's Practice Note on Police Questioning, rule 5 (failure to record exchanges during second break)",
+        "quote": "The exchange between G and Police officer during break in interview should have been recorded; amounted to continuation of interview"
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "There was no direct breach of Mr Gosset's rights. He was cautioned and provided with his rights by the interviewing officers, both when they first came into contact with Mr Gosset and subsequently at the beginning of the recorded interview."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "While there was a clear breach of r 5 of the Practice Note... The matters which the two detectives spoke to Mr Gosset about should have been formally recorded... In relation to the second break, I do not consider there was anything sinister about Detective Marshall sitting with Mr Gosset in the interview room after he had been left alone when the interviewing officers had left the room... However, out in the yard, after a brief interlude when Mr Gosset was left by himself, Detective Marshall and Detective Sterne each re-engaged with him about his family's situation. It was during this second break that Mr Gosset made his allegation of having been threatened by Detective Sterne regarding Amber being charged with being an accessory after the fact on the basis of information received from Mr Martin.",
+    "extraction_confidence": 0.85
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no direct breach of NZBORA rights; breach was of Practice Note only"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "I do not consider that the police officers acted in bad faith or deliberately sought to circumvent r 5. While Mr Rapley's thesis was one of a plan to manipulate Mr Gosset by reference to his family and have Detective Marshall, as a more empathetic figure, engage with him during the breaks, I do not consider the approach taken was premeditated... While the subsequent exchange should have been electronically recorded, Mr Gosset and the officers only remained in the interview room for a relatively short period of time before going out to the yard in order to allow Mr Gosset to have a cigarette... Neither officer's failure to ensure what was subsequently said was recorded is to be condoned, but I consider it was more the product of how events unfolded in that short period during the second break, rather than any deliberate action to avoid the formal recording obligations.",
+      "note": "Court found breach was not deliberate or in bad faith, but arose from how events unfolded"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence sought to be excluded comprises important inculpatory admissions, and is a significant and critical part of the Crown's case. Mr Gosset places himself at the scene of the murder. He acknowledges his prior knowledge that Mr Martin was intending to kill Mr Lomax, and provided assistance by playing along with the ruse of having the victim accompany them to a secluded location which Mr Gosset had suggested to Mr Martin. That evidence is sufficient to prove that he was at least a party to the murder... having regard to the nature and content of what Mr Gosset was prepared to admit was the extent of his involvement, and the reasons already discussed, I do not consider any discernible concern arises regarding the reliability of those admissions. Even if the requisite care to be taken to the admission of inculpatory statements necessitates the quality of the evidence to be treated as a neutral factor, the balance of the other considerations still favours the evidence being admitted.",
+      "note": "Court acknowledged power of confessional statements but found no reliability concerns; treated quality as favouring admission or at worst neutral"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "While the case involved murder, the court did not expressly weigh seriousness of offence in the s 30 balancing exercise"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Absence of causative link between impropriety and admissions made",
+        "direction": "favours_admission",
+        "quote": "I do not consider the circumstance in which the inculpatory statements were subsequently made gives rise to concerns of unreliability, which is a relevant consideration in undertaking the s 30 analysis... I do not consider Mr Gosset was compelled as a result of his interaction with the officers during the break to make admissions that he would not otherwise have made, but rather, as can be seen from the record of the interview when it recommenced, he plotted his own course in response to the continued questioning from the interviewing officers. The turning point for him was the knowledge that Mr Martin had provided the police with an account blaming him for the murder."
+      },
+      {
+        "description": "Absence of overbearing conduct or illegitimate pressure",
+        "direction": "favours_admission",
+        "quote": "While there was a clear breach of r 5 of the Practice Note, as I have previously observed, there was not at any stage any overbearing conduct by the officers directed at Mr Gosset, nor unfairness in the way he was treated, either during the course of the recorded interview nor, most importantly, during the unrecorded breaks. Nor do I consider any illegitimate pressure was applied in seeking to have him tell the police the extent of his involvement."
+      },
+      {
+        "description": "Defendant not misled as to his situation and had full appreciation of his position",
+        "direction": "favours_admission",
+        "quote": "Mr Gosset at no stage was misled as to his situation. He had a full appreciation of his position. While, as I have acknowledged, Mr Gosset would undoubtedly have been under some pressure at the time, the exchange that occurred between the officers and Mr Gosset during the second break would not have been considered illegitimate had it formed part of the recorded interview, as it should have been."
+      },
+      {
+        "description": "Subject matter of unrecorded break was also raised in recorded portions of interview",
+        "direction": "favours_admission",
+        "quote": "As already noted, the subject of Ms Barker's position and Mr Gosset's family was raised in the recorded interview both before and after the second break."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Breach of Practice Note acknowledged but not of sufficient weight to warrant exclusion given other factors",
+      "quote": "Proceeding on the basis that no causative effect is required to be shown for the impropriety arising from a breach of r 5, had I been required to do so, I would have found that neither that breach, nor the officer's actions during the second break had they been considered unfair, would have warranted the exclusion of the evidence. Such a course would have been a disproportionate response to the impropriety."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "However, the balancing exercise requires a determination of whether exclusion of the evidence is proportionate to the impropriety by giving appropriate weight to that impropriety and taking proper account of the need for an effective and credible system of justice."
+    },
+    "note": "Court conducted full balancing exercise and concluded exclusion would be disproportionate to the impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Wichman [2015] NZSC 198, [2016] 1 NZLR 753",
+        "case_name": "R v Wichman",
+        "neutral_citation": "[2015] NZSC 198",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Patten HC Auckland CRI-2006-004-3200, 8 April 2008",
+        "case_name": "R v Patten",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Hawea [2009] NZCA 127",
+        "case_name": "R v Hawea",
+        "neutral_citation": "[2009] NZCA 127",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Perry [2016] NZSC 102",
+        "case_name": "R v Perry",
+        "neutral_citation": "[2016] NZSC 102",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Waipuka v R [2012] NZCA 526",
+        "case_name": "Waipuka v R",
+        "neutral_citation": "[2012] NZCA 526",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Graham v R [2014] NZCA 581",
+        "case_name": "Graham v R",
+        "neutral_citation": "[2014] NZCA 581",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Richards v R [2014] NZCA 520",
+        "case_name": "Richards v R",
+        "neutral_citation": "[2014] NZCA 520",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Hennessey [2009] NZCA 363",
+        "case_name": "R v Hennessey",
+        "neutral_citation": "[2009] NZCA 363",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Fulling [1987] 2 All ER 65 (CA)",
+        "case_name": "R v Fulling",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1987
+      }
+    ],
+    "precedent_application": "Court applied Wichman on s 28 reliability test and s 30 scope; applied Chetty and Perry on Practice Note breach and requirement to record material interactions; applied Hawea on oppression threshold; applied Patten on definition of oppression",
+    "specific_reasoning": "Court relied heavily on Chetty for proposition that breach of Practice Note r 5 can justify exclusion even without causative link to admissions, where it creates material detrimental impact on court's task of assessing what occurred. However, distinguished Chetty on facts - here there was no significant dispute about what occurred during unrecorded break (except for one allegation which court rejected), and subject matter was also covered in recorded portions. Applied Perry principle that interactions closely connected to statement and likely to be material should be recorded. Applied Wichman on reliability assessment under s 28 and relationship between ss 28, 29 and 30."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Recorded interview/statement",
+        "admissible": true,
+        "reason": "Court found evidence was improperly obtained due to breach of Practice Note r 5 (failure to record exchanges during second break), but exclusion would be disproportionate to the impropriety. No reliability concerns under s 28, no oppression under s 29, and breach of Practice Note did not result in unfairness warranting exclusion under s 30.",
+        "quote": "There will be an order that Mr Gosset's recorded interview is admissible as evidence at his trial."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved co-defendants giving conflicting accounts; defendant alleged police threatened him about partner being charged as accessory (allegation rejected by court); defendant claimed to be under influence of methamphetamine and suffering from bipolar disorder at time of interview; critical turning point in interview was when defendant learned co-defendant had blamed him for murder",
+    "reasoning_summary": "Court rejected challenges under ss 28 and 29. Found defendant's ability to participate rationally in interview was not impaired by methamphetamine use or mental health issues. Rejected allegation that police threatened defendant about partner being charged. Found no oppression. However, found clear breach of Practice Note r 5 - exchanges during second break should have been recorded as they amounted to continuation of interview. Despite this breach, court found exclusion would be disproportionate because: (1) breach was inadvertent not deliberate; (2) no causative link between breach and admissions made - defendant changed position because co-defendant had blamed him, not because of family pressure during break; (3) no overbearing conduct or illegitimate pressure; (4) subject matter of unrecorded break was also raised in recorded portions; (5) evidence was important inculpatory admissions; (6) no reliability concerns. Court emphasized importance of Practice Note compliance but found this particular breach did not warrant exclusion."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_2a_impropriety_finding.improperly_obtained"
+    ],
+    "reviewer_notes": "There is some ambiguity about whether the court made a formal finding that evidence was 'improperly obtained' under s 30(2)(a). Court clearly found breach of Practice Note r 5 and stated 'had I been required to do so' when discussing the balancing exercise, suggesting it may have proceeded on assumption of impropriety for purposes of analysis. However, court also stated 'I do not consider the breach has given rise to unfairness' at [91]. I have coded as 'yes' for improperly obtained because court engaged in full s 30 balancing exercise and acknowledged clear breach of Practice Note which s 30(6) requires be taken into account in assessing unfairness. The ultimate conclusion was that even if improperly obtained, exclusion was not proportionate.",
+    "processed_date": "2026-07-30T16:20:51.046705",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.71,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:20:51.047346",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 3951,
+          "end_position": 3954,
+          "parsed_value": 2.0,
+          "context": "murder, executed by Messrs Gosset\nand Martin. The >>>two<<< men arranged to meet Mr Lomax and drove him to an"
+        },
+        {
+          "text": "two",
+          "start_position": 4930,
+          "end_position": 4933,
+          "parsed_value": 2.0,
+          "context": "the ground.\n[4]\nWhen spoken to by the police, the >>>two<<< defendants gave different accounts as to who had "
+        },
+        {
+          "text": "one",
+          "start_position": 5887,
+          "end_position": 5890,
+          "parsed_value": 1.0,
+          "context": "ged that he knew at the time that it was to be\na “>>>one<<< way trip” for the victim, and that he had suggest"
+        },
+        {
+          "text": "two",
+          "start_position": 5993,
+          "end_position": 5996,
+          "parsed_value": 2.0,
+          "context": "the place where Mr Lomax would be killed.\n[6]\nThe >>>two<<< defendants left Mr Lomax's body at the scene. It "
+        },
+        {
+          "text": "two",
+          "start_position": 6573,
+          "end_position": 6576,
+          "parsed_value": 2.0,
+          "context": "ms of methamphetamine.\n[7]\nMr Gosset was arrested >>>two<<< days later on 11 September at a motorcycle shop b"
+        },
+        {
+          "text": "three",
+          "start_position": 6726,
+          "end_position": 6731,
+          "parsed_value": 3.0,
+          "context": "of a pistol, and a search of his vehicle revealed >>>three<<< small bags of\nmethamphetamine with a combined wei"
+        },
+        {
+          "text": "two",
+          "start_position": 7173,
+          "end_position": 7176,
+          "parsed_value": 2.0,
+          "context": "ime of his arrest, Mr Gosset was attended upon by >>>two<<< police officers who would be responsible\nfor inte"
+        },
+        {
+          "text": "two",
+          "start_position": 7643,
+          "end_position": 7646,
+          "parsed_value": 2.0,
+          "context": "e to the front, and that was\nfacilitated.\n[9]\nThe >>>two<<< officers accompanied Mr Gosset back to the police"
+        },
+        {
+          "text": "two",
+          "start_position": 8600,
+          "end_position": 8603,
+          "parsed_value": 2.0,
+          "context": "\n[10]\nAfter Mr Gosset finished his cigarette, the >>>two<<< officers, Detective Sterne and Detective Sergeant"
+        },
+        {
+          "text": "two",
+          "start_position": 12619,
+          "end_position": 12622,
+          "parsed_value": 2.0,
+          "context": " outside where he was to smoke his cigarette. The >>>two<<< officers conversed with\nMr Gosset about various m"
+        },
+        {
+          "text": "one",
+          "start_position": 19057,
+          "end_position": 19060,
+          "parsed_value": 1.0,
+          "context": "tive Marshall said to Mr Gosset that “if this was >>>one<<< of his children in this situation, what\nadvice wo"
+        },
+        {
+          "text": "two",
+          "start_position": 23852,
+          "end_position": 23855,
+          "parsed_value": 2.0,
+          "context": "ond break was broadly consistent with that of the\n>>>two<<< officers. He described Detective Marshall as pres"
+        },
+        {
+          "text": "two",
+          "start_position": 30585,
+          "end_position": 30588,
+          "parsed_value": 2.0,
+          "context": "erview regarding Ms Barker being present when the >>>two<<< men\narrived back from the killing.\n[41]\nBy compar"
+        },
+        {
+          "text": "four",
+          "start_position": 36206,
+          "end_position": 36210,
+          "parsed_value": 4.0,
+          "context": " probably been to for,\nabout, known you for about >>>four<<< hours personally.\nKG\nHmm.\n\nR v Gosset, [2019] NZH"
+        },
+        {
+          "text": "two",
+          "start_position": 38225,
+          "end_position": 38228,
+          "parsed_value": 2.0,
+          "context": "th what happened with Brad is\nprobably limited to >>>two<<< people.\nKG\nTwo, two, potentials.\nCP\nTwo people.\nK"
+        },
+        {
+          "text": "Two",
+          "start_position": 38240,
+          "end_position": 38243,
+          "parsed_value": 2.0,
+          "context": "d with Brad is\nprobably limited to two people.\nKG\n>>>Two<<<, two, potentials.\nCP\nTwo people.\nKG\nKillers, righ"
+        },
+        {
+          "text": "two",
+          "start_position": 38245,
+          "end_position": 38248,
+          "parsed_value": 2.0,
+          "context": "h Brad is\nprobably limited to two people.\nKG\nTwo, >>>two<<<, potentials.\nCP\nTwo people.\nKG\nKillers, right.\nCP"
+        },
+        {
+          "text": "Two",
+          "start_position": 38265,
+          "end_position": 38268,
+          "parsed_value": 2.0,
+          "context": "imited to two people.\nKG\nTwo, two, potentials.\nCP\n>>>Two<<< people.\nKG\nKillers, right.\nCP\nYeah.\nKG\nIs that wh"
+        },
+        {
+          "text": "one",
+          "start_position": 38386,
+          "end_position": 38389,
+          "parsed_value": 1.0,
+          "context": "r murders or whatever?\nTS\n[Nods]\nKG\nOkay. And so, >>>one<<< is me, potentially, and one is Cody?\nCP\nHmm.\nKG\nP"
+        },
+        {
+          "text": "one",
+          "start_position": 38414,
+          "end_position": 38417,
+          "parsed_value": 1.0,
+          "context": "ods]\nKG\nOkay. And so, one is me, potentially, and >>>one<<< is Cody?\nCP\nHmm.\nKG\nPotentially.\n\nR v Gosset, [20"
+        },
+        {
+          "text": "one",
+          "start_position": 59197,
+          "end_position": 59200,
+          "parsed_value": 1.0,
+          "context": "t his involvement was a considered and deliberate >>>one<<< that was plainly made\nas a result of the position"
+        },
+        {
+          "text": "three",
+          "start_position": 66715,
+          "end_position": 66720,
+          "parsed_value": 3.0,
+          "context": "red the interview room and subsequently, when all >>>three<<< persons went out to the police\nyard, which I have"
+        },
+        {
+          "text": "five",
+          "start_position": 69187,
+          "end_position": 69191,
+          "parsed_value": 5.0,
+          "context": "they remained in\nthe interview room for less than >>>five<<< minutes before they went outside to let Mr Gosset"
+        },
+        {
+          "text": "five",
+          "start_position": 73796,
+          "end_position": 73800,
+          "parsed_value": 5.0,
+          "context": "emained in the interview room for maybe less than >>>five<<< minutes before going outside to\nallow Mr Gosset t"
+        },
+        {
+          "text": "two",
+          "start_position": 74320,
+          "end_position": 74323,
+          "parsed_value": 2.0,
+          "context": "cord of what was said.\n[89]\nThe matters which the >>>two<<< detectives spoke to Mr Gosset about should have b"
+        },
+        {
+          "text": "two",
+          "start_position": 76914,
+          "end_position": 76917,
+          "parsed_value": 2.0,
+          "context": "xcluded.\n[92]\nMr Gosset's account and that of the >>>two<<< police officers as to what occurred during the se"
+        },
+        {
+          "text": "one",
+          "start_position": 80714,
+          "end_position": 80717,
+          "parsed_value": 1.0,
+          "context": "t to circumvent r 5.\nWhile Mr Rapley's thesis was >>>one<<< of a plan to manipulate Mr Gosset by reference to"
+        },
+        {
+          "text": "two",
+          "start_position": 86405,
+          "end_position": 86408,
+          "parsed_value": 2.0,
+          "context": "Evidence Act 2006, s 30.\n3\nIt is to be noted that >>>two<<< Detective Boyds are involved in the narrative, De"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

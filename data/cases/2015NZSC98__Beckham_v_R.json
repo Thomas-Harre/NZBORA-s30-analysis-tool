@@ -1,0 +1,1000 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Beckham v R",
+    "year": 2015,
+    "citation": "[2015] NZSC 98",
+    "court": "NZSC",
+    "court_location": null,
+    "judge_name": "O'Regan J (delivering judgment of the Court: Elias CJ, Young J, Glazebrook J, Arnold J, O'Regan J)",
+    "counsel_prosecution": "D J Boldt, D G Johnstone and M J McKillop for Respondent; Crown Law Office, Wellington for Respondent",
+    "counsel_defence": "S J Mount, A F Pilditch and A H H Choi for Appellant; Moala Merrick Ltd, Manukau for Appellant"
+  },
+  "charges_context": {
+    "nature_of_charges": "Two counts of manufacturing methamphetamine, two counts of conspiring to manufacture methamphetamine, two counts of possession of methamphetamine for supply, eight counts of supplying methamphetamine and single counts of conspiracy to supply methamphetamine, supplying cocaine, supplying MDMA, possession of MDMA for supply, conspiracy to supply MDMA, conspiracy to produce cannabis oil, and possession of cannabis plant for supply. Three counts of money laundering.",
+    "offence_categories": [
+      "drugs",
+      "dishonesty"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against sentence and application for leave to appeal against conviction. Both dismissed. The case concerned whether sentence reduction should be granted for NZBORA breaches and whether convictions should be quashed for abuse of process. No evidence was actually admitted or excluded under s 30 because no privileged material was listened to or used at trial."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Recordings of telephone calls from prison, including calls to legal counsel and family members",
+    "evidence_categories": [
+      "surveillance_video",
+      "other"
+    ],
+    "critical_to_prosecution_case": "no"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - unlawful seizure of call data including privileged communications with counsel",
+        "quote": "We also accept that the seizure of material pursuant to the invalid warrants was unreasonable and in breach of s 21 of the Bill of Rights Act."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court found clear breaches of s 21 NZBORA through unlawful seizure of privileged call data, but found no breach of fair trial rights because no privileged material was actually listened to or used by the prosecution team."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "not_determined",
+    "basis": "na",
+    "quote": null,
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "The Court acknowledged the seriousness of the breach but did not engage in formal s 30 analysis as no evidence was sought to be admitted."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "The Court rejected the High Court's characterization of the conduct as an 'oversight' and found it 'reprehensible' and not in good faith, but this was in the context of remedy assessment, not s 30 analysis."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": "Bail, sentence reduction",
+      "quote": "We accept that this may have been a consequence of the police misconduct in this case, but the appropriate remedy for that situation was the granting of bail, and that remedy was provided to Mr Beckham... Thus, to the extent that the breaches of rights impacted on B by compromising his ability to prepare for trial, they were already appropriately dealt with by grant of bail.",
+      "note": "The Court found that bail was granted as an effective remedy for the interference with trial preparation, and rejected sentence reduction as disproportionate."
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Lack of nexus between police misconduct and sentencing exercise",
+        "direction": "favours_admission",
+        "quote": "We conclude that the argument that the breaches of Mr Beckham's rights related to the circumstances of the offence or the offender is not made out. To the extent that the police misconduct impacted on Mr Beckham, the impact was appropriately dealt with by the grant of bail."
+      },
+      {
+        "description": "Absence of actual prejudice to the defendant",
+        "direction": "favours_admission",
+        "quote": "the reality is that the interference with Mr Beckham's rights was relatively minor, given that the privileged information that was obtained pursuant to the unlawful seizures of call data from Corrections was not listened to and did not come into the hands of those involved in prosecuting him."
+      },
+      {
+        "description": "Lack of impact on trial fairness",
+        "direction": "favours_admission",
+        "quote": "We see a sentence reduction as being a disproportionate remedy in those circumstances, given the lack of impact of the misconduct on Mr Beckham's trial and the lack of connection between the misconduct and the sentencing exercise for his drug offending."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious misconduct but relatively minor interference with rights",
+      "quote": "While we do not underestimate the seriousness of the misconduct of the police officers involved in this case, the reality is that the interference with Mr Beckham's rights was relatively minor, given that the privileged information that was obtained pursuant to the unlawful seizures of call data from Corrections was not listened to and did not come into the hands of those involved in prosecuting him."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The Court did not conduct a formal s 30 balancing exercise because no evidence was sought to be admitted. The proportionality analysis was conducted in the context of whether sentence reduction was an appropriate remedy for the NZBORA breach."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Beckham v R [2012] NZCA 603, [2013] 1 NZLR 613",
+        "case_name": "Beckham v R",
+        "neutral_citation": "[2012] NZCA 603",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Beckham v R [2013] NZSC 70",
+        "case_name": "Beckham v R",
+        "neutral_citation": "[2013] NZSC 70",
+        "court": "NZSC",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Beckham HC Auckland CRI-2008-004-29112, 4 February 2011",
+        "case_name": "R v Beckham",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Guardian Royal Exchange Assurance of New Zealand Ltd v Stuart [1985] 1 NZLR 596 (CA)",
+        "case_name": "Guardian Royal Exchange Assurance of New Zealand Ltd v Stuart",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1985
+      },
+      {
+        "verbatim": "Kennedy v Wallace [2004] FCAFC 337, (2004) 142 FCR 185",
+        "case_name": "Kennedy v Wallace",
+        "neutral_citation": "[2004] FCAFC 337",
+        "court": "other_jurisdiction",
+        "year": 2004
+      },
+      {
+        "verbatim": "Ophthalmological Society of New Zealand Inc v Commerce Commission [2003] 2 NZLR 145 (CA)",
+        "case_name": "Ophthalmological Society of New Zealand Inc v Commerce Commission",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "Jeffries v Privacy Commissioner [2010] NZSC 99, [2011] 1 NZLR 45",
+        "case_name": "Jeffries v Privacy Commissioner",
+        "neutral_citation": "[2010] NZSC 99",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Bruce Power Inc (2009) ONCA 573, (2009) 98 OR (3d) 272",
+        "case_name": "R v Bruce Power Inc",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Desjardins (1991) 274 APR 149 (NLSCTD)",
+        "case_name": "R v Desjardins",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1991
+      },
+      {
+        "verbatim": "USA v Levy (1978) 577F 2d 200 (3d Cir 1978)",
+        "case_name": "USA v Levy",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1978
+      },
+      {
+        "verbatim": "State of Connecticut v Lenarz 22A. 3d 536 (Conn 2011)",
+        "case_name": "State of Connecticut v Lenarz",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Grant [2005] EWCA Crim 1089, [2006] QB 60",
+        "case_name": "R v Grant",
+        "neutral_citation": "[2005] EWCA Crim 1089",
+        "court": "other_jurisdiction",
+        "year": 2005
+      },
+      {
+        "verbatim": "R v Maxwell [2010] UKSC 48, [2011] 1 WLR 1837",
+        "case_name": "R v Maxwell",
+        "neutral_citation": "[2010] UKSC 48",
+        "court": "UKSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Warren v Attorney-General for Jersey [2011] UKPC 10, [2012] 1 AC 22",
+        "case_name": "Warren v Attorney-General for Jersey",
+        "neutral_citation": "[2011] UKPC 10",
+        "court": "UKPC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Fox v Attorney-General [2002] 3 NZLR 62 (CA)",
+        "case_name": "Fox v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Moevao v Department of Labour [1980] 1 NZLR 464 (CA)",
+        "case_name": "Moevao v Department of Labour",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1980
+      },
+      {
+        "verbatim": "R v Antonievic [2013] NZCA 483, [2013] 3 NZLR 806",
+        "case_name": "R v Antonievic",
+        "neutral_citation": "[2013] NZCA 483",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Williams [2009] NZSC 41, [2009] 2 NZLR 750",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2009] NZSC 41",
+        "court": "NZSC",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Nasogaluak 2010 SCC 6, [2010] 1 SCR 2006",
+        "case_name": "R v Nasogaluak",
+        "neutral_citation": "2010 SCC 6",
+        "court": "other_jurisdiction",
+        "year": 2010
+      },
+      {
+        "verbatim": "Mills v HM Advocate (No 2) 2001 SLT 1359 (HCJAC)",
+        "case_name": "Mills v HM Advocate (No 2)",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2001
+      },
+      {
+        "verbatim": "Mills v HM Advocate [2002] UKPC D2, [2004] 1 AC 441",
+        "case_name": "Mills v HM Advocate",
+        "neutral_citation": "[2002] UKPC D2",
+        "court": "UKPC",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Manawatu (2006) 23 CRNZ 833 (CA)",
+        "case_name": "R v Manawatu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      }
+    ],
+    "precedent_application": "The Court rejected the 'presumed abuse of process' approach advocated by the appellant based on overseas authorities (R v Bruce Power Inc, R v Desjardins, USA v Levy, State of Connecticut v Lenarz, R v Grant). The Court preferred the more nuanced New Zealand approach to abuse of process from Fox v Attorney-General, Moevao v Department of Labour, and R v Antonievic. The Court applied R v Williams on sentence reduction as a remedy for NZBORA breaches, requiring the remedy to be reasonable and proportionate. The Court also applied Guardian Royal Exchange v Stuart on the dominant purpose test for litigation privilege.",
+    "specific_reasoning": "The Court distinguished the overseas cases relied upon by the appellant, noting that R v Grant had been criticized and described as wrongly decided in later UK Supreme Court and Privy Council decisions (R v Maxwell, Warren v Attorney-General for Jersey). The Court held that the New Zealand approach requires engagement with the facts and clear findings about police conduct and its impact on the defendant's rights, rather than applying a rebuttable presumption of abuse. The Court found that even if the presumptive approach were adopted, it could not be applied in this case because the new evidence was introduced for the first time in the Supreme Court, depriving the Crown of an effective opportunity to rebut any presumption."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Recordings of telephone calls",
+        "admissible": true,
+        "reason": "No evidence was actually sought to be admitted because no privileged material was listened to or used by the prosecution. The Court found that while the seizure was unlawful and breached s 21 NZBORA, no privileged information came into the hands of those involved in prosecuting the appellant.",
+        "quote": "If any evidence had been obtained from this material and the Crown had sought to adduce it in support of its case at Mr Beckham's trial, it would have been necessary to determine whether that evidence should be admitted under s 30 of the Evidence Act. However, as no such evidence was obtained, that issue does not arise."
+      }
+    ],
+    "case_level_disposition": "not_determined",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case is unusual in that it involved serious NZBORA breaches (unlawful seizure of privileged communications with counsel) but no evidence was actually obtained or used from the privileged material. The case focused on whether sentence reduction or stay of proceedings were appropriate remedies for the breach, rather than on exclusion of evidence under s 30. The Court rejected claims of litigation privilege for calls made from monitored prison phones, finding that confidentiality is a prerequisite for litigation privilege and that s 122 of the Corrections Act does not preserve litigation privilege in monitored calls. The case also involved new allegations of privilege breaches raised for the first time in the Supreme Court, which the Court found created procedural difficulties.",
+    "reasoning_summary": "The Supreme Court dismissed both the appeal against sentence and the application for leave to appeal against conviction. The Court found that while the police conduct in obtaining search warrants without disclosing that privileged calls would be seized was unlawful and breached s 21 NZBORA, the actual interference with the appellant's rights was relatively minor because no privileged material was listened to or came into the hands of the prosecution team. The Court rejected the appellant's claim for litigation privilege over calls made from monitored prison phones, finding that the dominant purpose of the calls was not preparation for trial and that confidentiality is required for litigation privilege. The Court held that to the extent the breaches impacted the appellant's ability to prepare for trial, this was adequately remedied by the grant of bail. The Court rejected the 'presumed abuse of process' approach advocated by the appellant, preferring the more nuanced New Zealand approach that requires engagement with the facts. The Court found that sentence reduction would be disproportionate given the lack of impact on the trial and the lack of connection between the misconduct and the sentencing exercise."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case does not involve a traditional s 30 admissibility determination because no evidence was actually sought to be admitted. The Court's analysis focused on remedies for NZBORA breaches (sentence reduction and stay of proceedings) rather than exclusion of evidence. The s 30(3) factors were not formally engaged, though the Court did consider analogous factors in assessing the appropriateness of sentence reduction as a remedy. The case is significant for its treatment of litigation privilege in the context of monitored prison calls and its rejection of the 'presumed abuse of process' approach.",
+    "processed_date": "2026-07-30T14:37:23.294373",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.65,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:37:23.295355",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "nine",
+          "start_position": 619,
+          "end_position": 623,
+          "parsed_value": 9.0,
+          "context": " was increased to 18 years with\nminimum period of >>>nine<<< years; B successfully sought leave to appeal to C"
+        },
+        {
+          "text": "nine",
+          "start_position": 4653,
+          "end_position": 4657,
+          "parsed_value": 9.0,
+          "context": "18 years with\na minimum period of imprisonment of >>>nine<<< years.\n[2]\nMr Beckham sought leave to appeal to t"
+        },
+        {
+          "text": "one",
+          "start_position": 5359,
+          "end_position": 5362,
+          "parsed_value": 1.0,
+          "context": "ham to his trial\nlawyer, Mr Murray Gibson, and in >>>one<<< instance, a call made by Mr Beckham to his son, G"
+        },
+        {
+          "text": "two",
+          "start_position": 7650,
+          "end_position": 7653,
+          "parsed_value": 2.0,
+          "context": "hallenged the decisions made in the High Court on >>>two<<< occasions to refuse to stay the proceedings on\nth"
+        },
+        {
+          "text": "nine",
+          "start_position": 8384,
+          "end_position": 8388,
+          "parsed_value": 9.0,
+          "context": " advanced the case for Mr Beckham on the basis of >>>nine<<< propositions. We will address each\nof those propo"
+        },
+        {
+          "text": "nine",
+          "start_position": 8677,
+          "end_position": 8681,
+          "parsed_value": 9.0,
+          "context": "reaches of\nprivilege before turning to Mr Mount's >>>nine<<< propositions.\nFactual background\n[9]\nIt is conven"
+        },
+        {
+          "text": "nine",
+          "start_position": 9806,
+          "end_position": 9810,
+          "parsed_value": 9.0,
+          "context": ", he made calls on a regular basis from prison to >>>nine<<<\nnumbers. These calls were made from public pay te"
+        },
+        {
+          "text": "nine",
+          "start_position": 10391,
+          "end_position": 10395,
+          "parsed_value": 9.0,
+          "context": "be approved by Corrections. In Mr Beckham's case, >>>nine<<< numbers were approved,\nincluding Mr Gibson's numb"
+        },
+        {
+          "text": "one",
+          "start_position": 12642,
+          "end_position": 12645,
+          "parsed_value": 1.0,
+          "context": " inquiries about these numbers and\nwas aware that >>>one<<< of the numbers was Mr Gibson's number. Correction"
+        },
+        {
+          "text": "one",
+          "start_position": 15387,
+          "end_position": 15390,
+          "parsed_value": 1.0,
+          "context": "9, Detective Sergeant Lunjevich became aware that >>>one<<< call to Mr Gibson had been\nlistened to in its ent"
+        },
+        {
+          "text": "three",
+          "start_position": 15717,
+          "end_position": 15722,
+          "parsed_value": 3.0,
+          "context": "ch the call recordings were stored. However, only >>>three<<< of\nthe nine calls to Mr Gibson's number were, in "
+        },
+        {
+          "text": "nine",
+          "start_position": 15730,
+          "end_position": 15734,
+          "parsed_value": 9.0,
+          "context": "ecordings were stored. However, only three of\nthe >>>nine<<< calls to Mr Gibson's number were, in fact, remove"
+        },
+        {
+          "text": "three",
+          "start_position": 16188,
+          "end_position": 16193,
+          "parsed_value": 3.0,
+          "context": "cise and the\nissuing of this written instruction, >>>three<<< calls to Mr Gibson were listened to but, with the"
+        },
+        {
+          "text": "Three",
+          "start_position": 17798,
+          "end_position": 17803,
+          "parsed_value": 3.0,
+          "context": "op listening once they had established that fact. >>>Three<<< calls to Mr Gibson were included in the\ndata prov"
+        },
+        {
+          "text": "two",
+          "start_position": 18253,
+          "end_position": 18256,
+          "parsed_value": 2.0,
+          "context": " in December he also\nprovided Detective Peat with >>>two<<< computer disks which contained the recordings of "
+        },
+        {
+          "text": "One",
+          "start_position": 21205,
+          "end_position": 21208,
+          "parsed_value": 1.0,
+          "context": "was granted bail by Duffy J on 18 August\n2010. 11 >>>One<<< of the reasons for granting bail was the difficul"
+        },
+        {
+          "text": "five",
+          "start_position": 21967,
+          "end_position": 21971,
+          "parsed_value": 5.0,
+          "context": "on 18 November 2010.\n4 February 2011\n[36]\nAfter a >>>five<<<-day hearing, Andrews J refused the first stay app"
+        },
+        {
+          "text": "three",
+          "start_position": 22629,
+          "end_position": 22634,
+          "parsed_value": 3.0,
+          "context": " earlier hearing before Andrews J),\nrecordings of >>>three<<< calls from Mr Beckham to Mr Gibson had not been d"
+        },
+        {
+          "text": "two",
+          "start_position": 23491,
+          "end_position": 23494,
+          "parsed_value": 2.0,
+          "context": "ict on 11 April 2011. Mr Beckham was convicted\non >>>two<<< counts of manufacturing methamphetamine, two coun"
+        },
+        {
+          "text": "two",
+          "start_position": 23536,
+          "end_position": 23539,
+          "parsed_value": 2.0,
+          "context": "d\non two counts of manufacturing methamphetamine, >>>two<<< counts of conspiring to manufacture\nmethamphetami"
+        },
+        {
+          "text": "two",
+          "start_position": 23593,
+          "end_position": 23596,
+          "parsed_value": 2.0,
+          "context": "nts of conspiring to manufacture\nmethamphetamine, >>>two<<< counts of possession of methamphetamine for suppl"
+        },
+        {
+          "text": "eight",
+          "start_position": 23649,
+          "end_position": 23654,
+          "parsed_value": 8.0,
+          "context": "unts of possession of methamphetamine for supply, >>>eight<<< counts of supplying\nmethamphetamine and single co"
+        },
+        {
+          "text": "three",
+          "start_position": 23949,
+          "end_position": 23954,
+          "parsed_value": 3.0,
+          "context": "nnabis plant for supply. He was also convicted on >>>three<<< counts\nof money laundering.\n29 April 2011\n[41]\nA "
+        },
+        {
+          "text": "two",
+          "start_position": 24169,
+          "end_position": 24172,
+          "parsed_value": 2.0,
+          "context": " evidence. Significantly, this evidence disclosed >>>two<<< matters that had not been known\nto the Court when"
+        },
+        {
+          "text": "two",
+          "start_position": 24334,
+          "end_position": 24337,
+          "parsed_value": 2.0,
+          "context": "ctive Sergeant Lunjevich\nhad given Detective Peat >>>two<<< disks which included calls to Mr Gibson and that "
+        },
+        {
+          "text": "three",
+          "start_position": 24474,
+          "end_position": 24479,
+          "parsed_value": 3.0,
+          "context": "overed on 28 February 2011 that the recordings of >>>three<<< calls to Mr Gibson had not\nbeen deleted from the "
+        },
+        {
+          "text": "six",
+          "start_position": 25296,
+          "end_position": 25299,
+          "parsed_value": 6.0,
+          "context": "ntenced to a term of imprisonment of 13 years and >>>six<<< months\ncumulative on a sentence of seven and a ha"
+        },
+        {
+          "text": "seven",
+          "start_position": 25335,
+          "end_position": 25340,
+          "parsed_value": 7.0,
+          "context": " years and six months\ncumulative on a sentence of >>>seven<<< and a half years that Mr Beckham was already serv"
+        },
+        {
+          "text": "seven",
+          "start_position": 25434,
+          "end_position": 25439,
+          "parsed_value": 7.0,
+          "context": "y serving. 16 A minimum\nperiod of imprisonment of >>>seven<<< years was imposed. The Judge recorded that if it "
+        },
+        {
+          "text": "seven",
+          "start_position": 25565,
+          "end_position": 25570,
+          "parsed_value": 7.0,
+          "context": "that Mr Beckham was already serving a sentence of >>>seven<<< and a half years' imprisonment on\nkidnapping char"
+        },
+        {
+          "text": "two",
+          "start_position": 26001,
+          "end_position": 26004,
+          "parsed_value": 2.0,
+          "context": "olicitor/client privilege. It was argued that the >>>two<<< applications\nfor search warrants made by Detectiv"
+        },
+        {
+          "text": "one",
+          "start_position": 26482,
+          "end_position": 26485,
+          "parsed_value": 1.0,
+          "context": "to calls between Mr Beckham and Mr Gibson and, in >>>one<<< case, between Mr Beckham and another\nsolicitor, M"
+        },
+        {
+          "text": "one",
+          "start_position": 27074,
+          "end_position": 27077,
+          "parsed_value": 1.0,
+          "context": " that of the 12 calls made to Mr Gibson's number, >>>one<<< was listened to in its entirety, but was a\ncall m"
+        },
+        {
+          "text": "five",
+          "start_position": 27154,
+          "end_position": 27158,
+          "parsed_value": 5.0,
+          "context": "irety, but was a\ncall made by another inmate, and >>>five<<< were listened to only to the extent necessary to "
+        },
+        {
+          "text": "five",
+          "start_position": 27254,
+          "end_position": 27258,
+          "parsed_value": 5.0,
+          "context": " to determine the\ncall was to Mr Gibson. Of those >>>five<<<, three were calls made by Mr Beckham. 19 The Judg"
+        },
+        {
+          "text": "three",
+          "start_position": 27260,
+          "end_position": 27265,
+          "parsed_value": 3.0,
+          "context": "termine the\ncall was to Mr Gibson. Of those five, >>>three<<< were calls made by Mr Beckham. 19 The Judge concl"
+        },
+        {
+          "text": "two",
+          "start_position": 28023,
+          "end_position": 28026,
+          "parsed_value": 2.0,
+          "context": "lege. No reference to these calls was made in the >>>two<<< applications for stay made in the\nHigh Court, nor"
+        },
+        {
+          "text": "three",
+          "start_position": 30346,
+          "end_position": 30351,
+          "parsed_value": 3.0,
+          "context": " of solicitor/client privilege\n[52]\nMr Mount said >>>three<<< of the calls made by Mr Beckham to his partner, J"
+        },
+        {
+          "text": "eight",
+          "start_position": 30785,
+          "end_position": 30790,
+          "parsed_value": 8.0,
+          "context": "\nthat took place on 25 May 2009. This call lasted >>>eight<<< minutes and 28 seconds. In one part of the call,\n"
+        },
+        {
+          "text": "one",
+          "start_position": 30818,
+          "end_position": 30821,
+          "parsed_value": 1.0,
+          "context": "This call lasted eight minutes and 28 seconds. In >>>one<<< part of the call,\nwhich lasted about three minute"
+        },
+        {
+          "text": "three",
+          "start_position": 30859,
+          "end_position": 30864,
+          "parsed_value": 3.0,
+          "context": "onds. In one part of the call,\nwhich lasted about >>>three<<< minutes, there was a discussion during which Mr B"
+        },
+        {
+          "text": "one",
+          "start_position": 31113,
+          "end_position": 31116,
+          "parsed_value": 1.0,
+          "context": "ought an interview with her father about this. At >>>one<<< stage, it was\nsuggested that Ms Taylor would ask "
+        },
+        {
+          "text": "one",
+          "start_position": 33815,
+          "end_position": 33818,
+          "parsed_value": 1.0,
+          "context": "ween Mr Beckham and Ms Taylor comprises less than >>>one<<< minute of\na call which lasted six minutes and 18 "
+        },
+        {
+          "text": "six",
+          "start_position": 33849,
+          "end_position": 33852,
+          "parsed_value": 6.0,
+          "context": "rises less than one minute of\na call which lasted >>>six<<< minutes and 18 seconds.\n(iii)\n12 September 2009\n["
+        },
+        {
+          "text": "one",
+          "start_position": 34116,
+          "end_position": 34119,
+          "parsed_value": 1.0,
+          "context": "8 seconds. There was an exchange\ncomprising about >>>one<<< minute of that call, in which there was a discuss"
+        },
+        {
+          "text": "one",
+          "start_position": 37324,
+          "end_position": 37327,
+          "parsed_value": 1.0,
+          "context": "proportion of the calls made by Mr Beckham (about >>>one<<< per cent). Mr Mount said these calls\nattracted li"
+        },
+        {
+          "text": "nine",
+          "start_position": 37642,
+          "end_position": 37646,
+          "parsed_value": 9.0,
+          "context": "privilege. In his oral submissions he highlighted >>>nine<<< of these and we will deal with\neach of those nine"
+        },
+        {
+          "text": "nine",
+          "start_position": 37692,
+          "end_position": 37696,
+          "parsed_value": 9.0,
+          "context": "nine of these and we will deal with\neach of those >>>nine<<< calls in turn.\n(i)\nInnocent use of precursor subs"
+        },
+        {
+          "text": "seven",
+          "start_position": 38142,
+          "end_position": 38147,
+          "parsed_value": 7.0,
+          "context": "s exchange between Mr Beckham and Ms Taylor began >>>seven<<< minutes into a call\n\nBeckham v R, [2015] NZSC 98 "
+        },
+        {
+          "text": "two",
+          "start_position": 38321,
+          "end_position": 38324,
+          "parsed_value": 2.0,
+          "context": "ed nearly 13 minutes, and continued for less than >>>two<<< minutes. Earlier in the call, Ms Taylor\nhad said "
+        },
+        {
+          "text": "one",
+          "start_position": 39357,
+          "end_position": 39360,
+          "parsed_value": 1.0,
+          "context": "elating to this topic appears to have taken about >>>one<<< minute in a call lasting six minutes\nand 18 secon"
+        },
+        {
+          "text": "six",
+          "start_position": 39386,
+          "end_position": 39389,
+          "parsed_value": 6.0,
+          "context": " to have taken about one minute in a call lasting >>>six<<< minutes\nand 18 seconds.\n(iii)\nFingerprints on gla"
+        },
+        {
+          "text": "one",
+          "start_position": 40148,
+          "end_position": 40151,
+          "parsed_value": 1.0,
+          "context": " The wider discussion of glassware occupied about >>>one<<< and\nhalf minutes of the call.\n(iv)\nMoney from leg"
+        },
+        {
+          "text": "five",
+          "start_position": 41035,
+          "end_position": 41039,
+          "parsed_value": 5.0,
+          "context": "scussed various\nproperties over a period of about >>>five<<< minutes, and at the conclusion of the call Mr\nBec"
+        },
+        {
+          "text": "nine",
+          "start_position": 41310,
+          "end_position": 41314,
+          "parsed_value": 9.0,
+          "context": " Beckham and his son Gary\nwhich lasted just under >>>nine<<< minutes. In one exchange which appears to have ta"
+        },
+        {
+          "text": "one",
+          "start_position": 41327,
+          "end_position": 41330,
+          "parsed_value": 1.0,
+          "context": "son Gary\nwhich lasted just under nine minutes. In >>>one<<< exchange which appears to have taken a\nfew second"
+        },
+        {
+          "text": "ten",
+          "start_position": 41758,
+          "end_position": 41761,
+          "parsed_value": 10.0,
+          "context": " between Mr Beckham and his son Gary which\nlasted >>>ten<<< minutes and 23 seconds. At various points in this"
+        },
+        {
+          "text": "three",
+          "start_position": 42090,
+          "end_position": 42095,
+          "parsed_value": 3.0,
+          "context": "rsation on this overall topic extended over about >>>three<<< and\na half minutes.\n(d)\nThe call of 25 May 2009 w"
+        },
+        {
+          "text": "ten",
+          "start_position": 42800,
+          "end_position": 42803,
+          "parsed_value": 10.0,
+          "context": "xchange of about a minute and a half in a call of >>>ten<<< minutes and 23\nseconds duration. Mr Mount said th"
+        },
+        {
+          "text": "nine",
+          "start_position": 43543,
+          "end_position": 43547,
+          "parsed_value": 9.0,
+          "context": "ied a few seconds of the call which lasted\nnearly >>>nine<<< minutes. The allegation had been included in a su"
+        },
+        {
+          "text": "six",
+          "start_position": 44284,
+          "end_position": 44287,
+          "parsed_value": 6.0,
+          "context": "\nin a call made on 26 March 2009. The call lasted >>>six<<< minutes and nine seconds. In an exchange lasting\n"
+        },
+        {
+          "text": "nine",
+          "start_position": 44300,
+          "end_position": 44304,
+          "parsed_value": 9.0,
+          "context": "on 26 March 2009. The call lasted six minutes and >>>nine<<< seconds. In an exchange lasting\na few seconds Mr "
+        },
+        {
+          "text": "one",
+          "start_position": 44631,
+          "end_position": 44634,
+          "parsed_value": 1.0,
+          "context": "er 13 minutes and the exchange occupied less than >>>one<<< minute.\n(ix)\nAllegation of unethical conduct by D"
+        },
+        {
+          "text": "nine",
+          "start_position": 44926,
+          "end_position": 44930,
+          "parsed_value": 9.0,
+          "context": "1\n © Thomson Reuters.\n14\n[75]\nWe now evaluate the >>>nine<<< examples of alleged breach of litigation privileg"
+        },
+        {
+          "text": "three",
+          "start_position": 44990,
+          "end_position": 44995,
+          "parsed_value": 3.0,
+          "context": "of alleged breach of litigation privilege and the >>>three<<< additional\nallegations of breach of solicitor/cli"
+        },
+        {
+          "text": "one",
+          "start_position": 48525,
+          "end_position": 48528,
+          "parsed_value": 1.0,
+          "context": "15 WL 4086571\n © Thomson Reuters.\n15\n“If there is >>>one<<< conversation or one body of writing incapable of "
+        },
+        {
+          "text": "one",
+          "start_position": 48545,
+          "end_position": 48548,
+          "parsed_value": 1.0,
+          "context": "mson Reuters.\n15\n“If there is one conversation or >>>one<<< body of writing incapable of being broken up into"
+        },
+        {
+          "text": "one",
+          "start_position": 48696,
+          "end_position": 48699,
+          "parsed_value": 1.0,
+          "context": " and non-privileged material the communication as >>>one<<<\nor as a whole will only be protected if the domin"
+        },
+        {
+          "text": "one",
+          "start_position": 52839,
+          "end_position": 52842,
+          "parsed_value": 1.0,
+          "context": "nversations that he realised this, for example in\n>>>one<<< conversation he mentioned that he needed to talk "
+        },
+        {
+          "text": "Two",
+          "start_position": 54833,
+          "end_position": 54836,
+          "parsed_value": 2.0,
+          "context": "es confidentiality as an element of privilege. 39 >>>Two<<< Canadian\ncases suggest otherwise. But there is no"
+        },
+        {
+          "text": "five",
+          "start_position": 58803,
+          "end_position": 58807,
+          "parsed_value": 5.0,
+          "context": "peal against conviction.\nEvaluation of the facts: >>>five<<< propositions\n[101]\nWe have traversed the factual "
+        },
+        {
+          "text": "Five",
+          "start_position": 59218,
+          "end_position": 59222,
+          "parsed_value": 5.0,
+          "context": "w information, with the evidence available to us. >>>Five<<< of the\npropositions advanced by Mr Mount related "
+        },
+        {
+          "text": "two",
+          "start_position": 59869,
+          "end_position": 59872,
+          "parsed_value": 2.0,
+          "context": "eferred to by Mr Mount were those pursuant to the >>>two<<< search warrants and also the\nmaterial provided to"
+        },
+        {
+          "text": "one",
+          "start_position": 60680,
+          "end_position": 60683,
+          "parsed_value": 1.0,
+          "context": "ctions were an oversight was an unduly\nfavourable >>>one<<< given that he accepted that he was aware that one"
+        },
+        {
+          "text": "one",
+          "start_position": 60730,
+          "end_position": 60733,
+          "parsed_value": 1.0,
+          "context": "one given that he accepted that he was aware that >>>one<<< of the numbers listed in the application\nfor sear"
+        },
+        {
+          "text": "seven",
+          "start_position": 61410,
+          "end_position": 61415,
+          "parsed_value": 7.0,
+          "context": "ount's second proposition was:\n“For approximately >>>seven<<< months, teams of officers systematically listened"
+        },
+        {
+          "text": "two",
+          "start_position": 71345,
+          "end_position": 71348,
+          "parsed_value": 2.0,
+          "context": "aims.\nAlleged breaches of the Bill of Rights Act: >>>two<<< propositions\n[124]\nWe now turn to the two proposi"
+        },
+        {
+          "text": "two",
+          "start_position": 71387,
+          "end_position": 71390,
+          "parsed_value": 2.0,
+          "context": "ts Act: two propositions\n[124]\nWe now turn to the >>>two<<< propositions advanced on Mr Beckham's behalf as t"
+        },
+        {
+          "text": "nine",
+          "start_position": 71925,
+          "end_position": 71929,
+          "parsed_value": 9.0,
+          "context": " for the first search warrant included, among the >>>nine<<< telephone numbers\nthat were specified, Mr Gibson'"
+        },
+        {
+          "text": "one",
+          "start_position": 74951,
+          "end_position": 74954,
+          "parsed_value": 1.0,
+          "context": "t of this proposition as failing on the facts. No >>>one<<< in the prosecution team, including\nDetective Peat"
+        },
+        {
+          "text": "four",
+          "start_position": 76734,
+          "end_position": 76738,
+          "parsed_value": 4.0,
+          "context": "e rebuttable presumption approach by reference to\n>>>four<<< cases. These cases all involve breaches of solici"
+        },
+        {
+          "text": "four",
+          "start_position": 81285,
+          "end_position": 81289,
+          "parsed_value": 4.0,
+          "context": "propriate remedy.\n[141]\nThe approach taken in the >>>four<<< cases relied on by Mr Mount reflects that taken b"
+        },
+        {
+          "text": "two",
+          "start_position": 84963,
+          "end_position": 84966,
+          "parsed_value": 2.0,
+          "context": "y is the right remedy. The contrast between those >>>two<<< scenarios highlights the unreality\nof the argumen"
+        },
+        {
+          "text": "two",
+          "start_position": 86337,
+          "end_position": 86340,
+          "parsed_value": 2.0,
+          "context": "ld not have had the chance to rebut it.\nRemedies: >>>two<<< propositions\n[148]\nWe now turn to the two proposi"
+        },
+        {
+          "text": "two",
+          "start_position": 86379,
+          "end_position": 86382,
+          "parsed_value": 2.0,
+          "context": "medies: two propositions\n[148]\nWe now turn to the >>>two<<< propositions advanced on Mr Beckham's behalf as t"
+        },
+        {
+          "text": "two",
+          "start_position": 87918,
+          "end_position": 87921,
+          "parsed_value": 2.0,
+          "context": "[153]\nThe Court of Appeal rejected this claim for >>>two<<< reasons. The first was there was “no nexus betwee"
+        },
+        {
+          "text": "six",
+          "start_position": 90817,
+          "end_position": 90820,
+          "parsed_value": 6.0,
+          "context": "s case was connected to the sentencing process in >>>six<<< ways, which we\nnow assess.\n\nBeckham v R, [2015] N"
+        },
+        {
+          "text": "five",
+          "start_position": 95064,
+          "end_position": 95068,
+          "parsed_value": 5.0,
+          "context": "0 per cent and 50 per cent\nin this case. He cited >>>five<<< factors in support of that submission. We evaluat"
+        },
+        {
+          "text": "three",
+          "start_position": 96994,
+          "end_position": 96999,
+          "parsed_value": 3.0,
+          "context": "t\ntrial, and the supplementary schedule more than >>>three<<< years after the trial. He described this as revea"
+        },
+        {
+          "text": "two",
+          "start_position": 98529,
+          "end_position": 98532,
+          "parsed_value": 2.0,
+          "context": "ld man (at the time\nthe submission was made) with >>>two<<< young children and currently suffering from cance"
+        },
+        {
+          "text": "nine",
+          "start_position": 100588,
+          "end_position": 100592,
+          "parsed_value": 9.0,
+          "context": "ivaro”: Beckham (CA), above n 1, at [9].\n5\nOf the >>>nine<<< numbers referred to in the application, four iden"
+        },
+        {
+          "text": "four",
+          "start_position": 100633,
+          "end_position": 100637,
+          "parsed_value": 4.0,
+          "context": " the nine numbers referred to in the application, >>>four<<< identified the person associated with the number."
+        },
+        {
+          "text": "one",
+          "start_position": 100766,
+          "end_position": 100769,
+          "parsed_value": 1.0,
+          "context": "ation to Mr Gibson's number.\n6\nIt appears that in >>>one<<< of the calls Mr Gibson was unavailable in any cas"
+        },
+        {
+          "text": "one",
+          "start_position": 103344,
+          "end_position": 103347,
+          "parsed_value": 1.0,
+          "context": "LR 596 (CA).\n33\nAt 605.\n34\nMr Boldt accepted that >>>one<<< call, from Mr Beckham to his son, Gary, could be "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

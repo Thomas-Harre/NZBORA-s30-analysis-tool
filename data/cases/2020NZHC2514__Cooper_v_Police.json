@@ -1,0 +1,408 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Cooper v Police",
+    "year": 2020,
+    "citation": "[2020] NZHC 2514",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Clark J",
+    "counsel_prosecution": "L R van der Lem; Crown Solicitor, Wellington",
+    "counsel_defence": "S W Campbell and B A Crowley; Public Defence Service, Wellington"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of a pipe for the purpose of consuming methamphetamine; possession of a knife without reasonable excuse",
+    "offence_categories": [
+      "drugs",
+      "other"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "High Court allowed appeal, set aside convictions and entered acquittals"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Glass methamphetamine pipe and knives seized during warrantless search of vehicle",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure",
+        "quote": "the warrantless search of the vehicle Mr Cooper was driving was unlawful and unreasonable"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The right infringed is a significant right, one that is protected by NZBORA. Section 21 protects personal freedom and dignity from unreasonable and arbitrary State intrusion."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Having found the searches were both unlawful and unreasonable it followed that the evidence obtained from them was improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "the right infringed is a significant right, one that is protected by NZBORA... Section 21 protects personal freedom and dignity from unreasonable and arbitrary State intrusion... a human-rights focus tends to favour exclusion of evidence obtained in breach of the s 21 NZBORA right to be secure against unreasonable search and seizure.",
+      "note": "Court rejected Crown submission that privacy right in vehicle was low; emphasized constitutional importance of s 21 NZBORA"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "neutral",
+      "quote": "I agree with the Judge's conclusion that the conduct of the officer was not reckless or in bad faith but he nonetheless failed to have regard to the practicality of obtaining a warrant and did not apply for one.",
+      "note": "Officer unaware of ability to apply for warrant by phone; not deliberate or reckless but still a failure"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I tend to favour the respondent's submission that the pipe is 'highly probative physical evidence' when considered with the constable's evidence that he saw the pipe poking out of a bag in the appellant's possession.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "I share the Judge's view that possession of a pipe is not a particularly serious offence. It carries a maximum penalty of one year's imprisonment... the offence of possession of a pipe is low-level offending. That fact points towards exclusion.",
+      "note": "Low-level nature of offence favours exclusion"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The fact lawful investigatory techniques were available favours admission... The constable had reasonable grounds to believe he could have seized the item under another search power exercisable under the Search and Surveillance Act.",
+      "note": "Court found s 123 plain view seizure power was available; distinguished from s 84 which would not have applied"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "Neither party suggests a remedy for the breach alternative to exclusion of the evidence.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There is no suggestion there was any apprehension of physical risk or danger at any time, much less when the search was carried out.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I share the Judge's view that there was a moderate degree of urgency to the search.",
+      "note": "Constable had observed attempt to conceal pipe; glass pipe readily concealed or destroyed; three occupants would need transport home"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Officer's lack of awareness of ability to apply for warrant by phone despite years of experience",
+        "direction": "favours_exclusion",
+        "quote": "Given his years of experience it was reasonable to expect that he ought to have been aware of the important facilitative power in s 100(3) whereby an application for a search warrant may be made orally 'for example, by telephone call'. It has been said that a 'credible system of justice ought not to countenance' the sort of poor police practice that has police conducting searches under mistaken understandings of their powers."
+      },
+      {
+        "description": "Good faith error as to search power in context where alternative lawful power existed",
+        "direction": "favours_admission",
+        "quote": "On two occasions the Court of Appeal has found the balance under s 30 clearly favours admission of evidence obtained from an unlawful search where the error as to the search power was made in good faith in the context of urgency and uninvoked powers to secure the same evidence in fact existed. As in those cases there was no additional restraint on Mr Cooper compared with what would have been the case had the correct power been relied on and no other prejudice to him arose as a result of the wrong power being relied upon."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I am satisfied that in this case, as in Rihia v R, a credible system of justice does not require exclusion of the evidence in the context I have described",
+      "note": "Court distinguished Lethbridge where impropriety was more egregious"
+    },
+    "note": "Court ultimately found exclusion would not be proportionate to impropriety, relying on availability of alternative lawful powers and good faith error"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hall v R [2018] NZCA 279, [2019] 2 NZLR 325",
+        "case_name": "Hall v R",
+        "neutral_citation": "[2018] NZCA 279",
+        "court": "NZCA",
+        "year": 2018
+      },
+      {
+        "verbatim": "R v Anderson (2005) 21 CRNZ 393 (CA)",
+        "case_name": "R v Anderson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Rihia v R [2016] NZCA 200",
+        "case_name": "Rihia v R",
+        "neutral_citation": "[2016] NZCA 200",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Kueh v R [2013] NZCA 616",
+        "case_name": "Kueh v R",
+        "neutral_citation": "[2013] NZCA 616",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "McGarrett v R [2017] NZCA 204",
+        "case_name": "McGarrett v R",
+        "neutral_citation": "[2017] NZCA 204",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Lethbridge v New Zealand Police [2018] NZHC 2240",
+        "case_name": "Lethbridge v New Zealand Police",
+        "neutral_citation": "[2018] NZHC 2240",
+        "court": "NZHC",
+        "year": 2018
+      },
+      {
+        "verbatim": "Sena v New Zealand Police [2019] NZSC 55, [2019] 1 NZLR 575",
+        "case_name": "Sena v New Zealand Police",
+        "neutral_citation": "[2019] NZSC 55",
+        "court": "NZSC",
+        "year": 2019
+      },
+      {
+        "verbatim": "Court v R [2020] NZCA 76",
+        "case_name": "Court v R",
+        "neutral_citation": "[2020] NZCA 76",
+        "court": "NZCA",
+        "year": 2020
+      },
+      {
+        "verbatim": "R v Gorrie [2007] NZCA 144, [2008] 3 NZLR 620",
+        "case_name": "R v Gorrie",
+        "neutral_citation": "[2007] NZCA 144",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Rangi [1992] 1 NZLR 385 (CA)",
+        "case_name": "R v Rangi",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "Police v Wineera (1989) 4 CRNZ 449 (HC)",
+        "case_name": "Police v Wineera",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1989
+      },
+      {
+        "verbatim": "R v Hyde (1990) 7 CRNZ 366 (HC)",
+        "case_name": "R v Hyde",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1990
+      }
+    ],
+    "precedent_application": "Court applied Kueh v R and Rihia v R principles regarding good faith errors where alternative lawful powers existed. Distinguished Lethbridge on basis that impropriety there was more egregious (officer climbing through window into house). Applied Hamed v R on constitutional importance of s 21 NZBORA. Applied Sena v New Zealand Police on adequacy of reasons.",
+    "specific_reasoning": "Court found that as in Kueh and Rihia, the error as to search power was made in good faith in context of urgency and uninvoked powers to secure same evidence existed (s 123 plain view seizure). No additional restraint or prejudice arose from wrong power being relied upon. Distinguished from Lethbridge where officer climbed through window - much more egregious breach."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "methamphetamine pipe",
+        "admissible": true,
+        "reason": "Exclusion would not be proportionate to impropriety where alternative lawful power (s 123 plain view) existed, error made in good faith, moderate urgency, and no additional prejudice to defendant",
+        "quote": "I am satisfied that in this case, as in Rihia v R, a credible system of justice does not require exclusion of the evidence in the context I have described"
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes",
+    "note": "Despite admitting evidence, High Court ultimately allowed appeal and set aside convictions on separate grounds: inadequate reasons for conviction on pipe charge and failure to disprove reasonable excuse for knife charge"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved appeal on both admissibility and substantive grounds. High Court upheld admissibility ruling but allowed appeal on other grounds (inadequate reasons and failure to disprove reasonable excuse). Officer had invoked wrong search power (s 20) but alternative lawful power (s 123 plain view) was available. Officer unaware of ability to apply for warrant by phone despite years of experience.",
+    "reasoning_summary": "Court found evidence improperly obtained through unlawful warrantless search but admissible under s 30. Key factors favouring admission: alternative lawful power existed (s 123 plain view seizure), good faith error, moderate urgency, highly probative evidence. Factors favouring exclusion: low-level offence, officer should have known about phone warrant applications, s 21 NZBORA breach. Balance favoured admission as no additional prejudice arose and credible justice system did not require exclusion where alternative lawful power existed. However, convictions ultimately set aside on separate grounds unrelated to admissibility."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is an unusual case where the High Court upheld the District Court's admissibility ruling under s 30 but still allowed the appeal and set aside convictions on separate grounds (inadequate reasons for pipe conviction and failure to disprove reasonable excuse for knife). The s 30 analysis is thorough and clear. The court engaged extensively with the warrant preference rule and alternative lawful powers.",
+    "processed_date": "2026-07-30T16:47:13.906164",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:47:13.906847",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1225,
+          "end_position": 1228,
+          "parsed_value": 2.0,
+          "context": "dge Johnston convicted Mr Cooper of the following >>>two<<<\ncharges: 1\n(a)\npossession of a pipe for the purpo"
+        },
+        {
+          "text": "Two",
+          "start_position": 2551,
+          "end_position": 2554,
+          "parsed_value": 2.0,
+          "context": "per was driving on Mazengarb Road in Paraparaumu.\n>>>Two<<< of his friends, one of whom (Ms Cross) was the ow"
+        },
+        {
+          "text": "one",
+          "start_position": 2571,
+          "end_position": 2574,
+          "parsed_value": 1.0,
+          "context": "azengarb Road in Paraparaumu.\nTwo of his friends, >>>one<<< of whom (Ms Cross) was the owner of the car, were"
+        },
+        {
+          "text": "two",
+          "start_position": 3148,
+          "end_position": 3151,
+          "parsed_value": 2.0,
+          "context": " to his vehicle and requested backup. At 11.45 pm >>>two<<< police units arrived. Constable Whitaker\nreturned"
+        },
+        {
+          "text": "one",
+          "start_position": 12938,
+          "end_position": 12941,
+          "parsed_value": 1.0,
+          "context": "Thus, the right infringed is a significant right, >>>one<<< that is protected by NZBORA. In Hamed v R Elias\nC"
+        },
+        {
+          "text": "one",
+          "start_position": 16432,
+          "end_position": 16435,
+          "parsed_value": 1.0,
+          "context": "lity of obtaining a warrant and did not apply for >>>one<<<.\n\nCooper v Police, [2020] NZHC 2514 (2020)\n2020 W"
+        },
+        {
+          "text": "one",
+          "start_position": 17234,
+          "end_position": 17237,
+          "parsed_value": 1.0,
+          "context": " serious offence. It carries a\nmaximum penalty of >>>one<<< year's imprisonment. I do not consider the positi"
+        },
+        {
+          "text": "three",
+          "start_position": 18618,
+          "end_position": 18623,
+          "parsed_value": 3.0,
+          "context": "served an attempt to conceal the pipe. There were >>>three<<< occupants in the car and\nhis evidence was that a "
+        },
+        {
+          "text": "six",
+          "start_position": 18777,
+          "end_position": 18780,
+          "parsed_value": 6.0,
+          "context": "e was aware a vehicle\ncould be detained for up to >>>six<<< hours he did not regard this as practicable. At t"
+        },
+        {
+          "text": "three",
+          "start_position": 18896,
+          "end_position": 18901,
+          "parsed_value": 3.0,
+          "context": "t transport\nwould have to be organised to get the >>>three<<< occupants to their homes. I share the Judge's vie"
+        },
+        {
+          "text": "Two",
+          "start_position": 19039,
+          "end_position": 19042,
+          "parsed_value": 2.0,
+          "context": "urgency to the search.\nThe balancing process\n[36]\n>>>Two<<< factors tend to favour exclusion. The first is th"
+        },
+        {
+          "text": "two",
+          "start_position": 21684,
+          "end_position": 21687,
+          "parsed_value": 2.0,
+          "context": "ass pipe might be destroyed or concealed.\n[41]\nOn >>>two<<< occasions the Court of Appeal has found the balan"
+        },
+        {
+          "text": "two",
+          "start_position": 22549,
+          "end_position": 22552,
+          "parsed_value": 2.0,
+          "context": "se, there is an important\ndistinction between the >>>two<<< cases. The warrantless search at issue in Lethbri"
+        },
+        {
+          "text": "one",
+          "start_position": 23804,
+          "end_position": 23807,
+          "parsed_value": 1.0,
+          "context": "ing points:\n(a)\nIt was accepted that the pipe was >>>one<<< used for smoking methamphetamine.\n(b)\nHaving foun"
+        },
+        {
+          "text": "three",
+          "start_position": 26697,
+          "end_position": 26702,
+          "parsed_value": 3.0,
+          "context": "hat was necessary in this case because there were >>>three<<< individuals in the car. Mr Cooper did not own\nthe"
+        },
+        {
+          "text": "nine",
+          "start_position": 29136,
+          "end_position": 29140,
+          "parsed_value": 9.0,
+          "context": "re, Mr Cooper will have\nserved almost half of the >>>nine<<< months supervision to which he was sentenced.\nCha"
+        },
+        {
+          "text": "one",
+          "start_position": 33417,
+          "end_position": 33420,
+          "parsed_value": 1.0,
+          "context": " Drugs Act 1975, s 13(1)(a)(iii), maximum penalty >>>one<<< year's imprisonment or $500 fine.\n3\nSummary Offen"
+        },
+        {
+          "text": "three",
+          "start_position": 33507,
+          "end_position": 33512,
+          "parsed_value": 3.0,
+          "context": "Summary Offences Act 1981, s 13A, maximum penalty >>>three<<< months' imprisonment or $2,000 fine.\n4\nDistrict C"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

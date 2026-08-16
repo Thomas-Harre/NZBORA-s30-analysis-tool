@@ -1,0 +1,460 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Ginty",
+    "year": 2025,
+    "citation": "[2025] NZHC 1743",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "La Hood J",
+    "counsel_prosecution": "A M Williams with M J C Childs",
+    "counsel_defence": "P V Paino for Defendant Ginty; K E Tuialii for Defendant Warwick-Dalley; S N B Wimsett KC for Defendant Vaisevuraki"
+  },
+  "charges_context": {
+    "nature_of_charges": "Importation, distribution, sale and supply of controlled drugs into and around New Zealand",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility applications under s 101 Criminal Procedure Act 2011"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Text and audio messages from Threema application; voice identification evidence; data extracted from cellphones; photographs of vehicle display screen showing Google map route",
+    "evidence_categories": [
+      "digital_electronic",
+      "identification"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "While the evidence is not crucial to the Crown case, it shows an important connection between Mr Vaisevuraki and Mr Ginty near to the time of termination of the operation."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The court considered whether there was a breach of s 21 NZBORA in relation to the vehicle movement and display screen photographs, but ultimately found no impropriety or only minor technical impropriety"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "Accordingly, I find that the evidence was not improperly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30(3) analysis for the cellphone evidence"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "technical",
+      "direction": "favours_admission",
+      "quote": "The impropriety would be at the very lowest end of the scale. As already noted, Detective Sergeant Mounsey could have exercised the power to move the vehicle for safekeeping under s 122(2) but did not turn his mind to that provision (rendering any unlawfulness minor and technical).",
+      "note": "This relates to the hypothetical s 30 analysis for the vehicle display screen evidence"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the alleged offending relates to one of the most serious drug dealing operations in the Wellington region (hence the decision it should be tried in the High Court rather than the District Court)",
+      "note": "Mentioned in both hypothetical s 30 analyses"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": "sentence reduction",
+      "quote": "sentence reduction is likely to be an available alternative remedy should Mr Vaisevuraki be convicted (if warranted)",
+      "note": "Mentioned in both hypothetical s 30 analyses"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Police acted in good faith belief that extractions were authorized",
+        "direction": "favours_admission",
+        "quote": "the police acted in the good faith belief the extractions were authorised"
+      },
+      {
+        "description": "Electronic data is generally reliable",
+        "direction": "favours_admission",
+        "quote": "electronic data is generally reliable"
+      },
+      {
+        "description": "Police had lawful warrant and data would not have been added after warrant expiry",
+        "direction": "favours_admission",
+        "quote": "the police had a lawful warrant and any data obtained would not have been added to the phone after the warrant expiry date"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "very lowest end of the scale",
+      "quote": "The impropriety would be at the very lowest end of the scale."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The court conducted hypothetical s 30 balancing exercises for both the cellphone evidence and vehicle display screen evidence, finding in both cases that admission would be favoured even if impropriety had been found"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Singh v R [2017] NZCA 136 at [90]—[91]",
+        "case_name": "Singh v R",
+        "neutral_citation": "[2017] NZCA 136",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73, [2018] 2 NZLR 1",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Thomson-Wiari [2009] NZCA 562",
+        "case_name": "R v Thomson-Wiari",
+        "neutral_citation": "[2009] NZCA 562",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Edmonds [2009] NZCA 303",
+        "case_name": "R v Edmonds",
+        "neutral_citation": "[2009] NZCA 303",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Lundy v R [2014] NZCA 576",
+        "case_name": "Lundy v R",
+        "neutral_citation": "[2014] NZCA 576",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Mahomed v R [2010] NZCA 419",
+        "case_name": "Mahomed v R",
+        "neutral_citation": "[2010] NZCA 419",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "Murray v R [2021] NZCA 221",
+        "case_name": "Murray v R",
+        "neutral_citation": "[2021] NZCA 221",
+        "court": "NZCA",
+        "year": 2021
+      },
+      {
+        "verbatim": "R v Soon [2024] NZHC 2626",
+        "case_name": "R v Soon",
+        "neutral_citation": "[2024] NZHC 2626",
+        "court": "NZHC",
+        "year": 2024
+      },
+      {
+        "verbatim": "R v Paora [2016] NZHC 1672",
+        "case_name": "R v Paora",
+        "neutral_citation": "[2016] NZHC 1672",
+        "court": "NZHC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Keil v Police [2017] NZCA 430",
+        "case_name": "Keil v Police",
+        "neutral_citation": "[2017] NZCA 430",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Iraia v R [2021] NZCA 698",
+        "case_name": "Iraia v R",
+        "neutral_citation": "[2021] NZCA 698",
+        "court": "NZCA",
+        "year": 2021
+      },
+      {
+        "verbatim": "Bate v New Zealand Police [2023] NZHC 1863",
+        "case_name": "Bate v New Zealand Police",
+        "neutral_citation": "[2023] NZHC 1863",
+        "court": "NZHC",
+        "year": 2023
+      },
+      {
+        "verbatim": "Attorney-General's Reference (No 2 of 2002) [2003] 1 Cr App R 21, [2022] EWCA 2373",
+        "case_name": "Attorney-General's Reference (No 2 of 2002)",
+        "neutral_citation": "[2022] EWCA 2373",
+        "court": "other_jurisdiction",
+        "year": 2003
+      },
+      {
+        "verbatim": "Kuru v R [2024] NZSC 184, [2024] 1 NZLR 985",
+        "case_name": "Kuru v R",
+        "neutral_citation": "[2024] NZSC 184",
+        "court": "NZSC",
+        "year": 2024
+      },
+      {
+        "verbatim": "Ministry of Business, Innovation and Employment v Centreport Ltd [2014] NZHC 2751",
+        "case_name": "Ministry of Business, Innovation and Employment v Centreport Ltd",
+        "neutral_citation": "[2014] NZHC 2751",
+        "court": "NZHC",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Gilchrist [2013] NZHC 643",
+        "case_name": "R v Gilchrist",
+        "neutral_citation": "[2013] NZHC 643",
+        "court": "NZHC",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Graham HC Wellington CRI-2010-085-2538, 8 July 2011",
+        "case_name": "R v Graham",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Aranui [2025] NZHC 1045",
+        "case_name": "R v Aranui",
+        "neutral_citation": "[2025] NZHC 1045",
+        "court": "NZHC",
+        "year": 2025
+      },
+      {
+        "verbatim": "R v R [2018] NZCA 341",
+        "case_name": "R v R",
+        "neutral_citation": "[2018] NZCA 341",
+        "court": "NZCA",
+        "year": 2018
+      },
+      {
+        "verbatim": "Beckham v R [2015] NZSC 98, [2016] 1 NZLR 505",
+        "case_name": "Beckham v R",
+        "neutral_citation": "[2015] NZSC 98",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Devich v R [2014] NZCA 386, (2014) 27 CRNZ 154",
+        "case_name": "Devich v R",
+        "neutral_citation": "[2014] NZCA 386",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Swain v R [2015] NZCA 216",
+        "case_name": "Swain v R",
+        "neutral_citation": "[2015] NZCA 216",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Attorney-General v Morrison [2025] NZCA 240",
+        "case_name": "Attorney-General v Morrison",
+        "neutral_citation": "[2025] NZCA 240",
+        "court": "NZCA",
+        "year": 2025
+      }
+    ],
+    "precedent_application": "The court applied R v R [2018] NZCA 341 as binding authority on the issue of whether data extracted from cellphones after warrant expiry was improperly obtained. The court also applied Hohipa v R on voice identification evidence, and Devich v R on the scope of s 117 Search and Surveillance Act powers to secure premises/vehicles.",
+    "specific_reasoning": "The court followed R v R in holding that police were entitled to re-examine seized devices after warrant execution provided the devices remained in a 'frozen' or isolated state preserving data as it existed at the time of seizure. The court distinguished Kuru v R as relating to gang expert evidence rather than voice identification expertise acquired through repeated exposure. The court applied Hohipa's framework for assessing reliability of voice identification evidence and the three categories of such evidence."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Voice identification evidence from Detective Duncan",
+        "admissible": true,
+        "reason": "Court satisfied that circumstances of identification produced sufficiently reliable identification to be safely considered by jury under s 46 Evidence Act, despite risk of confirmation bias from Detective Duncan's role as officer in charge",
+        "quote": "Having regard to the above factors, and despite the real risk of confirmation bias given Detective Duncan's role, I am satisfied, on the balance of probabilities, that the circumstances in which the identification was made have produced a sufficiently reliable identification for it to be safely considered by a jury."
+      },
+      {
+        "evidence_category": "Data extracted from cellphones after warrant expiry",
+        "admissible": true,
+        "reason": "Evidence not improperly obtained because phones remained in isolated state and no new data was added after warrant expiry, applying R v R",
+        "quote": "Accordingly, I find that the evidence was not improperly obtained."
+      },
+      {
+        "evidence_category": "Photographs of vehicle display screen",
+        "admissible": true,
+        "reason": "Moving vehicle was authorized under s 117 or s 122(2) Search and Surveillance Act; touching screen to display destination was securing existing evidence not a search; even if improper, s 30 balancing would favour admission",
+        "quote": "I therefore rule admissible the evidence of the photographs taken of the vehicle's display screen showing the map and its destination."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved complex issues about the scope of search warrant powers for digital devices, the distinction between securing evidence and searching, and the admissibility of voice identification evidence from investigating officers. The court conducted hypothetical s 30 balancing exercises even where it found no impropriety. Two co-defendants (Ginty and Warwick-Dalley) pleaded guilty during the pre-trial process.",
+    "reasoning_summary": "The court admitted all challenged evidence. For voice identification, the court found Detective Duncan had acquired sufficient expertise through repeated exposure despite being the officer in charge, and the identification was sufficiently reliable under s 46. For cellphone data, the court applied R v R to hold that re-examination of devices in their preserved state after warrant expiry was lawful. For the vehicle display screen, the court found moving the vehicle was authorized and touching the screen was securing rather than searching; even if improper, the impropriety would be minor and technical and s 30 balancing would favour admission given the seriousness of the offending and availability of alternative remedies."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The court conducted hypothetical s 30 balancing exercises for evidence it found was not improperly obtained. I have recorded the factors engaged in those hypothetical analyses. The court's finding of no impropriety for the cellphone evidence was clear and based on binding Court of Appeal authority. For the vehicle display screen evidence, the court found either no impropriety or only minor technical impropriety, but conducted a full hypothetical s 30 analysis in any event.",
+    "processed_date": "2026-07-30T20:35:33.000886",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.72,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Numerical discrepancies detected - manual review recommended",
+      "Numerical discrepancy in additional_context.unique_factors: 'Two' may not match original text"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:35:33.001739",
+    "numerical_validation": {
+      "numerical_discrepancies": [
+        {
+          "field_path": "additional_context.unique_factors",
+          "field_text": "Two",
+          "field_value": 2.0,
+          "original_text": "three",
+          "original_value": 3.0,
+          "ratio": 0.6666666666666666,
+          "severity": "moderate",
+          "context": "Appeal divided voice identification evidence into >>>three<<< categories: 2\n“(a)\nLay recognition: evidence of a"
+        }
+      ],
+      "extracted_numbers": [
+        {
+          "text": "thirty",
+          "start_position": 6693,
+          "end_position": 6699,
+          "parsed_value": 30.0,
+          "context": "speaking with him in prison\non 6 October 2023 for >>>thirty<<< five minutes.\nLegal principles\n[14]\nSection 4 of "
+        },
+        {
+          "text": "five",
+          "start_position": 6700,
+          "end_position": 6704,
+          "parsed_value": 5.0,
+          "context": "g with him in prison\non 6 October 2023 for thirty >>>five<<< minutes.\nLegal principles\n[14]\nSection 4 of the E"
+        },
+        {
+          "text": "three",
+          "start_position": 7219,
+          "end_position": 7224,
+          "parsed_value": 3.0,
+          "context": "Appeal divided voice identification evidence into >>>three<<< categories: 2\n“(a)\nLay recognition: evidence of a"
+        },
+        {
+          "text": "four",
+          "start_position": 15116,
+          "end_position": 15120,
+          "parsed_value": 4.0,
+          "context": "erception operations, and the relevant call being >>>four<<< minutes long. Brewer\nJ accepted it would have bee"
+        },
+        {
+          "text": "seven",
+          "start_position": 17495,
+          "end_position": 17500,
+          "parsed_value": 7.0,
+          "context": "es of prison phone calls,\nrepeatedly reviewed his >>>seven<<<- minute police video interview, and conducted a 3"
+        },
+        {
+          "text": "three",
+          "start_position": 18218,
+          "end_position": 18223,
+          "parsed_value": 3.0,
+          "context": "Mr Vaisevuraki as the speakers; and approximately >>>three<<<\nhours of audio or video clips from the phone seiz"
+        },
+        {
+          "text": "one",
+          "start_position": 19857,
+          "end_position": 19860,
+          "parsed_value": 1.0,
+          "context": "\na voice from those he identified as belonging to >>>one<<< of the defendants.\n(d)\nDetective Duncan was able "
+        },
+        {
+          "text": "one",
+          "start_position": 22857,
+          "end_position": 22860,
+          "parsed_value": 1.0,
+          "context": " Mr Vaisevuraki. It authorised search to occur on >>>one<<< occasion within 14 days. It is the\nvehicle search"
+        },
+        {
+          "text": "one",
+          "start_position": 35724,
+          "end_position": 35727,
+          "parsed_value": 1.0,
+          "context": "ng existing information from a phone on more than >>>one<<< occasion\nis such an invasion of privacy, given th"
+        },
+        {
+          "text": "one",
+          "start_position": 37607,
+          "end_position": 37610,
+          "parsed_value": 1.0,
+          "context": "erally reliable; the alleged offending relates to >>>one<<< of the most serious drug dealing operations\nin th"
+        },
+        {
+          "text": "one",
+          "start_position": 43355,
+          "end_position": 43358,
+          "parsed_value": 1.0,
+          "context": "o be searched, checking the\nenvirons to ensure no >>>one<<< was hiding there and inspecting the contents of a"
+        },
+        {
+          "text": "one",
+          "start_position": 52972,
+          "end_position": 52975,
+          "parsed_value": 1.0,
+          "context": " As noted above, the alleged offending relates to >>>one<<< of\nthe most serious drug dealing operations in th"
+        }
+      ],
+      "confidence_flags": [
+        "Numerical discrepancies detected - manual review recommended"
+      ],
+      "requires_review": true
+    }
+  }
+}

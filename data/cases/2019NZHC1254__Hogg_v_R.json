@@ -1,0 +1,274 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Hogg v R",
+    "year": 2019,
+    "citation": "[2019] NZHC 1254",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Wylie J",
+    "counsel_prosecution": "D G Johnstone for Respondent; Crown Solicitor at Auckland",
+    "counsel_defence": "C Dunne and M Phillipps for Applicant; Public Defence Service, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Indecently communicating with a young person under the age of 16 years, contrary to s 124A of the Crimes Act 1961",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court conviction following Judge-alone trial. Two grounds: (1) evidence wrongly admitted; (2) Judge wrong to find communications indecent. Both grounds dismissed."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Facebook Messenger communications between appellant and complainant",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure",
+        "quote": "The starting point is s 21 of the New Zealand Bill of Rights Act 1990. It provides as follows: 'Unreasonable search and seizure Everyone has the right to be secure against unreasonable search or seizure, whether of the person, property, or correspondence or otherwise.'"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The High Court found no breach of s 21. The search was lawful and reasonable. The warrant specifically contemplated search of electronic devices and searching Facebook Messenger application was within scope of warrant authorised."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "In my judgment, the police's actions in undertaking a preliminary search of the messages on the Facebook Messenger application, to see whether or not photos were attached to them, did not exceed the scope of the warrant, and the police's conduct in searching Mr Hogg's electronic devices was reasonable... The evidence of the communications was not improperly obtained, and Judge Tremewen correctly held that it was properly admissible.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "I accept that Mr Hogg had a significant privacy interest in the personal information on his electronic devices",
+      "note": "This was discussed in the alternative s 30 analysis (in case the court was wrong about impropriety). The court acknowledged significant privacy interest but found any breach minor given warrant authorised search of devices."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "Any impropriety was not as a result of bad faith. It is clear from Detective Constable Libby believed that he had authority to search Mr Hogg's electronic devices pursuant to the warrant.",
+      "note": "This was discussed in the alternative s 30 analysis. The court found no bad faith and that the officer believed he had authority."
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "It turned out that the evidence obtained was of no assistance in regard to the offence for which the warrant was sought. It is however cogent evidence of the indecent communication charge. Indeed, it was central to the Crown case in that regard.",
+      "note": "Discussed in alternative s 30 analysis. Evidence was cogent and central to Crown case."
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Magnitude of any impropriety",
+        "direction": "favours_admission",
+        "quote": "Any impropriety was minor in the circumstances of this case."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "minor",
+      "quote": "I accept that Mr Hogg had a significant privacy interest in the personal information on his electronic devices, but the police had authority to search those devices under the search warrant. Any impropriety was not as a result of bad faith... Any impropriety was minor in the circumstances of this case."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The s 30 analysis was conducted in the alternative (in case the court was wrong about impropriety). The court would have admitted the evidence even if improperly obtained. The District Court Judge also commented she would have admitted under s 30 if needed."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Z v Dental Complaints Assessment Committee [2008] NZSC 55, [2009] 1 NZLR 1",
+        "case_name": "Z v Dental Complaints Assessment Committee",
+        "neutral_citation": "[2008] NZSC 55",
+        "court": "NZSC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Leitch [1998] 1 NZLR 420, (1997) 15 CRNZ 321 (CA)",
+        "case_name": "R v Leitch",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1998
+      },
+      {
+        "verbatim": "R v White [1998] 1 NZLR 264 (CA)",
+        "case_name": "R v White",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1998
+      },
+      {
+        "verbatim": "Dotcom v Attorney General [2014] NZSC 199, [2015] 1 NZLR 745",
+        "case_name": "Dotcom v Attorney General",
+        "neutral_citation": "[2014] NZSC 199",
+        "court": "NZSC",
+        "year": 2014
+      },
+      {
+        "verbatim": "S(CA 712/15) v R [2016] NZCA 448",
+        "case_name": "S v R",
+        "neutral_citation": "[2016] NZCA 448",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Dunn [1973] 2 NZLR 481 (CA)",
+        "case_name": "R v Dunn",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1973
+      },
+      {
+        "verbatim": "Milne v Police (1990) 6 CRNZ 636 (HC)",
+        "case_name": "Milne v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1990
+      },
+      {
+        "verbatim": "Rowe v R [2018] NZSC 55",
+        "case_name": "Rowe v R",
+        "neutral_citation": "[2018] NZSC 55",
+        "court": "NZSC",
+        "year": 2018
+      },
+      {
+        "verbatim": "O'Sullivan v R [2018] NZSC 103",
+        "case_name": "O'Sullivan v R",
+        "neutral_citation": "[2018] NZSC 103",
+        "court": "NZSC",
+        "year": 2018
+      }
+    ],
+    "precedent_application": "The court applied R v Williams on the issue of whether a collateral purpose renders a search unlawful. The court held that existence of a collateral purpose, even a dominant one, does not render search unlawful where search is otherwise lawful and reasonable and scope covers only what is necessary for lawful purpose. The court applied Dotcom regarding privacy interests in electronic devices. The court applied S v R regarding scope of search of electronic devices under warrant. On the substantive indecency issue, the court considered Rowe v R regarding whether indecency must be determined by reference to externalities alone, but distinguished it as concerning s 126 not s 124A.",
+    "specific_reasoning": "The court found the search warrant was properly issued under s 6 Search and Surveillance Act 2012 as there were reasonable grounds to suspect an offence (indecent act on bus) and reasonable grounds to believe search would find evidential material (photographs on electronic devices). The court held that searching Facebook Messenger application was within scope of warrant because images can be shared via such applications and s 110(h) authorises use of reasonable measures to access computer systems and data storage devices. The court rejected argument that police had improper collateral purpose, applying R v Williams. On the substantive indecency issue, the court held that the District Court Judge correctly found the communications intrinsically indecent based on their plain meaning, and did not rely on surrounding circumstances to make otherwise innocent communications indecent."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Facebook Messenger communications",
+        "admissible": true,
+        "reason": "Evidence not improperly obtained. Search was lawful and reasonable. Warrant authorised search of electronic devices and searching Facebook Messenger was within scope of warrant.",
+        "quote": "The evidence of the communications was not improperly obtained, and Judge Tremewen correctly held that it was properly admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved evidence discovered during execution of search warrant for unrelated offence (indecent act on bus). The Facebook Messenger communications related to different offence (indecent communication with young person). The warrant authorised seizure of 'anything else found in the course of carrying out the search... if you have reasonable grounds to believe that you could have seized the item or items under any search warrant that you could have obtained or any other search power that you could have exercised.' The court found no impropriety in discovering and seizing evidence of different offence during lawful search. The case also involved substantive appeal regarding whether communications were indecent, requiring court to consider impact of Rowe v R on meaning of 'indecent' in s 124A.",
+    "reasoning_summary": "The High Court dismissed both grounds of appeal. On admissibility, the court held the search was lawful and reasonable. The warrant properly authorised search of electronic devices for photographs relating to bus incident. Searching Facebook Messenger application was within scope because images can be shared via such applications. There was no improper collateral purpose and police acted in good faith. Even if evidence had been improperly obtained, court would have admitted it under s 30 as any impropriety was minor, not in bad faith, and evidence was cogent and central to Crown case, while privacy breach was minor given warrant authorised device search. On substantive indecency issue, court held District Court Judge correctly found communications intrinsically indecent based on their plain meaning, without relying on surrounding circumstances to transform otherwise innocent communications."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The s 30 analysis was conducted in the alternative (paragraphs 40-41) because the court found evidence was not improperly obtained. The District Court Judge also made brief alternative s 30 comments (paragraph 21 of District Court decision). I have recorded the factors engaged in the High Court's alternative analysis. The court's primary finding was that evidence was properly obtained, so s30_2a_impropriety_finding.improperly_obtained is 'no'.",
+    "processed_date": "2026-07-30T16:17:01.998275",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.79,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:17:01.999538",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1351,
+          "end_position": 1354,
+          "parsed_value": 2.0,
+          "context": " Reuters.\n2\n[2]\nMr Hogg appeals his conviction on >>>two<<< grounds. First, he argues that evidence of the co"
+        },
+        {
+          "text": "two",
+          "start_position": 4408,
+          "end_position": 4411,
+          "parsed_value": 2.0,
+          "context": "rtunity to identify him. This process resulted in\n>>>two<<< officers with knowledge of Mr Hogg identifying hi"
+        },
+        {
+          "text": "two",
+          "start_position": 6817,
+          "end_position": 6820,
+          "parsed_value": 2.0,
+          "context": "ourse of executing the warrant, the police seized >>>two<<< electronic tablets and a cellphone from\nMr Hogg. "
+        },
+        {
+          "text": "one",
+          "start_position": 24165,
+          "end_position": 24168,
+          "parsed_value": 1.0,
+          "context": " located in the Facebook Messenger application on\n>>>one<<< of the electronic devices. While the warrant did "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

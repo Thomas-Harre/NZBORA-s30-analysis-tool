@@ -1,0 +1,19 @@
+# Never
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Source judgments are not redistributed - see README
+*.pdf
+corpus/
+data/corpus_final/
+
+# OS
+.DS_Store
+Thumbs.db

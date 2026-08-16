@@ -1,0 +1,332 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Financial Markets Authority v Lacy",
+    "year": 2015,
+    "citation": "[2015] NZHC 1114",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Whata J",
+    "counsel_prosecution": "B H Dickey for Informant; Meredith Connell, Auckland",
+    "counsel_defence": "D P H Jones QC, A M Callinan, A Murray and S S R Mears for Defendants; Simpson Grierson, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Two charges of alleged misstatements in PAC's prospectus and investment statement dated 14 September 2007, in alleged breach of s 58(1) of the Securities Act 1978",
+    "offence_categories": [
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial application concerning admissibility of evidence referring to or relying on ASIC examination transcripts"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Expert witness evidence (Wylie and Hussey) referring to or relying on transcripts of defendant Anderson's compulsory examinations by Australian Securities and Investments Commission (ASIC)",
+    "evidence_categories": [
+      "documentary",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "no"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 32 Evidence Act 2006 and s 60 Evidence Act 2006",
+        "description": "Right to silence and privilege against self-incrimination",
+        "quote": "In short, a statement obtained under compulsion derogates from a defendant's right to silence affirmed by s 32 and the privilege against self incrimination affirmed by s 60 of the Evidence Act."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The case concerns fundamental fair trial rights, specifically the privilege against self-incrimination protected by s 32 and s 60 of the Evidence Act 2006, and ss 25 and 27 of the Bill of Rights Act 1990 affirming minimum standards of criminal procedure and the right to natural justice"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "I agree however that the direct incorporation of the transcripts into draft briefs of evidence breached the condition that they were not to be used in criminal proceedings... Accordingly, I am satisfied that the transcripts were used in an unauthorised way.",
+    "extraction_confidence": 0.9
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The right sought to be preserved by s 68 of ASIC is the privilege against self incrimination. This is a significant right. But with the exclusion of any reference to the transcripts this right will be preserved.",
+      "note": "Court found the right significant but noted it would be preserved by excluding references to transcripts"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "Given my findings at [55] — [75], the transcripts were not obtained or released to external advisers in bad faith or with reckless disregard to Mr Anderson's rights. Furthermore, I consider that Mr Hussey was not aware of the restrictions on the use of the transcripts and Mr Wylie did not fully appreciate the significance of the conditions of release. The nature of the impropriety was therefore at the low to moderate end of the spectrum.",
+      "note": "Court found no bad faith, illegality or unfairness in acquisition; impropriety arose only in use in criminal proceedings"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The balance of their expert evidence is cross referenced to independent sources, including a clear documentary trail. I also have no reason to doubt the evidence given by Messrs Hussey and Wylie that the transcripts were largely unhelpful in preparing their evidence (though I note Mr Wylie accepted that they would have influenced his analysis).",
+      "note": "Court found the balance of expert evidence was obtained from independent sources and not materially tainted"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offences for which Mr Anderson has been charged are serious, with a maximum sentence of five years.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Other techniques could and were in fact used to obtain relevant information. A curious feature of this case, however, is that SEC/FMA and its advisers were authorised to access the information. The impropriety arises on the use in the criminal proceedings. With the exclusion of references to the transcript, the effect of this impropriety is substantially diminished insofar as concerns the balance of the evidence.",
+      "note": "Court noted other techniques were used and available, but also noted the unique feature that access to the information was authorised"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There are no alternative remedies to exclusion of the evidence. But it is unlikely that exclusion of the Hussey and Wylie evidence achieves a different result overall in any event. The counterfactual would simply involve different experts reviewing the same documentary material without reference to the transcripts. Given the available paper trail documented in both drafts, it is likely that the FMA would produce the same or similar evidence in any event.",
+      "remedy_identified": null,
+      "note": "Court found no alternative remedies but noted exclusion would not achieve a different result"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Statutory authorisation of FMA to perform prosecutorial function and use information for investigation and prosecution",
+        "direction": "favours_admission",
+        "quote": "In this context, the quarantining of the information gleaned from the transcripts would cut across the scheme of the Securities Act and now the FMA Act in terms of the prosecutorial function performed by the FMA. In short, the legislation contemplates that the investigatory and full prosecutorial function will be performed by the FMA."
+      },
+      {
+        "description": "Fundamental alteration of prosecution's position vis-à-vis the accused (Lee v R principle)",
+        "direction": "favours_exclusion",
+        "quote": "Like Lee v R, the prosecution in this case has had the benefit of the transcripts and effectively knows the defendant's case (assuming that Mr Anderson's hold to his statements made in the transcripts). I accept that this has fundamentally altered the position of the prosecution vis-à-vis Mr Anderson.",
+        "note": "Court acknowledged this principle but distinguished Lee v R on the basis of statutory context"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Low to moderate weight given impropriety was inadvertent and not in bad faith",
+      "quote": "The nature of the impropriety was therefore at the low to moderate end of the spectrum."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted s 30(2) balancing exercise and concluded exclusion of all expert evidence would be disproportionate; only references to transcripts should be excluded"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Lee v R [2014] HCA 20, (2014) 308 ALR 252",
+        "case_name": "Lee v R",
+        "neutral_citation": "[2014] HCA 20",
+        "court": "other_jurisdiction",
+        "year": 2014
+      },
+      {
+        "verbatim": "Beckham v R [2012] NZCA 603, [2013] 1 NZLR 613",
+        "case_name": "Beckham v R",
+        "neutral_citation": "[2012] NZCA 603",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Black v Taylor [1993] 3 NZLR 403 (CA)",
+        "case_name": "Black v Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Steigrad [2011] NZCA 304, [2011] NZCCLR 24",
+        "case_name": "R v Steigrad",
+        "neutral_citation": "[2011] NZCA 304",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "Johns v Australian Securities Commission [1992 — 1993] 178 CLR (HC)",
+        "case_name": "Johns v Australian Securities Commission",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Catena (No 3) [2013] WASCA 97",
+        "case_name": "R v Catena (No 3)",
+        "neutral_citation": "[2013] WASCA 97",
+        "court": "other_jurisdiction",
+        "year": 2013
+      },
+      {
+        "verbatim": "Fullerton Decision (Restricted publication) [2014] NSWSC 1392",
+        "case_name": "Fullerton Decision",
+        "neutral_citation": "[2014] NSWSC 1392",
+        "court": "other_jurisdiction",
+        "year": 2014
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Antonievic [2013] NZCA 483, 3 NZLR 806",
+        "case_name": "R v Antonievic",
+        "neutral_citation": "[2013] NZCA 483",
+        "court": "NZCA",
+        "year": 2013
+      }
+    ],
+    "precedent_application": "Court distinguished Lee v R on the basis that unlike the NSW Crime Commission and DPP which were separate entities, the FMA is statutorily authorised to perform both investigatory and prosecutorial functions. Court also applied Black v Taylor regarding inherent jurisdiction to control proceedings and ensure fairness. Court cited Beckham v R for the proposition that the proportionate remedy is to exclude evidence that expressly refers to or relies on improperly obtained material.",
+    "specific_reasoning": "The Court found that while Lee v R established that wrongful possession of compelled statements fundamentally alters the prosecution's position, the statutory context in New Zealand differs. The FMA Act contemplates that the FMA will perform both investigatory and prosecutorial functions, unlike the separate entities in Lee. The Court also found that ASIC's September advice distinguished between using 'information' for criminal proceedings (prohibited) and using 'documents' in proceedings (permitted for preparation but not as evidence). This meant the external advisers were in lawful possession of the transcripts for investigative purposes."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "ASIC transcripts themselves",
+        "admissible": false,
+        "reason": "Breach of ASIC conditions and privilege against self-incrimination",
+        "quote": "The evidence produced at trial must not include or refer to the ASIC transcripts."
+      },
+      {
+        "evidence_category": "Expert evidence of Wylie and Hussey (excluding references to transcripts)",
+        "admissible": true,
+        "reason": "Evidence obtained from independent sources and not materially tainted; exclusion would be disproportionate",
+        "quote": "I do not accept that the balance of the evidence to be given by Messrs Wylie and Hussey was improperly obtained or materially tainted as a consequence of the use of the transcripts in the draft evidence. The balance of their expert evidence is cross referenced to independent sources, including a clear documentary trail."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved complex issues of international cooperation in securities regulation, the use of compelled examination transcripts obtained under Australian law, and the intersection of investigatory and prosecutorial functions within a regulatory authority. The case also raised novel questions about the scope of s 30 of the Evidence Act in relation to foreign enactments and the Court's inherent jurisdiction to remedy prosecutorial misconduct.",
+    "reasoning_summary": "The Court found that while the direct incorporation of ASIC transcripts into draft evidence breached the conditions of release, the breach was inadvertent rather than in bad faith. The Court distinguished Lee v R on the basis that the FMA's statutory mandate contemplates use of investigatory material for prosecutorial purposes, unlike the separate entities in that case. The Court concluded that the proportionate remedy was to exclude only the references to the transcripts, not the entirety of the expert evidence, as the balance was obtained from independent sources. The Court also declined to disqualify prosecution counsel who had read the transcripts, finding this would cut across the statutory scheme empowering the FMA to perform both investigatory and prosecutorial functions."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_2b_balance.effective_credible_justice",
+      "outcome.proceeded_to_trial"
+    ],
+    "reviewer_notes": "This is a complex regulatory case with extensive discussion of Australian law and international cooperation. The Court's s 30 analysis is somewhat implicit - the Court states it is 'unnecessary' to move to s 30(2) evaluation but then proceeds to make observations 'in case I am wrong'. The proportionality determination is therefore somewhat indirect. The case also involves significant discussion of inherent jurisdiction separate from the Evidence Act framework. The Court's finding on impropriety is nuanced - finding the use (but not acquisition) of transcripts breached conditions, but was inadvertent rather than in bad faith.",
+    "processed_date": "2026-07-30T14:12:05.706582",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.88,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:12:05.707659",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 4110,
+          "end_position": 4113,
+          "parsed_value": 2.0,
+          "context": "]\nThe Financial Markets Authority (FMA) has filed >>>two<<< charges of alleged misstatements against the\ndire"
+        },
+        {
+          "text": "three",
+          "start_position": 12884,
+          "end_position": 12889,
+          "parsed_value": 3.0,
+          "context": "e in Business\nRegulation Act 1992 (MABRA) governs >>>three<<< distinct categories of material: ‘information’;\n‘"
+        },
+        {
+          "text": "eight",
+          "start_position": 16566,
+          "end_position": 16571,
+          "parsed_value": 8.0,
+          "context": "f which were e-mails and journals etc, while\nonly >>>eight<<< per cent comprise the transcripts. He was candid "
+        },
+        {
+          "text": "two",
+          "start_position": 42006,
+          "end_position": 42009,
+          "parsed_value": 2.0,
+          "context": "ase is an offence,\ncarrying a maximum sentence of >>>two<<< years. 18\n\nFinancial Markets Authority v Lacy, [2"
+        },
+        {
+          "text": "five",
+          "start_position": 53243,
+          "end_position": 53247,
+          "parsed_value": 5.0,
+          "context": "n charged are serious, with a maximum\nsentence of >>>five<<< years.\n(d)\nOther techniques could and were in fac"
+        },
+        {
+          "text": "two",
+          "start_position": 57877,
+          "end_position": 57880,
+          "parsed_value": 2.0,
+          "context": "in Lee the NSW Crimes Commission and the DPP were >>>two<<<\nseparate entities, performing different functions"
+        },
+        {
+          "text": "one",
+          "start_position": 62229,
+          "end_position": 62232,
+          "parsed_value": 1.0,
+          "context": "ht I followed what he said and that was the\nfirst >>>one<<<, the ones that adds to 105 million and then he ca"
+        },
+        {
+          "text": "105 million",
+          "start_position": 62256,
+          "end_position": 62267,
+          "parsed_value": 105000000.0,
+          "context": "and that was the\nfirst one, the ones that adds to >>>105 million<<< and then he came back in\nand said no you need the"
+        },
+        {
+          "text": "one",
+          "start_position": 63821,
+          "end_position": 63824,
+          "parsed_value": 1.0,
+          "context": "efer exhibit OP1035.0514-515\ng)\n‘I had a meeting, >>>one<<< meeting with and Craig White and Korda. I\nbelieve"
+        },
+        {
+          "text": "one",
+          "start_position": 64764,
+          "end_position": 64767,
+          "parsed_value": 1.0,
+          "context": "kdated. In other words, creating a\ntransaction on >>>one<<< date but dating and acting as if it occurred at a"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

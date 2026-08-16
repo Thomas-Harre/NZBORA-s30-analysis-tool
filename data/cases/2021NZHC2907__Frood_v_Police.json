@@ -1,0 +1,289 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Frood v Police",
+    "year": 2021,
+    "citation": "[2021] NZHC 2907",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Dunningham J",
+    "counsel_prosecution": "J H Whitcombe",
+    "counsel_defence": "A J Bailey (Raymond Donnelly & Co., Christchurch)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess breath alcohol",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court conviction following judge-alone trial before Judge Crosbie"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Evidential breath test reading of 600 micrograms of alcohol per litre of breath",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Alleged breach of Land Transport (Road Users) Rule 2004, r 6.7 (parking on flush median)",
+        "quote": null
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The checkpoint setup did not breach Ms Frood's rights."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I consider the Judge did not err in finding the exemption under r 1.8 applies and that a breach of r 6.7 was necessary for the police officers to execute their duties in a safe manner.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": "favours_admission",
+      "quote": "The checkpoint setup did not breach Ms Frood's rights.",
+      "note": "Court found no rights were breached"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "technical",
+      "direction": "favours_admission",
+      "quote": "In my view, the impropriety was minor. ... Further, there is no evidence of bad faith by Constable Wallace, nor on the part of the supervisor in charge of setting up the checkpoint.",
+      "note": "Court characterized impropriety as minor and found no bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I see no error in Judge Crosbie's assessment of the gravity of Ms Frood's offending as moderate. Driving while intoxicated poses a significant risk to public safety and failing to stop at the checkpoint was an aggravating factor.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In respect of whether other techniques were available, it may be the police could have parked the vehicles on the side of the road, thus not breaching r 6.7. However, I agree with Judge Crosbie's comment that that would increase the risk to the officers, particularly given the time of night at which the checkpoint was operating.",
+      "note": "Alternative techniques would have increased risk to officers"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "it may be the police could have parked the vehicles on the side of the road, thus not breaching r 6.7. However, I agree with Judge Crosbie's comment that that would increase the risk to the officers, particularly given the time of night at which the checkpoint was operating.",
+      "note": "Parking arrangement was necessary for officer safety"
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "minor",
+      "quote": "In my view, the impropriety was minor."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted s 30 analysis in the alternative, having found evidence was not improperly obtained"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Sena v Police [2019] NZSC 55, [2019] 1 NZLR 575",
+        "case_name": "Sena v Police",
+        "neutral_citation": "[2019] NZSC 55",
+        "court": "NZSC",
+        "year": 2019
+      },
+      {
+        "verbatim": "Whittaker v Police HC Wellington CRI-2006-485-29, 26 May 2006",
+        "case_name": "Whittaker v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "Miller v Police [2012] NZHC 817",
+        "case_name": "Miller v Police",
+        "neutral_citation": "[2012] NZHC 817",
+        "court": "NZHC",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "S v Police [2018] NZHC 1582, [2019] 2 NZLR 392",
+        "case_name": "S v Police",
+        "neutral_citation": "[2018] NZHC 1582",
+        "court": "NZHC",
+        "year": 2018
+      },
+      {
+        "verbatim": "Commissioner of Stamp Duties v International Packers Ltd and Delsintco Ltd [1954] NZLR 25 (CA)",
+        "case_name": "Commissioner of Stamp Duties v International Packers Ltd",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1954
+      },
+      {
+        "verbatim": "In re Wreck Recovery and Salvage Co Ltd (1980) 15 ChD 353",
+        "case_name": "In re Wreck Recovery and Salvage Co Ltd",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1980
+      },
+      {
+        "verbatim": "Environmental Defence Society Inc v Mangonui County Council [1989] 3 NZLR 257 (CA)",
+        "case_name": "Environmental Defence Society Inc v Mangonui County Council",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1989
+      }
+    ],
+    "precedent_application": "Court applied R v Williams 'but for' test for causal connection, finding the link between the allegedly illegal checkpoint setup and the breath test evidence was too remote. Distinguished S v Police where impropriety directly tainted the evidence-gathering process. Applied Whittaker v Police and Miller v Police on similar parking breach issues.",
+    "specific_reasoning": "Court found the causal connection too remote because the parking arrangement was not material to Ms Frood's failure to stop or her subsequent stopping when followed. Unlike Miller v Police where the illegal parking enabled the observation, here the parking arrangement did not cause or enable the detection of the offending. Unlike S v Police where the impropriety tainted the entire process, here Constable Wallace's actions in following, stopping and testing were entirely proper."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Evidential breath test reading",
+        "admissible": true,
+        "reason": "Evidence not improperly obtained as exemption in r 1.8 applied to parking on flush median; alternatively, insufficient causal connection between any impropriety and evidence obtained; alternatively, exclusion would not be proportionate to any impropriety",
+        "quote": "I do not consider the exclusion of the evidence to be proportionate to the impropriety. Accordingly, I consider the Judge was correct to conclude the evidence should be admitted under s 30, if he had been required to make that decision."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved interpretation of 'necessary' in r 1.8(3)(b) exemption for enforcement officers. Court applied civil authorities on meaning of 'necessary' (falling between expedient/desirable and essential) in context of road safety rules. Court emphasized that both the Rules and checkpoints serve road safety purposes. Case also involved analysis of causal connection between alleged impropriety in checkpoint setup and subsequent evidence gathering.",
+    "reasoning_summary": "High Court dismissed appeal, finding: (1) exemption in r 1.8 applied because parking on flush median was reasonably necessary for officer safety in conducting checkpoint; (2) alternatively, causal link between any parking impropriety and breath test evidence was too remote; (3) alternatively, even if improperly obtained, exclusion would not be proportionate given minor impropriety, no rights breach, no bad faith, moderate seriousness of offending, and officer safety considerations."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court conducted s 30 analysis in the alternative despite finding evidence was not improperly obtained. All s 30(3) factors coded reflect the alternative analysis at paragraphs 43-48. The primary holding was that no impropriety occurred because the exemption applied.",
+    "processed_date": "2026-07-30T17:13:52.933130",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.82,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:13:52.933494",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "Two",
+          "start_position": 1429,
+          "end_position": 1432,
+          "parsed_value": 2.0,
+          "context": "urch in order to\ncheck motorists' alcohol levels. >>>Two<<< marked police cars were parked facing each other "
+        },
+        {
+          "text": "five",
+          "start_position": 2351,
+          "end_position": 2355,
+          "parsed_value": 5.0,
+          "context": "s Frood\ncomplied.\n[4]\nMs Frood admitted to having >>>five<<< beers that evening and said she was on her way ho"
+        },
+        {
+          "text": "three",
+          "start_position": 4742,
+          "end_position": 4747,
+          "parsed_value": 3.0,
+          "context": "ourt decision\n[10]\nJudge Crosbie found there were >>>three<<< issues to be determined. First, did Constable Wal"
+        },
+        {
+          "text": "Two",
+          "start_position": 12097,
+          "end_position": 12100,
+          "parsed_value": 2.0,
+          "context": "on the grounds they were in breach of r 6.7.\n[26]\n>>>Two<<< marked police vehicles were parked on the flush m"
+        },
+        {
+          "text": "one",
+          "start_position": 14690,
+          "end_position": 14693,
+          "parsed_value": 1.0,
+          "context": "ord falling between expedient or desirable on the >>>one<<< hand and essential on the\nother.” 19 In similar v"
+        },
+        {
+          "text": "one",
+          "start_position": 14791,
+          "end_position": 14794,
+          "parsed_value": 1.0,
+          "context": " vein, Somers J said: 20\n“The word ‘necessary’ is >>>one<<< of somewhat protean dimensions. It may import som"
+        },
+        {
+          "text": "two",
+          "start_position": 14966,
+          "end_position": 14969,
+          "parsed_value": 2.0,
+          "context": "ble or it may mean requisite or\nneedful. The last >>>two<<< themselves embrace varying degrees of necessity.”"
+        },
+        {
+          "text": "two",
+          "start_position": 15676,
+          "end_position": 15679,
+          "parsed_value": 2.0,
+          "context": "he road, on the hatched median strip, between\nthe >>>two<<< parked police patrol vehicles and from there he w"
+        },
+        {
+          "text": "two",
+          "start_position": 19104,
+          "end_position": 19107,
+          "parsed_value": 2.0,
+          "context": "therefore there was no causative link between the >>>two<<< … Causation is\nultimately a question of judgment."
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

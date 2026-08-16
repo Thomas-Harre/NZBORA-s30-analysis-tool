@@ -1,0 +1,408 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Gray",
+    "year": 2007,
+    "citation": "HC Auckland CRI-2006-044-1207, 8 March 2007",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Baragwanath J",
+    "counsel_prosecution": "K A Lummis for Crown; Crown Solicitor, Auckland",
+    "counsel_defence": "K P Brosnahan for Accused Gray"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of class A controlled drug methamphetamine for the purpose of supply",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial application by Crown to admit evidence; defence challenged admissibility"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Contents of small leather pouch containing two snaplock bags of methamphetamine found during search of accused's body",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - search of person",
+        "quote": "I nevertheless find it difficult to hold to be reasonable a search which, in infringing s 18, albeit by a narrow margin, infringes the 1688 Bill of Rights with which the judiciary, like the Executive, must conform."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The search narrowly infringed s 18 of the Misuse of Drugs Act 1975 and therefore infringed the Bill of Rights 1688 and s 21 NZBORA, though the court found it difficult to characterize as unreasonable given the circumstances"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I assess the evidence of reasonable grounds as very strong in terms of suspicion but marginally short of justifying actual belief... I nevertheless find it difficult to hold to be reasonable a search which, in infringing s 18, albeit by a narrow margin, infringes the 1688 Bill of Rights",
+    "extraction_confidence": 0.9
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "Telling against admission are the privacy right of the accused and Parliament's stipulation in s 18 of the limits of its use.",
+      "note": "Court acknowledged privacy right but did not elaborate extensively on degree of intrusion"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "there is no suggestion that the officers acted in other than good faith",
+      "note": "Court found officers acted in good faith; breach was marginal and technical rather than deliberate"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the pernicious nature of the conduct which, in hindsight, there is powerful evidence he was committing",
+      "note": "Court characterized drug dealing as pernicious conduct"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Proximity of grounds for suspicion to reasonable grounds for belief",
+        "direction": "favours_admission",
+        "quote": "the grounds for suspicion closely approach those required for reasonable grounds for belief"
+      },
+      {
+        "description": "Accused's conduct matched intelligence briefing predictions",
+        "direction": "favours_admission",
+        "quote": "the fact that the accused had done precisely what the analyst, on the basis of information from diverse sources, had that morning warned the officers was to be expected, including use of the car and concealing the drug methamphetamine in his stomach rolls"
+      },
+      {
+        "description": "Multiple factors supporting suspicion",
+        "direction": "favours_admission",
+        "quote": "the factors listed in [24]"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Narrow margin of breach; technical rather than substantive",
+      "quote": "I assess the evidence of reasonable grounds as very strong in terms of suspicion but marginally short of justifying actual belief... in infringing s 18, albeit by a narrow margin"
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court applied Shaheed balancing test and concluded combination of factors required admission despite unlawfulness"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Koroheke CA193/00 7 September 2000",
+        "case_name": "R v Koroheke",
+        "neutral_citation": "CA193/00",
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "R v Merrett CA280/05 3 March 2006",
+        "case_name": "R v Merrett",
+        "neutral_citation": "CA280/05",
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "Collins v Police HC AK CRI-2006-404-000152 8 November 2006 Cooper J",
+        "case_name": "Collins v Police",
+        "neutral_citation": "HC AK CRI-2006-404-000152",
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "Thomas v R [1972] NZLR 34 (CA)",
+        "case_name": "Thomas v R",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1972
+      },
+      {
+        "verbatim": "R v Maihi (2002) 19 CRNZ 453 (CA)",
+        "case_name": "R v Maihi",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Davies HCAK CRI-2004-004-000158 12 October 2004",
+        "case_name": "R v Davies",
+        "neutral_citation": "HCAK CRI-2004-004-000158",
+        "court": "NZHC",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Jefferies [1994] 1 NZLR 290",
+        "case_name": "R v Jefferies",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "Jones v Attorney General [2004] 1 NZLR 433 (PC)",
+        "case_name": "Jones v Attorney General",
+        "neutral_citation": null,
+        "court": "UKPC",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Davies CA409/04 10 March 2005",
+        "case_name": "R v Davies",
+        "neutral_citation": "CA409/04",
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "Kuruma v The King [1955] AC 197",
+        "case_name": "Kuruma v The King",
+        "neutral_citation": null,
+        "court": "UKPC",
+        "year": 1955
+      },
+      {
+        "verbatim": "R v DeBot (1986) 30 CCC(3d) 207",
+        "case_name": "R v DeBot",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1986
+      }
+    ],
+    "precedent_application": "Court applied Shaheed balancing test to determine whether to admit evidence despite unlawful search. Distinguished Koroheke, Merrett and Collins on their facts. Applied principle from Laugalis regarding necessity of warrantless search where vehicle could be driven away. Referenced Maihi on distinction between unlawful and unreasonable searches. Noted tension between appellate authorities permitting admission of unlawfully obtained evidence and Bill of Rights 1688.",
+    "specific_reasoning": "Court preferred to approach decision via Shaheed discretion rather than determining reasonableness. Applied nuanced balancing approach consistent with both Shaheed and s 30 Evidence Act 2006 (though not yet in force). Distinguished cases where information was stale or unreliable. Found combination of factors - good faith, proximity to reasonable grounds, accused's conduct matching predictions, pernicious nature of offending - required admission under Shaheed balance despite narrow breach of s 18."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Contents of pouch containing methamphetamine",
+        "admissible": true,
+        "reason": "Although search was unlawful (marginally short of reasonable grounds for belief required by s 18 MDA), Shaheed balancing test favoured admission given good faith of officers, proximity to required standard, accused's conduct matching intelligence, and pernicious nature of drug dealing",
+        "quote": "I have concluded that the combination of these factors requires the Shaheed judgment to be exercised in favour of admission of the evidence."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved application of pre-Evidence Act 2006 law (Shaheed discretion) but court noted consistency with s 30 approach. Court expressed concern about tension between appellate authorities permitting admission of unlawfully obtained evidence and Bill of Rights 1688 prohibition on dispensing with laws. Judge noted this tension could only be resolved at appellate level. Case involved intelligence briefing on morning of search predicting accused's specific method of concealing drugs, which was then observed.",
+    "reasoning_summary": "Court found search unlawful as grounds fell marginally short of reasonable belief required by s 18 MDA, constituting narrow breach of Bill of Rights 1688 and s 21 NZBORA. However, applying Shaheed balancing discretion, court admitted evidence based on: officers' good faith; grounds for suspicion closely approaching required standard; accused's conduct precisely matching intelligence predictions; and pernicious nature of drug dealing. Court acknowledged privacy concerns and statutory limits but found combination of factors favoured admission."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_2b_balance.effective_credible_justice",
+      "outcome.proceeded_to_trial"
+    ],
+    "reviewer_notes": "This is a pre-Evidence Act 2006 case applying Shaheed discretion, but court explicitly noted consistency with s 30 approach. Court found search unlawful but admitted evidence via balancing test. The 'effective and credible justice' limb of s 30(2)(b) was not expressly invoked, though court did reference need for nuanced approach and cited s 30 as expressing Parliament's policy. Court expressed concern about tension between appellate authorities and Bill of Rights 1688 but felt bound to apply Shaheed.",
+    "processed_date": "2026-07-30T10:35:31.308243",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.74,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Auckland CRI-2006-044-1207, 8 March 2007'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:35:31.308624",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 374,
+          "end_position": 379,
+          "parsed_value": 3.0,
+          "context": "result of search of G's body; police had arrested\n>>>three<<< people who said that they had purchased methamphe"
+        },
+        {
+          "text": "two",
+          "start_position": 935,
+          "end_position": 938,
+          "parsed_value": 2.0,
+          "context": "75 (MDA) and found small leather pouch\ncontaining >>>two<<< snaplock bags of methamphetamine; G's co-accused "
+        },
+        {
+          "text": "three",
+          "start_position": 3194,
+          "end_position": 3199,
+          "parsed_value": 3.0,
+          "context": "ion from Constable Laurenson that he had\narrested >>>three<<< persons, each of whom was found in possession of "
+        },
+        {
+          "text": "one",
+          "start_position": 6099,
+          "end_position": 6102,
+          "parsed_value": 1.0,
+          "context": "\nthe vehicle he stated “We are going to buy a new >>>one<<< this afternoon.” The officer described the accuse"
+        },
+        {
+          "text": "one",
+          "start_position": 6485,
+          "end_position": 6488,
+          "parsed_value": 1.0,
+          "context": "d Ms Penton were speaking very fast, talking over >>>one<<< another, both very excited and agitated and\ngivin"
+        },
+        {
+          "text": "One",
+          "start_position": 8440,
+          "end_position": 8443,
+          "parsed_value": 1.0,
+          "context": " searched. He started his car and tried to leave. >>>One<<< of the officers reached\ninto the driver's window "
+        },
+        {
+          "text": "two",
+          "start_position": 8740,
+          "end_position": 8743,
+          "parsed_value": 2.0,
+          "context": " where the accused's waist had been. It contained >>>two<<< small snap-lock plastic bags\ncontaining methamphe"
+        },
+        {
+          "text": "one",
+          "start_position": 12187,
+          "end_position": 12190,
+          "parsed_value": 1.0,
+          "context": "le would be in the area for a\nshort time and that >>>one<<< of the occupants of the vehicle had about 80 caps"
+        },
+        {
+          "text": "five",
+          "start_position": 15171,
+          "end_position": 15175,
+          "parsed_value": 5.0,
+          "context": "n of R v Shaheed.\n[18]\nIn R v Merrett there was a >>>five<<< day delay between the delivery to the home of the"
+        },
+        {
+          "text": "three",
+          "start_position": 16949,
+          "end_position": 16954,
+          "parsed_value": 3.0,
+          "context": "events of October 2005 pointed to the accounts of >>>three<<< persons, each in possession of\nmethamphetamine in"
+        },
+        {
+          "text": "one",
+          "start_position": 17932,
+          "end_position": 17935,
+          "parsed_value": 1.0,
+          "context": "escribed by the officer. The spot is an agreeable >>>one<<< and private to which\nrecourse might well be had f"
+        },
+        {
+          "text": "four",
+          "start_position": 18142,
+          "end_position": 18146,
+          "parsed_value": 4.0,
+          "context": " of whom there\nwas evidence of a transaction only >>>four<<< days old deriving from two independent sources wh"
+        },
+        {
+          "text": "two",
+          "start_position": 18170,
+          "end_position": 18173,
+          "parsed_value": 2.0,
+          "context": "of a transaction only four days old deriving from >>>two<<< independent sources which had\nresulted in the ana"
+        },
+        {
+          "text": "two",
+          "start_position": 18907,
+          "end_position": 18910,
+          "parsed_value": 2.0,
+          "context": " in P;\n•\nthere was evidence of a transaction from >>>two<<< sources confirming dealing as recently as\n17 Febr"
+        },
+        {
+          "text": "four",
+          "start_position": 23004,
+          "end_position": 23008,
+          "parsed_value": 4.0,
+          "context": "ds to believe that the respondent had dealt drugs >>>four<<< months\nearlier. There had been a report, albeit f"
+        },
+        {
+          "text": "four",
+          "start_position": 23171,
+          "end_position": 23175,
+          "parsed_value": 4.0,
+          "context": "short distance away from the respondent's vehicle >>>four<<< days before. It was supported by an apparently\nun"
+        },
+        {
+          "text": "four",
+          "start_position": 23299,
+          "end_position": 23303,
+          "parsed_value": 4.0,
+          "context": "ce in terms of the account of the informant, also >>>four<<< days earlier. The prospect\nof the respondent's us"
+        },
+        {
+          "text": "one",
+          "start_position": 23786,
+          "end_position": 23789,
+          "parsed_value": 1.0,
+          "context": "een the appellate authorities and the 1688 Act is >>>one<<< which can only\nbe resolved at appellate level.\n(3"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

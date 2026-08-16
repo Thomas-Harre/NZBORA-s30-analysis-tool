@@ -1,0 +1,392 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Strangman v Police",
+    "year": 2014,
+    "citation": "[2014] NZHC 526",
+    "court": "NZHC",
+    "court_location": "Invercargill",
+    "judge_name": "Mander J",
+    "counsel_prosecution": "M-J Thomas (Preston Russell, Invercargill)",
+    "counsel_defence": "H Cuthill (Cruickshank Pryde, Invercargill)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Dangerous driving",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against conviction following defended hearing in District Court"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Two statements made by appellant to Police: (1) at roadside when stopped, and (2) during telephone conversation on 2 April 2013",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay before being questioned",
+        "quote": "Ms Cuthill for the appellant argues that both statements made by the appellant should not have been admitted as both, it is alleged, were affected by the failure to caution and advise of rights."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Judge found NZBORA was not triggered at roadside: 'In my view, the type of detention involved in the present case is similar to that in Andresen, and that the type of enquiry made by the officer was in accordance with s 114 of the Land Transport Act in furtherance of the sergeant's duties imposed upon her as an enforcement officer under the Act.'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "In my view, the officer at the roadside was under no legal obligation to either provide advice under NZBORA or to caution the appellant pursuant to the Chief Justice's Practice Note.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_exclusion",
+      "quote": "The appellant submits that the right to be cautioned is fundamental. The respondent submits that while that is acknowledged, the questioning was undertaken in good faith and that in relation to each of the set of questioning the answers obtained were exculpatory.",
+      "note": "Court acknowledged importance of right but found intrusion minor: 'If there was a requirement to advise the appellant pursuant to NZBORA, the breach was minor in nature.'"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "There is no basis to allege that the impropriety was deliberate, reckless or in bad faith.",
+      "note": "Court found officer acting reasonably in preliminary enquiry stage"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The appellant submits that the first statement did not amount to either an admission nor a denial that the appellant was the driver and that therefore it was not of particularly high probative value to the prosecution. This is recognised by the respondent, but the significance of the appellant's answers at the roadside comes into relief when it is compared with the stance that he took when speaking with the sergeant on 2 April on the phone. A comparison of the appellant's responses on the two separate occasions is relevant to an assessment of the credibility of the appellant's account which he adopted at trial. Beyond that and in comparison to the evidence of the eyewitnesses that no second person was observed in the vehicle by any of them, the probative value of the appellant's statements at the roadside is limited.",
+      "note": "Court found limited probative value but relevant for credibility assessment"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "A charge of dangerous driving carries a maximum penalty of three months imprisonment. In terms of the spectrum of criminal offences the charge is not a serious one. Dangerous driving however invariably involves a risk of safety to the public and this case was no exception.",
+      "note": "Court balanced low seriousness in penalty terms against public safety concerns"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "This consideration has little application in the present case. The roadside contact with the appellant in my view represented a responsible response by the attending officer to the information she had received. There was little other option but to seek to speak with the driver, particularly having regard to the public safety aspect of the situation. The Police were in receipt of information that a vehicle was currently being driven in a dangerous manner. It behoved the Police to locate the vehicle, stop it and speak to the driver.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": "Omitting statements but taking note of circumstances",
+      "quote": "The appellant submits that as an alternative to exclusion, the District Court could have omitted one or both of the statements but taken note of the circumstances in which those statements were made. That is a fair observation, however the second statement was entirely consistent with the stance taken by the appellant at trial. In regard to the first statement, Judge Macdonald was cognisant of the fact that it did not contain any explicit admission that he was the driver.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "This is not applicable.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The appellant submits there was no evidence adduced on this point. As I have already remarked however, it is apparent that the Police were obliged to follow up on the report from the member of the public of a motor vehicle being driven dangerously. It was therefore incumbent upon the police sergeant to pull the vehicle over and make enquiries of the driver. That necessarily would include advising the driver of the reasons for the Police's interest in his vehicle and the subsequent enquiry of the appellant regarding the information that had been received by Police Communications up until that point. In my view therefore there was a degree of urgency. I accept it is moot as to whether that consideration impacted on the attending sergeant's ability to provide a caution at the roadside.",
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Minor breach",
+      "quote": "If there was a requirement to advise the appellant pursuant to NZBORA, the breach was minor in nature."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "If the matter had turned on a determination of the balancing exercise required by s 30(2)(b), I would conclude that the exclusion of evidence of the appellant's responses to Sergeant Pirovano's limited enquiry of him at the roadside, would not have been a proportionate response in the circumstances."
+    },
+    "note": "Court conducted balancing exercise hypothetically, having found no impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Andresen v Police HC Auckland CRI-2006-404-31, 23 November 2006",
+        "case_name": "Andresen v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "Temese v Police [1992] 9 CRNZ 425 (CA)",
+        "case_name": "Temese v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1992
+      },
+      {
+        "verbatim": "Police v Smith and Herewini [1994] 2 NZLR 306 (CA)",
+        "case_name": "Police v Smith and Herewini",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Rogers [1979] 1 NZLR 307 (CA)",
+        "case_name": "R v Rogers",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1979
+      },
+      {
+        "verbatim": "R v Goodwin [1993] 2 NZLR 153 (CA)",
+        "case_name": "R v Goodwin",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      }
+    ],
+    "precedent_application": "Court applied Andresen v Police and Temese v Police to determine that roadside questioning during traffic stop pursuant to s 114 Land Transport Act did not constitute detention for NZBORA purposes. Applied R v Goodwin and R v Rogers regarding when obligation to caution arises.",
+    "specific_reasoning": "Court distinguished between temporary restraint during traffic stop and detention triggering NZBORA rights. Held that 'transitory and proper questioning' at roadside for enforcement purposes under Land Transport Act does not amount to detention. Officer had no sufficient evidence for prima facie case at roadside stage, so caution not required under Chief Justice's Practice Note."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Roadside statement to Sergeant Pirovano",
+        "admissible": true,
+        "reason": "No impropriety found - officer not under obligation to caution during preliminary enquiry at roadside; alternatively, if improper, exclusion would not be proportionate",
+        "quote": "I am not satisfied that the District Court Judge erred in admitting that statement."
+      },
+      {
+        "evidence_category": "Telephone statement on 2 April 2013",
+        "admissible": true,
+        "reason": "Objection not pursued at trial; statement consistent with defence case at trial",
+        "quote": "The difficulty for the appellant on the appeal is that the objection to this second statement was not pursued before Judge Macdonald. That is unsurprising in the circumstances. What the appellant said to Sergeant Pirovano on the telephone was consistent with the defence to be presented at the defended hearing."
+      },
+      {
+        "evidence_category": "Police Communications event chronology log",
+        "admissible": true,
+        "reason": "Uncontroversial content; no prejudice to defence; trial counsel decision not to oppose was reasonable",
+        "quote": "It is difficult, as became apparent before Judge Macdonald, to see how any prejudice arises from the document given the uncontroversial nature of its contents."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved application of s 114 Land Transport Act 1998 powers and whether roadside traffic stop constitutes detention for NZBORA purposes. Court conducted detailed analysis of when obligation to caution arises, distinguishing between preliminary enquiries and questioning of suspect with sufficient evidence for prima facie case. Identification was key issue - appellant claimed another person was driving but no witnesses saw second occupant.",
+    "reasoning_summary": "High Court dismissed appeal, finding no NZBORA breach at roadside as officer conducting preliminary enquiries under Land Transport Act, not detention triggering s 23 rights. Even if improper, exclusion would not be proportionate given minor nature of breach, good faith of officer, limited probative value of statements, and public safety concerns requiring roadside enquiry. District Court Judge entitled to assess credibility and rely on comparison between roadside denial and later account of second driver."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court's primary finding was that no impropriety occurred, but conducted hypothetical s 30 balancing exercise. All s 30(3) factors were discussed in context of this hypothetical analysis. The court was clear that NZBORA was not engaged at roadside, making this primarily a case about when detention occurs rather than a standard s 30 exclusion analysis.",
+    "processed_date": "2026-07-30T13:53:34.619759",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 1.0,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:53:34.620634",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 699,
+          "end_position": 702,
+          "parsed_value": 1.0,
+          "context": "esses as\ndriver although witnesses described only >>>one<<< person in vehicle; grounds of appeal that miscarr"
+        },
+        {
+          "text": "two",
+          "start_position": 834,
+          "end_position": 837,
+          "parsed_value": 2.0,
+          "context": " (a) District Court (‘DC’) admitted into evidence >>>two<<< statements made by S to Police on basis\nthat stat"
+        },
+        {
+          "text": "one",
+          "start_position": 1698,
+          "end_position": 1701,
+          "parsed_value": 1.0,
+          "context": "dibility of S; credibility of S in any event only >>>one<<< factor; difficult to see\nhow any prejudice arose "
+        },
+        {
+          "text": "One",
+          "start_position": 3167,
+          "end_position": 3170,
+          "parsed_value": 1.0,
+          "context": "here there\nwas insufficient visibility ahead.\n[3]\n>>>One<<< witness was so concerned with how the vehicle was"
+        },
+        {
+          "text": "three",
+          "start_position": 3298,
+          "end_position": 3303,
+          "parsed_value": 3.0,
+          "context": "d the Police from\nher vehicle. On the evidence of >>>three<<< independent eyewitnesses it was apparent that the"
+        },
+        {
+          "text": "one",
+          "start_position": 3895,
+          "end_position": 3898,
+          "parsed_value": 1.0,
+          "context": "ose witnesses did\ndescribe only being able to see >>>one<<< person in the vehicle, the driver. Despite cross-"
+        },
+        {
+          "text": "one",
+          "start_position": 4163,
+          "end_position": 4166,
+          "parsed_value": 1.0,
+          "context": " they gave, their observation of there being only >>>one<<<\nperson in the vehicle remained intact.\nThe eviden"
+        },
+        {
+          "text": "one",
+          "start_position": 8348,
+          "end_position": 8351,
+          "parsed_value": 1.0,
+          "context": "riving, he had not been feeling well and that was >>>one<<< of the reasons\nwhy he let this person drive. They"
+        },
+        {
+          "text": "three",
+          "start_position": 9809,
+          "end_position": 9814,
+          "parsed_value": 3.0,
+          "context": "e grounds of appeal\n[11]\nThe appeal is brought on >>>three<<< grounds. Firstly, Ms Cuthill on behalf of the app"
+        },
+        {
+          "text": "two",
+          "start_position": 9982,
+          "end_position": 9985,
+          "parsed_value": 2.0,
+          "context": "of the District Court admitting into evidence the >>>two<<< statements\nthe appellant made to Sergeant Pirovan"
+        },
+        {
+          "text": "one",
+          "start_position": 12434,
+          "end_position": 12437,
+          "parsed_value": 1.0,
+          "context": " evidence of the eyewitnesses that there was only >>>one<<<\nperson in the vehicle. Ultimately, Judge Macdonal"
+        },
+        {
+          "text": "one",
+          "start_position": 20628,
+          "end_position": 20631,
+          "parsed_value": 1.0,
+          "context": "on, which amounted to a matter of minutes, is not >>>one<<< that triggers the right\nunder s 23 to be advised "
+        },
+        {
+          "text": "two",
+          "start_position": 24270,
+          "end_position": 24273,
+          "parsed_value": 2.0,
+          "context": "newspaper item which was published on 21 January, >>>two<<< days after the appellant had been stopped. By\ntha"
+        },
+        {
+          "text": "two",
+          "start_position": 28654,
+          "end_position": 28657,
+          "parsed_value": 2.0,
+          "context": " A comparison of the appellant's responses on the >>>two<<< separate\noccasions is relevant to an assessment o"
+        },
+        {
+          "text": "three",
+          "start_position": 29124,
+          "end_position": 29129,
+          "parsed_value": 3.0,
+          "context": "of dangerous driving carries a maximum penalty of >>>three<<< months imprisonment. In terms of\nthe spectrum of "
+        },
+        {
+          "text": "one",
+          "start_position": 29225,
+          "end_position": 29228,
+          "parsed_value": 1.0,
+          "context": " of criminal offences the charge is not a serious >>>one<<<. Dangerous driving however invariably\ninvolves a "
+        },
+        {
+          "text": "one",
+          "start_position": 30342,
+          "end_position": 30345,
+          "parsed_value": 1.0,
+          "context": " exclusion, the District Court could have omitted >>>one<<< or\nboth of the statements but taken note of the c"
+        },
+        {
+          "text": "two",
+          "start_position": 33120,
+          "end_position": 33123,
+          "parsed_value": 2.0,
+          "context": "arison of what was said by the appellant on those\n>>>two<<< occasions is in my view secondary in terms of pro"
+        },
+        {
+          "text": "one",
+          "start_position": 33319,
+          "end_position": 33322,
+          "parsed_value": 1.0,
+          "context": "econd occupant of the vehicle was observed by any\n>>>one<<< of them.\n[45]\nAs became apparent upon the hearing"
+        },
+        {
+          "text": "one",
+          "start_position": 36620,
+          "end_position": 36623,
+          "parsed_value": 1.0,
+          "context": "\nIn any case, as the Crown submits, this was only >>>one<<< factor which weighed with the Judge. There was\nsu"
+        },
+        {
+          "text": "Three",
+          "start_position": 36772,
+          "end_position": 36777,
+          "parsed_value": 3.0,
+          "context": "that the appellant was the driver of the vehicle. >>>Three<<<\nindependent witnesses had only described one pers"
+        },
+        {
+          "text": "one",
+          "start_position": 36819,
+          "end_position": 36822,
+          "parsed_value": 1.0,
+          "context": "e. Three\nindependent witnesses had only described >>>one<<< person in the vehicle, and while attempts were ma"
+        },
+        {
+          "text": "one",
+          "start_position": 37091,
+          "end_position": 37094,
+          "parsed_value": 1.0,
+          "context": "hat regard, Judge Macdonald noted the\nevidence of >>>one<<< witness who had a downward view through the passe"
+        },
+        {
+          "text": "one",
+          "start_position": 37207,
+          "end_position": 37210,
+          "parsed_value": 1.0,
+          "context": "ront window of the\nappellant's vehicle and saw no >>>one<<< in the front passenger seat. In the absence of an"
+        },
+        {
+          "text": "two",
+          "start_position": 37277,
+          "end_position": 37280,
+          "parsed_value": 2.0,
+          "context": "senger seat. In the absence of any witness seeing >>>two<<<\npeople in the vehicle, the claim by the appellant"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

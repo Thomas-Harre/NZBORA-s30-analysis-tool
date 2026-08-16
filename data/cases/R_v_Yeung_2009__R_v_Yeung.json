@@ -1,0 +1,498 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Yeung",
+    "year": 2009,
+    "citation": "HC Auckland CRI-2006-092-10945, 22 May 2009",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Winkelmann J",
+    "counsel_prosecution": "Mr Wharepouri; Crown Solicitor, Auckland",
+    "counsel_defence": "Mr Hart and Mr Haskett; B Hart, Barrister, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Importing methamphetamine and possessing methamphetamine for supply",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence (methamphetamine, packaging, drug utensils, electronic scales), documentary evidence (travel documents, itineraries), electronic evidence (laptop, cell phones), statements, fingerprints, UV dye evidence",
+    "evidence_categories": [
+      "drugs_physical",
+      "documentary",
+      "digital_electronic",
+      "statement_confession",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - unlawful delivery of drugs, unlawful entry onto property, searches of properties and vehicle",
+        "quote": "Section 21 of the New Zealand Bill of Rights act provides: 'Everyone has the right to be secure against unreasonable search or seizure, whether of the person, property, or correspondence or otherwise.'"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The improprieties involved unlawful acts by Customs and Police officers, including unlawful delivery and entry onto property, though not all breaches affected Mr Yeung's rights directly"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The delivery of the drugs did not fall within the terms of s 12 of the Amendment Act and therefore the s 12 immunity did not apply... There was no implied licence for the Customs officer to enter onto the property to deliver the drugs... Whilst unlawful activity on the part of Customs and Police officers is not to be condoned, this arose by reason of a misunderstanding as to the extent of immunity existing under s 12 of the Amendment Act.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "The unlawful delivery of the drugs did not breach any rights of Mr Yeung... The delivery also involved the Customs officer in an unlawful entry onto the property as there was no implied licence for what was essentially the employment of an investigative technique. But he only walked up the path to the door to deliver the parcel, and then, at the invitation of the house occupant, placed it in the garage of the property. This notionally invaded the privacy rights of the property's occupants, but not significantly as the officer's time was spent in areas on the property commonly used by people who wished to communicate with the house's occupants... I still regard this as a minor infringement.",
+      "note": "Court found the breach did not affect Mr Yeung's rights directly and the intrusion on the property occupants' rights was minor"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "The impropriety involved in the delivery to Robin Brooke Drive has to be regarded as serious, as it may have involved the officers in unlawful acts. But it is relevant that it was not a deliberate, reckless or bad faith action. The officers believed they had a lawful right under s 12 to undertake the delivery. The unlawfulness arises from a misreading of the effect of s 12 of the Amendment Act.",
+      "note": "Court found the impropriety serious but not deliberate, reckless or in bad faith - arose from misunderstanding of law"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There can be no doubt that the evidence obtained is reliable. With the exception of the statement obtained from Mr Yeung it is, in the most part, physical evidence. There is no suggestion that the statement obtained from Mr Yeung is in any way unreliable because of the impropriety.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As to the seriousness of the offence, Mr Yeung is charged with importing 980 grams of methamphetamine. That places it within band four of R v Fatu [2006] 2 NZLR 72 and it is therefore properly characterised as serious offending.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There were obviously other investigative techniques available in respect of the delivery of the drugs, but Police and Customs were not aware that the investigative technique employed was not lawfully available to them.",
+      "note": "Court acknowledged other techniques existed but found Police were unaware the technique used was unlawful"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "Given the nature of the breaches, this consideration is irrelevant in the balancing process.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Whether the impropriety was necessary to avoid physical danger to Police or others... I do not consider that it was.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Although there was urgency affecting Police operations during the day, that did not affect the decision as to how the delivery was to be performed.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Overall conduct of Police during the operation - cautious and conscientious approach",
+        "direction": "favours_admission",
+        "quote": "My overall impressions as to the conduct of the Police on that day are that in the context of a complex operation they proceeded cautiously and conscientiously. It is apparent that considerable effort was made to ensure that all aspects of the operation, and in particular the search phases, were lawfully undertaken and in compliance with good police practices."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious but mitigated by lack of deliberateness and minor impact on defendant's rights",
+      "quote": "The improprieties did not involve substantial breaches of Mr Yeung's rights (indeed, the unlawful delivery of the drugs did not breach his rights at all), they did not affect the reliability of the evidence; and they did not arise from any bad faith or over-reaching on the part of the Police."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In addition, the evidence concerned is in relation to serious criminal charges. Taking all of these matters into consideration, there can be no doubt that the exclusion of the evidence obtained would be disproportionate to the impropriety.",
+      "note": null
+    },
+    "note": "Court conducted explicit balancing and found exclusion would be disproportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Robson v Hallett (1967) 2 QB 939",
+        "case_name": "Robson v Hallett",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1967
+      },
+      {
+        "verbatim": "R v Bradley (1997) 15 CRNZ 363",
+        "case_name": "R v Bradley",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Soma (2004) 21 CRNZ 23",
+        "case_name": "R v Soma",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Taylor (1993) 10 CRNZ 393",
+        "case_name": "R v Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Grace [1989] 1 NZLR 197",
+        "case_name": "R v Grace",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1989
+      },
+      {
+        "verbatim": "R v Debot (1986) 30 CCC (3d) 207",
+        "case_name": "R v Debot",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1986
+      },
+      {
+        "verbatim": "R v Horsfall (2008) NZCA 449",
+        "case_name": "R v Horsfall",
+        "neutral_citation": "[2008] NZCA 449",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "Campbell v Police [1994] 3 NZLR 260",
+        "case_name": "Campbell v Police",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Grayson and Taylor [1977] 1 NZLR 399",
+        "case_name": "R v Grayson and Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1977
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Boon (HC AK CRI-2006-004-021763 13 August 2007)",
+        "case_name": "R v Boon",
+        "neutral_citation": "HC AK CRI-2006-004-021763",
+        "court": "NZHC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Shepherd (HC BLE T11/94 14 February 1995)",
+        "case_name": "R v Shepherd",
+        "neutral_citation": "HC BLE T11/94",
+        "court": "NZHC",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Noble [2006] 2 NZLR 551",
+        "case_name": "R v Noble",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v HVT [2008] NZCA 99",
+        "case_name": "R v HVT",
+        "neutral_citation": "[2008] NZCA 99",
+        "court": "NZCA",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v McColl [1999] 17 CRNZ 136",
+        "case_name": "R v McColl",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1999
+      },
+      {
+        "verbatim": "Solicitor- General v Schroder (1996) 3 HRNZ 157",
+        "case_name": "Solicitor-General v Schroder",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1996
+      },
+      {
+        "verbatim": "R v Fatu [2006] 2 NZLR 72",
+        "case_name": "R v Fatu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      }
+    ],
+    "precedent_application": "Court applied R v Taylor approach to determining whose knowledge is relevant for s 18(2) searches, preferring it over R v Grace. Applied R v Williams guidelines for search warrant applications. Applied R v Shepherd approach to continuation of searches at different locations, preferring it over R v Boon. Applied R v McColl test for miscarriage of justice in warrant context.",
+    "specific_reasoning": "Court conducted detailed analysis of statutory interpretation of s 12 Misuse of Drugs Amendment Act, examining legislative history and purpose. Distinguished between different categories of impropriety and their impact on defendant's rights. Emphasized that not all improprieties breach defendant's rights and that the identity of whose rights are breached affects the weight given to the breach."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All evidence obtained from searches of properties, vehicle, person and statements",
+        "admissible": true,
+        "reason": "Although evidence was improperly obtained due to unlawful delivery and entry, exclusion would be disproportionate to the impropriety given: minor breach of rights, inadvertent nature of impropriety, reliability of evidence, seriousness of offence, and cautious conduct of Police throughout operation",
+        "quote": "The improprieties did not involve substantial breaches of Mr Yeung's rights (indeed, the unlawful delivery of the drugs did not breach his rights at all), they did not affect the reliability of the evidence; and they did not arise from any bad faith or over-reaching on the part of the Police. In addition, the evidence concerned is in relation to serious criminal charges. Taking all of these matters into consideration, there can be no doubt that the exclusion of the evidence obtained would be disproportionate to the impropriety."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Complex controlled delivery operation involving joint Police and Customs operation. Multiple properties searched in rapid succession. Detailed analysis of s 12 Misuse of Drugs Amendment Act immunity provisions. Court found impropriety arose from misunderstanding of statutory authority rather than deliberate misconduct. Evidence obtained from UV dye trap technique. Court emphasized that unlawful delivery did not breach defendant's rights at all, only rights of property occupants at delivery address.",
+    "reasoning_summary": "Court found evidence was improperly obtained due to unlawful controlled delivery and entry onto property, but admitted all evidence under s 30. Key to decision was finding that: (1) the impropriety did not breach defendant's rights; (2) where it did breach rights of property occupants, the intrusion was minor; (3) the impropriety was inadvertent, arising from misunderstanding of law; (4) evidence was reliable; (5) offence was serious; and (6) Police conducted operation cautiously and conscientiously. Court conducted detailed statutory interpretation of s 12 and search warrant provisions, finding some technical defects but no material prejudice."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very detailed judgment with extensive analysis of multiple grounds of challenge. Court clearly engaged with s 30 framework and conducted explicit balancing exercise. Some complexity in tracking which improprieties affected which evidence, but court's ultimate conclusion on proportionality is clear and well-reasoned.",
+    "processed_date": "2026-07-30T11:20:48.865640",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.95,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Auckland CRI-2006-092-10945, 22 May 2009'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:20:48.866314",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1149,
+          "end_position": 1152,
+          "parsed_value": 2.0,
+          "context": "n J\n[1]\nThe respondent, Mr Yeung, is charged with >>>two<<< counts of drug-related offending, as follows:\na)\n"
+        },
+        {
+          "text": "one",
+          "start_position": 3279,
+          "end_position": 3282,
+          "parsed_value": 1.0,
+          "context": "con arrived at the address, leaving approximately >>>one<<< hour later. The\nofficer in charge of the operatio"
+        },
+        {
+          "text": "two",
+          "start_position": 3625,
+          "end_position": 3628,
+          "parsed_value": 2.0,
+          "context": "the Bucklands Beach Road\naddress, and accordingly >>>two<<< armed officers, Detectives Karl and Gillespie, we"
+        },
+        {
+          "text": "two",
+          "start_position": 4349,
+          "end_position": 4352,
+          "parsed_value": 2.0,
+          "context": "h address, Detective Sergeant Sowter\ndirected the >>>two<<< armed officers to leave that address and go to a "
+        },
+        {
+          "text": "two",
+          "start_position": 5116,
+          "end_position": 5119,
+          "parsed_value": 2.0,
+          "context": "ed and stopped the “DIME” vehicle.\n[9]\nThere were >>>two<<< occupants of the vehicle, Mr Yeung and a female b"
+        },
+        {
+          "text": "two",
+          "start_position": 6585,
+          "end_position": 6588,
+          "parsed_value": 2.0,
+          "context": " arrest.\n[13]\nI heard evidence over the course of >>>two<<< days in relation to his application. In particula"
+        },
+        {
+          "text": "three",
+          "start_position": 6662,
+          "end_position": 6667,
+          "parsed_value": 3.0,
+          "context": " application. In particular I heard evidence\nfrom >>>three<<< Police officers, Detectives Karl and Parmenter an"
+        },
+        {
+          "text": "two",
+          "start_position": 9431,
+          "end_position": 9434,
+          "parsed_value": 2.0,
+          "context": " Mr Yeung is that the evidence gathering over the >>>two<<< days of\nthe operation involved significant illega"
+        },
+        {
+          "text": "two",
+          "start_position": 9892,
+          "end_position": 9895,
+          "parsed_value": 2.0,
+          "context": "ke Drive not a controlled\ndelivery\n[16]\nThere are >>>two<<< arguments advanced under this head of challenge. "
+        },
+        {
+          "text": "one",
+          "start_position": 12032,
+          "end_position": 12035,
+          "parsed_value": 1.0,
+          "context": "evidence:\na)\nThe evidence of Detective Parmenter, >>>one<<< of the senior Police officers involved in the\nope"
+        },
+        {
+          "text": "three",
+          "start_position": 17360,
+          "end_position": 17365,
+          "parsed_value": 3.0,
+          "context": " Customs control”, which\nimmediately precedes the >>>three<<< paragraphs detailing the permitted action.\n[26]\nF"
+        },
+        {
+          "text": "three",
+          "start_position": 17661,
+          "end_position": 17666,
+          "parsed_value": 3.0,
+          "context": " of the sub-\nsection. Prior to 31 March 1998, the >>>three<<< sub-paragraphs read:\n“(a)\nAllow the craft or vehi"
+        },
+        {
+          "text": "three",
+          "start_position": 17988,
+          "end_position": 17993,
+          "parsed_value": 3.0,
+          "context": "e face of this pre-March 1998 provision, that the >>>three<<< paragraphs address the three ways\nin which import"
+        },
+        {
+          "text": "three",
+          "start_position": 18017,
+          "end_position": 18022,
+          "parsed_value": 3.0,
+          "context": " provision, that the three paragraphs address the >>>three<<< ways\nin which imported goods normally arrive in N"
+        },
+        {
+          "text": "one",
+          "start_position": 22887,
+          "end_position": 22890,
+          "parsed_value": 1.0,
+          "context": "purpose of\ncommunicating with an occupant (on the >>>one<<< hand) and investigatory steps (on the\nother). In "
+        },
+        {
+          "text": "one",
+          "start_position": 22940,
+          "end_position": 22943,
+          "parsed_value": 1.0,
+          "context": " hand) and investigatory steps (on the\nother). In >>>one<<< sense any attempt by a police officer (in the cou"
+        },
+        {
+          "text": "one",
+          "start_position": 29182,
+          "end_position": 29185,
+          "parsed_value": 1.0,
+          "context": " authority for the proposition\nthat the belief of >>>one<<< officer can be added to the belief of the searchi"
+        },
+        {
+          "text": "one",
+          "start_position": 29899,
+          "end_position": 29902,
+          "parsed_value": 1.0,
+          "context": " post-fact justification for a search, even if no >>>one<<< person\nhad drawn those threads together. Such an "
+        },
+        {
+          "text": "one",
+          "start_position": 39607,
+          "end_position": 39610,
+          "parsed_value": 1.0,
+          "context": " officer\ninvoking the power is required to leave, >>>one<<< of the officers remaining behind can comply with "
+        },
+        {
+          "text": "two",
+          "start_position": 49495,
+          "end_position": 49498,
+          "parsed_value": 2.0,
+          "context": "arrived at Dalwhinnie Parade that he directed\nthe >>>two<<< officers to locate and stop the DIME car. As with"
+        },
+        {
+          "text": "one",
+          "start_position": 62246,
+          "end_position": 62249,
+          "parsed_value": 1.0,
+          "context": "nd the later driveway search was small, less than >>>one<<< hour. The driveway search\nis then properly treate"
+        },
+        {
+          "text": "one",
+          "start_position": 70229,
+          "end_position": 70232,
+          "parsed_value": 1.0,
+          "context": "of a drug dealer. These facts are consistent from >>>one<<< investigation\nto the next, as it is necessary for"
+        },
+        {
+          "text": "one",
+          "start_position": 85543,
+          "end_position": 85546,
+          "parsed_value": 1.0,
+          "context": "d to bolster the strength\nof the application. The >>>one<<< exception to this is the conclusionary statement "
+        },
+        {
+          "text": "one",
+          "start_position": 86749,
+          "end_position": 86752,
+          "parsed_value": 1.0,
+          "context": "und of\nthe events of that day. Detective Karl was >>>one<<< of two armed officers involved in the operation. "
+        },
+        {
+          "text": "two",
+          "start_position": 86756,
+          "end_position": 86759,
+          "parsed_value": 2.0,
+          "context": "the events of that day. Detective Karl was one of >>>two<<< armed officers involved in the operation. That\nop"
+        },
+        {
+          "text": "one",
+          "start_position": 92095,
+          "end_position": 92098,
+          "parsed_value": 1.0,
+          "context": " any evidence has been obtained in\nconsequence of >>>one<<< of the stated forms of impropriety. Mr Yeung argu"
+        },
+        {
+          "text": "four",
+          "start_position": 95584,
+          "end_position": 95588,
+          "parsed_value": 4.0,
+          "context": "ms of\nmethamphetamine. That places it within band >>>four<<< of R v Fatu [2006] 2 NZLR 72 and it is therefore\n"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

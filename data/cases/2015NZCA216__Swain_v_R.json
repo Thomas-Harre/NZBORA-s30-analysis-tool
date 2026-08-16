@@ -1,0 +1,404 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Swain v R",
+    "year": 2015,
+    "citation": "[2015] NZCA 216",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "French J, France J, Clifford J (judgment by Simon France J)",
+    "counsel_prosecution": "P K Feltham; Crown Law Office, Wellington",
+    "counsel_defence": "O S Winter"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder, possession of explosives and possession of hazardous substances",
+    "offence_categories": [
+      "violence",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from High Court decision of Brown J ruling evidence admissible"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood and human tissue from deceased found on utility vehicle; explosives and hazardous substances found in house",
+    "evidence_categories": [
+      "biological_forensic",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "Cases have held that the certain availability of alternative powers means the search should not be seen as unreasonable in terms of s 21 of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court considered whether the search was unreasonable under s 21 NZBORA, noting it may be a case where 'even though the power being exercised by the police was not available, it was nevertheless not an unreasonable search'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "We consider it clear that the search was not authorised by s 7 of the Act. It is possible that s 15 may have authorised it, but the necessary evidential foundation of urgency has not been laid.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "qualified",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "In the present case Brown J classified the expectation of privacy that was breached as low to moderate, noting that the entry was to unoccupied sheds in which were stored old vehicles. Mr Winter accepted it was difficult to assert otherwise, although fairly submitting regard needed to be had to the prior entries and the entire course of conduct.",
+      "note": "Court adopted High Court's characterization of privacy expectation as low to moderate"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "There is no suggestion of bad faith on the part of the police and we consider Brown J rightly excluded the alternative suggestion of recklessness or gross negligence. Against that background, in our view the statutory label of impropriety is itself a somewhat harsh label in the circumstances.",
+      "note": "Court explicitly rejected bad faith, recklessness and gross negligence; characterized police as having selected the wrong power but not inappropriately"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "However, it is equally clear that if s 15 did not apply because there was time to obtain a warrant, a warrant would undoubtedly have been available if sought.",
+      "note": "Court found a warrant could and would have been obtained if sought"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The only issue with s 15 is the question of whether the obtaining of a search warrant would create sufficient delay to justify the use of the warrantless power. Because s 15 was not in the minds of the police, nor raised in the High Court, there was no evidence on the point. The fact that inquiries persisted over two to three days may tell against the case for urgency, but on the other hand, as the picture emerges and evidence builds up, the need to act becomes more pressing.",
+      "note": "Court discussed urgency in context of whether s 15 applied but did not make definitive finding"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Unusual circumstances facing police including uncertainty about whether victim was alive or dead, reliability of informant given prior false alarm, and risk to informant's safety",
+        "direction": "favours_admission",
+        "quote": "The police were faced with a quite unusual array of possibilities. They included that a man may have been murdered, or he may have been fine, that he was definitely in breach of his bail residence condition but that could realistically not be seen as unexpected or particularly troubling in terms of his lifestyle, that the source of the information was reliable but this very same information had been falsely fed to the informant 18 months earlier, that there was a real possibility the matter was a set up to expose the informant whose personal safety would thereby be comprised, and that if accepted as reliable, the information was pointing to both a homicide and the imminent disposal of the body and other evidence."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Low weight given to impropriety in light of unusual circumstances and police good faith",
+      "quote": "Against that background, in our view the statutory label of impropriety is itself a somewhat harsh label in the circumstances."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted global assessment and found exclusion would be wholly disproportionate"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Swain [2015] NZHC 198",
+        "case_name": "R v Swain",
+        "neutral_citation": "[2015] NZHC 198",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Duncan v R [2010] NZCA 318",
+        "case_name": "Duncan v R",
+        "neutral_citation": "[2010] NZCA 318",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Waghorn (2001) 6 HRNZ 692 (CA) at [12]",
+        "case_name": "R v Waghorn",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2001
+      },
+      {
+        "verbatim": "R v Hamed [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "R v Hamed",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      }
+    ],
+    "precedent_application": "Court cited Waghorn for proposition that certain availability of alternative powers may mean search not unreasonable under s 21 NZBORA. Cited Hamed for general s 30 framework. Distinguished Duncan on level of inquiry undertaken by police.",
+    "specific_reasoning": "Court applied Waghorn principle but noted tension with emphasis in Search and Surveillance Act on obtaining warrants where possible. Ultimately did not need to resolve this because s 30 analysis overwhelmingly favoured admission."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood and human tissue from utility vehicle; explosives and hazardous substances from house",
+        "admissible": true,
+        "reason": "Exclusion would be wholly disproportionate to the impropriety given unusual circumstances, police good faith, low privacy expectation, and availability of warrant if sought",
+        "quote": "We agree with Brown J that exclusion of the evidence obtained pursuant to the subsequent search warrant would be disproportionate."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Highly unusual case involving uncertainty about whether missing person was alive or dead, affecting which search power applied. Police selected s 7 (search for person unlawfully at large) when evidence pointed more strongly to s 15 (search for evidence of serious offence with risk of loss). Court found neither power properly invoked but admitted evidence nonetheless.",
+    "reasoning_summary": "Court of Appeal found search not authorized by s 7 because reasonable belief requirement not met for finding person alive. Section 15 possibly available but urgency not established. Nevertheless, given unusual circumstances facing police, their good faith, low privacy expectation in unoccupied sheds, and certain availability of warrant if sought, exclusion would be wholly disproportionate to impropriety. Court characterized impropriety label itself as 'somewhat harsh' in the circumstances."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_3_factors.h_urgency.direction"
+    ],
+    "reviewer_notes": "Court's treatment of urgency factor is somewhat ambiguous - discussed in context of whether s 15 applied but did not make clear finding on whether it favoured admission or exclusion in s 30 analysis. Coded as neutral. Court's overall approach was to conduct a global assessment rather than systematically working through each s 30(3) factor.",
+    "processed_date": "2026-07-30T13:59:41.093725",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.82,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:59:41.094497",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 2222,
+          "end_position": 2227,
+          "parsed_value": 3.0,
+          "context": "asis of information obtained during the course of >>>three<<< prior entries onto Mr Swain's property. It is the"
+        },
+        {
+          "text": "two",
+          "start_position": 3737,
+          "end_position": 3740,
+          "parsed_value": 2.0,
+          "context": " possession of Mr Swain, and also some jewellery (>>>two<<< gold rings allegedly\ntaken from Mr Hansen), which"
+        },
+        {
+          "text": "two",
+          "start_position": 4506,
+          "end_position": 4509,
+          "parsed_value": 2.0,
+          "context": "ntity (since disclosed). What was initiated was a >>>two<<<-prong strategy. A request\nwas made of Whanganui p"
+        },
+        {
+          "text": "four",
+          "start_position": 4715,
+          "end_position": 4719,
+          "parsed_value": 4.0,
+          "context": "ed inquiries.\n[7]\nConcerning Mr Swain's property, >>>four<<< officers attended the scene. Two initially went o"
+        },
+        {
+          "text": "Two",
+          "start_position": 4749,
+          "end_position": 4752,
+          "parsed_value": 2.0,
+          "context": "ain's property, four officers attended the scene. >>>Two<<< initially went onto the property\nand two remained"
+        },
+        {
+          "text": "two",
+          "start_position": 4790,
+          "end_position": 4793,
+          "parsed_value": 2.0,
+          "context": "e scene. Two initially went onto the property\nand >>>two<<< remained nearby on the road in case assistance pr"
+        },
+        {
+          "text": "two",
+          "start_position": 4863,
+          "end_position": 4866,
+          "parsed_value": 2.0,
+          "context": "the road in case assistance proved necessary. The >>>two<<< officers knocked on\na door of a flat located at t"
+        },
+        {
+          "text": "two",
+          "start_position": 4988,
+          "end_position": 4991,
+          "parsed_value": 2.0,
+          "context": "ty and spoke to an occupant. Meanwhile, the other >>>two<<<\nofficers climbed a gate and went a short distance"
+        },
+        {
+          "text": "One",
+          "start_position": 5611,
+          "end_position": 5614,
+          "parsed_value": 1.0,
+          "context": ". Again the occupants said they had not seen him.\n>>>One<<< occupant expressed surprise because he owed Mr Ha"
+        },
+        {
+          "text": "two",
+          "start_position": 6280,
+          "end_position": 6283,
+          "parsed_value": 2.0,
+          "context": "ember and 5 December\n[10]\nWhat followed next were >>>two<<< searches of Mr Swain's property, purportedly done"
+        },
+        {
+          "text": "two",
+          "start_position": 7198,
+          "end_position": 7201,
+          "parsed_value": 2.0,
+          "context": "ficer in charge of the investigation was away for >>>two<<< days. It was accordingly left to other officers\nt"
+        },
+        {
+          "text": "nine",
+          "start_position": 7947,
+          "end_position": 7951,
+          "parsed_value": 9.0,
+          "context": "he driveway, and at the back of the property, are >>>nine<<< buildings. Two further smaller\nsheds are set back"
+        },
+        {
+          "text": "Two",
+          "start_position": 7963,
+          "end_position": 7966,
+          "parsed_value": 2.0,
+          "context": " at the back of the property, are nine buildings. >>>Two<<< further smaller\nsheds are set back behind these. "
+        },
+        {
+          "text": "two",
+          "start_position": 8100,
+          "end_position": 8103,
+          "parsed_value": 2.0,
+          "context": "escribed as sheds, but others are much\nlarger and >>>two<<< of them would sustain the label of a hangar. So a"
+        },
+        {
+          "text": "two",
+          "start_position": 8179,
+          "end_position": 8182,
+          "parsed_value": 2.0,
+          "context": " label of a hangar. So all together, counting the >>>two<<< residences,\nthere are 12 buildings.\n[14]\nReturnin"
+        },
+        {
+          "text": "one",
+          "start_position": 10806,
+          "end_position": 10809,
+          "parsed_value": 1.0,
+          "context": "idence of 2012, and it is submitted that the most >>>one<<< could acknowledge is a\nreasonable suspicion rathe"
+        },
+        {
+          "text": "one",
+          "start_position": 12324,
+          "end_position": 12327,
+          "parsed_value": 1.0,
+          "context": "2]\nWe are in broad agreement with Brown J save in >>>one<<< respect. We agree that the evidence pointed to\nMr"
+        },
+        {
+          "text": "one",
+          "start_position": 12406,
+          "end_position": 12409,
+          "parsed_value": 1.0,
+          "context": "vidence pointed to\nMr Hansen being at the address >>>one<<< way or the other, but do not consider that s 7 is"
+        },
+        {
+          "text": "two",
+          "start_position": 13126,
+          "end_position": 13129,
+          "parsed_value": 2.0,
+          "context": "live at the property. Objectively there were only >>>two<<< matters that suggested\nit could be so:\n(a)\nthe la"
+        },
+        {
+          "text": "three",
+          "start_position": 13607,
+          "end_position": 13612,
+          "parsed_value": 3.0,
+          "context": "asion Mr Swain said he had not seen Mr Hansen for >>>three<<< weeks when\nhe had visited him at Mr Hansen's addr"
+        },
+        {
+          "text": "two",
+          "start_position": 13696,
+          "end_position": 13699,
+          "parsed_value": 2.0,
+          "context": "Mr Hansen's address.\n[24]\nIn our assessment these >>>two<<< factors could not found a reasonable belief that "
+        },
+        {
+          "text": "one",
+          "start_position": 13804,
+          "end_position": 13807,
+          "parsed_value": 1.0,
+          "context": "ing Mr Hansen would\nbe found at the address. When >>>one<<< adds to the mix all the contrary evidence suggest"
+        },
+        {
+          "text": "two",
+          "start_position": 15569,
+          "end_position": 15572,
+          "parsed_value": 2.0,
+          "context": "s;\n(c)\nhe had been asked by Mr Swain to help sell >>>two<<< gold rings belonging to Mr Hansen; and\n(d)\nhe had"
+        },
+        {
+          "text": "one",
+          "start_position": 16728,
+          "end_position": 16731,
+          "parsed_value": 1.0,
+          "context": "nderstandably influenced the police response, but >>>one<<<\nwhich does not reduce the cogency of the 2013 inf"
+        },
+        {
+          "text": "two",
+          "start_position": 17111,
+          "end_position": 17114,
+          "parsed_value": 2.0,
+          "context": "the point. The fact that inquiries persisted\nover >>>two<<< to three days may tell against the case for urgen"
+        },
+        {
+          "text": "three",
+          "start_position": 17118,
+          "end_position": 17123,
+          "parsed_value": 3.0,
+          "context": "nt. The fact that inquiries persisted\nover two to >>>three<<< days may tell against the case for urgency, but o"
+        },
+        {
+          "text": "one",
+          "start_position": 18390,
+          "end_position": 18393,
+          "parsed_value": 1.0,
+          "context": "with hindsight we have reached the view that only >>>one<<< of these options was supported by evidence\nestabl"
+        },
+        {
+          "text": "one",
+          "start_position": 19861,
+          "end_position": 19864,
+          "parsed_value": 1.0,
+          "context": "ep back\nand look at the matter globally, and when >>>one<<< does that there can be no question that exclusion"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

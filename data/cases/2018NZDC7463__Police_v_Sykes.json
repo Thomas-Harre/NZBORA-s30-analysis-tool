@@ -1,0 +1,248 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v Sykes",
+    "year": 2018,
+    "citation": "[2018] NZDC 7463",
+    "court": "NZDC",
+    "court_location": "Auckland",
+    "judge_name": "Judge A P Goodwin",
+    "counsel_prosecution": "Sergeant S McErlean",
+    "counsel_defence": "D Schellenberg"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of Class A controlled drug (methamphetamine) and possession of utensil (pipe) for commission of offence",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Judge alone trial with s 30 application"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence from search: cut straw, rolled up $5 note, zip lock bag containing approximately 3.3 grams of methamphetamine, and glass pipe",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "In consequence of these factors I find that there was a breach of Mr [Sykes]'s right to be free from unreasonable search and seizure as guaranteed by s 21."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Unlawful search under Search and Surveillance Act 2012 ss 93(a) and (b), 94(a) and (b) constituted unreasonable search in breach of s 21 NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The evidence from the first search was improperly obtained because it was obtained in consequence of a breach of ss 93(a) and (b).",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "The right to be free from unlawful search under s 21 of the Bill of Rights Act is an important right. Although the expectation of privacy in relation to a motor vehicle is lower than a house, Mr [Sykes] had a reasonable expectation of privacy in relation to the bag he was carrying.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "neutral",
+      "quote": "Mr Schellenberg submitted that the officer was at least reckless as to whether he breached the defendant's rights. In my view, there is no such evidence. [Constable 1] did not determine that the search was for a purpose authorised by s 92 and did not give advice in accordance with s 93(b). Therefore the constable has conducted an unlawful search and as a result, it is not clear whether the defendant understood he could refuse to consent to the search.",
+      "note": "Court rejected defence submission of recklessness but did not positively characterise the impropriety as inadvertent or technical either"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained from the search is real evidence. It includes a cut straw, a rolled up $5 note and a zip lock bag containing approximately 3.3 grams of methamphetamine, and a glass pipe. If the evidence is inadmissible then that would be the end of the police case against Mr [Sykes].",
+      "note": "Court noted it was real evidence and critical to prosecution case"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "Mr Schellenberg submitted that the offences and the maximum penalties were relatively minor in the wider scheme of drug offending. In Moore v R [2017] NZCA 577 at [17] the Court of Appeal reiterated Parliament's strong condemnation of all methamphetamine-related activities. Although the amount of 3.3 grams is not insubstantial, Mr [Sykes] has not been charged with possession for supply and there was no logical basis to suspect large scale drug offending.",
+      "note": "Court balanced Parliament's condemnation of methamphetamine against the fact this was possession not supply and not large scale"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In this regard, Mr Schellenberg submitted that it was open to the defendant to apply for a warrant. In my view that was unrealistic. Either Mr [Sykes] was searched there and then or allowed to go on his way. Given that this was not a lawful consent search and that [Constable 1] had no reasonable evidential foundation to conduct a warrantless search, the constable's only option was to let the defendant go.",
+      "note": "Court found no lawful alternative technique was available; officer should have let defendant go"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "I agree with Mr Schellenberg that exclusion of the evidence is the only remedy that can adequately provide redress to the defendant.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no physical danger.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In the constable's mind, there may have been an element of urgency, however this does not obviate the need to conduct a consent search in accordance with the ss 91 — 96 framework. As previously stated, in the absence of an available search power, the defendant should have been permitted to go.",
+      "note": "Court acknowledged possible subjective urgency but found it did not justify breach"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Need for rigorous adherence to consent search framework in ss 91-96 of Search and Surveillance Act 2012",
+        "direction": "favours_exclusion",
+        "quote": "It would be counterproductive to overlook the prescriptive framework for consent searches set out in ss 91 — 96. This was a situation in which the need for rigorous adherence to s 93 arose."
+      },
+      {
+        "description": "Lack of informed consent",
+        "direction": "favours_exclusion",
+        "quote": "It is my finding that there has not been informed consent."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant weight given to impropriety in context of need to uphold prescriptive consent search framework",
+      "quote": "Weighing the above factors, I consider that the balancing exercise comes down strongly in favour of the evidence being ruled inadmissible. It would be counterproductive to overlook the prescriptive framework for consent searches set out in ss 91 — 96."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Accordingly, excluding the evidence is proportionate to the impropriety. In my view, this takes proper account of the need for an effective and credible system of justice.",
+      "note": "Court found exclusion was consistent with effective and credible justice, not in tension with it"
+    },
+    "note": null
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Alsford [2017] 1 NZLR 710 at [155]",
+        "case_name": "R v Alsford",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Tapara v Police (1988) 3 CRNZ 616",
+        "case_name": "Tapara v Police",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 1988
+      },
+      {
+        "verbatim": "Omar Hamed and others v The Queen [2011] NZSC 101",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Moore v R [2017] NZCA 577 at [17]",
+        "case_name": "Moore v R",
+        "neutral_citation": "[2017] NZCA 577",
+        "court": "NZCA",
+        "year": 2017
+      }
+    ],
+    "precedent_application": "Applied R v Alsford on when consent searches are unlawful; applied R v Williams test for when unlawful search is unreasonable; applied Hamed framework for s 30(2)(b) balancing exercise; cited Moore v R on Parliament's condemnation of methamphetamine offending; applied Tapara v Police on lawful traffic stops",
+    "specific_reasoning": "Court applied Williams test finding the error was not minor or technical and was noticed, therefore unlawful search was also unreasonable. Applied Hamed's contextual balancing approach emphasizing that s 30(2)(b) does not require balancing impropriety against effective justice but rather a broader contextual assessment."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence from search (methamphetamine, pipe, utensils)",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety; unlawful consent search in breach of Search and Surveillance Act and s 21 NZBORA; need to uphold prescriptive consent search framework",
+        "quote": "Weighing the above factors, I consider that the balancing exercise comes down strongly in favour of the evidence being ruled inadmissible."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved detailed analysis of consent search provisions in Search and Surveillance Act 2012 (ss 91-96). Court emphasized importance of upholding prescriptive framework for consent searches and found lack of informed consent. Officer failed to determine search was for authorized purpose under s 92 and failed to advise defendant of reason for search and right to refuse under s 93(b).",
+    "reasoning_summary": "Judge found evidence improperly obtained due to breach of Search and Surveillance Act consent search provisions, which also constituted unreasonable search under s 21 NZBORA. Applying s 30 balancing exercise, judge found exclusion proportionate, emphasizing importance of s 21 right, lack of informed consent, absence of alternative lawful investigatory techniques, and need to uphold prescriptive consent search framework. Despite real evidence being critical to prosecution case and methamphetamine being serious, balancing came down strongly in favour of exclusion. Defendant found not guilty as no remaining evidence."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment with detailed s 30 analysis. All factors explicitly addressed. Court's characterization of nature of impropriety (factor b) was somewhat equivocal - rejected recklessness but did not positively characterize as inadvertent or technical, so coded as 'not_characterised' with neutral direction.",
+    "processed_date": "2026-07-30T15:54:00.665647",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.99,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[0].court: 'unknown'",
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[2].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T15:54:00.666247",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 1736,
+          "end_position": 1741,
+          "parsed_value": 3.0,
+          "context": "e which he\nbelieved was speeding. He spoke to the >>>three<<< occupants of the vehicle and was given permission"
+        },
+        {
+          "text": "one",
+          "start_position": 5515,
+          "end_position": 5518,
+          "parsed_value": 1.0,
+          "context": "uthorised by s 92 and the search must be done\nfor >>>one<<< of the following purposes:\n(a)\nto prevent the com"
+        },
+        {
+          "text": "one",
+          "start_position": 6225,
+          "end_position": 6228,
+          "parsed_value": 1.0,
+          "context": "a consent search is made for a purpose other than >>>one<<< prescribed by s 92 or if it is undertaken without"
+        },
+        {
+          "text": "two",
+          "start_position": 6530,
+          "end_position": 6533,
+          "parsed_value": 2.0,
+          "context": "55].\n[13]\nThe constable's search was deficient in >>>two<<< respects according to ss 93(a) and (b). The sworn"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

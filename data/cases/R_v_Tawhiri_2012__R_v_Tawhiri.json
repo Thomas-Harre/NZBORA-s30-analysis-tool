@@ -1,0 +1,327 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Tawhiri",
+    "year": 2012,
+    "citation": "DC Wellington CRI-2012-035-376, 20 December 2012",
+    "court": "NZDC",
+    "court_location": "Wellington",
+    "judge_name": "Judge S E Thomas",
+    "counsel_prosecution": "M Sinclair",
+    "counsel_defence": "Mr Blathwayt"
+  },
+  "charges_context": {
+    "nature_of_charges": "One count of possession of a class A controlled drug (LSD), one count of possession of a class B controlled drug (ecstasy) for the purpose of supply, and one count of possession of a class C controlled drug (cannabis) for sale",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility hearing under s 344A Crimes Act"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical drugs seized during search of residential property: five tabs of LSD, 20 red pills, 12 white/green pills, and 331gms of dried cannabis",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search and seizure",
+        "quote": "Section 21 New Zealand Bill of Rights Act 1990 protects the right to be free from unreasonable search and seizure. It was a search of the accused's residential address and therefore the importance of the right breached was high."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Entry and search of private property by officers of the state without permission of the owner or occupier is an actionable trespass, and therefore unlawful, unless authorised by the common law or under specific statutory provision. Given that s 3 of the New Zealand Bill of Rights Act 1990 applies to police, evidence obtained by police in breach of the law of trespass will be deemed to have been improperly obtained."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "In this case there has been no evidence to show that there were reasonable grounds to believe that Mr Kidman was at 11 Skippage Grove and not merely that he might be there. There has been no evidence to support the belief that Mr Kidman was at that address to enable me objectively to view the reasonableness of the grounds to support any belief. Without that evidence I can do no other than to rule that the entry into the premises was unlawful.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "As is acknowledged by the Crown, the importance of the right breached is a high one. Section 21 New Zealand Bill of Rights Act 1990 protects the right to be free from unreasonable search and seizure. It was a search of the accused's residential address and therefore the importance of the right breached was high.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "I do not dispute that the impropriety was not deliberate, reckless or done in bad faith. However, the fact that, even at this stage, the police are unable to provide any real support for the connection of the property to Mr Kidman, is of concern.",
+      "note": "Judge found impropriety not deliberate, reckless or in bad faith, but expressed concern about lack of evidential support"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Clearly the quality of the evidence obtained as a result of entry and the search is high. Drugs found included five tabs of LSD, 20 red pills, 12 white/green pills and a total of 331gms of dried cannabis. Without the evidence as to those drugs being admissible, the trial will not proceed.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "I note that the charge relating to a class A controlled drug, LSD is possession only, that is, not possession for sale or supply. There were five tabs of LSD only found. The most serious of the allegations in my assessment relates to the amount of cannabis, a class C controlled drug. On a relative basis, the charges are towards the lower end of the scale.",
+      "note": "Judge found charges towards lower end of scale, which cuts against admission"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The Crown submits that there were no alternative investigatory techniques available. The difficulty I have with that proposition is the dearth of evidence provided to me linking Mr Kidman to the address at 11 Skippage Grove. The question of potential surveillance of the property was not addressed in evidence or submissions, but that would be an obvious alternative.",
+      "note": "Judge identified surveillance as an obvious alternative technique"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Crown refers to the necessity to avoid danger / urgency: (s 30(3)(g) and (h)). In this regard I take note of the evidence that Mr Kidman was suspected of being armed and that the offending in respect of which he had been imprisoned included possession of a firearm and weapons.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Crown refers to the necessity to avoid danger / urgency: (s 30(3)(g) and (h)). In this regard I take note of the evidence that Mr Kidman was suspected of being armed and that the offending in respect of which he had been imprisoned included possession of a firearm and weapons.",
+      "note": "Factors (g) and (h) addressed together by the court"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court conducted balancing exercise but did not expressly articulate weight given to impropriety or invoke effective and credible justice limb separately"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Grayson and Taylor [1997] 1 NZLR 399 (CA) at 406",
+        "case_name": "R v Grayson and Taylor",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "Robson v Hallett [1967] 2 QB 939 (CA)",
+        "case_name": "Robson v Hallett",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1967
+      },
+      {
+        "verbatim": "R v Pou [2002] 3 NZLR 637",
+        "case_name": "R v Pou",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA) at [212] — [213]",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Williams (supra)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Hamed",
+        "case_name": "Hamed",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": null
+      }
+    ],
+    "precedent_application": "Court applied R v Pou test for 'reasonable cause to believe' requiring more than suspicion and reasonable evidence to support belief that suspect is on premises. Applied R v Williams on reasonable grounds for belief requiring objective, credible basis. Referenced Williams and Hamed on seriousness of offence factor cutting both ways.",
+    "specific_reasoning": "Court found no evidence to show reasonable grounds to believe Mr Kidman was at the address, only that he might be there. This failed the R v Pou test requiring reasonable evidence to support belief, not mere suspicion. The lack of objective, credible basis meant the entry was unlawful."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical drugs seized during search",
+        "admissible": false,
+        "reason": "Exclusion of evidence not disproportionate to impropriety following balancing exercise under s 30",
+        "quote": "Having assessed the matter objectively and carried out the balancing exercise, I conclude that the exclusion of the evidence obtained would not be disproportionate to the impropriety and for that reason the evidence is ruled inadmissible"
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Court rejected late evidence from Constable Fleck about smelling cannabis from outside the property as inconsistent with his formal written statement and job sheet. Court noted concern about lack of evidence linking suspect to address even at time of hearing. Court identified that without excluded evidence, trial would not proceed.",
+    "reasoning_summary": "Entry to premises was unlawful as police lacked reasonable grounds to believe wanted person was at the address - only that he might be there. While impropriety was not deliberate, reckless or in bad faith, the importance of the right breached (s 21 NZBORA - search of residential address) was high. Although evidence quality was high and suspect was potentially armed, charges were relatively low-level and alternative investigatory techniques (surveillance) were available. On balance, exclusion was proportionate to the impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court addressed s 30(3)(g) and (h) together in a single passage. The 'Hamed' citation lacks full details - appears to be R v Hamed but court did not provide full citation. Court did not expressly invoke the 'effective and credible system of justice' language from s 30(2)(b) but did refer to conducting the balancing exercise under s 30.",
+    "processed_date": "2026-07-30T12:47:38.025986",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.86,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[5].court: 'unknown'",
+      "Citation format may be incorrect: 'DC Wellington CRI-2012-035-376, 20 December 2012'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T12:47:38.026800",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1050,
+          "end_position": 1053,
+          "parsed_value": 1.0,
+          "context": "\nS E Thomas Judge\n[1]\nThe accused awaits trial on >>>one<<< count of possession of a class A controlled drug,"
+        },
+        {
+          "text": "one",
+          "start_position": 1109,
+          "end_position": 1112,
+          "parsed_value": 1.0,
+          "context": " of possession of a class A controlled drug, LSD, >>>one<<< count of\npossession of a class B controlled drug "
+        },
+        {
+          "text": "one",
+          "start_position": 1203,
+          "end_position": 1206,
+          "parsed_value": 1.0,
+          "context": "led drug (ecstasy), for the purpose of supply and >>>one<<< count of possession\nof a class C controlled drug "
+        },
+        {
+          "text": "one",
+          "start_position": 1861,
+          "end_position": 1864,
+          "parsed_value": 1.0,
+          "context": "it in the meantime. When it was stopped there was >>>one<<< occupant only, a female, the\nex-partner of Mr Kid"
+        },
+        {
+          "text": "two",
+          "start_position": 4128,
+          "end_position": 4131,
+          "parsed_value": 2.0,
+          "context": ".\n[11]\nConstable Fleck explained that he received >>>two<<< calls from Sergeant Sarten with information as to"
+        },
+        {
+          "text": "two",
+          "start_position": 4455,
+          "end_position": 4458,
+          "parsed_value": 2.0,
+          "context": "r call from Sergeant Sarten telling him to target >>>two<<< address, 11 Skippage Grove\nand an address in Pall"
+        },
+        {
+          "text": "two",
+          "start_position": 4693,
+          "end_position": 4696,
+          "parsed_value": 2.0,
+          "context": "e intelligence computer system) in respect of the >>>two<<<\naddresses. Both addresses were shown as being of "
+        },
+        {
+          "text": "three",
+          "start_position": 5472,
+          "end_position": 5477,
+          "parsed_value": 3.0,
+          "context": "ould target the\nrear of the address and the other >>>three<<< constables the front. He said that he approached "
+        },
+        {
+          "text": "three",
+          "start_position": 5680,
+          "end_position": 5685,
+          "parsed_value": 3.0,
+          "context": "5 metres from\nthe back door. He radioed the other >>>three<<< constables, Doyle, Nelley and Pieterse and told t"
+        },
+        {
+          "text": "four",
+          "start_position": 6655,
+          "end_position": 6659,
+          "parsed_value": 4.0,
+          "context": "”\n[14]\nHer job sheet confirms the location of the >>>four<<< constables prior to entry into the property. She "
+        },
+        {
+          "text": "four",
+          "start_position": 8635,
+          "end_position": 8639,
+          "parsed_value": 4.0,
+          "context": "used for the consumption of cannabis.\nI asked the >>>four<<< people in the house to sit at the kitchen table a"
+        },
+        {
+          "text": "two",
+          "start_position": 12023,
+          "end_position": 12026,
+          "parsed_value": 2.0,
+          "context": "did not know the actual\naddresses, but there were >>>two<<< possible addresses that he could go to.\nThe infor"
+        },
+        {
+          "text": "two",
+          "start_position": 13805,
+          "end_position": 13808,
+          "parsed_value": 2.0,
+          "context": "are derived from legislation. In the\npresent case >>>two<<< such bases for entry could be relevant — the poli"
+        },
+        {
+          "text": "one",
+          "start_position": 19780,
+          "end_position": 19783,
+          "parsed_value": 1.0,
+          "context": "n, the importance of the right breached is a high >>>one<<<. Section 21 New\nZealand Bill of Rights Act 1990 p"
+        },
+        {
+          "text": "five",
+          "start_position": 20382,
+          "end_position": 20386,
+          "parsed_value": 5.0,
+          "context": "ntry and the search is high. Drugs found\nincluded >>>five<<< tabs of LSD, 20 red pills, 12 white/green pills a"
+        },
+        {
+          "text": "five",
+          "start_position": 21028,
+          "end_position": 21032,
+          "parsed_value": 5.0,
+          "context": "is, not possession for sale or supply. There were >>>five<<< tabs of LSD only found. The most serious of the\na"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

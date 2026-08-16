@@ -1,0 +1,240 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "McCallum v Police",
+    "year": 2014,
+    "citation": "[2014] NZHC 1135",
+    "court": "NZHC",
+    "court_location": "Timaru",
+    "judge_name": "Heath J",
+    "counsel_prosecution": "N M Willcocks; Crown Solicitor, Timaru",
+    "counsel_defence": "C S Withnall QC; Dean & Associates, Timaru"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving motor vehicle while proportion of alcohol in breath exceeded 400 micrograms of alcohol per litre of breath",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against conviction; District Court found evidence admissible under s 30 Evidence Act 2006; High Court found no impropriety and evidence admissible in any event"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Breath screening test and evidential breath test results",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 22",
+        "description": "Alleged arbitrary detention when officer asked defendant to accompany him outside bar",
+        "quote": "Mr Withnall submitted that the officer exercised a power to require Mr McCallum to go outside the bar area to undergo a breath screening test, without statutory authorisation to do so. Thus, it is contended, that Mr McCallum was then subject to a arbitrary detention contrary to s 22 of the New Zealand Bill of Rights Act 1990."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "High Court found no detention occurred; District Court had found arbitrary detention but admitted evidence under s 30"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "With respect, I think the Judge erred in holding that there had been a detention. In the circumstances disclosed in Mr McCallum's own evidence, I do not agree that he was required to go outside the hotel. He was asked to do so, and complied. Nor was he taken to another place. He remained at the hotel. The difference was that he was outside on the verandah, rather than inside the bar area. The evidence was admissible, in any event. Section 30 was not engaged.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "High Court found no NZBORA breach occurred, so s 30 analysis not engaged"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "High Court found s 30 was not engaged because there was no impropriety. District Court had conducted s 30 analysis but High Court overturned that finding on appeal."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Wynn-Williams CA400/03, 15 June 2004",
+        "case_name": "R v Wynn-Williams",
+        "neutral_citation": "CA400/03",
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Pedersen (2004) 21 CRNZ 580 (CA)",
+        "case_name": "R v Pedersen",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "Pinner v Everett [1969] 3 All ER 257",
+        "case_name": "Pinner v Everett",
+        "neutral_citation": null,
+        "court": "UKHL",
+        "year": 1969
+      }
+    ],
+    "precedent_application": "Court applied Court of Appeal decisions in Wynn-Williams and Pedersen regarding interpretation of 'driver' in s 68(1)(a) Land Transport Act 1998. These cases established that 'driver' has a less restrictive interpretation than 'driving' and requires a proximate connection to actual driving on the road, such that there must be no intervention of time, circumstance and conduct that separates the person from the road and the act of driving.",
+    "specific_reasoning": "Court found that given the close proximity in time between McCallum driving to the hotel and the breath test being administered, and the fact he remained at the hotel premises (merely moving from inside to the verandah), there was sufficient proximity for s 68(1)(a) to apply. The Court distinguished situations where a person might be at home hours after driving, which would not satisfy the proximity requirement."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Breath screening test and evidential breath test results",
+        "admissible": true,
+        "reason": "No impropriety found; defendant was a 'driver' within meaning of s 68(1)(a) Land Transport Act 1998 due to proximate connection to driving; no detention occurred as defendant voluntarily accompanied officer",
+        "quote": "The evidence was admissible, in any event. Section 30 was not engaged."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved interpretation of when a person ceases to be a 'driver' for purposes of random breath testing under Land Transport Act 1998. High Court disagreed with District Court's finding that there had been an arbitrary detention, finding instead that defendant voluntarily complied with request to step outside.",
+    "reasoning_summary": "High Court allowed appeal on different grounds than argued. While District Court had found arbitrary detention but admitted evidence under s 30, High Court found no detention occurred at all because defendant voluntarily accompanied officer and was not taken to another place. Court also found defendant remained a 'driver' within s 68(1)(a) due to proximate connection to driving, applying Court of Appeal precedents on purposive interpretation of the provision."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "This case is unusual in that the High Court overturned the District Court's finding of impropriety, holding that s 30 was not engaged at all. The District Court had conducted a s 30 analysis (referenced at paras [34]-[38] of the DC judgment) but the High Court found this was unnecessary because no NZBORA breach occurred. Therefore all s 30(3) factors are marked as not engaged in the High Court decision.",
+    "processed_date": "2026-07-30T13:41:02.833339",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.56,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:41:02.833966",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "six",
+          "start_position": 2977,
+          "end_position": 2980,
+          "parsed_value": 6.0,
+          "context": "ing or obtaining a driver licence for a period of >>>six<<< months. 3 Immediately after the sentence\nhad been"
+        },
+        {
+          "text": "two",
+          "start_position": 3231,
+          "end_position": 3234,
+          "parsed_value": 2.0,
+          "context": "[3]\nMr McCallum appeals against his conviction on >>>two<<< grounds. The first is that the District Court Jud"
+        },
+        {
+          "text": "three",
+          "start_position": 4408,
+          "end_position": 4413,
+          "parsed_value": 3.0,
+          "context": " suggested\nthat the delay could have been between >>>three<<< and five minutes. While the Judge accepted the Se"
+        },
+        {
+          "text": "five",
+          "start_position": 4418,
+          "end_position": 4422,
+          "parsed_value": 5.0,
+          "context": "\nthat the delay could have been between three and >>>five<<< minutes. While the Judge accepted the Sergeant's\n"
+        },
+        {
+          "text": "two",
+          "start_position": 4720,
+          "end_position": 4723,
+          "parsed_value": 2.0,
+          "context": "cCallum to “come and have a chat”. He did this on >>>two<<< occasions. 5 Mr McCallum\nfollowed the officer out"
+        },
+        {
+          "text": "three",
+          "start_position": 6475,
+          "end_position": 6480,
+          "parsed_value": 3.0,
+          "context": "me of the accident.”\n[11]\nSection 68(1) envisages >>>three<<< situations in which that power may be exercised:\n"
+        },
+        {
+          "text": "one",
+          "start_position": 13661,
+          "end_position": 13664,
+          "parsed_value": 1.0,
+          "context": "gment in Pedersen that it recognised the issue as >>>one<<< of degree.\nJohn Hansen J said:\n“[30]\nThis Court a"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

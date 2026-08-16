@@ -1,0 +1,265 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Perston v Police",
+    "year": 2018,
+    "citation": "[2018] NZHC 910",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Venning J",
+    "counsel_prosecution": "A McConachy; Crown Solicitor, Auckland",
+    "counsel_defence": "M English and S Giles; Public Defence Service, Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of methamphetamine for supply, possession of utensils to consume methamphetamine, possession of cannabis, possession of firearms, possession of ammunition and receiving stolen property",
+    "offence_categories": [
+      "drugs",
+      "firearms",
+      "property"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court pre-trial ruling by Judge N J Sainsbury delivered 2 February 2018"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Cannabis, methamphetamine (in excess of 237 grams), two firearms and ammunition found in garage; another firearm and stolen property found in house; items consistent with supply and use of methamphetamine",
+    "evidence_categories": [
+      "drugs_physical",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure",
+        "quote": "In this case there was an unlawful search (and seizure) of Mr Perston's property."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The police breached s 21 NZBORA by exceeding their implied licence to be on the property"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The Crown accepts that the police breached the terms of their implied licence to be on the property by waiting on it for other officers to arrive before effecting Mr Perston's arrest. The Crown accept that the evidence was therefore improperly obtained",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "In my judgment the breach and seriousness of the intrusion in this case was no more than moderately serious.",
+      "note": "Court found the right important and intrusion serious, but qualified this as 'no more than moderately serious' given the circumstances"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "I accept that the police actions were not done in bad faith. While they were deliberate, in that they stayed on the property, they did not deliberately decide to act unlawfully. The Judge found they were incompetent.",
+      "note": "Court accepted lack of bad faith and characterized as incompetence rather than deliberate unlawfulness"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The material evidence found is real evidence. It is physical evidence. It is significant and compelling evidence of criminal activity.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Class A drug offending is serious offending particularly when combined with the presence of firearms. The seriousness of the offending supports the admission.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There were no investigatory techniques beyond those used that were practically available to police. They had no lawful alternative means to investigate the serious offending which effectively presented itself to them.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "There is no effective alternative remedy to the exclusion of the evidence.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The impropriety was not necessary to avoid any apprehended physical danger to the police or others.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no particular urgency.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Police had good reason to go to the address (breach of bail and dangerous driving)",
+        "direction": "favours_admission",
+        "quote": "The police had good reason to go to the address: first, because Mr Perston was bailed to the address and he had breached a bail curfew condition. He could have been arrested without warrant for that breach."
+      },
+      {
+        "description": "Gradations of privacy expectation within residential property",
+        "direction": "favours_admission",
+        "quote": "As the Supreme Court accepted in Hamed v R there may be gradations of the expectation of privacy even within a residential property. There will be less expectations of privacy in relation to the garden and the garages and outbuildings."
+      },
+      {
+        "description": "Police remained outside dwelling and only entered open garage to arrest",
+        "direction": "favours_admission",
+        "quote": "While there were a number of police on the property they remained outside the dwelling at all relevant times. They only entered the garage (which was open at all times) to arrest Mr Perston."
+      },
+      {
+        "description": "No operative connection between unlawful actions and discovery of evidence",
+        "direction": "favours_admission",
+        "quote": "While for present purposes I accept Mr English's argument that the use of the infra-red imaging, the number of police, the check of the exterior of the property, and the lifting of the tarpaulin were all in breach of the implied licence to be on the property, and thus unlawful, none of those actions had any operative connection with the discovery of the evidence."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I do not accept Mr English's submission that if the evidence is not excluded in this case the integrity of the justice system will be affected because defendants will consider there is no consequence when the police act unlawfully. Each case will be determined on its own facts. In an appropriate case the evidence will be excluded. However, this is not a case which requires the evidence to be excluded. The admission of the evidence will not undermine the credibility of the criminal justice system or affect public confidence in it.",
+      "note": null
+    },
+    "note": "Court concluded: 'Having reviewed the various considerations and balanced them, like the Judge I am satisfied that the considerations weighing against admission, the right breached and the nature of the intrusion are outweighed by the seriousness of the alleged offending and the value of the evidence in this case.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Balsley [2013] NZCA 258",
+        "case_name": "R v Balsley",
+        "neutral_citation": "[2013] NZCA 258",
+        "court": "NZCA",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Perston [2018] NZDC 1471",
+        "case_name": "R v Perston",
+        "neutral_citation": "[2018] NZDC 1471",
+        "court": "NZDC",
+        "year": 2018
+      }
+    ],
+    "precedent_application": "Court applied Hamed v R on gradations of privacy expectation within residential property and the principle that breach of NZBORA strengthens case for exclusion. Distinguished R v Balsley on facts - Balsley involved more intrusive search of locked garage with multiple rooms, whereas here garage was open and cannabis smell was immediately noticeable.",
+    "specific_reasoning": "Court accepted appellant's reliance on R v Balsley principle that where police find evidence in breach that would justify search, s 30 analysis must account for subsequent search, but distinguished on factual basis of intrusiveness"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All evidence obtained from search (cannabis, methamphetamine, firearms, ammunition, stolen property, drug utensils)",
+        "admissible": true,
+        "reason": "Considerations weighing against admission (right breached and nature of intrusion) outweighed by seriousness of alleged offending and value of evidence",
+        "quote": "Having reviewed the various considerations and balanced them, like the Judge I am satisfied that the considerations weighing against admission, the right breached and the nature of the intrusion are outweighed by the seriousness of the alleged offending and the value of the evidence in this case. The evidence was properly admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved multiple alleged unlawful police actions (infra-red imaging from helicopter, large numbers of police, exceeding implied licence, search of motorcycle, walk around property) but court found only the exceeding of implied licence was operative in discovering evidence. Police were pursuing appellant for dangerous driving on motorcycle and breach of bail when evidence was discovered.",
+    "reasoning_summary": "High Court dismissed appeal from District Court ruling admitting evidence. While accepting evidence was improperly obtained through breach of s 21 NZBORA (police exceeded implied licence by remaining on property), court found breach was moderately serious, not done in bad faith but through incompetence, and was outweighed by serious nature of Class A drug offending with firearms and the significant quality of real evidence obtained. No alternative investigatory techniques available and no effective alternative remedy. Admission would not undermine credibility of justice system."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment with explicit engagement of s 30 factors. Court addressed all statutory factors and provided detailed reasoning for balancing exercise. Only minor uncertainty relates to whether 'incompetence' should be characterized as 'inadvertent' or 'negligent' - chose 'inadvertent' as court emphasized police did not deliberately decide to act unlawfully.",
+    "processed_date": "2026-07-30T16:05:14.563934",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.95,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:05:14.564370",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 3084,
+          "end_position": 3087,
+          "parsed_value": 1.0,
+          "context": "im as the\nmotorcyclist. More officers arrived. At >>>one<<< point a couple of officers wandered around the ba"
+        },
+        {
+          "text": "one",
+          "start_position": 3171,
+          "end_position": 3174,
+          "parsed_value": 1.0,
+          "context": "ed around the back of the\nhouse. At another point >>>one<<< of the officers removed a tarpaulin to reveal a m"
+        },
+        {
+          "text": "one",
+          "start_position": 3275,
+          "end_position": 3278,
+          "parsed_value": 1.0,
+          "context": "torbike. Up to 11 officers\nwere at the address at >>>one<<< stage.\n[5]\nEventually Constable Shepherd returned"
+        },
+        {
+          "text": "two",
+          "start_position": 4103,
+          "end_position": 4106,
+          "parsed_value": 2.0,
+          "context": "o the discovery of the cannabis, methamphetamine, >>>two<<<\nfirearms and ammunition in the garage. Items cons"
+        },
+        {
+          "text": "one",
+          "start_position": 8727,
+          "end_position": 8730,
+          "parsed_value": 1.0,
+          "context": "ely drawn to the property having been involved in >>>one<<< way or another with the pursuit.\nThe unlawfulness"
+        },
+        {
+          "text": "three",
+          "start_position": 12245,
+          "end_position": 12250,
+          "parsed_value": 3.0,
+          "context": "drug offending and drug offending associated with >>>three<<< firearms. A substantial amount\nof methamphetamine"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

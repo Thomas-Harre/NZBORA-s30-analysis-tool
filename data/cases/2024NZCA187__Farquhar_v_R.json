@@ -1,0 +1,295 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Farquhar v R",
+    "year": 2024,
+    "citation": "[2024] NZCA 187",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Gault J (Ellis J, Gault J, Cull J)",
+    "counsel_prosecution": "S R Lamb; Crown Law Office | Te Tari Ture o te Karauna, Wellington",
+    "counsel_defence": "E Huda"
+  },
+  "charges_context": {
+    "nature_of_charges": "Cultivating cannabis and possession of cannabis for supply",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for leave to appeal declined; District Court ruling admitting evidence upheld"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence seized pursuant to search warrant: 16 mature cannabis plants, 61 seedlings, 1.427 kilograms of dried cannabis bud, and associated cultivation equipment",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search and seizure",
+        "quote": "any evidence obtained from a search warrant which was obtained from that evidence is also unfairly obtained, and obtained in breach of Mr Farquhar's right to be secure against unreasonable search."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Evidence obtained in breach of s 21 right to be secure against unreasonable search, arising from trespass by police officers when gathering information for search warrant application"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "any evidence obtained from a search warrant which was obtained from that evidence is also unfairly obtained, and obtained in breach of Mr Farquhar's right to be secure against unreasonable search.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "the rights to be free from unreasonable search and the privacy interests breached in respect of the trespasses were important rights, but that it was important to note that the bulk of the breaches here related to the neighbour's rights. The Judge considered that the seriousness of the intrusion on Mr Farquhar was minimal, and the possible fingertip intrusion was bordering on trivial.",
+      "note": "District Court found rights important but intrusion minimal; Court of Appeal agreed: 'any trespass onto Mr Farquhar's property was trivial, being at most an intrusion of the constable's fingers atop the fence'"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "technical",
+      "direction": "favours_admission",
+      "quote": "trespasses onto private land will always be regarded seriously, and the police should have been alive to the fact that they were technically trespassing on the woman's land... The Judge considered that the breach, in this respect, was technical at best... there is no suggestion of bad faith by the police.",
+      "note": "District Court characterized as technical; Court of Appeal noted no bad faith"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the nature and quality of the evidence was strong. That favoured admissibility and, indeed without the evidence, the charges could not be established... The evidence obtained under the search is central to the Crown case — it is cogent evidence of drug offending.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Judge said the offending appeared to be moderately serious.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "technically, the police could have obtained permission from the woman, or her representative, to make their observations of the next-door property, but that, given her state of mind, this was probably a somewhat artificial requirement.",
+      "note": "Court acknowledged alternative existed but was impractical"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "The Judge accepted that, realistically, there were no remedies other than exclusion that could be applied.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "The Judge also acknowledged that it probably could not be argued there was any urgency or danger in the situation.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Inevitable discovery - warrant could have been obtained from initial lawful observations",
+        "direction": "favours_admission",
+        "quote": "given that a search warrant could probably have been obtained from Constable Bremner's initial observation, the discovery was inevitable and there had been no material detriment to Mr Farquhar... Even excluding the evidence from the second and third visits from the search warrant application, a warrant would likely have been granted."
+      },
+      {
+        "description": "Trespass primarily affected neighbour's rights, not defendant's",
+        "direction": "favours_admission",
+        "quote": "the bulk of the breaches here related to the neighbour's rights... Trespass on the woman's neighbouring property affected her rights, not Mr Farquhar's; in our view it is questionable whether his right under s 21 of the New Zealand Bill of Rights Act 1990 is engaged by that trespass at all."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Technical breach with minimal intrusion on defendant's rights",
+      "quote": "while there was technically an illegality, the balance overwhelmingly favoured admission of the evidence. The evidence was strong and its exclusion would not be proportionate to the impropriety."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court of Appeal discussed the principle that centrality of evidence does not automatically favour admission and that effective and credible justice may favour exclusion, but did not expressly invoke this limb in the balancing exercise for this case"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "W (CA624/2022) v R [2023] NZCA 397",
+        "case_name": "W v R",
+        "neutral_citation": "[2023] NZCA 397",
+        "court": "NZCA",
+        "year": 2023
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Toki [2017] NZCA 513, [2018] 2 NZLR 362",
+        "case_name": "R v Toki",
+        "neutral_citation": "[2017] NZCA 513",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "R v Hoare CA310/04, 21 April 2005",
+        "case_name": "R v Hoare",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2005
+      },
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73, [2018] 2 NZLR 1",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      }
+    ],
+    "precedent_application": "Court applied W v R criteria for leave to appeal from pre-trial decisions. Court cited Hamed, Toki and Hoare for the proposition that effective and credible justice encompasses both bringing offenders to justice and not condoning improprieties, and that admission of evidence where rules are broken will not encourage adequate training of police.",
+    "specific_reasoning": "Court applied W v R framework to conclude that leave should be declined because: (1) merits not strong - s 30 decisions are highly evaluative and fact-specific; (2) matter could be revisited at trial; (3) no novel question of law; (4) appeal would delay trial. Court distinguished this from cases warranting leave by noting it was a routine application of settled s 30 principles."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Physical evidence seized pursuant to search warrant (cannabis plants, seedlings, dried cannabis, cultivation equipment)",
+        "admissible": true,
+        "reason": "While evidence was improperly obtained through trespass, exclusion would not be proportionate to the impropriety given the technical nature of the breach, minimal intrusion on defendant's rights, strong quality of evidence, and inevitable discovery",
+        "quote": "while there was technically an illegality, the balance overwhelmingly favoured admission of the evidence. The evidence was strong and its exclusion would not be proportionate to the impropriety."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This was a leave to appeal application, not a substantive appeal. The Court of Appeal was reviewing the District Court's s 30 balancing exercise for the purpose of determining whether leave should be granted. The impropriety involved police trespass on a neighbour's property (not the defendant's) to gather information for a search warrant application. The Court of Appeal noted it was questionable whether the defendant's s 21 rights were even engaged by trespass on the neighbour's property.",
+    "reasoning_summary": "The Court of Appeal declined leave to appeal, finding the District Court's s 30 balancing exercise was not clearly erroneous. The impropriety was characterized as technical, involving at most minimal intrusion onto the defendant's property. The trespass primarily affected the neighbour's rights. The evidence was strong and central to the prosecution case. A warrant would likely have been granted based on lawful initial observations alone (inevitable discovery). The Court emphasized that s 30 decisions are highly evaluative and fact-specific, and this case involved routine application of settled principles rather than any novel issue warranting appellate intervention."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [
+      "s30_2b_balance.effective_credible_justice.engaged"
+    ],
+    "reviewer_notes": "The Court of Appeal discussed the principle that effective and credible justice may favour exclusion and that centrality of evidence does not automatically favour admission (paragraphs 27-29), but did not expressly invoke this limb of s 30(2)(b) in its own balancing analysis. I coded this as not engaged because the discussion appears to be addressing the legal framework generally rather than applying it to this specific case. The District Court judgment also did not expressly invoke this limb. A reviewer should confirm this interpretation.",
+    "processed_date": "2026-07-30T19:41:17.337530",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 0.92,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:41:17.338231",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 2669,
+          "end_position": 2674,
+          "parsed_value": 3.0,
+          "context": "5]\nThe Crown alleges that Mr Farquhar constructed >>>three<<< indoor growing structures inside a bunker below\nh"
+        },
+        {
+          "text": "two",
+          "start_position": 2864,
+          "end_position": 2867,
+          "parsed_value": 2.0,
+          "context": "avy, dead-\nbolted metal door. The bunker included >>>two<<< grow tents with a large container for growing can"
+        },
+        {
+          "text": "six",
+          "start_position": 3438,
+          "end_position": 3441,
+          "parsed_value": 6.0,
+          "context": "rent variations of seedlings. The second tent had\n>>>six<<< bags of dried cannabis. Four of the bags containe"
+        },
+        {
+          "text": "Four",
+          "start_position": 3466,
+          "end_position": 3470,
+          "parsed_value": 4.0,
+          "context": ". The second tent had\nsix bags of dried cannabis. >>>Four<<< of the bags contained cannabis buds and the remai"
+        },
+        {
+          "text": "two",
+          "start_position": 3525,
+          "end_position": 3528,
+          "parsed_value": 2.0,
+          "context": "he bags contained cannabis buds and the remaining >>>two<<< contained\nstalks. The total weight of cannabis bu"
+        },
+        {
+          "text": "two",
+          "start_position": 3736,
+          "end_position": 3739,
+          "parsed_value": 2.0,
+          "context": "tances leading to the warrant\n[6]\nOn 27 May 2020, >>>two<<< police constables were assisting a woman who was "
+        },
+        {
+          "text": "Three",
+          "start_position": 5217,
+          "end_position": 5222,
+          "parsed_value": 3.0,
+          "context": "eft the address, he informed Sergeant Cunningham. >>>Three<<< days later, on 30\nMay 2020 at around 3.30 am, Con"
+        },
+        {
+          "text": "one",
+          "start_position": 6373,
+          "end_position": 6376,
+          "parsed_value": 1.0,
+          "context": "the fence, he would have had to put\nhis foot onto >>>one<<< of the rails of the fence and possibly put his ha"
+        },
+        {
+          "text": "one",
+          "start_position": 14643,
+          "end_position": 14646,
+          "parsed_value": 1.0,
+          "context": "lt of the police committing trespass on more than\n>>>one<<< occasion. Noting that the Judge accepted this but"
+        },
+        {
+          "text": "seven",
+          "start_position": 20656,
+          "end_position": 20661,
+          "parsed_value": 7.0,
+          "context": "Misuse of Drugs Act 1975, s 9(1): maximum penalty >>>seven<<< years' imprisonment.\n3\nMisuse of Drugs Act, s 6(1"
+        },
+        {
+          "text": "eight",
+          "start_position": 20733,
+          "end_position": 20738,
+          "parsed_value": 8.0,
+          "context": "3\nMisuse of Drugs Act, s 6(1)(f): maximum penalty >>>eight<<< years' imprisonment.\n4\nR v Farquhar, above n 1.\n5"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

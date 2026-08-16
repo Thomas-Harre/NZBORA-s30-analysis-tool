@@ -1,0 +1,709 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Harrison",
+    "year": 2014,
+    "citation": "[2014] NZHC 2246",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Mallon J",
+    "counsel_prosecution": "G Burston and J A Eng",
+    "counsel_defence": "S J Gill for Mr Harrison; K R Smith for Mr Pakai"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder and discharging a firearm with reckless disregard for the safety of others",
+    "offence_categories": [
+      "violence",
+      "firearms"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility application by Crown"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Covertly recorded statements made by defendants while in custody - statements to undercover police officers in cells and statements in prison van",
+    "evidence_categories": [
+      "statement_confession",
+      "surveillance_video"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(4)",
+        "description": "Right to refrain from making a statement when arrested or detained",
+        "quote": "It was said that the statements were improperly obtained on two principal grounds. First, the statements were obtained in breach of Mr Harrison's right to silence when arrested or detained."
+      },
+      {
+        "provision": "s 24(c)",
+        "description": "Right to consult and instruct a lawyer",
+        "quote": "It was also said that the statements were obtained in breach of Mr Harrison's right to consult and instruct a lawyer: New Zealand Bill of Rights Act 1990, s 24(c)."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The right of a person arrested and detained to refrain from making a statement is a fundamental one. The intrusion into that right is serious."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "multiple",
+    "quote": "I conclude that the statements made to the undercover police officers in the cells were obtained unfairly and therefore improperly.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "On the other hand the right of a person arrested and detained to refrain from making a statement is a fundamental one. The intrusion into that right is serious.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "There is no suggestion that the police acted in bad faith. The guidance provided to the police in this area is not particularly clear and the police made every effort to comply with the law.",
+      "note": "Court found no bad faith but did not positively characterise the impropriety as deliberate, reckless, or inadvertent"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "On one hand the alleged offending is very serious and the Crown considers the evidence to be important in undermining the claim of self-defence.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no physical danger or urgency to warrant this intrusion.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no physical danger or urgency to warrant this intrusion.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Police experiencing difficulties investigating the matter due to reluctance of gang members to provide information",
+        "direction": "favours_admission",
+        "quote": "The police were experiencing difficulties investigating the matter. Those factors favour admission of the evidence."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Admitting evidence which subverts the right to silence harms the credibility of the justice system.",
+      "note": null
+    },
+    "note": "Court conducted balancing exercise weighing factors favouring admission against factors favouring exclusion"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Herbert [1990] 2 SCR 151",
+        "case_name": "R v Herbert",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1990
+      },
+      {
+        "verbatim": "Broyles v R [1991] 3 SCR 595",
+        "case_name": "Broyles v R",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1991
+      },
+      {
+        "verbatim": "R v Liew [1999] 3 SCR 227",
+        "case_name": "R v Liew",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Barlow (1995) 14 CRNZ 9 (CA)",
+        "case_name": "R v Barlow",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Hartley CA6/02, 9 May 2002",
+        "case_name": "R v Hartley",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Szeto CA240/98, 30 September 1998",
+        "case_name": "R v Szeto",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1998
+      },
+      {
+        "verbatim": "Wichman v R [2014] NZCA 339",
+        "case_name": "Wichman v R",
+        "neutral_citation": "[2014] NZCA 339",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Kumar [2013] NZHC 3487",
+        "case_name": "R v Kumar",
+        "neutral_citation": "[2013] NZHC 3487",
+        "court": "NZHC",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Cummings [2014] NZHC 1025",
+        "case_name": "R v Cummings",
+        "neutral_citation": "[2014] NZHC 1025",
+        "court": "NZHC",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Wallace HC Wellington CRI-2007-083-1608, 20 February 2009",
+        "case_name": "R v Wallace",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2009
+      }
+    ],
+    "precedent_application": "Court reviewed Canadian Supreme Court decisions establishing the 'active elicitation' test (Herbert, Broyles, Liew) and New Zealand Court of Appeal cases applying that test in different contexts (Barlow, Hartley, Szeto, Wichman). Court noted that existing NZ precedents involved different factual situations and that there was no binding appellate authority on statements to undercover officers posing as prisoners where defendant is in custody.",
+    "specific_reasoning": "Court adopted the elicitation test but applied it cautiously in the context of undercover officers posing as prisoners. Court held that where state involvement is through undercover police officers posing as fellow prisoners, the purpose is to elicit incriminating statements, which may be done subtly but is elicitation nonetheless. Court found that the officers' skilful and subtle questioning breached the Chief Justice's Practice Note and enabled information to be given to police which was not given on arrest, thereby undermining Harrison's choice not to answer his accusers."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Statements to undercover police officers in cells",
+        "admissible": false,
+        "reason": "Statements obtained unfairly and improperly through subtle questioning that breached right to silence and Chief Justice's Practice Note; exclusion proportionate to impropriety",
+        "quote": "The application for an order that the statements made to the two undercover officers at the Lower Hutt District Court cells on 17 September 2013 are admissible is declined."
+      },
+      {
+        "evidence_category": "Statements in prison van",
+        "admissible": true,
+        "reason": "Statements were voluntary and not elicited by police; police simply recorded them pursuant to lawful warrant",
+        "quote": "The application for an order that the statements made in the prison van on 17 September 2013 are admissible is granted.",
+        "note": "The statements the defendants made to each other were voluntary. They were not elicited by the police. The police simply recorded them pursuant to a lawful warrant."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved sophisticated undercover operation with surveillance warrant. Two undercover officers posed as prisoners and were placed in cells with defendant. Officers had detailed briefing about defendant and alleged offending. Conversation lasted over 2 hours. Court provided detailed appendix summarizing the flow of conversation. Case involved gang context (Mongrel Mob) and reluctance of witnesses to cooperate with police.",
+    "reasoning_summary": "Court found that while police acted in good faith and faced difficulties investigating serious offending, the undercover officers' subtle and skilful questioning constituted improper elicitation that breached the defendant's fundamental right to silence. The officers steered conversation back to the offending, asked follow-up questions, and used their training and background information to obtain statements. This unfairly enabled police to obtain indirectly what could not be obtained directly. Balancing factors, court found exclusion proportionate because: (1) right to silence is fundamental and intrusion was serious; (2) no physical danger or urgency; (3) admitting such evidence harms credibility of justice system. These factors outweighed seriousness of offending, importance of evidence, and investigative difficulties. Prison van statements admitted as voluntary and not elicited."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a detailed and well-reasoned judgment that carefully applies the elicitation test in a novel context. The court's analysis of the conversation (with detailed appendix) provides clear basis for findings. The mixed outcome (exclusion of cell statements, admission of van statements) demonstrates careful application of principles to different factual scenarios.",
+    "processed_date": "2026-07-30T13:45:36.132853",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.79,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:45:36.133216",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1207,
+          "end_position": 1210,
+          "parsed_value": 2.0,
+          "context": "cation concerns statements made by Mr Harrison to >>>two<<<\nundercover police officers, who were placed in th"
+        },
+        {
+          "text": "two",
+          "start_position": 1648,
+          "end_position": 1651,
+          "parsed_value": 2.0,
+          "context": "lication in respect of the\nstatements made to the >>>two<<< undercover police officers, but not in respect of"
+        },
+        {
+          "text": "two",
+          "start_position": 1912,
+          "end_position": 1915,
+          "parsed_value": 2.0,
+          "context": "nts to the officers were improperly obtained 4 on\n>>>two<<< principal grounds. 5 First, the statements were o"
+        },
+        {
+          "text": "One",
+          "start_position": 3652,
+          "end_position": 3655,
+          "parsed_value": 1.0,
+          "context": "ord. Mr Pakai discharged a firearm several times. >>>One<<< of the\nrounds entered Mr Matalasi's abdomen.\n(e)\n"
+        },
+        {
+          "text": "two",
+          "start_position": 6536,
+          "end_position": 6539,
+          "parsed_value": 2.0,
+          "context": "ded the review of plans prepared by\nDSS Mackie by >>>two<<< senior officers and legal advice. These steps wer"
+        },
+        {
+          "text": "two",
+          "start_position": 7993,
+          "end_position": 7996,
+          "parsed_value": 2.0,
+          "context": "nications in the prison\nvan. It also advised that >>>two<<< undercover police officers, posing as prisoners, "
+        },
+        {
+          "text": "two",
+          "start_position": 9689,
+          "end_position": 9692,
+          "parsed_value": 2.0,
+          "context": "\nThe cells at the court\n[14]\nIn between the above >>>two<<< prison van conversations, Mr Harrison was brought"
+        },
+        {
+          "text": "two",
+          "start_position": 9768,
+          "end_position": 9771,
+          "parsed_value": 2.0,
+          "context": " Mr Harrison was brought into the cells where the >>>two<<<\nundercover officers were present. The conversatio"
+        },
+        {
+          "text": "three",
+          "start_position": 9835,
+          "end_position": 9840,
+          "parsed_value": 3.0,
+          "context": "ficers were present. The conversation between the >>>three<<< of them commenced immediately\nand ended two hours"
+        },
+        {
+          "text": "two",
+          "start_position": 9881,
+          "end_position": 9884,
+          "parsed_value": 2.0,
+          "context": "the three of them commenced immediately\nand ended >>>two<<< hours and nine minutes later when Mr Harrison was"
+        },
+        {
+          "text": "nine",
+          "start_position": 9895,
+          "end_position": 9899,
+          "parsed_value": 9.0,
+          "context": "hem commenced immediately\nand ended two hours and >>>nine<<< minutes later when Mr Harrison was taken from the"
+        },
+        {
+          "text": "four",
+          "start_position": 10398,
+          "end_position": 10402,
+          "parsed_value": 4.0,
+          "context": " or so into the\nconversation and later for around >>>four<<< minutes when Mr Harrison was called into court.\n["
+        },
+        {
+          "text": "two",
+          "start_position": 10582,
+          "end_position": 10585,
+          "parsed_value": 2.0,
+          "context": " the men were from and\nwhat they were in for. The >>>two<<< men said that they were in custody for supply. On"
+        },
+        {
+          "text": "One",
+          "start_position": 10633,
+          "end_position": 10636,
+          "parsed_value": 1.0,
+          "context": "wo men said that they were in custody for supply. >>>One<<< of the officers said he\nwas from Tokoroa which le"
+        },
+        {
+          "text": "ten",
+          "start_position": 11216,
+          "end_position": 11219,
+          "parsed_value": 10.0,
+          "context": "Mr\nHarrison said that he was released from prison >>>ten<<< years ago and that he was trying to change his li"
+        },
+        {
+          "text": "three",
+          "start_position": 11798,
+          "end_position": 11803,
+          "parsed_value": 3.0,
+          "context": " why he was in the cells.\nThese matters fell into >>>three<<< broad categories.\n“(a)\nInformation about the shoo"
+        },
+        {
+          "text": "six",
+          "start_position": 12099,
+          "end_position": 12102,
+          "parsed_value": 6.0,
+          "context": "e told the officers that he\nwas attacked by about >>>six<<< guys. He indicated a gun was used and that it was"
+        },
+        {
+          "text": "one",
+          "start_position": 12185,
+          "end_position": 12188,
+          "parsed_value": 1.0,
+          "context": "d and that it was removed\nfrom the other guys. At >>>one<<< stage he said that the police listen in on anythi"
+        },
+        {
+          "text": "two",
+          "start_position": 13295,
+          "end_position": 13298,
+          "parsed_value": 2.0,
+          "context": " Pakai was his nephew as well as his prospect for >>>two<<< years and that he was loyal.\nHe said he ‘patched "
+        },
+        {
+          "text": "three",
+          "start_position": 13362,
+          "end_position": 13367,
+          "parsed_value": 3.0,
+          "context": "t he was loyal.\nHe said he ‘patched him up’ about >>>three<<< months ago and that Mr Pakai looked after\nhim whe"
+        },
+        {
+          "text": "two",
+          "start_position": 13718,
+          "end_position": 13721,
+          "parsed_value": 2.0,
+          "context": "nd\nand is suspected of other offending. There are >>>two<<< recent decisions of the High Court which have rea"
+        },
+        {
+          "text": "One",
+          "start_position": 13853,
+          "end_position": 13856,
+          "parsed_value": 1.0,
+          "context": " of this kind. Both decisions have been appealed. >>>One<<< appeal has been heard\nbut a decision has not yet "
+        },
+        {
+          "text": "three",
+          "start_position": 15054,
+          "end_position": 15059,
+          "parsed_value": 3.0,
+          "context": "were “actively elicited”. That test has come from >>>three<<< Canadian decisions. The Crown submits that,\ngiven"
+        },
+        {
+          "text": "two",
+          "start_position": 16506,
+          "end_position": 16509,
+          "parsed_value": 2.0,
+          "context": "ed on what is meant by elicitation. It identified >>>two<<< sets\nof factors that should be considered to dete"
+        },
+        {
+          "text": "one",
+          "start_position": 21170,
+          "end_position": 21173,
+          "parsed_value": 1.0,
+          "context": "f the statements. The conversation is in fact not >>>one<<< between two fellow prisoners. There may\nbe all so"
+        },
+        {
+          "text": "two",
+          "start_position": 21182,
+          "end_position": 21185,
+          "parsed_value": 2.0,
+          "context": "ents. The conversation is in fact not one between >>>two<<< fellow prisoners. There may\nbe all sorts of diffe"
+        },
+        {
+          "text": "two",
+          "start_position": 26020,
+          "end_position": 26023,
+          "parsed_value": 2.0,
+          "context": "34]\nMy assessment of the conversation is that the >>>two<<< officers gained an easy rapport with Mr Harrison."
+        },
+        {
+          "text": "one",
+          "start_position": 28023,
+          "end_position": 28026,
+          "parsed_value": 1.0,
+          "context": "rtionate to the impropriety in obtaining them. On >>>one<<< hand the alleged offending is very serious\nand th"
+        },
+        {
+          "text": "one",
+          "start_position": 28586,
+          "end_position": 28589,
+          "parsed_value": 1.0,
+          "context": " refrain from making a statement is a fundamental >>>one<<<. The\nintrusion into that right is serious. There "
+        },
+        {
+          "text": "two",
+          "start_position": 29405,
+          "end_position": 29408,
+          "parsed_value": 2.0,
+          "context": "tion for an order that the statements made to the >>>two<<< undercover officers at the Lower Hutt\nDistrict Co"
+        },
+        {
+          "text": "One",
+          "start_position": 29687,
+          "end_position": 29690,
+          "parsed_value": 1.0,
+          "context": "Appendix: summary of conversation in the cell\n[1]\n>>>One<<< of the undercover officers opened the conversatio"
+        },
+        {
+          "text": "One",
+          "start_position": 30396,
+          "end_position": 30399,
+          "parsed_value": 1.0,
+          "context": "to say that it\nwas me that shot this fella dead”. >>>One<<< of them pretended not to know about the incident "
+        },
+        {
+          "text": "One",
+          "start_position": 30549,
+          "end_position": 30552,
+          "parsed_value": 1.0,
+          "context": "him and went into more detail about the incident. >>>One<<< of the\nofficers asked “[t]he fella you shot in ho"
+        },
+        {
+          "text": "one",
+          "start_position": 31419,
+          "end_position": 31422,
+          "parsed_value": 1.0,
+          "context": "omething?” and whether\nhe was attacked by “[j]ust >>>one<<< fella?”. Mr Harrison said “[t]here was about half"
+        },
+        {
+          "text": "fifty",
+          "start_position": 32418,
+          "end_position": 32423,
+          "parsed_value": 50.0,
+          "context": "r Harrison again\nexplained that the guy owed him “>>>fifty<<< grand”. He said that the arrangement started when"
+        },
+        {
+          "text": "One",
+          "start_position": 32753,
+          "end_position": 32756,
+          "parsed_value": 1.0,
+          "context": "ndicated that a person was disarmed at the scene. >>>One<<< of the officers asked “so\none of your own got sho"
+        },
+        {
+          "text": "one",
+          "start_position": 32783,
+          "end_position": 32786,
+          "parsed_value": 1.0,
+          "context": "armed at the scene. One of the officers asked “so\n>>>one<<< of your own got shot bro?”. Mr Harrison said one "
+        },
+        {
+          "text": "one",
+          "start_position": 32832,
+          "end_position": 32835,
+          "parsed_value": 1.0,
+          "context": "\none of your own got shot bro?”. Mr Harrison said >>>one<<< of them started coming at them with the\nfirearm b"
+        },
+        {
+          "text": "One",
+          "start_position": 33026,
+          "end_position": 33029,
+          "parsed_value": 1.0,
+          "context": "manslaughter but that it had been nearly a month. >>>One<<< of the officers asked Mr Harrison “[w]hat\nabout t"
+        },
+        {
+          "text": "ten",
+          "start_position": 33142,
+          "end_position": 33145,
+          "parsed_value": 10.0,
+          "context": "a that's with you”. Mr Harrison left the cell for >>>ten<<< minutes at this point. When he\nreturned he told t"
+        },
+        {
+          "text": "One",
+          "start_position": 33528,
+          "end_position": 33531,
+          "parsed_value": 1.0,
+          "context": "ting little charges on them to keep them in jail. >>>One<<< of the officers asked Mr Harrison what\ncharges th"
+        },
+        {
+          "text": "one",
+          "start_position": 33876,
+          "end_position": 33879,
+          "parsed_value": 1.0,
+          "context": "arrison got bail. After this went on for a while, >>>one<<< of the\nofficers turned the conversation back to M"
+        },
+        {
+          "text": "One",
+          "start_position": 34630,
+          "end_position": 34633,
+          "parsed_value": 1.0,
+          "context": "d not think his bro would be getting out of jail. >>>One<<< of the officers asked if he was “here too”\nand “["
+        },
+        {
+          "text": "One",
+          "start_position": 35016,
+          "end_position": 35019,
+          "parsed_value": 1.0,
+          "context": "gard to the transaction they had been\ndiscussing. >>>One<<< of the officers again brought the conversation ba"
+        },
+        {
+          "text": "five",
+          "start_position": 35253,
+          "end_position": 35257,
+          "parsed_value": 5.0,
+          "context": "Harrison said that he would be looking at another >>>five<<< to 10 years in prison, that jail had been his\nhom"
+        },
+        {
+          "text": "One",
+          "start_position": 35369,
+          "end_position": 35372,
+          "parsed_value": 1.0,
+          "context": "st 25 years, and that he was on his first strike. >>>One<<< of the officers again steered the\nconversation ba"
+        },
+        {
+          "text": "one",
+          "start_position": 35904,
+          "end_position": 35907,
+          "parsed_value": 1.0,
+          "context": "blem in getting bail was his history. After about >>>one<<< hour and 10 minutes Mr Harrison left\nthe cell to "
+        },
+        {
+          "text": "four",
+          "start_position": 35988,
+          "end_position": 35992,
+          "parsed_value": 4.0,
+          "context": "n left\nthe cell to go to court but returned about >>>four<<< minutes later. He told the officers he thought hi"
+        },
+        {
+          "text": "One",
+          "start_position": 36481,
+          "end_position": 36484,
+          "parsed_value": 1.0,
+          "context": "11\n[8]\nThe conversation went on to other matters. >>>One<<< of the officers expressed concern, in relation to"
+        },
+        {
+          "text": "One",
+          "start_position": 36873,
+          "end_position": 36876,
+          "parsed_value": 1.0,
+          "context": " would\nhave been no problems if he had been paid. >>>One<<< of the officers asked whether Mr Harrison was\nsti"
+        },
+        {
+          "text": "One",
+          "start_position": 37112,
+          "end_position": 37115,
+          "parsed_value": 1.0,
+          "context": "lking about the Mongrel Mob smoking too much “P”. >>>One<<<\nof the officers returned the subject to Mr Pakai "
+        },
+        {
+          "text": "One",
+          "start_position": 37407,
+          "end_position": 37410,
+          "parsed_value": 1.0,
+          "context": "wait until they knew what the police had on them.\n>>>One<<< of the officers asked if his boy appeared with hi"
+        },
+        {
+          "text": "One",
+          "start_position": 37646,
+          "end_position": 37649,
+          "parsed_value": 1.0,
+          "context": "o in the\nprison van to stick to self-defence.\n[9]\n>>>One<<< of the officers commented that Mr Harrison would "
+        },
+        {
+          "text": "One",
+          "start_position": 37888,
+          "end_position": 37891,
+          "parsed_value": 1.0,
+          "context": "t at\nus first” and “that fits into self-defence”. >>>One<<< of the officers said this was “good thinking” and"
+        },
+        {
+          "text": "One",
+          "start_position": 38113,
+          "end_position": 38116,
+          "parsed_value": 1.0,
+          "context": "aid he had been in and out of prison a long time. >>>One<<< of the officers said that\nhe must “[j]ust about b"
+        },
+        {
+          "text": "One",
+          "start_position": 38663,
+          "end_position": 38666,
+          "parsed_value": 1.0,
+          "context": "or paperwork so they could go back to the prison.\n>>>One<<< of the officers then asked “[h]ow long's your boy"
+        },
+        {
+          "text": "two",
+          "start_position": 38773,
+          "end_position": 38776,
+          "parsed_value": 2.0,
+          "context": "rospecting for you?” Mr Harrison\nsaid it had been >>>two<<< years. One of the officers asked if Mr Harrison w"
+        },
+        {
+          "text": "One",
+          "start_position": 38784,
+          "end_position": 38787,
+          "parsed_value": 1.0,
+          "context": "for you?” Mr Harrison\nsaid it had been two years. >>>One<<< of the officers asked if Mr Harrison was going to"
+        },
+        {
+          "text": "three",
+          "start_position": 38906,
+          "end_position": 38911,
+          "parsed_value": 3.0,
+          "context": " Harrison responded that he patched him up “about >>>three<<< months ago”. He said that his bro had\n“went to pl"
+        },
+        {
+          "text": "One",
+          "start_position": 39140,
+          "end_position": 39143,
+          "parsed_value": 1.0,
+          "context": "id he did not get bail because he was not sorted. >>>One<<< of the officers asked “[h]ow\nmany documents they "
+        },
+        {
+          "text": "One",
+          "start_position": 39374,
+          "end_position": 39377,
+          "parsed_value": 1.0,
+          "context": " have. Mr Harrison again talked about his\nfamily. >>>One<<< of the officers left the cell apparently to see t"
+        },
+        {
+          "text": "one",
+          "start_position": 41326,
+          "end_position": 41329,
+          "parsed_value": 1.0,
+          "context": "galia was taken.\n9\nMr Pakai has pleaded guilty to >>>one<<< charge of unlawfully possessing a firearm and one"
+        },
+        {
+          "text": "one",
+          "start_position": 41376,
+          "end_position": 41379,
+          "parsed_value": 1.0,
+          "context": "one charge of unlawfully possessing a firearm and >>>one<<< charge of discharging\na firearm with reckless dis"
+        },
+        {
+          "text": "one",
+          "start_position": 47660,
+          "end_position": 47663,
+          "parsed_value": 1.0,
+          "context": "a statement freely made to a supposed friend, and >>>one<<< made to a police officer or other informer\nelicit"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

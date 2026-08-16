@@ -1,0 +1,643 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Grant v Police",
+    "year": 2021,
+    "citation": "[2021] NZHC 2297",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Nation J",
+    "counsel_prosecution": "J E Lancaster",
+    "counsel_defence": "J H M Eaton QC"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol and careless use of a motor vehicle",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court pre-trial admissibility ruling; leave granted"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Admission by Mr Grant that he was the driver of the vehicle, and subsequent breath and blood alcohol test results",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search - entry into home without proper consent under SSA",
+        "quote": "On the evidence of Constable Henare, Mr Grant's home had been entered and searched without the Police officers determining that the search was for a purpose authorised by s 92 and without giving Ms Grant the advice referred to in ss 93(b) and (c). Accordingly, pursuant to s 94, the search was unlawful."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The right to be secure from trespass and unreasonable search in the privacy of one's own home is one of the most fundamental in our society"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "It follows that the admission subsequently obtained from Mr Grant that he was the driver and then the results of the breath alcohol testing were obtained in consequence of an unlawful search under the SSA. The evidence was thus obtained improperly in terms of s 30 of the Evidence Act.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_exclusion",
+      "quote": "In terms of the importance of any right breached by the Police, the right to be secure from trespass and unreasonable search in the privacy of one's own home is one of the most fundamental in our society and evidence obtained in the course of a breach by the agent of the state of such a fundamental right should not be admitted into evidence lightly. However, I consider the intrusion on the Grants' rights was at the low end of seriousness.",
+      "note": "Court acknowledged fundamental importance of right but found intrusion at low end of seriousness"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "technical",
+      "direction": "favours_admission",
+      "quote": "I do not consider the nature of the impropriety in this case can be characterised as deliberate or made in bad faith. At the highest, there was a degree of absent-mindedness and nonchalance by the officer in neglecting to expressly advise Ms Grant of her right to refuse consent to the entry. As the evidence strongly suggests, she showed no hesitation in allowing the officers to enter her home and the impropriety was of a minor or technical nature in the circumstances.",
+      "note": "Not deliberate or bad faith; characterized as absent-mindedness and technical breach"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence is of a high quality and is essential to the prosecution case on the charges now of driving carelessly and with excess blood alcohol.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The overall public view of drink driving is that it is a moderately serious driving offence. Here the defendant's blood alcohol reading was over twice the legal limit. There had been a car accident. I find there is a strong public interest in such cases being pursued albeit that the case is not in the most serious of categories.",
+      "note": "Adopted District Court Judge's assessment"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "District Court Judge noted there were no alternative remedies but High Court did not expressly engage with this factor"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There was urgency in identifying the perpetrator and obtaining the breath or blood alcohol evidence as the level of alcohol would have been dissipating in Mr Grant's bloodstream as time passed.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Availability of s 8 SSA powers had entry been refused",
+        "direction": "favours_admission",
+        "quote": "In reaching this conclusion, I also have regard to the fact that, although the power of search and arrest under s 8 was not available because the Police officers had not consciously turned their minds to the requisite grounds, it is likely they would have been able to exercise those s 8 powers if they had been refused entry."
+      },
+      {
+        "description": "Lack of objection from occupants",
+        "direction": "favours_admission",
+        "quote": "Those men did not object to the Police either being in the home or to the question that was initially asked... They were able to enter the property without causing any damage and without objection from those who were inside."
+      },
+      {
+        "description": "Gap in the law if evidence excluded",
+        "direction": "favours_admission",
+        "quote": "Adopting the finding of the Court of Appeal in Round v R, there would be an obvious gap in the law if it allowed Mr Grant to flee the crash scene, observed by witnesses, and so avoid the Police obtaining evidence that he had committed a driving offence while under the influence of alcohol."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Minor or technical breach with low intrusion on fundamental right",
+      "quote": "the impropriety was of a minor or technical nature in the circumstances... I consider the intrusion on the Grants' rights was at the low end of seriousness."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Balancing these relevant factors, I find that exclusion of the evidence of Mr Grant's admission would not be proportionate to the impropriety. It is naturally of critical importance that Police officers exercising powers of search and entry do so in rigorous adherence to the law. However, the exclusion of the pivotal admission evidence, obtained in accordance with the Practice Note, would be disproportionate to the breach by Constable Henare here of failing to advise Ms Grant of her right to refuse entry in circumstances where neither she nor Mr Grant, having been informed of the reason for the officers' approach to the property, demonstrated any reticence or objection to their entry.",
+      "note": null
+    },
+    "note": "Court emphasized importance of police adherence to law but found exclusion disproportionate given technical nature of breach and lack of objection from occupants"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, [2010] 3 NZLR 734",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Machirus [2007] NZCA 120",
+        "case_name": "R v Machirus",
+        "neutral_citation": "[2007] NZCA 120",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Avenell [2007] NZCA 532",
+        "case_name": "R v Avenell",
+        "neutral_citation": "[2007] NZCA 532",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Ward v R [2016] NZCA 580",
+        "case_name": "Ward v R",
+        "neutral_citation": "[2016] NZCA 580",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Hawkes v R [2015] NZCA 49",
+        "case_name": "Hawkes v R",
+        "neutral_citation": "[2015] NZCA 49",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Alsford [2017] NZSC 42, [2017] 1 NZLR 710",
+        "case_name": "R v Alsford",
+        "neutral_citation": "[2017] NZSC 42",
+        "court": "NZSC",
+        "year": 2017
+      },
+      {
+        "verbatim": "Wright v Bhosale [2016] NZCA 593, [2017] NZAR 203",
+        "case_name": "Wright v Bhosale",
+        "neutral_citation": "[2016] NZCA 593",
+        "court": "NZCA",
+        "year": 2016
+      },
+      {
+        "verbatim": "Lorigan v R [2012] NZCA 264, (2012) 25 CRNZ 729",
+        "case_name": "Lorigan v R",
+        "neutral_citation": "[2012] NZCA 264",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Wise [1992] 1 SCR 527",
+        "case_name": "R v Wise",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1992
+      },
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68, [2018] 1 NZLR 26",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "Boskell v R [2014] 497",
+        "case_name": "Boskell v R",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2014
+      },
+      {
+        "verbatim": "Round v R [2020] NZCA 557",
+        "case_name": "Round v R",
+        "neutral_citation": "[2020] NZCA 557",
+        "court": "NZCA",
+        "year": 2020
+      }
+    ],
+    "precedent_application": "Court applied Hamed v R test for what constitutes a search (reasonable expectation of privacy). Applied R v Alsford on consent search provisions. Adopted Round v R reasoning about gap in law if evidence excluded where offender flees scene.",
+    "specific_reasoning": "Court followed Blanchard J's two-element inquiry from Hamed v R to determine whether police conduct constituted a search: whether person had expectation of privacy in fact, and whether society would regard that expectation as reasonable. Found entry into home was a search. Applied Alsford on purpose and regulation of consent searches under SSA."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Admission that Mr Grant was the driver",
+        "admissible": true,
+        "reason": "Although improperly obtained through unlawful search, exclusion would not be proportionate to the impropriety under s 30(2)(b) balancing test",
+        "quote": "Balancing these relevant factors, I find that exclusion of the evidence of Mr Grant's admission would not be proportionate to the impropriety."
+      },
+      {
+        "evidence_category": "Breath and blood alcohol test results",
+        "admissible": true,
+        "reason": "Obtained in consequence of the admission, same s 30 balancing applies",
+        "quote": "It follows that the admission subsequently obtained from Mr Grant that he was the driver and then the results of the breath alcohol testing were obtained in consequence of an unlawful search under the SSA."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved novel issue of SSA consent search provisions (ss 92-95) not raised before District Court. High Court found entry was a search requiring compliance with those provisions. Police had obtained consent from occupier but failed to advise of right to refuse. Court found s 8 SSA warrantless entry power would likely have been available had consent been refused, which was relevant to balancing exercise.",
+    "reasoning_summary": "High Court found police entry into home was an unlawful search under SSA because officers failed to comply with consent search requirements in ss 92-95, specifically failing to advise Ms Grant of her right to refuse entry. Evidence was therefore improperly obtained. However, applying s 30 balancing test, court found exclusion would be disproportionate given: (1) technical nature of breach with no bad faith; (2) low intrusion on fundamental right given cooperative attitude of occupants; (3) high quality and essential nature of evidence; (4) moderately serious offence with strong public interest; (5) urgency in obtaining dissipating alcohol evidence; (6) likelihood s 8 powers would have been available if consent refused; (7) gap in law if offender could avoid consequences by fleeing scene. Appeal dismissed, evidence admitted."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed reasoning on both impropriety finding and s 30 balancing. Novel issue regarding SSA consent search provisions raised for first time on appeal. Court's analysis of s 30 factors is thorough and explicit.",
+    "processed_date": "2026-07-30T17:10:55.351464",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.9,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[11].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T17:10:55.352229",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 1124,
+          "end_position": 1127,
+          "parsed_value": 1.0,
+          "context": "ion\n[1]\nThe appellant, Craig Anthony Grant, faces >>>one<<< charge of driving with excess blood alcohol, 1 an"
+        },
+        {
+          "text": "one",
+          "start_position": 1179,
+          "end_position": 1182,
+          "parsed_value": 1.0,
+          "context": "harge of driving with excess blood alcohol, 1 and >>>one<<<\ncharge of careless use of a motor vehicle arising"
+        },
+        {
+          "text": "two",
+          "start_position": 2332,
+          "end_position": 2335,
+          "parsed_value": 2.0,
+          "context": "enue and Browns Road, Christchurch. They observed >>>two<<< males walking away\nfrom the scene. Police were al"
+        },
+        {
+          "text": "two",
+          "start_position": 3016,
+          "end_position": 3019,
+          "parsed_value": 2.0,
+          "context": "t's wife, Ms Grant. Constable Henare asked her if >>>two<<< males\nhad returned to the property recently, she "
+        },
+        {
+          "text": "two",
+          "start_position": 3420,
+          "end_position": 3423,
+          "parsed_value": 2.0,
+          "context": "0]\nConstable Henare gave evidence that there were >>>two<<< men in the kitchen of the home who matched the\nde"
+        },
+        {
+          "text": "two",
+          "start_position": 4745,
+          "end_position": 4748,
+          "parsed_value": 2.0,
+          "context": "ad been unfairly obtained by Constable\nHenare for >>>two<<< reasons:\n\nGrant v Police, [2021] NZHC 2297 (2021)"
+        },
+        {
+          "text": "two",
+          "start_position": 5388,
+          "end_position": 5391,
+          "parsed_value": 2.0,
+          "context": "accident,\nthe constable did not know which of the >>>two<<< men had been the driver of the car, and he remain"
+        },
+        {
+          "text": "two",
+          "start_position": 6570,
+          "end_position": 6573,
+          "parsed_value": 2.0,
+          "context": "s address, and that an officer had been told that >>>two<<< males had been seen walking\naway from the scene.\n"
+        },
+        {
+          "text": "two",
+          "start_position": 7438,
+          "end_position": 7441,
+          "parsed_value": 2.0,
+          "context": "le Henare did not know at that point which of\nthe >>>two<<< persons had been the driver). 10 This was because"
+        },
+        {
+          "text": "two",
+          "start_position": 8192,
+          "end_position": 8195,
+          "parsed_value": 2.0,
+          "context": "e constable entered the kitchen,\nhe addressed the >>>two<<< men, asked who was driving and Mr Grant volunteer"
+        },
+        {
+          "text": "two",
+          "start_position": 8789,
+          "end_position": 8792,
+          "parsed_value": 2.0,
+          "context": " not know, and could not have known, which of the >>>two<<<\nmen was the driver of the vehicle when he entered"
+        },
+        {
+          "text": "two",
+          "start_position": 9263,
+          "end_position": 9266,
+          "parsed_value": 2.0,
+          "context": "l for Constable Henare to immediately caution the >>>two<<< men upon entering the home and it was\nnecessary f"
+        },
+        {
+          "text": "one",
+          "start_position": 9483,
+          "end_position": 9486,
+          "parsed_value": 1.0,
+          "context": "dge found the constable had good cause to suspect >>>one<<< of the men was the driver\nof the car and had comm"
+        },
+        {
+          "text": "one",
+          "start_position": 9579,
+          "end_position": 9582,
+          "parsed_value": 1.0,
+          "context": "ad committed an offence but he did not know which >>>one<<<. In asking who was driving,\nthe constable did not"
+        },
+        {
+          "text": "one",
+          "start_position": 9864,
+          "end_position": 9867,
+          "parsed_value": 1.0,
+          "context": "ed him. 17\n[20]\nThe Judge concluded that, even if >>>one<<< of the breaches had been made out, the evidence w"
+        },
+        {
+          "text": "two",
+          "start_position": 12711,
+          "end_position": 12714,
+          "parsed_value": 2.0,
+          "context": "on to his request to\nenter the address to talk to >>>two<<< people who had been tracked to the address, and w"
+        },
+        {
+          "text": "two",
+          "start_position": 13937,
+          "end_position": 13940,
+          "parsed_value": 2.0,
+          "context": "able\nsaid a number of times that he had asked the >>>two<<< men “who was the driver”, and Mr Grant said it wa"
+        },
+        {
+          "text": "two",
+          "start_position": 14937,
+          "end_position": 14940,
+          "parsed_value": 2.0,
+          "context": "ook entries and his formal written statement made >>>two<<< days later.\nMr Eaton emphasised the constable's e"
+        },
+        {
+          "text": "two",
+          "start_position": 15950,
+          "end_position": 15953,
+          "parsed_value": 2.0,
+          "context": "submitted the statement prepared by the constable >>>two<<< days later contradicted his pre-trial\nevidence. I"
+        },
+        {
+          "text": "one",
+          "start_position": 16053,
+          "end_position": 16056,
+          "parsed_value": 1.0,
+          "context": "n that statement the constable said he identified >>>one<<< of the men was Mr Grant and then\ncommenced the in"
+        },
+        {
+          "text": "two",
+          "start_position": 18182,
+          "end_position": 18185,
+          "parsed_value": 2.0,
+          "context": "d the constable would not have known which\nof the >>>two<<< men was the driver. As a result, he would still h"
+        },
+        {
+          "text": "two",
+          "start_position": 19218,
+          "end_position": 19221,
+          "parsed_value": 2.0,
+          "context": "d:\n“14.\nWe entered the address and saw there were >>>two<<< males in the kitchen.\n15.\nI identified that one o"
+        },
+        {
+          "text": "one",
+          "start_position": 19266,
+          "end_position": 19269,
+          "parsed_value": 1.0,
+          "context": "e two males in the kitchen.\n15.\nI identified that >>>one<<< of the males inside the address was Craig Anthony"
+        },
+        {
+          "text": "two",
+          "start_position": 20138,
+          "end_position": 20141,
+          "parsed_value": 2.0,
+          "context": "e said, upon entering the property, he approached >>>two<<<\nmales in the kitchen who matched the description "
+        },
+        {
+          "text": "two",
+          "start_position": 22438,
+          "end_position": 22441,
+          "parsed_value": 2.0,
+          "context": " road, the dog handler's tracked to this address, >>>two<<< people\nmatching your description, who is the driv"
+        },
+        {
+          "text": "one",
+          "start_position": 23091,
+          "end_position": 23094,
+          "parsed_value": 1.0,
+          "context": "\nhis evidence was inconsistent and unreliable. At >>>one<<< point, the constable admitted the best record of "
+        },
+        {
+          "text": "two",
+          "start_position": 26939,
+          "end_position": 26942,
+          "parsed_value": 2.0,
+          "context": "nt, and even when he prepared his first\nstatement >>>two<<< days later, the constable had no reason to think "
+        },
+        {
+          "text": "two",
+          "start_position": 28195,
+          "end_position": 28198,
+          "parsed_value": 2.0,
+          "context": "property\nbelieving on reasonable grounds that the >>>two<<< people who had been in the vehicle when it crashe"
+        },
+        {
+          "text": "two",
+          "start_position": 29895,
+          "end_position": 29898,
+          "parsed_value": 2.0,
+          "context": "ut before the Court, he did not know which of the >>>two<<< men had been the driver of the vehicle.\nConstable"
+        },
+        {
+          "text": "two",
+          "start_position": 30169,
+          "end_position": 30172,
+          "parsed_value": 2.0,
+          "context": " tracking to that\nlocation. He was also aware the >>>two<<< men had been seen leaving the scene and, when he "
+        },
+        {
+          "text": "two",
+          "start_position": 30260,
+          "end_position": 30263,
+          "parsed_value": 2.0,
+          "context": "nd, when he entered the\nproperty, he realised the >>>two<<< males in the kitchen were intoxicated and matched"
+        },
+        {
+          "text": "two",
+          "start_position": 30431,
+          "end_position": 30434,
+          "parsed_value": 2.0,
+          "context": "However, throughout this time, the constable knew >>>two<<<\nmen were involved. He knew the owner of the vehic"
+        },
+        {
+          "text": "two",
+          "start_position": 31580,
+          "end_position": 31583,
+          "parsed_value": 2.0,
+          "context": "constable still would not have known which of the\n>>>two<<< men was the driver at the point he asked who was "
+        },
+        {
+          "text": "two",
+          "start_position": 32323,
+          "end_position": 32326,
+          "parsed_value": 2.0,
+          "context": "ired to give Mr Grant a\ncaution before asking the >>>two<<< men who was the driver. On the evidence, the Judg"
+        },
+        {
+          "text": "three",
+          "start_position": 35377,
+          "end_position": 35382,
+          "parsed_value": 3.0,
+          "context": " or speed is an offence with a maximum penalty\nof >>>three<<< months' imprisonment or a fine of up to $5,500 an"
+        },
+        {
+          "text": "six",
+          "start_position": 35452,
+          "end_position": 35455,
+          "parsed_value": 6.0,
+          "context": "t or a fine of up to $5,500 and mandatory minimum >>>six<<< months'\ndisqualification. 22\n[62]\nThe Judge could"
+        },
+        {
+          "text": "one",
+          "start_position": 36360,
+          "end_position": 36363,
+          "parsed_value": 1.0,
+          "context": "ed the home entered was the residence\nof at least >>>one<<< of the people who had gone inside that home. Evid"
+        },
+        {
+          "text": "two",
+          "start_position": 36954,
+          "end_position": 36957,
+          "parsed_value": 2.0,
+          "context": " driver of the car was at the address, given that >>>two<<<\noccupants had been seen leaving the vehicle on fo"
+        },
+        {
+          "text": "three",
+          "start_position": 37999,
+          "end_position": 38004,
+          "parsed_value": 3.0,
+          "context": "excess breath alcohol or blood alcohol offence is >>>three<<< months'\nimprisonment or a fine not exceeding $4,5"
+        },
+        {
+          "text": "six",
+          "start_position": 38084,
+          "end_position": 38087,
+          "parsed_value": 6.0,
+          "context": "e not exceeding $4,500 and a mandatory minimum of >>>six<<< months'\ndisqualification. 24\n[68]\nWith such a bel"
+        },
+        {
+          "text": "one",
+          "start_position": 39942,
+          "end_position": 39945,
+          "parsed_value": 1.0,
+          "context": "ly for them to conclude that inside the house was >>>one<<< of two men who had been\ndriving the vehicle when,"
+        },
+        {
+          "text": "two",
+          "start_position": 39949,
+          "end_position": 39952,
+          "parsed_value": 2.0,
+          "context": "them to conclude that inside the house was one of >>>two<<< men who had been\ndriving the vehicle when, around"
+        },
+        {
+          "text": "two",
+          "start_position": 46655,
+          "end_position": 46658,
+          "parsed_value": 2.0,
+          "context": " activity is a search”. 28 Blanchard\nJ identified >>>two<<< elements to the inquiry, for which there appeared"
+        },
+        {
+          "text": "one",
+          "start_position": 46825,
+          "end_position": 46828,
+          "parsed_value": 1.0,
+          "context": "pectation in fact and whether the expectation was >>>one<<< that society\nis prepared to regard as reasonable."
+        },
+        {
+          "text": "one",
+          "start_position": 47341,
+          "end_position": 47344,
+          "parsed_value": 1.0,
+          "context": ". I also am of the view that this expectation was >>>one<<< that society would be prepared to\nregard as reaso"
+        },
+        {
+          "text": "one",
+          "start_position": 47475,
+          "end_position": 47478,
+          "parsed_value": 1.0,
+          "context": "d in society generally to the right of privacy in >>>one<<<'s own\nhome. Here, the Police entered the property"
+        },
+        {
+          "text": "one",
+          "start_position": 51863,
+          "end_position": 51866,
+          "parsed_value": 1.0,
+          "context": "respass and\nunreasonable search in the privacy of >>>one<<<'s own home is one of the most fundamental in our "
+        },
+        {
+          "text": "one",
+          "start_position": 51881,
+          "end_position": 51884,
+          "parsed_value": 1.0,
+          "context": "onable search in the privacy of one's own home is >>>one<<< of the most fundamental in our society\nand eviden"
+        },
+        {
+          "text": "two",
+          "start_position": 52209,
+          "end_position": 52212,
+          "parsed_value": 2.0,
+          "context": "ss.\n[93]\nMs Grant was asked if and confirmed that >>>two<<< men had returned to the property recently. The Po"
+        },
+        {
+          "text": "one",
+          "start_position": 56236,
+          "end_position": 56239,
+          "parsed_value": 1.0,
+          "context": "le for them to conclude\nthat inside the house was >>>one<<< of the two men who had been driving the vehicle. "
+        },
+        {
+          "text": "two",
+          "start_position": 56247,
+          "end_position": 56250,
+          "parsed_value": 2.0,
+          "context": " to conclude\nthat inside the house was one of the >>>two<<< men who had been driving the vehicle. It would ha"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,726 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Kumar",
+    "year": 2015,
+    "citation": "[2015] NZSC 124",
+    "court": "NZSC",
+    "court_location": null,
+    "judge_name": "William Young, Glazebrook, Arnold and O'Regan JJ (majority); Elias CJ (dissenting in part)",
+    "counsel_prosecution": "M D Downs and P D Marshall for Appellant; Crown Law Office, Wellington for Appellant",
+    "counsel_defence": "R M Mansfield and D A C Bullock for Respondent"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "dismissed",
+    "note": "High Court admitted statements; Court of Appeal excluded; Supreme Court dismissed Crown appeal, affirming exclusion"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Incriminating statements made to undercover police officers posing as prisoners while defendant was in custody",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(4)",
+        "description": "Right to refrain from making any statement and to be informed of that right",
+        "quote": "we consider that the actions of the undercover officers undermined Mr Kumar's right to refrain from making a statement and, as a result, the statements were improperly obtained in terms of s 30(5) of the Evidence Act"
+      },
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay and to be informed of that right",
+        "quote": "I consider that the circumstances constituted breach of the accused's rights to consult and instruct a lawyer and to be informed of that right under s 23(1)(b) of the New Zealand Bill of Rights Act"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The fundamental question is how what occurred in this case impacts on Mr Kumar's protected rights. The critical enquiry is whether the undercover officer actively elicited information from the suspect about the offending."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "we consider that the actions of the undercover officers undermined Mr Kumar's right to refrain from making a statement and, as a result, the statements were improperly obtained in terms of s 30(5) of the Evidence Act",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "the right to refrain from making a statement is of fundamental importance and the police intrusion on it was serious",
+      "note": "Majority judgment at [70]; Elias CJ at [148] refers to 'breach of rights fundamental to the criminal justice system'"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "breach of rights fundamental to the criminal justice system were deliberately undertaken and had the effect of evading the requirements of s 23 of the New Zealand Bill of Rights Act",
+      "note": "From Elias CJ judgment at [148]"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence is important but by no means critical to the prosecution",
+      "note": "Majority at [70]; also noted statements 'appear to be reliable' at [70]"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the offence was serious",
+      "note": "Majority at [70]"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "No reasons of urgency or protection of the police, such as are indicated may be relevant by s 30(3), arise here",
+      "note": "From Elias CJ at [148]; factor noted as not present"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "No reasons of urgency or protection of the police, such as are indicated may be relevant by s 30(3), arise here",
+      "note": "From Elias CJ at [148]; factor noted as not present"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Police advice to counsel was misleading",
+        "direction": "favours_exclusion",
+        "quote": "the advice the police gave to Mr Davey was misleading, as the undercover officers had been briefed and were waiting and ready to be deployed"
+      },
+      {
+        "description": "Preparation and planning for undercover operation",
+        "direction": "favours_exclusion",
+        "quote": "the preparatory steps went further and facilitated what the Crown now accepts was active elicitation"
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious impropriety warranting exclusion",
+      "quote": "we do not consider that the exclusion of the evidence is disproportionate, taking account of the need for an effective and credible justice system"
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "we do not consider that the exclusion of the evidence is disproportionate, taking account of the need for an effective and credible justice system. Accordingly, we see no legitimate basis to allow the earlier part of the transcript to go in",
+      "note": "Also at [148] per Elias CJ: 'partial admission of the statements, excluding only those most damaging, would not serve the interests of an effective and credible system of justice'"
+    },
+    "note": "Crown conceded statements from a certain point should be excluded and did not seek admission under s 30(2)(b) for those. Crown argued earlier statements should be admitted but Court rejected this."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Barlow (1995) 14 CRNZ 9 (CA)",
+        "case_name": "R v Barlow",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1995
+      },
+      {
+        "verbatim": "R v Hebert [1990] 2 SCR 151",
+        "case_name": "R v Hebert",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1990
+      },
+      {
+        "verbatim": "R v Broyles [1991] 3 SCR 595",
+        "case_name": "R v Broyles",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1991
+      },
+      {
+        "verbatim": "R v Liew [1999] 3 SCR 227",
+        "case_name": "R v Liew",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1999
+      },
+      {
+        "verbatim": "R v Hartley CA6/02, 9 May 2002",
+        "case_name": "R v Hartley",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Cummings [2014] NZHC 1025",
+        "case_name": "R v Cummings",
+        "neutral_citation": "[2014] NZHC 1025",
+        "court": "NZHC",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Harrison [2014] NZHC 2246",
+        "case_name": "R v Harrison",
+        "neutral_citation": "[2014] NZHC 2246",
+        "court": "NZHC",
+        "year": 2014
+      },
+      {
+        "verbatim": "United States v Henry 447 US 264 (1980)",
+        "case_name": "United States v Henry",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1980
+      },
+      {
+        "verbatim": "App No 12127/86 v Germany (1989) 11 EHRR 84 (EComHR)",
+        "case_name": "App No 12127/86 v Germany",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1989
+      }
+    ],
+    "precedent_application": "The Court applied the 'active elicitation' test developed in Canadian Supreme Court cases (Hebert, Broyles, Liew) and adopted in New Zealand in R v Barlow. The test requires consideration of whether undercover officers actively elicited information from the suspect, examining both the nature of the exchange and the nature of the relationship. The Court distinguished passive observation from active elicitation.",
+    "specific_reasoning": "The Court held that the undercover officers conducted the functional equivalent of an interrogation by directing the conversation to matters of interest to police investigation in a systematic and persistent manner. The officers' questions were not merely role-appropriate responses but actively prompted, coaxed or cajoled Mr Kumar to respond. The Court rejected the High Court's focus on whether the officers stayed within their assumed role as prisoners, holding that role appropriateness is relevant but not determinative - the key is whether the officer directed the conversation in a way that prompted statements."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Incriminating statements to undercover officers",
+        "admissible": false,
+        "reason": "Improperly obtained in breach of s 23(4) NZBORA (right to refrain from making statement); active elicitation by undercover officers; exclusion proportionate to impropriety",
+        "quote": "we consider that the transcript of the conversation between Mr Kumar and the undercover officers must be excluded in its entirety"
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved sophisticated undercover operation with officers briefed on defendant's personal information and placed in cell after formal interview terminated for defendant to obtain legal advice. Officers fabricated story about urine to prevent defendant sitting alone. One officer was young Indian male like defendant. Operation planned days in advance. Defendant's lawyer told no further interview unless new evidence arose, but undercover operation already planned.",
+    "reasoning_summary": "The Supreme Court unanimously held statements were improperly obtained through active elicitation by undercover officers in breach of s 23(4) NZBORA. The majority (Arnold J) applied active elicitation test focusing on whether officers directed conversation in manner that prompted, coaxed or cajoled responses - finding they did from outset through systematic, persistent questioning on matters of police interest. Elias CJ (concurring) expressed reservations about elaboration of active elicitation test, preferring simpler causal inquiry - any prompt by undercover officer leading to statement breaches s 23(4) unless officer merely passive observer. Both found breach of right to counsel under s 23(1)(b). All statements excluded as exclusion proportionate to serious, deliberate impropriety despite serious offence and reliable evidence. Crown conceded later statements should be excluded but argued earlier ones involved only minor impropriety - Court rejected this, finding active elicitation from outset."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a leading Supreme Court decision on undercover operations and active elicitation. Note the different approaches between majority (Arnold J) and Elias CJ on the active elicitation test, though both reached same result. Crown made significant concessions during hearing. Case proceeded to trial after exclusion ruling and both defendants convicted.",
+    "processed_date": "2026-07-30T14:33:14.072426",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.98,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:33:14.073086",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 430,
+          "end_position": 433,
+          "parsed_value": 2.0,
+          "context": "termination that incriminating statements by K\nto >>>two<<< undercover Police officers, Ben (‘B’) and Ronnie "
+        },
+        {
+          "text": "two",
+          "start_position": 6091,
+          "end_position": 6094,
+          "parsed_value": 2.0,
+          "context": "e in the\ncourse of an 80 minute conversation with >>>two<<< undercover police officers in a police cell follo"
+        },
+        {
+          "text": "two",
+          "start_position": 9920,
+          "end_position": 9923,
+          "parsed_value": 2.0,
+          "context": "i, Mr Kumar has lived in New Zealand since he was >>>two<<< years old and English is his preferred\nlanguage.\n"
+        },
+        {
+          "text": "two",
+          "start_position": 10651,
+          "end_position": 10654,
+          "parsed_value": 2.0,
+          "context": "e CCTV footage indicated that Mr Permal purchased >>>two<<< plastic petrol containers and filled them\nwith pe"
+        },
+        {
+          "text": "three",
+          "start_position": 13230,
+          "end_position": 13235,
+          "parsed_value": 3.0,
+          "context": " a list of duty lawyers, Mr Kumar spoke to him on >>>three<<< occasions\nbetween 4.41 pm and 5.43 pm. Detective "
+        },
+        {
+          "text": "two",
+          "start_position": 17679,
+          "end_position": 17682,
+          "parsed_value": 2.0,
+          "context": "cell where Ben and\nRonnie were.\n[20]\nThe cell had >>>two<<< tables on one wall with bench seats on either sid"
+        },
+        {
+          "text": "one",
+          "start_position": 17693,
+          "end_position": 17696,
+          "parsed_value": 1.0,
+          "context": " and\nRonnie were.\n[20]\nThe cell had two tables on >>>one<<< wall with bench seats on either side, with room f"
+        },
+        {
+          "text": "two",
+          "start_position": 17749,
+          "end_position": 17752,
+          "parsed_value": 2.0,
+          "context": "ll with bench seats on either side, with room for >>>two<<< people on each\nbench. When he entered the cell, M"
+        },
+        {
+          "text": "one",
+          "start_position": 18828,
+          "end_position": 18831,
+          "parsed_value": 1.0,
+          "context": "d to his nose. He said he had killed him with the >>>one<<<\npunch and had then burnt the body in an attempt t"
+        },
+        {
+          "text": "two",
+          "start_position": 26088,
+          "end_position": 26091,
+          "parsed_value": 2.0,
+          "context": " officer who was involved in the transaction. The >>>two<<< were taken together in a police car to a\npolice s"
+        },
+        {
+          "text": "one",
+          "start_position": 26419,
+          "end_position": 26422,
+          "parsed_value": 1.0,
+          "context": ".\n[31]\nDelivering a judgment agreed to by all but >>>one<<< member of the Court, 17 Major J said that the app"
+        },
+        {
+          "text": "two",
+          "start_position": 32260,
+          "end_position": 32263,
+          "parsed_value": 2.0,
+          "context": "Barlow 27 Mr Barlow was arrested and charged with >>>two<<<\nmurders four months after the murders had occurre"
+        },
+        {
+          "text": "four",
+          "start_position": 32272,
+          "end_position": 32276,
+          "parsed_value": 4.0,
+          "context": " Barlow was arrested and charged with two\nmurders >>>four<<< months after the murders had occurred. During tho"
+        },
+        {
+          "text": "four",
+          "start_position": 32329,
+          "end_position": 32333,
+          "parsed_value": 4.0,
+          "context": "nths after the murders had occurred. During those >>>four<<< months, Mr Barlow, who had\nbeen identified as a s"
+        },
+        {
+          "text": "two",
+          "start_position": 32903,
+          "end_position": 32906,
+          "parsed_value": 2.0,
+          "context": "s about Mr Barlow's\ndefence strategy.\n[39]\nIn the >>>two<<< months following Mr Barlow's arrest, while he was"
+        },
+        {
+          "text": "two",
+          "start_position": 33469,
+          "end_position": 33472,
+          "parsed_value": 2.0,
+          "context": "that the statements made by Mr Barlow to B\nin the >>>two<<< month period were admissible at trial, with one e"
+        },
+        {
+          "text": "one",
+          "start_position": 33517,
+          "end_position": 33520,
+          "parsed_value": 1.0,
+          "context": "e two month period were admissible at trial, with >>>one<<< exception. 28 The majority judgments take\nrather "
+        },
+        {
+          "text": "Three",
+          "start_position": 35865,
+          "end_position": 35870,
+          "parsed_value": 3.0,
+          "context": "ct of a claim against the United\nKingdom. 41\n[43]\n>>>Three<<< points of particular relevance to the present cas"
+        },
+        {
+          "text": "two",
+          "start_position": 36459,
+          "end_position": 36462,
+          "parsed_value": 2.0,
+          "context": "police\nofficer was placed in a cell in Italy with >>>two<<< German suspects who proceeded to discuss\ntheir of"
+        },
+        {
+          "text": "two",
+          "start_position": 38728,
+          "end_position": 38731,
+          "parsed_value": 2.0,
+          "context": " particular cases. This feature was emphasised in >>>two<<< recent High Court decisions, R\nv Cummings 44 and "
+        },
+        {
+          "text": "two",
+          "start_position": 38918,
+          "end_position": 38921,
+          "parsed_value": 2.0,
+          "context": "by suspects who had been arrested and detained to >>>two<<< cellmates who were in fact undercover\npolice offi"
+        },
+        {
+          "text": "two",
+          "start_position": 39039,
+          "end_position": 39042,
+          "parsed_value": 2.0,
+          "context": "wed the authorities, Panckhurst J referred to the >>>two<<< sets of factors identified\nby the Supreme Court o"
+        },
+        {
+          "text": "two",
+          "start_position": 39212,
+          "end_position": 39215,
+          "parsed_value": 2.0,
+          "context": "itation. 46\nThe Judge said that the second of the >>>two<<< sets of factors — the nature of the relationship "
+        },
+        {
+          "text": "two",
+          "start_position": 39388,
+          "end_position": 39391,
+          "parsed_value": 2.0,
+          "context": "ore him:\n“[92]\n… The second inquiry seems to have >>>two<<< elements; whether the incriminating\nstatements we"
+        },
+        {
+          "text": "one",
+          "start_position": 39866,
+          "end_position": 39869,
+          "parsed_value": 1.0,
+          "context": "ferences between a formal police interview on the\n>>>one<<< hand, and a supposed cellmate discussion on the o"
+        },
+        {
+          "text": "one",
+          "start_position": 40202,
+          "end_position": 40205,
+          "parsed_value": 1.0,
+          "context": "t of the deception in relation to the identity of >>>one<<< of the\nparties and the concealment of the true pu"
+        },
+        {
+          "text": "one",
+          "start_position": 41455,
+          "end_position": 41458,
+          "parsed_value": 1.0,
+          "context": "right to refrain from making a statement (and in [>>>one<<<]\ncase had asserted that right); were then held in"
+        },
+        {
+          "text": "one",
+          "start_position": 42606,
+          "end_position": 42609,
+          "parsed_value": 1.0,
+          "context": "estions on key topics and, at least in\nrespect of >>>one<<< suspect, a degree of persistence. 49\n[47]\nIf the "
+        },
+        {
+          "text": "two",
+          "start_position": 46750,
+          "end_position": 46753,
+          "parsed_value": 2.0,
+          "context": "Mr Kumar was placed in the dayroom cell where the >>>two<<< undercover officers had\nearlier been placed. Havi"
+        },
+        {
+          "text": "one",
+          "start_position": 46922,
+          "end_position": 46925,
+          "parsed_value": 1.0,
+          "context": "at someone\nhad urinated in that part of the cell, >>>one<<< of the officers, Ronnie, asked Mr Kumar what was "
+        },
+        {
+          "text": "Seventy",
+          "start_position": 49852,
+          "end_position": 49859,
+          "parsed_value": 70.0,
+          "context": " Oh.\nR Bullshit, how much was he into you for?\nSK >>>Seventy<<< four.\nB Yeah?\nSK Yeah, it was quite a lot, I did "
+        },
+        {
+          "text": "four",
+          "start_position": 49860,
+          "end_position": 49864,
+          "parsed_value": 4.0,
+          "context": "ullshit, how much was he into you for?\nSK Seventy >>>four<<<.\nB Yeah?\nSK Yeah, it was quite a lot, I did that "
+        },
+        {
+          "text": "seventy",
+          "start_position": 49948,
+          "end_position": 49955,
+          "parsed_value": 70.0,
+          "context": "lot, I did that and I did pseudo.\n…\nR So you miss >>>seventy<<< four gees?\nSK Yeah.\nR Not seventy four hundred?\n\n"
+        },
+        {
+          "text": "four",
+          "start_position": 49956,
+          "end_position": 49960,
+          "parsed_value": 4.0,
+          "context": "id that and I did pseudo.\n…\nR So you miss seventy >>>four<<< gees?\nSK Yeah.\nR Not seventy four hundred?\n\nR v K"
+        },
+        {
+          "text": "seventy",
+          "start_position": 49982,
+          "end_position": 49989,
+          "parsed_value": 70.0,
+          "context": "…\nR So you miss seventy four gees?\nSK Yeah.\nR Not >>>seventy<<< four hundred?\n\nR v Kumar, [2015] NZSC 124 (2015)\n"
+        },
+        {
+          "text": "four",
+          "start_position": 49990,
+          "end_position": 49994,
+          "parsed_value": 4.0,
+          "context": "ou miss seventy four gees?\nSK Yeah.\nR Not seventy >>>four<<< hundred?\n\nR v Kumar, [2015] NZSC 124 (2015)\n[2016"
+        },
+        {
+          "text": "hundred",
+          "start_position": 49995,
+          "end_position": 50002,
+          "parsed_value": 100.0,
+          "context": "ss seventy four gees?\nSK Yeah.\nR Not seventy four >>>hundred<<<?\n\nR v Kumar, [2015] NZSC 124 (2015)\n[2016] 1 NZLR"
+        },
+        {
+          "text": "seventy",
+          "start_position": 50143,
+          "end_position": 50150,
+          "parsed_value": 70.0,
+          "context": "546, 2015 WL 4656489\n © Thomson Reuters.\n17\nSK No >>>seventy<<< four gees.”\n[57]\nLater the following exchange too"
+        },
+        {
+          "text": "four",
+          "start_position": 50151,
+          "end_position": 50155,
+          "parsed_value": 4.0,
+          "context": "5 WL 4656489\n © Thomson Reuters.\n17\nSK No seventy >>>four<<< gees.”\n[57]\nLater the following exchange took pla"
+        },
+        {
+          "text": "four",
+          "start_position": 51761,
+          "end_position": 51765,
+          "parsed_value": 4.0,
+          "context": " hard to leave the country when [you're] in these >>>four<<< walls man.\nSK You know what the most shittiest th"
+        },
+        {
+          "text": "six",
+          "start_position": 51937,
+          "end_position": 51940,
+          "parsed_value": 6.0,
+          "context": "oung, my partner's young and I've got a son whose >>>six<<< months old. If I let them\nslip now and I go in fo"
+        },
+        {
+          "text": "ten",
+          "start_position": 51992,
+          "end_position": 51995,
+          "parsed_value": 10.0,
+          "context": "onths old. If I let them\nslip now and I go in for >>>ten<<< years, after ten years what's the guarantee I'm s"
+        },
+        {
+          "text": "ten",
+          "start_position": 52009,
+          "end_position": 52012,
+          "parsed_value": 10.0,
+          "context": "et them\nslip now and I go in for ten years, after >>>ten<<< years what's the guarantee I'm still going to hav"
+        },
+        {
+          "text": "million",
+          "start_position": 53387,
+          "end_position": 53394,
+          "parsed_value": 1000000.0,
+          "context": "o my ran, my mind ran\naround the world bro, ran a >>>million<<< miles per second, the only thing I could think of"
+        },
+        {
+          "text": "twenty-four",
+          "start_position": 54918,
+          "end_position": 54929,
+          "parsed_value": 24.0,
+          "context": "on.\nSK But with the cops.\nR Yeah.\nSK In your head >>>twenty-four<<< seven.\nR Yeah.\nSK That's that's that's the fucked"
+        },
+        {
+          "text": "seven",
+          "start_position": 54930,
+          "end_position": 54935,
+          "parsed_value": 7.0,
+          "context": "ith the cops.\nR Yeah.\nSK In your head twenty-four >>>seven<<<.\nR Yeah.\nSK That's that's that's the fucked up th"
+        },
+        {
+          "text": "three",
+          "start_position": 57603,
+          "end_position": 57608,
+          "parsed_value": 3.0,
+          "context": " Mr Prasad owed Mr\nKumar. That question was asked >>>three<<< times before Mr Kumar indicated the amount. Even "
+        },
+        {
+          "text": "one",
+          "start_position": 61455,
+          "end_position": 61458,
+          "parsed_value": 1.0,
+          "context": "ssary to any effective undercover operation, even\n>>>one<<< where the officers take a reasonably passive role"
+        },
+        {
+          "text": "one",
+          "start_position": 62068,
+          "end_position": 62071,
+          "parsed_value": 1.0,
+          "context": " by fabricating the urine story and the fact that >>>one<<< of the officers\nwas a young Indian man were steps"
+        },
+        {
+          "text": "one",
+          "start_position": 74275,
+          "end_position": 74278,
+          "parsed_value": 1.0,
+          "context": "e Crown accepted that, from a point approximately >>>one<<<-third into the 80\nminutes of recorded interaction"
+        },
+        {
+          "text": "five",
+          "start_position": 78786,
+          "end_position": 78790,
+          "parsed_value": 5.0,
+          "context": "was produced\nunder circumstances of urgency, with >>>five<<< different opinions. Significantly, it was not a c"
+        },
+        {
+          "text": "two",
+          "start_position": 88587,
+          "end_position": 88590,
+          "parsed_value": 2.0,
+          "context": "tion” by reference\nto considerations grouped into >>>two<<< categories: “the nature of the exchange between t"
+        },
+        {
+          "text": "two",
+          "start_position": 93118,
+          "end_position": 93121,
+          "parsed_value": 2.0,
+          "context": "dercover agent overheard the conversation between\n>>>two<<< German accomplices. 107\n[115]\nThe effect of sugge"
+        },
+        {
+          "text": "one",
+          "start_position": 94425,
+          "end_position": 94428,
+          "parsed_value": 1.0,
+          "context": " Cooke P, treating the question of causal link as >>>one<<< of “fact and degree” 109 referred\nsimply to “elic"
+        },
+        {
+          "text": "one",
+          "start_position": 95155,
+          "end_position": 95158,
+          "parsed_value": 1.0,
+          "context": "ion, the test applied by Cooke P was the “simple” >>>one<<< posed by Iacobucci J: “would the\nexchange between"
+        },
+        {
+          "text": "two",
+          "start_position": 96570,
+          "end_position": 96573,
+          "parsed_value": 2.0,
+          "context": "\nright to a lawyer?” 116 Richardson J adopted the >>>two<<< step inquiry suggested in the context of informer"
+        },
+        {
+          "text": "two",
+          "start_position": 97172,
+          "end_position": 97175,
+          "parsed_value": 2.0,
+          "context": "iven to him”. 119\n[119]\nHardie Boys J adopted the >>>two<<<-stage approach suggested in Broyles in considerin"
+        },
+        {
+          "text": "two",
+          "start_position": 98333,
+          "end_position": 98336,
+          "parsed_value": 2.0,
+          "context": "sed”. 121 He concluded that, overall,\nthis was a “>>>two<<<-way conversation of a kind which had become quite"
+        },
+        {
+          "text": "two",
+          "start_position": 98406,
+          "end_position": 98409,
+          "parsed_value": 2.0,
+          "context": " a kind which had become quite normal between the >>>two<<< men prior\nto the respondent's arrest”. 122 Accord"
+        },
+        {
+          "text": "one",
+          "start_position": 100144,
+          "end_position": 100147,
+          "parsed_value": 1.0,
+          "context": "d would have excluded all the evidence apart from >>>one<<<\nconversation in which it was clear that the state"
+        },
+        {
+          "text": "three",
+          "start_position": 110137,
+          "end_position": 110142,
+          "parsed_value": 3.0,
+          "context": "ct by telephone with Mr Davey immediately and, in >>>three<<< short telephone conversations between\n4:41 pm and"
+        },
+        {
+          "text": "two",
+          "start_position": 110237,
+          "end_position": 110240,
+          "parsed_value": 2.0,
+          "context": "m and 5:43 pm, arrangements had been made for the >>>two<<< to meet before court the following\nmorning. At th"
+        },
+        {
+          "text": "one",
+          "start_position": 117942,
+          "end_position": 117945,
+          "parsed_value": 1.0,
+          "context": "on that the discussion from that point on was not >>>one<<< the Crown felt able to argue should\nbe admitted i"
+        },
+        {
+          "text": "one",
+          "start_position": 118558,
+          "end_position": 118561,
+          "parsed_value": 1.0,
+          "context": "n. It was irrelevant whether the conversation was >>>one<<< it might be thought genuine\nprisoners would insti"
+        },
+        {
+          "text": "two",
+          "start_position": 121537,
+          "end_position": 121540,
+          "parsed_value": 2.0,
+          "context": "ave access to counsel\nand to be informed of those >>>two<<< rights.\n10\nPractice Note — Police Questioning (s "
+        },
+        {
+          "text": "two",
+          "start_position": 124494,
+          "end_position": 124497,
+          "parsed_value": 2.0,
+          "context": "\nAt [30].\n54\nSee above at [10]—[12].\n55\nThere are >>>two<<< versions of the transcript, one taken from Ben's "
+        },
+        {
+          "text": "one",
+          "start_position": 124526,
+          "end_position": 124529,
+          "parsed_value": 1.0,
+          "context": "12].\n55\nThere are two versions of the transcript, >>>one<<< taken from Ben's recording device and one from Ro"
+        },
+        {
+          "text": "one",
+          "start_position": 124568,
+          "end_position": 124571,
+          "parsed_value": 1.0,
+          "context": "script, one taken from Ben's recording device and >>>one<<< from Ronnie's. The\nextracts in this judgment are "
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

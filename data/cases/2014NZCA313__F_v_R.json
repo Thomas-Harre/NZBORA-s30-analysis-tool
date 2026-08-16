@@ -1,0 +1,548 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "F v R",
+    "year": 2014,
+    "citation": "[2014] NZCA 313",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "White J, Keane J, MacKenzie J",
+    "counsel_prosecution": "F Pilditch; Crown Law Office, Wellington",
+    "counsel_defence": "M W Ryan"
+  },
+  "charges_context": {
+    "nature_of_charges": "Five counts of burglary, one count of attempted burglary, one count of indecently assaulting a female over 16, one count of male assaults female, and one count of making an intimate visual recording",
+    "offence_categories": [
+      "property",
+      "sexual",
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against both conviction and sentence; conviction appeal based solely on s 30 admissibility ruling"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Items found during warrantless search of home and confession statement",
+    "evidence_categories": [
+      "statement_confession",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure - forced entry into home without warrant",
+        "quote": "The forced entry by the police into Mr F's home in the early hours of the morning was a serious and significant breach of his important rights to the sanctity and privacy of his home."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Serious and significant breach of fundamental right to privacy in home"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "the entry and arrest were unlawful and that the resulting evidence was therefore improperly obtained",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The forced entry by the police into Mr F's home in the early hours of the morning was a serious and significant breach of his important rights to the sanctity and privacy of his home. The police were trespassers in an area afforded 'great protection' by the Courts.",
+      "note": "Court of Appeal confirmed this was fully recognised by High Court Judge and appropriately taken into account"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "Sergeant Coup's wrong decision was not aggravated by an element of deliberate breach, recklessness or bad faith. He did not enter knowing it was unlawful to do so.",
+      "note": "Court found genuine mistake of law as to scope of s 317; subsequent legislative change confirmed counterintuitive nature of provision"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence comprising the confession of involvement and the items strongly linking Mr F with the earlier burglaries was of a high standard.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "we consider that the nature, range and number of offences involved, especially the invasion by Mr F of his victims' homes and the assaults committed against his victims in their homes, meant that they could be described as more than merely 'moderate'.",
+      "note": "Court of Appeal disagreed with High Court's characterisation as 'moderate' and found offences serious; starting point of 4.5 years reflected seriousness"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "We broadly agree with Asher J that it cannot be a particularly significant factor against admission that the police did not apply for a search warrant where they did not believe one was necessary, although we would not go so far as to say it was necessarily a 'neutral' factor.",
+      "note": "Court noted obtaining urgent warrant on Guy Fawkes Saturday would not have been straightforward and risk Mr F might evade police"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "This factor was not considered because the Crown conceded that no such remedies for the breach of Mr F's rights were suitable here.",
+      "remedy_identified": null,
+      "note": "Crown concession that no alternative remedies suitable"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There was reasonable apprehended danger to others because the Sergeant had the justifiable view that the person in the property, likely to be Mr F, was the person who had burgled other properties in the same proximate location and was capable of violence and indecencies. Another real possibility was that there was another home invasion by the burglar with possible victims inside.",
+      "note": "Court of Appeal found this factor of particular significance and strongly supports admission"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "There was real urgency: the burglar inside the property would have been aware of the police presence and, given the opportunity, would escape and seek to destroy evidence; a warrant could not be obtained unless the police officers left the site; there was a possibility of further criminal action.",
+      "note": "Court of Appeal found this factor of particular significance and strongly supports admission"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Importance of evidence to prosecution case",
+        "direction": "favours_admission",
+        "quote": "we see no reason to depart from the established principle that it is a factor that favours admission"
+      },
+      {
+        "description": "Subsequent enactment of s 8 Search and Surveillance Act 2012",
+        "direction": "neutral",
+        "quote": "we disagree with Asher J that this is a further relevant factor which can be given significant direct weight in this case on a retrospective basis. When determining whether evidence improperly obtained by the police before the repeal of s 317 ought nonetheless to be admitted, the Judge was entitled to take into account, however, at the time of his evidence admission determination the subsequent repeal of that provision in the sense that it was an indication by Parliament that the public interest in law enforcement now justifies this level of intrusion, and was evidence of the counterintuitive nature of the former provision."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious breach but mitigated by genuine mistake and counterintuitive statutory provision",
+      "quote": "The illegality in this case was serious, and in breach of a strong privacy interest. A balancing exercise would normally have led to exclusion of the evidence. However, there are present the strong factors in favour of admission I have mentioned, which in my judgment tip the balance firmly in favour of admission."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court of Appeal concluded reasons for admission somewhat stronger than High Court Judge found"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Lorigan v R [2012] NZCA 264, (2012) 25 CRNZ 729",
+        "case_name": "Lorigan v R",
+        "neutral_citation": "[2012] NZCA 264",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Edwards v Police [1994] 2 NZLR 164 (HC)",
+        "case_name": "Edwards v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Bradley (1997) 15 CRNZ 363 (CA)",
+        "case_name": "R v Bradley",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "R v Pou [2002] 3 NZLR 637 (CA)",
+        "case_name": "R v Pou",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Brooker v Police [2007] NZSC 30, [2007] 3 NZLR 91",
+        "case_name": "Brooker v Police",
+        "neutral_citation": "[2007] NZSC 30",
+        "court": "NZSC",
+        "year": 2007
+      },
+      {
+        "verbatim": "Tararo v R [2010] NZSC 157, [2012] 1 NZLR 145",
+        "case_name": "Tararo v R",
+        "neutral_citation": "[2010] NZSC 157",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Dotcom v Attorney-General [2013] NZHC 1269",
+        "case_name": "Dotcom v Attorney-General",
+        "neutral_citation": "[2013] NZHC 1269",
+        "court": "NZHC",
+        "year": 2013
+      },
+      {
+        "verbatim": "Attorney-General v Dotcom [Search Warrants] [2014] NZCA 19, [2014] 2 NZLR 629",
+        "case_name": "Attorney-General v Dotcom",
+        "neutral_citation": "[2014] NZCA 19",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "Commissioner of Inland Revenue v Databank Systems Ltd [1990] 3 NZLR 385 (PC)",
+        "case_name": "Commissioner of Inland Revenue v Databank Systems Ltd",
+        "neutral_citation": null,
+        "court": "UKPC",
+        "year": 1990
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350 (CA)",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      }
+    ],
+    "precedent_application": "Court applied Hamed v R and Lorigan v R framework for s 30 balancing exercise; relied on established authority precluding retrospective reliance on subsequent legislative amendments; applied warrant preference rule from R v Laugalis but with realistic and practical approach",
+    "specific_reasoning": "Court distinguished this case from typical s 30 cases by finding that while illegality was serious, strong factors favoured admission including genuine police mistake about counterintuitive statutory provision, high quality evidence, serious offending, reasonable apprehended danger, and urgency"
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Items found during search and confession statement",
+        "admissible": true,
+        "reason": "Balance of s 30 factors firmly favoured admission despite serious breach of privacy rights",
+        "quote": "Having considered Asher J's assessment of the various factors relevant to the balancing process in this case, we agree that they firmly favour admission of the evidence. Indeed, as will be apparent from our judgment, we conclude that the reasons for admission are somewhat stronger than the Judge's."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved warrantless forced entry into home based on police dog tracking scent; police genuinely but mistakenly believed s 317 Crimes Act authorised entry; subsequent legislative change (s 8 Search and Surveillance Act 2012) would have authorised the entry; pattern of home invasion burglaries with assaults created urgency and apprehended danger",
+    "reasoning_summary": "Court of Appeal dismissed appeal against conviction and sentence. While forced entry into home was serious breach of privacy rights, balance of s 30 factors firmly favoured admission: police acted on genuine mistake about counterintuitive statutory provision (not deliberate/reckless), evidence was high quality and strongly linked appellant to serious offending involving home invasions and assaults, there was reasonable apprehended danger to others and real urgency. Court found reasons for admission somewhat stronger than High Court Judge. Sentence appeal also dismissed as minimum period of 5 years appropriately reflected seriousness of premeditated offending and need to protect community from recidivist offender."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment with detailed s 30 analysis. Court of Appeal strengthened some of High Court's findings (particularly on seriousness of offence and importance of evidence factors). Interesting discussion of role of subsequent legislative change - Court rejected giving it direct weight but accepted it as indicative of counterintuitive nature of previous provision.",
+    "processed_date": "2026-07-30T13:31:57.425188",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:31:57.426507",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 637,
+          "end_position": 640,
+          "parsed_value": 1.0,
+          "context": "emale victims and an intimate\nvisual recording of >>>one<<< sleeping female victim; after a Police dog tracke"
+        },
+        {
+          "text": "five",
+          "start_position": 2818,
+          "end_position": 2822,
+          "parsed_value": 5.0,
+          "context": "ngly favoured admitting evidence; relatively high >>>five<<< year minimum sentence reflected seriousness\nof pr"
+        },
+        {
+          "text": "five",
+          "start_position": 4378,
+          "end_position": 4382,
+          "parsed_value": 5.0,
+          "context": "ing a jury trial in the High Court at Auckland\non >>>five<<< counts of burglary, one count of attempted burgla"
+        },
+        {
+          "text": "one",
+          "start_position": 4403,
+          "end_position": 4406,
+          "parsed_value": 1.0,
+          "context": "igh Court at Auckland\non five counts of burglary, >>>one<<< count of attempted burglary, one count of indecen"
+        },
+        {
+          "text": "one",
+          "start_position": 4436,
+          "end_position": 4439,
+          "parsed_value": 1.0,
+          "context": "nts of burglary, one count of attempted burglary, >>>one<<< count of indecently assaulting a female\nover 16, "
+        },
+        {
+          "text": "one",
+          "start_position": 4489,
+          "end_position": 4492,
+          "parsed_value": 1.0,
+          "context": " count of indecently assaulting a female\nover 16, >>>one<<< count of male assaults female, and one count of m"
+        },
+        {
+          "text": "one",
+          "start_position": 4528,
+          "end_position": 4531,
+          "parsed_value": 1.0,
+          "context": "e\nover 16, one count of male assaults female, and >>>one<<< count of making an intimate visual recording.\n[2]"
+        },
+        {
+          "text": "five",
+          "start_position": 4630,
+          "end_position": 4634,
+          "parsed_value": 5.0,
+          "context": "]\nMr F also appeals against the minimum period of >>>five<<< years' imprisonment which was imposed by Asher\nJ "
+        },
+        {
+          "text": "eight",
+          "start_position": 4718,
+          "end_position": 4723,
+          "parsed_value": 8.0,
+          "context": "osed by Asher\nJ when sentencing him to a total of >>>eight<<< years' imprisonment. 1\n[3]\nThe appeal against con"
+        },
+        {
+          "text": "five",
+          "start_position": 5034,
+          "end_position": 5038,
+          "parsed_value": 5.0,
+          "context": "s solely on the ground that the minimum period of >>>five<<< years' imprisonment\nwas manifestly excessive.\nBac"
+        },
+        {
+          "text": "one",
+          "start_position": 5285,
+          "end_position": 5288,
+          "parsed_value": 1.0,
+          "context": "as accompanied by an intimate\nvisual recording of >>>one<<< of the female burglary victims, who was asleep on"
+        },
+        {
+          "text": "three",
+          "start_position": 5454,
+          "end_position": 5459,
+          "parsed_value": 3.0,
+          "context": "er 2011. Then on Guy Fawkes night 2011 there were >>>three<<<\nburglaries and one attempted burglary in Mt Alber"
+        },
+        {
+          "text": "one",
+          "start_position": 5475,
+          "end_position": 5478,
+          "parsed_value": 1.0,
+          "context": "Fawkes night 2011 there were three\nburglaries and >>>one<<< attempted burglary in Mt Albert. One of these bur"
+        },
+        {
+          "text": "One",
+          "start_position": 5512,
+          "end_position": 5515,
+          "parsed_value": 1.0,
+          "context": "rglaries and one attempted burglary in Mt Albert. >>>One<<< of these burglaries was accompanied by an\nindecen"
+        },
+        {
+          "text": "one",
+          "start_position": 5578,
+          "end_position": 5581,
+          "parsed_value": 1.0,
+          "context": "glaries was accompanied by an\nindecent assault on >>>one<<< female victim and an assault on another female vi"
+        },
+        {
+          "text": "one",
+          "start_position": 6182,
+          "end_position": 6185,
+          "parsed_value": 1.0,
+          "context": "ions given by victims from the final burglary and >>>one<<< of the assaults, the police\nmade inquiries which "
+        },
+        {
+          "text": "one",
+          "start_position": 6259,
+          "end_position": 6262,
+          "parsed_value": 1.0,
+          "context": "lice\nmade inquiries which disclosed that Mr F was >>>one<<< of the occupiers of the property and that he matc"
+        },
+        {
+          "text": "one",
+          "start_position": 9065,
+          "end_position": 9068,
+          "parsed_value": 1.0,
+          "context": "ion for a scent to lead to a closed door where no >>>one<<<\nwould respond. He had to make a decision under pr"
+        },
+        {
+          "text": "six",
+          "start_position": 9653,
+          "end_position": 9656,
+          "parsed_value": 6.0,
+          "context": "ition following the repeal of s 317 approximately >>>six<<< months\nafter the offending and the enactment of t"
+        },
+        {
+          "text": "two",
+          "start_position": 12419,
+          "end_position": 12422,
+          "parsed_value": 2.0,
+          "context": "cise under s 30(2)(b), the Judge also referred to >>>two<<< other factors.\n[17]\nThe first factor was the impo"
+        },
+        {
+          "text": "six",
+          "start_position": 13833,
+          "end_position": 13836,
+          "parsed_value": 6.0,
+          "context": "he fact that the legislature within approximately >>>six<<< months saw fit to alter the law\nin a way that acc"
+        },
+        {
+          "text": "two",
+          "start_position": 17613,
+          "end_position": 17616,
+          "parsed_value": 2.0,
+          "context": " the trespasser\nto wilfully trespass again within >>>two<<< years following a warning. 16\n(d)\nAs a rule a pla"
+        },
+        {
+          "text": "one",
+          "start_position": 20090,
+          "end_position": 20093,
+          "parsed_value": 1.0,
+          "context": "\nand credible system of justice in New Zealand is >>>one<<< that gives substantive effect to human rights and"
+        },
+        {
+          "text": "one",
+          "start_position": 22204,
+          "end_position": 22207,
+          "parsed_value": 1.0,
+          "context": "han bad faith\nand is accordingly a less egregious >>>one<<<.\n[34]\nAlthough s 30 is expressed not to be exhaus"
+        },
+        {
+          "text": "one",
+          "start_position": 26450,
+          "end_position": 26453,
+          "parsed_value": 1.0,
+          "context": "do not seek a search warrant), the impropriety is >>>one<<< of a lesser scale.\n[41]\nWhile we would not attach"
+        },
+        {
+          "text": "four",
+          "start_position": 27681,
+          "end_position": 27685,
+          "parsed_value": 4.0,
+          "context": "es it is unusual for the starting point to exceed >>>four<<< years. 36 In the present case,\nAsher J fixed the "
+        },
+        {
+          "text": "four",
+          "start_position": 27753,
+          "end_position": 27757,
+          "parsed_value": 4.0,
+          "context": "present case,\nAsher J fixed the starting point at >>>four<<< and a half years, before applying significant fur"
+        },
+        {
+          "text": "four",
+          "start_position": 28055,
+          "end_position": 28059,
+          "parsed_value": 4.0,
+          "context": "likely to be “serious” when the starting point is >>>four<<< years or more. 37\n[45]\nThis factor therefore favo"
+        },
+        {
+          "text": "one",
+          "start_position": 28363,
+          "end_position": 28366,
+          "parsed_value": 1.0,
+          "context": "y for a search warrant where they did not believe >>>one<<< was necessary, although we\nwould not go so far as"
+        },
+        {
+          "text": "five",
+          "start_position": 32747,
+          "end_position": 32751,
+          "parsed_value": 5.0,
+          "context": " for imposing a minimum period of imprisonment of >>>five<<< years were:\n“[42]\nAgainst this background, and ta"
+        },
+        {
+          "text": "eight",
+          "start_position": 33879,
+          "end_position": 33884,
+          "parsed_value": 8.0,
+          "context": "nimum term that could be imposed on a sentence\nof >>>eight<<< years' imprisonment would be in the vicinity of f"
+        },
+        {
+          "text": "five",
+          "start_position": 33933,
+          "end_position": 33937,
+          "parsed_value": 5.0,
+          "context": "t years' imprisonment would be in the vicinity of >>>five<<< years and three months'\nimprisonment. I have deci"
+        },
+        {
+          "text": "three",
+          "start_position": 33948,
+          "end_position": 33953,
+          "parsed_value": 3.0,
+          "context": "onment would be in the vicinity of five years and >>>three<<< months'\nimprisonment. I have decided that in all "
+        },
+        {
+          "text": "five",
+          "start_position": 34055,
+          "end_position": 34059,
+          "parsed_value": 5.0,
+          "context": "ese circumstances the appropriate minimum\nterm is >>>five<<< years' imprisonment.”\n[57]\nIn support of Mr F's a"
+        },
+        {
+          "text": "five",
+          "start_position": 34161,
+          "end_position": 34165,
+          "parsed_value": 5.0,
+          "context": "eal against his minimum period of imprisonment of >>>five<<< years, Mr Ryan submits\nthat once Asher J decided "
+        },
+        {
+          "text": "eight",
+          "start_position": 34380,
+          "end_position": 34385,
+          "parsed_value": 8.0,
+          "context": "risonment of 50 per cent of the final sentence of >>>eight<<< years'\nimprisonment should have been imposed to m"
+        },
+        {
+          "text": "five",
+          "start_position": 34642,
+          "end_position": 34646,
+          "parsed_value": 5.0,
+          "context": "wever, that the relatively high minimum period of >>>five<<< years was\nappropriate in Mr F's case in order to "
+        },
+        {
+          "text": "two",
+          "start_position": 35343,
+          "end_position": 35346,
+          "parsed_value": 2.0,
+          "context": "equired protection from him. Mr F was assessed by >>>two<<< experts engaged to\nreport for the purposes of pre"
+        },
+        {
+          "text": "four",
+          "start_position": 40057,
+          "end_position": 40061,
+          "parsed_value": 4.0,
+          "context": "o the possibility of\nstarting points of less than >>>four<<< years also possibly being regarded as “serious”.\n"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

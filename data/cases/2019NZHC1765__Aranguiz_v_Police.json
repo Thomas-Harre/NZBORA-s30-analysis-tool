@@ -1,0 +1,369 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Aranguiz v Police",
+    "year": 2019,
+    "citation": "[2019] NZHC 1765",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Mander J",
+    "counsel_prosecution": "K Courteney",
+    "counsel_defence": "N Wham"
+  },
+  "charges_context": {
+    "nature_of_charges": "Representative charge of intentionally making an intimate visual recording of another person, and intentional damage",
+    "offence_categories": [
+      "sexual",
+      "property"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court conviction; Judge Gilbert admitted all evidence after s 30 balancing"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Observations of appellant in toilet cubicle, screwdriver seized from pocket, intimate visual recordings on cell phone",
+    "evidence_categories": [
+      "other",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search - viewing of appellant in toilet cubicle",
+        "quote": "I am therefore brought to the conclusion that Constable Arthur's viewing of Mr Aranguiz from over the cubicle partition did constitute a search, and that, in the absence of taking preliminary steps to communicate with him in some way, the officer's actions in immediately peering over the top of the cubicle was unreasonable. Objectively, a person is still entitled to have an expectation of privacy when occupying a toilet cubicle in a public bathroom notwithstanding the lengthy elapse of time, as in the present case. It follows that there was a breach of s 21 NZBORA."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Unreasonable search in breach of s 21 NZBORA in relation to viewing of appellant in toilet cubicle; no breach in relation to screwdriver; unreasonable search in relation to cell phone (following District Court finding)"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "I am therefore brought to the conclusion that Constable Arthur's viewing of Mr Aranguiz from over the cubicle partition did constitute a search, and that, in the absence of taking preliminary steps to communicate with him in some way, the officer's actions in immediately peering over the top of the cubicle was unreasonable.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Turning to the factors listed in s 30(3) of the Evidence Act, the right affirmed by s 21 NZBORA is clearly an important one. In the present case the intrusion involved an observation of a person in a locked toilet cubicle who was partially unclothed... While the privacy value would ordinarily be considered high, when regard is had to the recent damage that had been done to the mall's property by the person currently occupying the cubicle and the length of time of his occupation, which itself is suggestive of it being used for a purpose other than for which the facility was being provided to the public, Mr Aranguiz's expectation of privacy had significantly diminished and, correspondingly, the seriousness of the intrusion.",
+      "note": "Court found privacy right important but intrusion diminished by circumstances of lengthy occupation and damage to property"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_exclusion",
+      "quote": "It is not suggested that Constable Arthur acted in bad faith. When regard is had to the preliminary options available to him in the circumstances, his actions are most accurately categorised as reckless or precipitous.",
+      "note": "Court found no bad faith but characterized conduct as reckless or precipitous"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The evidence obtained was reliable and highly probative, which favours its admissibility. The evidence is also central to the prosecution case.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The offence of intentionally making an intimate visual recording carries a maximum penalty of three years and constitutes at least moderately serious offending. The representative charge faced by Mr Aranguiz involved an allegation of him making in excess of 100 intimate recordings of images of unsuspecting members of the public using the urinals. This weighs in favour of the evidence being admitted.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "As already canvassed, there were other techniques open to the officer, because he could have verbally communicated with the occupant.",
+      "note": "Court found officer could have knocked on door or verbally communicated before peering over cubicle"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no known physical danger to the police or others, nor urgency in the situation.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no known physical danger to the police or others, nor urgency in the situation.",
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Inevitability of discovery - evidence would have been obtained regardless of the breach",
+        "direction": "favours_admission",
+        "quote": "Because of the information provided to the police by the mall manager about the stall's occupant, the fact the cubicle's partition had been recently damaged with the overwhelming inference being by the current occupant, and the inevitability of that person being taken into police custody notwithstanding the prior viewing of the occupant by Constable Arthur, I doubt either the screwdriver or the contents of the phone could be said to have been obtained as a consequence of the breach."
+      },
+      {
+        "description": "Police acting on well-founded concerns of mall proprietors regarding damage to property",
+        "direction": "favours_admission",
+        "quote": "Importantly, police at the time were acting on the well-founded concerns of the mall's proprietors that the occupier of the cubicle had recently damaged its property and was abusing the facility it had provided for its customers."
+      },
+      {
+        "description": "Serious impact on many victims whose privacy was violated",
+        "direction": "favours_admission",
+        "quote": "The offending is serious in that it has resulted in many unwitting victims having their own privacy violated."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Impropriety acknowledged but outweighed by other factors",
+      "quote": "When undertaking that balancing analysis, appropriate weight is required to be given to the impropriety, but also to the need for an effective and credible justice system."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Notwithstanding my finding that the search was unreasonable, I consider that in the circumstances the balancing process, by some margin, favours admission of the evidence. The evidence obtained is highly relevant and probative and not realistically open to challenge. The offending is serious in that it has resulted in many unwitting victims having their own privacy violated. Importantly, police at the time were acting on the well-founded concerns of the mall's proprietors that the occupier of the cubicle had recently damaged its property and was abusing the facility it had provided for its customers. Exclusion of the evidence would therefore be a disproportionate response to the impropriety in the particular circumstances of this breach.",
+      "note": null
+    },
+    "note": "Court found exclusion would be disproportionate 'by some margin'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Lorigan v R [2012] NZCA 264, (2012) 25 CRNZ 729",
+        "case_name": "Lorigan v R",
+        "neutral_citation": "[2012] NZCA 264",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Wegner (2016) ONCJ 228, 130 WCB (2d) 42",
+        "case_name": "R v Wegner",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Le Beau (1988) 41 CCC (3d) 163",
+        "case_name": "R v Le Beau",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1988
+      },
+      {
+        "verbatim": "Hunter v Southam Inc [1984] 2 SCR 145",
+        "case_name": "Hunter v Southam Inc",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1984
+      },
+      {
+        "verbatim": "R v Wong [1990] 3 SCR 36",
+        "case_name": "R v Wong",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1990
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "W v R [2017] NZCA 522",
+        "case_name": "W v R",
+        "neutral_citation": "[2017] NZCA 522",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Moon v R [2017] NZCA 56",
+        "case_name": "Moon v R",
+        "neutral_citation": "[2017] NZCA 56",
+        "court": "NZCA",
+        "year": 2017
+      }
+    ],
+    "precedent_application": "Court applied Hamed test for reasonable expectation of privacy. Relied heavily on W v R as analogous case involving intimate visual recordings on electronic device searched without warrant. Distinguished Canadian cases on privacy in toilet cubicles. Applied Williams on probative value favouring admission.",
+    "specific_reasoning": "Court followed W v R in finding that privacy interests in electronic devices are high but exclusion would be disproportionate where offending is serious and evidence central. Applied Hamed principle that search cannot be retrospectively justified by what it reveals. Adopted Canadian recognition of reasonable expectation of privacy in toilet cubicles from Wegner and Le Beau."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Observations of appellant in toilet cubicle",
+        "admissible": true,
+        "reason": "Although search was unreasonable and breached s 21 NZBORA, exclusion would be disproportionate response to impropriety given probative value, seriousness of offending, and circumstances",
+        "quote": "Notwithstanding my finding that the search was unreasonable, I consider that in the circumstances the balancing process, by some margin, favours admission of the evidence."
+      },
+      {
+        "evidence_category": "Screwdriver seized from pocket",
+        "admissible": true,
+        "reason": "No unreasonable search - touching of pocket was benign gesture to facilitate communication, screwdriver in plain view, and would inevitably have been discovered in routine search",
+        "quote": "I do not consider the request by Constable Arthur for Mr Aranguiz's driver's licence and the touching of his pocket constituted a search... if there was a breach it was only of a minor or technical nature."
+      },
+      {
+        "evidence_category": "Intimate visual recordings on cell phone",
+        "admissible": true,
+        "reason": "Although search was unreasonable, exclusion would be disproportionate given high probative value, seriousness of offending involving many victims, and absence of bad faith",
+        "quote": "Considering all these factors together, including when carrying out the balancing process, the requirement to take proper account of the need for an effective and credible system of justice, I consider Judge Gilbert was correct to conclude that, in the circumstances, the exclusion of the evidence located on the phone would constitute a disproportionate response to the impropriety."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved privacy expectations in public toilet cubicle - novel issue in New Zealand. Court considered Canadian jurisprudence on this point. Appellant had occupied cubicle for 50 minutes and repeatedly damaged partition to create viewing holes. Multiple victims (over 100 recordings). Court emphasized that end does not justify means - search cannot be retrospectively justified by what it reveals.",
+    "reasoning_summary": "High Court found viewing of appellant in toilet cubicle was unreasonable search breaching s 21 NZBORA, reversing District Court on this point. However, agreed with District Court that exclusion would be disproportionate. Key factors favouring admission: highly probative and reliable evidence central to prosecution; serious offending with many victims; police acting on well-founded concerns of property owner; evidence would likely have been obtained anyway; impropriety characterized as reckless rather than deliberate or bad faith. Court emphasized privacy in toilet cubicles is important but diminished by lengthy occupation and damage to property. Found no unreasonable search regarding screwdriver (benign gesture, plain view, inevitable discovery). Agreed cell phone search unreasonable but followed W v R in finding exclusion disproportionate despite high privacy interest in electronic devices."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court's analysis is thorough and clear. High Court reversed District Court's finding that viewing of cubicle was not unreasonable search, but reached same ultimate conclusion on admissibility. Court applied s 30 balancing to three separate items of evidence. Cell phone analysis followed closely the Court of Appeal's approach in W v R.",
+    "processed_date": "2026-07-30T16:18:23.488143",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.98,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:18:23.488769",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2670,
+          "end_position": 2673,
+          "parsed_value": 1.0,
+          "context": "bicle closest to the urinal was occupied and that >>>one<<< of the holes had reappeared. He called\nthe police"
+        },
+        {
+          "text": "Two",
+          "start_position": 2725,
+          "end_position": 2728,
+          "parsed_value": 2.0,
+          "context": "f the holes had reappeared. He called\nthe police. >>>Two<<< officers attended. By the time the police arrived"
+        },
+        {
+          "text": "One",
+          "start_position": 2830,
+          "end_position": 2833,
+          "parsed_value": 1.0,
+          "context": "he cubicle had been occupied for some\n50 minutes. >>>One<<< of the officers, Constable Arthur was briefed by "
+        },
+        {
+          "text": "two",
+          "start_position": 3030,
+          "end_position": 3033,
+          "parsed_value": 2.0,
+          "context": "o had been visiting the toilets over the\nprevious >>>two<<< weeks and damaging the stall.\n[4]\nConstable Arthu"
+        },
+        {
+          "text": "one",
+          "start_position": 3674,
+          "end_position": 3677,
+          "parsed_value": 1.0,
+          "context": "t of the toilet stall, Constable Arthur inspected >>>one<<< of the\nholes and determined that the person sitti"
+        },
+        {
+          "text": "hundred",
+          "start_position": 5564,
+          "end_position": 5571,
+          "parsed_value": 100.0,
+          "context": "a forensic examination of the phone\nrevealed some >>>hundred<<< recordings, either in the form of photographs or "
+        },
+        {
+          "text": "Three",
+          "start_position": 5717,
+          "end_position": 5722,
+          "parsed_value": 3.0,
+          "context": "orded using the urinals.\nAdmissibility issues\n[8]\n>>>Three<<< admissibility issues were identified for determin"
+        },
+        {
+          "text": "one",
+          "start_position": 10774,
+          "end_position": 10777,
+          "parsed_value": 1.0,
+          "context": " at the time and that the person's expectation is >>>one<<< that society\nwould be prepared to expect is reaso"
+        },
+        {
+          "text": "one",
+          "start_position": 20037,
+          "end_position": 20040,
+          "parsed_value": 1.0,
+          "context": "t affirmed by s 21 NZBORA is clearly\nan important >>>one<<<. In the present case the intrusion involved an ob"
+        },
+        {
+          "text": "three",
+          "start_position": 21354,
+          "end_position": 21359,
+          "parsed_value": 3.0,
+          "context": "ate\nvisual recording carries a maximum penalty of >>>three<<< years and constitutes at least moderately serious"
+        },
+        {
+          "text": "one",
+          "start_position": 26889,
+          "end_position": 26892,
+          "parsed_value": 1.0,
+          "context": "l search, it would not constitute an unreasonable\n>>>one<<<. 20 Accordingly, if there was some illegality att"
+        },
+        {
+          "text": "eight",
+          "start_position": 29132,
+          "end_position": 29137,
+          "parsed_value": 8.0,
+          "context": "on in W v R. 21 In that case, the appellant faced >>>eight<<< charges of making an intimate\nvisual recording by"
+        },
+        {
+          "text": "one",
+          "start_position": 29474,
+          "end_position": 29477,
+          "parsed_value": 1.0,
+          "context": "so subsequently seized pursuant to a warrant, but\n>>>one<<< that had been issued on the basis of the material"
+        },
+        {
+          "text": "hundred",
+          "start_position": 31118,
+          "end_position": 31125,
+          "parsed_value": 100.0,
+          "context": "e. Mr Aranguiz was responsible for\nin excess of a >>>hundred<<< recordings of a great many victims. Other factors"
+        },
+        {
+          "text": "one",
+          "start_position": 31618,
+          "end_position": 31621,
+          "parsed_value": 1.0,
+          "context": " content of a person's cell phone is an important >>>one<<<. 25 It follows that the privacy interest infringe"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

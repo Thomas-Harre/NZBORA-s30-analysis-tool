@@ -1,0 +1,423 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v R",
+    "year": 2020,
+    "citation": "[2020] NZCA 64",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Collins J (Miller J, Gilbert J, Collins J)",
+    "counsel_prosecution": "F R J Sinclair and R K Thomson for Respondent; Crown Law Office, Wellington for Respondent",
+    "counsel_defence": "W Lawson and S I Mills for Appellant R; N Levy QC for Appellant Sykes; Lance Lawson, Rotorua for Appellant R"
+  },
+  "charges_context": {
+    "nature_of_charges": "Two charges of attempting to defeat the course of justice (both defendants); two charges of forgery (R only); drug offences (Sykes)",
+    "offence_categories": [
+      "dishonesty",
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court decision ruling Facebook Messenger communications admissible"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Facebook Messenger communications between R and Sykes found on Sykes' cellphone",
+    "evidence_categories": [
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be free from unreasonable search or seizure",
+        "quote": "Section 21 of the New Zealand Bill of Rights Act 1990 (the NZBORA) affirms the right of all New Zealanders to be free from unreasonable search or seizure."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The application and search warrant complied in all material respects with the Search and Surveillance Act. The search warrant was also executed lawfully. There was no breach of Ms R's and Mr Sykes' rights under s 21 of the NZBORA or the Search and Surveillance Act."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "The application and search warrant complied in all material respects with the Search and Surveillance Act. The search warrant was also executed lawfully. There was no breach of Ms R's and Mr Sykes' rights under s 21 of the NZBORA or the Search and Surveillance Act.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no breach of s 21 NZBORA, so did not engage in s 30 analysis"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety, so s 30(2) analysis was unnecessary: 'Having reached these conclusions in relation to the lawfulness of the way in which the police obtained the Facebook Messenger communications between Ms R and Mr Sykes, we find it unnecessary to engage with an analysis under s 30(2) of the Evidence Act.'"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Dotcom v Attorney-General [2014] NZSC 199, [2015] 1 NZLR 745",
+        "case_name": "Dotcom v Attorney-General",
+        "neutral_citation": "[2014] NZSC 199",
+        "court": "NZSC",
+        "year": 2014
+      },
+      {
+        "verbatim": "Tranz Rail Ltd v Wellington District Court [2002] 3 NZLR 780 (CA)",
+        "case_name": "Tranz Rail Ltd v Wellington District Court",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "eBay Canada Ltd v MNR 2008 FCA 348, [2010] 1 FCR 145",
+        "case_name": "eBay Canada Ltd v MNR",
+        "neutral_citation": "2008 FCA 348",
+        "court": "other_jurisdiction",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Vu 2013 SCC 60, [2013] 3 SCR 657",
+        "case_name": "R v Vu",
+        "neutral_citation": "2013 SCC 60",
+        "court": "other_jurisdiction",
+        "year": 2013
+      },
+      {
+        "verbatim": "R v Fearon 2014 SCC 77, [2014] 3 SCR 621",
+        "case_name": "R v Fearon",
+        "neutral_citation": "2014 SCC 77",
+        "court": "other_jurisdiction",
+        "year": 2014
+      },
+      {
+        "verbatim": "Riley v California 573 US 373 (2014)",
+        "case_name": "Riley v California",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 2014
+      }
+    ],
+    "precedent_application": "Court applied Dotcom v Attorney-General principles regarding search of computer systems and cellphones. Applied Tranz Rail on duty of candour in search warrant applications. Applied R v Williams on collateral purpose principle. Relied on Canadian authority eBay Canada Ltd v MNR for approach to extra-territorial data access issues.",
+    "specific_reasoning": "Court distinguished between search of computer system (which includes cellphone connected to remote server) and remote access search (which requires no physical address). Held that downloading messages from Facebook server via cellphone application was not extra-territorial act because device used to retrieve data was located in New Zealand. Applied collateral purpose principle from R v Williams to permit search for evidence of Operation Veritas offending under warrant focused on drug offending, where police disclosed their interest in both investigations to issuing officer."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Facebook Messenger communications between R and Sykes",
+        "admissible": true,
+        "reason": "Search warrant was lawful and executed lawfully; no breach of s 21 NZBORA or Search and Surveillance Act",
+        "quote": "The application and search warrant complied in all material respects with the Search and Surveillance Act. The search warrant was also executed lawfully. There was no breach of Ms R's and Mr Sykes' rights under s 21 of the NZBORA or the Search and Surveillance Act."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved novel issues regarding search of cellphone applications that download data from overseas servers; distinction between computer system search and remote access search under Search and Surveillance Act 2012; application of collateral purpose principle where search warrant focused on drug offending but also disclosed police interest in separate investigation (Operation Veritas) into falsifying community work records",
+    "reasoning_summary": "Court of Appeal dismissed appeals, holding that: (1) search warrant application properly disclosed police interest in both drug investigation and Operation Veritas; (2) warrant authorising search for 'correspondence' included digital communications on cellphone; (3) cellphone connected to internet formed part of 'computer system' under s 3 Search and Surveillance Act, so downloading messages from Facebook server was authorised under s 110(h) without need for remote access search warrant; (4) downloading messages from overseas server was not extra-territorial act because device used to retrieve data was in New Zealand; (5) collateral purpose principle permitted search for Operation Veritas evidence under warrant focused on drug offending where police disclosed both investigations to issuing officer; (6) no impropriety in execution of warrant, including failure to immediately place phone in flight mode or police request for unlock code"
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a Court of Appeal decision reviewing District Court admissibility ruling. Court found no impropriety so did not engage in s 30 Evidence Act analysis. District Court Judge Cooper had indicated at [63] that if he had been required to apply s 30(2) he would have ruled evidence admissible, but Court of Appeal did not need to reach that question. Case primarily concerned interpretation of Search and Surveillance Act 2012 provisions regarding computer systems and remote access searches.",
+    "processed_date": "2026-07-30T16:35:23.724729",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.55,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:35:23.725278",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 395,
+          "end_position": 398,
+          "parsed_value": 2.0,
+          "context": "ble;\nR and her friend S were jointly charged with >>>two<<< charges of attempting to defeat the course of jus"
+        },
+        {
+          "text": "two",
+          "start_position": 465,
+          "end_position": 468,
+          "parsed_value": 2.0,
+          "context": "pting to defeat the course of justice and R faced\n>>>two<<< charges of forgery; Police seized S’s cell phone "
+        },
+        {
+          "text": "Three",
+          "start_position": 6377,
+          "end_position": 6382,
+          "parsed_value": 3.0,
+          "context": "\n © Thomson Reuters.\n3\nCollins J\nIntroduction\n[1]\n>>>Three<<< applications are addressed in this judgment:\n(a)\n"
+        },
+        {
+          "text": "two",
+          "start_position": 7945,
+          "end_position": 7948,
+          "parsed_value": 2.0,
+          "context": "Sykes, was a boxer. They are\njointly charged with >>>two<<< charges of attempting to defeat the course of jus"
+        },
+        {
+          "text": "two",
+          "start_position": 8026,
+          "end_position": 8029,
+          "parsed_value": 2.0,
+          "context": "feat the course of justice. 3 Ms R is also facing >>>two<<<\ncharges of forgery. 4 A significant portion of th"
+        },
+        {
+          "text": "one",
+          "start_position": 9429,
+          "end_position": 9432,
+          "parsed_value": 1.0,
+          "context": "of\njustice being laid against both defendants and >>>one<<< charge of forgery being laid against Ms R.\n\nR v R"
+        },
+        {
+          "text": "two",
+          "start_position": 10238,
+          "end_position": 10241,
+          "parsed_value": 2.0,
+          "context": "s\n[9]\nIn January 2018, the police were conducting >>>two<<< relevant investigations. One concerned an inquiry"
+        },
+        {
+          "text": "One",
+          "start_position": 10267,
+          "end_position": 10270,
+          "parsed_value": 1.0,
+          "context": "lice were conducting two relevant investigations. >>>One<<< concerned an inquiry into\nsuspected drug activity"
+        },
+        {
+          "text": "two",
+          "start_position": 10516,
+          "end_position": 10519,
+          "parsed_value": 2.0,
+          "context": "y work. There was a degree of\noverlap between the >>>two<<< investigations.\n[10]\nAs part of its conduct of bo"
+        },
+        {
+          "text": "two",
+          "start_position": 10608,
+          "end_position": 10611,
+          "parsed_value": 2.0,
+          "context": "nduct of both investigations, the police obtained >>>two<<< production orders under s 74 of\nthe Search and Su"
+        },
+        {
+          "text": "two",
+          "start_position": 14480,
+          "end_position": 14483,
+          "parsed_value": 2.0,
+          "context": ". She did not do so.\n[18]\nA quantity of cannabis, >>>two<<< firearms and ammunition were located in Mr Sykes'"
+        },
+        {
+          "text": "two",
+          "start_position": 14788,
+          "end_position": 14791,
+          "parsed_value": 2.0,
+          "context": "The seizure of those items\nled to Mr Sykes facing >>>two<<< charges of possession of cannabis for the purpose"
+        },
+        {
+          "text": "two",
+          "start_position": 14854,
+          "end_position": 14857,
+          "parsed_value": 2.0,
+          "context": "ossession of cannabis for the purposes of supply, >>>two<<< charges\nof unlawful possession of a firearm and o"
+        },
+        {
+          "text": "one",
+          "start_position": 14906,
+          "end_position": 14909,
+          "parsed_value": 1.0,
+          "context": "o charges\nof unlawful possession of a firearm and >>>one<<< charge of unlawful possession of explosives. 5\n[1"
+        },
+        {
+          "text": "four",
+          "start_position": 15288,
+          "end_position": 15292,
+          "parsed_value": 4.0,
+          "context": "Laboratory where it would\nlikely remain for up to >>>four<<< months.\n[20]\nConstable Ward had been told that Mr"
+        },
+        {
+          "text": "two",
+          "start_position": 17920,
+          "end_position": 17923,
+          "parsed_value": 2.0,
+          "context": "sent purposes it is sufficient for us to refer to >>>two<<< examples of the messages the Crown wish\nto adduce"
+        },
+        {
+          "text": "two",
+          "start_position": 19015,
+          "end_position": 19018,
+          "parsed_value": 2.0,
+          "context": "tional\nhuman rights instruments. 6\n[27]\nThere are >>>two<<< interests engaged by s 21 of the NZBORA; the inte"
+        },
+        {
+          "text": "two",
+          "start_position": 19332,
+          "end_position": 19335,
+          "parsed_value": 2.0,
+          "context": "ation relevant to suspected\noffending.\n[28]\nThese >>>two<<< interests are balanced in three ways. First, exce"
+        },
+        {
+          "text": "three",
+          "start_position": 19362,
+          "end_position": 19367,
+          "parsed_value": 3.0,
+          "context": "fending.\n[28]\nThese two interests are balanced in >>>three<<< ways. First, except where warrantless searches ar"
+        },
+        {
+          "text": "two",
+          "start_position": 24947,
+          "end_position": 24950,
+          "parsed_value": 2.0,
+          "context": "arch and Surveillance Act\ntherefore puts in place >>>two<<< methods of searching for information that may be "
+        },
+        {
+          "text": "two",
+          "start_position": 25066,
+          "end_position": 25069,
+          "parsed_value": 2.0,
+          "context": "cellphone\nof the kind seized from Mr Sykes. Those >>>two<<< methods arise:\n(a)\nwhere the search is of a cellp"
+        },
+        {
+          "text": "Three",
+          "start_position": 31042,
+          "end_position": 31047,
+          "parsed_value": 3.0,
+          "context": "eard before Judge\nCooper on 22 and 28 March 2019. >>>Three<<< of the police officers involved in the obtaining "
+        },
+        {
+          "text": "Five",
+          "start_position": 34175,
+          "end_position": 34179,
+          "parsed_value": 5.0,
+          "context": "ce wished to produce at trial were admissible. 23 >>>Five<<<\nkey points emerge from Judge Cooper's decision.\n["
+        },
+        {
+          "text": "two",
+          "start_position": 38629,
+          "end_position": 38632,
+          "parsed_value": 2.0,
+          "context": " to search an overseas data server.\n(e)\nThere are >>>two<<< limbs to the ground of appeal that alleges seriou"
+        },
+        {
+          "text": "one",
+          "start_position": 42245,
+          "end_position": 42248,
+          "parsed_value": 1.0,
+          "context": " the unredacted application.\n[71]\nEven placing to >>>one<<< side the redacted portions of the application, it"
+        },
+        {
+          "text": "two",
+          "start_position": 48973,
+          "end_position": 48976,
+          "parsed_value": 2.0,
+          "context": " application becomes a communication link between >>>two<<< or more\ncomputers; 36 and/or\n(c)\nthe cellphone be"
+        },
+        {
+          "text": "three",
+          "start_position": 53043,
+          "end_position": 53048,
+          "parsed_value": 3.0,
+          "context": " a computer system in New Zealand.\n[92]\nThere are >>>three<<< considerations that affirm our approach.\n[93]\nFir"
+        },
+        {
+          "text": "one",
+          "start_position": 57505,
+          "end_position": 57508,
+          "parsed_value": 1.0,
+          "context": "se,\nhowever, concerned an allegation that data on >>>one<<< device was contaminated by the downloading of dat"
+        },
+        {
+          "text": "four",
+          "start_position": 58279,
+          "end_position": 58283,
+          "parsed_value": 4.0,
+          "context": "boratory where it would likely take approximately >>>four<<< months for the police to unlock the cellphone.\nWh"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

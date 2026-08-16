@@ -1,0 +1,261 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Young v R",
+    "year": 2016,
+    "citation": "[2016] NZCA 107",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Winkelmann J (with Peters J and Collins J)",
+    "counsel_prosecution": "I R Murray; Crown Law Office, Wellington",
+    "counsel_defence": "M A Kennedy"
+  },
+  "charges_context": {
+    "nature_of_charges": "Multiple charges under the Misuse of Drugs Act 1975 relating to manufacture and supply of Class A controlled drug methamphetamine",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from pre-trial ruling of Muir J in High Court; leave to appeal granted and appeal heard together"
+  },
+  "evidence_details": {
+    "type_of_evidence": "23 grams of methamphetamine found concealed in car and small amount in carry bag",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - warrantless search of vehicle",
+        "quote": "he accepted that the search of Mr Young's car had entailed a breach of s 21 of the New Zealand Bill of Rights Act 1990"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Judge characterised the search as a significant intrusion upon Mr Young's rights, but not as significant as, say, in the case of a search of a dwelling"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "For those reasons, the Judge concluded that the evidence was improperly obtained for the purposes of s 30(2)(a) of the Evidence Act.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "He characterised the search as a significant intrusion upon Mr Young's rights, but not as significant as, say, in the case of a search of a dwelling. He saw the breach of s 21 as a factor favouring exclusion of the evidence.",
+      "note": "High Court judge found it significant but not as significant as a dwelling search"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "Rather the Judge found that Detective Sergeant Williams had acted on the basis of his genuinely held belief that he did not have adequate information to obtain a warrant. He therefore did not characterise the impropriety as deliberate or reckless action or bad faith. He said the impropriety therefore fell at the lower end of the scale, making the case for exclusion of the evidence on any proportionate assessment correspondingly weaker.",
+      "note": "Judge found officer acted on mistaken but honestly held belief; no bad faith, recklessness or deliberate breach"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As to the nature and quality of the improperly obtained evidence, he said it was highly relevant, probative and reliable.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "As to the seriousness of the offences with which Mr Young was charged, he said that this was serious alleged offending, as the quantity of methamphetamine located was within band 2 of Fatu for the purposes of sentencing.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Judge accepted there was urgency involved in obtaining the evidence but considered the degree of urgency was compounded by Detective Sergeant Williams' earlier decision to first identity specific details of the vehicle Mr Young intended to use. The Judge considered that the existence of urgency weighed in favour of the admission of the evidence.",
+      "note": "Judge found urgency existed but was partly self-created by officer's earlier decision"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Impropriety had its origins in a mistaken but honestly held belief; no element of recklessness, bad faith or deliberate intention to ignore legal requirements",
+      "quote": "I balance that against the impropriety which has occurred — one which, although it impugns a fundamental tenet of [the New Zealand Bill of Rights Act 1990], had its origins in a mistaken but honestly held belief that there was inadequate information to obtain a warrant until shortly before Mr Young's departure from Tokoroa... However, there was, in my assessment, no element of recklessness, bad faith or deliberate intention to ignore legal requirements."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "I recognise that an effective and credible system of justice recognises the public's interest in ensuring that those who commit crimes, particularly serious crimes, are tried."
+    },
+    "note": "High Court judge's balancing exercise; Court of Appeal affirmed this approach"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hohipa v R [2015] NZCA 73 at [24]—[31]",
+        "case_name": "Hohipa v R",
+        "neutral_citation": "[2015] NZCA 73",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Fatu [2006] 2 NZLR 72 (CA)",
+        "case_name": "R v Fatu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      }
+    ],
+    "precedent_application": "Hohipa cited for procedural matters regarding leave to appeal; Fatu cited for sentencing band classification",
+    "specific_reasoning": "Court of Appeal rejected appellant's argument that the High Court judge's approach creates perverse systemic incentives, stating: 'Such an approach is inconsistent with the scheme of s 30.' The Court held that the judge correctly assessed the particular facts when determining whether to admit evidence under s 30(2)(b), and that treating the officer's mistaken belief as placing the breach toward the less serious end of the scale was conventional and correct analysis."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "23 grams of methamphetamine and small amount in carry bag seized from vehicle",
+        "admissible": true,
+        "reason": "Exclusion not proportionate to impropriety after balancing exercise under s 30(2)(b)",
+        "quote": "I do not, on balance, consider the exclusion of the evidence proportionate to the impropriety."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved Operation Goa, a police investigation into methamphetamine manufacture and distribution involving intercepted communications. The warrantless search was conducted by Detective Lunt but the Court of Appeal focused on Detective Sergeant Williams' decision-making. The High Court found that Detective Sergeant Williams' knowledge could not be imputed to Detective Lunt for purposes of establishing reasonable grounds under s 20 of the Search and Surveillance Act. The case also involved concerns about not disclosing the wider Auckland dimension of the operation.",
+    "reasoning_summary": "The Court of Appeal affirmed the High Court's admission of evidence obtained through an unlawful warrantless search. The High Court had found the search breached s 21 NZBORA and s 20 of the Search and Surveillance Act because the searching officer lacked reasonable grounds to believe it was impractical to obtain a warrant. However, the impropriety was characterized as arising from a mistaken but honestly held belief rather than bad faith or recklessness. The Court of Appeal rejected the appellant's argument that the judge's approach created perverse incentives for police, holding that the approach was consistent with the s 30 scheme and involved proper contextual assessment of the particular facts. The balancing exercise favoured admission given the highly probative nature of the evidence, seriousness of the offending, urgency, and the lower-end characterization of the impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a Court of Appeal decision reviewing a High Court pre-trial ruling. The s 30 analysis was conducted by Muir J in the High Court; the Court of Appeal affirmed that analysis. All s 30 factor quotes are from the Court of Appeal's summary of Muir J's reasoning, except where the Court of Appeal added its own analysis (particularly regarding systemic incentives). The case involves complex facts regarding which officer's knowledge was relevant for establishing reasonable grounds under s 20 of the Search and Surveillance Act.",
+    "processed_date": "2026-07-30T14:38:16.683051",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.88,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:38:16.684567",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 5765,
+          "end_position": 5768,
+          "parsed_value": 1.0,
+          "context": "ess in Tokoroa Mr Young\nhad previously visited on >>>one<<< occasion during the interception phase. At 3.37 p"
+        },
+        {
+          "text": "five",
+          "start_position": 5923,
+          "end_position": 5927,
+          "parsed_value": 5.0,
+          "context": "m police stopped Mr Young's vehicle approximately >>>five<<< kilometres north of Tokoroa.\nIn it were Mr Young,"
+        },
+        {
+          "text": "five",
+          "start_position": 5994,
+          "end_position": 5998,
+          "parsed_value": 5.0,
+          "context": " of Tokoroa.\nIn it were Mr Young, his partner and >>>five<<< children. Detective Lunt told Mr Young that he ha"
+        },
+        {
+          "text": "two",
+          "start_position": 7872,
+          "end_position": 7875,
+          "parsed_value": 2.0,
+          "context": "h. That assessment focused\non the evidence of the >>>two<<< police officers, Detective Sergeant Williams and "
+        },
+        {
+          "text": "two",
+          "start_position": 8529,
+          "end_position": 8532,
+          "parsed_value": 2.0,
+          "context": " have sufficient detail about which\nof Mr Young's >>>two<<< cars he would be driving or the exact route until"
+        },
+        {
+          "text": "one",
+          "start_position": 10680,
+          "end_position": 10683,
+          "parsed_value": 1.0,
+          "context": "er could\nhave applied for a warrant in respect of >>>one<<< or two of the identified vehicles and that would "
+        },
+        {
+          "text": "two",
+          "start_position": 10687,
+          "end_position": 10690,
+          "parsed_value": 2.0,
+          "context": "d\nhave applied for a warrant in respect of one or >>>two<<< of the identified vehicles and that would have be"
+        },
+        {
+          "text": "one",
+          "start_position": 14352,
+          "end_position": 14355,
+          "parsed_value": 1.0,
+          "context": "that against the impropriety which has occurred — >>>one<<< which, although it impugns\na fundamental tenet of"
+        },
+        {
+          "text": "one",
+          "start_position": 14644,
+          "end_position": 14647,
+          "parsed_value": 1.0,
+          "context": "departure from Tokoroa. I accept the\nposition was >>>one<<< which was rapidly evolving and that DS Williams h"
+        },
+        {
+          "text": "two",
+          "start_position": 16642,
+          "end_position": 16645,
+          "parsed_value": 2.0,
+          "context": "ate incentives for the police. The\nconduct of the >>>two<<< officers resulted in a finding that the search wa"
+        },
+        {
+          "text": "one",
+          "start_position": 17337,
+          "end_position": 17340,
+          "parsed_value": 1.0,
+          "context": "inconsistent with the scheme of s 30.\n[26]\nWe add >>>one<<< observation. The Judge held that it was Detective"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Shirinov v R",
+    "year": 2010,
+    "citation": "[2010] NZCA 434",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "O'Regan J, Stevens J, Simon France J",
+    "counsel_prosecution": "H W Ebersohn; Crown Law Office, Wellington",
+    "counsel_defence": "R J Stevens"
+  },
+  "charges_context": {
+    "nature_of_charges": "Supplying Class A controlled drug methamphetamine and possession for supply",
+    "offence_categories": [
+      "drugs"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Leave to appeal granted but appeal dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Physical evidence found in vehicle search: methamphetamine, tick lists, scales, cutting agent, drug paraphernalia",
+    "evidence_categories": [
+      "drugs_physical",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - warrantless vehicle search",
+        "quote": "the search was unlawful and unreasonable"
+      },
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "there had been no breach of the applicant's right"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Search was unlawful and unreasonable; no breach of right to consult lawyer"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "the search was unlawful on the basis that the constable did not have reasonable grounds for believing that there were controlled drugs in the vehicle",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "qualified",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "the nature of the right breached was relatively serious, though noted that the right to be free from unreasonable search and seizure was of less importance with respect to a motor vehicle than it was with respect to a dwelling",
+      "note": "Court found lesser expectation of privacy in vehicles"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "technical",
+      "direction": "favours_admission",
+      "quote": "there was no gross impropriety. Moreover, there is no suggestion that the constable acted in bad faith. Here, the statutory basis for a warrantless search was not established, but only by a narrow margin. It is apparent that the constable nevertheless took some care to ensure that his legal duties were complied with.",
+      "note": "Court found constable was in 'twilight zone' between suspicion and reasonable grounds to believe"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The nature and quality of the challenged evidence is real and strongly indicative of drug dealing in methamphetamine.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Even putting to one side the applicant's previous offending, the present charges must be characterised as serious. Over a gram of methamphetamine was found in the vehicle, plus some cutting agent and electronic scales. The tick lists provide evidence of transactions in excess of $64,000.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "We agree with counsel for the respondent that no other avenues were open to the police.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "there is no other effective remedy for the breach aside from the exclusion of the evidence",
+      "note": "Court acknowledged no alternative remedy but still admitted evidence"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "This is also a case where regard should be had to the need for an effective and credible system of justice."
+    },
+    "note": "Court concluded exclusion would not be proportionate response to impropriety"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Fraser [1997] 2 NZLR 442",
+        "case_name": "R v Fraser",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "Hill v Attorney-General (1990) 6 CRNZ 219",
+        "case_name": "Hill v Attorney-General",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1990
+      },
+      {
+        "verbatim": "R v Taylor CA384/05, 3 May 2006",
+        "case_name": "R v Taylor",
+        "neutral_citation": "CA384/05",
+        "court": "NZCA",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Noble [2006] 3 NZLR 551",
+        "case_name": "R v Noble",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Fatu [2006] 2 NZLR 72",
+        "case_name": "R v Fatu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      }
+    ],
+    "precedent_application": "Court applied R v Williams test for reasonable grounds for belief and guidance on balancing process. Applied R v Williams finding of lesser expectation of privacy in vehicles. Applied Hill/Taylor approach requiring reasonable grounds for believing drugs of type in schedules would be found. Applied R v Mallinson on right to consult lawyer. Referenced R v Fatu sentencing bands for seriousness assessment.",
+    "specific_reasoning": "Court applied Williams balancing guidance and lesser privacy expectation in vehicles. Distinguished common law search power issue raised in Noble by putting it aside. Applied strict Hill/Taylor interpretation of s 18(2) requiring belief in specific scheduled drugs."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "All items found in roadside search and subsequent warrant search",
+        "admissible": true,
+        "reason": "Exclusion would not be proportionate response to impropriety; need for effective and credible system of justice",
+        "quote": "exclusion of the evidence would not be a proportionate response to the impropriety, even though there is no other effective remedy for the breach aside from the exclusion of the evidence. This is also a case where regard should be had to the need for an effective and credible system of justice."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Court found constable in 'twilight zone' between suspicion and reasonable grounds to believe. Court put aside potential common law search power issue. Appellant's previous drug convictions were considered by District Court but Court of Appeal focused on present charges only for seriousness assessment.",
+    "reasoning_summary": "Court of Appeal affirmed District Court admission ruling. Found search unlawful but impropriety not gross - constable took care and was only narrowly short of threshold. No bad faith. Evidence highly probative, charges serious, no alternative investigatory techniques available. Lesser privacy expectation in vehicles. Despite no alternative remedy to exclusion, exclusion would be disproportionate and would undermine effective and credible system of justice."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Court engaged s 30(2)(b) effective and credible justice limb expressly. District Court considered appellant's previous convictions but Court of Appeal stated it put those aside and focused on present charges. Court found no breach of s 23(1)(b) right to lawyer so that was not part of impropriety finding.",
+    "processed_date": "2026-07-30T11:52:07.529891",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.88,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:52:07.530586",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 3945,
+          "end_position": 3949,
+          "parsed_value": 4.0,
+          "context": "ppeal against the\npre-trial ruling.\n[3]\nThere are >>>four<<< issues to be considered:\n(a)\nWas the Judge correc"
+        },
+        {
+          "text": "four",
+          "start_position": 4798,
+          "end_position": 4802,
+          "parsed_value": 4.0,
+          "context": "e on ramp and observed him swerving between lanes >>>four<<< times. The officers formed\nthe opinion that he wa"
+        },
+        {
+          "text": "three",
+          "start_position": 7368,
+          "end_position": 7373,
+          "parsed_value": 3.0,
+          "context": "e car under warrant later that day and discovered >>>three<<< further resealable\nbags containing approximately "
+        },
+        {
+          "text": "two",
+          "start_position": 7450,
+          "end_position": 7453,
+          "parsed_value": 2.0,
+          "context": "ntaining approximately 1 gram of methamphetamine, >>>two<<< handwritten tick lists (indicating\ntransactions a"
+        },
+        {
+          "text": "one",
+          "start_position": 7764,
+          "end_position": 7767,
+          "parsed_value": 1.0,
+          "context": " pipe. The applicant's fingerprints were found on >>>one<<< of the bags. The applicant was\nsubsequently charg"
+        },
+        {
+          "text": "one",
+          "start_position": 15267,
+          "end_position": 15270,
+          "parsed_value": 1.0,
+          "context": " put the possible availability of such a power to >>>one<<< side and consider the application of s 30(2) afre"
+        },
+        {
+          "text": "one",
+          "start_position": 16763,
+          "end_position": 16766,
+          "parsed_value": 1.0,
+          "context": "ug dealing in\nmethamphetamine. 20 Even putting to >>>one<<< side the applicant's previous offending, the pres"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

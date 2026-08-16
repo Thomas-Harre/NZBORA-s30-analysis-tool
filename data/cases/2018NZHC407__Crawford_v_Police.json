@@ -1,0 +1,288 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Crawford v Police",
+    "year": 2018,
+    "citation": "[2018] NZHC 407",
+    "court": "NZHC",
+    "court_location": "Timaru",
+    "judge_name": "Davidson J",
+    "counsel_prosecution": "A R McRae; Gresson Dorman & Co., Timaru",
+    "counsel_defence": "T Jackson; Quentin Hix Legal Limited, Timaru"
+  },
+  "charges_context": {
+    "nature_of_charges": "Fictitious pizza order using telecommunications device without paying",
+    "offence_categories": [
+      "dishonesty",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeal against conviction; District Court admitted confession evidence; High Court reversed and excluded evidence, set aside conviction"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Confession following police investigatory trick using text message",
+    "evidence_categories": [
+      "statement_confession",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Breach of enactment or rule of law - police officer committed offence by using telecommunications device to send false message",
+        "quote": "on the sergeant's own evidence he has confessed to using a telecommunications device knowingly giving a false message"
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The evidence of the appellant's identity was obtained as the result of a breach of an enactment or rule of law by the Police, and thus improperly obtained."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The evidence of the appellant's identity was obtained as the result of a breach of an enactment or rule of law by the Police, and thus improperly obtained. The Judge correctly reached this view.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "No NZBORA right was breached; impropriety was breach of enactment"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "The Police action required some thought, and the words of the text were carefully considered for their desired effect. It was deceptive, simple and effective, and appealed to the gullibility and greed of the appellant.",
+      "note": "Court characterized the impropriety as calculated and deliberate"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There can be absolutely no doubt that the defendant made an entirely voluntary confession. Indeed, slapping his own head and saying, 'I'm so dumb', was entirely voluntary.",
+      "note": "District Court emphasized voluntary nature; High Court acknowledged this but found direct link to impropriety"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The seriousness of the offence Mr Crawford was charged with, making a fake $30 pizza order, was not, however, a decisive factor against exclusion, and I agree.",
+      "note": "Low seriousness favoured exclusion; though High Court noted sinister element to targeting complainant"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In favour of exclusion, I agree there were alternative courses of action available to the Police, as the sergeant admitted when giving evidence.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no urgency, and there was no danger to anyone, although the complainant understandably wanted no more calls.",
+      "note": "Absence of danger favoured exclusion"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "There was no urgency, and there was no danger to anyone, although the complainant understandably wanted no more calls.",
+      "note": "Absence of urgency favoured exclusion"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Directness of link between impropriety and confession",
+        "direction": "favours_exclusion",
+        "quote": "There is thus a direct link between the trick and the appellant realising the game was up. The fictional message from the Police fooled the appellant. When he said 'I'm so dumb' he in effect admitted his conduct and his confession followed. The trick, being the improper conduct, was his undoing."
+      },
+      {
+        "description": "Police engaging in same type of conduct they were investigating",
+        "direction": "favours_exclusion",
+        "quote": "Here the pizza order, ostensibly genuine, was fictitious, as was the Police representation by text while investigating it. The impropriety does not therefore fade into relative insignificance"
+      },
+      {
+        "description": "Effect on complainant",
+        "direction": "neutral",
+        "quote": "In the context of a campaign of fictitious calls, the effect on the complainant of this fictitious order should not be understated and the Judge properly brought that to account."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Significant weight given to impropriety; police committed the very offence they were investigating",
+      "quote": "Here the pizza order, ostensibly genuine, was fictitious, as was the Police representation by text while investigating it. The impropriety does not therefore fade into relative insignificance, and excluding the evidence of the confession is, I conclude, a proportionate response."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "While this is offending of a low order in the broad scheme of criminal offending, as a matter of principle, a credible and effective system of justice cannot allow the Police in their investigation of a criminal offence to engage in that or other unlawful behaviour, except where that is a necessary part of their work, for example, undercover."
+    },
+    "note": "High Court reversed District Court's finding that link was tenuous; found direct causal link between trick and confession"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [201] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Slavich [2009] NZCA 188",
+        "case_name": "R v Slavich",
+        "neutral_citation": "[2009] NZCA 188",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Hodgkinson v R [2010] NZCA 457",
+        "case_name": "Hodgkinson v R",
+        "neutral_citation": "[2010] NZCA 457",
+        "court": "NZCA",
+        "year": 2010
+      },
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Wichman [2015] NZSC 198, [2016] 1 NZLR 753",
+        "case_name": "R v Wichman",
+        "neutral_citation": "[2015] NZSC 198",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "Lyttle v R [2017] NZCA 245",
+        "case_name": "Lyttle v R",
+        "neutral_citation": "[2017] NZCA 245",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Stevenson v R [2012] NZCA 189",
+        "case_name": "Stevenson v R",
+        "neutral_citation": "[2012] NZCA 189",
+        "court": "NZCA",
+        "year": 2012
+      },
+      {
+        "verbatim": "R v Karalus (2005) 21 CRNZ 728",
+        "case_name": "R v Karalus",
+        "neutral_citation": null,
+        "court": "unknown",
+        "year": 2005
+      }
+    ],
+    "precedent_application": "Court applied Hamed v R framework for s 30 balancing exercise, emphasizing contextual assessment and need for transparent reasoning. Distinguished cases involving serious offences (Mr Big operations, homicide investigations) where police deception may be necessary and proportionate.",
+    "specific_reasoning": "Court distinguished this case from Mr Big operations and entrapment cases where seriousness of offence and necessity of deception meant impropriety faded into insignificance. Here, police committed same type of offence they were investigating (fictitious message), so impropriety did not fade and exclusion was proportionate."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Confession and admission ('I'm so dumb')",
+        "admissible": false,
+        "reason": "Exclusion proportionate to impropriety; direct link between police trick and confession; police committed same offence they were investigating; no necessity for unlawful conduct",
+        "quote": "Exclusion of the evidence is a proportionate response to the impropriety. The appeal is allowed and the conviction set aside."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "no"
+  },
+  "additional_context": {
+    "unique_factors": "Unusual case where police committed the same offence (sending fictitious message via telecommunications device) that they were investigating. Police trick involved offering fake prize to induce suspect to reveal identity. Court emphasized that while conduct was low-level offending, principle required that police not engage in unlawful behaviour except where necessary (e.g., undercover operations in serious cases).",
+    "reasoning_summary": "High Court reversed District Court on appeal. Both courts found evidence improperly obtained. District Court admitted evidence finding only tenuous link between trick and voluntary confession made after caution. High Court found direct causal link: trick led to identification, then to confrontation, then to realization 'game was up', then to confession. Given low seriousness of offence, availability of alternatives, no urgency or danger, and police committing same offence they investigated, exclusion was proportionate. Effective and credible justice system cannot permit police to engage in unlawful behaviour except where necessary."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed reasoning. High Court explicitly engaged with s 30 framework and multiple factors. District Court judgment also discussed in detail. Only minor uncertainty is whether to characterize impropriety as 'deliberate' vs 'calculated' - judgment uses both terms but 'deliberate' fits statutory language.",
+    "processed_date": "2026-07-30T16:01:19.587064",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.95,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Placeholder value detected at root.precedent_analysis.precedents_cited[7].court: 'unknown'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T16:01:19.587514",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 3004,
+          "end_position": 3007,
+          "parsed_value": 2.0,
+          "context": "ile phone to telephone Domino's Pizza and ordered >>>two<<< pizzas and a garlic\nbread, giving the complainant"
+        },
+        {
+          "text": "two",
+          "start_position": 3997,
+          "end_position": 4000,
+          "parsed_value": 2.0,
+          "context": "for your continued support. You are the winner of >>>two<<< Movie Max 5 session passes to\nbe used by 12/6/17."
+        },
+        {
+          "text": "One",
+          "start_position": 4180,
+          "end_position": 4183,
+          "parsed_value": 1.0,
+          "context": "nt immediately replied with his name and address. >>>One<<< evening in the next few days the\nsergeant drove p"
+        },
+        {
+          "text": "one",
+          "start_position": 8270,
+          "end_position": 8273,
+          "parsed_value": 1.0,
+          "context": "l basis for a\nCourt's decision to exclude. On the >>>one<<< hand the language of s 30 suggests\nthat upholding"
+        },
+        {
+          "text": "two",
+          "start_position": 11461,
+          "end_position": 11464,
+          "parsed_value": 2.0,
+          "context": "hat he sent the text\nsaying the appellant had won >>>two<<< Movie Max passes meant that “the only issue is wh"
+        },
+        {
+          "text": "one",
+          "start_position": 14732,
+          "end_position": 14735,
+          "parsed_value": 1.0,
+          "context": "med v R, Elias\nCJ said: 7\n“ … the general rule is >>>one<<< of exclusion once impropriety is found if the Jud"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Milne v Police",
+    "year": 2025,
+    "citation": "[2025] NZHC 1602",
+    "court": "NZHC",
+    "court_location": "Invercargill",
+    "judge_name": "Preston J",
+    "counsel_prosecution": "S McKenzie; Crown Solicitor, Invercargill",
+    "counsel_defence": "A J Bailey"
+  },
+  "charges_context": {
+    "nature_of_charges": "Careless driving, driving with excess blood alcohol (EBA), and obstructing police",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal from District Court pre-trial ruling; leave granted but appeal dismissed"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood alcohol test result",
+    "evidence_categories": [
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - use of wrist lock to obtain phone constituted unreasonable search and seizure",
+        "quote": "the officers' use of a wrist lock to obtain Mr Milne's phone constituted an unreasonable search and seizure under s 21 of the NZBORA"
+      },
+      {
+        "provision": "non-NZBORA",
+        "description": "Assault under s 196 Crimes Act 1961 - use of force and application of handcuffs",
+        "quote": "the officers' actions in taking Mr Milne's phone, the use of handcuffs at the Wanaka police station and subsequent application of handcuffs including in the transport to Cromwell for the purpose of the blood specimen procedure were unjustified applications of force, constituting assaults in breach of s 196 of the Crimes Act 1961"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Judge found unreasonable search and seizure under s 21 NZBORA and assault under s 196 Crimes Act 1961, but no breach of s 9, s 22, or s 23(5) NZBORA"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "Having found no causative link between the improprieties and the obtaining of Mr Milne's voluntary blood test, the Judge held the evidence was therefore not improperly obtained.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_exclusion",
+      "quote": "the right breached was important, however the force used was at the lower end of the scale",
+      "note": "District Court Judge's hypothetical analysis under s 30(2)(b)"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "there was no bad faith on the part of the officers",
+      "note": "District Court Judge's hypothetical analysis under s 30(2)(b)"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "the evidence was of central importance to the outcome of this case",
+      "note": "District Court Judge's hypothetical analysis under s 30(2)(b)"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "driving with excess blood alcohol is a serious offence",
+      "note": "District Court Judge's hypothetical analysis under s 30(2)(b)"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "the blood alcohol testing procedure could have been carried out without resort to taking Mr Milne's phone or the use of force to obtain compliance",
+      "note": "District Court Judge's hypothetical analysis under s 30(2)(b); Judge also noted it was within the officers' power to negate Mr Milne's obstructive behaviour lawfully by simply applying the LTA provisions"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "remedy_identified": "IPCA complaint or civil claim",
+      "quote": "Mr Milne has the option of laying a complaint with the IPCA, or pursuing a civil claim",
+      "note": "District Court Judge's hypothetical analysis under s 30(2)(b)"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "the impropriety was not 'necessary' to avoid perceived risk",
+      "note": "District Court Judge's hypothetical analysis under s 30(2)(b)"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "while there was some urgency in carrying out the testing procedure, it was within the officers' power to negate Mr Milne's obstructive behaviour lawfully by simply applying the LTA provisions",
+      "note": "District Court Judge's hypothetical analysis under s 30(2)(b)"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Important right breached but force used at lower end of scale",
+      "quote": "the right breached was important, however the force used was at the lower end of the scale"
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "District Court Judge undertook hypothetical s 30(2)(b) balancing exercise and concluded: 'Balancing these matters, the Judge concluded exclusion of the blood test result would not be proportionate to the impropriety in Mr Milne's case.' High Court did not reach this stage as it affirmed the finding of no causation."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Chetty [2016] NZSC 68 at [47]",
+        "case_name": "R v Chetty",
+        "neutral_citation": "[2016] NZSC 68",
+        "court": "NZSC",
+        "year": 2016
+      },
+      {
+        "verbatim": "S v Police [2018] NZHC 1582, [2019] 2 NZLR 392",
+        "case_name": "S v Police",
+        "neutral_citation": "[2018] NZHC 1582",
+        "court": "NZHC",
+        "year": 2018
+      },
+      {
+        "verbatim": "Frood v Police [2021] NZHC 2907",
+        "case_name": "Frood v Police",
+        "neutral_citation": "[2021] NZHC 2907",
+        "court": "NZHC",
+        "year": 2021
+      },
+      {
+        "verbatim": "Gill v Police [2016] NZHC 1790",
+        "case_name": "Gill v Police",
+        "neutral_citation": "[2016] NZHC 1790",
+        "court": "NZHC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Gwaze [2010] NZSC 52, [2010] 3 NZLR 734 at [49]-[53]",
+        "case_name": "R v Gwaze",
+        "neutral_citation": "[2010] NZSC 52",
+        "court": "NZSC",
+        "year": 2010
+      },
+      {
+        "verbatim": "Nicol v R [2017] NZCA 140 at [30]",
+        "case_name": "Nicol v R",
+        "neutral_citation": "[2017] NZCA 140",
+        "court": "NZCA",
+        "year": 2017
+      }
+    ],
+    "precedent_application": "The High Court distinguished S v Police on the basis that in that case the breach of s 23(5) was inextricably woven into the blood testing procedure and continued throughout, whereas here the improprieties were discrete incidents that did not provide a 'backdrop' to the obtaining of the blood sample. The Court also found Gill v Police applicable, noting that as in Gill, the statutory process was triggered before the breaches occurred and there was no causal connection between the breaches and the ultimate provision of the blood sample.",
+    "specific_reasoning": "The Court applied the causation test from Chetty requiring a 'causative link' between the breach and obtaining of evidence. The Court found the improprieties were 'not material or operative' at the time the blood specimen was taken, distinguishing S v Police where the breach 'supplied the backdrop to the period of detention during which the relevant evidence was obtained' and 'the entire search was coloured by the impropriety.' Here, the Court found no evidence that Mr Milne's decision to consent to the blood specimen was due to the officers' earlier improper conduct, and the improprieties did not overbear his will or ability to decide."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood alcohol test result",
+        "admissible": true,
+        "reason": "No causative link between the breaches (unreasonable search and seizure, assault) and the obtaining of the blood sample; evidence not improperly obtained under s 30(2)(a)",
+        "quote": "No error is disclosed in the Judge's reasoning under s 30(2)(a). Mr Milne's rights were breached, but the evidence was not obtained in consequence of that breach. The blood test result is accordingly admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a Land Transport Act drink-driving procedure where police used force (wrist lock) to retrieve the defendant's phone and applied handcuffs during the procedure. The defendant engaged in sustained delay tactics including 10 toilet visits and multiple calls to counsel. The Court found the breaches were discrete incidents in an otherwise patient and respectful procedure, distinguishing cases where impropriety pervaded the entire evidence-gathering process.",
+    "reasoning_summary": "The High Court affirmed the District Court's finding that while police breached s 21 NZBORA (unreasonable search and seizure) and committed assault under s 196 Crimes Act 1961, there was no causative link between these breaches and the obtaining of the blood alcohol evidence. The Court emphasized that: (1) the statutory LTA process was triggered before the breaches; (2) the breaches were discrete incidents, not a backdrop to the entire procedure; (3) there was no evidence the defendant's consent to the blood test was influenced by the improprieties; (4) the officers otherwise showed patience and respect; and (5) the defendant had multiple opportunities to consult counsel. The Court distinguished S v Police where the breach pervaded the entire detention and evidence-gathering process."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.9,
+    "uncertain_fields": [],
+    "reviewer_notes": "The s 30(3) factors analysis is based on the District Court Judge's hypothetical balancing exercise under s 30(2)(b), which she undertook despite finding no impropriety under s 30(2)(a). The High Court did not reach the s 30(2)(b) stage as it affirmed the finding of no causation. The appellant argued the District Court Judge should not have undertaken this hypothetical analysis, but the High Court noted the Judge was not to be criticised for doing so.",
+    "processed_date": "2026-07-30T20:15:55.084351",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.9,
+    "completeness_score": 1.0,
+    "confidence_score": 0.9
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T20:15:55.084978",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 5305,
+          "end_position": 5308,
+          "parsed_value": 2.0,
+          "context": "]\nOnce at Cromwell, Mr Milne went to the bathroom >>>two<<< more times. Once the blood\nnurse was available, M"
+        },
+        {
+          "text": "three",
+          "start_position": 9920,
+          "end_position": 9925,
+          "parsed_value": 3.0,
+          "context": " the breaches she had found. 11 She had regard to >>>three<<< decisions of this\nCourt determining admissibility"
+        },
+        {
+          "text": "two",
+          "start_position": 13452,
+          "end_position": 13455,
+          "parsed_value": 2.0,
+          "context": "ge identified, application of s 30(2)(a) involves >>>two<<< steps. The Judge must first determine\nwhether the"
+        },
+        {
+          "text": "one",
+          "start_position": 16811,
+          "end_position": 16814,
+          "parsed_value": 1.0,
+          "context": "test assessment\nunder s 30(2)(b). He submits only >>>one<<< of the s 30(3) factors favours admission: the nat"
+        },
+        {
+          "text": "two",
+          "start_position": 16965,
+          "end_position": 16968,
+          "parsed_value": 2.0,
+          "context": "l other factors favour exclusion. Mr Bailey notes >>>two<<< officers were\ninvolved in applying the wrist-lock"
+        },
+        {
+          "text": "three",
+          "start_position": 20220,
+          "end_position": 20225,
+          "parsed_value": 3.0,
+          "context": "repeated calls to counsel of his choice,\nspeaking >>>three<<< times with Mr Rayner, including once after the re"
+        },
+        {
+          "text": "one",
+          "start_position": 21766,
+          "end_position": 21769,
+          "parsed_value": 1.0,
+          "context": "nsel repeatedly during the procedure, on\nat least >>>one<<< occasion enjoying a reasonably lengthy telephone "
+        },
+        {
+          "text": "three",
+          "start_position": 26032,
+          "end_position": 26037,
+          "parsed_value": 3.0,
+          "context": "lty $3,000 fine.\n2\nSection 56(2); maximum penalty >>>three<<< months' imprisonment or $4,500 fine.\n3\nSummary Of"
+        },
+        {
+          "text": "three",
+          "start_position": 26129,
+          "end_position": 26134,
+          "parsed_value": 3.0,
+          "context": "mmary Offences Act 1981, s 23(a); maximum penalty >>>three<<< months' imprisonment or fine not exceeding\n$2,000"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

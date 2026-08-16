@@ -1,0 +1,408 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Hawea",
+    "year": 2009,
+    "citation": "[2009] NZCA 127",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "William Young P, Chisholm J, Heath J",
+    "counsel_prosecution": "M E Ball; Crown Law Office, Wellington",
+    "counsel_defence": "C P Brosnahan and E Hall"
+  },
+  "charges_context": {
+    "nature_of_charges": "Assault of Mr Cuff and wounding Mr Perrin with intent to cause grievous bodily harm",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against pre-trial ruling that written confessional statement admissible; oral statements ruled inadmissible"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Written confessional statement made to police",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(4)",
+        "description": "Right to silence",
+        "quote": "Ms Ball submitted that while the conduct of which complaint was made 'was certainly not preferable', the breach of the right to silence under s 23(4) of the New Zealand Bill of Rights Act 1990 (Bill of Rights) was not the most serious of its type."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "Breach of right to silence under s 23(4) NZBORA, but not the most serious of its type"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "Judge Radford ruled oral statements made to the Police by Mr Hawea inadmissible but held that a subsequent written statement made by Mr Hawea, which was consistent with the oral statements made earlier to the Police, was admissible. While Judge Radford held that the written statement was improperly obtained, he took the view that exclusion of the written confessional statements would be out of all proportion to the breach of rights that had occurred.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "moderate",
+      "direction": "favours_exclusion",
+      "quote": "First, in terms of the s 30(3) factors, significant weight must be given to the importance of the right breached by the impropriety: see the cases dealing with the special character of confessional statements such as R v Shaheed at [151], R v Kokiri (2003) 20 CRNZ 1016 (CA) at [23] and the 2007 R v Williams at [108] and [136]. However, the seriousness of the intrusion is mitigated by the prior cautions and Bill of Rights warnings given to Mr Hawea during the course of the day.",
+      "note": "Court gave significant weight to importance of right but found intrusion mitigated by prior cautions"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "Second, after hearing and seeing witnesses at the pre-trial hearing, Judge Radford found that there was no bad faith on the part of the Police. There is no reason to disturb that finding. Many cautions and warnings had been given to the accused. While Detective Dale accepted that he ought to have reduced the relevant oral statement to writing, it seems that he considered the initial oral admissions to be subsumed within the written statement made under caution. The Judge's finding and the points we have raised suggest strongly that the Police conduct is better characterised as being over-enthusiastic.",
+      "note": "No bad faith; conduct characterised as 'over-enthusiastic' rather than deliberate or reckless"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Third, the nature and quality of the evidence is high. There is no suggestion that the statement is unreliable. Evidence out of the accused's own mouth is likely to be given much weight by a jury.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Further, the offence with which Mr Hawea has been charged is serious; on one view, the stabbing was fortunate not to result in a death.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Fourth, it was open to the Police to re-interview Mr Hawea at a later time; he was already being held in custody on the assault charge. To that extent other investigatory techniques were available.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Fifth, there are no alternative remedies to exclusion of evidence which could adequately provide redress to Mr Hawea.",
+      "remedy_identified": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no urgency in seeking to extract a confession. Nor was the impropriety necessary to avoid apprehended physical danger to the Police.",
+      "note": "Factor not present; no physical danger"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "There was no urgency in seeking to extract a confession.",
+      "note": "Factor not present; no urgency"
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "In those circumstances, we take the view that to exclude the evidence would be disproportionate to the impropriety and would not take adequate account of the need for an effective and credible system of justice.",
+      "note": null
+    },
+    "note": "Court required nature and quality of evidence and seriousness of offence to be given precedence over factors favouring exclusion"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Wilson [1981] 1 NZLR 316 (CA)",
+        "case_name": "R v Wilson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1981
+      },
+      {
+        "verbatim": "Wong Kam-ming v The Queen [1980] AC 247",
+        "case_name": "Wong Kam-ming v The Queen",
+        "neutral_citation": null,
+        "court": "UKPC",
+        "year": 1980
+      },
+      {
+        "verbatim": "R v Rogers [1979] 1 NZLR 307",
+        "case_name": "R v Rogers",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1979
+      },
+      {
+        "verbatim": "R v Horsfall [1981] 1 NZLR 116",
+        "case_name": "R v Horsfall",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1981
+      },
+      {
+        "verbatim": "Haapu v R (2002) 19 CRNZ 616 (CA)",
+        "case_name": "Haapu v R",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377 (CA)",
+        "case_name": "R v Shaheed",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Williams [2007] 3 NZLR 207 (CA)",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Cooney [1994] 1 NZLR 38 (CA)",
+        "case_name": "R v Cooney",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1994
+      },
+      {
+        "verbatim": "R v Kokiri (2003) 20 CRNZ 1016 (CA)",
+        "case_name": "R v Kokiri",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2003
+      },
+      {
+        "verbatim": "R v Williams CA101/00 31 July 2000",
+        "case_name": "R v Williams",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2000
+      },
+      {
+        "verbatim": "R v Hone HC NAP CRI 2007-020-1518 15 April 2008",
+        "case_name": "R v Hone",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "R v Hanford HC AK CRI 2007-057-1922 24 July 2008",
+        "case_name": "R v Hanford",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Director of Public Prosecutions v Ping Lin [1976] AC 574",
+        "case_name": "Director of Public Prosecutions v Ping Lin",
+        "neutral_citation": null,
+        "court": "UKHL",
+        "year": 1976
+      }
+    ],
+    "precedent_application": "Court applied the special character of confessional statements established in Shaheed, Kokiri and Williams (2007), giving significant weight to the importance of the right breached. However, distinguished cases like Williams (2000) where oral admissions obtained unfairly were excluded along with subsequent video statements, finding that in this case the prior cautions and warnings mitigated the intrusion.",
+    "specific_reasoning": "Court adopted a three-tier approach to confessional statements under the Evidence Act 2006: oppression (s 29), reliability (s 28), and improperly obtained evidence (s 30). Found that Detective Dale's conduct, while 'over-enthusiastic', did not amount to oppression as defined in s 29(5). Applied s 30 balancing test, requiring nature and quality of evidence and seriousness of offence to be given precedence over factors favouring exclusion."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Oral confessional statements",
+        "admissible": false,
+        "reason": "Made without caution in breach of Chief Justice's Practice Note",
+        "quote": "Judge Radford ruled oral statements made to the Police by Mr Hawea inadmissible"
+      },
+      {
+        "evidence_category": "Written confessional statement",
+        "admissible": true,
+        "reason": "Despite being improperly obtained, exclusion would be disproportionate to the impropriety given prior cautions, absence of bad faith, high quality of evidence, seriousness of offence, and need for effective and credible system of justice",
+        "quote": "In those circumstances, we take the view that to exclude the evidence would be disproportionate to the impropriety and would not take adequate account of the need for an effective and credible system of justice."
+      }
+    ],
+    "case_level_disposition": "mixed",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved a sequence of statements: initial oral admissions made without caution during what appeared to be post-interview discussion, followed by a written statement made under full caution. Court found the written statement admissible despite being made in consequence of inadmissible oral statements. Detective's conduct described as 'over-enthusiastic' rather than oppressive. Multiple cautions given throughout the day mitigated seriousness of intrusion.",
+    "reasoning_summary": "Court of Appeal dismissed appeal against admission of written confessional statement. Found Detective Dale's conduct (calling defendant 'dickhead', saying he didn't believe him) did not amount to oppression under s 29. While statement was improperly obtained under s 30, Court held exclusion would be disproportionate because: (1) intrusion mitigated by prior cautions; (2) no bad faith, conduct 'over-enthusiastic'; (3) high quality, reliable evidence; (4) serious offence (stabbing); (5) no alternative remedies. Required factors (c) and (d) to be given precedence over factors favouring exclusion. Oral statements properly excluded but written statement admissible despite being made in consequence of inadmissible oral admissions."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear case with detailed reasoning on s 30 balancing. Court explicitly addressed most s 30(3) factors. Interesting treatment of sequential statements where later statement made under caution but influenced by earlier inadmissible oral admissions. Court required two factors (nature/quality of evidence and seriousness of offence) to be given precedence over factors favouring exclusion.",
+    "processed_date": "2026-07-30T11:12:28.911399",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.95,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:12:28.912683",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 535,
+          "end_position": 539,
+          "parsed_value": 4.0,
+          "context": "omeone with sufficient force to displace\nhim from >>>four<<< wheel motorbike on which he was sitting; fight er"
+        },
+        {
+          "text": "four",
+          "start_position": 708,
+          "end_position": 712,
+          "parsed_value": 4.0,
+          "context": "ious; as P walked away from scene, he was stabbed >>>four<<< times; H subsequently arrested and\ncharged with a"
+        },
+        {
+          "text": "four",
+          "start_position": 3624,
+          "end_position": 3628,
+          "parsed_value": 4.0,
+          "context": "ne with sufficient force to displace him from\nthe >>>four<<< wheel motorbike on which he was sitting. A fight "
+        },
+        {
+          "text": "four",
+          "start_position": 3828,
+          "end_position": 3832,
+          "parsed_value": 4.0,
+          "context": "Perrin walked away from the scene, he was\nstabbed >>>four<<< times. Subsequently, Mr Hawea was arrested and ch"
+        },
+        {
+          "text": "six",
+          "start_position": 6082,
+          "end_position": 6085,
+          "parsed_value": 6.0,
+          "context": "interview was suspended at 1.28pm for a period of >>>six<<< minutes. During that time Mr Hawea was left\nto dr"
+        },
+        {
+          "text": "one",
+          "start_position": 6803,
+          "end_position": 6806,
+          "parsed_value": 1.0,
+          "context": " not repeated.\n[12]\nA statement was written up by >>>one<<< of the detectives. Mr Hawea was asked to sign it."
+        },
+        {
+          "text": "two",
+          "start_position": 7027,
+          "end_position": 7030,
+          "parsed_value": 2.0,
+          "context": "ed to this as a form of “interaction” between the >>>two<<< which led to the “verbal admissions”.\n[13]\nMore c"
+        },
+        {
+          "text": "one",
+          "start_position": 7505,
+          "end_position": 7508,
+          "parsed_value": 1.0,
+          "context": "r Hawea's actions as\n“cowardly” and, on more than >>>one<<< occasion, called him a “dickhead”. In addition, D"
+        },
+        {
+          "text": "two",
+          "start_position": 9757,
+          "end_position": 9760,
+          "parsed_value": 2.0,
+          "context": "e conclusion of the\ninterview was inadmissible on >>>two<<< bases:\n(a)\nThe statement was influenced by oppres"
+        },
+        {
+          "text": "two",
+          "start_position": 10244,
+          "end_position": 10247,
+          "parsed_value": 2.0,
+          "context": "o caution was\ngiven between the time at which the >>>two<<< written statements were made, in breach of the Ch"
+        },
+        {
+          "text": "two",
+          "start_position": 11504,
+          "end_position": 11507,
+          "parsed_value": 2.0,
+          "context": " statements: The scheme of the Act\n[22]\nThere are >>>two<<< sections in the Act which deal with circumstances"
+        },
+        {
+          "text": "two",
+          "start_position": 14406,
+          "end_position": 14409,
+          "parsed_value": 2.0,
+          "context": "ments. Before the Act came into force, there were >>>two<<< bases on which confessional\nstatements might be e"
+        },
+        {
+          "text": "two",
+          "start_position": 16955,
+          "end_position": 16958,
+          "parsed_value": 2.0,
+          "context": "present need for this.\nTo recapitulate, there are >>>two<<< broad grounds on which confessions may be exclude"
+        },
+        {
+          "text": "three",
+          "start_position": 22721,
+          "end_position": 22726,
+          "parsed_value": 3.0,
+          "context": "31]\nIn our view, the legislative scheme reveals a >>>three<<< tier approach to confessional statements:\n(a)\nAt "
+        },
+        {
+          "text": "one",
+          "start_position": 24890,
+          "end_position": 24893,
+          "parsed_value": 1.0,
+          "context": "h the confessional statement was obtained\nbecomes >>>one<<< of the number of balancing factors set out in s 3"
+        },
+        {
+          "text": "two",
+          "start_position": 30582,
+          "end_position": 30585,
+          "parsed_value": 2.0,
+          "context": "\n[17]\nThe section defines improperly obtained and >>>two<<< of the definitions are applicable in\nthese circum"
+        },
+        {
+          "text": "one",
+          "start_position": 35058,
+          "end_position": 35061,
+          "parsed_value": 1.0,
+          "context": "this particular case, the breach\nmust fall within >>>one<<< or other of those provisions. We leave open, for "
+        },
+        {
+          "text": "two",
+          "start_position": 35168,
+          "end_position": 35171,
+          "parsed_value": 2.0,
+          "context": "nation in a more appropriate\ncase, which of those >>>two<<< provisions applies and whether breach of cl 5 of "
+        },
+        {
+          "text": "one",
+          "start_position": 41315,
+          "end_position": 41318,
+          "parsed_value": 1.0,
+          "context": "th which Mr Hawea has been charged is serious; on >>>one<<< view, the stabbing was fortunate\nnot to result in"
+        },
+        {
+          "text": "two",
+          "start_position": 42140,
+          "end_position": 42143,
+          "parsed_value": 2.0,
+          "context": " favour of exclusion. We are satisfied that those >>>two<<< factors\nmust prevail. This is not a case in which"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

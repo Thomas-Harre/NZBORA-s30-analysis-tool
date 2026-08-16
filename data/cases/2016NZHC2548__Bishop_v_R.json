@@ -1,0 +1,749 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Bishop v R",
+    "year": 2016,
+    "citation": "[2016] NZHC 2548",
+    "court": "NZHC",
+    "court_location": "Wellington",
+    "judge_name": "Cull J, Judge McGregor, Judge Billington",
+    "counsel_prosecution": "Major M Harding and Capital G Davies",
+    "counsel_defence": "M Bott and S J Taylor"
+  },
+  "charges_context": {
+    "nature_of_charges": "Doing an act likely to prejudice service discipline contrary to s 73(1)(a) of the Armed Forces Discipline Act 1971, in that they knowingly consumed NBOMe, a psychoactive substance",
+    "offence_categories": [
+      "drugs",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "allowed",
+    "note": "Appeals against conviction and sentence allowed; convictions and sentences quashed; judgment and finding of acquittal entered"
+  },
+  "evidence_details": {
+    "type_of_evidence": "In-cell statement from appellant Mapson and post-incident drug test results of six other soldiers",
+    "evidence_categories": [
+      "statement_confession",
+      "biological_forensic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(4)",
+        "description": "Right to refrain from making any statement and to be informed of that right - no caution given",
+        "quote": "Section 23 of the NZBORA requires that a caution is given to a person in detention before they answer any questions, likely to be given in evidence."
+      },
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay and to be informed of that right",
+        "quote": "When Cpl Skipper asked the appellant what he had taken that night, he did not caution the appellant Mapson and nor did he give him the opportunity of seeking legal advice."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "It appears that not only is s 23 of the NZBORA breached, but the failure to caution and to offer legal advice also offends against the Chief Justice's Practice Note in relation to interviewing suspects at a police station and taking statements."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "multiple",
+    "quote": "We have reached the finding that Mapson's in-cell statement was improperly obtained evidence in breach of s 30(5)(a) of the Evidence Act and should have been excluded under s 30(4). ... In reaching our finding that the evidence was improperly obtained in consequence of a breach of the enactments of law under Defence Force Orders, we have determined that its exclusion is proportionate to the impropriety",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "We consider there was a serious intrusion on the appellant's right to be cautioned and his opportunity to seek legal advice, as Cpl Skipper failed to meet either of these requirements. ... considering the importance of the right breached, the seriousness of the intrusion on the right, and the statutory and regulatory requirements on the Military to caution members while detained.",
+      "note": "Court emphasized the fundamental nature of the right to be cautioned and to legal advice"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "Cpl Skipper was a member of the Military Police, who questioned the appellant Mapson, while he was detained in a police cell and was bound to answer his superior. The Cpl gave no caution or legal assistance advice and gave evidence of the statement he obtained from the appellant Mapson at the trial.",
+      "note": "Military Police officer deliberately questioned detained suspect without caution or legal advice"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Breach of Chief Justice's Practice Note on police questioning",
+        "direction": "favours_exclusion",
+        "quote": "It appears that not only is s 23 of the NZBORA breached, but the failure to caution and to offer legal advice also offends against the Chief Justice's Practice Note in relation to interviewing suspects at a police station and taking statements."
+      },
+      {
+        "description": "Breach of Defence Manual of Armed Forces Law (DM 69)",
+        "direction": "favours_exclusion",
+        "quote": "We have reached the finding that Mapson's in-cell statement was improperly obtained evidence in breach of s 30(5)(a) of the Evidence Act and should have been excluded under s 30(4). We consider there was a serious intrusion on the appellant's right to be cautioned and his opportunity to seek legal advice, as Cpl Skipper failed to meet either of these requirements. We have balanced the impropriety with the factors under s 30(3) and the need for an effective and credible justice system and have determined that the statement's exclusion is proportionate to the impropriety, considering the importance of the right breached, the seriousness of the intrusion on the right, and the statutory and regulatory requirements on the Military to caution members while detained."
+      },
+      {
+        "description": "Breach of Defence Force Orders (DFO 3) - multiple breaches including incorrect certification, non-compliance with collection procedures, and use of post-incident tests outside their authorized purpose",
+        "direction": "favours_exclusion",
+        "quote": "We view the multiple breaches of DFO 3 in this case as serious. The appellants, as members of the Armed Forces, had to submit to orders for compulsory drug-testing. The procedures for the type of drug-testing are clearly mandated and serve different purposes. Because convictions on the basis of such tests have serious consequences on the members, strict compliance is essential."
+      },
+      {
+        "description": "Reliability concerns regarding the in-cell statement",
+        "direction": "favours_exclusion",
+        "quote": "For reasons which we canvass under the Judge's direction, we are doubtful that the statement was reliable. On an examination of the surrounding circumstances, including the fact that Cpl Skipper was a member of the Military Police and questioned the appellant Mapson in his unwell state, we are of the view that, at the very least, a direction should have been given to the military members about the reliability of the appellant's statement."
+      },
+      {
+        "description": "Unfairness of using third party test results against appellants when appellants' own tests were excluded",
+        "direction": "favours_exclusion",
+        "quote": "Further, it defies logic and fairness to the appellants, to exclude their tests that may self-incriminate them, but allow third party tests, acquired for another purpose, to incriminate them and prove charges against them."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious breach warranting exclusion",
+      "quote": "We have balanced the impropriety with the factors under s 30(3) and the need for an effective and credible justice system and have determined that the statement's exclusion is proportionate to the impropriety, considering the importance of the right breached, the seriousness of the intrusion on the right, and the statutory and regulatory requirements on the Military to caution members while detained."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "We have balanced the impropriety with the factors under s 30(3) and the need for an effective and credible system of justice and have determined that the statement's exclusion is proportionate to the impropriety ... We have weighed the seriousness of the offending and the nature of the impropriety, balanced against the need for an effective and credible system of justice. The breach of the mandatory requirements of the DFO 3 and the invalidity of the six soldiers' drug tests and their use against the appellants justified the exclusion of the evidence.",
+      "note": "Court found that effective and credible justice required exclusion given the serious breaches of mandatory procedures"
+    },
+    "note": "Court conducted balancing exercise for both the in-cell statement and the drug test results, finding exclusion proportionate in both cases"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Kumar [2015] NZSC 124, [2016] 1 NZLR 204",
+        "case_name": "R v Kumar",
+        "neutral_citation": "[2015] NZSC 124",
+        "court": "NZSC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Collins [2009] NZCA 388",
+        "case_name": "R v Collins",
+        "neutral_citation": "[2009] NZCA 388",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "R v Rehu [2015] NZHC 303",
+        "case_name": "R v Rehu",
+        "neutral_citation": "[2015] NZHC 303",
+        "court": "NZHC",
+        "year": 2015
+      },
+      {
+        "verbatim": "R v Grant [2016] NZHC 1308",
+        "case_name": "R v Grant",
+        "neutral_citation": "[2016] NZHC 1308",
+        "court": "NZHC",
+        "year": 2016
+      },
+      {
+        "verbatim": "R v Szeto CA240/98, 30 September 1998",
+        "case_name": "R v Szeto",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1998
+      },
+      {
+        "verbatim": "R v Naniseni [1971] NZLR 269 (CA)",
+        "case_name": "R v Naniseni",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1971
+      },
+      {
+        "verbatim": "R v Mann CA 87/90, 22 November 1990",
+        "case_name": "R v Mann",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1990
+      },
+      {
+        "verbatim": "R v Baltensperger [2004] SASC 392",
+        "case_name": "R v Baltensperger",
+        "neutral_citation": "[2004] SASC 392",
+        "court": "other_jurisdiction",
+        "year": 2004
+      },
+      {
+        "verbatim": "S v R [2014] NZHC 1345",
+        "case_name": "S v R",
+        "neutral_citation": "[2014] NZHC 1345",
+        "court": "NZHC",
+        "year": 2014
+      },
+      {
+        "verbatim": "McCartin v R [2016] NZHC 1807",
+        "case_name": "McCartin v R",
+        "neutral_citation": "[2016] NZHC 1807",
+        "court": "NZHC",
+        "year": 2016
+      }
+    ],
+    "precedent_application": "Court relied on R v Kumar for the proposition that the right to be cautioned has long been part of the Judges' Rules and that police may not obtain a statement from someone arrested or detained unless first advised they are not obliged to speak. R v Collins was cited for the principle that the caution is not a ritual incantation but an important procedure to alert the interviewee of constitutional rights. R v Rehu and R v Grant were cited for the principle that the right to instruct a lawyer is fundamental and any erosion of that right is very serious. R v Mann was applied for the proposition that failure to comply with clear statutory directions is serious. R v Baltensperger was cited for the principle that breach of statutory requirements and failure to caution can render evidence inadmissible.",
+    "specific_reasoning": "The Court found that the breaches in this case were analogous to those in the cited precedents, involving fundamental rights to caution and legal advice. The Court emphasized that these are not mere technicalities but fundamental underpinnings of the criminal justice system. The Court also drew on R v Mann to support its finding that multiple breaches of Defence Force Orders were serious, not minor technical non-compliance."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "In-cell statement from appellant Mapson",
+        "admissible": false,
+        "reason": "Improperly obtained in breach of s 23 NZBORA, Chief Justice's Practice Note, and DM 69; no caution given; no legal advice offered; exclusion proportionate to impropriety",
+        "quote": "We have reached the finding that Mapson's in-cell statement was improperly obtained evidence in breach of s 30(5)(a) of the Evidence Act and should have been excluded under s 30(4)."
+      },
+      {
+        "evidence_category": "Post-incident drug test results of six other soldiers",
+        "admissible": false,
+        "reason": "Improperly obtained in breach of Defence Force Orders; tests not lawfully authorized as post-incident tests; multiple procedural breaches; unfair to use third party tests against appellants when their own tests excluded; exclusion proportionate to impropriety",
+        "quote": "We are of the view that the compulsory drug testing process as defined in DFO 3 is mandatory. Thus, authorised collectors of specimens under DFO 3 must comply strictly with the requirements, because the consequences of the tests obtained are significant and can result in convictions and dismissal. We have found that the evidence of the drug tests of the six soldiers, other than the appellants, were obtained unlawfully, namely outside the requirements of DFO 3; they were therefore invalid; and should not have been used to prove charges against the appellants."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "yes"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved military personnel subject to the Armed Forces Discipline Act and Defence Force Orders. The Court emphasized that Defence Force Orders are binding legal enactments that must be strictly complied with. The case also involved the unusual situation of third party drug test results being used against the appellants when their own test results were excluded. The Court found multiple procedural irregularities including false certification by a non-qualified collector and use of post-incident tests outside their authorized purpose. The Court also found errors in the trial judge's directions including failure to give a reliability warning under s 122 Evidence Act and unfair presentation of expert evidence on drink-spiking.",
+    "reasoning_summary": "The High Court allowed the appeals and quashed the convictions on multiple grounds: (1) The in-cell statement was improperly obtained due to failure to caution and offer legal advice, in breach of s 23 NZBORA, the Chief Justice's Practice Note, and military regulations; (2) The drug test results of six other soldiers were improperly obtained due to multiple breaches of Defence Force Orders, including unlawful authorization, false certification, and procedural non-compliance; (3) It was unfair to use third party test results against the appellants when their own tests were excluded; (4) The trial judge erred in directions to the Court Martial regarding drink-spiking evidence, guilty pleas of a third party, and reliability of the in-cell statement. The Court emphasized that strict compliance with mandatory procedures is essential in military drug testing given the serious consequences of convictions. The cumulative effect of the errors rendered the convictions unsafe and gave rise to risk of miscarriage of justice."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a comprehensive judgment dealing with multiple admissibility issues in a military context. The Court conducted detailed s 30 analyses for both the in-cell statement and the drug test results, finding both improperly obtained and exclusion proportionate. The judgment also addressed trial errors and procedural irregularities. The Court's reasoning on the binding nature of Defence Force Orders and the requirement for strict compliance is particularly significant in the military context.",
+    "processed_date": "2026-07-30T14:58:27.450861",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.79,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:58:27.451600",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1814,
+          "end_position": 1817,
+          "parsed_value": 2.0,
+          "context": "bstance. These\ncharges followed the arrest of the >>>two<<< appellants and six other soldiers by the New Zeal"
+        },
+        {
+          "text": "six",
+          "start_position": 1833,
+          "end_position": 1836,
+          "parsed_value": 6.0,
+          "context": "ges followed the arrest of the two appellants and >>>six<<< other soldiers by the New Zealand Police in\nPalme"
+        },
+        {
+          "text": "seven",
+          "start_position": 2096,
+          "end_position": 2101,
+          "parsed_value": 7.0,
+          "context": "to 14 days' detention and\nfined the equivalent of >>>seven<<< days' pay. For Pte Bishop this was $685.00 and fo"
+        },
+        {
+          "text": "two",
+          "start_position": 2653,
+          "end_position": 2656,
+          "parsed_value": 2.0,
+          "context": "as consumed by a number of soldiers including the >>>two<<< appellants as\nwell as some civilians who were att"
+        },
+        {
+          "text": "one",
+          "start_position": 2840,
+          "end_position": 2843,
+          "parsed_value": 1.0,
+          "context": "sent about going into town and buying\necstasy and >>>one<<< of the soldiers said he knew someone who could su"
+        },
+        {
+          "text": "one",
+          "start_position": 3112,
+          "end_position": 3115,
+          "parsed_value": 1.0,
+          "context": "\nIn the early hours of the morning of 25 October, >>>one<<< of the soldiers received a text from a civilian,\n"
+        },
+        {
+          "text": "eight",
+          "start_position": 3314,
+          "end_position": 3319,
+          "parsed_value": 8.0,
+          "context": "oined the group.\n[8]\nAt some time after midnight, >>>eight<<< of the soldiers started to behave in an odd and i"
+        },
+        {
+          "text": "one",
+          "start_position": 3552,
+          "end_position": 3555,
+          "parsed_value": 1.0,
+          "context": "s severe injury. As a result of a phone call from >>>one<<< of the soldiers' partners, the police\narrived and"
+        },
+        {
+          "text": "eight",
+          "start_position": 3610,
+          "end_position": 3615,
+          "parsed_value": 8.0,
+          "context": "he soldiers' partners, the police\narrived and the >>>eight<<< soldiers were taken to the police station and pla"
+        },
+        {
+          "text": "four",
+          "start_position": 4415,
+          "end_position": 4419,
+          "parsed_value": 4.0,
+          "context": "ushing himself into the walls.\n[10]\nFor the first >>>four<<< hours in custody, the soldiers, including the app"
+        },
+        {
+          "text": "two",
+          "start_position": 4774,
+          "end_position": 4777,
+          "parsed_value": 2.0,
+          "context": "ker arrived at Palmerston North police cells with >>>two<<<\nsoldiers to assist at 2.40 am.\nMapson's in-cell s"
+        },
+        {
+          "text": "eight",
+          "start_position": 6409,
+          "end_position": 6414,
+          "parsed_value": 8.0,
+          "context": "as\nauthority to conduct urinalysis testing of the >>>eight<<< soldiers. The RSM confirmed that the CO (Lieutena"
+        },
+        {
+          "text": "eight",
+          "start_position": 6597,
+          "end_position": 6602,
+          "parsed_value": 8.0,
+          "context": "]\nPrior to the urinalysis process commencing, the >>>eight<<< soldiers were collected in one room and were give"
+        },
+        {
+          "text": "one",
+          "start_position": 6630,
+          "end_position": 6633,
+          "parsed_value": 1.0,
+          "context": " commencing, the eight soldiers were collected in >>>one<<< room and were given\na briefing by Cpl Skipper fro"
+        },
+        {
+          "text": "eight",
+          "start_position": 7350,
+          "end_position": 7355,
+          "parsed_value": 8.0,
+          "context": "QA to do so. The initial screening results of all >>>eight<<< soldiers were negative.\nThe urinalysis samples we"
+        },
+        {
+          "text": "six",
+          "start_position": 9268,
+          "end_position": 9271,
+          "parsed_value": 6.0,
+          "context": " to the appellants.\nThe ESR results for the other >>>six<<< soldiers were also provided and they were produce"
+        },
+        {
+          "text": "one",
+          "start_position": 9464,
+          "end_position": 9467,
+          "parsed_value": 1.0,
+          "context": "BOMe had been detected,\nwith some samples showing >>>one<<< type and others showing two or three of the subst"
+        },
+        {
+          "text": "two",
+          "start_position": 9492,
+          "end_position": 9495,
+          "parsed_value": 2.0,
+          "context": " some samples showing one type and others showing >>>two<<< or three of the substances. The appellants'\nESR r"
+        },
+        {
+          "text": "three",
+          "start_position": 9499,
+          "end_position": 9504,
+          "parsed_value": 3.0,
+          "context": "amples showing one type and others showing two or >>>three<<< of the substances. The appellants'\nESR results we"
+        },
+        {
+          "text": "two",
+          "start_position": 10470,
+          "end_position": 10473,
+          "parsed_value": 2.0,
+          "context": "s liable to imprisonment for a term\nnot exceeding >>>two<<< years, who —\n(a)\ndoes or omits any act that is li"
+        },
+        {
+          "text": "six",
+          "start_position": 11966,
+          "end_position": 11969,
+          "parsed_value": 6.0,
+          "context": "rcumstantial evidence of the results of the other >>>six<<< soldiers tests and\nthe factual events of that eve"
+        },
+        {
+          "text": "six",
+          "start_position": 12460,
+          "end_position": 12463,
+          "parsed_value": 6.0,
+          "context": "ctor was sought. However, the test\nresults of the >>>six<<< other soldiers were produced to show that the oth"
+        },
+        {
+          "text": "six",
+          "start_position": 12516,
+          "end_position": 12519,
+          "parsed_value": 6.0,
+          "context": "her soldiers were produced to show that the other >>>six<<< soldiers had taken NBOMe and\nalpha-pvp and all ei"
+        },
+        {
+          "text": "eight",
+          "start_position": 12567,
+          "end_position": 12572,
+          "parsed_value": 8.0,
+          "context": "ix soldiers had taken NBOMe and\nalpha-pvp and all >>>eight<<< soldiers acted in an irrational incoherent violen"
+        },
+        {
+          "text": "six",
+          "start_position": 12743,
+          "end_position": 12746,
+          "parsed_value": 6.0,
+          "context": " appellant Mapson, the admissibility of the other >>>six<<< soldiers' ESR test\nresults, and aspects of the Ju"
+        },
+        {
+          "text": "six",
+          "start_position": 15060,
+          "end_position": 15063,
+          "parsed_value": 6.0,
+          "context": "ruling that the post-incident test results of the >>>six<<< other soldiers were admissible as\nevidence agains"
+        },
+        {
+          "text": "two",
+          "start_position": 22122,
+          "end_position": 22125,
+          "parsed_value": 2.0,
+          "context": " Mr Rehu was charged with sexual assault and gave >>>two<<< videotaped interviews with the\npolice. 9 In the f"
+        },
+        {
+          "text": "one",
+          "start_position": 23858,
+          "end_position": 23861,
+          "parsed_value": 1.0,
+          "context": "and the failure to inform a defendant “undermines >>>one<<<\nof the fundamental underpinnings of the criminal "
+        },
+        {
+          "text": "six",
+          "start_position": 27330,
+          "end_position": 27333,
+          "parsed_value": 6.0,
+          "context": " the testing of the samples provided by the other >>>six<<< soldiers involved.\nThe prosecution did not intend"
+        },
+        {
+          "text": "six",
+          "start_position": 27781,
+          "end_position": 27784,
+          "parsed_value": 6.0,
+          "context": "on.\nHowever, the prosecution sought to adduce the >>>six<<< drug test results of the other soldiers, because "
+        },
+        {
+          "text": "six",
+          "start_position": 27933,
+          "end_position": 27936,
+          "parsed_value": 6.0,
+          "context": " to people other than the accused and none of the >>>six<<< soldiers\nwere appearing on charges before the Cou"
+        },
+        {
+          "text": "six",
+          "start_position": 28430,
+          "end_position": 28433,
+          "parsed_value": 6.0,
+          "context": "the Evidence Act and held that the samples of the >>>six<<< soldiers were provided in response to a lawful or"
+        },
+        {
+          "text": "Two",
+          "start_position": 31425,
+          "end_position": 31428,
+          "parsed_value": 2.0,
+          "context": "e cause” or a “post-incident/accident test”.\n[61]\n>>>Two<<< of the provisions reinforce strict compliance in "
+        },
+        {
+          "text": "five",
+          "start_position": 32123,
+          "end_position": 32127,
+          "parsed_value": 5.0,
+          "context": "d Forces being tested.”\n[Emphasis added]\n[63]\nThe >>>five<<< types of compulsory drug tests which can be order"
+        },
+        {
+          "text": "five",
+          "start_position": 32418,
+          "end_position": 32422,
+          "parsed_value": 5.0,
+          "context": "e; or\n(5)\npost-positive testing.\n[64]\nEach of the >>>five<<< types of testing has the grounds and purposes spe"
+        },
+        {
+          "text": "eight",
+          "start_position": 34814,
+          "end_position": 34819,
+          "parsed_value": 8.0,
+          "context": "al authority to conduct urinalysis testing of the >>>eight<<< soldiers, but no evidence was\ngiven as to the typ"
+        },
+        {
+          "text": "eight",
+          "start_position": 35042,
+          "end_position": 35047,
+          "parsed_value": 8.0,
+          "context": "ed the process for collection of samples from the >>>eight<<< soldiers was sealing\nthe samples to be sent to ES"
+        },
+        {
+          "text": "eight",
+          "start_position": 35532,
+          "end_position": 35537,
+          "parsed_value": 8.0,
+          "context": " box that\nhe was NZQA certified. He filled in the >>>eight<<< Chain of Custody forms for each of the eight sold"
+        },
+        {
+          "text": "eight",
+          "start_position": 35577,
+          "end_position": 35582,
+          "parsed_value": 8.0,
+          "context": " the eight Chain of Custody forms for each of the >>>eight<<< soldiers,\nincluding the appellants.\n[71]\nHowever,"
+        },
+        {
+          "text": "six",
+          "start_position": 39444,
+          "end_position": 39447,
+          "parsed_value": 6.0,
+          "context": "ial.\n[78]\nThe evidence of the test results of the >>>six<<< other soldiers was in our view inadmissible again"
+        },
+        {
+          "text": "eight",
+          "start_position": 40027,
+          "end_position": 40032,
+          "parsed_value": 8.0,
+          "context": "must be complied with. S/Sgt Packer\ncompleted the >>>eight<<< chain of custody forms contrary to the provisions"
+        },
+        {
+          "text": "eight",
+          "start_position": 40920,
+          "end_position": 40925,
+          "parsed_value": 8.0,
+          "context": " trial, that he did not take the samples from the >>>eight<<< soldiers and that he\nwas not present during the c"
+        },
+        {
+          "text": "eight",
+          "start_position": 41452,
+          "end_position": 41457,
+          "parsed_value": 8.0,
+          "context": "s the signature, I did put those questions to the >>>eight<<<\nsoldiers, and I did tick the box. I did witness t"
+        },
+        {
+          "text": "six",
+          "start_position": 43334,
+          "end_position": 43337,
+          "parsed_value": 6.0,
+          "context": " found that the evidence of the drug tests of the >>>six<<< soldiers, other than the appellants, were obtaine"
+        },
+        {
+          "text": "six",
+          "start_position": 44038,
+          "end_position": 44041,
+          "parsed_value": 6.0,
+          "context": "quirements of the DFO 3 and the invalidity of the >>>six<<< soldiers' drug tests\nand their use against the ap"
+        },
+        {
+          "text": "three",
+          "start_position": 44649,
+          "end_position": 44654,
+          "parsed_value": 3.0,
+          "context": "e's direction to the Court Martial\n[88]\nThere are >>>three<<< elements in the Judge's direction to the Court Ma"
+        },
+        {
+          "text": "two",
+          "start_position": 45035,
+          "end_position": 45038,
+          "parsed_value": 2.0,
+          "context": "estion were spiked with\nNBOMe. The appellants and >>>two<<< other witnesses gave evidence before the Court Ma"
+        },
+        {
+          "text": "one",
+          "start_position": 45569,
+          "end_position": 45572,
+          "parsed_value": 1.0,
+          "context": "at you need to consider, that is the spiked-drink >>>one<<<, there needs to be\nsome foundation in the evidenc"
+        },
+        {
+          "text": "one",
+          "start_position": 45916,
+          "end_position": 45919,
+          "parsed_value": 1.0,
+          "context": "ts from which\nyou may draw logical inferences. No->>>one<<< has said the drinks were spiked, people have just"
+        },
+        {
+          "text": "three",
+          "start_position": 46037,
+          "end_position": 46042,
+          "parsed_value": 3.0,
+          "context": "possibility.”\n[91]\nMr Bott submits that there are >>>three<<< aspects to this part of the Judge's direction tha"
+        },
+        {
+          "text": "two",
+          "start_position": 46396,
+          "end_position": 46399,
+          "parsed_value": 2.0,
+          "context": "he night in question.\n[92]\nThe prosecution called >>>two<<< expert witnesses at the Court Martial, Dr Stuart "
+        },
+        {
+          "text": "one",
+          "start_position": 48623,
+          "end_position": 48626,
+          "parsed_value": 1.0,
+          "context": "kes much longer to enter the blood stream than if >>>one<<< snorts it or uses it\nsublingually. The Judge summ"
+        },
+        {
+          "text": "six",
+          "start_position": 50287,
+          "end_position": 50290,
+          "parsed_value": 6.0,
+          "context": " you that the results of the ESR results from the >>>six<<< soldiers could not\nexclude the spiked-drink scena"
+        },
+        {
+          "text": "eight",
+          "start_position": 51127,
+          "end_position": 51132,
+          "parsed_value": 8.0,
+          "context": "ossibility … ”.\n[101]\nMs Hickmott accompanied the >>>eight<<< soldiers that night and her evidence was as follo"
+        },
+        {
+          "text": "five",
+          "start_position": 54208,
+          "end_position": 54212,
+          "parsed_value": 5.0,
+          "context": "e of supplying a psychoactive substance, NBOMe to >>>five<<< other persons, including the\nappellants. Under cr"
+        },
+        {
+          "text": "three",
+          "start_position": 55451,
+          "end_position": 55456,
+          "parsed_value": 3.0,
+          "context": "unt the in-cell statement of the appellant\nMapson >>>three<<< times, when dealing with each of the elements of "
+        },
+        {
+          "text": "two",
+          "start_position": 55662,
+          "end_position": 55665,
+          "parsed_value": 2.0,
+          "context": "respect of the consumption of drugs\nunder element >>>two<<< of the charge is the answers that Lance Corporal "
+        },
+        {
+          "text": "three",
+          "start_position": 55851,
+          "end_position": 55856,
+          "parsed_value": 3.0,
+          "context": " capsule up his nose”.\n(2)\nIn relation to element >>>three<<<, that the accused took the substance intentionall"
+        },
+        {
+          "text": "four",
+          "start_position": 56298,
+          "end_position": 56302,
+          "parsed_value": 4.0,
+          "context": "minding the\naccused Mapson” of what he said, some >>>four<<< hours later when they were in the hospital.\n(3)\nI"
+        },
+        {
+          "text": "four",
+          "start_position": 56374,
+          "end_position": 56378,
+          "parsed_value": 4.0,
+          "context": " were in the hospital.\n(3)\nIn relation to element >>>four<<<, the Judge directed on the inferences to be drawn"
+        },
+        {
+          "text": "eight",
+          "start_position": 56452,
+          "end_position": 56457,
+          "parsed_value": 8.0,
+          "context": "the inferences to be drawn from the\ntiming of the >>>eight<<< soldiers being picked up by the police and from t"
+        },
+        {
+          "text": "one",
+          "start_position": 56647,
+          "end_position": 56650,
+          "parsed_value": 1.0,
+          "context": "he Judge then\nreferred again to the evidence from >>>one<<< of the soldiers and from the appellant Mapson\ntha"
+        },
+        {
+          "text": "one",
+          "start_position": 57044,
+          "end_position": 57047,
+          "parsed_value": 1.0,
+          "context": "was unreliable and that Mr Bott said to\nput it to >>>one<<< side. The second is where the Judge refers to the"
+        },
+        {
+          "text": "six",
+          "start_position": 60254,
+          "end_position": 60257,
+          "parsed_value": 6.0,
+          "context": "g.\n(3)\nThe post-incident drug test results of the >>>six<<< other soldiers were not admissible against the\nap"
+        },
+        {
+          "text": "two",
+          "start_position": 61263,
+          "end_position": 61266,
+          "parsed_value": 2.0,
+          "context": "\n[118]\nIn reaching our decision, we had regard to >>>two<<< cases, which we found of assistance. In R v Mann,"
+        },
+        {
+          "text": "one",
+          "start_position": 61761,
+          "end_position": 61764,
+          "parsed_value": 1.0,
+          "context": "total it cannot be so lightly\ndismissed), in this >>>one<<< particular respect the non-compliance was in our "
+        },
+        {
+          "text": "eight",
+          "start_position": 64284,
+          "end_position": 64289,
+          "parsed_value": 8.0,
+          "context": "document, which in this case, was read out to the >>>eight<<< soldiers, prior to the\nurinalysis test being unde"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

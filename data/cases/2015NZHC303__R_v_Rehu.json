@@ -1,0 +1,734 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Rehu",
+    "year": 2015,
+    "citation": "[2015] NZHC 303",
+    "court": "NZHC",
+    "court_location": "Rotorua",
+    "judge_name": "Katz J",
+    "counsel_prosecution": "G C Hollister-Jones for Crown; Ronayne Hollister-Jones Lellman, Crown Solicitor, Tauranga",
+    "counsel_defence": "R Plunket for defendant"
+  },
+  "charges_context": {
+    "nature_of_charges": "One count of rape and two counts of indecent assault of children aged 5-8 years, alleged to have occurred when defendant was 15-16 years old",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility ruling on defendant's second DVD interview statement"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Second DVD interview in which defendant denied rape but admitted conduct constituting indecent assault",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 23(1)(b)",
+        "description": "Right to consult and instruct a lawyer without delay",
+        "quote": "The key issue I must determine is whether Mr Rehu's statement was improperly obtained in terms of s 30(2) of the Evidence Act 2006 ('Act'), because he was not given the opportunity to exercise his right to consult and instruct a lawyer without delay, as provided for by s 23(1)(b) of the New Zealand Bill of Rights Act 1990 (NZBORA)."
+      },
+      {
+        "provision": "s 23(4)",
+        "description": "Right to refrain from making a statement",
+        "quote": "Further, Mr Rehu was not permitted to exercise his right to refrain from making a statement in terms of s 23(4) of NZBORA."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The NZBORA rights represent a clear and unequivocal codification of what our society considers are basic rights. The right to instruct a lawyer is a fundamental right. Any erosion or undermining of a person's ability to effectively exercise that right must be viewed very seriously indeed."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "For all of the reasons I have outlined I am satisfied, on the balance of probabilities, that Mr Rehu's statement was improperly obtained. Further, the impropriety was not 'cured' by Mr Rehu's apparent waiver of his right to a lawyer following his discussion with Detective McKenzie, as his decision to do so was not a fully informed one.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "First, as the Court of Appeal observed in R v Rogers, the right conferred by NZBORA to instruct a lawyer is a fundamental right. Any erosion or undermining of a person's ability to effectively exercise that right must be viewed very seriously indeed. The intrusion on Mr Rehu's right to a lawyer was a serious one.",
+      "note": null
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "reckless",
+      "direction": "favours_exclusion",
+      "quote": "In terms of the nature of the impropriety, I do not believe that the detective acted in bad faith. He did, however, engage in a deliberate and sustained course of conduct, the effect of which was to very significantly undermine Mr Rehu's right to legal advice. That effect may have been unintentional, but it had serious consequences for Mr Rehu. The detective did not facilitate access to a lawyer when Mr Rehu requested one, but rather took it upon himself to address Mr Rehu's concerns, effectively usurping the role of a lawyer. As a result, following his conversation with the detective, Mr Rehu no longer saw the need for a lawyer... The detective's conduct, while not tainted by bad faith was, in my view, somewhat reckless in the circumstances.",
+      "note": "Court found conduct deliberate and sustained but not in bad faith; characterized as reckless given defendant's vulnerability"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Further, it is relevant that the offence of rape is one of the most serious offences in our justice system, carrying a maximum penalty of 20 years imprisonment. Further, Mr Rehu was being investigated in relation to not one, but three, rapes. This elevates the seriousness significantly. The requirement to facilitate his access to independent legal advice, rather than undermine it, was particularly important in the circumstances.",
+      "note": "Court treated seriousness of offence as heightening the importance of protecting the right to counsel, not as favouring admission"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In terms of whether any 'other investigatory techniques' may have been available, I note that there was no particular urgency to this interview. There was no pressing need why Mr Rehu should not have been able to access a lawyer, receive independent legal advice and then proceed from there. The offending being investigated was historic. Mr Rehu's interview took place some months after the complaints had been made and the complainants' interviewed.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "Finally, there is no 'alternative remedy' to exclusion of the evidence that would provide redress to Mr Rehu for the breaches of his rights. The only remedy that is available to him is the exclusion of his witness statement.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In terms of whether any 'other investigatory techniques' may have been available, I note that there was no particular urgency to this interview. There was no pressing need why Mr Rehu should not have been able to access a lawyer, receive independent legal advice and then proceed from there. The offending being investigated was historic.",
+      "note": "Lack of urgency favoured exclusion"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Defendant's cognitive vulnerability - limited intelligence, high suggestibility and compliance",
+        "direction": "favours_exclusion",
+        "quote": "Mr Rehu was in a position of particular vulnerability. He is a man of limited intelligence who is highly suggestible and compliant with authority figures. The detective was aware that Mr Rehu trusted him and was also aware of at least some of Mr Rehu's cognitive limitations (such as that he was slow to process information) although he was not aware of the full extent of them."
+      },
+      {
+        "description": "Waiver of right to counsel was not fully informed",
+        "direction": "favours_exclusion",
+        "quote": "I am not satisfied that Mr Rehu's decision to waive his right to a lawyer, after he had talked to Detective McKenzie for almost an hour, was a properly informed one. As Dr Lascelles succinctly summarised it, advising Mr Rehu to seek legal advice was by that stage essentially meaningless, as the merits of participating in an interview had been emphasised to the point where there no longer appeared to be any genuine value in taking legal advice."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious intrusion on fundamental right through deliberate and sustained conduct that undermined access to counsel",
+      "quote": "Taking those factors into account, I am persuaded that exclusion of Mr Rehu's statement is a proportionate response to the impropriety."
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court applied s 30(2)(b) balancing test and concluded exclusion was proportionate, but did not expressly invoke the 'effective and credible system of justice' limb"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Kumar v R [2014] NZCA 489",
+        "case_name": "Kumar v R",
+        "neutral_citation": "[2014] NZCA 489",
+        "court": "NZCA",
+        "year": 2014
+      },
+      {
+        "verbatim": "R v Mallinson [1993] 1 NZLR 528 (CA)",
+        "case_name": "R v Mallinson",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Harder (2004) 21 CRNZ 255 (CA)",
+        "case_name": "R v Harder",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Collins [2009] NZCA 388",
+        "case_name": "R v Collins",
+        "neutral_citation": "[2009] NZCA 388",
+        "court": "NZCA",
+        "year": 2009
+      },
+      {
+        "verbatim": "Hamed v R [2011] NZSC 101, [2012] 2 NZLR 305",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Rogers [2006] 2 NZLR 156, (2005) 22 CRNZ 425 (CA)",
+        "case_name": "R v Rogers",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      }
+    ],
+    "precedent_application": "Court applied established principles from Mallinson regarding the right to consult a lawyer without delay and the requirement that the person be made aware they can exercise this right as soon as reasonably possible. Applied Harder principle that once a person indicates they wish to exercise right to counsel, police must not attempt to elicit information until person has seen counsel. Applied Hamed framework for s 30(2)(b) balancing exercise.",
+    "specific_reasoning": "Court emphasized that NZBORA rights are straightforward concepts not requiring over-refinement (Kumar). Applied Mallinson test that 'without delay' means as soon as reasonably possible and person must not be left with impression that access to lawyer is unavailable until after questioning. Applied Harder principle that once right to counsel asserted, police must not elicit information until person has seen counsel. Used Hamed framework to balance impropriety against need for effective and credible justice system."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Second DVD interview statement",
+        "admissible": false,
+        "reason": "Statement improperly obtained due to breach of s 23(1)(b) NZBORA right to consult and instruct lawyer without delay; exclusion proportionate to impropriety",
+        "quote": "Mr Rehu's second video statement is inadmissible at his trial."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Defendant had significant cognitive vulnerabilities (IQ 80, highly suggestible and compliant) which were partially known to police. Detective engaged in hour-long off-camera discussion after defendant requested lawyer, effectively assuming role of trusted advisor and addressing defendant's fears about imprisonment. Detective said prayer over defendant before second interview. Defendant was 23 at time of interview but alleged offending occurred when he was 15-16 years old.",
+    "reasoning_summary": "Court found statement improperly obtained because detective failed to facilitate access to lawyer after defendant clearly requested one, instead engaging in prolonged dialogue that effectively usurped lawyer's role. Detective's conduct, while not in bad faith, was reckless given defendant's cognitive vulnerabilities. Defendant's subsequent waiver of right to counsel was not fully informed as detective had persuaded him there was no value in legal advice. Court found exclusion proportionate given: fundamental importance of right to counsel; serious intrusion on that right; deliberate and reckless nature of conduct; seriousness of charges heightening need for legal advice; lack of urgency; absence of alternative remedies; and defendant's particular vulnerability."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "s30_2b_balance.effective_credible_justice"
+    ],
+    "reviewer_notes": "Court did not expressly invoke the 'effective and credible system of justice' limb of s 30(2)(b) in its reasoning, though it cited Hamed which discusses this concept. The judgment focuses heavily on the weight of the impropriety and factors favouring exclusion. Crown counsel accepted that if impropriety found, exclusion should follow. Court's treatment of seriousness of offence is notable - used it to heighten importance of protecting right to counsel rather than as factor favouring admission.",
+    "processed_date": "2026-07-30T14:24:46.262826",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.85,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:24:46.264040",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "seven",
+          "start_position": 786,
+          "end_position": 791,
+          "parsed_value": 7.0,
+          "context": "on\n[1]\nSteven Rehu has been charged with raping a >>>seven<<< or eight year old girl sometime between July 2006"
+        },
+        {
+          "text": "eight",
+          "start_position": 795,
+          "end_position": 800,
+          "parsed_value": 8.0,
+          "context": "even Rehu has been charged with raping a seven or >>>eight<<< year old girl sometime between July 2006\nand July"
+        },
+        {
+          "text": "two",
+          "start_position": 954,
+          "end_position": 957,
+          "parsed_value": 2.0,
+          "context": "r Rehu is also charged with indecently\nassaulting >>>two<<< other girls approximately one week after the firs"
+        },
+        {
+          "text": "one",
+          "start_position": 984,
+          "end_position": 987,
+          "parsed_value": 1.0,
+          "context": "decently\nassaulting two other girls approximately >>>one<<< week after the first incident. One complainant wa"
+        },
+        {
+          "text": "One",
+          "start_position": 1019,
+          "end_position": 1022,
+          "parsed_value": 1.0,
+          "context": " approximately one week after the first incident. >>>One<<< complainant was aged\nfive or six at the time of t"
+        },
+        {
+          "text": "five",
+          "start_position": 1044,
+          "end_position": 1048,
+          "parsed_value": 5.0,
+          "context": "fter the first incident. One complainant was aged\n>>>five<<< or six at the time of the alleged offending and t"
+        },
+        {
+          "text": "six",
+          "start_position": 1052,
+          "end_position": 1055,
+          "parsed_value": 6.0,
+          "context": " first incident. One complainant was aged\nfive or >>>six<<< at the time of the alleged offending and the othe"
+        },
+        {
+          "text": "seven",
+          "start_position": 1122,
+          "end_position": 1127,
+          "parsed_value": 7.0,
+          "context": "he alleged offending and the other was aged about >>>seven<<<.\n[2]\nWhen interviewed by a police detective on 27"
+        },
+        {
+          "text": "three",
+          "start_position": 2682,
+          "end_position": 2687,
+          "parsed_value": 3.0,
+          "context": ").\nBackground\nThe alleged offending\n[7]\nThere are >>>three<<< complainants, who I will refer to as “A”, “B” and"
+        },
+        {
+          "text": "One",
+          "start_position": 3386,
+          "end_position": 3389,
+          "parsed_value": 1.0,
+          "context": "penile penetration, hence the charge of rape.\n[9]\n>>>One<<< week later Mr Rehu is alleged to have approached "
+        },
+        {
+          "text": "seven",
+          "start_position": 3447,
+          "end_position": 3452,
+          "parsed_value": 7.0,
+          "context": "ter Mr Rehu is alleged to have approached B (aged >>>seven<<<) and C (aged five or six) and asked\nthem to come "
+        },
+        {
+          "text": "five",
+          "start_position": 3466,
+          "end_position": 3470,
+          "parsed_value": 5.0,
+          "context": "ged to have approached B (aged seven) and C (aged >>>five<<< or six) and asked\nthem to come into the caravan t"
+        },
+        {
+          "text": "six",
+          "start_position": 3474,
+          "end_position": 3477,
+          "parsed_value": 6.0,
+          "context": "ave approached B (aged seven) and C (aged five or >>>six<<<) and asked\nthem to come into the caravan to play "
+        },
+        {
+          "text": "five",
+          "start_position": 4086,
+          "end_position": 4090,
+          "parsed_value": 5.0,
+          "context": "roceeded to simulate sex in a similar manner, for >>>five<<< minutes or so.\n[10]\nOn 23 January 2014 the compla"
+        },
+        {
+          "text": "two",
+          "start_position": 4230,
+          "end_position": 4233,
+          "parsed_value": 2.0,
+          "context": " to the police. Mr Rehu was\ninterviewed by police >>>two<<< months later. In his interview, Mr Rehu strenuous"
+        },
+        {
+          "text": "three",
+          "start_position": 4317,
+          "end_position": 4322,
+          "parsed_value": 3.0,
+          "context": "r Rehu strenuously denied having raped\nany of the >>>three<<< complainants. He did admit, however, that he had "
+        },
+        {
+          "text": "three",
+          "start_position": 8806,
+          "end_position": 8811,
+          "parsed_value": 3.0,
+          "context": "sexual abuse complaints that had been made by the >>>three<<<\ncomplainants. Mr Rehu agreed to go to the police "
+        },
+        {
+          "text": "one",
+          "start_position": 9094,
+          "end_position": 9097,
+          "parsed_value": 1.0,
+          "context": " that that issue was never expressly talked about >>>one<<<\nway or the other, although Mr Rehu was told that "
+        },
+        {
+          "text": "eight",
+          "start_position": 9757,
+          "end_position": 9762,
+          "parsed_value": 8.0,
+          "context": "The first interview commenced at 11:25 am and was >>>eight<<< minutes long. Detective McKenzie briefly\nsummaris"
+        },
+        {
+          "text": "three",
+          "start_position": 9956,
+          "end_position": 9961,
+          "parsed_value": 3.0,
+          "context": "explained that he wanted to talk to Mr Rehu about >>>three<<< rape complaints, made by A, B and C, in relation\n"
+        },
+        {
+          "text": "one",
+          "start_position": 14937,
+          "end_position": 14940,
+          "parsed_value": 1.0,
+          "context": "given that Mr Rehu had said he wanted to\nspeak to >>>one<<<. Mr Rehu had said, however, that he didn't want t"
+        },
+        {
+          "text": "one",
+          "start_position": 15730,
+          "end_position": 15733,
+          "parsed_value": 1.0,
+          "context": "or example (even putting the disputed evidence\nto >>>one<<< side) it does not refer to two of the three issue"
+        },
+        {
+          "text": "two",
+          "start_position": 15761,
+          "end_position": 15764,
+          "parsed_value": 2.0,
+          "context": "sputed evidence\nto one side) it does not refer to >>>two<<< of the three issues the detective confirmed, in e"
+        },
+        {
+          "text": "three",
+          "start_position": 15772,
+          "end_position": 15777,
+          "parsed_value": 3.0,
+          "context": "ence\nto one side) it does not refer to two of the >>>three<<< issues the detective confirmed, in evidence, that"
+        },
+        {
+          "text": "three",
+          "start_position": 15965,
+          "end_position": 15970,
+          "parsed_value": 3.0,
+          "context": "]\nMr Rehu's evidence was that, in addition to the >>>three<<< key matters that Detective McKenzie acknowledged\n"
+        },
+        {
+          "text": "three",
+          "start_position": 16520,
+          "end_position": 16525,
+          "parsed_value": 3.0,
+          "context": "the police then the charges would be reduced\nfrom >>>three<<< charges of rape to one charge of rape and two cha"
+        },
+        {
+          "text": "one",
+          "start_position": 16545,
+          "end_position": 16548,
+          "parsed_value": 1.0,
+          "context": "es would be reduced\nfrom three charges of rape to >>>one<<< charge of rape and two charges of indecent assaul"
+        },
+        {
+          "text": "two",
+          "start_position": 16568,
+          "end_position": 16571,
+          "parsed_value": 2.0,
+          "context": "m three charges of rape to one charge of rape and >>>two<<< charges of indecent assault; and\n(d)\nsaid a praye"
+        },
+        {
+          "text": "four",
+          "start_position": 17563,
+          "end_position": 17567,
+          "parsed_value": 4.0,
+          "context": "amera. This\noccurred after Mr Rehu had confirmed, >>>four<<< times, that he did not want to talk, and asked to"
+        },
+        {
+          "text": "one",
+          "start_position": 18088,
+          "end_position": 18091,
+          "parsed_value": 1.0,
+          "context": "y not credible or reliable.\n[33]\nI also note that >>>one<<< consequence of Mr Rehu's cognitive deficits is th"
+        },
+        {
+          "text": "two",
+          "start_position": 19573,
+          "end_position": 19576,
+          "parsed_value": 2.0,
+          "context": "d what the detective actually said,\nwere probably >>>two<<< slightly different things. Mr Rehu genuinely beli"
+        },
+        {
+          "text": "four",
+          "start_position": 21004,
+          "end_position": 21008,
+          "parsed_value": 4.0,
+          "context": "hat a likely end sentence was probably around\nthe >>>four<<< year mark.\n\nR v Rehu, [2015] NZHC 303 (2015)\n2015"
+        },
+        {
+          "text": "three",
+          "start_position": 21768,
+          "end_position": 21773,
+          "parsed_value": 3.0,
+          "context": "Mr Rehu, who\nwas fearful of imprisonment. Indeed, >>>three<<< charges of rape (which Mr Rehu was advised at the"
+        },
+        {
+          "text": "five",
+          "start_position": 21896,
+          "end_position": 21900,
+          "parsed_value": 5.0,
+          "context": "ing) each involving a victim who was aged between >>>five<<< and seven at the time, would\nlikely attract a ver"
+        },
+        {
+          "text": "seven",
+          "start_position": 21905,
+          "end_position": 21910,
+          "parsed_value": 7.0,
+          "context": " involving a victim who was aged between five and >>>seven<<< at the time, would\nlikely attract a very lengthy "
+        },
+        {
+          "text": "three",
+          "start_position": 22716,
+          "end_position": 22721,
+          "parsed_value": 3.0,
+          "context": "if he did not give a statement he\ncould well face >>>three<<< charges of rape (discussed further below).\n[44]\nI"
+        },
+        {
+          "text": "three",
+          "start_position": 23382,
+          "end_position": 23387,
+          "parsed_value": 3.0,
+          "context": "the police then the charges would be reduced from >>>three<<< charges of rape to one\ncharge of rape and two cha"
+        },
+        {
+          "text": "one",
+          "start_position": 23407,
+          "end_position": 23410,
+          "parsed_value": 1.0,
+          "context": "es would be reduced from three charges of rape to >>>one<<<\ncharge of rape and two charges of indecent assaul"
+        },
+        {
+          "text": "two",
+          "start_position": 23430,
+          "end_position": 23433,
+          "parsed_value": 2.0,
+          "context": "m three charges of rape to one\ncharge of rape and >>>two<<< charges of indecent assault.\n[46]\nDetective McKen"
+        },
+        {
+          "text": "three",
+          "start_position": 23601,
+          "end_position": 23606,
+          "parsed_value": 3.0,
+          "context": "t his own view\nat the time was that “the issue of >>>three<<< rapes was very much alive”. Further, he could not"
+        },
+        {
+          "text": "one",
+          "start_position": 23682,
+          "end_position": 23685,
+          "parsed_value": 1.0,
+          "context": "”. Further, he could not have offered\nto lay only >>>one<<< charge of rape and two of indecent assault as suc"
+        },
+        {
+          "text": "two",
+          "start_position": 23705,
+          "end_position": 23708,
+          "parsed_value": 2.0,
+          "context": "t have offered\nto lay only one charge of rape and >>>two<<< of indecent assault as such matters needed to go "
+        },
+        {
+          "text": "one",
+          "start_position": 24047,
+          "end_position": 24050,
+          "parsed_value": 1.0,
+          "context": "hat the complainants' evidence would only support >>>one<<< count of rape and two\ncounts of indecent assault."
+        },
+        {
+          "text": "two",
+          "start_position": 24069,
+          "end_position": 24072,
+          "parsed_value": 2.0,
+          "context": "evidence would only support one count of rape and >>>two<<<\ncounts of indecent assault. Accordingly, if Mr Re"
+        },
+        {
+          "text": "three",
+          "start_position": 24769,
+          "end_position": 24774,
+          "parsed_value": 3.0,
+          "context": "rst interview, that he was being investigated for >>>three<<< rapes. Ultimately, however,\n\nR v Rehu, [2015] NZH"
+        },
+        {
+          "text": "one",
+          "start_position": 24899,
+          "end_position": 24902,
+          "parsed_value": 1.0,
+          "context": "95\n © Thomson Reuters.\n9\nhe was only charged with >>>one<<< count of rape and two counts of indecent assault."
+        },
+        {
+          "text": "two",
+          "start_position": 24921,
+          "end_position": 24924,
+          "parsed_value": 2.0,
+          "context": "\n9\nhe was only charged with one count of rape and >>>two<<< counts of indecent assault. As I have noted, that"
+        },
+        {
+          "text": "three",
+          "start_position": 25150,
+          "end_position": 25155,
+          "parsed_value": 3.0,
+          "context": "Rehu, that the evidence did not currently support >>>three<<< rape charges. Giving\nan indication that the charg"
+        },
+        {
+          "text": "two",
+          "start_position": 25380,
+          "end_position": 25383,
+          "parsed_value": 2.0,
+          "context": "ly did not constitute “wheeling and dealing” away\n>>>two<<< rape charges\n[49]\nMr Rehu, or course, was oblivio"
+        },
+        {
+          "text": "three",
+          "start_position": 25504,
+          "end_position": 25509,
+          "parsed_value": 3.0,
+          "context": "he complainant's evidence was unlikely to support\n>>>three<<< rape charges and had no reason to believe that he"
+        },
+        {
+          "text": "three",
+          "start_position": 25586,
+          "end_position": 25591,
+          "parsed_value": 3.0,
+          "context": "ason to believe that he would not be charged with >>>three<<< counts of rape.\nTherefore any indication, even qu"
+        },
+        {
+          "text": "one",
+          "start_position": 25654,
+          "end_position": 25657,
+          "parsed_value": 1.0,
+          "context": "pe.\nTherefore any indication, even quite a subtle >>>one<<<, that the charges may be “reduced” if he co-opera"
+        },
+        {
+          "text": "one",
+          "start_position": 26006,
+          "end_position": 26009,
+          "parsed_value": 1.0,
+          "context": "terview he would likely only be charged with only\n>>>one<<< count of rape and two charges of indecent assault"
+        },
+        {
+          "text": "two",
+          "start_position": 26028,
+          "end_position": 26031,
+          "parsed_value": 2.0,
+          "context": "y only be charged with only\none count of rape and >>>two<<< charges of indecent assault, rather than three co"
+        },
+        {
+          "text": "three",
+          "start_position": 26073,
+          "end_position": 26078,
+          "parsed_value": 3.0,
+          "context": " and two charges of indecent assault, rather than >>>three<<< counts of rape.\nDid Detective McKenzie say a pray"
+        },
+        {
+          "text": "two",
+          "start_position": 29220,
+          "end_position": 29223,
+          "parsed_value": 2.0,
+          "context": " Rehu's right to silence had been undermined. The >>>two<<< rights, in the\nparticular circumstances of this c"
+        },
+        {
+          "text": "one",
+          "start_position": 30150,
+          "end_position": 30153,
+          "parsed_value": 1.0,
+          "context": "which s 23(1)(b) protects are the ascertaining of >>>one<<<'s legal rights\nand obligations and representation"
+        },
+        {
+          "text": "one",
+          "start_position": 30395,
+          "end_position": 30398,
+          "parsed_value": 1.0,
+          "context": "ed are jeopardised.\nThat includes not prejudicing >>>one<<<'s legal position by words or conduct without the "
+        },
+        {
+          "text": "three",
+          "start_position": 30937,
+          "end_position": 30942,
+          "parsed_value": 3.0,
+          "context": " brought home to the person arrested. …\nThere are >>>three<<< elements of the protective right: the right to co"
+        },
+        {
+          "text": "one",
+          "start_position": 35727,
+          "end_position": 35730,
+          "parsed_value": 1.0,
+          "context": "tial. Mr Rehu was\neffectively presented with only >>>one<<< of the various options open to him, which was to "
+        },
+        {
+          "text": "two",
+          "start_position": 38895,
+          "end_position": 38898,
+          "parsed_value": 2.0,
+          "context": "ive McKenzie,\nwith the impression that there were >>>two<<< possible scenarios:\n(a)\nHe could decline to give "
+        },
+        {
+          "text": "three",
+          "start_position": 39007,
+          "end_position": 39012,
+          "parsed_value": 3.0,
+          "context": "iew in which case he would likely be charged with\n>>>three<<< counts of rape and face a very lengthy prison ter"
+        },
+        {
+          "text": "two",
+          "start_position": 39735,
+          "end_position": 39738,
+          "parsed_value": 2.0,
+          "context": " at trial. A\nlawyer may well have traversed these >>>two<<< scenarios with Mr Rehu. A lawyer, however, would "
+        },
+        {
+          "text": "one",
+          "start_position": 40552,
+          "end_position": 40555,
+          "parsed_value": 1.0,
+          "context": "should have been made to facilitate\nhis access to >>>one<<<. His statement that he was scared was not an invi"
+        },
+        {
+          "text": "one",
+          "start_position": 41694,
+          "end_position": 41697,
+          "parsed_value": 1.0,
+          "context": "enzie for almost an hour, was a properly informed >>>one<<<. As Dr Lascelles succinctly summarised\nit, advisi"
+        },
+        {
+          "text": "one",
+          "start_position": 43258,
+          "end_position": 43261,
+          "parsed_value": 1.0,
+          "context": "to a lawyer was\nnot, in my view, a fully informed >>>one<<<.\n[82]\nThe short prayer made by the detective over"
+        },
+        {
+          "text": "one",
+          "start_position": 44238,
+          "end_position": 44241,
+          "parsed_value": 1.0,
+          "context": "as his decision to do\nso was not a fully informed >>>one<<<.\nWould the exclusion of Mr Rehu's statement be pr"
+        },
+        {
+          "text": "one",
+          "start_position": 46757,
+          "end_position": 46760,
+          "parsed_value": 1.0,
+          "context": "sion on Mr Rehu's right to a lawyer was a\nserious >>>one<<<.\n[87]\nIn terms of the nature of the impropriety, "
+        },
+        {
+          "text": "one",
+          "start_position": 47189,
+          "end_position": 47192,
+          "parsed_value": 1.0,
+          "context": "ilitate access to a lawyer when Mr\nRehu requested >>>one<<<, but rather took it upon himself to address Mr Re"
+        },
+        {
+          "text": "one",
+          "start_position": 47959,
+          "end_position": 47962,
+          "parsed_value": 1.0,
+          "context": "rther, it is relevant that the offence of rape is >>>one<<< of the most serious offences in our justice syste"
+        },
+        {
+          "text": "one",
+          "start_position": 48127,
+          "end_position": 48130,
+          "parsed_value": 1.0,
+          "context": "Mr Rehu was being investigated in\nrelation to not >>>one<<<, but three, rapes. This elevates the seriousness "
+        },
+        {
+          "text": "three",
+          "start_position": 48136,
+          "end_position": 48141,
+          "parsed_value": 3.0,
+          "context": "as being investigated in\nrelation to not one, but >>>three<<<, rapes. This elevates the seriousness significant"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

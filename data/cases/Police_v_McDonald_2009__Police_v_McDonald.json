@@ -1,0 +1,334 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Police v McDonald",
+    "year": 2009,
+    "citation": "HC Nelson CRI-2009-442-11, 30 October 2009",
+    "court": "NZHC",
+    "court_location": "Nelson",
+    "judge_name": "Dobson J",
+    "counsel_prosecution": "C P Stevenson; Pitt & Moore, Nelson",
+    "counsel_defence": "S E England; Hunter Ralfe, Nelson"
+  },
+  "charges_context": {
+    "nature_of_charges": "Driving with excess blood alcohol contrary to s 56 of the Land Transport Act 1998",
+    "offence_categories": [
+      "traffic"
+    ],
+    "prosecuting_authority": "Police"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "prosecution",
+    "lower_court_ruling_on_admissibility": "excluded",
+    "disposition_of_appeal": "allowed",
+    "note": "Police appeal by way of case stated from District Court decision dismissing charge. District Court had excluded blood-alcohol test evidence on basis police lacked implied licence to enter property. High Court reversed, finding implied licence existed."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Blood-alcohol test results and admission of driving",
+    "evidence_categories": [
+      "biological_forensic",
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "District Court found entry onto property was without implied licence, constituting unlawful entry. High Court reversed this finding.",
+        "quote": null
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "The case concerned common law implied licence to enter private property, not NZBORA rights. Section 30(4) of the Evidence Act 2006 was referenced in relation to the District Court's exclusion decision."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "na",
+    "quote": "I accordingly determine the question of law posed in the case stated in the affirmative, namely that the Judge's decision that the Police Constable did not have an implied licence to enter the respondent's property was erroneous in law.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "The High Court found no impropriety occurred, so s 30(3) balancing was not required. The judgment discusses privacy interests in the context of defining the scope of implied licence, but not as part of a s 30 analysis."
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The High Court found no impropriety occurred, so the s 30(2)(b) balancing exercise was not required."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "O'Connor v Police HC INV CRI-2008-425-000012 10 October 2008",
+        "case_name": "O'Connor v Police",
+        "neutral_citation": "HC INV CRI-2008-425-000012",
+        "court": "NZHC",
+        "year": 2008
+      },
+      {
+        "verbatim": "Howden v Ministry of Transport [1987] 2 NZLR 747 (CA)",
+        "case_name": "Howden v Ministry of Transport",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1987
+      },
+      {
+        "verbatim": "King v Police HC AK CRI-2004-404-211 30 September 2004",
+        "case_name": "King v Police",
+        "neutral_citation": "HC AK CRI-2004-404-211",
+        "court": "NZHC",
+        "year": 2004
+      },
+      {
+        "verbatim": "R v Bradley (1997) 15 CRNZ 363 (CA)",
+        "case_name": "R v Bradley",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 1997
+      },
+      {
+        "verbatim": "Robson v Hallett [1967] 2 QB 939",
+        "case_name": "Robson v Hallett",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1967
+      },
+      {
+        "verbatim": "Burt v Minister of Transport HC AK AP39/91 10 June 1991",
+        "case_name": "Burt v Minister of Transport",
+        "neutral_citation": "HC AK AP39/91",
+        "court": "NZHC",
+        "year": 1991
+      }
+    ],
+    "precedent_application": "The High Court disagreed with the approach taken in O'Connor v Police by Fogarty J, which had been applied by the District Court. The court distinguished O'Connor and King v Police, finding that those cases confused the limit on entry into premises with constraints on entry onto property. The court applied the reasoning in Bradley and Howden, but distinguished the 'random' checking disapproved in Howden from the present case where police had specific information linking the vehicle to the address.",
+    "specific_reasoning": "The court held that the scope of implied licence is not determined solely from the perspective of the occupier or the officer, but involves balancing privacy rights against the public interest in effective law enforcement. The court found that police must be able to enter private property to the extent necessary to communicate with occupiers in the course of lawful inquiry, typically to the threshold of premises. The court distinguished entry onto property from entry into premises. In this case, the constable had specific information linking the vehicle to the address and the driver was likely present, making this not a 'random' check but a lawful inquiry within the scope of implied licence."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Blood-alcohol test results and admission of driving",
+        "admissible": true,
+        "reason": "Police constable had implied licence to enter property to make inquiry. Entry was lawful and evidence properly obtained.",
+        "quote": "I can see nothing in those activities that goes beyond the conventional scope of the implied licence."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a detailed analysis of the common law doctrine of implied licence for police to enter private property. The court rejected the approach of determining scope from the perspective of a notional reasonable occupier, instead adopting an objective balancing approach. The court also clarified that s 119 of the Land Transport Act (fresh pursuit provision) does not codify or constrain the common law implied licence in circumstances where fresh pursuit does not apply. The court reinstated the conviction but did not reinstate the period of disqualification, noting the case was pursued more for precedent value than individual outcome.",
+    "reasoning_summary": "The High Court allowed the Police appeal, finding the District Court erred in holding the constable lacked implied licence to enter the property. The court held that police have an implied licence to enter private property to the extent necessary to communicate with occupiers in the course of lawful inquiry. The constable had specific information linking the vehicle to the address and the driver was likely present. Going to the door and making inquiry was within the scope of implied licence. This was not a 'random' check as in Howden. The court distinguished O'Connor and clarified that the scope of implied licence involves objective balancing of privacy and public interest, not solely the perspective of the occupier. The conviction was reinstated but without the disqualification period."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a case stated appeal concerning whether evidence was properly obtained, not a s 30 balancing exercise. The High Court found no impropriety occurred (police had implied licence), so s 30(2)(b) balancing and s 30(3) factors were not engaged. The District Court had applied s 30(4) to exclude evidence, but the High Court reversed that finding on the threshold question of whether the evidence was improperly obtained in the first place.",
+    "processed_date": "2026-07-30T11:39:34.517508",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.54,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Nelson CRI-2009-442-11, 30 October 2009'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T11:39:34.518677",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 6844,
+          "end_position": 6847,
+          "parsed_value": 2.0,
+          "context": "ort [1987] 2 NZLR 747 (CA),\ntreating it as having >>>two<<< conflicting rationes ([6]). Fogarty J preferred t"
+        },
+        {
+          "text": "three",
+          "start_position": 8459,
+          "end_position": 8464,
+          "parsed_value": 3.0,
+          "context": "on law concept of implied licence.\n[12]\nFor these >>>three<<< key reasons, the appellant argued that in circums"
+        },
+        {
+          "text": "three",
+          "start_position": 14320,
+          "end_position": 14325,
+          "parsed_value": 3.0,
+          "context": " the course\nof attempting to locate and apprehend >>>three<<< suspects also brought into question the applicati"
+        },
+        {
+          "text": "two",
+          "start_position": 14736,
+          "end_position": 14739,
+          "parsed_value": 2.0,
+          "context": "s so as to cover the front door of the house, and\n>>>two<<< other officers then approached open ranchslider d"
+        },
+        {
+          "text": "Two",
+          "start_position": 17518,
+          "end_position": 17521,
+          "parsed_value": 2.0,
+          "context": "itness\nwho identified the premises to the Police. >>>Two<<< officers knocked on the front door of the house b"
+        },
+        {
+          "text": "one",
+          "start_position": 17582,
+          "end_position": 17585,
+          "parsed_value": 1.0,
+          "context": "nocked on the front door of the house but when\nno >>>one<<< answered, one of the constables went through a si"
+        },
+        {
+          "text": "one",
+          "start_position": 17596,
+          "end_position": 17599,
+          "parsed_value": 1.0,
+          "context": "front door of the house but when\nno one answered, >>>one<<< of the constables went through a side gate to the"
+        },
+        {
+          "text": "one",
+          "start_position": 19210,
+          "end_position": 19213,
+          "parsed_value": 1.0,
+          "context": "m the point where it joins public property on the >>>one<<< hand, and\nthe structure (conventionally a dwellin"
+        },
+        {
+          "text": "six",
+          "start_position": 20752,
+          "end_position": 20755,
+          "parsed_value": 6.0,
+          "context": "ibed by Fogarty J in the following terms:\n“[2]\nAt >>>six<<< o'clock one morning in Queenstown a very intoxica"
+        },
+        {
+          "text": "one",
+          "start_position": 20764,
+          "end_position": 20767,
+          "parsed_value": 1.0,
+          "context": "rty J in the following terms:\n“[2]\nAt six o'clock >>>one<<< morning in Queenstown a very intoxicated man was "
+        },
+        {
+          "text": "five",
+          "start_position": 21230,
+          "end_position": 21234,
+          "parsed_value": 5.0,
+          "context": "d into a private dwelling. The police car arrived >>>five<<< minutes later.\nConstable Turner went onto the pro"
+        },
+        {
+          "text": "two",
+          "start_position": 22473,
+          "end_position": 22476,
+          "parsed_value": 2.0,
+          "context": "es, including Howden and King, led him to discern >>>two<<< possible\napproaches to the analysis of whether an"
+        },
+        {
+          "text": "one",
+          "start_position": 28502,
+          "end_position": 28505,
+          "parsed_value": 1.0,
+          "context": "t of the constable's enquiry an entirely relevant >>>one<<<, and not relegated to the “random” conduct\nso dis"
+        },
+        {
+          "text": "One",
+          "start_position": 29910,
+          "end_position": 29913,
+          "parsed_value": 1.0,
+          "context": " with respect, consistent with\nthat in King.\n[42]\n>>>One<<< consequence of testing the imputed granting of a "
+        },
+        {
+          "text": "one",
+          "start_position": 31476,
+          "end_position": 31479,
+          "parsed_value": 1.0,
+          "context": "espect, I cannot agree. Section 119 addresses the >>>one<<< specific circumstance of “fresh pursuit”.\nWhen th"
+        },
+        {
+          "text": "six",
+          "start_position": 33948,
+          "end_position": 33951,
+          "parsed_value": 6.0,
+          "context": "ruary 2009, she was disqualified\nfrom driving for >>>six<<< months from that date. A little more than two mon"
+        },
+        {
+          "text": "two",
+          "start_position": 33994,
+          "end_position": 33997,
+          "parsed_value": 2.0,
+          "context": "for six months from that date. A little more than >>>two<<< months of that disqualification would\nhave been s"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

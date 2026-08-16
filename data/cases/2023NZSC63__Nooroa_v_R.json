@@ -1,0 +1,241 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Nooroa v R",
+    "year": 2023,
+    "citation": "[2023] NZSC 63",
+    "court": "NZSC",
+    "court_location": null,
+    "judge_name": "O'Regan J, France J, Kos J",
+    "counsel_prosecution": "L J Sullivan; Crown Law Office, Wellington",
+    "counsel_defence": "S K Green"
+  },
+  "charges_context": {
+    "nature_of_charges": "One charge of indecent assault and one charge of sexual violation by unlawful sexual connection",
+    "offence_categories": [
+      "sexual"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "mixed",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for leave to appeal to Supreme Court from Court of Appeal decision. District Court excluded recording under s 28 (and would have excluded under s 30). Court of Appeal reversed and admitted. Supreme Court declined leave to appeal."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Covert audio recording of confrontation between applicant and complainant's relatives, containing statements against interest by applicant",
+    "evidence_categories": [
+      "statement_confession",
+      "digital_electronic"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Recording made by layperson not an agent of the state, so NZBORA protections do not apply",
+        "quote": "the protections of the New Zealand Bill of Rights Act 1990 and s 30(6) of the Evidence Act do not apply"
+      }
+    ],
+    "nzbora_engaged": false,
+    "judge_characterization": "NZBORA not engaged because recording made by layperson who was not an agent of the state"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "not_determined",
+    "basis": "na",
+    "quote": null,
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Supreme Court did not engage with s 30 analysis, only addressed whether leave to appeal should be granted"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Supreme Court did not reach s 30 balancing as it was deciding leave to appeal application, not the substantive admissibility issue"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Hamed v R [2011] NZSC 27, [2011] 3 NZLR 725",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 27",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Bailey v R [2017] NZSC 103",
+        "case_name": "Bailey v R",
+        "neutral_citation": "[2017] NZSC 103",
+        "court": "NZSC",
+        "year": 2017
+      },
+      {
+        "verbatim": "Clark v R [2021] NZSC 84",
+        "case_name": "Clark v R",
+        "neutral_citation": "[2021] NZSC 84",
+        "court": "NZSC",
+        "year": 2021
+      },
+      {
+        "verbatim": "K v R [2014] NZSC 10",
+        "case_name": "K v R",
+        "neutral_citation": "[2014] NZSC 10",
+        "court": "NZSC",
+        "year": 2014
+      },
+      {
+        "verbatim": "Morgan v R [2015] NZSC 179",
+        "case_name": "Morgan v R",
+        "neutral_citation": "[2015] NZSC 179",
+        "court": "NZSC",
+        "year": 2015
+      }
+    ],
+    "precedent_application": "Supreme Court applied established principles that leave to appeal pre-trial evidential rulings requires high threshold and that points may be taken after conviction if necessary. Court distinguished K v R, noting similar issues had arisen before (albeit K v R involved some state agency).",
+    "specific_reasoning": "The Court held that covert recording by layperson was not a novel point of law, citing K v R as involving similar issues. The Court applied the principle from Hamed, Bailey and Clark that pre-trial appeals should not be granted where the point can be addressed post-conviction with benefit of full trial record."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Covert recording of statements",
+        "admissible": true,
+        "reason": "Leave to appeal declined; Court of Appeal decision admitting evidence stands",
+        "quote": "The application for leave to appeal is dismissed."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This was a leave to appeal application to the Supreme Court, not a substantive hearing on admissibility. The Supreme Court did not conduct its own s 28 or s 30 analysis but rather assessed whether the threshold for granting leave to appeal a pre-trial evidential ruling was met. The case involved a covert recording made by a layperson (not state agent), which the applicant argued raised novel issues about how ss 28 and 30 apply in such circumstances.",
+    "reasoning_summary": "The Supreme Court declined leave to appeal on the basis that: (1) covert recording by laypersons is not a novel point of law (citing K v R); (2) the proposed appeal was essentially a challenge to the Court of Appeal's factual assessment; (3) the applicant could appeal after conviction if necessary, with benefit of full trial record; and (4) there was no risk of miscarriage of justice requiring pre-trial determination. The Court noted the high threshold for granting leave to appeal pre-trial evidential rulings."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "This is a leave to appeal decision, not a substantive s 30 analysis. The Supreme Court did not engage with s 30 factors itself. The District Court excluded under s 28 and indicated it would have excluded under s 30 if necessary. The Court of Appeal admitted the evidence, finding statements not unreliable under s 28 and stating this 'inevitably meant' they were not unfairly obtained. However, the Supreme Court judgment does not contain detailed s 30 analysis as it was focused on the leave threshold. All s 30(3) factors marked as not engaged because the Supreme Court did not discuss them in this leave decision.",
+    "processed_date": "2026-07-30T19:39:19.739277",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.51,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:39:19.740206",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 2253,
+          "end_position": 2256,
+          "parsed_value": 1.0,
+          "context": "ós JJ\n[1]\nThe applicant is due to stand trial for >>>one<<< charge of indecent assault and one charge of sexu"
+        },
+        {
+          "text": "one",
+          "start_position": 2288,
+          "end_position": 2291,
+          "parsed_value": 1.0,
+          "context": "tand trial for one charge of indecent assault and >>>one<<< charge of sexual violation\nby unlawful sexual con"
+        },
+        {
+          "text": "three",
+          "start_position": 3214,
+          "end_position": 3219,
+          "parsed_value": 3.0,
+          "context": "8 of the Evidence Act 2006. The exchange involved\n>>>three<<< people challenging the applicant (including two o"
+        },
+        {
+          "text": "two",
+          "start_position": 3264,
+          "end_position": 3267,
+          "parsed_value": 2.0,
+          "context": "three people challenging the applicant (including >>>two<<< older relatives) who expressed anger in extreme\nt"
+        },
+        {
+          "text": "five",
+          "start_position": 3946,
+          "end_position": 3950,
+          "parsed_value": 5.0,
+          "context": "'s statements were not unreliable, the Court made >>>five<<<\npoints. First, even though the exchange was emoti"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

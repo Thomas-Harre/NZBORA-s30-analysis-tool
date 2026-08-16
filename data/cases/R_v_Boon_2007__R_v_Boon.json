@@ -1,0 +1,435 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Boon",
+    "year": 2007,
+    "citation": "HC Auckland CRI-2006-004-21763, 13 August 2007",
+    "court": "NZHC",
+    "court_location": "Auckland",
+    "judge_name": "Asher J",
+    "counsel_prosecution": "AM Wharepouri; Meredith Connell, PO Box 2213 Auckland",
+    "counsel_defence": "WM Ryan; Haigh Lyon, PO Box 119 Auckland"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of Class A, B and C controlled drugs for supply; unlawful possession of firearms and explosives; receiving stolen property",
+    "offence_categories": [
+      "drugs",
+      "firearms",
+      "property"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial application by Crown under s 344A Crimes Act 1961 for ruling on admissibility"
+  },
+  "evidence_details": {
+    "type_of_evidence": "46 ecstasy pills found in roadside search; 20 plastic bags containing methamphetamine found in search at police station; 44.8 grams methamphetamine, 25 grams cannabis, shotgun, ammunition and stolen goods found in vehicle search at police station",
+    "evidence_categories": [
+      "drugs_physical",
+      "firearms",
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Right to be secure against unreasonable search or seizure - search of vehicle at police station without warrant",
+        "quote": "I therefore conclude that this search was unreasonable."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The search of the vehicle was a police breach of Mr Boon's right not to be subject to unreasonable search and seizure pursuant to s 21 of the New Zealand Bill of Rights Act 1990."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The search of the vehicle was a police breach of Mr Boon's right not to be subject to unreasonable search and seizure pursuant to s 21 of the New Zealand Bill of Rights Act 1990. The evidence was therefore 'improperly obtained' in terms of s 30(5)(a).",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "low",
+      "direction": "favours_admission",
+      "quote": "Here the privacy interest involved a car that did not belong to Mr Boon but which he had been driving. There is obviously an expectation of privacy in relation to a car being driven by a person, but it is not as high as that of a citizen's person, or a citizen's home: R v Williams at [13]. Further, in this case, it is not as high as it would be if the person in possession of the car actually owned the car. It is Mr Boon's privacy right and not the owner's that is in issue. Despite the fact that Mr Boon had earlier refused permission to search the car, I consider the privacy interest here to be at a relatively low level.",
+      "note": "Court found the right important but the intrusion on it was of low seriousness"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "negligent",
+      "direction": "favours_admission",
+      "quote": "I did not gain the impression from the police officers that there was anything cynical or deliberate about the failure to get a warrant. This was not put to them in cross-examination, and it should have been if such a submission was to be pursued. Mr Ryan has not made such a submission. I conclude that the police decision to continue the search they had already begun at the roadside was careless. It was not a deliberate decision to flout what the police knew to be good practice, but it was, nevertheless, a serious error.",
+      "note": "Characterized as careless/sloppy practice rather than deliberate or reckless"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "It is evidence of good quality and of significant probative value, and that is a matter in favour of admission.",
+      "note": "Court also noted centrality: 'The admissibility of the evidence of the methamphetamine in the motor vehicle and the ability to sentence Mr Boon in relation to that methamphetamine is dependent on the admissibility of the evidence of what was found.'"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Here the alleged offences are undoubtedly serious. The quantities of methamphetamine are substantial, and the presence of the ecstasy, the cannabis and the loaded shotgun will all be factors that will increase the sentence on any consideration of the totality of the offending. There are also the receiving charges. These are unlikely to fall into the serious category but add to the overall seriousness of the offending.",
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "It is clear that the power to search without a warrant can only be resorted where this is 'reasonably necessary': R v Laugalis (1993) 10 CRNZ 350 at 355-356. Where there is no risk and no urgency, resort to s 18(2) is unnecessary and can be unreasonable. For these reasons a search carried out in circumstances of no urgency where a warrant could have been obtained was held to be unlawful in R v Laugalis at 356.",
+      "note": "Court found warrant could have been obtained but was not; however treated this as part of inevitability of discovery analysis which favoured admission"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "I reach this conclusion while acknowledging that there are no alternative remedies to the exclusion of the evidence which can adequately provide redress to the defendant.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Not relevant to the vehicle search at police station"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The police witnesses conceded that the car, once it was at the police station, was in a secure environment and that there was no prospect of interference with it. It remained in police custody for a number of days. It was perfectly open then for the police to at their leisure have obtained a search warrant to continue the search of the vehicle.",
+      "note": "Lack of urgency was a key factor in finding the search unlawful"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Inevitability of discovery",
+        "direction": "favours_admission",
+        "quote": "Here I regard it as inevitable that the evidence in the car would eventually have been found by the police. There was a proper basis for obtaining a search warrant. It could be expected that if the police had not continued their search immediately that they would have sought and obtained such a warrant, and discovered the methamphetamine. ... I conclude that the inevitability of discovery is a mitigating factor in relation to the breach."
+      },
+      {
+        "description": "Continuation of lawful roadside search",
+        "direction": "favours_admission",
+        "quote": "I conclude that the breach of the Bill of Rights Act was not of the most serious order, because of the relatively low level of intrusion on Mr Boon's privacy, the particular circumstances of the search where drugs had already been found on Mr Boon's person, the fact that it was a continuation of a search that had already commenced at the roadside, and the inevitability of discovery."
+      },
+      {
+        "description": "Uncertainty in law regarding police search powers",
+        "direction": "favours_admission",
+        "quote": "The recent New Zealand Law Commission report Search and Surveillance Powers (NZLC R97 2007) pointed out at 270-272 the uncertainty of police search and seizure powers in this area. It is recommended at 274-275 that a police officer should be able to search a vehicle without warrant if he or she has reasonable grounds to believe that the vehicle contains evidential material relating to an offence punishable by 14 years' imprisonment or more. It is also recommended at 278 that a police officer should be able to search a vehicle without warrant incidental to arrest. These recommendations are an indication of at least an ambivalence in responsible community attitudes to the seriousness of a search of a vehicle without warrant following arrest."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Not of the most serious order",
+      "quote": "I conclude that the breach of the Bill of Rights Act was not of the most serious order, because of the relatively low level of intrusion on Mr Boon's privacy, the particular circumstances of the search where drugs had already been found on Mr Boon's person, the fact that it was a continuation of a search that had already commenced at the roadside, and the inevitability of discovery."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The exclusion of the evidence would not be proportionate to the impropriety, giving appropriate weight to that impropriety and taking proper account of the need for an effective and credible system of justice."
+    },
+    "note": "Court conducted balancing under both Shaheed and s 30, reaching same conclusion under both approaches"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Leigh v Cole (1853) 6 Cox CC 329",
+        "case_name": "Leigh v Cole",
+        "neutral_citation": null,
+        "court": "other_jurisdiction",
+        "year": 1853
+      },
+      {
+        "verbatim": "R v Noble [2006] 3 NZLR 551",
+        "case_name": "R v Noble",
+        "neutral_citation": "[2006] 3 NZLR 551",
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "Craig v Attorney General (1986) 2 CRNZ 551",
+        "case_name": "Craig v Attorney General",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1986
+      },
+      {
+        "verbatim": "Everitt v Attorney-General [2002] 1 NZLR 82 (CA)",
+        "case_name": "Everitt v Attorney-General",
+        "neutral_citation": "[2002] 1 NZLR 82",
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "Rudling v Police Supreme Court AK M 1498/78 18 December 1978",
+        "case_name": "Rudling v Police",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1978
+      },
+      {
+        "verbatim": "R v Torvald HC AK CRI 2005-092-014606 25 August 2006",
+        "case_name": "R v Torvald",
+        "neutral_citation": "HC AK CRI 2005-092-014606",
+        "court": "NZHC",
+        "year": 2006
+      },
+      {
+        "verbatim": "R v Hollingsworth HC AK 2006-005-000310 16 February 2007",
+        "case_name": "R v Hollingsworth",
+        "neutral_citation": "HC AK 2006-005-000310",
+        "court": "NZHC",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Maihi CA181/02 22 August 2002",
+        "case_name": "R v Maihi",
+        "neutral_citation": "CA181/02",
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v Laugalis (1993) 10 CRNZ 350",
+        "case_name": "R v Laugalis",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 1993
+      },
+      {
+        "verbatim": "R v Williams CA 372/05 7 March 2007",
+        "case_name": "R v Williams",
+        "neutral_citation": "CA 372/05",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "R v Shaheed [2002] 2 NZLR 377",
+        "case_name": "R v Shaheed",
+        "neutral_citation": "[2002] 2 NZLR 377",
+        "court": "NZCA",
+        "year": 2002
+      },
+      {
+        "verbatim": "R v McMahon CA291/06 16 March 2007",
+        "case_name": "R v McMahon",
+        "neutral_citation": "CA291/06",
+        "court": "NZCA",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "Court applied R v Noble to define scope of common law search powers on arrest. Applied R v Laugalis principle that warrantless search power can only be used where reasonably necessary. Applied R v Shaheed balancing test and considered application of new s 30 Evidence Act 2006. Followed R v Williams framework for balancing exercise.",
+    "specific_reasoning": "Court found roadside search lawful under common law incidental to arrest based on safety concerns (applying Noble, Craig, Everitt). Found vehicle search at police station unlawful under Laugalis because warrant could have been obtained. Applied Shaheed balancing and s 30 balancing, reaching same conclusion that exclusion not proportionate given low privacy intrusion, seriousness of offending, inevitability of discovery, and continuation of lawful roadside search."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "46 ecstasy pills found in roadside search of person",
+        "admissible": true,
+        "reason": "Lawful search incidental to arrest based on safety concerns",
+        "quote": "I conclude that it was objectively reasonable for the police to conclude that a search was necessary to ensure the safety of the police officers present and Mr Boon. The evidence obtained from that first search is therefore admissible."
+      },
+      {
+        "evidence_category": "20 plastic bags containing methamphetamine found in search at police station",
+        "admissible": true,
+        "reason": "Lawful search under s 57A Police Act 1958 and s 18(3) Misuse of Drugs Act 1975",
+        "quote": "I find that this further search of his person was lawful, and the evidence obtained admissible."
+      },
+      {
+        "evidence_category": "Methamphetamine, cannabis, shotgun, ammunition and stolen goods found in vehicle search at police station",
+        "admissible": true,
+        "reason": "Although search unlawful and unreasonable, exclusion not proportionate to impropriety under s 30 balancing",
+        "quote": "The exclusion of the evidence would not be proportionate to the impropriety, giving appropriate weight to that impropriety and taking proper account of the need for an effective and credible system of justice."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved application of both common law Shaheed balancing and new s 30 Evidence Act 2006 which had just come into force. Judge conducted parallel analysis under both frameworks and reached same conclusion. Detailed discussion of inevitability of discovery as mitigating factor and its status under s 30. Discussion of deletion of 'centrality' language from s 30(3)(c) at select committee stage.",
+    "reasoning_summary": "Court found roadside search of person lawful based on safety concerns given gang membership, bail breach, and erratic behaviour. Found vehicle search at police station unlawful because warrant could have been obtained. However, admitted evidence from vehicle search because: (1) low privacy intrusion (not his car); (2) serious drug offending; (3) high quality evidence; (4) continuation of lawful roadside search; (5) inevitability of discovery via warrant; (6) careless rather than deliberate breach. Court emphasized this was not deliberate police misconduct but sloppy practice in context of uncertain law."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very thorough judgment with detailed analysis under both Shaheed and s 30. Judge clearly engaged with statutory factors and provided extensive reasoning. Only minor uncertainty relates to whether some factors like inevitability of discovery should be coded under s30(3)(e) or as 'other factors' - coded as other factor given it's not expressly listed in s 30(3).",
+    "processed_date": "2026-07-30T10:25:50.469745",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.96,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'HC Auckland CRI-2006-004-21763, 13 August 2007'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T10:25:50.470722",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1377,
+          "end_position": 1380,
+          "parsed_value": 2.0,
+          "context": "d (d) repeated searches of vehicle over period of >>>two<<< or three days in absence of\nsearch warrant unlawf"
+        },
+        {
+          "text": "three",
+          "start_position": 1384,
+          "end_position": 1389,
+          "parsed_value": 3.0,
+          "context": "epeated searches of vehicle over period of two or >>>three<<< days in absence of\nsearch warrant unlawful and un"
+        },
+        {
+          "text": "four",
+          "start_position": 4103,
+          "end_position": 4107,
+          "parsed_value": 4.0,
+          "context": "earing I heard evidence from both Mr Boon and the >>>four<<< police officers\ninvolved in the search. I now pro"
+        },
+        {
+          "text": "two",
+          "start_position": 4384,
+          "end_position": 4387,
+          "parsed_value": 2.0,
+          "context": "ries\nfrom that of Mr Boon.\n[4]\nOn 19 October 2006 >>>two<<< police officers, Constable Woods and Constable Ph"
+        },
+        {
+          "text": "two",
+          "start_position": 7188,
+          "end_position": 7191,
+          "parsed_value": 2.0,
+          "context": "e scene Detective Bissett and Constable\nJamieson, >>>two<<< other police officers who were in a nearby patrol"
+        },
+        {
+          "text": "four",
+          "start_position": 9076,
+          "end_position": 9080,
+          "parsed_value": 4.0,
+          "context": "atey Magnum shotgun with 21 rounds of ammunition, >>>four<<<\nstolen laptop computers and one stolen data proje"
+        },
+        {
+          "text": "one",
+          "start_position": 9109,
+          "end_position": 9112,
+          "parsed_value": 1.0,
+          "context": "s of ammunition, four\nstolen laptop computers and >>>one<<< stolen data projector.\nThe issues\n[11]\nThe ground"
+        },
+        {
+          "text": "two",
+          "start_position": 9774,
+          "end_position": 9777,
+          "parsed_value": 2.0,
+          "context": "repeated searches of the vehicle over a period of >>>two<<< or three days in the absence of a\nsearch warrant "
+        },
+        {
+          "text": "three",
+          "start_position": 9781,
+          "end_position": 9786,
+          "parsed_value": 3.0,
+          "context": "d searches of the vehicle over a period of two or >>>three<<< days in the absence of a\nsearch warrant were unla"
+        },
+        {
+          "text": "one",
+          "start_position": 12482,
+          "end_position": 12485,
+          "parsed_value": 1.0,
+          "context": " ago in Leigh v Cole (1853) 6 Cox CC 329:\n“On the >>>one<<< hand, it is clear that the police ought to be ful"
+        },
+        {
+          "text": "one",
+          "start_position": 12727,
+          "end_position": 12730,
+          "parsed_value": 1.0,
+          "context": " the other hand, it is equally incumbent on every >>>one<<< engaged in the\nadministration of justice, to take"
+        },
+        {
+          "text": "two",
+          "start_position": 15450,
+          "end_position": 15453,
+          "parsed_value": 2.0,
+          "context": "d had been\narrested by the same officer less than >>>two<<< months earlier, and had on that occasion been fou"
+        },
+        {
+          "text": "two",
+          "start_position": 18300,
+          "end_position": 18303,
+          "parsed_value": 2.0,
+          "context": "he fact that the\nConstables sought the back up of >>>two<<< other police officers after they had done a compu"
+        },
+        {
+          "text": "two",
+          "start_position": 18427,
+          "end_position": 18430,
+          "parsed_value": 2.0,
+          "context": "tective Bissett, who was the more senior of those >>>two<<< police officers, confirmed that this was\nbecause "
+        },
+        {
+          "text": "two",
+          "start_position": 18569,
+          "end_position": 18572,
+          "parsed_value": 2.0,
+          "context": "ept Mr Ryan's submission that the reason that the\n>>>two<<< Constables were called up was because Constable W"
+        },
+        {
+          "text": "two",
+          "start_position": 26234,
+          "end_position": 26237,
+          "parsed_value": 2.0,
+          "context": "rch which revealed these items\ntook approximately >>>two<<<-and-a-half hours.\n[41]\nThe police witnesses conce"
+        },
+        {
+          "text": "two",
+          "start_position": 28917,
+          "end_position": 28920,
+          "parsed_value": 2.0,
+          "context": "the reasons I have set out, the\nevidence from the >>>two<<< searches of Mr Boon's person was properly obtaine"
+        },
+        {
+          "text": "three",
+          "start_position": 31537,
+          "end_position": 31542,
+          "parsed_value": 3.0,
+          "context": "ing R v Williams I will consider this issue under >>>three<<< headings as was done in R v McMahon\nCA291/06 16 M"
+        },
+        {
+          "text": "four",
+          "start_position": 36633,
+          "end_position": 36637,
+          "parsed_value": 4.0,
+          "context": "us where the starting point for sentence would be >>>four<<< years'\nimprisonment or more, or where the offence"
+        },
+        {
+          "text": "one",
+          "start_position": 41417,
+          "end_position": 41420,
+          "parsed_value": 1.0,
+          "context": "urgency can, if they\ndo not arise, just be put to >>>one<<< side. Others such as the importance of any right "
+        },
+        {
+          "text": "one",
+          "start_position": 45066,
+          "end_position": 45069,
+          "parsed_value": 1.0,
+          "context": "trality of the evidence should be put entirely\nto >>>one<<< side. This appears to be the conclusion of the Co"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

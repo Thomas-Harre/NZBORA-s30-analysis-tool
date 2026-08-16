@@ -1,0 +1,354 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "R v Cao",
+    "year": 2024,
+    "citation": "[2024] NZHC 1620",
+    "court": "NZHC",
+    "court_location": "Christchurch",
+    "judge_name": "Dunningham J",
+    "counsel_prosecution": "B Hawes and J E Lancaster for Crown; Crown Solicitor, Christchurch",
+    "counsel_defence": "C D Eason and J D N MacLeod for Defendant"
+  },
+  "charges_context": {
+    "nature_of_charges": "Murder",
+    "offence_categories": [
+      "violence"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "Pre-trial admissibility ruling on video interview evidence"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Video interview conducted by police on 22 July 2023",
+    "evidence_categories": [
+      "statement_confession"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "non-NZBORA",
+        "description": "Alleged breach of Practice Note on Police Questioning regarding understanding of rights and use of police officer as interpreter",
+        "quote": null
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The defendant was given his Bill of Rights in Mandarin on multiple occasions before and during the interview"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "no",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "I am not satisfied that the interview was unfairly obtained by failing to explain Mr Cao's rights to him adequately... In all the circumstances, I am satisfied there was no unfairness arising from a police officer being used to undertake the role of interpreter in the interview process.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": false,
+      "right_important": null,
+      "intrusion_seriousness": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30(3) balancing"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30(3) balancing"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30(3) balancing"
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30(3) balancing"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30(3) balancing"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30(3) balancing"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": "Court found no impropriety, so did not engage in s 30(3) balancing"
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Even if there had been [unfairness], I record that issues of urgency would have justified this being done in the circumstances of this case, permitting the evidence to be admitted under s 30(2)(b).",
+      "note": "Court addressed urgency as an alternative basis for admission even though it found no impropriety. The urgency related to the missing person investigation and the need to locate Ms Bao alive if possible."
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "not_reached",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "Court found no impropriety so did not reach the s 30(2)(b) balancing exercise, though it noted urgency would have permitted admission even if there had been unfairness"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Grainger v R [2017] NZCA 621",
+        "case_name": "Grainger v R",
+        "neutral_citation": "[2017] NZCA 621",
+        "court": "NZCA",
+        "year": 2017
+      },
+      {
+        "verbatim": "Practice Note — Police Questioning (s 30(6) of the Evidence Act 2006) [2007] 3 NZLR 297",
+        "case_name": "Practice Note — Police Questioning",
+        "neutral_citation": "[2007] 3 NZLR 297",
+        "court": "other",
+        "year": 2007
+      }
+    ],
+    "precedent_application": "The court applied Grainger v R for the proposition that a breach of the Practice Note does not automatically mean evidence was obtained unfairly, and conversely, compliance with the Practice Note does not preclude a finding of unfairness if circumstances indicate impropriety.",
+    "specific_reasoning": "The court emphasized that the Practice Note sets out guidelines but breach does not automatically result in exclusion. The court focused on whether the rights were accurately translated into Mandarin, whether the defendant understood them, and whether the use of a police officer as interpreter created unfairness. The court found that accurate translation, repeated provision of rights, and the defendant's demonstrated willingness to cooperate meant the evidence was not unfairly obtained."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Video interview of 22 July 2023 (excluding pages 299-339)",
+        "admissible": true,
+        "reason": "Evidence not improperly obtained - rights adequately explained in Mandarin, defendant understood rights and voluntarily participated, use of police officer as interpreter did not create unfairness",
+        "quote": "For the above reasons, the evidence obtained at the interview was not improperly obtained and the defendant's 22 July 2023 video interview (less the identified passage from page 299 to page 339) is ruled admissible."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved a Mandarin-speaking defendant with limited English who required translation throughout the interview. The court had to assess whether rights were adequately communicated through translation and whether using a police officer as interpreter created unfairness. The court also had to interpret the defendant's responses to being given his rights, which did not precisely restate the rights but were voluntary comments. The case was initially a missing person investigation with urgency to locate the victim alive.",
+    "reasoning_summary": "The court rejected the challenge to admissibility on two grounds. First, regarding understanding of rights, the court found that the rights were accurately translated into Mandarin on three occasions, the defendant had no impediment to understanding, and his subsequent repeated expressions of willingness to cooperate demonstrated understanding despite his initial responses not precisely restating the rights. Second, regarding use of a police officer as interpreter, the court found this did not create unfairness where the interview was recorded on DVD allowing independent scrutiny, the translator kept to his role, and no material translation errors were identified. The court noted that even if there had been unfairness, urgency in the missing person investigation would have justified admission under s 30(2)(b)."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.92,
+    "uncertain_fields": [
+      "s30_3_factors.h_urgency.engaged"
+    ],
+    "reviewer_notes": "The court's discussion of urgency at paragraph [50] is somewhat unusual - it addresses urgency as an alternative basis for admission even though it found no impropriety. I have coded this as 'engaged: true' for the urgency factor because the court expressly addressed it, though technically the court did not reach the s 30(3) balancing exercise. The Crown also conceded that part of the interview (pages 299-339) should be excluded for breach of the Practice Note regarding cross-examination, but this portion is not the subject of the court's s 30 analysis.",
+    "processed_date": "2026-07-30T19:58:26.684639",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.92,
+    "completeness_score": 0.64,
+    "confidence_score": 0.92
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:58:26.685475",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "three",
+          "start_position": 994,
+          "end_position": 999,
+          "parsed_value": 3.0,
+          "context": "eo interview conducted by police on 22 July 2023, >>>three<<< days after the alleged\nvictim, Yanfei Bao, a real"
+        },
+        {
+          "text": "three",
+          "start_position": 1175,
+          "end_position": 1180,
+          "parsed_value": 3.0,
+          "context": "hurch.\n[2]\nInitially the challenge was brought on >>>three<<< grounds. However, the allegation that the last se"
+        },
+        {
+          "text": "one",
+          "start_position": 3182,
+          "end_position": 3185,
+          "parsed_value": 1.0,
+          "context": "hurch International Airport, where he purchased\na >>>one<<<-way ticket for the next available flight to Shang"
+        },
+        {
+          "text": "two",
+          "start_position": 3629,
+          "end_position": 3632,
+          "parsed_value": 2.0,
+          "context": "rt. She immediately travelled to the airport with >>>two<<< other detectives, one\nof whom was Detective Const"
+        },
+        {
+          "text": "one",
+          "start_position": 3651,
+          "end_position": 3654,
+          "parsed_value": 1.0,
+          "context": "avelled to the airport with two other detectives, >>>one<<<\nof whom was Detective Constable Wei (David) Zhu. "
+        },
+        {
+          "text": "three",
+          "start_position": 3756,
+          "end_position": 3761,
+          "parsed_value": 3.0,
+          "context": "tective Constable Zhu was a Mandarin speaker.\nThe >>>three<<< of them were directed to enter the International "
+        },
+        {
+          "text": "three",
+          "start_position": 7013,
+          "end_position": 7018,
+          "parsed_value": 3.0,
+          "context": " in Mandarin to TC)\nTC (Speaks in Mandarin)\nWZ Ah >>>three<<< of us, I'm translator, it's all good.\n[CJ] Okay. "
+        },
+        {
+          "text": "one",
+          "start_position": 12810,
+          "end_position": 12813,
+          "parsed_value": 1.0,
+          "context": "tated.\n[19]\nA breach of the Practice Note is only >>>one<<< means by which a defendant may establish that evi"
+        },
+        {
+          "text": "two",
+          "start_position": 13695,
+          "end_position": 13698,
+          "parsed_value": 2.0,
+          "context": "evidence was unfairly obtained under s 30(5)(c) a >>>two<<<-stage analysis is\nrequired:\n“(a)\nthe Court must f"
+        },
+        {
+          "text": "two",
+          "start_position": 14356,
+          "end_position": 14359,
+          "parsed_value": 2.0,
+          "context": " light of that legal framework, I turn now to the >>>two<<< grounds of challenge to the admissibility of the\n"
+        },
+        {
+          "text": "one",
+          "start_position": 15080,
+          "end_position": 15083,
+          "parsed_value": 1.0,
+          "context": " have been done as soon as he indicated he wanted >>>one<<<.\n[24]\nMr MacLeod says that given Mr Cao's likely "
+        },
+        {
+          "text": "three",
+          "start_position": 17091,
+          "end_position": 17096,
+          "parsed_value": 3.0,
+          "context": "ays (through Detective Constable Zhu), first, “ah\n>>>three<<< of us, I'm translator, it's all good” (noting tha"
+        },
+        {
+          "text": "one",
+          "start_position": 19054,
+          "end_position": 19057,
+          "parsed_value": 1.0,
+          "context": "view is\nwatched alongside reading the transcript, >>>one<<< gets a more comprehensive picture of what the def"
+        },
+        {
+          "text": "three",
+          "start_position": 19790,
+          "end_position": 19795,
+          "parsed_value": 3.0,
+          "context": "without delay and in private, and he\nresponds “ah >>>three<<< of us, I'm translator, its all good”, he can be s"
+        },
+        {
+          "text": "two",
+          "start_position": 19879,
+          "end_position": 19882,
+          "parsed_value": 2.0,
+          "context": "od”, he can be seen indicating to himself and the >>>two<<<\n\nR v Cao, [2024] NZHC 1620 (2024)\n2024 WL 3272691"
+        },
+        {
+          "text": "three",
+          "start_position": 20121,
+          "end_position": 20126,
+          "parsed_value": 3.0,
+          "context": "to a lawyer, he is happy to proceed with just the >>>three<<< of them. When she repeats the right,\nhis response"
+        },
+        {
+          "text": "three",
+          "start_position": 20566,
+          "end_position": 20571,
+          "parsed_value": 3.0,
+          "context": " when he is speaking, he is pointing\nagain to the >>>three<<< of them and signals to Detective Sergeant Johnson"
+        },
+        {
+          "text": "three",
+          "start_position": 20828,
+          "end_position": 20833,
+          "parsed_value": 3.0,
+          "context": "t requesting that the interview continue with the >>>three<<< of them in the room.\n[33]\nThe Crown also points t"
+        },
+        {
+          "text": "three",
+          "start_position": 22899,
+          "end_position": 22904,
+          "parsed_value": 3.0,
+          "context": "d\nlanguage. Furthermore, here, they were given on >>>three<<< separate occasions in close succession, including"
+        },
+        {
+          "text": "three",
+          "start_position": 24768,
+          "end_position": 24773,
+          "parsed_value": 3.0,
+          "context": "eed with the interview. His first\nresponse is “ah >>>three<<< of us, I'm translator, it's all good”, followed b"
+        },
+        {
+          "text": "two",
+          "start_position": 29488,
+          "end_position": 29491,
+          "parsed_value": 2.0,
+          "context": "icularly for the interviewee. The fact there were >>>two<<< police officers in the interview may have\ninfluen"
+        },
+        {
+          "text": "two",
+          "start_position": 31165,
+          "end_position": 31168,
+          "parsed_value": 2.0,
+          "context": "ng the risk of Mr Cao\nfeeling pressured by having >>>two<<< police officers interviewing him. When early in t"
+        },
+        {
+          "text": "two",
+          "start_position": 31623,
+          "end_position": 31626,
+          "parsed_value": 2.0,
+          "context": "nterview, there was no perception of there being “>>>two<<< on one”.\n\nR v Cao, [2024] NZHC 1620 (2024)\n2024 W"
+        },
+        {
+          "text": "one",
+          "start_position": 31630,
+          "end_position": 31633,
+          "parsed_value": 1.0,
+          "context": "w, there was no perception of there being “two on >>>one<<<”.\n\nR v Cao, [2024] NZHC 1620 (2024)\n2024 WL 32726"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

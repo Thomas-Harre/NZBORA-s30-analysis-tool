@@ -1,0 +1,279 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "De Souza v R",
+    "year": 2023,
+    "citation": "[2023] NZCA 371",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Brown J (delivering judgment of the Court, with Thomas J and Moore J)",
+    "counsel_prosecution": "E J Hoskin; Crown Law Office | Te Tari Ture o te Karauna, Wellington",
+    "counsel_defence": "A G Speed (on appeal); Mr Schellenberg (in District Court)"
+  },
+  "charges_context": {
+    "nature_of_charges": "Aiding, abetting and inciting persons to breach the conditions of their visas under the Immigration Act 2009",
+    "offence_categories": [
+      "regulatory"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Application for leave to appeal declined. The Court of Appeal had previously ruled on the substantive admissibility issue in 2021; this was an application for leave to appeal from a District Court decision declining to revisit that ruling."
+  },
+  "evidence_details": {
+    "type_of_evidence": "Cellphone data obtained by New Zealand Customs Service during airport search",
+    "evidence_categories": [
+      "digital_electronic",
+      "documentary"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - retention of cellphones found to be unreasonable seizure",
+        "quote": "While upholding the lawfulness of the initial search while Ms De Souza was in the Customs controlled area, this Court ruled that the retention of the cellphones was an unreasonable seizure and detention of those goods"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The Court of Appeal in 2021 found the initial search lawful but the retention of cellphones was an unreasonable seizure. The present judgment references submissions about 'the right to be free from unlawful search and seizure and the property protections in relation to cellphones and privacy are matters of significance.'"
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "this Court ruled that the retention of the cellphones was an unreasonable seizure and detention of those goods, rather than a continuation of the examination under s 151 of the Customs and Excise Act 1996. However it concluded that the Judge was correct to rule the evidence admissible under s 30 of the Evidence Act 2006.",
+    "extraction_confidence": 0.95
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "It has been submitted on a number of occasions by Mr Schellenberg that the right to be free from unlawful search and seizure and the property protections in relation to cellphones and privacy are matters of significance. That is accepted.",
+      "note": "This was the District Court Judge's acknowledgment in the 2023 ruling, referencing the earlier s 30 analysis"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "not_characterised",
+      "direction": "favours_admission",
+      "quote": "The Judge noted that there was no evidence to suggest an ulterior purpose and that the proposition that the search was some form of ruse to avoid the necessity to apply for a search warrant had been rejected by this Court. The Judge recorded that nothing had been produced by Ms De Souza to suggest recklessness or bad faith on the part of the Customs officer and there was no evidence of an abuse of process or an absence of good faith on the part of the prosecuting authority or the Crown.",
+      "note": "The court found no deliberate, reckless or bad faith conduct"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "there was no evidence of an abuse of process or an absence of good faith on the part of the prosecuting authority or the Crown... there was no discernible need for the prosecuting authority to circumvent a search warrant application process because there was never a requirement at the [border], to obtain such a warrant.",
+      "note": "The court found no evidence that a search warrant process was circumvented; the border search power was lawfully available"
+    },
+    "f_alternative_remedies": {
+      "engaged": false,
+      "direction": null,
+      "remedy_identified": null,
+      "quote": null,
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": false,
+      "characterisation": null,
+      "quote": null
+    },
+    "effective_credible_justice": {
+      "engaged": false,
+      "direction": null,
+      "quote": null
+    },
+    "note": "The 2021 Court of Appeal decision concluded that the District Court Judge was correct to rule the evidence admissible under s 30. The present 2023 judgment does not re-engage with the s 30(2)(b) balancing exercise, as it concerned whether there was a material change of circumstances warranting reconsideration of the earlier ruling."
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "M (CA245/2015) v R [2015] NZCA 413",
+        "case_name": "M v R",
+        "neutral_citation": "[2015] NZCA 413",
+        "court": "NZCA",
+        "year": 2015
+      },
+      {
+        "verbatim": "Thacker v R [2019] NZCA 182",
+        "case_name": "Thacker v R",
+        "neutral_citation": "[2019] NZCA 182",
+        "court": "NZCA",
+        "year": 2019
+      },
+      {
+        "verbatim": "Sisson v R [2022] NZCA 46",
+        "case_name": "Sisson v R",
+        "neutral_citation": "[2022] NZCA 46",
+        "court": "NZCA",
+        "year": 2022
+      },
+      {
+        "verbatim": "Lanivia v R [2019] NZCA 63",
+        "case_name": "Lanivia v R",
+        "neutral_citation": "[2019] NZCA 63",
+        "court": "NZCA",
+        "year": 2019
+      },
+      {
+        "verbatim": "Lanivia v R [2018] NZCA 424",
+        "case_name": "Lanivia v R",
+        "neutral_citation": "[2018] NZCA 424",
+        "court": "NZCA",
+        "year": 2018
+      },
+      {
+        "verbatim": "Smith v R HC Hamilton CRI-2019-419-3, 18 February 2019",
+        "case_name": "Smith v R",
+        "neutral_citation": null,
+        "court": "NZHC",
+        "year": 2019
+      },
+      {
+        "verbatim": "R v White [2019] NZCA 164",
+        "case_name": "R v White",
+        "neutral_citation": "[2019] NZCA 164",
+        "court": "NZCA",
+        "year": 2019
+      },
+      {
+        "verbatim": "H v R [2017] NZCA 494",
+        "case_name": "H v R",
+        "neutral_citation": "[2017] NZCA 494",
+        "court": "NZCA",
+        "year": 2017
+      }
+    ],
+    "precedent_application": "The Court applied the principle from M v R and Thacker v R that a District Court judge does not have power to depart from a pre-trial ruling in the absence of a relevant change of circumstances. The Court distinguished Sisson v R (where there was a non-decision/deferral) and followed Lanivia v R (where the court had jurisdiction to hear an appeal from a ruling on whether there was a material change in circumstances).",
+    "specific_reasoning": "The Court accepted it had jurisdiction to grant leave to appeal, following Lanivia v R, because the Judge had 'in substance' ruled on the challenge to admissibility by determining there was no material change in circumstances. However, the Court agreed with the Judge that there was no material change, as the border alert was known from the outset and had been the subject of argument in the earlier Court of Appeal decision."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Cellphone data from Customs search",
+        "admissible": true,
+        "reason": "No material change in circumstances to warrant reconsideration of earlier s 30 ruling that exclusion would not be proportionate to the impropriety",
+        "quote": "this Court ruled that the retention of the cellphones was an unreasonable seizure and detention of those goods, rather than a continuation of the examination under s 151 of the Customs and Excise Act 1996. However it concluded that the Judge was correct to rule the evidence admissible under s 30 of the Evidence Act 2006."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "This case involved multiple layers of appellate review. The substantive s 30 analysis was conducted in 2021 by the Court of Appeal (De Souza v R [2021] NZCA 682). The present 2023 decision concerned an application for leave to appeal from a District Court decision declining to revisit the earlier ruling. The applicant sought to relitigate the admissibility issue based on disclosure of border alert information obtained after the original ruling, but the Court found this did not constitute a material change in circumstances as the existence of the alert was known from the outset.",
+    "reasoning_summary": "The Court of Appeal declined leave to appeal, holding that Judge Sharp was correct to find no material change in circumstances warranting reconsideration of the earlier admissibility ruling. The border alert was known from the outset and had been the subject of argument in the 2021 appeal. The Court rejected the suggestion that the search was a ruse to avoid obtaining a search warrant, noting there was no requirement to obtain a warrant for border searches. The evidence remained admissible under s 30 despite the finding that retention of the cellphones was an unreasonable seizure."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.85,
+    "uncertain_fields": [
+      "s30_3_factors.e_other_investigatory_techniques.direction",
+      "s30_2b_balance"
+    ],
+    "reviewer_notes": "This is a procedurally complex case. The substantive s 30 analysis occurred in the 2021 Court of Appeal decision (De Souza v R [2021] NZCA 682), which is referenced but not reproduced in full in this judgment. The present 2023 judgment primarily addresses whether there was jurisdiction to appeal and whether there was a material change in circumstances. The s 30 factors extracted are drawn from the District Court Judge's 2023 reasoning (which itself referenced the earlier s 30 analysis) and the Court of Appeal's summary of its 2021 decision. The extraction reflects what is stated in this particular judgment, but a complete picture of the s 30 analysis would require review of the 2021 decision and the original 2021 District Court ruling.",
+    "processed_date": "2026-07-30T19:25:56.197112",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.85,
+    "completeness_score": 0.72,
+    "confidence_score": 0.85
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T19:25:56.197714",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "one",
+          "start_position": 3487,
+          "end_position": 3490,
+          "parsed_value": 1.0,
+          "context": " you're objective and you're not just looking for >>>one<<< thing, you\nkeep an open mind’.\nA search of Ms De "
+        },
+        {
+          "text": "two",
+          "start_position": 3562,
+          "end_position": 3565,
+          "parsed_value": 2.0,
+          "context": "en mind’.\nA search of Ms De Souza's bags revealed >>>two<<< cellphones.\n[8]\nAt 1.30 am Officer Smith began ex"
+        },
+        {
+          "text": "two",
+          "start_position": 3627,
+          "end_position": 3630,
+          "parsed_value": 2.0,
+          "context": "\n[8]\nAt 1.30 am Officer Smith began examining the >>>two<<< phones. In the course of doing so,\nhe found that "
+        },
+        {
+          "text": "one",
+          "start_position": 3680,
+          "end_position": 3683,
+          "parsed_value": 1.0,
+          "context": " phones. In the course of doing so,\nhe found that >>>one<<< phone was protected by a passcode while the other"
+        },
+        {
+          "text": "three",
+          "start_position": 8899,
+          "end_position": 8904,
+          "parsed_value": 3.0,
+          "context": "4.00 pm on 21 February 2023 Mr Schellenberg filed >>>three<<< documents:\n“(a)\nan application under s 30 of the "
+        },
+        {
+          "text": "five",
+          "start_position": 9449,
+          "end_position": 9453,
+          "parsed_value": 5.0,
+          "context": "ourt the Crown filed further written\nsubmissions (>>>five<<< pages in length) on 23 February 2023. Mr Schellen"
+        },
+        {
+          "text": "one",
+          "start_position": 18202,
+          "end_position": 18205,
+          "parsed_value": 1.0,
+          "context": "is Court expressed the view that, prior\nto trial, >>>one<<< District Court judge does not have power to forma"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

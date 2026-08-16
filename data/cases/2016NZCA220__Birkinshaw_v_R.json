@@ -1,0 +1,449 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Birkinshaw v R",
+    "year": 2016,
+    "citation": "[2016] NZCA 220",
+    "court": "NZCA",
+    "court_location": null,
+    "judge_name": "Wild J (with Courtney J and Gilbert J)",
+    "counsel_prosecution": "D J Boldt; Crown Law Office, Wellington",
+    "counsel_defence": "C B Wilkinson-Smith"
+  },
+  "charges_context": {
+    "nature_of_charges": "Possession of methamphetamine for supply and four counts of receiving stolen property",
+    "offence_categories": [
+      "drugs",
+      "property"
+    ],
+    "prosecuting_authority": "Crown"
+  },
+  "procedural_posture": {
+    "is_appeal": true,
+    "appellant": "defence",
+    "lower_court_ruling_on_admissibility": "admitted",
+    "disposition_of_appeal": "dismissed",
+    "note": "Appeal against District Court decision admitting evidence following s 30 balancing exercise"
+  },
+  "evidence_details": {
+    "type_of_evidence": "39 grams of methamphetamine found concealed in appellant's bra during strip-search",
+    "evidence_categories": [
+      "drugs_physical"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 21",
+        "description": "Unreasonable search and seizure - strip-search during unlawful detention",
+        "quote": "Judge Crosbie considered the breach of s 21 (unreasonable search and seizure) of the New Zealand Bill of Rights Act 1990 'was of a particularly high level'."
+      },
+      {
+        "provision": "s 22",
+        "description": "Liberty of the person - unlawful detention",
+        "quote": "Mr Boldt is right to emphasise what actually happened... the police breached two fundamentally important rights the New Zealand Bill of Rights Act guaranteed to Ms Birkinshaw."
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The strip-search of the appellant while she was unlawfully detained was unreasonable."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(a) breach of enactment or rule of law",
+    "quote": "The strip-search of the appellant while she was unlawfully detained was unreasonable.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "Judge Crosbie considered the breach of s 21 (unreasonable search and seizure) of the New Zealand Bill of Rights Act 1990 'was of a particularly high level'. He noted this Court's observation in Williams that '[t]he highest expectation of privacy relates to searches of the person and particularly intimate searches, such as strip-searches'. The Judge held the strip-search of Ms Birkinshaw combined with the duration of her detention (some two and a half hours) weighed against admission of the evidence gained in the search.",
+      "note": "Court of Appeal noted mitigating circumstances but upheld the characterization of the breach as serious"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "inadvertent",
+      "direction": "favours_admission",
+      "quote": "We consider Mr Boldt was more accurate to categorise it as a mistake or a misunderstanding on the part of the searching police as to the requirements of s 118 of the Search and Surveillance Act, in particular of s 118(3).",
+      "note": "Court rejected defence submission that detention was deliberate or recklessly deceptive"
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "The Judge recorded Mr Wilkinson-Smith as accepting the evidence was cogent, probative and reliable. That concession remains: Mr Wilkinson-Smith allowed the evidence 'is credible and provides a strong case for the possession for supply charge'.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Both before the Judge and before us Mr Wilkinson-Smith accepted that the offence was a serious one... Accordingly, we see no real error in the Judge's assessment: the appellant faces a serious charge of dealing in a Class A controlled drug.",
+      "note": "39g of methamphetamine, Fatu band two offending, worth well over $30,000"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "With one exception, counsel agreed the factors listed in s 30(3)(e) (the availability of other investigatory techniques)... had no application to this case. The exception is that Mr Winter submitted, in terms of s 30(3)(e), that there was no barrier preventing the police approaching the informer again to gather the detail he submitted was lacking from the search warrant application.",
+      "note": "Court considered this submission in assessing lawfulness of search warrant, not in the s 30 balancing exercise proper"
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "neutral",
+      "remedy_identified": null,
+      "quote": "counsel agreed the factors listed in... s 30(3)(f) (alternative remedies to exclusion of the evidence)... had no application to this case.",
+      "note": null
+    },
+    "g_avoid_physical_danger": {
+      "engaged": true,
+      "direction": "neutral",
+      "quote": "counsel agreed the factors listed in... s 30(3)(g) (whether the impropriety was necessary to avoid apprehended physical danger) had no application to this case.",
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "Regardless of what had gone before, he submitted, the police were confronted with an occupant of a bedroom in which drug paraphernalia had been found who wished to make an unsupervised trip to the bathroom. The risks associated with deciding not to search her there and then were obvious. We accept that.",
+      "note": "Factor not addressed by District Court Judge but raised by Crown on appeal and accepted by Court of Appeal"
+    },
+    "other_factors_relied_on": [
+      {
+        "description": "Mitigating circumstances of the unlawful detention - appellant was unwell and lying on couch, could have left when Mr Danklof did the lunch run",
+        "direction": "favours_admission",
+        "quote": "the unchallenged evidence of the police was that Ms Birkinshaw was unwell and spent the whole of the two hours during which she was unlawfully detained lying on the couch in the lounge... Had she wanted to do the lunch run, we are satisfied she would have been able to... None of that cures the unlawfulness of the appellant's detention or of the strip-search, but we consider it does put both in a less serious perspective."
+      }
+    ]
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_not_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious breaches of fundamental rights but occurring in mitigating circumstances",
+      "quote": "On the one hand, the police breached two fundamentally important rights the New Zealand Bill of Rights Act guaranteed to Ms Birkinshaw. However, those breaches occurred in the somewhat mitigating circumstances we have outlined."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_admission",
+      "quote": "On the other hand, the improperly obtained evidence is cogent evidence of serious drug offending by Ms Birkinshaw. The Judge was entitled to hold that the balance weighed in favour of admitting the evidence. Or, to put the matter in terms of s 30(2), that exclusion of the evidence would be disproportionate to the impropriety on the part of the police.",
+      "note": null
+    },
+    "note": null
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "R v Williams [2007] NZCA 52, [2007] 3 NZLR 207",
+        "case_name": "R v Williams",
+        "neutral_citation": "[2007] NZCA 52",
+        "court": "NZCA",
+        "year": 2007
+      },
+      {
+        "verbatim": "Warner v R [2011] NZCA 258",
+        "case_name": "Warner v R",
+        "neutral_citation": "[2011] NZCA 258",
+        "court": "NZCA",
+        "year": 2011
+      },
+      {
+        "verbatim": "R v Fatu [2006] 2 NZLR 72 (CA)",
+        "case_name": "R v Fatu",
+        "neutral_citation": null,
+        "court": "NZCA",
+        "year": 2006
+      }
+    ],
+    "precedent_application": "Williams cited for proposition that highest expectation of privacy relates to strip-searches; Warner cited for approach to assessing adequacy of search warrant applications based on informer information - realistic, overall view with broad and global enquiry",
+    "specific_reasoning": "Court applied Warner's approach to take a realistic, overall view of the adequacy of the search warrant application, considering both privileged informer information and supplementary information. Williams authority used to establish the high level of intrusion involved in strip-searches."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "39 grams of methamphetamine found in strip-search",
+        "admissible": true,
+        "reason": "Exclusion would be disproportionate to the impropriety - cogent evidence of serious drug offending outweighed breaches occurring in mitigating circumstances",
+        "quote": "The Judge was entitled to hold that the balance weighed in favour of admitting the evidence. Or, to put the matter in terms of s 30(2), that exclusion of the evidence would be disproportionate to the impropriety on the part of the police."
+      }
+    ],
+    "case_level_disposition": "all_admitted",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved privileged informer information requiring appointment of amicus curiae. Court of Appeal raised fresh concern about lawfulness of search warrant not aired before District Court. Appellant's partner (the actual suspect in the receiving charges) fled during the search and was found three weeks later hiding under a bed with the stolen vehicle. Appellant was unwell during detention and lying on couch throughout.",
+    "reasoning_summary": "Court of Appeal upheld District Court's admission of methamphetamine evidence despite finding unlawful detention and unreasonable strip-search. Key to the decision was characterizing the police conduct as a mistake/misunderstanding about s 118(3) requirements rather than deliberate misconduct, the mitigating circumstances of the detention (appellant unwell, could have left when partner did lunch run), the urgency of searching before bathroom visit given drug paraphernalia found in bedroom, and the cogent nature of evidence for serious Class A drug offending. Court found exclusion would be disproportionate to the impropriety."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Very thorough judgment with clear analysis of each s 30(3) factor. Court of Appeal explicitly addressed factors the District Court had not (urgency) and corrected District Court's limited analysis of nature of impropriety. The mitigating circumstances around the unlawful detention are treated as 'other factors' rather than as part of s 30(3)(a) analysis, though they relate to seriousness of intrusion.",
+    "processed_date": "2026-07-30T14:43:54.957338",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 1.0,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T14:43:54.958045",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "four",
+          "start_position": 376,
+          "end_position": 380,
+          "parsed_value": 4.0,
+          "context": "ed\nwith possession methamphetamine for supply and >>>four<<< counts receiving; methamphetamine charge arose wh"
+        },
+        {
+          "text": "five",
+          "start_position": 3017,
+          "end_position": 3021,
+          "parsed_value": 5.0,
+          "context": "ld J)\nWild J\nIntroduction\n[1]\nMs Birkinshaw faces >>>five<<< charges: four of receiving stolen property and on"
+        },
+        {
+          "text": "four",
+          "start_position": 3031,
+          "end_position": 3035,
+          "parsed_value": 4.0,
+          "context": "ntroduction\n[1]\nMs Birkinshaw faces five charges: >>>four<<< of receiving stolen property and one of possessio"
+        },
+        {
+          "text": "one",
+          "start_position": 3069,
+          "end_position": 3072,
+          "parsed_value": 1.0,
+          "context": "ve charges: four of receiving stolen property and >>>one<<< of possession of\nmethamphetamine for supply. This"
+        },
+        {
+          "text": "one",
+          "start_position": 4114,
+          "end_position": 4117,
+          "parsed_value": 1.0,
+          "context": " warrant. We say “fresh”, because our concern was >>>one<<< that had not been aired before the Judge.\n[5]\nWe "
+        },
+        {
+          "text": "one",
+          "start_position": 4914,
+          "end_position": 4917,
+          "parsed_value": 1.0,
+          "context": "ication for leave to appeal this pre-trial ruling >>>one<<< day out of time. Given the delay\nis minimal and t"
+        },
+        {
+          "text": "one",
+          "start_position": 5023,
+          "end_position": 5026,
+          "parsed_value": 1.0,
+          "context": "wn does not oppose an extension of time, we grant >>>one<<<. We also grant Ms\nBirkinshaw leave to appeal purs"
+        },
+        {
+          "text": "three",
+          "start_position": 5253,
+          "end_position": 5258,
+          "parsed_value": 3.0,
+          "context": "ton North motor vehicle dealership was burgled by\n>>>three<<< men. After disabling the CCTV cameras, they broke"
+        },
+        {
+          "text": "three",
+          "start_position": 5402,
+          "end_position": 5407,
+          "parsed_value": 3.0,
+          "context": "oximately $110,000 worth of property stolen, were >>>three<<< Mitsubishi Lancer EVO1 cars, various\nvehicle part"
+        },
+        {
+          "text": "one",
+          "start_position": 5541,
+          "end_position": 5544,
+          "parsed_value": 1.0,
+          "context": "r vehicles displayed on the car yard. By 28 April >>>one<<< of\nthese cars had been found burnt out and anothe"
+        },
+        {
+          "text": "seven",
+          "start_position": 6173,
+          "end_position": 6178,
+          "parsed_value": 7.0,
+          "context": "rts associated with it.\nThe search\n[10]\nA team of >>>seven<<< police officers executed the search warrant short"
+        },
+        {
+          "text": "three",
+          "start_position": 6335,
+          "end_position": 6340,
+          "parsed_value": 3.0,
+          "context": "kinshaw, and Ms Birkinshaw's 19 year old son. The >>>three<<< occupants were\ndirected into the lounge and told "
+        },
+        {
+          "text": "four",
+          "start_position": 6562,
+          "end_position": 6566,
+          "parsed_value": 4.0,
+          "context": "er. The police then asked the occupants about the\n>>>four<<< vehicles parked on the property. Ms Birkinshaw sa"
+        },
+        {
+          "text": "two",
+          "start_position": 6960,
+          "end_position": 6963,
+          "parsed_value": 2.0,
+          "context": "ty.\nA significant quantity of stolen property and >>>two<<< bags containing\na total of $86,000 in cash were t"
+        },
+        {
+          "text": "one",
+          "start_position": 7277,
+          "end_position": 7280,
+          "parsed_value": 1.0,
+          "context": "lice that someone needs to take a\nschool lunch to >>>one<<< of Mr Danklof's children. Although there was\na co"
+        },
+        {
+          "text": "three",
+          "start_position": 7531,
+          "end_position": 7536,
+          "parsed_value": 3.0,
+          "context": "rn. (Mr Boldt advised us that he was\nlocated some >>>three<<< weeks later hiding under a bed in a property\nin T"
+        },
+        {
+          "text": "two",
+          "start_position": 8283,
+          "end_position": 8286,
+          "parsed_value": 2.0,
+          "context": " hands\nDetective Sergeant Ross a plastic bag with >>>two<<< white containers\nshe had taken from Ms Birkinshaw"
+        },
+        {
+          "text": "one",
+          "start_position": 8994,
+          "end_position": 8997,
+          "parsed_value": 1.0,
+          "context": "eral terms.\n[13]\nWhat concerned the Court is that >>>one<<< passage in Judge Crosbie's judgment (one of the p"
+        },
+        {
+          "text": "one",
+          "start_position": 9035,
+          "end_position": 9038,
+          "parsed_value": 1.0,
+          "context": " is that one passage in Judge Crosbie's judgment (>>>one<<< of the passages redacted\nfrom the publicly availa"
+        },
+        {
+          "text": "two",
+          "start_position": 13002,
+          "end_position": 13005,
+          "parsed_value": 2.0,
+          "context": "combined with\nthe duration of her detention (some >>>two<<< and a half hours) weighed against admission of th"
+        },
+        {
+          "text": "three",
+          "start_position": 13509,
+          "end_position": 13514,
+          "parsed_value": 3.0,
+          "context": "owered the searching police to detain each of the >>>three<<< occupants\nof 27 Worcester St:\n“(1)\n… for the purp"
+        },
+        {
+          "text": "three",
+          "start_position": 13903,
+          "end_position": 13908,
+          "parsed_value": 3.0,
+          "context": "ion that s 118\npermitted the police to detain the >>>three<<< occupants for, say, 45 minutes. That is, until ab"
+        },
+        {
+          "text": "three",
+          "start_position": 14063,
+          "end_position": 14068,
+          "parsed_value": 3.0,
+          "context": " had not, by the end of that period, informed the >>>three<<< occupants\nthat they were no longer detained, but "
+        },
+        {
+          "text": "three",
+          "start_position": 14974,
+          "end_position": 14979,
+          "parsed_value": 3.0,
+          "context": "[23]\nIt was the failure of the police to tell the >>>three<<< occupants by 10.45 am at the latest that made the"
+        },
+        {
+          "text": "two",
+          "start_position": 15159,
+          "end_position": 15162,
+          "parsed_value": 2.0,
+          "context": "nt strip-search with unlawfulness.\n[24]\nThere are >>>two<<< further points relating to the seriousness of the"
+        },
+        {
+          "text": "two",
+          "start_position": 15358,
+          "end_position": 15361,
+          "parsed_value": 2.0,
+          "context": " Birkinshaw was unwell and spent the whole of the\n>>>two<<< hours during which she was unlawfully detained ly"
+        },
+        {
+          "text": "three",
+          "start_position": 16496,
+          "end_position": 16501,
+          "parsed_value": 3.0,
+          "context": "y noon, the police were not in fact detaining the >>>three<<< occupants of 27 Worcester St.\nRather, the unlawfu"
+        },
+        {
+          "text": "two",
+          "start_position": 17644,
+          "end_position": 17647,
+          "parsed_value": 2.0,
+          "context": "ed the police detention of the appellant for some >>>two<<< hours was “either\ndeliberate or at least reckless"
+        },
+        {
+          "text": "one",
+          "start_position": 18565,
+          "end_position": 18568,
+          "parsed_value": 1.0,
+          "context": "son-Smith accepted that the offence was a serious >>>one<<<,\nbut submitted the Judge had overstated this aspe"
+        },
+        {
+          "text": "two",
+          "start_position": 18773,
+          "end_position": 18776,
+          "parsed_value": 2.0,
+          "context": "ubmitted 39 g of methamphetamine would be in\nband >>>two<<< of R v Fatu, 11 he suggested with a sentencing st"
+        },
+        {
+          "text": "five",
+          "start_position": 18842,
+          "end_position": 18846,
+          "parsed_value": 5.0,
+          "context": " he suggested with a sentencing starting point of >>>five<<< years imprisonment. Mr\nBoldt accepted this was Fa"
+        },
+        {
+          "text": "two",
+          "start_position": 18904,
+          "end_position": 18907,
+          "parsed_value": 2.0,
+          "context": "mprisonment. Mr\nBoldt accepted this was Fatu band >>>two<<< offending. He pointed out 39 g of methamphetamine"
+        },
+        {
+          "text": "one",
+          "start_position": 19646,
+          "end_position": 19649,
+          "parsed_value": 1.0,
+          "context": " accept that.\nThe other s 30(3) factors\n[32]\nWith >>>one<<< exception, counsel agreed the factors listed in s"
+        },
+        {
+          "text": "one",
+          "start_position": 20393,
+          "end_position": 20396,
+          "parsed_value": 1.0,
+          "context": "conclusion on the s 30 balancing exercise. On the >>>one<<< hand, the\npolice breached two fundamentally impor"
+        },
+        {
+          "text": "two",
+          "start_position": 20423,
+          "end_position": 20426,
+          "parsed_value": 2.0,
+          "context": "ng exercise. On the one hand, the\npolice breached >>>two<<< fundamentally important rights the New Zealand Bi"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}

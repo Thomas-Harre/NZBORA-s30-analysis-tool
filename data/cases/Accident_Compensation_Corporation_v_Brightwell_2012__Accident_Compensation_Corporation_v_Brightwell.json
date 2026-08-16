@@ -1,0 +1,228 @@
+{
+  "schema_version": "2.0",
+  "case_identification": {
+    "case_name": "Accident Compensation Corporation v Brightwell",
+    "year": 2012,
+    "citation": "CRI-2010-078-2058",
+    "court": "NZDC",
+    "court_location": "Wellington",
+    "judge_name": "Judge W K Hastings",
+    "counsel_prosecution": "S Carter and Mr Davie",
+    "counsel_defence": "S Robinson (First Defendant); J Murdoch (Second Defendant)"
+  },
+  "charges_context": {
+    "nature_of_charges": "ACC fraud/disentitlement",
+    "offence_categories": [
+      "dishonesty",
+      "regulatory"
+    ],
+    "prosecuting_authority": "Regulatory"
+  },
+  "procedural_posture": {
+    "is_appeal": false,
+    "appellant": "na",
+    "lower_court_ruling_on_admissibility": "na",
+    "disposition_of_appeal": "na",
+    "note": "First instance admissibility ruling on voir dire"
+  },
+  "evidence_details": {
+    "type_of_evidence": "Expert medical opinion evidence from Dr Robb and Dr Hubmann",
+    "evidence_categories": [
+      "other"
+    ],
+    "critical_to_prosecution_case": "yes"
+  },
+  "nzbora_analysis": {
+    "rights_breached": [
+      {
+        "provision": "s 27(1)",
+        "description": "Right to observance of principles of natural justice by public authority",
+        "quote": "Section 27(1) of the New Zealand Bill of Rights Act states that: 'Every person has the right to the observance of the principles of natural justice by any tribunal or other public authority which has the power to make a determination in respect of that person's rights, obligations, or interests protected or recognised by law.'"
+      }
+    ],
+    "nzbora_engaged": true,
+    "judge_characterization": "The breach of s 27 was not merely technical or inconsequential procedural error. The right breached is fundamental and the intrusion on it serious."
+  },
+  "s30_2a_impropriety_finding": {
+    "improperly_obtained": "yes",
+    "basis": "s30(5)(c) unfairly",
+    "quote": "The ACC process was therefore unfair. For this reason, I find on a balance of probabilities that the doctors' evidence has been improperly obtained.",
+    "extraction_confidence": 1.0
+  },
+  "s30_3_factors": {
+    "a_right_importance": {
+      "engaged": true,
+      "right_important": "yes",
+      "intrusion_seriousness": "high",
+      "direction": "favours_exclusion",
+      "quote": "The breach of s 27 was not merely technical or inconsequential procedural error. The right breached is fundamental and the intrusion on it serious.",
+      "note": "Court found breach of natural justice in two ways: compromising independence of experts and not putting footage to defendants before forming opinions"
+    },
+    "b_nature_of_impropriety": {
+      "engaged": true,
+      "characterisation": "deliberate",
+      "direction": "favours_exclusion",
+      "quote": "The nature of the impropriety borders on bad faith and is certainly deliberate. They became caught up in the zeal of discoveries made in the course of the investigation, and forgot their proper role.",
+      "note": null
+    },
+    "c_nature_quality_of_evidence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The evidence to be obtained from the doctors was an important factor in determining whether or not the defendants were entitled to the benefits they had been receiving, but the quality of that evidence was seriously compromised by the process by which it was obtained.",
+      "note": null
+    },
+    "d_seriousness_of_offence": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "The importance of a clean investigation is heightened by the seriousness of the charges the defendants face, and by the public interest in maintaining confidence in a benefits system that substantially relies on honesty and trust.",
+      "note": "Court treated seriousness as favouring exclusion due to need for clean investigation"
+    },
+    "e_other_investigatory_techniques": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "Other investigatory techniques not involving any breach of rights were available. One fairly obvious technique is that the footage should not have been disclosed to and discussed with the doctors before they formed their opinions.",
+      "note": null
+    },
+    "f_alternative_remedies": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "remedy_identified": null,
+      "quote": "I therefore consider that there is no effective remedy for the impropriety other than exclusion of evidence.",
+      "note": "Court found no alternative remedy available"
+    },
+    "g_avoid_physical_danger": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "h_urgency": {
+      "engaged": false,
+      "direction": null,
+      "quote": null,
+      "note": null
+    },
+    "other_factors_relied_on": []
+  },
+  "s30_2b_balance": {
+    "proportionality_determination": "exclusion_proportionate",
+    "weight_given_to_impropriety": {
+      "engaged": true,
+      "characterisation": "Serious breach of fundamental right requiring exclusion",
+      "quote": "This evidence has been tainted by the impropriety by which it was obtained."
+    },
+    "effective_credible_justice": {
+      "engaged": true,
+      "direction": "favours_exclusion",
+      "quote": "In this case, public confidence in maintaining an effective and credible system of justice, and public confidence in maintaining the integrity of a benefits system that relies on honesty and trust, are both served by ensuring that prosecutions of persons alleged to have defrauded the system are fair and based on a high standard of evidence. This evidence has been tainted by the impropriety by which it was obtained... The principle that breaches of rights should be remedied is fundamental to any effective and credible system of justice. Moreover, the public need to be reassured that the ACC will investigate alleged fraud to a standard that permits the allegations to be properly tested by an effective and credible system of justice. Admission of improperly obtained evidence would not reassure the public in either respect."
+    },
+    "note": "Court found that effective and credible justice required exclusion, not admission"
+  },
+  "precedent_analysis": {
+    "precedents_cited": [
+      {
+        "verbatim": "Omar Hamed & Ors v The Queen [2011] NZSC 101 (2 September 2011)",
+        "case_name": "Hamed v R",
+        "neutral_citation": "[2011] NZSC 101",
+        "court": "NZSC",
+        "year": 2011
+      },
+      {
+        "verbatim": "Platt v R [2010] NZCA 43",
+        "case_name": "Platt v R",
+        "neutral_citation": "[2010] NZCA 43",
+        "court": "NZCA",
+        "year": 2010
+      }
+    ],
+    "precedent_application": "Court applied Hamed's guidance on s 30(2)(b) balancing process, emphasizing that the formula does not require balance between impropriety and effective justice, but rather a contextual assessment. Court also applied Platt on the 'substantial helpfulness' threshold for expert evidence under s 25.",
+    "specific_reasoning": "Court cited Hamed at [58] for the proposition that the balancing process requires appropriate weight to impropriety while taking account of effective and credible justice, and at [61]-[62] for the principle that public confidence requires giving substantive effect to human rights. Court cited Platt at [39] for the proposition that 'substantial' creates a higher threshold than simple probativeness."
+  },
+  "outcome": {
+    "admissibility_rulings": [
+      {
+        "evidence_category": "Expert medical opinion evidence from Dr Robb",
+        "admissible": false,
+        "reason": "Excluded under s 30(4) as exclusion proportionate to impropriety; alternatively excluded under s 8 as probative value outweighed by unfairly prejudicial effect",
+        "quote": "I find therefore that the exclusion of the evidence of both doctors is proportionate to the impropriety, and I exclude it under s 30(4)."
+      },
+      {
+        "evidence_category": "Expert medical opinion evidence from Dr Hubmann",
+        "admissible": false,
+        "reason": "Excluded under s 30(4) as exclusion proportionate to impropriety; alternatively excluded under s 8 as probative value outweighed by unfairly prejudicial effect",
+        "quote": "I find therefore that the exclusion of the evidence of both doctors is proportionate to the impropriety, and I exclude it under s 30(4)."
+      }
+    ],
+    "case_level_disposition": "all_excluded",
+    "proceeded_to_trial": "unknown"
+  },
+  "additional_context": {
+    "unique_factors": "Case involved ACC fraud prosecution where expert medical opinions were tainted by showing doctors CCTV surveillance footage before they assessed the defendant. Court found this compromised the independence and impartiality of the experts and breached natural justice. Court also considered s 25 Evidence Act threshold of 'substantial helpfulness' for expert evidence and found both doctors' evidence fell below that standard. Court provided alternative ruling under s 8 that probative value was outweighed by unfairly prejudicial effect.",
+    "reasoning_summary": "Court found evidence improperly obtained under s 30(5)(c) as unfairly obtained through breach of natural justice (s 27(1) NZBORA). All s 30(3) factors engaged favoured exclusion: fundamental right seriously breached, deliberate impropriety bordering on bad faith, evidence quality seriously compromised, seriousness of offence heightened need for clean investigation, alternative investigatory techniques available, no alternative remedies. Court found effective and credible justice required exclusion to maintain public confidence in both justice system and ACC benefits system. Exclusion found proportionate under s 30(4). Court also provided alternative ruling under s 8 that evidence should be excluded as unfairly prejudicial, noting that what was done could not be undone and doctors could not unpick which parts of opinions were influenced by footage."
+  },
+  "analysis_metadata": {
+    "extraction_confidence": 0.95,
+    "uncertain_fields": [],
+    "reviewer_notes": "Clear and comprehensive judgment with detailed s 30 analysis. Court engaged all relevant s 30(3) factors and provided thorough reasoning. Unusual feature is that court found seriousness of offence favoured exclusion rather than admission, based on need for clean investigation in serious cases. Court also provided alternative s 8 ruling. Note that court also addressed s 25 expert evidence threshold as preliminary issue.",
+    "processed_date": "2026-07-30T13:00:08.288369",
+    "model_used": "claude-sonnet-4-5-20250929",
+    "attempt_number": 1,
+    "schema_version": "2.0",
+    "temperature": 0.0,
+    "stop_reason": "end_turn",
+    "model_reported_confidence": 0.95,
+    "completeness_score": 0.88,
+    "confidence_score": 0.95
+  },
+  "validation_metadata": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Citation format may be incorrect: 'CRI-2010-078-2058'"
+    ],
+    "quality_score": 1.0,
+    "validation_date": "2026-07-30T13:00:08.288851",
+    "numerical_validation": {
+      "numerical_discrepancies": [],
+      "extracted_numbers": [
+        {
+          "text": "two",
+          "start_position": 1204,
+          "end_position": 1207,
+          "parsed_value": 2.0,
+          "context": "ent mid-way through the informant's evidence that >>>two<<< of the witnesses it proposed to\ncall were given i"
+        },
+        {
+          "text": "two",
+          "start_position": 12941,
+          "end_position": 12944,
+          "parsed_value": 2.0,
+          "context": "e and that they had discussed it with Dr Hubmann, >>>two<<< hours before Dr Robb was due to\nmeet and assess M"
+        },
+        {
+          "text": "two",
+          "start_position": 16138,
+          "end_position": 16141,
+          "parsed_value": 2.0,
+          "context": " process in this case breached natural justice in >>>two<<<\nways —\n(i)\nBy compromising the independence and i"
+        },
+        {
+          "text": "One",
+          "start_position": 17517,
+          "end_position": 17520,
+          "parsed_value": 1.0,
+          "context": "ot involving\nany breach of rights were available. >>>One<<< fairly obvious technique is that the footage shou"
+        },
+        {
+          "text": "one",
+          "start_position": 18609,
+          "end_position": 18612,
+          "parsed_value": 1.0,
+          "context": "d, an effective and credible system of justice is >>>one<<< that gives\nsubstantive effect to human rights and"
+        }
+      ],
+      "confidence_flags": [],
+      "requires_review": false
+    }
+  }
+}
