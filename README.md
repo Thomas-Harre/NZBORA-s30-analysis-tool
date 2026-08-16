@@ -6,13 +6,13 @@
 
 ---
 
-This repository holds the data behind an empirical study of every reported New Zealand judgment applying **s 30 of the Evidence Act 2006** — the provision governing improperly obtained evidence, and the principal remedy for a breach of the New Zealand Bill of Rights Act 1990 in criminal proceedings. **509 judgments, 2007 to 2025, across all four courts.**
+This repository holds the data behind an empirical study of every reported New Zealand judgment applying **s 30 of the Evidence Act 2006** — the provision governing improperly obtained evidence, and the principal remedy for a breach of the New Zealand Bill of Rights Act 1990 in criminal proceedings. **509 judgments, 2007 to 2025, across the hierarchy.**
 
-The findings are published separately.[1] This is the other half: how the corpus was built, how the extraction was checked, and what went wrong. It is written as an essay rather than an appendix because three of the things I found are, I think, of interest beyond s 30 — and because a reader who is given only the findings has no basis on which to judge how much weight they bear.
+The findings are published separately.[1] This is the other half: how the corpus was built, how the extraction was checked, and what went wrong. It is written more as an essay rather than an appendix because three of the things I found are, I think, of interest beyond s 30 — and because a reader who is given only the findings has no basis on which to judge how much weight they bear.
 
 The three are these.
 
-**Two competent researchers, looking for the same thing, assembled samples that overlap by 55%** — not because either search failed, but because one was qualitative and the other quantitative. What is visible in a body of case law is in part a property of the method used to look at it.
+**Two researchers, looking for the same thing, assembled samples that overlap by 55%** — not because either search failed, but because one was qualitative and the other quantitative. What is visible in a body of case law is in part a property of the method used to look at it.
 
 **The model that produced the first version of this dataset was retired eleven months later.** That extraction cannot be reproduced by anyone. It is a small, dated instance of a problem the field is going to meet repeatedly.
 
@@ -365,7 +365,7 @@ docs/                   defect log · retrieval protocol · reproducibility
 
 ### Citing
 
-> Thomas Harré, *What a method can see: measuring s 30 of the Evidence Act 2006* (2026). GitHub repository. [REPO URL]
+> Thomas Harré, *What a method can see: measuring s 30 of the Evidence Act 2006* (2026). GitHub repository. <[https://github.com/Thomas-Harre/NZBORA-s30-analysis-tool](https://github.com/Thomas-Harre/NZBORA-s30-analysis-tool)>.
 
 A `[CITATION.cff](CITATION.cff)` file is included for automated citation.
 
@@ -381,7 +381,7 @@ I do not offer any of this as a reason for pessimism about computational methods
 
 The judgment I have formed of these tools in research is the same one I have formed of them in practice. A capable model does work of the standard of a good junior: quick, competent, and requiring supervision by someone who already knows roughly what the answer should look like. It is not yet at the standard of a lead researcher. Twenty-one defects in the course of one careful revision is what that supervision looks like when it is done and written down rather than assumed.
 
-If you find a twenty-second (or twenty-third), please let me know.
+If, as I suspect, you find a twenty-second (or twenty-third), please let me know.
 
 ---
 
